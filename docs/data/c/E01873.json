@@ -1,0 +1,63 @@
+{
+ "edinet": "E01873",
+ "name": "セイコーエプソン株式会社",
+ "kana": "セイコーエプソンカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6724",
+ "jcn": "4011101010841",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ6A",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 12311.0,
+  "age": 42.9,
+  "tenure": 18.1,
+  "salary": 8087000.0,
+  "female_mgr": 5.9,
+  "roe": 2.2,
+  "equity_ratio": 2663.64,
+  "revenue": 1413251000000.0,
+  "growth": 25.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJ6A",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8087000.0,
+   "pos": 73,
+   "n": 149,
+   "top": 27,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 18.1,
+   "pos": 73,
+   "n": 149,
+   "top": 27,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 5.9,
+   "pos": 57,
+   "n": 132,
+   "top": 43,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 25.2,
+   "pos": 55,
+   "n": 150,
+   "top": 45,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01647",
+ "name": "小倉クラッチ株式会社",
+ "kana": "オグラクラッチカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6408",
+ "jcn": "1070001015725",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ6L",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 791.0,
+  "age": 43.3,
+  "tenure": 18.6,
+  "salary": 5527000.0,
+  "female_mgr": 0.0,
+  "roe": 8.0,
+  "equity_ratio": 41.99,
+  "revenue": 41664000000.0,
+  "growth": 7.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJ6L",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5527000.0,
+   "pos": 12,
+   "n": 159,
+   "top": 88,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 18.6,
+   "pos": 81,
+   "n": 159,
+   "top": 19,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 130,
+   "top": 98,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 7.1,
+   "pos": 25,
+   "n": 159,
+   "top": 75,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

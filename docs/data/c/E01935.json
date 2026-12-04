@@ -1,0 +1,63 @@
+{
+ "edinet": "E01935",
+ "name": "カシオ計算機株式会社",
+ "kana": "カシオケイサンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6952",
+ "jcn": "4011001030015",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ1H",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 2053.0,
+  "age": 44.6,
+  "tenure": 15.7,
+  "salary": 8384000.0,
+  "female_mgr": 8.3,
+  "roe": 8.0,
+  "equity_ratio": 66.9,
+  "revenue": 276267000000.0,
+  "growth": 9.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJ1H",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8384000.0,
+   "pos": 79,
+   "n": 149,
+   "top": 21,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 15.7,
+   "pos": 32,
+   "n": 149,
+   "top": 68,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 8.3,
+   "pos": 76,
+   "n": 132,
+   "top": 24,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 9.5,
+   "pos": 34,
+   "n": 150,
+   "top": 66,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

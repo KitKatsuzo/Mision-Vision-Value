@@ -1,0 +1,63 @@
+{
+ "edinet": "E01438",
+ "name": "株式会社パイオラックス",
+ "kana": "カブシキガイシャパイオラックス",
+ "industry": "金属製品",
+ "sec": "5988",
+ "jcn": "7020001030260",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDNF",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 582.0,
+  "age": 42.0,
+  "tenure": 16.2,
+  "salary": 6186246.0,
+  "female_mgr": 7.4,
+  "roe": -0.03,
+  "equity_ratio": 63.95,
+  "revenue": 62045000000.0,
+  "growth": 12.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDNF",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6186246.0,
+   "pos": 47,
+   "n": 61,
+   "top": 53,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 16.2,
+   "pos": 39,
+   "n": 61,
+   "top": 61,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 7.4,
+   "pos": 83,
+   "n": 48,
+   "top": 17,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 12.5,
+   "pos": 50,
+   "n": 61,
+   "top": 50,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,64 @@
+{
+ "edinet": "E00705",
+ "name": "株式会社ヴィア・ホールディングス",
+ "kana": "カブシキガイシャヴィアホールディングス",
+ "industry": "小売業",
+ "sec": "7918",
+ "jcn": "6010001000249",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YL9S",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 36.0,
+  "age": 48.6,
+  "tenure": 14.3,
+  "salary": 5824000.0,
+  "female_mgr": 5.4,
+  "roe": -43.0,
+  "equity_ratio": 18.7,
+  "revenue": 17405000000.0,
+  "growth": 69.7
+ },
+ "flags": {
+  "benefit": [
+   "（企業型確定拠出年金）当社グループは企業型確定拠出年金に加入しています"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YL9S",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5824000.0,
+   "pos": 75,
+   "n": 5,
+   "top": 25,
+   "avg": 5208862.6
+  },
+  "tenure": {
+   "value": 14.3,
+   "pos": 100,
+   "n": 5,
+   "top": 1,
+   "avg": 8.9
+  },
+  "female_mgr": {
+   "value": 5.4,
+   "n": 3
+  },
+  "growth": {
+   "value": 69.7,
+   "pos": 100,
+   "n": 5,
+   "top": 1,
+   "avg": 21.6
+  }
+ },
+ "check": {}
+}

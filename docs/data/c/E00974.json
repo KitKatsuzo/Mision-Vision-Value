@@ -1,0 +1,63 @@
+{
+ "edinet": "E00974",
+ "name": "東和薬品株式会社",
+ "kana": "トウワヤクヒンカブシキガイシャ",
+ "industry": "医薬品",
+ "sec": "4553",
+ "jcn": "4120001157872",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFVM",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 2899.0,
+  "age": 35.5,
+  "tenure": 9.7,
+  "salary": 6948000.0,
+  "female_mgr": 15.6,
+  "roe": 3.0,
+  "equity_ratio": 37.5,
+  "revenue": 273710000000.0,
+  "growth": 65.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFVM",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6948000.0,
+   "pos": 20,
+   "n": 31,
+   "top": 80,
+   "avg": 8797516.2
+  },
+  "tenure": {
+   "value": 9.7,
+   "pos": 7,
+   "n": 31,
+   "top": 93,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 15.6,
+   "pos": 46,
+   "n": 29,
+   "top": 54,
+   "avg": 16.0
+  },
+  "growth": {
+   "value": 65.3,
+   "pos": 90,
+   "n": 31,
+   "top": 10,
+   "avg": 28.3
+  }
+ },
+ "check": {}
+}

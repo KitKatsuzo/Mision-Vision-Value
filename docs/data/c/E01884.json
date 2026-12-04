@@ -1,0 +1,63 @@
+{
+ "edinet": "E01884",
+ "name": "東芝テック株式会社",
+ "kana": "トウシバテックカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6588",
+ "jcn": "8010701016022",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHCF",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 2894.0,
+  "age": 45.69,
+  "tenure": 14.99,
+  "salary": 8044000.0,
+  "female_mgr": 6.7,
+  "roe": -2.3,
+  "equity_ratio": 26.0,
+  "revenue": 569265000000.0,
+  "growth": 27.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHCF",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8044000.0,
+   "pos": 72,
+   "n": 149,
+   "top": 28,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 14.99,
+   "pos": 23,
+   "n": 149,
+   "top": 77,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 6.7,
+   "pos": 66,
+   "n": 132,
+   "top": 34,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 27.8,
+   "pos": 60,
+   "n": 150,
+   "top": 40,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

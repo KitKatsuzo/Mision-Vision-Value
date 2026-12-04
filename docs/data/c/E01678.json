@@ -1,0 +1,63 @@
+{
+ "edinet": "E01678",
+ "name": "ＴＨＫ株式会社",
+ "kana": "テイエチケーカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6481",
+ "jcn": "3010701006176",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRWN",
+  "submitted": "2026-03-18"
+ },
+ "metrics": {
+  "employees": 4016.0,
+  "age": 41.5,
+  "tenure": 19.2,
+  "salary": 6481721.0,
+  "female_mgr": 2.3,
+  "roe": -21.7,
+  "equity_ratio": 2332.92,
+  "revenue": 240444000000.0,
+  "growth": -24.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRWN",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6481721.0,
+   "pos": 36,
+   "n": 159,
+   "top": 64,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 19.2,
+   "pos": 85,
+   "n": 159,
+   "top": 15,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 2.3,
+   "pos": 23,
+   "n": 130,
+   "top": 77,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": -24.4,
+   "pos": 3,
+   "n": 159,
+   "top": 97,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

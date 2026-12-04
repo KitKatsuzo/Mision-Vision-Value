@@ -1,0 +1,63 @@
+{
+ "edinet": "E01748",
+ "name": "愛知電機株式会社",
+ "kana": "アイチデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6623",
+ "jcn": "4180001073593",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHJY",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1116.0,
+  "age": 43.8,
+  "tenure": 18.6,
+  "salary": 6280000.0,
+  "female_mgr": 1.2,
+  "roe": 10.2,
+  "equity_ratio": 59.6,
+  "revenue": 129382000000.0,
+  "growth": 37.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHJY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6280000.0,
+   "pos": 22,
+   "n": 149,
+   "top": 78,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 18.6,
+   "pos": 76,
+   "n": 149,
+   "top": 24,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 1.2,
+   "pos": 6,
+   "n": 132,
+   "top": 94,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 37.1,
+   "pos": 77,
+   "n": 150,
+   "top": 23,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

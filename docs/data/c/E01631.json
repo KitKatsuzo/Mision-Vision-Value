@@ -1,0 +1,63 @@
+{
+ "edinet": "E01631",
+ "name": "日本トムソン株式会社",
+ "kana": "ニッポントムソンカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6480",
+ "jcn": "4010401023033",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YD87",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 1030.0,
+  "age": 39.6,
+  "tenure": 15.8,
+  "salary": 6865606.0,
+  "female_mgr": 3.6,
+  "roe": 5.1,
+  "equity_ratio": 66.2,
+  "revenue": 63031000000.0,
+  "growth": 1.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YD87",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6865606.0,
+   "pos": 49,
+   "n": 159,
+   "top": 51,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 49,
+   "n": 159,
+   "top": 51,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 3.6,
+   "pos": 46,
+   "n": 130,
+   "top": 54,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 1.2,
+   "pos": 16,
+   "n": 159,
+   "top": 84,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

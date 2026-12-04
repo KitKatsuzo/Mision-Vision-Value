@@ -1,0 +1,63 @@
+{
+ "edinet": "E00854",
+ "name": "東京応化工業株式会社",
+ "kana": "トウキョウオウカコウギョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4186",
+ "jcn": "3020001069823",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XT0N",
+  "submitted": "2026-03-24"
+ },
+ "metrics": {
+  "employees": 1555.0,
+  "age": 40.7,
+  "tenure": 16.7,
+  "salary": 9729000.0,
+  "female_mgr": 5.2,
+  "roe": 15.6,
+  "equity_ratio": 67.9,
+  "revenue": 237029000000.0,
+  "growth": 69.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XT0N",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9729000.0,
+   "pos": 95,
+   "n": 154,
+   "top": 5,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 16.7,
+   "pos": 54,
+   "n": 154,
+   "top": 46,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 5.2,
+   "pos": 39,
+   "n": 143,
+   "top": 61,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 69.2,
+   "pos": 97,
+   "n": 154,
+   "top": 3,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

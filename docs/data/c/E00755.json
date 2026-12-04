@@ -1,0 +1,63 @@
+{
+ "edinet": "E00755",
+ "name": "住友精化株式会社",
+ "kana": "スミトモセイカカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4008",
+ "jcn": "6140001044373",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKNS",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 1038.0,
+  "age": 38.5,
+  "tenure": 15.64,
+  "salary": 6848798.0,
+  "female_mgr": 6.67,
+  "roe": 7.8,
+  "equity_ratio": 67.8,
+  "revenue": 148354000000.0,
+  "growth": 28.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKNS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6848798.0,
+   "pos": 37,
+   "n": 154,
+   "top": 63,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 15.64,
+   "pos": 36,
+   "n": 154,
+   "top": 64,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 6.67,
+   "pos": 56,
+   "n": 143,
+   "top": 44,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 28.4,
+   "pos": 76,
+   "n": 154,
+   "top": 24,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

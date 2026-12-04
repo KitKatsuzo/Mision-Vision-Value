@@ -1,0 +1,63 @@
+{
+ "edinet": "E01628",
+ "name": "株式会社テクノスマート",
+ "kana": "カブシキガイシャテクノスマート",
+ "industry": "機械",
+ "sec": "6246",
+ "jcn": "4120001074705",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ0X",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 255.0,
+  "age": 42.0,
+  "tenure": 18.0,
+  "salary": 8162275.0,
+  "female_mgr": 0.0,
+  "roe": 8.9,
+  "equity_ratio": 68.1,
+  "revenue": 20737290000.0,
+  "growth": 22.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJ0X",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8162275.0,
+   "pos": 87,
+   "n": 159,
+   "top": 13,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 18.0,
+   "pos": 76,
+   "n": 159,
+   "top": 24,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 130,
+   "top": 98,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 22.4,
+   "pos": 48,
+   "n": 159,
+   "top": 52,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

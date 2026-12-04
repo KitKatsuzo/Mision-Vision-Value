@@ -1,0 +1,63 @@
+{
+ "edinet": "E00107",
+ "name": "三機工業株式会社",
+ "kana": "サンキコウギョウカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1961",
+ "jcn": "2010001008683",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH3A",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 2128.0,
+  "age": 42.5,
+  "tenure": 18.1,
+  "salary": 12280992.0,
+  "female_mgr": 2.3,
+  "roe": 20.8,
+  "equity_ratio": 55.3,
+  "revenue": 254674000000.0,
+  "growth": 31.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH3A",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 12280992.0,
+   "pos": 97,
+   "n": 116,
+   "top": 3,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 18.1,
+   "pos": 75,
+   "n": 116,
+   "top": 25,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 2.3,
+   "pos": 37,
+   "n": 107,
+   "top": 63,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 31.8,
+   "pos": 58,
+   "n": 110,
+   "top": 42,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

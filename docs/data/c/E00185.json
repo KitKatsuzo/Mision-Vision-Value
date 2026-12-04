@@ -1,0 +1,63 @@
+{
+ "edinet": "E00185",
+ "name": "日本リーテック株式会社",
+ "kana": "ニッポンリーテックカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1938",
+ "jcn": "5011501002891",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI6M",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1124.0,
+  "age": 43.0,
+  "tenure": 15.5,
+  "salary": 7792000.0,
+  "female_mgr": 1.0,
+  "roe": 8.3,
+  "equity_ratio": 68.4,
+  "revenue": 74044898000.0,
+  "growth": 39.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI6M",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7792000.0,
+   "pos": 33,
+   "n": 116,
+   "top": 67,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 15.5,
+   "pos": 39,
+   "n": 116,
+   "top": 61,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 1.0,
+   "pos": 12,
+   "n": 107,
+   "top": 88,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 39.1,
+   "pos": 76,
+   "n": 110,
+   "top": 24,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

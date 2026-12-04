@@ -1,0 +1,63 @@
+{
+ "edinet": "E01790",
+ "name": "サンケン電気株式会社",
+ "kana": "サンケンデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6707",
+ "jcn": "3030001045666",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI8X",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 842.0,
+  "age": 44.0,
+  "tenure": 17.5,
+  "salary": 7114000.0,
+  "female_mgr": 4.2,
+  "roe": -7.3,
+  "equity_ratio": 50.1,
+  "revenue": 80175000000.0,
+  "growth": -54.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI8X",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7114000.0,
+   "pos": 49,
+   "n": 149,
+   "top": 51,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 17.5,
+   "pos": 64,
+   "n": 149,
+   "top": 36,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 4.2,
+   "pos": 36,
+   "n": 132,
+   "top": 64,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": -54.4,
+   "pos": 0,
+   "n": 150,
+   "top": 100,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

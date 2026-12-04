@@ -1,0 +1,63 @@
+{
+ "edinet": "E01354",
+ "name": "ホッカン株式会社",
+ "kana": "ホッカンカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5902",
+ "jcn": "6010001008804",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIET",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 73.0,
+  "age": 40.5,
+  "tenure": 11.6,
+  "salary": 8530000.0,
+  "female_mgr": 10.7,
+  "roe": 5.6,
+  "equity_ratio": 43.5,
+  "revenue": 90557000000.0,
+  "growth": 4.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIET",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8530000.0,
+   "pos": 93,
+   "n": 61,
+   "top": 7,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 11.6,
+   "pos": 3,
+   "n": 61,
+   "top": 97,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 10.7,
+   "pos": 100,
+   "n": 48,
+   "top": 1,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 4.9,
+   "pos": 22,
+   "n": 61,
+   "top": 78,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

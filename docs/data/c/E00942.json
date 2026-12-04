@@ -1,0 +1,63 @@
+{
+ "edinet": "E00942",
+ "name": "ロート製薬株式会社",
+ "kana": "ロートセイヤクカブシキガイシャ",
+ "industry": "医薬品",
+ "sec": "4527",
+ "jcn": "6120001019253",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE5N",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 1786.0,
+  "age": 42.1,
+  "tenure": 13.8,
+  "salary": 8505000.0,
+  "female_mgr": 31.0,
+  "roe": 12.1,
+  "equity_ratio": 62.1,
+  "revenue": 343725000000.0,
+  "growth": 72.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE5N",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8505000.0,
+   "pos": 47,
+   "n": 31,
+   "top": 53,
+   "avg": 8797516.2
+  },
+  "tenure": {
+   "value": 13.8,
+   "pos": 27,
+   "n": 31,
+   "top": 73,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 31.0,
+   "pos": 100,
+   "n": 29,
+   "top": 1,
+   "avg": 16.0
+  },
+  "growth": {
+   "value": 72.2,
+   "pos": 97,
+   "n": 31,
+   "top": 3,
+   "avg": 28.3
+  }
+ },
+ "check": {}
+}

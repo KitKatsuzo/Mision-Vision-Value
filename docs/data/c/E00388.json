@@ -1,0 +1,55 @@
+{
+ "edinet": "E00388",
+ "name": "株式会社コモ",
+ "kana": "カブシキガイシャコモ",
+ "industry": "食料品",
+ "sec": "2224",
+ "jcn": "1180001075799",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YICN",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 173.0,
+  "age": 42.0,
+  "tenure": 18.4,
+  "salary": 5217621.0,
+  "roe": 3.7,
+  "equity_ratio": 45.2,
+  "revenue": 7323754000.0,
+  "growth": 12.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YICN",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5217621.0,
+   "pos": 17,
+   "n": 101,
+   "top": 83,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 18.4,
+   "pos": 89,
+   "n": 101,
+   "top": 11,
+   "avg": 15.2
+  },
+  "growth": {
+   "value": 12.5,
+   "pos": 27,
+   "n": 102,
+   "top": 73,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E02047",
+ "name": "株式会社石井表記",
+ "kana": "カブシキガイシャイシイヒョウキ",
+ "industry": "機械",
+ "sec": "6336",
+ "jcn": "4240001029432",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100Y0EE",
+  "submitted": "2026-04-23"
+ },
+ "metrics": {
+  "employees": 301.0,
+  "age": 47.0,
+  "tenure": 21.6,
+  "salary": 5357558.0,
+  "female_mgr": 6.0,
+  "roe": 8.74,
+  "equity_ratio": 66.9,
+  "revenue": 15651000000.0,
+  "growth": 8.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y0EE",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5357558.0,
+   "pos": 8,
+   "n": 159,
+   "top": 92,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 21.6,
+   "pos": 98,
+   "n": 159,
+   "top": 2,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 6.0,
+   "pos": 73,
+   "n": 130,
+   "top": 27,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 8.5,
+   "pos": 28,
+   "n": 159,
+   "top": 72,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

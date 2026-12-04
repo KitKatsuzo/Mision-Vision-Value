@@ -1,0 +1,63 @@
+{
+ "edinet": "E01896",
+ "name": "ＦＤＫ株式会社",
+ "kana": "エフディーケイカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6955",
+ "jcn": "3010401026846",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH9L",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1506.0,
+  "age": 47.2,
+  "tenure": 22.3,
+  "salary": 5966000.0,
+  "female_mgr": 7.3,
+  "roe": 4.2,
+  "equity_ratio": 40.2,
+  "revenue": 59561000000.0,
+  "growth": -3.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH9L",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5966000.0,
+   "pos": 15,
+   "n": 149,
+   "top": 85,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 22.3,
+   "pos": 96,
+   "n": 149,
+   "top": 4,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 7.3,
+   "pos": 72,
+   "n": 132,
+   "top": 28,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": -3.1,
+   "pos": 13,
+   "n": 150,
+   "top": 87,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

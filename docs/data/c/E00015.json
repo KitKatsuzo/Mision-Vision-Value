@@ -1,0 +1,113 @@
+{
+ "edinet": "E00015",
+ "name": "Ｕｍｉｏｓ株式会社",
+ "kana": "ウミオスカブシキガイシャ",
+ "industry": "水産・農林業",
+ "sec": "1333",
+ "jcn": "2010601040697",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCK1",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 1738.0,
+  "age": 41.0,
+  "tenure": 14.4,
+  "salary": 7831821.0,
+  "female_mgr": 10.0,
+  "roe": 9.3,
+  "equity_ratio": 32.9,
+  "revenue": 1105890000000.0,
+  "growth": 27.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "For the ocean, for life -海といのちの未来をつくる-",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは誠実を旨とし、本物・安心・健康な「食」から広がる豊かなくらしとしあわせに貢献します",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "海を起点とした価値創造力で食を通じて人も地球も健康にする「ソリューションカンパニー」",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "doc": "S100YCK1",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7831821.0,
+   "pos": 78,
+   "n": 10,
+   "top": 22,
+   "avg": 6469676.5
+  },
+  "tenure": {
+   "value": 14.4,
+   "pos": 56,
+   "n": 10,
+   "top": 44,
+   "avg": 14.1
+  },
+  "female_mgr": {
+   "value": 10.0,
+   "pos": 88,
+   "n": 9,
+   "top": 12,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 27.6,
+   "pos": 56,
+   "n": 10,
+   "top": 44,
+   "avg": 23.6
+  }
+ },
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27.6%",
+     "avg": "23.6%",
+     "pos": 56,
+     "n": 10,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00872",
+ "name": "帝人株式会社",
+ "kana": "テイジンカブシキガイシャ",
+ "industry": "繊維製品",
+ "sec": "3401",
+ "jcn": "8120001077489",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCMK",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 2749.0,
+  "age": 46.8,
+  "tenure": 22.5,
+  "salary": 8902000.0,
+  "female_mgr": 8.9,
+  "roe": -22.1,
+  "equity_ratio": 1889.22,
+  "revenue": 873190000000.0,
+  "growth": -5.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCMK",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8902000.0,
+   "pos": 100,
+   "n": 37,
+   "top": 1,
+   "avg": 6018101.6
+  },
+  "tenure": {
+   "value": 22.5,
+   "pos": 89,
+   "n": 37,
+   "top": 11,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 8.9,
+   "pos": 52,
+   "n": 32,
+   "top": 48,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": -5.7,
+   "pos": 11,
+   "n": 37,
+   "top": 89,
+   "avg": 14.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00855",
+ "name": "大阪有機化学工業株式会社",
+ "kana": "オオサカユウキカガクコウギョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4187",
+ "jcn": "1120001093014",
+ "latest": {
+  "end": "2025-11-30",
+  "doc": "S100XLS3",
+  "submitted": "2026-02-24"
+ },
+ "metrics": {
+  "employees": 405.0,
+  "age": 41.3,
+  "tenure": 17.4,
+  "salary": 8581191.0,
+  "female_mgr": 5.7,
+  "roe": 14.48,
+  "equity_ratio": 78.0,
+  "revenue": 36265691000.0,
+  "growth": 3.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XLS3",
+  "end": "2025-11-30"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8581191.0,
+   "pos": 84,
+   "n": 154,
+   "top": 16,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 17.4,
+   "pos": 69,
+   "n": 154,
+   "top": 31,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 5.7,
+   "pos": 44,
+   "n": 143,
+   "top": 56,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 3.5,
+   "pos": 21,
+   "n": 154,
+   "top": 79,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

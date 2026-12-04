@@ -1,0 +1,63 @@
+{
+ "edinet": "E00816",
+ "name": "協和キリン株式会社",
+ "kana": "キョウワキリンカブシキガイシャ",
+ "industry": "医薬品",
+ "sec": "4151",
+ "jcn": "7010001008670",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XPTY",
+  "submitted": "2026-03-10"
+ },
+ "metrics": {
+  "employees": 3503.0,
+  "age": 42.4,
+  "tenure": 15.5,
+  "salary": 9866204.0,
+  "female_mgr": 17.1,
+  "roe": 7.7,
+  "equity_ratio": 1706.5,
+  "revenue": 496826000000.0,
+  "growth": 41.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XPTY",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9866204.0,
+   "pos": 73,
+   "n": 31,
+   "top": 27,
+   "avg": 8797516.2
+  },
+  "tenure": {
+   "value": 15.5,
+   "pos": 48,
+   "n": 31,
+   "top": 52,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 17.1,
+   "pos": 62,
+   "n": 29,
+   "top": 38,
+   "avg": 16.0
+  },
+  "growth": {
+   "value": 41.0,
+   "pos": 60,
+   "n": 31,
+   "top": 40,
+   "avg": 28.3
+  }
+ },
+ "check": {}
+}

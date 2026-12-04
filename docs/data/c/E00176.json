@@ -1,0 +1,63 @@
+{
+ "edinet": "E00176",
+ "name": "世紀東急工業株式会社",
+ "kana": "セイキトウキュウコウギョウカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1898",
+ "jcn": "1010401015438",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEPV",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 1011.0,
+  "age": 40.7,
+  "tenure": 14.6,
+  "salary": 8193176.0,
+  "female_mgr": 2.1,
+  "roe": 10.9,
+  "equity_ratio": 52.3,
+  "revenue": 95259000000.0,
+  "growth": 11.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEPV",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8193176.0,
+   "pos": 41,
+   "n": 116,
+   "top": 59,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 14.6,
+   "pos": 23,
+   "n": 116,
+   "top": 77,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 2.1,
+   "pos": 34,
+   "n": 107,
+   "top": 66,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 11.9,
+   "pos": 17,
+   "n": 110,
+   "top": 83,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

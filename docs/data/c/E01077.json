@@ -1,0 +1,60 @@
+{
+ "edinet": "E01077",
+ "name": "ニチレキグループ株式会社",
+ "kana": "ニチレキグループカブシキガイシャ",
+ "industry": "石油・石炭製品",
+ "sec": "5011",
+ "jcn": "7010001008737",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE06",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 110.0,
+  "age": 44.9,
+  "tenure": 14.8,
+  "salary": 8447000.0,
+  "female_mgr": 3.1,
+  "roe": 5.5,
+  "equity_ratio": 64.9,
+  "revenue": 75853000000.0,
+  "growth": -2.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE06",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8447000.0,
+   "pos": 80,
+   "n": 6,
+   "top": 20,
+   "avg": 7576889.7
+  },
+  "tenure": {
+   "value": 14.8,
+   "pos": 0,
+   "n": 6,
+   "top": 100,
+   "avg": 16.8
+  },
+  "female_mgr": {
+   "value": 3.1,
+   "n": 4
+  },
+  "growth": {
+   "value": -2.8,
+   "pos": 40,
+   "n": 6,
+   "top": 60,
+   "avg": 4.3
+  }
+ },
+ "check": {}
+}

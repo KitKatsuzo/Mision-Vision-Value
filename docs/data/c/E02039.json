@@ -1,0 +1,63 @@
+{
+ "edinet": "E02039",
+ "name": "協立電機株式会社",
+ "kana": "キョウリツデンキカブシキカイシャ",
+ "industry": "電気機器",
+ "sec": "6874",
+ "jcn": "6080001001232",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z39B",
+  "submitted": "2026-09-24"
+ },
+ "metrics": {
+  "employees": 394.0,
+  "age": 46.1,
+  "tenure": 17.7,
+  "salary": 6543958.0,
+  "female_mgr": 0.0,
+  "roe": 9.1,
+  "equity_ratio": 63.6,
+  "revenue": 37006542000.0,
+  "growth": 30.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z39B",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6543958.0,
+   "pos": 28,
+   "n": 149,
+   "top": 72,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 17.7,
+   "pos": 68,
+   "n": 149,
+   "top": 32,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 132,
+   "top": 98,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 30.6,
+   "pos": 65,
+   "n": 150,
+   "top": 35,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

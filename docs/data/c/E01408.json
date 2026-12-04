@@ -1,0 +1,63 @@
+{
+ "edinet": "E01408",
+ "name": "日本製罐株式会社",
+ "kana": "ニホンセイカンカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5905",
+ "jcn": "4030001006527",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YK2J",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 102.0,
+  "age": 44.7,
+  "tenure": 14.5,
+  "salary": 5923526.0,
+  "female_mgr": 3.6,
+  "roe": -8.73,
+  "equity_ratio": 29.88,
+  "revenue": 11442246000.0,
+  "growth": 9.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YK2J",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5923526.0,
+   "pos": 32,
+   "n": 61,
+   "top": 68,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 14.5,
+   "pos": 18,
+   "n": 61,
+   "top": 82,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 3.6,
+   "pos": 49,
+   "n": 48,
+   "top": 51,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 9.3,
+   "pos": 42,
+   "n": 61,
+   "top": 58,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

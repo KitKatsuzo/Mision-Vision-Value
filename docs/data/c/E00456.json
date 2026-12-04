@@ -1,0 +1,63 @@
+{
+ "edinet": "E00456",
+ "name": "ユアサ・フナショク株式会社",
+ "kana": "ユアサ　フナショクカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8006",
+ "jcn": "6040001019014",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIWQ",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 216.0,
+  "age": 42.0,
+  "tenure": 18.0,
+  "salary": 5349874.0,
+  "female_mgr": 13.6,
+  "roe": 5.49,
+  "equity_ratio": 61.05,
+  "revenue": 126423000000.0,
+  "growth": 15.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIWQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5349874.0,
+   "pos": 42,
+   "n": 13,
+   "top": 58,
+   "avg": 6549515.5
+  },
+  "tenure": {
+   "value": 18.0,
+   "pos": 92,
+   "n": 13,
+   "top": 8,
+   "avg": 13.3
+  },
+  "female_mgr": {
+   "value": 13.6,
+   "pos": 70,
+   "n": 11,
+   "top": 30,
+   "avg": 10.8
+  },
+  "growth": {
+   "value": 15.0,
+   "pos": 58,
+   "n": 13,
+   "top": 42,
+   "avg": 13.3
+  }
+ },
+ "check": {}
+}

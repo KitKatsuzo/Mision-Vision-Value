@@ -1,0 +1,63 @@
+{
+ "edinet": "E01223",
+ "name": "東洋炭素株式会社",
+ "kana": "トウヨウタンソカブシキガイシャ",
+ "industry": "ガラス・土石製品",
+ "sec": "5310",
+ "jcn": "1120001050238",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTP9",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 976.0,
+  "age": 40.9,
+  "tenure": 15.2,
+  "salary": 7249765.0,
+  "female_mgr": 9.8,
+  "roe": 5.7,
+  "equity_ratio": 82.7,
+  "revenue": 46189000000.0,
+  "growth": 22.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTP9",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7249765.0,
+   "pos": 64,
+   "n": 46,
+   "top": 36,
+   "avg": 6799936.5
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 32,
+   "n": 46,
+   "top": 68,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 9.8,
+   "pos": 88,
+   "n": 41,
+   "top": 12,
+   "avg": 5.5
+  },
+  "growth": {
+   "value": 22.4,
+   "pos": 55,
+   "n": 48,
+   "top": 45,
+   "avg": 23.1
+  }
+ },
+ "check": {}
+}

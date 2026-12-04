@@ -1,0 +1,63 @@
+{
+ "edinet": "E02021",
+ "name": "パルステック工業株式会社",
+ "kana": "パルステックコウギョウカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6894",
+ "jcn": "5080401004455",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDWK",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 122.0,
+  "age": 45.8,
+  "tenure": 22.3,
+  "salary": 6238019.0,
+  "female_mgr": 3.7,
+  "roe": 7.3,
+  "equity_ratio": 79.9,
+  "revenue": 2553150000.0,
+  "growth": 4.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDWK",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6238019.0,
+   "pos": 21,
+   "n": 149,
+   "top": 79,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 22.3,
+   "pos": 96,
+   "n": 149,
+   "top": 4,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 3.7,
+   "pos": 28,
+   "n": 132,
+   "top": 72,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 4.4,
+   "pos": 27,
+   "n": 150,
+   "top": 73,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

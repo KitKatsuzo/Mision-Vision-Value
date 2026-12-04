@@ -1,0 +1,63 @@
+{
+ "edinet": "E02048",
+ "name": "株式会社京写",
+ "kana": "カブシキガイシャキョウシャ",
+ "industry": "電気機器",
+ "sec": "6837",
+ "jcn": "6130001033352",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHX8",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 262.0,
+  "age": 42.46,
+  "tenure": 15.73,
+  "salary": 5084000.0,
+  "female_mgr": 3.8,
+  "roe": 0.8,
+  "equity_ratio": 39.6,
+  "revenue": 24697000000.0,
+  "growth": 15.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHX8",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5084000.0,
+   "pos": 3,
+   "n": 149,
+   "top": 97,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 15.73,
+   "pos": 33,
+   "n": 149,
+   "top": 67,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 3.8,
+   "pos": 30,
+   "n": 132,
+   "top": 70,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 15.7,
+   "pos": 44,
+   "n": 150,
+   "top": 56,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

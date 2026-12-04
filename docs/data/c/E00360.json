@@ -1,0 +1,63 @@
+{
+ "edinet": "E00360",
+ "name": "フジ日本株式会社",
+ "kana": "フジニホンカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2114",
+ "jcn": "5010001034982",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGKQ",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 70.0,
+  "age": 40.7,
+  "tenure": 12.4,
+  "salary": 8759000000.0,
+  "female_mgr": 7.14,
+  "roe": 12.45,
+  "equity_ratio": 72.0,
+  "revenue": 28443000000.0,
+  "growth": 41.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGKQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8759000000.0,
+   "pos": 100,
+   "n": 101,
+   "top": 1,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 12.4,
+   "pos": 17,
+   "n": 101,
+   "top": 83,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 7.14,
+   "pos": 30,
+   "n": 95,
+   "top": 70,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 41.5,
+   "pos": 82,
+   "n": 102,
+   "top": 18,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

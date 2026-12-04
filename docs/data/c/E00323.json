@@ -1,0 +1,63 @@
+{
+ "edinet": "E00323",
+ "name": "株式会社エムビーエス",
+ "kana": "カブシキガイシャエムビーエス",
+ "industry": "建設業",
+ "sec": "1401",
+ "jcn": "9250001004074",
+ "latest": {
+  "end": "2026-05-31",
+  "doc": "S100YYQB",
+  "submitted": "2026-08-26"
+ },
+ "metrics": {
+  "employees": 103.0,
+  "age": 34.5,
+  "tenure": 8.8,
+  "salary": 5585000.0,
+  "female_mgr": 0.0,
+  "roe": 15.0,
+  "equity_ratio": 75.9,
+  "revenue": 5029712000.0,
+  "growth": 24.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YYQB",
+  "end": "2026-05-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5585000.0,
+   "pos": 2,
+   "n": 116,
+   "top": 98,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 8.8,
+   "pos": 3,
+   "n": 116,
+   "top": 97,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 107,
+   "top": 99,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 24.8,
+   "pos": 44,
+   "n": 110,
+   "top": 56,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

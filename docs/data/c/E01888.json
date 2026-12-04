@@ -1,0 +1,63 @@
+{
+ "edinet": "E01888",
+ "name": "日東電工株式会社",
+ "kana": "ニットウデンコウカブシキカイシャ",
+ "industry": "化学",
+ "sec": "6988",
+ "jcn": "2120901001628",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCAR",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 6813.0,
+  "age": 41.0,
+  "tenure": 15.5,
+  "salary": 8437000.0,
+  "female_mgr": 7.7,
+  "roe": 12.2,
+  "equity_ratio": 1704.17,
+  "revenue": 1028171000000.0,
+  "growth": 20.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCAR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8437000.0,
+   "pos": 82,
+   "n": 154,
+   "top": 18,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 15.5,
+   "pos": 34,
+   "n": 154,
+   "top": 66,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 7.7,
+   "pos": 64,
+   "n": 143,
+   "top": 36,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 20.5,
+   "pos": 58,
+   "n": 154,
+   "top": 42,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

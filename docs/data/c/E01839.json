@@ -1,0 +1,63 @@
+{
+ "edinet": "E01839",
+ "name": "古野電気株式会社",
+ "kana": "フルノデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6814",
+ "jcn": "5140001070263",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y3Q6",
+  "submitted": "2026-05-18"
+ },
+ "metrics": {
+  "employees": 1954.0,
+  "age": 44.7,
+  "tenure": 15.2,
+  "salary": 7523120.0,
+  "female_mgr": 6.1,
+  "roe": 20.7,
+  "equity_ratio": 63.2,
+  "revenue": 140616000000.0,
+  "growth": 65.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y3Q6",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7523120.0,
+   "pos": 60,
+   "n": 149,
+   "top": 40,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 27,
+   "n": 149,
+   "top": 73,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 6.1,
+   "pos": 61,
+   "n": 132,
+   "top": 39,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 65.9,
+   "pos": 93,
+   "n": 150,
+   "top": 7,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

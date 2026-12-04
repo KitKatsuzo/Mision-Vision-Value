@@ -1,0 +1,67 @@
+{
+ "edinet": "E01946",
+ "name": "ファナック株式会社",
+ "kana": "ファナック　カブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6954",
+ "jcn": "3090001010053",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YG3Q",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 4842.0,
+  "age": 40.0,
+  "tenure": 15.3,
+  "salary": 11444000.0,
+  "female_mgr": 1.1,
+  "roe": 9.3,
+  "equity_ratio": 89.2,
+  "revenue": 857831000000.0,
+  "growth": 17.0
+ },
+ "flags": {
+  "benefit": [
+   "寮・社宅は本社地区をはじめとする全国の主要拠点に保有しています"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YG3Q",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 11444000.0,
+   "pos": 98,
+   "n": 149,
+   "top": 2,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 15.3,
+   "pos": 29,
+   "n": 149,
+   "top": 71,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 1.1,
+   "pos": 5,
+   "n": 132,
+   "top": 95,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 17.0,
+   "pos": 46,
+   "n": 150,
+   "top": 54,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

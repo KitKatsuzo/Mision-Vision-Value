@@ -1,0 +1,63 @@
+{
+ "edinet": "E01739",
+ "name": "三菱電機株式会社",
+ "kana": "ミツビシデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6503",
+ "jcn": "4010001008772",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YD3V",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 29949.0,
+  "age": 40.5,
+  "tenure": 15.3,
+  "salary": 9134603.0,
+  "female_mgr": 4.2,
+  "roe": 9.7,
+  "equity_ratio": 2191.26,
+  "revenue": 5894747000000.0,
+  "growth": 31.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YD3V",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9134603.0,
+   "pos": 88,
+   "n": 149,
+   "top": 12,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 15.3,
+   "pos": 29,
+   "n": 149,
+   "top": 71,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 4.2,
+   "pos": 36,
+   "n": 132,
+   "top": 64,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 31.7,
+   "pos": 67,
+   "n": 150,
+   "top": 33,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

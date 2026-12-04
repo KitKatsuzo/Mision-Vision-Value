@@ -1,0 +1,63 @@
+{
+ "edinet": "E00570",
+ "name": "ニチモウ株式会社",
+ "kana": "ニチモウカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8091",
+ "jcn": "7010701011833",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIWE",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 201.0,
+  "age": 41.03,
+  "tenure": 16.03,
+  "salary": 8418000.0,
+  "female_mgr": 2.0,
+  "roe": 6.8,
+  "equity_ratio": 37.8,
+  "revenue": 139779000000.0,
+  "growth": 21.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIWE",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8418000.0,
+   "pos": 75,
+   "n": 13,
+   "top": 25,
+   "avg": 6549515.5
+  },
+  "tenure": {
+   "value": 16.03,
+   "pos": 67,
+   "n": 13,
+   "top": 33,
+   "avg": 13.3
+  },
+  "female_mgr": {
+   "value": 2.0,
+   "pos": 20,
+   "n": 11,
+   "top": 80,
+   "avg": 10.8
+  },
+  "growth": {
+   "value": 21.1,
+   "pos": 75,
+   "n": 13,
+   "top": 25,
+   "avg": 13.3
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00194",
+ "name": "ダイダン株式会社",
+ "kana": "ダイダンカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1980",
+ "jcn": "6120001045084",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGXY",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 2185.0,
+  "age": 41.5,
+  "tenure": 15.8,
+  "salary": 11768023.0,
+  "female_mgr": 4.2,
+  "roe": 22.5,
+  "equity_ratio": 56.2,
+  "revenue": 256228000000.0,
+  "growth": 57.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGXY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 11768023.0,
+   "pos": 93,
+   "n": 116,
+   "top": 7,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 43,
+   "n": 116,
+   "top": 57,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.2,
+   "pos": 64,
+   "n": 107,
+   "top": 36,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 57.3,
+   "pos": 93,
+   "n": 110,
+   "top": 7,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

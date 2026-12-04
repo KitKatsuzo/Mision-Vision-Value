@@ -1,0 +1,54 @@
+{
+ "edinet": "E00271",
+ "name": "川崎設備工業株式会社",
+ "kana": "カワサキセツビコウギョウカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1777",
+ "jcn": "2180001035307",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YG5D",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 454.0,
+  "age": 43.6,
+  "tenure": 15.1,
+  "salary": 8653525.0,
+  "female_mgr": 1.5,
+  "roe": 24.78,
+  "equity_ratio": 62.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YG5D",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8653525.0,
+   "pos": 54,
+   "n": 116,
+   "top": 46,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 15.1,
+   "pos": 31,
+   "n": 116,
+   "top": 69,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 1.5,
+   "pos": 22,
+   "n": 107,
+   "top": 78,
+   "avg": 3.5
+  }
+ },
+ "check": {}
+}

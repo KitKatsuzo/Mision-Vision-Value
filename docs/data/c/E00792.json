@@ -1,0 +1,63 @@
+{
+ "edinet": "E00792",
+ "name": "エア・ウォーター株式会社",
+ "kana": "エアウォーターカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4088",
+ "jcn": "1430001009475",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YTII",
+  "submitted": "2026-07-31"
+ },
+ "metrics": {
+  "employees": 685.0,
+  "age": 42.5,
+  "tenure": 9.9,
+  "salary": 8164000.0,
+  "female_mgr": 5.9,
+  "roe": -15.4,
+  "equity_ratio": 1702.38,
+  "revenue": 1066795000000.0,
+  "growth": 26.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YTII",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8164000.0,
+   "pos": 75,
+   "n": 154,
+   "top": 25,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 9.9,
+   "pos": 3,
+   "n": 154,
+   "top": 97,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 5.9,
+   "pos": 48,
+   "n": 143,
+   "top": 52,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 26.0,
+   "pos": 72,
+   "n": 154,
+   "top": 28,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01054",
+ "name": "メック株式会社",
+ "kana": "メックカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4971",
+ "jcn": "6140001051626",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRJV",
+  "submitted": "2026-03-23"
+ },
+ "metrics": {
+  "employees": 292.0,
+  "age": 42.5,
+  "tenure": 12.5,
+  "salary": 7832000.0,
+  "female_mgr": 24.53,
+  "roe": 17.5,
+  "equity_ratio": 83.7,
+  "revenue": 20947752000.0,
+  "growth": 39.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRJV",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7832000.0,
+   "pos": 67,
+   "n": 154,
+   "top": 33,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 12.5,
+   "pos": 12,
+   "n": 154,
+   "top": 88,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 24.53,
+   "pos": 96,
+   "n": 143,
+   "top": 4,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 39.3,
+   "pos": 86,
+   "n": 154,
+   "top": 14,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

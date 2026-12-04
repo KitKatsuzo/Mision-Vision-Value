@@ -1,0 +1,63 @@
+{
+ "edinet": "E01182",
+ "name": "京セラ株式会社",
+ "kana": "キョウセラカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6971",
+ "jcn": "4130001000049",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YF47",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 19667.0,
+  "age": 40.1,
+  "tenure": 16.0,
+  "salary": 7397108.0,
+  "female_mgr": 6.3,
+  "roe": 4.3,
+  "equity_ratio": 2534.85,
+  "revenue": 2070203000000.0,
+  "growth": 12.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YF47",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7397108.0,
+   "pos": 54,
+   "n": 149,
+   "top": 46,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 39,
+   "n": 149,
+   "top": 61,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 6.3,
+   "pos": 63,
+   "n": 132,
+   "top": 37,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 12.6,
+   "pos": 40,
+   "n": 150,
+   "top": 60,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01754",
+ "name": "株式会社かわでん",
+ "kana": "カブシキガイシャカワデン",
+ "industry": "電気機器",
+ "sec": "6648",
+ "jcn": "4390001010708",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKAV",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 860.0,
+  "age": 40.5,
+  "tenure": 16.6,
+  "salary": 6913007.0,
+  "female_mgr": 3.1,
+  "roe": 15.4,
+  "equity_ratio": 73.3,
+  "revenue": 26491000000.0,
+  "growth": 44.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKAV",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6913007.0,
+   "pos": 41,
+   "n": 149,
+   "top": 59,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.6,
+   "pos": 52,
+   "n": 149,
+   "top": 48,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 3.1,
+   "pos": 23,
+   "n": 132,
+   "top": 77,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 44.7,
+   "pos": 83,
+   "n": 150,
+   "top": 17,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

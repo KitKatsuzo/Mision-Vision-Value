@@ -1,0 +1,63 @@
+{
+ "edinet": "E00095",
+ "name": "大豊建設株式会社",
+ "kana": "ダイホウケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1822",
+ "jcn": "3010001034869",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI2K",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1072.0,
+  "age": 45.0,
+  "tenure": 19.2,
+  "salary": 8199789.0,
+  "female_mgr": 4.2,
+  "roe": 6.2,
+  "equity_ratio": 48.4,
+  "revenue": 139818000000.0,
+  "growth": -10.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI2K",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8199789.0,
+   "pos": 42,
+   "n": 116,
+   "top": 58,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 19.2,
+   "pos": 90,
+   "n": 116,
+   "top": 10,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.2,
+   "pos": 64,
+   "n": 107,
+   "top": 36,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": -10.7,
+   "pos": 3,
+   "n": 110,
+   "top": 97,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

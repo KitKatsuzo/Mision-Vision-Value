@@ -1,0 +1,63 @@
+{
+ "edinet": "E00377",
+ "name": "第一屋製パン株式会社",
+ "kana": "ダイイチヤセイパンカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2215",
+ "jcn": "8012701009955",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XV32",
+  "submitted": "2026-03-27"
+ },
+ "metrics": {
+  "employees": 698.0,
+  "age": 40.0,
+  "tenure": 15.0,
+  "salary": 4818818.0,
+  "female_mgr": 8.66,
+  "roe": 3.9,
+  "equity_ratio": 52.3,
+  "revenue": 28957000000.0,
+  "growth": 21.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XV32",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 4818818.0,
+   "pos": 9,
+   "n": 101,
+   "top": 91,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 15.0,
+   "pos": 42,
+   "n": 101,
+   "top": 58,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 8.66,
+   "pos": 35,
+   "n": 95,
+   "top": 65,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 21.3,
+   "pos": 49,
+   "n": 102,
+   "top": 51,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

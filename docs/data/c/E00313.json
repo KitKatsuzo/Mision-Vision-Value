@@ -1,0 +1,63 @@
+{
+ "edinet": "E00313",
+ "name": "日本電技株式会社",
+ "kana": "ニホンデンギカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1723",
+ "jcn": "1010601021483",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH9O",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 954.0,
+  "age": 42.0,
+  "tenure": 16.9,
+  "salary": 9466928.0,
+  "female_mgr": 1.3,
+  "roe": 19.6,
+  "equity_ratio": 76.7,
+  "revenue": 46371000000.0,
+  "growth": 46.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH9O",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9466928.0,
+   "pos": 70,
+   "n": 116,
+   "top": 30,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 16.9,
+   "pos": 62,
+   "n": 116,
+   "top": 38,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 1.3,
+   "pos": 18,
+   "n": 107,
+   "top": 82,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 46.4,
+   "pos": 85,
+   "n": 110,
+   "top": 15,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

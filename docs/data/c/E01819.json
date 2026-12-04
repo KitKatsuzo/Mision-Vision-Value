@@ -1,0 +1,63 @@
+{
+ "edinet": "E01819",
+ "name": "池上通信機株式会社",
+ "kana": "イケガミツウシンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6771",
+ "jcn": "6010801000811",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGW1",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 630.0,
+  "age": 46.7,
+  "tenure": 21.3,
+  "salary": 6661526.0,
+  "female_mgr": 7.3,
+  "roe": 2.7,
+  "equity_ratio": 47.8,
+  "revenue": 21329000000.0,
+  "growth": 15.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGW1",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6661526.0,
+   "pos": 32,
+   "n": 149,
+   "top": 68,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 21.3,
+   "pos": 95,
+   "n": 149,
+   "top": 5,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 7.3,
+   "pos": 72,
+   "n": 132,
+   "top": 28,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 15.5,
+   "pos": 43,
+   "n": 150,
+   "top": 57,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

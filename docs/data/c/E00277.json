@@ -1,0 +1,63 @@
+{
+ "edinet": "E00277",
+ "name": "藤田エンジニアリング株式会社",
+ "kana": "フジタエンジニアリングカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1770",
+ "jcn": "6070001008237",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGU7",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 248.0,
+  "age": 43.1,
+  "tenure": 16.6,
+  "salary": 5999497.0,
+  "female_mgr": 6.0,
+  "roe": 9.29,
+  "equity_ratio": 64.9,
+  "revenue": 29769440000.0,
+  "growth": 7.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGU7",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5999497.0,
+   "pos": 5,
+   "n": 116,
+   "top": 95,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 16.6,
+   "pos": 56,
+   "n": 116,
+   "top": 44,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 6.0,
+   "pos": 91,
+   "n": 107,
+   "top": 9,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 7.4,
+   "pos": 13,
+   "n": 110,
+   "top": 87,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

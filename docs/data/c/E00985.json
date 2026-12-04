@@ -1,0 +1,63 @@
+{
+ "edinet": "E00985",
+ "name": "杏林製薬株式会社",
+ "kana": "キョウリンセイヤクカブシキガイシャ",
+ "industry": "医薬品",
+ "sec": "4569",
+ "jcn": "8010001096491",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDHG",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 1322.0,
+  "age": 45.0,
+  "tenure": 19.2,
+  "salary": 8563245.0,
+  "female_mgr": 9.6,
+  "roe": 2.5,
+  "equity_ratio": 72.9,
+  "revenue": 126257000000.0,
+  "growth": 19.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDHG",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8563245.0,
+   "pos": 50,
+   "n": 31,
+   "top": 50,
+   "avg": 8797516.2
+  },
+  "tenure": {
+   "value": 19.2,
+   "pos": 97,
+   "n": 31,
+   "top": 3,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 9.6,
+   "pos": 14,
+   "n": 29,
+   "top": 86,
+   "avg": 16.0
+  },
+  "growth": {
+   "value": 19.6,
+   "pos": 37,
+   "n": 31,
+   "top": 63,
+   "avg": 28.3
+  }
+ },
+ "check": {}
+}

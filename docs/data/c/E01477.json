@@ -1,0 +1,63 @@
+{
+ "edinet": "E01477",
+ "name": "ダイハツインフィニアース株式会社",
+ "kana": "ダイハツインフィニアースカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "6023",
+ "jcn": "3120001083145",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCLQ",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 940.0,
+  "age": 40.3,
+  "tenure": 13.6,
+  "salary": 7000000.0,
+  "female_mgr": 1.9,
+  "roe": 12.7,
+  "equity_ratio": 44.7,
+  "revenue": 88066000000.0,
+  "growth": 52.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCLQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7000000.0,
+   "pos": 27,
+   "n": 12,
+   "top": 73,
+   "avg": 7174495.1
+  },
+  "tenure": {
+   "value": 13.6,
+   "pos": 18,
+   "n": 12,
+   "top": 82,
+   "avg": 17.1
+  },
+  "female_mgr": {
+   "value": 1.9,
+   "pos": 0,
+   "n": 10,
+   "top": 100,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 52.9,
+   "pos": 91,
+   "n": 12,
+   "top": 9,
+   "avg": 42.9
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00055",
+ "name": "株式会社大林組",
+ "kana": "カブシキガイシャオオバヤシグミ",
+ "industry": "建設業",
+ "sec": "1802",
+ "jcn": "7010401088742",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YITC",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 9472.0,
+  "age": 42.0,
+  "tenure": 15.9,
+  "salary": 12393648.0,
+  "female_mgr": 6.9,
+  "roe": 14.4,
+  "equity_ratio": 40.0,
+  "revenue": 2586258000000.0,
+  "growth": 34.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YITC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 12393648.0,
+   "pos": 97,
+   "n": 116,
+   "top": 3,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 15.9,
+   "pos": 46,
+   "n": 116,
+   "top": 54,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 6.9,
+   "pos": 93,
+   "n": 107,
+   "top": 7,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 34.5,
+   "pos": 65,
+   "n": 110,
+   "top": 35,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

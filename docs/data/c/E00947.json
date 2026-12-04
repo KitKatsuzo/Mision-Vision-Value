@@ -1,0 +1,63 @@
+{
+ "edinet": "E00947",
+ "name": "持田製薬株式会社",
+ "kana": "モチダセイヤクカブシキガイシャ",
+ "industry": "医薬品",
+ "sec": "4534",
+ "jcn": "9011101021173",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI28",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1195.0,
+  "age": 43.1,
+  "tenure": 16.5,
+  "salary": 8425359.0,
+  "female_mgr": 12.4,
+  "roe": 5.8,
+  "equity_ratio": 76.8,
+  "revenue": 116951000000.0,
+  "growth": 6.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI28",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8425359.0,
+   "pos": 43,
+   "n": 31,
+   "top": 57,
+   "avg": 8797516.2
+  },
+  "tenure": {
+   "value": 16.5,
+   "pos": 57,
+   "n": 31,
+   "top": 43,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 12.4,
+   "pos": 25,
+   "n": 29,
+   "top": 75,
+   "avg": 16.0
+  },
+  "growth": {
+   "value": 6.1,
+   "pos": 23,
+   "n": 31,
+   "top": 77,
+   "avg": 28.3
+  }
+ },
+ "check": {}
+}

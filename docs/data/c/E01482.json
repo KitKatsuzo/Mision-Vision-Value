@@ -1,0 +1,63 @@
+{
+ "edinet": "E01482",
+ "name": "芝浦機械株式会社",
+ "kana": "シバウラキカイカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6104",
+ "jcn": "3010001034836",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YLEZ",
+  "submitted": "2026-06-29"
+ },
+ "metrics": {
+  "employees": 1536.0,
+  "age": 43.8,
+  "tenure": 19.6,
+  "salary": 7061483.0,
+  "female_mgr": 4.0,
+  "roe": 0.9,
+  "equity_ratio": 68.3,
+  "revenue": 132815000000.0,
+  "growth": 23.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YLEZ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7061483.0,
+   "pos": 61,
+   "n": 159,
+   "top": 39,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 19.6,
+   "pos": 88,
+   "n": 159,
+   "top": 12,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 4.0,
+   "pos": 51,
+   "n": 130,
+   "top": 49,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 23.2,
+   "pos": 49,
+   "n": 159,
+   "top": 51,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

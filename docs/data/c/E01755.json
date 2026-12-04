@@ -1,0 +1,63 @@
+{
+ "edinet": "E01755",
+ "name": "オムロン株式会社",
+ "kana": "オムロンカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6645",
+ "jcn": "1130001016824",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YG81",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 3855.0,
+  "age": 44.5,
+  "tenure": 14.8,
+  "salary": 8882000.0,
+  "female_mgr": 13.4,
+  "roe": 3.5,
+  "equity_ratio": 55.1,
+  "revenue": 767351000000.0,
+  "growth": 0.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YG81",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8882000.0,
+   "pos": 87,
+   "n": 149,
+   "top": 13,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 14.8,
+   "pos": 22,
+   "n": 149,
+   "top": 78,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 13.4,
+   "pos": 95,
+   "n": 132,
+   "top": 5,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 0.6,
+   "pos": 18,
+   "n": 150,
+   "top": 82,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

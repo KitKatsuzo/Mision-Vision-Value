@@ -1,0 +1,63 @@
+{
+ "edinet": "E01688",
+ "name": "昭和鉄工株式会社",
+ "kana": "ショウワテッコウカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5953",
+ "jcn": "9290001003221",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE8F",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 392.0,
+  "age": 40.02,
+  "tenure": 16.35,
+  "salary": 6002242.0,
+  "female_mgr": 4.9,
+  "roe": 10.2,
+  "equity_ratio": 54.5,
+  "revenue": 15071000000.0,
+  "growth": 40.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE8F",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6002242.0,
+   "pos": 38,
+   "n": 61,
+   "top": 62,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 16.35,
+   "pos": 43,
+   "n": 61,
+   "top": 57,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 4.9,
+   "pos": 64,
+   "n": 48,
+   "top": 36,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 40.4,
+   "pos": 92,
+   "n": 61,
+   "top": 8,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

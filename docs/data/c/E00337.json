@@ -1,0 +1,63 @@
+{
+ "edinet": "E00337",
+ "name": "六甲バター株式会社",
+ "kana": "ロッコウバターカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2266",
+ "jcn": "6140001011869",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSYQ",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 505.0,
+  "age": 40.0,
+  "tenure": 15.0,
+  "salary": 6378250.0,
+  "female_mgr": 6.7,
+  "roe": 4.5,
+  "equity_ratio": 54.7,
+  "revenue": 43293000000.0,
+  "growth": -21.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSYQ",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6378250.0,
+   "pos": 46,
+   "n": 101,
+   "top": 54,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 15.0,
+   "pos": 42,
+   "n": 101,
+   "top": 58,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 6.7,
+   "pos": 27,
+   "n": 95,
+   "top": 73,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": -21.4,
+   "pos": 1,
+   "n": 102,
+   "top": 99,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

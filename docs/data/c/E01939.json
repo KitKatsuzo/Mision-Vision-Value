@@ -1,0 +1,63 @@
+{
+ "edinet": "E01939",
+ "name": "ヒロセ電機株式会社",
+ "kana": "ヒロセデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6806",
+ "jcn": "6010701008418",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJDW",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1039.0,
+  "age": 40.7,
+  "tenure": 13.1,
+  "salary": 8474000.0,
+  "female_mgr": 1.9,
+  "roe": 8.9,
+  "equity_ratio": 11554.44,
+  "revenue": 211264000000.0,
+  "growth": 29.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJDW",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8474000.0,
+   "pos": 81,
+   "n": 149,
+   "top": 19,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 13.1,
+   "pos": 13,
+   "n": 149,
+   "top": 87,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 1.9,
+   "pos": 12,
+   "n": 132,
+   "top": 88,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 29.1,
+   "pos": 62,
+   "n": 150,
+   "top": 38,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

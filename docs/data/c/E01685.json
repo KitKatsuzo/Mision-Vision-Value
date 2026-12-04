@@ -1,0 +1,63 @@
+{
+ "edinet": "E01685",
+ "name": "株式会社サトー",
+ "kana": "カブシキガイシャサトー",
+ "industry": "機械",
+ "sec": "6287",
+ "jcn": "7013201017276",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE10",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 1902.0,
+  "age": 44.8,
+  "tenure": 16.2,
+  "salary": 7453498.0,
+  "female_mgr": 10.4,
+  "roe": 6.3,
+  "equity_ratio": 58.6,
+  "revenue": 163434000000.0,
+  "growth": 31.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE10",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7453498.0,
+   "pos": 75,
+   "n": 159,
+   "top": 25,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 16.2,
+   "pos": 58,
+   "n": 159,
+   "top": 42,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 10.4,
+   "pos": 92,
+   "n": 130,
+   "top": 8,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 31.0,
+   "pos": 62,
+   "n": 159,
+   "top": 38,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01103",
+ "name": "ロンシール工業株式会社",
+ "kana": "ロンシールコウギョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4224",
+ "jcn": "5010601018451",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGGD",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 365.0,
+  "age": 42.5,
+  "tenure": 17.3,
+  "salary": 6497000.0,
+  "female_mgr": 3.0,
+  "roe": 5.3,
+  "equity_ratio": 74.5,
+  "revenue": 22107000000.0,
+  "growth": 21.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGGD",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6497000.0,
+   "pos": 27,
+   "n": 154,
+   "top": 73,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 17.3,
+   "pos": 67,
+   "n": 154,
+   "top": 33,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 3.0,
+   "pos": 18,
+   "n": 143,
+   "top": 82,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 21.9,
+   "pos": 63,
+   "n": 154,
+   "top": 37,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

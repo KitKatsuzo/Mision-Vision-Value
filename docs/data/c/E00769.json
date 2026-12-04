@@ -1,0 +1,63 @@
+{
+ "edinet": "E00769",
+ "name": "セントラル硝子株式会社",
+ "kana": "セントラルガラスカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4044",
+ "jcn": "4250001003329",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGND",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 1373.0,
+  "age": 37.1,
+  "tenure": 15.2,
+  "salary": 7165636.0,
+  "female_mgr": 3.5,
+  "roe": 6.96,
+  "equity_ratio": 62.5,
+  "revenue": 144479000000.0,
+  "growth": -29.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGND",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7165636.0,
+   "pos": 46,
+   "n": 154,
+   "top": 54,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 29,
+   "n": 154,
+   "top": 71,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 3.5,
+   "pos": 21,
+   "n": 143,
+   "top": 79,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": -29.9,
+   "pos": 1,
+   "n": 154,
+   "top": 99,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

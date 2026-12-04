@@ -1,0 +1,63 @@
+{
+ "edinet": "E00380",
+ "name": "株式会社ブルボン",
+ "kana": "カブシキガイシャブルボン",
+ "industry": "食料品",
+ "sec": "2208",
+ "jcn": "6110001017563",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEFS",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 3857.0,
+  "age": 38.3,
+  "tenure": 15.9,
+  "salary": 5220000.0,
+  "female_mgr": 7.4,
+  "roe": 9.19,
+  "equity_ratio": 66.3,
+  "revenue": 120303000000.0,
+  "growth": 27.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEFS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5220000.0,
+   "pos": 18,
+   "n": 101,
+   "top": 82,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 15.9,
+   "pos": 52,
+   "n": 101,
+   "top": 48,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 7.4,
+   "pos": 31,
+   "n": 95,
+   "top": 69,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 27.4,
+   "pos": 65,
+   "n": 102,
+   "top": 35,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

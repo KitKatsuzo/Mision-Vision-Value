@@ -1,0 +1,63 @@
+{
+ "edinet": "E01757",
+ "name": "芝浦メカトロニクス株式会社",
+ "kana": "シバウラメカトロニクスカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6590",
+ "jcn": "8020001032660",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YAST",
+  "submitted": "2026-06-15"
+ },
+ "metrics": {
+  "employees": 621.0,
+  "age": 43.8,
+  "tenure": 18.5,
+  "salary": 9530954.0,
+  "female_mgr": 4.68,
+  "roe": 21.7,
+  "equity_ratio": 55.1,
+  "revenue": 88039000000.0,
+  "growth": 78.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YAST",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9530954.0,
+   "pos": 92,
+   "n": 149,
+   "top": 8,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 18.5,
+   "pos": 75,
+   "n": 149,
+   "top": 25,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 4.68,
+   "pos": 44,
+   "n": 132,
+   "top": 56,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 78.7,
+   "pos": 95,
+   "n": 150,
+   "top": 5,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

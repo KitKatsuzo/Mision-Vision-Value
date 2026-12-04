@@ -1,0 +1,63 @@
+{
+ "edinet": "E01114",
+ "name": "株式会社ニチリン",
+ "kana": "カブシキガイシャニチリン",
+ "industry": "ゴム製品",
+ "sec": "5184",
+ "jcn": "1140001010033",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRDM",
+  "submitted": "2026-03-18"
+ },
+ "metrics": {
+  "employees": 354.0,
+  "age": 42.0,
+  "tenure": 17.0,
+  "salary": 6990530.0,
+  "female_mgr": 4.9,
+  "roe": 9.4,
+  "equity_ratio": 68.5,
+  "revenue": 73668000000.0,
+  "growth": 26.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRDM",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6990530.0,
+   "pos": 80,
+   "n": 16,
+   "top": 20,
+   "avg": 6515493.7
+  },
+  "tenure": {
+   "value": 17.0,
+   "pos": 73,
+   "n": 16,
+   "top": 27,
+   "avg": 16.3
+  },
+  "female_mgr": {
+   "value": 4.9,
+   "pos": 57,
+   "n": 15,
+   "top": 43,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 26.4,
+   "pos": 53,
+   "n": 16,
+   "top": 47,
+   "avg": 28.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00610",
+ "name": "株式会社フジックス",
+ "kana": "カブシキガイシャフジックス",
+ "industry": "繊維製品",
+ "sec": "3600",
+ "jcn": "5130001005385",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHMW",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 99.0,
+  "age": 52.0,
+  "tenure": 23.0,
+  "salary": 4475512.0,
+  "female_mgr": 7.1,
+  "roe": -1.3,
+  "equity_ratio": 78.7,
+  "revenue": 5474552000.0,
+  "growth": 1.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHMW",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 4475512.0,
+   "pos": 8,
+   "n": 37,
+   "top": 92,
+   "avg": 6018101.6
+  },
+  "tenure": {
+   "value": 23.0,
+   "pos": 92,
+   "n": 37,
+   "top": 8,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 7.1,
+   "pos": 39,
+   "n": 32,
+   "top": 61,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 1.1,
+   "pos": 25,
+   "n": 37,
+   "top": 75,
+   "avg": 14.6
+  }
+ },
+ "check": {}
+}

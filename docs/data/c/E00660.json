@@ -1,0 +1,76 @@
+{
+ "edinet": "E00660",
+ "name": "大王製紙株式会社",
+ "kana": "ダイオウセイシカブシキガイシャ",
+ "industry": "パルプ・紙",
+ "sec": "3880",
+ "jcn": "9500001014345",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ8D",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 2356.0,
+  "age": 44.2,
+  "tenure": 19.6,
+  "salary": 6372617.0,
+  "female_mgr": 3.8,
+  "roe": 3.8,
+  "equity_ratio": 26.6,
+  "revenue": 666770000000.0,
+  "growth": 8.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "すなわち経営理念「世界中の人々へ やさしい未来をつむぐ」そのものです。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "doc": "S100YJ8D",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6372617.0,
+   "pos": 62,
+   "n": 22,
+   "top": 38,
+   "avg": 6349308.3
+  },
+  "tenure": {
+   "value": 19.6,
+   "pos": 76,
+   "n": 22,
+   "top": 24,
+   "avg": 17.5
+  },
+  "female_mgr": {
+   "value": 3.8,
+   "pos": 33,
+   "n": 19,
+   "top": 67,
+   "avg": 5.8
+  },
+  "growth": {
+   "value": 8.9,
+   "pos": 29,
+   "n": 22,
+   "top": 71,
+   "avg": 12.4
+  }
+ },
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

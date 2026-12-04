@@ -1,0 +1,63 @@
+{
+ "edinet": "E00630",
+ "name": "株式会社ウッドワン",
+ "kana": "カブシキガイシャウッドワン",
+ "industry": "その他製品",
+ "sec": "7898",
+ "jcn": "4240001027972",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI45",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1175.0,
+  "age": 44.1,
+  "tenure": 20.3,
+  "salary": 5148000.0,
+  "female_mgr": 1.6,
+  "roe": -3.3,
+  "equity_ratio": 42.5,
+  "revenue": 66000000000.0,
+  "growth": -0.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI45",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5148000.0,
+   "pos": 22,
+   "n": 41,
+   "top": 78,
+   "avg": 6035070.2
+  },
+  "tenure": {
+   "value": 20.3,
+   "pos": 88,
+   "n": 41,
+   "top": 12,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 1.6,
+   "pos": 11,
+   "n": 36,
+   "top": 89,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": -0.9,
+   "pos": 30,
+   "n": 41,
+   "top": 70,
+   "avg": 8.0
+  }
+ },
+ "check": {}
+}

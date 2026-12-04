@@ -1,0 +1,63 @@
+{
+ "edinet": "E01805",
+ "name": "ＳＭＫ株式会社",
+ "kana": "エスエムケイカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6798",
+ "jcn": "5010701001431",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFRH",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 530.0,
+  "age": 45.3,
+  "tenure": 19.1,
+  "salary": 7065919.0,
+  "female_mgr": 6.8,
+  "roe": 0.2,
+  "equity_ratio": 54.1,
+  "revenue": 48204000000.0,
+  "growth": -0.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFRH",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7065919.0,
+   "pos": 47,
+   "n": 149,
+   "top": 53,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 19.1,
+   "pos": 82,
+   "n": 149,
+   "top": 18,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 6.8,
+   "pos": 68,
+   "n": 132,
+   "top": 32,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": -0.1,
+   "pos": 17,
+   "n": 150,
+   "top": 83,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

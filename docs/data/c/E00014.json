@@ -1,0 +1,130 @@
+{
+ "edinet": "E00014",
+ "name": "株式会社ニッスイ",
+ "kana": "カブシキガイシャニッスイ",
+ "industry": "水産・農林業",
+ "sec": "1332",
+ "jcn": "1010001016860",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHOQ",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1489.0,
+  "age": 42.82,
+  "tenure": 15.8,
+  "salary": 8506166.0,
+  "female_mgr": 9.1,
+  "roe": 9.54,
+  "equity_ratio": 40.04,
+  "revenue": 931265000000.0,
+  "growth": 34.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "時代や環境の変化に応じた“食”の新たな可能性の追求を通じて、社会課題を解決すること",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "創業の理念と５つの遺伝子",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ行動宣言",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "GOOD FOODS 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "心と体を豊かにする新しい食",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "社会課題を解決する新しい食",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健やかな生活とサステナブルな未来の実現",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "doc": "S100YHOQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8506166.0,
+   "pos": 89,
+   "n": 10,
+   "top": 11,
+   "avg": 6469676.5
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 89,
+   "n": 10,
+   "top": 11,
+   "avg": 14.1
+  },
+  "female_mgr": {
+   "value": 9.1,
+   "pos": 75,
+   "n": 9,
+   "top": 25,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 34.2,
+   "pos": 78,
+   "n": 10,
+   "top": 22,
+   "avg": 23.6
+  }
+ },
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.2%",
+     "avg": "23.6%",
+     "pos": 78,
+     "n": 10,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

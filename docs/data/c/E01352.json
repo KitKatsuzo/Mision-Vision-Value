@@ -1,0 +1,63 @@
+{
+ "edinet": "E01352",
+ "name": "平河ヒューテック株式会社",
+ "kana": "ヒラカワヒューテックカブシキガイシャ",
+ "industry": "非鉄金属",
+ "sec": "5821",
+ "jcn": "1010701008364",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKSU",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 351.0,
+  "age": 43.0,
+  "tenure": 20.7,
+  "salary": 5850700.0,
+  "female_mgr": 2.2,
+  "roe": 4.0,
+  "equity_ratio": 74.8,
+  "revenue": 38423000000.0,
+  "growth": 38.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKSU",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5850700.0,
+   "pos": 16,
+   "n": 26,
+   "top": 84,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 20.7,
+   "pos": 96,
+   "n": 26,
+   "top": 4,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 2.2,
+   "pos": 22,
+   "n": 24,
+   "top": 78,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 38.2,
+   "pos": 50,
+   "n": 27,
+   "top": 50,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

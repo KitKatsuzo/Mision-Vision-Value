@@ -1,0 +1,63 @@
+{
+ "edinet": "E02007",
+ "name": "不二電機工業株式会社",
+ "kana": "フジデンキコウギョウカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6654",
+ "jcn": "9130001022352",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100XZWO",
+  "submitted": "2026-04-21"
+ },
+ "metrics": {
+  "employees": 114.0,
+  "age": 42.0,
+  "tenure": 19.0,
+  "salary": 6125810.0,
+  "female_mgr": 10.0,
+  "roe": 2.3,
+  "equity_ratio": 92.5,
+  "revenue": 3777945000.0,
+  "growth": 1.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XZWO",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6125810.0,
+   "pos": 18,
+   "n": 149,
+   "top": 82,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 19.0,
+   "pos": 81,
+   "n": 149,
+   "top": 19,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 10.0,
+   "pos": 83,
+   "n": 132,
+   "top": 17,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 1.5,
+   "pos": 21,
+   "n": 150,
+   "top": 79,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

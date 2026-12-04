@@ -1,0 +1,63 @@
+{
+ "edinet": "E00819",
+ "name": "住友ベークライト株式会社",
+ "kana": "スミトモベークライトカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4203",
+ "jcn": "9010701005073",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE8L",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 1684.0,
+  "age": 46.7,
+  "tenure": 22.0,
+  "salary": 8170000.0,
+  "female_mgr": 5.9,
+  "roe": 8.8,
+  "equity_ratio": 3957.19,
+  "revenue": 319867000000.0,
+  "growth": 21.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE8L",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8170000.0,
+   "pos": 75,
+   "n": 154,
+   "top": 25,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 22.0,
+   "pos": 98,
+   "n": 154,
+   "top": 2,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 5.9,
+   "pos": 48,
+   "n": 143,
+   "top": 52,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 21.6,
+   "pos": 61,
+   "n": 154,
+   "top": 39,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

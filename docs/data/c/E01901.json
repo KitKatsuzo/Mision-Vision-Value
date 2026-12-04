@@ -1,0 +1,63 @@
+{
+ "edinet": "E01901",
+ "name": "株式会社堀場製作所",
+ "kana": "カブシキガイシャ　ホリバセイサクショ",
+ "industry": "電気機器",
+ "sec": "6856",
+ "jcn": "1130001011676",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSIJ",
+  "submitted": "2026-03-23"
+ },
+ "metrics": {
+  "employees": 1573.0,
+  "age": 42.8,
+  "tenure": 16.0,
+  "salary": 8209409.0,
+  "female_mgr": 11.0,
+  "roe": 11.21,
+  "equity_ratio": 67.14,
+  "revenue": 333081000000.0,
+  "growth": 48.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSIJ",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8209409.0,
+   "pos": 76,
+   "n": 149,
+   "top": 24,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 39,
+   "n": 149,
+   "top": 61,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 11.0,
+   "pos": 86,
+   "n": 132,
+   "top": 14,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 48.5,
+   "pos": 88,
+   "n": 150,
+   "top": 12,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

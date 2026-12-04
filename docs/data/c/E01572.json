@@ -1,0 +1,63 @@
+{
+ "edinet": "E01572",
+ "name": "トーヨーカネツ株式会社",
+ "kana": "トーヨーカネツカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6369",
+ "jcn": "2010601004909",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDS7",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 631.0,
+  "age": 43.8,
+  "tenure": 14.2,
+  "salary": 7669869.0,
+  "female_mgr": 6.3,
+  "roe": 6.5,
+  "equity_ratio": 58.0,
+  "revenue": 59617000000.0,
+  "growth": 0.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDS7",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7669869.0,
+   "pos": 78,
+   "n": 159,
+   "top": 22,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 14.2,
+   "pos": 28,
+   "n": 159,
+   "top": 72,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 6.3,
+   "pos": 76,
+   "n": 130,
+   "top": 24,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 0.7,
+   "pos": 16,
+   "n": 159,
+   "top": 84,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

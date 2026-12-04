@@ -1,0 +1,60 @@
+{
+ "edinet": "E00208",
+ "name": "株式会社丹青社",
+ "kana": "カブシキガイシャタンセイシャ",
+ "industry": "サービス業",
+ "sec": "9743",
+ "jcn": "3010501007440",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100Y04L",
+  "submitted": "2026-04-22"
+ },
+ "metrics": {
+  "employees": 1184.0,
+  "age": 42.9,
+  "tenure": 15.1,
+  "salary": 9312705.0,
+  "female_mgr": 11.0,
+  "roe": 16.9,
+  "equity_ratio": 67.6,
+  "revenue": 107222000000.0,
+  "growth": 71.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y04L",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9312705.0,
+   "pos": 100,
+   "n": 8,
+   "top": 1,
+   "avg": 6293333.4
+  },
+  "tenure": {
+   "value": 15.1,
+   "pos": 86,
+   "n": 8,
+   "top": 14,
+   "avg": 10.8
+  },
+  "female_mgr": {
+   "value": 11.0,
+   "n": 4
+  },
+  "growth": {
+   "value": 71.0,
+   "pos": 71,
+   "n": 8,
+   "top": 29,
+   "avg": 183.1
+  }
+ },
+ "check": {}
+}

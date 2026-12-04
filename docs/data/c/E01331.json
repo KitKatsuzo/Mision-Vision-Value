@@ -1,0 +1,63 @@
+{
+ "edinet": "E01331",
+ "name": "エヌアイシ・オートテック株式会社",
+ "kana": "エヌアイシオートテックカブシキガイシャ",
+ "industry": "非鉄金属",
+ "sec": "5742",
+ "jcn": "2230001000412",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGNV",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 189.0,
+  "age": 41.3,
+  "tenure": 12.0,
+  "salary": 5010000.0,
+  "female_mgr": 11.4,
+  "roe": 0.7,
+  "equity_ratio": 54.8,
+  "revenue": 6305943000.0,
+  "growth": -15.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGNV",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5010000.0,
+   "pos": 0,
+   "n": 26,
+   "top": 100,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 12.0,
+   "pos": 4,
+   "n": 26,
+   "top": 96,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 11.4,
+   "pos": 91,
+   "n": 24,
+   "top": 9,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": -15.2,
+   "pos": 0,
+   "n": 27,
+   "top": 100,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

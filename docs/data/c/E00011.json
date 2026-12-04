@@ -1,0 +1,63 @@
+{
+ "edinet": "E00011",
+ "name": "住友林業株式会社",
+ "kana": "スミトモリンギョウカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1911",
+ "jcn": "4010001090011",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTVO",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 5581.0,
+  "age": 44.1,
+  "tenure": 16.0,
+  "salary": 9755717.0,
+  "female_mgr": 4.2,
+  "roe": 11.1,
+  "equity_ratio": 39.0,
+  "revenue": 2267577000000.0,
+  "growth": 63.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTVO",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9755717.0,
+   "pos": 77,
+   "n": 116,
+   "top": 23,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 49,
+   "n": 116,
+   "top": 51,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.2,
+   "pos": 64,
+   "n": 107,
+   "top": 36,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 63.6,
+   "pos": 96,
+   "n": 110,
+   "top": 4,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

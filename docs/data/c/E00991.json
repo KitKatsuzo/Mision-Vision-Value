@@ -1,0 +1,63 @@
+{
+ "edinet": "E00991",
+ "name": "ライオン株式会社",
+ "kana": "ライオンカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4912",
+ "jcn": "1010601016863",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XU1E",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 3059.0,
+  "age": 44.0,
+  "tenure": 17.0,
+  "salary": 7113275.0,
+  "female_mgr": 19.3,
+  "roe": 9.0,
+  "equity_ratio": 1166.54,
+  "revenue": 422092000000.0,
+  "growth": 15.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XU1E",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7113275.0,
+   "pos": 42,
+   "n": 154,
+   "top": 58,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 17.0,
+   "pos": 60,
+   "n": 154,
+   "top": 40,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 19.3,
+   "pos": 91,
+   "n": 143,
+   "top": 9,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 15.3,
+   "pos": 45,
+   "n": 154,
+   "top": 55,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

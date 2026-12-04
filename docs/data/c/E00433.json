@@ -1,0 +1,63 @@
+{
+ "edinet": "E00433",
+ "name": "かどや製油株式会社",
+ "kana": "カドヤセイユカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2612",
+ "jcn": "9010701002351",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEW9",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 407.0,
+  "age": 42.4,
+  "tenure": 15.5,
+  "salary": 7655372.0,
+  "female_mgr": 11.9,
+  "roe": 7.5,
+  "equity_ratio": 79.1,
+  "revenue": 40030000000.0,
+  "growth": 24.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEW9",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7655372.0,
+   "pos": 73,
+   "n": 101,
+   "top": 27,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 15.5,
+   "pos": 50,
+   "n": 101,
+   "top": 50,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 11.9,
+   "pos": 62,
+   "n": 95,
+   "top": 38,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 24.4,
+   "pos": 56,
+   "n": 102,
+   "top": 44,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00147",
+ "name": "戸田建設株式会社",
+ "kana": "トダケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1860",
+ "jcn": "6010001034874",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YG3E",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 4404.0,
+  "age": 44.27,
+  "tenure": 18.35,
+  "salary": 10382444.0,
+  "female_mgr": 5.3,
+  "roe": 10.09,
+  "equity_ratio": 39.14,
+  "revenue": 645737000000.0,
+  "growth": 28.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YG3E",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 10382444.0,
+   "pos": 83,
+   "n": 116,
+   "top": 17,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 18.35,
+   "pos": 77,
+   "n": 116,
+   "top": 23,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 5.3,
+   "pos": 83,
+   "n": 107,
+   "top": 17,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 28.8,
+   "pos": 52,
+   "n": 110,
+   "top": 48,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

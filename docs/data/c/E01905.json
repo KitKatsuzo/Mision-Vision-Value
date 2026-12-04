@@ -1,0 +1,63 @@
+{
+ "edinet": "E01905",
+ "name": "日本電子株式会社",
+ "kana": "ニホンデンシカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6951",
+ "jcn": "9012801002438",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIDD",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 2313.0,
+  "age": 44.6,
+  "tenure": 15.9,
+  "salary": 8575000.0,
+  "female_mgr": 6.3,
+  "roe": 15.7,
+  "equity_ratio": 59.9,
+  "revenue": 179353000000.0,
+  "growth": 29.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIDD",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8575000.0,
+   "pos": 83,
+   "n": 149,
+   "top": 17,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 15.9,
+   "pos": 36,
+   "n": 149,
+   "top": 64,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 6.3,
+   "pos": 63,
+   "n": 132,
+   "top": 37,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 29.6,
+   "pos": 62,
+   "n": 150,
+   "top": 38,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

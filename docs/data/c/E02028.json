@@ -1,0 +1,63 @@
+{
+ "edinet": "E02028",
+ "name": "東洋電機株式会社",
+ "kana": "トウヨウデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6655",
+ "jcn": "2180001074585",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKQN",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 212.0,
+  "age": 44.3,
+  "tenure": 16.7,
+  "salary": 5897000.0,
+  "female_mgr": 5.9,
+  "roe": 4.1,
+  "equity_ratio": 60.2,
+  "revenue": 8872739000.0,
+  "growth": 15.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKQN",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5897000.0,
+   "pos": 11,
+   "n": 149,
+   "top": 89,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.7,
+   "pos": 53,
+   "n": 149,
+   "top": 47,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 5.9,
+   "pos": 57,
+   "n": 132,
+   "top": 43,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 15.2,
+   "pos": 42,
+   "n": 150,
+   "top": 58,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

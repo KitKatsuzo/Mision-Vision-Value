@@ -1,0 +1,63 @@
+{
+ "edinet": "E01733",
+ "name": "平田機工株式会社",
+ "kana": "ヒラタキコウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6258",
+ "jcn": "4010701008411",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH6Y",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1225.0,
+  "age": 39.7,
+  "tenure": 15.9,
+  "salary": 7355847.0,
+  "female_mgr": 7.4,
+  "roe": 8.4,
+  "equity_ratio": 58.4,
+  "revenue": 94906641000.0,
+  "growth": 41.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH6Y",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7355847.0,
+   "pos": 70,
+   "n": 159,
+   "top": 30,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.9,
+   "pos": 51,
+   "n": 159,
+   "top": 49,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 7.4,
+   "pos": 81,
+   "n": 130,
+   "top": 19,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 41.5,
+   "pos": 77,
+   "n": 159,
+   "top": 23,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00143",
+ "name": "積水ハウス株式会社",
+ "kana": "セキスイハウスカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1928",
+ "jcn": "8120001059652",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100XZ22",
+  "submitted": "2026-04-16"
+ },
+ "metrics": {
+  "employees": 14178.0,
+  "age": 43.5,
+  "tenure": 16.2,
+  "salary": 9071924.0,
+  "female_mgr": 4.6,
+  "roe": 11.32,
+  "equity_ratio": 42.73,
+  "revenue": 4197922000000.0,
+  "growth": 62.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XZ22",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9071924.0,
+   "pos": 61,
+   "n": 116,
+   "top": 39,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 16.2,
+   "pos": 52,
+   "n": 116,
+   "top": 48,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.6,
+   "pos": 71,
+   "n": 107,
+   "top": 29,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 62.1,
+   "pos": 94,
+   "n": 110,
+   "top": 6,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01850",
+ "name": "アイコム株式会社",
+ "kana": "アイコムカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6820",
+ "jcn": "1120001019349",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGGJ",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 639.0,
+  "age": 40.0,
+  "tenure": 15.0,
+  "salary": 6665000.0,
+  "female_mgr": 4.5,
+  "roe": 3.8,
+  "equity_ratio": 89.2,
+  "revenue": 36959000000.0,
+  "growth": 30.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGGJ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6665000.0,
+   "pos": 32,
+   "n": 149,
+   "top": 68,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 15.0,
+   "pos": 24,
+   "n": 149,
+   "top": 76,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 4.5,
+   "pos": 42,
+   "n": 132,
+   "top": 58,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 30.7,
+   "pos": 66,
+   "n": 150,
+   "top": 34,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

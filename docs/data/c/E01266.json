@@ -1,0 +1,63 @@
+{
+ "edinet": "E01266",
+ "name": "共英製鋼株式会社",
+ "kana": "キョウエイセイコウカブシキガイシャ",
+ "industry": "鉄鋼",
+ "sec": "5440",
+ "jcn": "5120001062898",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGQP",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1007.0,
+  "age": 41.3,
+  "tenure": 16.9,
+  "salary": 7430926.0,
+  "female_mgr": 3.7,
+  "roe": 4.8,
+  "equity_ratio": 56.7,
+  "revenue": 315106000000.0,
+  "growth": 7.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGQP",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7430926.0,
+   "pos": 50,
+   "n": 33,
+   "top": 50,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 16.9,
+   "pos": 33,
+   "n": 33,
+   "top": 67,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 3.7,
+   "pos": 65,
+   "n": 27,
+   "top": 35,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": 7.6,
+   "pos": 56,
+   "n": 33,
+   "top": 44,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

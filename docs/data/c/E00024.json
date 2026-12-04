@@ -1,0 +1,63 @@
+{
+ "edinet": "E00024",
+ "name": "三井金属株式会社",
+ "kana": "ミツイキンゾクカブシキガイシャ",
+ "industry": "非鉄金属",
+ "sec": "5706",
+ "jcn": "7010701011370",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YBQV",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 2587.0,
+  "age": 42.88,
+  "tenure": 13.9,
+  "salary": 8961728.0,
+  "female_mgr": 1.8,
+  "roe": 24.5,
+  "equity_ratio": 59.1,
+  "revenue": 758532000000.0,
+  "growth": 19.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBQV",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8961728.0,
+   "pos": 96,
+   "n": 26,
+   "top": 4,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 13.9,
+   "pos": 18,
+   "n": 26,
+   "top": 82,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 1.8,
+   "pos": 17,
+   "n": 24,
+   "top": 83,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 19.8,
+   "pos": 23,
+   "n": 27,
+   "top": 77,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00196",
+ "name": "株式会社福田組",
+ "kana": "カブシキガイシャフクダグミ",
+ "industry": "建設業",
+ "sec": "1899",
+ "jcn": "9110001004880",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XT0V",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 840.0,
+  "age": 42.9,
+  "tenure": 16.8,
+  "salary": 8308584.0,
+  "female_mgr": 0.9,
+  "roe": 6.4,
+  "equity_ratio": 60.9,
+  "revenue": 167960000000.0,
+  "growth": -6.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XT0V",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8308584.0,
+   "pos": 44,
+   "n": 116,
+   "top": 56,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 16.8,
+   "pos": 60,
+   "n": 116,
+   "top": 40,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 0.9,
+   "pos": 9,
+   "n": 107,
+   "top": 91,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": -6.6,
+   "pos": 6,
+   "n": 110,
+   "top": 94,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

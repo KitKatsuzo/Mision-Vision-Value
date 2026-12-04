@@ -1,0 +1,63 @@
+{
+ "edinet": "E00703",
+ "name": "ＮＩＳＳＨＡ株式会社",
+ "kana": "ニッシャカブシキガイシャ",
+ "industry": "その他製品",
+ "sec": "7915",
+ "jcn": "9130001023441",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XS06",
+  "submitted": "2026-03-23"
+ },
+ "metrics": {
+  "employees": 724.0,
+  "age": 42.6,
+  "tenure": 15.7,
+  "salary": 7419000.0,
+  "female_mgr": 10.1,
+  "roe": 0.9,
+  "equity_ratio": 2433.56,
+  "revenue": 73394000000.0,
+  "growth": -35.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XS06",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7419000.0,
+   "pos": 82,
+   "n": 41,
+   "top": 18,
+   "avg": 6035070.2
+  },
+  "tenure": {
+   "value": 15.7,
+   "pos": 49,
+   "n": 41,
+   "top": 51,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 10.1,
+   "pos": 63,
+   "n": 36,
+   "top": 37,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": -35.0,
+   "pos": 0,
+   "n": 41,
+   "top": 100,
+   "avg": 8.0
+  }
+ },
+ "check": {}
+}

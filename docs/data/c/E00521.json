@@ -1,0 +1,78 @@
+{
+ "edinet": "E00521",
+ "name": "ポラリス・ホールディングス株式会社",
+ "kana": "ポラリスホールディングスカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "3010",
+ "jcn": "5010001128140",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YITQ",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 470.0,
+  "age": 37.8,
+  "tenure": 2.6,
+  "salary": 4077000.0,
+  "female_mgr": 15.6,
+  "roe": 15.2,
+  "equity_ratio": 46.5,
+  "revenue": 48469321000.0,
+  "growth": 1205.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "人生に彩りを。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ビジョン：「旅を面白くする、ホスピタリティカンパニーへ」 バリュー：「お客さまに、仲間に、あなたに笑顔を。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "doc": "S100YITQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 4077000.0,
+   "pos": 0,
+   "n": 8,
+   "top": 100,
+   "avg": 6293333.4
+  },
+  "tenure": {
+   "value": 2.6,
+   "pos": 0,
+   "n": 8,
+   "top": 100,
+   "avg": 10.8
+  },
+  "female_mgr": {
+   "value": 15.6,
+   "n": 4
+  },
+  "growth": {
+   "value": 1205.7,
+   "pos": 100,
+   "n": 8,
+   "top": 1,
+   "avg": 183.1
+  }
+ },
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

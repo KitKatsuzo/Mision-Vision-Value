@@ -1,0 +1,55 @@
+{
+ "edinet": "E01005",
+ "name": "日本精蝋株式会社",
+ "kana": "ニホンセイロウカブシキガイシャ",
+ "industry": "石油・石炭製品",
+ "sec": "5010",
+ "jcn": "4010001034983",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTUB",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 222.0,
+  "age": 43.0,
+  "tenure": 18.0,
+  "salary": 6724000.0,
+  "roe": 11.6,
+  "equity_ratio": 23.4,
+  "revenue": 19776000000.0,
+  "growth": -29.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTUB",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6724000.0,
+   "pos": 20,
+   "n": 6,
+   "top": 80,
+   "avg": 7576889.7
+  },
+  "tenure": {
+   "value": 18.0,
+   "pos": 80,
+   "n": 6,
+   "top": 20,
+   "avg": 16.8
+  },
+  "growth": {
+   "value": -29.2,
+   "pos": 0,
+   "n": 6,
+   "top": 100,
+   "avg": 4.3
+  }
+ },
+ "check": {}
+}

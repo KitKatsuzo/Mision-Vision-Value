@@ -1,0 +1,63 @@
+{
+ "edinet": "E00528",
+ "name": "倉敷紡績株式会社",
+ "kana": "クラシキボウセキカブシキガイシャ",
+ "industry": "繊維製品",
+ "sec": "3106",
+ "jcn": "4260001013120",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIYE",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 1090.0,
+  "age": 43.2,
+  "tenure": 17.8,
+  "salary": 6385000.0,
+  "female_mgr": 4.5,
+  "roe": 10.2,
+  "equity_ratio": 65.5,
+  "revenue": 143758000000.0,
+  "growth": 8.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIYE",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6385000.0,
+   "pos": 64,
+   "n": 37,
+   "top": 36,
+   "avg": 6018101.6
+  },
+  "tenure": {
+   "value": 17.8,
+   "pos": 53,
+   "n": 37,
+   "top": 47,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 4.5,
+   "pos": 19,
+   "n": 32,
+   "top": 81,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 8.7,
+   "pos": 42,
+   "n": 37,
+   "top": 58,
+   "avg": 14.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00495",
+ "name": "株式会社大森屋",
+ "kana": "カブシキガイシャオオモリヤ",
+ "industry": "食料品",
+ "sec": "2917",
+ "jcn": "1120001034595",
+ "latest": {
+  "end": "2025-09-30",
+  "doc": "S100XBNR",
+  "submitted": "2025-12-22"
+ },
+ "metrics": {
+  "employees": 149.0,
+  "age": 46.8,
+  "tenure": 16.5,
+  "salary": 5875000.0,
+  "female_mgr": 5.3,
+  "roe": -0.6,
+  "equity_ratio": 48.9,
+  "revenue": 16511214000.0,
+  "growth": -7.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XBNR",
+  "end": "2025-09-30"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5875000.0,
+   "pos": 37,
+   "n": 101,
+   "top": 63,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 16.5,
+   "pos": 64,
+   "n": 101,
+   "top": 36,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 5.3,
+   "pos": 18,
+   "n": 95,
+   "top": 82,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": -7.8,
+   "pos": 3,
+   "n": 102,
+   "top": 97,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

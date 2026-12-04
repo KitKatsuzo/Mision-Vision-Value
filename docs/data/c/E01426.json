@@ -1,0 +1,55 @@
+{
+ "edinet": "E01426",
+ "name": "天龍製鋸株式会社",
+ "kana": "テンリュウセイキョカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5945",
+ "jcn": "3080401017392",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJDZ",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 200.0,
+  "age": 42.2,
+  "tenure": 18.4,
+  "salary": 6465343.0,
+  "roe": 4.0,
+  "equity_ratio": 91.1,
+  "revenue": 13475179000.0,
+  "growth": -6.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJDZ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6465343.0,
+   "pos": 58,
+   "n": 61,
+   "top": 42,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 18.4,
+   "pos": 71,
+   "n": 61,
+   "top": 29,
+   "avg": 16.7
+  },
+  "growth": {
+   "value": -6.4,
+   "pos": 8,
+   "n": 61,
+   "top": 92,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

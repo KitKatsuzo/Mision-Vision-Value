@@ -1,0 +1,63 @@
+{
+ "edinet": "E00904",
+ "name": "東京インキ株式会社",
+ "kana": "トウキョウインキカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4635",
+ "jcn": "8011501003045",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDYR",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 523.0,
+  "age": 44.7,
+  "tenure": 21.6,
+  "salary": 7797283.0,
+  "female_mgr": 3.5,
+  "roe": 6.1,
+  "equity_ratio": 59.4,
+  "revenue": 49926000000.0,
+  "growth": 20.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDYR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7797283.0,
+   "pos": 65,
+   "n": 154,
+   "top": 35,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 21.6,
+   "pos": 97,
+   "n": 154,
+   "top": 3,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 3.5,
+   "pos": 21,
+   "n": 143,
+   "top": 79,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 20.6,
+   "pos": 59,
+   "n": 154,
+   "top": 41,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

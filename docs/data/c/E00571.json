@@ -1,0 +1,63 @@
+{
+ "edinet": "E00571",
+ "name": "株式会社ナイガイ",
+ "kana": "カブシキガイシャナイガイ",
+ "industry": "繊維製品",
+ "sec": "8013",
+ "jcn": "3010501024502",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100Y034",
+  "submitted": "2026-04-22"
+ },
+ "metrics": {
+  "employees": 96.0,
+  "age": 45.8,
+  "tenure": 13.7,
+  "salary": 5631000.0,
+  "female_mgr": 17.9,
+  "roe": 0.8,
+  "equity_ratio": 55.6,
+  "revenue": 13356000000.0,
+  "growth": -0.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y034",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5631000.0,
+   "pos": 33,
+   "n": 37,
+   "top": 67,
+   "avg": 6018101.6
+  },
+  "tenure": {
+   "value": 13.7,
+   "pos": 18,
+   "n": 37,
+   "top": 82,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 17.9,
+   "pos": 77,
+   "n": 32,
+   "top": 23,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": -0.8,
+   "pos": 17,
+   "n": 37,
+   "top": 83,
+   "avg": 14.6
+  }
+ },
+ "check": {}
+}

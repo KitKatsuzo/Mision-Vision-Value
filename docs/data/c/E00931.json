@@ -1,0 +1,63 @@
+{
+ "edinet": "E00931",
+ "name": "日本新薬株式会社",
+ "kana": "ニッポンシンヤクカブシキガイシャ",
+ "industry": "医薬品",
+ "sec": "4516",
+ "jcn": "2130001012236",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGRG",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1902.0,
+  "age": 41.8,
+  "tenure": 17.4,
+  "salary": 9349000.0,
+  "female_mgr": 15.5,
+  "roe": 11.0,
+  "equity_ratio": 4325.63,
+  "revenue": 170771000000.0,
+  "growth": 24.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGRG",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9349000.0,
+   "pos": 70,
+   "n": 31,
+   "top": 30,
+   "avg": 8797516.2
+  },
+  "tenure": {
+   "value": 17.4,
+   "pos": 72,
+   "n": 31,
+   "top": 28,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 15.5,
+   "pos": 43,
+   "n": 29,
+   "top": 57,
+   "avg": 16.0
+  },
+  "growth": {
+   "value": 24.2,
+   "pos": 40,
+   "n": 31,
+   "top": 60,
+   "avg": 28.3
+  }
+ },
+ "check": {}
+}

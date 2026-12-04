@@ -1,0 +1,63 @@
+{
+ "edinet": "E01280",
+ "name": "日本精線株式会社",
+ "kana": "ニッポンセイセンカブシキガイシャ",
+ "industry": "鉄鋼",
+ "sec": "5659",
+ "jcn": "2120001093269",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDZS",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 594.0,
+  "age": 43.0,
+  "tenure": 19.0,
+  "salary": 7628204.0,
+  "female_mgr": 2.3,
+  "roe": 5.11,
+  "equity_ratio": 75.36,
+  "revenue": 46601000000.0,
+  "growth": 4.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDZS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7628204.0,
+   "pos": 62,
+   "n": 33,
+   "top": 38,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 19.0,
+   "pos": 72,
+   "n": 33,
+   "top": 28,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 2.3,
+   "pos": 40,
+   "n": 27,
+   "top": 60,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": 4.0,
+   "pos": 42,
+   "n": 33,
+   "top": 58,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

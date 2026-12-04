@@ -1,0 +1,55 @@
+{
+ "edinet": "E01993",
+ "name": "株式会社アバールデータ",
+ "kana": "カブシキガイシャアバールデータ",
+ "industry": "電気機器",
+ "sec": "6918",
+ "jcn": "6012301000127",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100Y38P",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 199.0,
+  "age": 43.2,
+  "tenure": 16.2,
+  "salary": 6328000.0,
+  "roe": 2.74,
+  "equity_ratio": 90.0,
+  "revenue": 8830110000.0,
+  "growth": -9.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y38P",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6328000.0,
+   "pos": 24,
+   "n": 149,
+   "top": 76,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.2,
+   "pos": 42,
+   "n": 149,
+   "top": 58,
+   "avg": 16.5
+  },
+  "growth": {
+   "value": -9.9,
+   "pos": 8,
+   "n": 150,
+   "top": 92,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

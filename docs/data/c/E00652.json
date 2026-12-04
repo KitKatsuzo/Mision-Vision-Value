@@ -1,0 +1,63 @@
+{
+ "edinet": "E00652",
+ "name": "野崎印刷紙業株式会社",
+ "kana": "ノザキインサツシギョウカブシキガイシャ",
+ "industry": "その他製品",
+ "sec": "7919",
+ "jcn": "8130001005275",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEXP",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 377.0,
+  "age": 47.5,
+  "tenure": 21.2,
+  "salary": 5239000.0,
+  "female_mgr": 5.9,
+  "roe": 7.95,
+  "equity_ratio": 43.51,
+  "revenue": 14016480000.0,
+  "growth": 7.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEXP",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5239000.0,
+   "pos": 32,
+   "n": 41,
+   "top": 68,
+   "avg": 6035070.2
+  },
+  "tenure": {
+   "value": 21.2,
+   "pos": 95,
+   "n": 41,
+   "top": 5,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 5.9,
+   "pos": 40,
+   "n": 36,
+   "top": 60,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": 7.1,
+   "pos": 45,
+   "n": 41,
+   "top": 55,
+   "avg": 8.0
+  }
+ },
+ "check": {}
+}

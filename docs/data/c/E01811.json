@@ -1,0 +1,63 @@
+{
+ "edinet": "E01811",
+ "name": "東京コスモス電機株式会社",
+ "kana": "トウキョウコスモスデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6772",
+ "jcn": "6021001028329",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ3Z",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 99.0,
+  "age": 40.88,
+  "tenure": 11.34,
+  "salary": 6411044.0,
+  "female_mgr": 3.1,
+  "roe": 0.4,
+  "equity_ratio": 67.1,
+  "revenue": 9601030000.0,
+  "growth": 0.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJ3Z",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6411044.0,
+   "pos": 26,
+   "n": 149,
+   "top": 74,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 11.34,
+   "pos": 7,
+   "n": 149,
+   "top": 93,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 3.1,
+   "pos": 23,
+   "n": 132,
+   "top": 77,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 0.9,
+   "pos": 19,
+   "n": 150,
+   "top": 81,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

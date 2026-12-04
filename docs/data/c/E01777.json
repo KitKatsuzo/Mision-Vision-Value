@@ -1,0 +1,63 @@
+{
+ "edinet": "E01777",
+ "name": "ソニーグループ株式会社",
+ "kana": "ソニーグループカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6758",
+ "jcn": "5010401067252",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE2C",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 2166.0,
+  "age": 42.7,
+  "tenure": 16.0,
+  "salary": 11550986.0,
+  "female_mgr": 20.5,
+  "roe": 15.6,
+  "equity_ratio": 1374.32,
+  "revenue": 802132000000.0,
+  "growth": 97.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE2C",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 11550986.0,
+   "pos": 99,
+   "n": 149,
+   "top": 1,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 39,
+   "n": 149,
+   "top": 61,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 20.5,
+   "pos": 99,
+   "n": 132,
+   "top": 1,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 97.4,
+   "pos": 97,
+   "n": 150,
+   "top": 3,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

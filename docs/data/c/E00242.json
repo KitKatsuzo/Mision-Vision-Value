@@ -1,0 +1,63 @@
+{
+ "edinet": "E00242",
+ "name": "田辺工業株式会社",
+ "kana": "タナベコウギョウカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1828",
+ "jcn": "5110001019890",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHGU",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 809.0,
+  "age": 41.1,
+  "tenure": 15.5,
+  "salary": 6920350.0,
+  "female_mgr": 2.9,
+  "roe": 13.0,
+  "equity_ratio": 59.3,
+  "revenue": 52366140000.0,
+  "growth": 23.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHGU",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6920350.0,
+   "pos": 16,
+   "n": 116,
+   "top": 84,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 15.5,
+   "pos": 39,
+   "n": 116,
+   "top": 61,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 2.9,
+   "pos": 50,
+   "n": 107,
+   "top": 50,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 23.1,
+   "pos": 37,
+   "n": 110,
+   "top": 63,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

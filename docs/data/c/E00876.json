@@ -1,0 +1,63 @@
+{
+ "edinet": "E00876",
+ "name": "株式会社クラレ",
+ "kana": "カブシキガイシャクラレ",
+ "industry": "化学",
+ "sec": "3405",
+ "jcn": "1260001013156",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSSZ",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 4715.0,
+  "age": 42.2,
+  "tenure": 17.8,
+  "salary": 8089641.0,
+  "female_mgr": 7.7,
+  "roe": 1.0,
+  "equity_ratio": 57.0,
+  "revenue": 808447000000.0,
+  "growth": 28.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSSZ",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8089641.0,
+   "pos": 73,
+   "n": 154,
+   "top": 27,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 17.8,
+   "pos": 76,
+   "n": 154,
+   "top": 24,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 7.7,
+   "pos": 64,
+   "n": 143,
+   "top": 36,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 28.5,
+   "pos": 77,
+   "n": 154,
+   "top": 23,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

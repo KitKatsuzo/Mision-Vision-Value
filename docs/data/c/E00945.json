@@ -1,0 +1,63 @@
+{
+ "edinet": "E00945",
+ "name": "小野薬品工業株式会社",
+ "kana": "オノヤクヒンコウギョウカブシキガイシャ",
+ "industry": "医薬品",
+ "sec": "4528",
+ "jcn": "7120001077374",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YA20",
+  "submitted": "2026-06-15"
+ },
+ "metrics": {
+  "employees": 3396.0,
+  "age": 43.7,
+  "tenure": 17.4,
+  "salary": 10935334.0,
+  "female_mgr": 9.1,
+  "roe": 8.5,
+  "equity_ratio": 1810.44,
+  "revenue": 515785000000.0,
+  "growth": 42.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YA20",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 10935334.0,
+   "pos": 80,
+   "n": 31,
+   "top": 20,
+   "avg": 8797516.2
+  },
+  "tenure": {
+   "value": 17.4,
+   "pos": 72,
+   "n": 31,
+   "top": 28,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 9.1,
+   "pos": 11,
+   "n": 29,
+   "top": 89,
+   "avg": 16.0
+  },
+  "growth": {
+   "value": 42.7,
+   "pos": 63,
+   "n": 31,
+   "top": 37,
+   "avg": 28.3
+  }
+ },
+ "check": {}
+}

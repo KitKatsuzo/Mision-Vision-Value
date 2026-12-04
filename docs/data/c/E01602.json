@@ -1,0 +1,63 @@
+{
+ "edinet": "E01602",
+ "name": "株式会社ジェイテクト",
+ "kana": "カブシキガイシャジェイテクト",
+ "industry": "機械",
+ "sec": "6473",
+ "jcn": "9120001079055",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEL3",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 11109.0,
+  "age": 41.4,
+  "tenure": 17.2,
+  "salary": 7732683.0,
+  "female_mgr": 2.6,
+  "roe": 1.56,
+  "equity_ratio": 2482.33,
+  "revenue": 1924950000000.0,
+  "growth": 34.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEL3",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7732683.0,
+   "pos": 80,
+   "n": 159,
+   "top": 20,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 17.2,
+   "pos": 69,
+   "n": 159,
+   "top": 31,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 2.6,
+   "pos": 29,
+   "n": 130,
+   "top": 71,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 34.8,
+   "pos": 68,
+   "n": 159,
+   "top": 32,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

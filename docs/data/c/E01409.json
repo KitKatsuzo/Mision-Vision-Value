@@ -1,0 +1,63 @@
+{
+ "edinet": "E01409",
+ "name": "三洋工業株式会社",
+ "kana": "サンヨウコウギョウカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5958",
+ "jcn": "6010601002347",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFD2",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 307.0,
+  "age": 43.2,
+  "tenure": 16.7,
+  "salary": 6090637.0,
+  "female_mgr": 5.1,
+  "roe": 6.7,
+  "equity_ratio": 73.0,
+  "revenue": 28956000000.0,
+  "growth": 18.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFD2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6090637.0,
+   "pos": 40,
+   "n": 61,
+   "top": 60,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 16.7,
+   "pos": 46,
+   "n": 61,
+   "top": 54,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 5.1,
+   "pos": 68,
+   "n": 48,
+   "top": 32,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 18.0,
+   "pos": 65,
+   "n": 61,
+   "top": 35,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

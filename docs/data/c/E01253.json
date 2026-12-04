@@ -1,0 +1,63 @@
+{
+ "edinet": "E01253",
+ "name": "丸一鋼管株式会社",
+ "kana": "マルイチコウカンカブシキガイシャ",
+ "industry": "鉄鋼",
+ "sec": "5463",
+ "jcn": "5120001047593",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDSC",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 586.0,
+  "age": 40.9,
+  "tenure": 19.35,
+  "salary": 7216151.0,
+  "female_mgr": 5.0,
+  "roe": 7.7,
+  "equity_ratio": 82.5,
+  "revenue": 243764000000.0,
+  "growth": 8.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDSC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7216151.0,
+   "pos": 44,
+   "n": 33,
+   "top": 56,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 19.35,
+   "pos": 75,
+   "n": 33,
+   "top": 25,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 5.0,
+   "pos": 81,
+   "n": 27,
+   "top": 19,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": 8.7,
+   "pos": 59,
+   "n": 33,
+   "top": 41,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

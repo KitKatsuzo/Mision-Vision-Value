@@ -1,0 +1,63 @@
+{
+ "edinet": "E01539",
+ "name": "株式会社東京機械製作所",
+ "kana": "カブシキガイシャトウキョウキカイセイサクショ",
+ "industry": "機械",
+ "sec": "6335",
+ "jcn": "9010401020496",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI7P",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 230.0,
+  "age": 45.9,
+  "tenure": 23.3,
+  "salary": 7355954.0,
+  "female_mgr": 1.5,
+  "roe": 12.06,
+  "equity_ratio": 58.43,
+  "revenue": 8456000000.0,
+  "growth": 23.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI7P",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7355954.0,
+   "pos": 70,
+   "n": 159,
+   "top": 30,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 23.3,
+   "pos": 99,
+   "n": 159,
+   "top": 1,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 1.5,
+   "pos": 12,
+   "n": 130,
+   "top": 88,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 23.3,
+   "pos": 49,
+   "n": 159,
+   "top": 51,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00173",
+ "name": "株式会社サンテック",
+ "kana": "カブシキガイシャサンテック",
+ "industry": "建設業",
+ "sec": "1960",
+ "jcn": "4010001008681",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFBB",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 790.0,
+  "age": 44.0,
+  "tenure": 15.3,
+  "salary": 7606000.0,
+  "female_mgr": 1.6,
+  "roe": 8.7,
+  "equity_ratio": 55.3,
+  "revenue": 61077000000.0,
+  "growth": 52.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFBB",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7606000.0,
+   "pos": 30,
+   "n": 116,
+   "top": 70,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 15.3,
+   "pos": 35,
+   "n": 116,
+   "top": 65,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 1.6,
+   "pos": 25,
+   "n": 107,
+   "top": 75,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 52.9,
+   "pos": 90,
+   "n": 110,
+   "top": 10,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

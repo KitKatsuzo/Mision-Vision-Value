@@ -1,0 +1,63 @@
+{
+ "edinet": "E01563",
+ "name": "井関農機株式会社",
+ "kana": "イセキノウキカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6310",
+ "jcn": "2500001000533",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTT5",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 560.0,
+  "age": 45.5,
+  "tenure": 16.0,
+  "salary": 6540329.0,
+  "female_mgr": 5.0,
+  "roe": 3.9,
+  "equity_ratio": 35.2,
+  "revenue": 185770000000.0,
+  "growth": 17.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTT5",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6540329.0,
+   "pos": 38,
+   "n": 159,
+   "top": 62,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 53,
+   "n": 159,
+   "top": 47,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 5.0,
+   "pos": 66,
+   "n": 130,
+   "top": 34,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 17.4,
+   "pos": 42,
+   "n": 159,
+   "top": 58,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01950",
+ "name": "株式会社アドバンテスト",
+ "kana": "カブシキガイシャアドバンテスト",
+ "industry": "電気機器",
+ "sec": "6857",
+ "jcn": "9011601000379",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKTA",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 2033.0,
+  "age": 45.68,
+  "tenure": 20.16,
+  "salary": 10977033.0,
+  "female_mgr": 4.5,
+  "roe": 57.6,
+  "equity_ratio": 1097.5,
+  "revenue": 1128610000000.0,
+  "growth": 170.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKTA",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 10977033.0,
+   "pos": 97,
+   "n": 149,
+   "top": 3,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 20.16,
+   "pos": 89,
+   "n": 149,
+   "top": 11,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 4.5,
+   "pos": 42,
+   "n": 132,
+   "top": 58,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 170.7,
+   "pos": 99,
+   "n": 150,
+   "top": 1,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

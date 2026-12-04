@@ -1,0 +1,63 @@
+{
+ "edinet": "E01402",
+ "name": "サンコール株式会社",
+ "kana": "サンコールカブシキカイシャ",
+ "industry": "金属製品",
+ "sec": "5985",
+ "jcn": "4130001000899",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKOJ",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 493.0,
+  "age": 42.5,
+  "tenure": 18.3,
+  "salary": 6447456.0,
+  "female_mgr": 3.3,
+  "roe": 20.4,
+  "equity_ratio": 59.6,
+  "revenue": 52223000000.0,
+  "growth": 10.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKOJ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6447456.0,
+   "pos": 57,
+   "n": 61,
+   "top": 43,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 18.3,
+   "pos": 68,
+   "n": 61,
+   "top": 32,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 3.3,
+   "pos": 45,
+   "n": 48,
+   "top": 55,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 10.1,
+   "pos": 45,
+   "n": 61,
+   "top": 55,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

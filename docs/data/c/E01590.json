@@ -1,0 +1,63 @@
+{
+ "edinet": "E01590",
+ "name": "アマノ株式会社",
+ "kana": "アマノカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6436",
+ "jcn": "3020001019365",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJFL",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1945.0,
+  "age": 44.3,
+  "tenure": 18.8,
+  "salary": 7636000.0,
+  "female_mgr": 5.8,
+  "roe": 14.7,
+  "equity_ratio": 71.8,
+  "revenue": 176467000000.0,
+  "growth": 49.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJFL",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7636000.0,
+   "pos": 78,
+   "n": 159,
+   "top": 22,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 18.8,
+   "pos": 82,
+   "n": 159,
+   "top": 18,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 5.8,
+   "pos": 71,
+   "n": 130,
+   "top": 29,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 49.0,
+   "pos": 81,
+   "n": 159,
+   "top": 19,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

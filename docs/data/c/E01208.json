@@ -1,0 +1,63 @@
+{
+ "edinet": "E01208",
+ "name": "株式会社高見澤",
+ "kana": "カブシキガイシャタカミサワ",
+ "industry": "卸売業",
+ "sec": "5283",
+ "jcn": "9100001001879",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z488",
+  "submitted": "2026-09-28"
+ },
+ "metrics": {
+  "employees": 557.0,
+  "age": 42.7,
+  "tenure": 10.5,
+  "salary": 5554000.0,
+  "female_mgr": 6.5,
+  "roe": 7.97,
+  "equity_ratio": 38.6,
+  "revenue": 75660000000.0,
+  "growth": 19.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z488",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5554000.0,
+   "pos": 50,
+   "n": 13,
+   "top": 50,
+   "avg": 6549515.5
+  },
+  "tenure": {
+   "value": 10.5,
+   "pos": 33,
+   "n": 13,
+   "top": 67,
+   "avg": 13.3
+  },
+  "female_mgr": {
+   "value": 6.5,
+   "pos": 60,
+   "n": 11,
+   "top": 40,
+   "avg": 10.8
+  },
+  "growth": {
+   "value": 19.4,
+   "pos": 67,
+   "n": 13,
+   "top": 33,
+   "avg": 13.3
+  }
+ },
+ "check": {}
+}

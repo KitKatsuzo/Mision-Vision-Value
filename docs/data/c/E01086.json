@@ -1,0 +1,63 @@
+{
+ "edinet": "E01086",
+ "name": "株式会社ブリヂストン",
+ "kana": "カブシキガイシャブリヂストン",
+ "industry": "ゴム製品",
+ "sec": "5108",
+ "jcn": "3010001034943",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRPR",
+  "submitted": "2026-03-18"
+ },
+ "metrics": {
+  "employees": 13934.0,
+  "age": 42.1,
+  "tenure": 15.8,
+  "salary": 7713000.0,
+  "female_mgr": 5.5,
+  "roe": 8.9,
+  "equity_ratio": 2868.49,
+  "revenue": 4429452000000.0,
+  "growth": 36.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRPR",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7713000.0,
+   "pos": 100,
+   "n": 16,
+   "top": 1,
+   "avg": 6515493.7
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 33,
+   "n": 16,
+   "top": 67,
+   "avg": 16.3
+  },
+  "female_mgr": {
+   "value": 5.5,
+   "pos": 64,
+   "n": 15,
+   "top": 36,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 36.5,
+   "pos": 73,
+   "n": 16,
+   "top": 27,
+   "avg": 28.6
+  }
+ },
+ "check": {}
+}

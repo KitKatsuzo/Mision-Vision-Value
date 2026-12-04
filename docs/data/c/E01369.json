@@ -1,0 +1,63 @@
+{
+ "edinet": "E01369",
+ "name": "株式会社ワイズホールディングス",
+ "kana": "カブシキガイシヤワイズホールディングス",
+ "industry": "金属製品",
+ "sec": "5955",
+ "jcn": "2130001013473",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDSY",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 4.0,
+  "age": 49.0,
+  "tenure": 4.0,
+  "salary": 8742000.0,
+  "female_mgr": 10.3,
+  "roe": 3.1,
+  "equity_ratio": 65.5,
+  "revenue": 12725509000.0,
+  "growth": 15.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDSY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8742000.0,
+   "pos": 97,
+   "n": 61,
+   "top": 3,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 4.0,
+   "pos": 0,
+   "n": 61,
+   "top": 100,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 10.3,
+   "pos": 98,
+   "n": 48,
+   "top": 2,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 15.4,
+   "pos": 55,
+   "n": 61,
+   "top": 45,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

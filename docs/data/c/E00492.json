@@ -1,0 +1,63 @@
+{
+ "edinet": "E00492",
+ "name": "日本たばこ産業株式会社",
+ "kana": "ニホンタバコサンギョウカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2914",
+ "jcn": "4010401023000",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSSA",
+  "submitted": "2026-03-23"
+ },
+ "metrics": {
+  "employees": 5303.0,
+  "age": 41.0,
+  "tenure": 14.7,
+  "salary": 10039116.0,
+  "female_mgr": 10.9,
+  "roe": 12.99,
+  "equity_ratio": 2301.99,
+  "revenue": 3467675000000.0,
+  "growth": 49.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSSA",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 10039116.0,
+   "pos": 95,
+   "n": 101,
+   "top": 5,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 14.7,
+   "pos": 39,
+   "n": 101,
+   "top": 61,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 10.9,
+   "pos": 53,
+   "n": 95,
+   "top": 47,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 49.2,
+   "pos": 88,
+   "n": 102,
+   "top": 12,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

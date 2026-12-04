@@ -1,0 +1,63 @@
+{
+ "edinet": "E01831",
+ "name": "ＴＯＡ株式会社",
+ "kana": "ティーオーエーカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6809",
+ "jcn": "3140001005675",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFVG",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 823.0,
+  "age": 42.9,
+  "tenure": 15.4,
+  "salary": 7470000.0,
+  "female_mgr": 2.2,
+  "roe": 6.1,
+  "equity_ratio": 76.0,
+  "revenue": 55386000000.0,
+  "growth": 35.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFVG",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7470000.0,
+   "pos": 58,
+   "n": 149,
+   "top": 42,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 15.4,
+   "pos": 31,
+   "n": 149,
+   "top": 69,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 2.2,
+   "pos": 16,
+   "n": 132,
+   "top": 84,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 35.5,
+   "pos": 74,
+   "n": 150,
+   "top": 26,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

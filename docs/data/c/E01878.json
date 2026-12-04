@@ -1,0 +1,63 @@
+{
+ "edinet": "E01878",
+ "name": "横河電機株式会社",
+ "kana": "ヨコガワデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6841",
+ "jcn": "4012401012569",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE3H",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 2240.0,
+  "age": 44.0,
+  "tenure": 16.0,
+  "salary": 9486104.0,
+  "female_mgr": 11.0,
+  "roe": 11.77,
+  "equity_ratio": 65.36,
+  "revenue": 604829000000.0,
+  "growth": 55.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE3H",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9486104.0,
+   "pos": 91,
+   "n": 149,
+   "top": 9,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 39,
+   "n": 149,
+   "top": 61,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 11.0,
+   "pos": 86,
+   "n": 132,
+   "top": 14,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 55.1,
+   "pos": 92,
+   "n": 150,
+   "top": 8,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

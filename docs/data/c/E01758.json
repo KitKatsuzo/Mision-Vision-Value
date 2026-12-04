@@ -1,0 +1,63 @@
+{
+ "edinet": "E01758",
+ "name": "デンヨー株式会社",
+ "kana": "デンヨーカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6517",
+ "jcn": "4010001105371",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHXJ",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 619.0,
+  "age": 38.4,
+  "tenure": 12.6,
+  "salary": 6798740.0,
+  "female_mgr": 4.6,
+  "roe": 7.1,
+  "equity_ratio": 78.3,
+  "revenue": 72244000000.0,
+  "growth": 31.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHXJ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6798740.0,
+   "pos": 35,
+   "n": 149,
+   "top": 65,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 12.6,
+   "pos": 10,
+   "n": 149,
+   "top": 90,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 4.6,
+   "pos": 44,
+   "n": 132,
+   "top": 56,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 31.0,
+   "pos": 66,
+   "n": 150,
+   "top": 34,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

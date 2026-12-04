@@ -1,0 +1,63 @@
+{
+ "edinet": "E00097",
+ "name": "株式会社不動テトラ",
+ "kana": "カブシキガイシャフドウテトラ",
+ "industry": "建設業",
+ "sec": "1813",
+ "jcn": "4010001141053",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDLY",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 841.0,
+  "age": 46.0,
+  "tenure": 19.1,
+  "salary": 8359959.0,
+  "female_mgr": 5.5,
+  "roe": 12.3,
+  "equity_ratio": 53.5,
+  "revenue": 81700000000.0,
+  "growth": 22.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDLY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8359959.0,
+   "pos": 46,
+   "n": 116,
+   "top": 54,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 19.1,
+   "pos": 88,
+   "n": 116,
+   "top": 12,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 5.5,
+   "pos": 86,
+   "n": 107,
+   "top": 14,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 22.3,
+   "pos": 34,
+   "n": 110,
+   "top": 66,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,60 @@
+{
+ "edinet": "E01084",
+ "name": "出光興産株式会社",
+ "kana": "イデミツコウサンカブシキカイシャ",
+ "industry": "石油・石炭製品",
+ "sec": "5019",
+ "jcn": "9010001011318",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCS3",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 5120.0,
+  "age": 42.0,
+  "tenure": 17.0,
+  "salary": 9952943.0,
+  "female_mgr": 6.0,
+  "roe": 9.4,
+  "equity_ratio": 36.0,
+  "revenue": 8105891000000.0,
+  "growth": 21.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCS3",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9952943.0,
+   "pos": 100,
+   "n": 6,
+   "top": 1,
+   "avg": 7576889.7
+  },
+  "tenure": {
+   "value": 17.0,
+   "pos": 40,
+   "n": 6,
+   "top": 60,
+   "avg": 16.8
+  },
+  "female_mgr": {
+   "value": 6.0,
+   "n": 4
+  },
+  "growth": {
+   "value": 21.2,
+   "pos": 60,
+   "n": 6,
+   "top": 40,
+   "avg": 4.3
+  }
+ },
+ "check": {}
+}

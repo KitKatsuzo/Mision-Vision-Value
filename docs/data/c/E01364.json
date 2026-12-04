@@ -1,0 +1,63 @@
+{
+ "edinet": "E01364",
+ "name": "瀧上工業株式会社",
+ "kana": "タキガミコウギョウカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5918",
+ "jcn": "1180001089667",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJYC",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 312.0,
+  "age": 46.2,
+  "tenure": 15.2,
+  "salary": 6541204.0,
+  "female_mgr": 1.7,
+  "roe": 2.0,
+  "equity_ratio": 68.9,
+  "revenue": 23434000000.0,
+  "growth": 59.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJYC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6541204.0,
+   "pos": 63,
+   "n": 61,
+   "top": 37,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 26,
+   "n": 61,
+   "top": 74,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 1.7,
+   "pos": 27,
+   "n": 48,
+   "top": 73,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 59.7,
+   "pos": 97,
+   "n": 61,
+   "top": 3,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

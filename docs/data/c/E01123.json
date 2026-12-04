@@ -1,0 +1,63 @@
+{
+ "edinet": "E01123",
+ "name": "石塚硝子株式会社",
+ "kana": "イシヅカガラスカブシキガイシャ",
+ "industry": "ガラス・土石製品",
+ "sec": "5204",
+ "jcn": "4180001088187",
+ "latest": {
+  "end": "2026-03-20",
+  "doc": "S100YBU1",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 401.0,
+  "age": 43.6,
+  "tenure": 19.7,
+  "salary": 6020000.0,
+  "female_mgr": 3.8,
+  "roe": 7.3,
+  "equity_ratio": 37.8,
+  "revenue": 59510000000.0,
+  "growth": -14.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBU1",
+  "end": "2026-03-20"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6020000.0,
+   "pos": 36,
+   "n": 46,
+   "top": 64,
+   "avg": 6799936.5
+  },
+  "tenure": {
+   "value": 19.7,
+   "pos": 86,
+   "n": 46,
+   "top": 14,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 3.8,
+   "pos": 44,
+   "n": 41,
+   "top": 56,
+   "avg": 5.5
+  },
+  "growth": {
+   "value": -14.2,
+   "pos": 6,
+   "n": 48,
+   "top": 94,
+   "avg": 23.1
+  }
+ },
+ "check": {}
+}

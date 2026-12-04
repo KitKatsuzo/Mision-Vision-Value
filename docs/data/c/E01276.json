@@ -1,0 +1,55 @@
+{
+ "edinet": "E01276",
+ "name": "日本金属株式会社",
+ "kana": "ニッポンキンゾクカブシキガイシャ",
+ "industry": "鉄鋼",
+ "sec": "5491",
+ "jcn": "1011401011162",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJG2",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 524.0,
+  "age": 40.4,
+  "tenure": 16.8,
+  "salary": 5693568.0,
+  "roe": 0.7,
+  "equity_ratio": 44.4,
+  "revenue": 49619000000.0,
+  "growth": 1.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJG2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5693568.0,
+   "pos": 3,
+   "n": 33,
+   "top": 97,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 16.8,
+   "pos": 28,
+   "n": 33,
+   "top": 72,
+   "avg": 17.7
+  },
+  "growth": {
+   "value": 1.0,
+   "pos": 28,
+   "n": 33,
+   "top": 72,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01427",
+ "name": "ダイニチ工業株式会社",
+ "kana": "ダイニチコウギョウカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5951",
+ "jcn": "8110001007521",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDWR",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 466.0,
+  "age": 43.1,
+  "tenure": 20.8,
+  "salary": 6468473.0,
+  "female_mgr": 9.4,
+  "roe": 5.2,
+  "equity_ratio": 86.6,
+  "revenue": 20084595000.0,
+  "growth": -4.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDWR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6468473.0,
+   "pos": 60,
+   "n": 61,
+   "top": 40,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 20.8,
+   "pos": 95,
+   "n": 61,
+   "top": 5,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 9.4,
+   "pos": 91,
+   "n": 48,
+   "top": 9,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": -4.8,
+   "pos": 12,
+   "n": 61,
+   "top": 88,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

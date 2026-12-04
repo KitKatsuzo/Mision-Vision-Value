@@ -1,0 +1,60 @@
+{
+ "edinet": "E01202",
+ "name": "ヨシコン株式会社",
+ "kana": "ヨシコンカブシキカイシャ",
+ "industry": "不動産業",
+ "sec": "5280",
+ "jcn": "1080001010527",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJO9",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 40.0,
+  "age": 34.9,
+  "tenure": 9.1,
+  "salary": 6636000.0,
+  "female_mgr": 0.0,
+  "roe": 9.4,
+  "equity_ratio": 66.7,
+  "revenue": 29123494000.0,
+  "growth": 45.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJO9",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6636000.0,
+   "pos": 60,
+   "n": 6,
+   "top": 40,
+   "avg": 9017344.5
+  },
+  "tenure": {
+   "value": 9.1,
+   "pos": 40,
+   "n": 6,
+   "top": 60,
+   "avg": 11.8
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "n": 4
+  },
+  "growth": {
+   "value": 45.1,
+   "pos": 60,
+   "n": 6,
+   "top": 40,
+   "avg": 65.7
+  }
+ },
+ "check": {}
+}

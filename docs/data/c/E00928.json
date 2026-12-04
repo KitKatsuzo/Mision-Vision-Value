@@ -1,0 +1,63 @@
+{
+ "edinet": "E00928",
+ "name": "わかもと製薬株式会社",
+ "kana": "ワカモトセイヤクカブシキガイシャ",
+ "industry": "医薬品",
+ "sec": "4512",
+ "jcn": "1010001035010",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDBU",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 303.0,
+  "age": 44.4,
+  "tenure": 17.0,
+  "salary": 5649590.0,
+  "female_mgr": 18.2,
+  "roe": 1.92,
+  "equity_ratio": 72.78,
+  "revenue": 9906841000.0,
+  "growth": 18.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDBU",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5649590.0,
+   "pos": 3,
+   "n": 31,
+   "top": 97,
+   "avg": 8797516.2
+  },
+  "tenure": {
+   "value": 17.0,
+   "pos": 60,
+   "n": 31,
+   "top": 40,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 18.2,
+   "pos": 70,
+   "n": 29,
+   "top": 30,
+   "avg": 16.0
+  },
+  "growth": {
+   "value": 18.2,
+   "pos": 33,
+   "n": 31,
+   "top": 67,
+   "avg": 28.3
+  }
+ },
+ "check": {}
+}

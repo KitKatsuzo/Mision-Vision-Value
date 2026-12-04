@@ -1,0 +1,63 @@
+{
+ "edinet": "E01233",
+ "name": "三菱製鋼株式会社",
+ "kana": "ミツビシセイコウカブシキガイシャ",
+ "industry": "鉄鋼",
+ "sec": "5632",
+ "jcn": "8010001058095",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCQQ",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 695.0,
+  "age": 43.3,
+  "tenure": 20.2,
+  "salary": 7877000.0,
+  "female_mgr": 5.6,
+  "roe": 6.7,
+  "equity_ratio": 34.4,
+  "revenue": 154557000000.0,
+  "growth": 5.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCQQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7877000.0,
+   "pos": 75,
+   "n": 33,
+   "top": 25,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 20.2,
+   "pos": 84,
+   "n": 33,
+   "top": 16,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 5.6,
+   "pos": 85,
+   "n": 27,
+   "top": 15,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": 5.6,
+   "pos": 50,
+   "n": 33,
+   "top": 50,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

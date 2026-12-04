@@ -1,0 +1,63 @@
+{
+ "edinet": "E00890",
+ "name": "株式会社ニイタカ",
+ "kana": "カブシキガイシャニイタカ",
+ "industry": "化学",
+ "sec": "4465",
+ "jcn": "9120001056079",
+ "latest": {
+  "end": "2026-05-31",
+  "doc": "S100YYMP",
+  "submitted": "2026-08-26"
+ },
+ "metrics": {
+  "employees": 242.0,
+  "age": 43.0,
+  "tenure": 15.0,
+  "salary": 8045294.0,
+  "female_mgr": 4.3,
+  "roe": 12.3,
+  "equity_ratio": 68.2,
+  "revenue": 24619486000.0,
+  "growth": 38.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YYMP",
+  "end": "2026-05-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8045294.0,
+   "pos": 71,
+   "n": 154,
+   "top": 29,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 15.0,
+   "pos": 27,
+   "n": 154,
+   "top": 73,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 4.3,
+   "pos": 30,
+   "n": 143,
+   "top": 70,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 38.4,
+   "pos": 85,
+   "n": 154,
+   "top": 15,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

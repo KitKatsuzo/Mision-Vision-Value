@@ -1,0 +1,63 @@
+{
+ "edinet": "E00591",
+ "name": "小松マテーレ株式会社",
+ "kana": "コマツマテーレカブシキガイシャ",
+ "industry": "繊維製品",
+ "sec": "3580",
+ "jcn": "1220001012764",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHIR",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 835.0,
+  "age": 38.5,
+  "tenure": 15.9,
+  "salary": 5981496.0,
+  "female_mgr": 6.8,
+  "roe": 3.8,
+  "equity_ratio": 76.5,
+  "revenue": 41563000000.0,
+  "growth": 32.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHIR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5981496.0,
+   "pos": 47,
+   "n": 37,
+   "top": 53,
+   "avg": 6018101.6
+  },
+  "tenure": {
+   "value": 15.9,
+   "pos": 35,
+   "n": 37,
+   "top": 65,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 6.8,
+   "pos": 32,
+   "n": 32,
+   "top": 68,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 32.2,
+   "pos": 83,
+   "n": 37,
+   "top": 17,
+   "avg": 14.6
+  }
+ },
+ "check": {}
+}

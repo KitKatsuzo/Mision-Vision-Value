@@ -1,0 +1,63 @@
+{
+ "edinet": "E01009",
+ "name": "サンケイ化学株式会社",
+ "kana": "サンケイカガクカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4995",
+ "jcn": "8340001001781",
+ "latest": {
+  "end": "2025-11-30",
+  "doc": "S100XNCR",
+  "submitted": "2026-02-26"
+ },
+ "metrics": {
+  "employees": 112.0,
+  "age": 43.3,
+  "tenure": 17.9,
+  "salary": 5063800.0,
+  "female_mgr": 8.7,
+  "roe": 5.56,
+  "equity_ratio": 41.22,
+  "revenue": 6444435000.0,
+  "growth": -8.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XNCR",
+  "end": "2025-11-30"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5063800.0,
+   "pos": 3,
+   "n": 154,
+   "top": 97,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 17.9,
+   "pos": 77,
+   "n": 154,
+   "top": 23,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 8.7,
+   "pos": 69,
+   "n": 143,
+   "top": 31,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": -8.4,
+   "pos": 7,
+   "n": 154,
+   "top": 93,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

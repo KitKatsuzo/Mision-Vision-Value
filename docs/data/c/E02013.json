@@ -1,0 +1,63 @@
+{
+ "edinet": "E02013",
+ "name": "ＡＳＴＩ株式会社",
+ "kana": "アスティカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6899",
+ "jcn": "2080401000184",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YD3Z",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 689.0,
+  "age": 43.1,
+  "tenure": 17.4,
+  "salary": 5685872.0,
+  "female_mgr": 5.0,
+  "roe": 2.9,
+  "equity_ratio": 55.5,
+  "revenue": 62400669000.0,
+  "growth": 6.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YD3Z",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5685872.0,
+   "pos": 9,
+   "n": 149,
+   "top": 91,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 17.4,
+   "pos": 62,
+   "n": 149,
+   "top": 38,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 5.0,
+   "pos": 47,
+   "n": 132,
+   "top": 53,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 6.1,
+   "pos": 29,
+   "n": 150,
+   "top": 71,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

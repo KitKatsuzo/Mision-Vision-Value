@@ -1,0 +1,63 @@
+{
+ "edinet": "E01372",
+ "name": "日工株式会社",
+ "kana": "ニッコウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6306",
+ "jcn": "6140001035281",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH1J",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 692.0,
+  "age": 39.0,
+  "tenure": 13.4,
+  "salary": 7559261.0,
+  "female_mgr": 1.9,
+  "roe": 7.1,
+  "equity_ratio": 58.0,
+  "revenue": 49371000000.0,
+  "growth": 27.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH1J",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7559261.0,
+   "pos": 77,
+   "n": 159,
+   "top": 23,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 13.4,
+   "pos": 19,
+   "n": 159,
+   "top": 81,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 1.9,
+   "pos": 17,
+   "n": 130,
+   "top": 83,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 27.1,
+   "pos": 53,
+   "n": 159,
+   "top": 47,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

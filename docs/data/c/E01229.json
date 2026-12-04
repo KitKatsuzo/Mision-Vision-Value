@@ -1,0 +1,63 @@
+{
+ "edinet": "E01229",
+ "name": "株式会社中山製鋼所",
+ "kana": "カブシキガイシャナカヤマセイコウショ",
+ "industry": "鉄鋼",
+ "sec": "5408",
+ "jcn": "5120001027901",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIVA",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 850.0,
+  "age": 43.9,
+  "tenure": 18.8,
+  "salary": 7396000.0,
+  "female_mgr": 4.0,
+  "roe": 2.3,
+  "equity_ratio": 71.6,
+  "revenue": 148306000000.0,
+  "growth": -11.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIVA",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7396000.0,
+   "pos": 47,
+   "n": 33,
+   "top": 53,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 18.8,
+   "pos": 67,
+   "n": 33,
+   "top": 33,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 4.0,
+   "pos": 73,
+   "n": 27,
+   "top": 27,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": -11.0,
+   "pos": 9,
+   "n": 33,
+   "top": 91,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

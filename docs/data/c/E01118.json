@@ -1,0 +1,63 @@
+{
+ "edinet": "E01118",
+ "name": "株式会社リーガルコーポレーション",
+ "kana": "カブシキガイシャ　リーガルコーポレーション",
+ "industry": "その他製品",
+ "sec": "7938",
+ "jcn": "4040001034188",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFIT",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 170.0,
+  "age": 44.8,
+  "tenure": 20.7,
+  "salary": 5675000.0,
+  "female_mgr": 10.9,
+  "roe": 1.9,
+  "equity_ratio": 49.5,
+  "revenue": 22841000000.0,
+  "growth": 9.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFIT",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5675000.0,
+   "pos": 60,
+   "n": 41,
+   "top": 40,
+   "avg": 6035070.2
+  },
+  "tenure": {
+   "value": 20.7,
+   "pos": 91,
+   "n": 41,
+   "top": 9,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 10.9,
+   "pos": 69,
+   "n": 36,
+   "top": 31,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": 9.7,
+   "pos": 52,
+   "n": 41,
+   "top": 48,
+   "avg": 8.0
+  }
+ },
+ "check": {}
+}

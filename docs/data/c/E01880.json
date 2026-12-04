@@ -1,0 +1,63 @@
+{
+ "edinet": "E01880",
+ "name": "スタンレー電気株式会社",
+ "kana": "スタンレーデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6923",
+ "jcn": "2013201003041",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YERJ",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 4021.0,
+  "age": 41.4,
+  "tenure": 15.5,
+  "salary": 6605000.0,
+  "female_mgr": 3.1,
+  "roe": 7.0,
+  "equity_ratio": 56.1,
+  "revenue": 518456000000.0,
+  "growth": 35.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YERJ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6605000.0,
+   "pos": 30,
+   "n": 149,
+   "top": 70,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 15.5,
+   "pos": 32,
+   "n": 149,
+   "top": 68,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 3.1,
+   "pos": 23,
+   "n": 132,
+   "top": 77,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 35.5,
+   "pos": 74,
+   "n": 150,
+   "top": 26,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

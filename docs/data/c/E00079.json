@@ -1,0 +1,63 @@
+{
+ "edinet": "E00079",
+ "name": "徳倉建設株式会社",
+ "kana": "トクラケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1892",
+ "jcn": "5180001038835",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKW2",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 435.0,
+  "age": 46.4,
+  "tenure": 17.6,
+  "salary": 8315000.0,
+  "female_mgr": 4.4,
+  "roe": 10.7,
+  "equity_ratio": 42.7,
+  "revenue": 68177000000.0,
+  "growth": 1.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKW2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8315000.0,
+   "pos": 45,
+   "n": 116,
+   "top": 55,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 17.6,
+   "pos": 68,
+   "n": 116,
+   "top": 32,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.4,
+   "pos": 67,
+   "n": 107,
+   "top": 33,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 1.8,
+   "pos": 9,
+   "n": 110,
+   "top": 91,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E02012",
+ "name": "三相電機株式会社",
+ "kana": "サンソウデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6518",
+ "jcn": "5140001059091",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE1K",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 299.0,
+  "age": 43.1,
+  "tenure": 16.5,
+  "salary": 5802000.0,
+  "female_mgr": 12.5,
+  "roe": 4.6,
+  "equity_ratio": 63.1,
+  "revenue": 18292733000.0,
+  "growth": 7.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE1K",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5802000.0,
+   "pos": 11,
+   "n": 149,
+   "top": 89,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.5,
+   "pos": 51,
+   "n": 149,
+   "top": 49,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 12.5,
+   "pos": 92,
+   "n": 132,
+   "top": 8,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 7.0,
+   "pos": 32,
+   "n": 150,
+   "top": 68,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

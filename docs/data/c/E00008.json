@@ -1,0 +1,63 @@
+{
+ "edinet": "E00008",
+ "name": "ホクト株式会社",
+ "kana": "ホクトカブシキガイシャ",
+ "industry": "水産・農林業",
+ "sec": "1379",
+ "jcn": "6100001003151",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKAZ",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 3325.0,
+  "age": 40.6,
+  "tenure": 14.5,
+  "salary": 6029004.0,
+  "female_mgr": 0.0,
+  "roe": 11.5,
+  "equity_ratio": 57.1,
+  "revenue": 85915000000.0,
+  "growth": 21.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKAZ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6029004.0,
+   "pos": 44,
+   "n": 10,
+   "top": 56,
+   "avg": 6469676.5
+  },
+  "tenure": {
+   "value": 14.5,
+   "pos": 67,
+   "n": 10,
+   "top": 33,
+   "avg": 14.1
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 0,
+   "n": 9,
+   "top": 100,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 21.1,
+   "pos": 33,
+   "n": 10,
+   "top": 67,
+   "avg": 23.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01859",
+ "name": "大井電気株式会社",
+ "kana": "オオイデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6822",
+ "jcn": "2020001019746",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI6A",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 407.0,
+  "age": 47.1,
+  "tenure": 20.8,
+  "salary": 7252701.0,
+  "female_mgr": 4.2,
+  "roe": 17.1,
+  "equity_ratio": 31.8,
+  "revenue": 32709583000.0,
+  "growth": 32.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI6A",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7252701.0,
+   "pos": 52,
+   "n": 149,
+   "top": 48,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 20.8,
+   "pos": 93,
+   "n": 149,
+   "top": 7,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 4.2,
+   "pos": 36,
+   "n": 132,
+   "top": 64,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 32.2,
+   "pos": 68,
+   "n": 150,
+   "top": 32,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

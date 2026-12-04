@@ -1,0 +1,63 @@
+{
+ "edinet": "E00373",
+ "name": "江崎グリコ株式会社",
+ "kana": "エザキグリコカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2206",
+ "jcn": "5120001049268",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRXN",
+  "submitted": "2026-03-19"
+ },
+ "metrics": {
+  "employees": 1456.0,
+  "age": 43.7,
+  "tenure": 13.4,
+  "salary": 8600121.0,
+  "female_mgr": 7.9,
+  "roe": 1.8,
+  "equity_ratio": 70.5,
+  "revenue": 361390000000.0,
+  "growth": 6.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRXN",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8600121.0,
+   "pos": 89,
+   "n": 101,
+   "top": 11,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 13.4,
+   "pos": 22,
+   "n": 101,
+   "top": 78,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 7.9,
+   "pos": 32,
+   "n": 95,
+   "top": 68,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 6.7,
+   "pos": 13,
+   "n": 102,
+   "top": 87,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

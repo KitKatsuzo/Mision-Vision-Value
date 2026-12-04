@@ -1,0 +1,63 @@
+{
+ "edinet": "E01510",
+ "name": "高松機械工業株式会社",
+ "kana": "タカマツキカイコウギョウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6155",
+ "jcn": "6220001009228",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHHC",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 469.0,
+  "age": 40.2,
+  "tenure": 15.3,
+  "salary": 5075320.0,
+  "female_mgr": 1.7,
+  "roe": -1.0,
+  "equity_ratio": 78.1,
+  "revenue": 12722000000.0,
+  "growth": -23.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHHC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5075320.0,
+   "pos": 4,
+   "n": 159,
+   "top": 96,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.3,
+   "pos": 45,
+   "n": 159,
+   "top": 55,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 1.7,
+   "pos": 14,
+   "n": 130,
+   "top": 86,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": -23.9,
+   "pos": 3,
+   "n": 159,
+   "top": 97,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

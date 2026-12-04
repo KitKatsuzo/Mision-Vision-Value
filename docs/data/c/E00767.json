@@ -1,0 +1,63 @@
+{
+ "edinet": "E00767",
+ "name": "東ソー株式会社",
+ "kana": "トウソーカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4042",
+ "jcn": "5250001010002",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE5Q",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 4002.0,
+  "age": 38.5,
+  "tenure": 13.8,
+  "salary": 8288000.0,
+  "female_mgr": 2.3,
+  "roe": 5.0,
+  "equity_ratio": 59.0,
+  "revenue": 1019917000000.0,
+  "growth": 11.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE5Q",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8288000.0,
+   "pos": 80,
+   "n": 154,
+   "top": 20,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 13.8,
+   "pos": 15,
+   "n": 154,
+   "top": 85,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 2.3,
+   "pos": 12,
+   "n": 143,
+   "top": 88,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 11.0,
+   "pos": 36,
+   "n": 154,
+   "top": 64,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

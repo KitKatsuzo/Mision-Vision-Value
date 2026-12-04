@@ -1,0 +1,63 @@
+{
+ "edinet": "E01303",
+ "name": "株式会社アーレスティ",
+ "kana": "カブシキガイシャアーレスティ",
+ "industry": "非鉄金属",
+ "sec": "5852",
+ "jcn": "7011201010490",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIGS",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 845.0,
+  "age": 43.0,
+  "tenure": 19.0,
+  "salary": 6542118.0,
+  "female_mgr": 5.2,
+  "roe": 6.65,
+  "equity_ratio": 41.1,
+  "revenue": 167092000000.0,
+  "growth": 43.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIGS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6542118.0,
+   "pos": 32,
+   "n": 26,
+   "top": 68,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 19.0,
+   "pos": 86,
+   "n": 26,
+   "top": 14,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 5.2,
+   "pos": 61,
+   "n": 24,
+   "top": 39,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 43.7,
+   "pos": 69,
+   "n": 27,
+   "top": 31,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

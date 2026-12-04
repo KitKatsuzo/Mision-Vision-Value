@@ -1,0 +1,63 @@
+{
+ "edinet": "E01554",
+ "name": "アネスト岩田株式会社",
+ "kana": "アネストイワタカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6381",
+ "jcn": "3020001043522",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YF9W",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 613.0,
+  "age": 42.6,
+  "tenure": 15.2,
+  "salary": 5949000.0,
+  "female_mgr": 6.1,
+  "roe": 11.0,
+  "equity_ratio": 68.0,
+  "revenue": 55909000000.0,
+  "growth": 32.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YF9W",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5949000.0,
+   "pos": 22,
+   "n": 159,
+   "top": 78,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 43,
+   "n": 159,
+   "top": 57,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 6.1,
+   "pos": 75,
+   "n": 130,
+   "top": 25,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 32.1,
+   "pos": 64,
+   "n": 159,
+   "top": 36,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

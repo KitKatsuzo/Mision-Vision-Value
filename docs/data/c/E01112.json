@@ -1,0 +1,63 @@
+{
+ "edinet": "E01112",
+ "name": "西川ゴム工業株式会社",
+ "kana": "ニシカワゴムコウギョウカブシキガイシャ",
+ "industry": "ゴム製品",
+ "sec": "5161",
+ "jcn": "8240001008325",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIPC",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1384.0,
+  "age": 45.3,
+  "tenure": 20.7,
+  "salary": 6734000.0,
+  "female_mgr": 3.6,
+  "roe": 12.5,
+  "equity_ratio": 59.6,
+  "revenue": 122138000000.0,
+  "growth": 44.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIPC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6734000.0,
+   "pos": 53,
+   "n": 16,
+   "top": 47,
+   "avg": 6515493.7
+  },
+  "tenure": {
+   "value": 20.7,
+   "pos": 100,
+   "n": 16,
+   "top": 1,
+   "avg": 16.3
+  },
+  "female_mgr": {
+   "value": 3.6,
+   "pos": 36,
+   "n": 15,
+   "top": 64,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 44.5,
+   "pos": 80,
+   "n": 16,
+   "top": 20,
+   "avg": 28.6
+  }
+ },
+ "check": {}
+}

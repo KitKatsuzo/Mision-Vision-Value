@@ -1,0 +1,63 @@
+{
+ "edinet": "E01583",
+ "name": "株式会社加藤製作所",
+ "kana": "カブシキガイシャカトウセイサクショ",
+ "industry": "機械",
+ "sec": "6390",
+ "jcn": "3010701002324",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YG4R",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 825.0,
+  "age": 40.9,
+  "tenure": 13.9,
+  "salary": 60010000.0,
+  "female_mgr": 1.5,
+  "roe": 10.4,
+  "equity_ratio": 45.98,
+  "revenue": 56335000000.0,
+  "growth": -11.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YG4R",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 60010000.0,
+   "pos": 100,
+   "n": 159,
+   "top": 1,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 13.9,
+   "pos": 25,
+   "n": 159,
+   "top": 75,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 1.5,
+   "pos": 12,
+   "n": 130,
+   "top": 88,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": -11.4,
+   "pos": 8,
+   "n": 159,
+   "top": 92,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

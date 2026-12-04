@@ -1,0 +1,63 @@
+{
+ "edinet": "E01275",
+ "name": "高砂鐵工株式会社",
+ "kana": "タカサゴテッコウカブシキガイシャ",
+ "industry": "鉄鋼",
+ "sec": "5458",
+ "jcn": "6011401003931",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH3H",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 130.0,
+  "age": 46.9,
+  "tenure": 18.4,
+  "salary": 6021943.0,
+  "female_mgr": 8.3,
+  "roe": 7.4,
+  "equity_ratio": 52.5,
+  "revenue": 12113000000.0,
+  "growth": 11.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH3H",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6021943.0,
+   "pos": 19,
+   "n": 33,
+   "top": 81,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 18.4,
+   "pos": 59,
+   "n": 33,
+   "top": 41,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 8.3,
+   "pos": 96,
+   "n": 27,
+   "top": 4,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": 11.8,
+   "pos": 75,
+   "n": 33,
+   "top": 25,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

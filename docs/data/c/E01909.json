@@ -1,0 +1,63 @@
+{
+ "edinet": "E01909",
+ "name": "ＣＫＤ株式会社",
+ "kana": "シーケーディカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6407",
+ "jcn": "6180001075968",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGB2",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 2389.0,
+  "age": 41.5,
+  "tenure": 16.7,
+  "salary": 7314449.0,
+  "female_mgr": 5.8,
+  "roe": 9.4,
+  "equity_ratio": 67.7,
+  "revenue": 157886000000.0,
+  "growth": 11.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGB2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7314449.0,
+   "pos": 68,
+   "n": 159,
+   "top": 32,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 16.7,
+   "pos": 64,
+   "n": 159,
+   "top": 36,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 5.8,
+   "pos": 71,
+   "n": 130,
+   "top": 29,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 11.0,
+   "pos": 33,
+   "n": 159,
+   "top": 67,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

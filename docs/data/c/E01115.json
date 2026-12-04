@@ -1,0 +1,63 @@
+{
+ "edinet": "E01115",
+ "name": "株式会社朝日ラバー",
+ "kana": "カブシキガイシャアサヒラバー",
+ "industry": "ゴム製品",
+ "sec": "5162",
+ "jcn": "9030001000319",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKQB",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 335.0,
+  "age": 42.7,
+  "tenure": 16.5,
+  "salary": 5736000.0,
+  "female_mgr": 9.1,
+  "roe": 3.21,
+  "equity_ratio": 51.6,
+  "revenue": 7852091000.0,
+  "growth": 11.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKQB",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5736000.0,
+   "pos": 20,
+   "n": 16,
+   "top": 80,
+   "avg": 6515493.7
+  },
+  "tenure": {
+   "value": 16.5,
+   "pos": 63,
+   "n": 16,
+   "top": 37,
+   "avg": 16.3
+  },
+  "female_mgr": {
+   "value": 9.1,
+   "pos": 100,
+   "n": 15,
+   "top": 1,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 11.8,
+   "pos": 27,
+   "n": 16,
+   "top": 73,
+   "avg": 28.6
+  }
+ },
+ "check": {}
+}

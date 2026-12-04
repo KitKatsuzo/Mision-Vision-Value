@@ -1,0 +1,63 @@
+{
+ "edinet": "E00053",
+ "name": "清水建設株式会社",
+ "kana": "シミズケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1803",
+ "jcn": "1010401013565",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDXD",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 11434.0,
+  "age": 43.7,
+  "tenure": 16.1,
+  "salary": 10431000.0,
+  "female_mgr": 5.7,
+  "roe": 13.8,
+  "equity_ratio": 36.8,
+  "revenue": 2057802000000.0,
+  "growth": 38.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDXD",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 10431000.0,
+   "pos": 85,
+   "n": 116,
+   "top": 15,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 16.1,
+   "pos": 50,
+   "n": 116,
+   "top": 50,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 5.7,
+   "pos": 88,
+   "n": 107,
+   "top": 12,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 38.8,
+   "pos": 75,
+   "n": 110,
+   "top": 25,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

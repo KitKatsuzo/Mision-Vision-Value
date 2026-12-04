@@ -1,0 +1,63 @@
+{
+ "edinet": "E00996",
+ "name": "ダイニック株式会社",
+ "kana": "ダイニックカブシキガイシャ",
+ "industry": "繊維製品",
+ "sec": "3551",
+ "jcn": "1130001001198",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFSH",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 611.0,
+  "age": 42.18,
+  "tenure": 17.36,
+  "salary": 6149442.0,
+  "female_mgr": 2.2,
+  "roe": 8.8,
+  "equity_ratio": 48.3,
+  "revenue": 44227158000.0,
+  "growth": 13.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFSH",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6149442.0,
+   "pos": 50,
+   "n": 37,
+   "top": 50,
+   "avg": 6018101.6
+  },
+  "tenure": {
+   "value": 17.36,
+   "pos": 47,
+   "n": 37,
+   "top": 53,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 2.2,
+   "pos": 6,
+   "n": 32,
+   "top": 94,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 13.6,
+   "pos": 53,
+   "n": 37,
+   "top": 47,
+   "avg": 14.6
+  }
+ },
+ "check": {}
+}

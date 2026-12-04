@@ -1,0 +1,63 @@
+{
+ "edinet": "E01571",
+ "name": "オルガノ株式会社",
+ "kana": "オルガノカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6368",
+ "jcn": "3010601025111",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YK07",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 1283.0,
+  "age": 43.7,
+  "tenure": 15.5,
+  "salary": 10366000.0,
+  "female_mgr": 5.0,
+  "roe": 21.5,
+  "equity_ratio": 63.6,
+  "revenue": 177654000000.0,
+  "growth": 58.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YK07",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 10366000.0,
+   "pos": 98,
+   "n": 159,
+   "top": 2,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.5,
+   "pos": 46,
+   "n": 159,
+   "top": 54,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 5.0,
+   "pos": 66,
+   "n": 130,
+   "top": 34,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 58.5,
+   "pos": 88,
+   "n": 159,
+   "top": 12,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

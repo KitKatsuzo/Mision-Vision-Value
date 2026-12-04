@@ -1,0 +1,63 @@
+{
+ "edinet": "E01100",
+ "name": "オカモト株式会社",
+ "kana": "オカモトカブシキガイシャ",
+ "industry": "ゴム製品",
+ "sec": "5122",
+ "jcn": "5010001000002",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHXH",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1134.0,
+  "age": 40.2,
+  "tenure": 16.1,
+  "salary": 6510000.0,
+  "female_mgr": 8.9,
+  "roe": 4.7,
+  "equity_ratio": 67.3,
+  "revenue": 108040000000.0,
+  "growth": 20.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHXH",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6510000.0,
+   "pos": 40,
+   "n": 16,
+   "top": 60,
+   "avg": 6515493.7
+  },
+  "tenure": {
+   "value": 16.1,
+   "pos": 53,
+   "n": 16,
+   "top": 47,
+   "avg": 16.3
+  },
+  "female_mgr": {
+   "value": 8.9,
+   "pos": 93,
+   "n": 15,
+   "top": 7,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 20.6,
+   "pos": 33,
+   "n": 16,
+   "top": 67,
+   "avg": 28.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00775",
+ "name": "イビデン株式会社",
+ "kana": "イビデンカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "4062",
+ "jcn": "6200001013231",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YC4B",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 4036.0,
+  "age": 40.2,
+  "tenure": 16.9,
+  "salary": 7663191.0,
+  "female_mgr": 2.5,
+  "roe": 12.25,
+  "equity_ratio": 57.27,
+  "revenue": 416201000000.0,
+  "growth": 3.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YC4B",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7663191.0,
+   "pos": 63,
+   "n": 149,
+   "top": 37,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.9,
+   "pos": 56,
+   "n": 149,
+   "top": 44,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 2.5,
+   "pos": 18,
+   "n": 132,
+   "top": 82,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 3.8,
+   "pos": 26,
+   "n": 150,
+   "top": 74,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

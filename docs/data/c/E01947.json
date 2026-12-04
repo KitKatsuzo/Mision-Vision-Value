@@ -1,0 +1,63 @@
+{
+ "edinet": "E01947",
+ "name": "マクセル株式会社",
+ "kana": "マクセルカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6810",
+ "jcn": "9120901001761",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJH7",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1286.0,
+  "age": 44.61,
+  "tenure": 18.82,
+  "salary": 7696374.0,
+  "female_mgr": 5.8,
+  "roe": 9.26,
+  "equity_ratio": 48.2,
+  "revenue": 129429000000.0,
+  "growth": -6.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJH7",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7696374.0,
+   "pos": 64,
+   "n": 149,
+   "top": 36,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 18.82,
+   "pos": 78,
+   "n": 149,
+   "top": 22,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 5.8,
+   "pos": 54,
+   "n": 132,
+   "top": 46,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": -6.4,
+   "pos": 9,
+   "n": 150,
+   "top": 91,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01774",
+ "name": "アンリツ株式会社",
+ "kana": "アンリツカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6754",
+ "jcn": "2021001021865",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH5E",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1734.0,
+  "age": 46.1,
+  "tenure": 21.3,
+  "salary": 7838000.0,
+  "female_mgr": 6.4,
+  "roe": 9.1,
+  "equity_ratio": 1036.92,
+  "revenue": 117462000000.0,
+  "growth": 11.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH5E",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7838000.0,
+   "pos": 67,
+   "n": 149,
+   "top": 33,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 21.3,
+   "pos": 95,
+   "n": 149,
+   "top": 5,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 6.4,
+   "pos": 65,
+   "n": 132,
+   "top": 35,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 11.5,
+   "pos": 36,
+   "n": 150,
+   "top": 64,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

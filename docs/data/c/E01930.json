@@ -1,0 +1,63 @@
+{
+ "edinet": "E01930",
+ "name": "西部電機株式会社",
+ "kana": "セイブデンキカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6144",
+ "jcn": "2290001036343",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YLBS",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 620.0,
+  "age": 39.4,
+  "tenure": 14.7,
+  "salary": 7702000.0,
+  "female_mgr": 4.2,
+  "roe": 10.9,
+  "equity_ratio": 67.8,
+  "revenue": 39265000000.0,
+  "growth": 49.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YLBS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7702000.0,
+   "pos": 79,
+   "n": 159,
+   "top": 21,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 14.7,
+   "pos": 37,
+   "n": 159,
+   "top": 63,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 4.2,
+   "pos": 53,
+   "n": 130,
+   "top": 47,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 49.2,
+   "pos": 82,
+   "n": 159,
+   "top": 18,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

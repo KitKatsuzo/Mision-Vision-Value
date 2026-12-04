@@ -1,0 +1,63 @@
+{
+ "edinet": "E01430",
+ "name": "アルインコ株式会社",
+ "kana": "アルインコカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5933",
+ "jcn": "3120901010347",
+ "latest": {
+  "end": "2026-03-20",
+  "doc": "S100YCY5",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 766.0,
+  "age": 40.8,
+  "tenure": 13.3,
+  "salary": 6993000.0,
+  "female_mgr": 7.6,
+  "roe": 5.4,
+  "equity_ratio": 45.8,
+  "revenue": 62632103000.0,
+  "growth": 13.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCY5",
+  "end": "2026-03-20"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6993000.0,
+   "pos": 75,
+   "n": 61,
+   "top": 25,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 13.3,
+   "pos": 10,
+   "n": 61,
+   "top": 90,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 7.6,
+   "pos": 87,
+   "n": 48,
+   "top": 13,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 13.3,
+   "pos": 52,
+   "n": 61,
+   "top": 48,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

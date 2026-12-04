@@ -1,0 +1,62 @@
+{
+ "edinet": "E00453",
+ "name": "石井食品株式会社",
+ "kana": "イシイショクヒンカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2894",
+ "jcn": "7040001016687",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YMHZ",
+  "submitted": "2026-06-29"
+ },
+ "metrics": {
+  "employees": 395.0,
+  "age": 42.9,
+  "tenure": 15.2,
+  "salary": 5520864.0,
+  "female_mgr": 30.4,
+  "equity_ratio": 46.6,
+  "revenue": 10979803000.0,
+  "growth": 24.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YMHZ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5520864.0,
+   "pos": 29,
+   "n": 101,
+   "top": 71,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 46,
+   "n": 101,
+   "top": 54,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 30.4,
+   "pos": 100,
+   "n": 95,
+   "top": 1,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 24.3,
+   "pos": 55,
+   "n": 102,
+   "top": 45,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

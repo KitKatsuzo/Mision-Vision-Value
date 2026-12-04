@@ -1,0 +1,63 @@
+{
+ "edinet": "E01979",
+ "name": "山一電機株式会社",
+ "kana": "ヤマイチデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6941",
+ "jcn": "4010801012065",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHIH",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 398.0,
+  "age": 43.9,
+  "tenure": 17.1,
+  "salary": 7868126.0,
+  "female_mgr": 2.4,
+  "roe": 21.1,
+  "equity_ratio": 73.6,
+  "revenue": 52698535000.0,
+  "growth": 33.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHIH",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7868126.0,
+   "pos": 69,
+   "n": 149,
+   "top": 31,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 17.1,
+   "pos": 60,
+   "n": 149,
+   "top": 40,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 2.4,
+   "pos": 17,
+   "n": 132,
+   "top": 83,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 33.2,
+   "pos": 70,
+   "n": 150,
+   "top": 30,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01239",
+ "name": "大同特殊鋼株式会社",
+ "kana": "ダイドウトクシュコウカブシキガイシャ",
+ "industry": "鉄鋼",
+ "sec": "5471",
+ "jcn": "6180001037514",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YNEC",
+  "submitted": "2026-06-30"
+ },
+ "metrics": {
+  "employees": 3370.0,
+  "age": 40.2,
+  "tenure": 17.9,
+  "salary": 8704000.0,
+  "female_mgr": 3.2,
+  "roe": 7.2,
+  "equity_ratio": 2364.55,
+  "revenue": 578129000000.0,
+  "growth": 9.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YNEC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8704000.0,
+   "pos": 91,
+   "n": 33,
+   "top": 9,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 17.9,
+   "pos": 50,
+   "n": 33,
+   "top": 50,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 3.2,
+   "pos": 62,
+   "n": 27,
+   "top": 38,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": 9.1,
+   "pos": 62,
+   "n": 33,
+   "top": 38,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

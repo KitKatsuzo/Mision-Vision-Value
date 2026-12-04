@@ -1,0 +1,63 @@
+{
+ "edinet": "E01857",
+ "name": "原田工業株式会社",
+ "kana": "ハラダコウギョウカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6904",
+ "jcn": "9010701008191",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJHN",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 246.0,
+  "age": 48.7,
+  "tenure": 18.0,
+  "salary": 6282205.0,
+  "female_mgr": 4.2,
+  "roe": 3.2,
+  "equity_ratio": 38.25,
+  "revenue": 42192309000.0,
+  "growth": 17.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJHN",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6282205.0,
+   "pos": 23,
+   "n": 149,
+   "top": 77,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 18.0,
+   "pos": 72,
+   "n": 149,
+   "top": 28,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 4.2,
+   "pos": 36,
+   "n": 132,
+   "top": 64,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 17.8,
+   "pos": 48,
+   "n": 150,
+   "top": 52,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

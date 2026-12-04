@@ -1,0 +1,63 @@
+{
+ "edinet": "E01350",
+ "name": "カナレ電気株式会社",
+ "kana": "カナレデンキカブシキガイシャ",
+ "industry": "非鉄金属",
+ "sec": "5819",
+ "jcn": "8180001067823",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRBT",
+  "submitted": "2026-03-18"
+ },
+ "metrics": {
+  "employees": 129.0,
+  "age": 48.8,
+  "tenure": 17.8,
+  "salary": 8083000.0,
+  "female_mgr": 14.2,
+  "roe": 6.49,
+  "equity_ratio": 90.4,
+  "revenue": 13114992000.0,
+  "growth": 30.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRBT",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8083000.0,
+   "pos": 76,
+   "n": 26,
+   "top": 24,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 17.8,
+   "pos": 64,
+   "n": 26,
+   "top": 36,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 14.2,
+   "pos": 96,
+   "n": 24,
+   "top": 4,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 30.7,
+   "pos": 46,
+   "n": 27,
+   "top": 54,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

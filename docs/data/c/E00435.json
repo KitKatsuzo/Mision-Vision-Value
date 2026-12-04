@@ -1,0 +1,63 @@
+{
+ "edinet": "E00435",
+ "name": "キッコーマン株式会社",
+ "kana": "キッコーマンカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2801",
+ "jcn": "2040001071167",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE5V",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 672.0,
+  "age": 43.1,
+  "tenure": 13.4,
+  "salary": 8210646.0,
+  "female_mgr": 13.3,
+  "roe": 11.5,
+  "equity_ratio": 605.4,
+  "revenue": 745539000000.0,
+  "growth": 44.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE5V",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8210646.0,
+   "pos": 79,
+   "n": 101,
+   "top": 21,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 13.4,
+   "pos": 22,
+   "n": 101,
+   "top": 78,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 13.3,
+   "pos": 72,
+   "n": 95,
+   "top": 28,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 44.4,
+   "pos": 84,
+   "n": 102,
+   "top": 16,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01268",
+ "name": "株式会社栗本鐵工所",
+ "kana": "カブシキガイシャクリモトテッコウショ",
+ "industry": "鉄鋼",
+ "sec": "5602",
+ "jcn": "1120001048991",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDW9",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1380.0,
+  "age": 45.7,
+  "tenure": 21.0,
+  "salary": 8419706.0,
+  "female_mgr": 1.0,
+  "roe": 7.4,
+  "equity_ratio": 60.7,
+  "revenue": 128126000000.0,
+  "growth": 20.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDW9",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8419706.0,
+   "pos": 88,
+   "n": 33,
+   "top": 12,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 21.0,
+   "pos": 97,
+   "n": 33,
+   "top": 3,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 1.0,
+   "pos": 12,
+   "n": 27,
+   "top": 88,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": 20.9,
+   "pos": 94,
+   "n": 33,
+   "top": 6,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

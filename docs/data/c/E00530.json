@@ -1,0 +1,63 @@
+{
+ "edinet": "E00530",
+ "name": "シキボウ株式会社",
+ "kana": "シキボウカブシキガイシャ",
+ "industry": "繊維製品",
+ "sec": "3109",
+ "jcn": "7120001077432",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGL9",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 674.0,
+  "age": 45.0,
+  "tenure": 12.7,
+  "salary": 5236000.0,
+  "female_mgr": 4.0,
+  "roe": 2.7,
+  "equity_ratio": 38.5,
+  "revenue": 44554000000.0,
+  "growth": 24.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGL9",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5236000.0,
+   "pos": 19,
+   "n": 37,
+   "top": 81,
+   "avg": 6018101.6
+  },
+  "tenure": {
+   "value": 12.7,
+   "pos": 11,
+   "n": 37,
+   "top": 89,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 4.0,
+   "pos": 10,
+   "n": 32,
+   "top": 90,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 24.9,
+   "pos": 69,
+   "n": 37,
+   "top": 31,
+   "avg": 14.6
+  }
+ },
+ "check": {}
+}

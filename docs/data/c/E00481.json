@@ -1,0 +1,63 @@
+{
+ "edinet": "E00481",
+ "name": "フジッコ株式会社",
+ "kana": "フジッコカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2908",
+ "jcn": "9140001010604",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YF97",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1062.0,
+  "age": 42.3,
+  "tenure": 18.3,
+  "salary": 5812000.0,
+  "female_mgr": 11.0,
+  "roe": 2.1,
+  "equity_ratio": 86.9,
+  "revenue": 55534000000.0,
+  "growth": 0.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YF97",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5812000.0,
+   "pos": 36,
+   "n": 101,
+   "top": 64,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 18.3,
+   "pos": 88,
+   "n": 101,
+   "top": 12,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 11.0,
+   "pos": 55,
+   "n": 95,
+   "top": 45,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 0.8,
+   "pos": 9,
+   "n": 102,
+   "top": 91,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

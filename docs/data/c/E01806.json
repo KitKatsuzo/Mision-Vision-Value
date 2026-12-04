@@ -1,0 +1,63 @@
+{
+ "edinet": "E01806",
+ "name": "山洋電気株式会社",
+ "kana": "サンヨウデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6516",
+ "jcn": "1013301004808",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCEQ",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 1169.0,
+  "age": 42.6,
+  "tenure": 16.4,
+  "salary": 6834000.0,
+  "female_mgr": 5.1,
+  "roe": 7.2,
+  "equity_ratio": 3602.66,
+  "revenue": 107346000000.0,
+  "growth": 6.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCEQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6834000.0,
+   "pos": 39,
+   "n": 149,
+   "top": 61,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.4,
+   "pos": 48,
+   "n": 149,
+   "top": 52,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 5.1,
+   "pos": 48,
+   "n": 132,
+   "top": 52,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 6.2,
+   "pos": 30,
+   "n": 150,
+   "top": 70,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

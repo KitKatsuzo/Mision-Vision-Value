@@ -1,0 +1,62 @@
+{
+ "edinet": "E01751",
+ "name": "株式会社オリジン",
+ "kana": "カブシキガイシャオリジン",
+ "industry": "電気機器",
+ "sec": "6513",
+ "jcn": "3013301003097",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJF6",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 575.0,
+  "age": 46.6,
+  "tenure": 18.9,
+  "salary": 6866000.0,
+  "female_mgr": 2.1,
+  "equity_ratio": 50.5,
+  "revenue": 26877854000.0,
+  "growth": -16.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJF6",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6866000.0,
+   "pos": 40,
+   "n": 149,
+   "top": 60,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 18.9,
+   "pos": 79,
+   "n": 149,
+   "top": 21,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 2.1,
+   "pos": 14,
+   "n": 132,
+   "top": 86,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": -16.9,
+   "pos": 5,
+   "n": 150,
+   "top": 95,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

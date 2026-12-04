@@ -1,0 +1,63 @@
+{
+ "edinet": "E01654",
+ "name": "ホシザキ株式会社",
+ "kana": "ホシザキカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6465",
+ "jcn": "4180001069484",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSOT",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 1157.0,
+  "age": 44.4,
+  "tenure": 17.1,
+  "salary": 7887459.0,
+  "female_mgr": 4.5,
+  "roe": 10.09,
+  "equity_ratio": 68.2,
+  "revenue": 485890000000.0,
+  "growth": 77.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSOT",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7887459.0,
+   "pos": 84,
+   "n": 159,
+   "top": 16,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 17.1,
+   "pos": 66,
+   "n": 159,
+   "top": 34,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 4.5,
+   "pos": 60,
+   "n": 130,
+   "top": 40,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 77.1,
+   "pos": 95,
+   "n": 159,
+   "top": 5,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

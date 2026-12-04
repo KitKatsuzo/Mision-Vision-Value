@@ -1,0 +1,63 @@
+{
+ "edinet": "E00765",
+ "name": "石原産業株式会社",
+ "kana": "イシハラサンギョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4028",
+ "jcn": "9120001048976",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIFO",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1130.0,
+  "age": 43.5,
+  "tenure": 17.7,
+  "salary": 7664000.0,
+  "female_mgr": 10.9,
+  "roe": 13.7,
+  "equity_ratio": 53.7,
+  "revenue": 154897000000.0,
+  "growth": 39.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIFO",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7664000.0,
+   "pos": 61,
+   "n": 154,
+   "top": 39,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 17.7,
+   "pos": 74,
+   "n": 154,
+   "top": 26,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 10.9,
+   "pos": 77,
+   "n": 143,
+   "top": 23,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 39.6,
+   "pos": 87,
+   "n": 154,
+   "top": 13,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

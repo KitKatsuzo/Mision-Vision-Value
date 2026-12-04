@@ -1,0 +1,63 @@
+{
+ "edinet": "E01332",
+ "name": "古河電気工業株式会社",
+ "kana": "フルカワデンキコウギョウカブシキガイシャ",
+ "industry": "非鉄金属",
+ "sec": "5801",
+ "jcn": "5010001008796",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCF0",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 4009.0,
+  "age": 43.4,
+  "tenure": 18.4,
+  "salary": 7494597.0,
+  "female_mgr": 6.3,
+  "roe": 19.12,
+  "equity_ratio": 39.1,
+  "revenue": 1307560000000.0,
+  "growth": 40.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCF0",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7494597.0,
+   "pos": 60,
+   "n": 26,
+   "top": 40,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 18.4,
+   "pos": 72,
+   "n": 26,
+   "top": 28,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 6.3,
+   "pos": 74,
+   "n": 24,
+   "top": 26,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 40.5,
+   "pos": 65,
+   "n": 27,
+   "top": 35,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01221",
+ "name": "岡本硝子株式会社",
+ "kana": "オカモトガラスカブシキガイシャ",
+ "industry": "精密機器",
+ "sec": "7746",
+ "jcn": "2040001065334",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YL4M",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 153.0,
+  "age": 48.6,
+  "tenure": 19.0,
+  "salary": 5789000.0,
+  "female_mgr": 9.6,
+  "roe": -6.7,
+  "equity_ratio": 30.1,
+  "revenue": 4731307000.0,
+  "growth": -6.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YL4M",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5789000.0,
+   "pos": 0,
+   "n": 7,
+   "top": 100,
+   "avg": 7270365.6
+  },
+  "tenure": {
+   "value": 19.0,
+   "pos": 83,
+   "n": 7,
+   "top": 17,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 9.6,
+   "pos": 40,
+   "n": 6,
+   "top": 60,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": -6.7,
+   "pos": 0,
+   "n": 7,
+   "top": 100,
+   "avg": 32.4
+  }
+ },
+ "check": {}
+}

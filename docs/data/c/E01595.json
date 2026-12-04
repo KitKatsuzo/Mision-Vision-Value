@@ -1,0 +1,63 @@
+{
+ "edinet": "E01595",
+ "name": "株式会社ジャノメ",
+ "kana": "カブシキガイシャジャノメ",
+ "industry": "機械",
+ "sec": "6445",
+ "jcn": "7010101008876",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCOS",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 409.0,
+  "age": 41.0,
+  "tenure": 14.3,
+  "salary": 6694033.0,
+  "female_mgr": 17.6,
+  "roe": 1.7,
+  "equity_ratio": 68.4,
+  "revenue": 38968000000.0,
+  "growth": -9.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCOS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6694033.0,
+   "pos": 43,
+   "n": 159,
+   "top": 57,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 14.3,
+   "pos": 31,
+   "n": 159,
+   "top": 69,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 17.6,
+   "pos": 98,
+   "n": 130,
+   "top": 2,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": -9.2,
+   "pos": 9,
+   "n": 159,
+   "top": 91,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

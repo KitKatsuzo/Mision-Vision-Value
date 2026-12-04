@@ -1,0 +1,55 @@
+{
+ "edinet": "E02016",
+ "name": "トミタ電機株式会社",
+ "kana": "トミタデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6898",
+ "jcn": "1270001000483",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100Y0O4",
+  "submitted": "2026-04-24"
+ },
+ "metrics": {
+  "employees": 34.0,
+  "age": 48.7,
+  "tenure": 23.8,
+  "salary": 3877074.0,
+  "roe": 3.16,
+  "equity_ratio": 85.4,
+  "revenue": 1603226000.0,
+  "growth": -12.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y0O4",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 3877074.0,
+   "pos": 0,
+   "n": 149,
+   "top": 100,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 23.8,
+   "pos": 99,
+   "n": 149,
+   "top": 1,
+   "avg": 16.5
+  },
+  "growth": {
+   "value": -12.3,
+   "pos": 5,
+   "n": 150,
+   "top": 95,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

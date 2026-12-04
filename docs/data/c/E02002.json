@@ -1,0 +1,63 @@
+{
+ "edinet": "E02002",
+ "name": "未来工業株式会社",
+ "kana": "ミライコウギョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "7931",
+ "jcn": "3200001014926",
+ "latest": {
+  "end": "2026-03-20",
+  "doc": "S100YBKG",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 845.0,
+  "age": 47.0,
+  "tenure": 23.0,
+  "salary": 6577764.0,
+  "female_mgr": 2.4,
+  "roe": 8.7,
+  "equity_ratio": 80.7,
+  "revenue": 45673000000.0,
+  "growth": 23.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBKG",
+  "end": "2026-03-20"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6577764.0,
+   "pos": 31,
+   "n": 154,
+   "top": 69,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 23.0,
+   "pos": 99,
+   "n": 154,
+   "top": 1,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 2.4,
+   "pos": 13,
+   "n": 143,
+   "top": 87,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 23.8,
+   "pos": 68,
+   "n": 154,
+   "top": 32,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

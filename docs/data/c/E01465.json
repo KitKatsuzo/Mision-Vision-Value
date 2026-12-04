@@ -1,0 +1,63 @@
+{
+ "edinet": "E01465",
+ "name": "株式会社マルマエ",
+ "kana": "カブシキガイシャマルマエ",
+ "industry": "機械",
+ "sec": "6264",
+ "jcn": "2340001011885",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZJGF",
+  "submitted": "2026-11-24"
+ },
+ "metrics": {
+  "employees": 243.0,
+  "age": 40.1,
+  "tenure": 9.2,
+  "salary": 5800000.0,
+  "female_mgr": 15.0,
+  "roe": 27.7,
+  "equity_ratio": 53.5,
+  "revenue": 20434000000.0,
+  "growth": 138.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZJGF",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5800000.0,
+   "pos": 20,
+   "n": 159,
+   "top": 80,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 9.2,
+   "pos": 4,
+   "n": 159,
+   "top": 96,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 15.0,
+   "pos": 97,
+   "n": 130,
+   "top": 3,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 138.0,
+   "pos": 100,
+   "n": 159,
+   "top": 1,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

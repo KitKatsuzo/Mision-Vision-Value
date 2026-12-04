@@ -1,0 +1,63 @@
+{
+ "edinet": "E01247",
+ "name": "株式会社ヨドコウ",
+ "kana": "カブシキガイシャヨドコウ",
+ "industry": "鉄鋼",
+ "sec": "5451",
+ "jcn": "4120001077591",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEVQ",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 1228.0,
+  "age": 42.5,
+  "tenure": 20.8,
+  "salary": 7822251.0,
+  "female_mgr": 2.9,
+  "roe": 8.8,
+  "equity_ratio": 76.0,
+  "revenue": 195373000000.0,
+  "growth": -3.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEVQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7822251.0,
+   "pos": 72,
+   "n": 33,
+   "top": 28,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 20.8,
+   "pos": 94,
+   "n": 33,
+   "top": 6,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 2.9,
+   "pos": 58,
+   "n": 27,
+   "top": 42,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": -3.1,
+   "pos": 19,
+   "n": 33,
+   "top": 81,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

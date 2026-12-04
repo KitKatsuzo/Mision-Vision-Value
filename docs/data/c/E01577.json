@@ -1,0 +1,54 @@
+{
+ "edinet": "E01577",
+ "name": "レイズネクスト株式会社",
+ "kana": "レイズネクストカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "6379",
+ "jcn": "3020001017402",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDME",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 1704.0,
+  "age": 42.0,
+  "tenure": 15.4,
+  "salary": 9750000.0,
+  "female_mgr": 2.3,
+  "roe": 11.9,
+  "equity_ratio": 75.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDME",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9750000.0,
+   "pos": 76,
+   "n": 116,
+   "top": 24,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 15.4,
+   "pos": 37,
+   "n": 116,
+   "top": 63,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 2.3,
+   "pos": 37,
+   "n": 107,
+   "top": 63,
+   "avg": 3.5
+  }
+ },
+ "check": {}
+}

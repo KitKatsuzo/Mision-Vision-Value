@@ -1,0 +1,63 @@
+{
+ "edinet": "E01686",
+ "name": "株式会社コンセック",
+ "kana": "カブシキガイシャコンセック",
+ "industry": "卸売業",
+ "sec": "9895",
+ "jcn": "8240001003540",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI0I",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 198.0,
+  "age": 46.3,
+  "tenure": 18.6,
+  "salary": 4922653.0,
+  "female_mgr": 3.0,
+  "roe": -1.8,
+  "equity_ratio": 64.0,
+  "revenue": 9889984000.0,
+  "growth": -1.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI0I",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 4922653.0,
+   "pos": 17,
+   "n": 13,
+   "top": 83,
+   "avg": 6549515.5
+  },
+  "tenure": {
+   "value": 18.6,
+   "pos": 100,
+   "n": 13,
+   "top": 1,
+   "avg": 13.3
+  },
+  "female_mgr": {
+   "value": 3.0,
+   "pos": 30,
+   "n": 11,
+   "top": 70,
+   "avg": 10.8
+  },
+  "growth": {
+   "value": -1.9,
+   "pos": 25,
+   "n": 13,
+   "top": 75,
+   "avg": 13.3
+  }
+ },
+ "check": {}
+}

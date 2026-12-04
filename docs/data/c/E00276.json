@@ -1,0 +1,63 @@
+{
+ "edinet": "E00276",
+ "name": "日本乾溜工業株式会社",
+ "kana": "ニホンカンリユウコウギヨウカブシキガイシヤ",
+ "industry": "建設業",
+ "sec": "1771",
+ "jcn": "1290001028382",
+ "latest": {
+  "end": "2025-09-30",
+  "doc": "S100XB9B",
+  "submitted": "2025-12-18"
+ },
+ "metrics": {
+  "employees": 213.0,
+  "age": 46.0,
+  "tenure": 14.0,
+  "salary": 5903572.0,
+  "female_mgr": 5.2,
+  "roe": 5.7,
+  "equity_ratio": 66.5,
+  "revenue": 17594435000.0,
+  "growth": -2.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XB9B",
+  "end": "2025-09-30"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5903572.0,
+   "pos": 4,
+   "n": 116,
+   "top": 96,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 14.0,
+   "pos": 19,
+   "n": 116,
+   "top": 81,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 5.2,
+   "pos": 81,
+   "n": 107,
+   "top": 19,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": -2.5,
+   "pos": 7,
+   "n": 110,
+   "top": 93,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

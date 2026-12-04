@@ -1,0 +1,63 @@
+{
+ "edinet": "E00064",
+ "name": "松井建設株式会社",
+ "kana": "マツイケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1810",
+ "jcn": "7010001034956",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHYW",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 742.0,
+  "age": 44.0,
+  "tenure": 19.4,
+  "salary": 8377425.0,
+  "female_mgr": 2.0,
+  "roe": 8.1,
+  "equity_ratio": 65.1,
+  "revenue": 96037000000.0,
+  "growth": 16.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHYW",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8377425.0,
+   "pos": 47,
+   "n": 116,
+   "top": 53,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 19.4,
+   "pos": 93,
+   "n": 116,
+   "top": 7,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 2.0,
+   "pos": 31,
+   "n": 107,
+   "top": 69,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 16.5,
+   "pos": 26,
+   "n": 110,
+   "top": 74,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

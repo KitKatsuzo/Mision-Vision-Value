@@ -1,0 +1,63 @@
+{
+ "edinet": "E01451",
+ "name": "株式会社稲葉製作所",
+ "kana": "カブシキガイシャイナバセイサクショ",
+ "industry": "金属製品",
+ "sec": "3421",
+ "jcn": "8010801001097",
+ "latest": {
+  "end": "2026-07-31",
+  "doc": "S100Z9XX",
+  "submitted": "2026-10-27"
+ },
+ "metrics": {
+  "employees": 839.0,
+  "age": 42.0,
+  "tenure": 19.0,
+  "salary": 6417144.0,
+  "female_mgr": 0.0,
+  "roe": 3.5,
+  "equity_ratio": 74.0,
+  "revenue": 41468624000.0,
+  "growth": 5.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z9XX",
+  "end": "2026-07-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6417144.0,
+   "pos": 53,
+   "n": 61,
+   "top": 47,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 19.0,
+   "pos": 78,
+   "n": 61,
+   "top": 22,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 5,
+   "n": 48,
+   "top": 95,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 5.9,
+   "pos": 32,
+   "n": 61,
+   "top": 68,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

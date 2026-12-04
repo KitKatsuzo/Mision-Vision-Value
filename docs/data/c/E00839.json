@@ -1,0 +1,63 @@
+{
+ "edinet": "E00839",
+ "name": "児玉化学工業株式会社",
+ "kana": "コダマカガクコウギョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4222",
+ "jcn": "5010501016027",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YLN8",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 185.0,
+  "age": 46.7,
+  "tenure": 16.1,
+  "salary": 5200000.0,
+  "female_mgr": 4.5,
+  "roe": 82.8,
+  "equity_ratio": 42.3,
+  "revenue": 82707775000.0,
+  "growth": 455.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YLN8",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5200000.0,
+   "pos": 4,
+   "n": 154,
+   "top": 96,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 16.1,
+   "pos": 44,
+   "n": 154,
+   "top": 56,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 4.5,
+   "pos": 32,
+   "n": 143,
+   "top": 68,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 455.7,
+   "pos": 100,
+   "n": 154,
+   "top": 1,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

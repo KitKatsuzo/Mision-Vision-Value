@@ -1,0 +1,63 @@
+{
+ "edinet": "E01081",
+ "name": "ＪＸ金属株式会社",
+ "kana": "ジェイエックスキンゾクカブシキガイシャ",
+ "industry": "非鉄金属",
+ "sec": "5016",
+ "jcn": "2010001133878",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YINW",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 3250.0,
+  "age": 41.5,
+  "tenure": 12.9,
+  "salary": 8308817.0,
+  "female_mgr": 3.2,
+  "roe": 15.6,
+  "equity_ratio": 784.44,
+  "revenue": 461843000000.0,
+  "growth": 52.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YINW",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8308817.0,
+   "pos": 80,
+   "n": 26,
+   "top": 20,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 12.9,
+   "pos": 12,
+   "n": 26,
+   "top": 88,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 3.2,
+   "pos": 35,
+   "n": 24,
+   "top": 65,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 52.7,
+   "pos": 81,
+   "n": 27,
+   "top": 19,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

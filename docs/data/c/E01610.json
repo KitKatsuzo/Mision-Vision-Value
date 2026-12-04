@@ -1,0 +1,63 @@
+{
+ "edinet": "E01610",
+ "name": "酒井重工業株式会社",
+ "kana": "サカイジュウコウギョウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6358",
+ "jcn": "1010401011081",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKE1",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 317.0,
+  "age": 39.0,
+  "tenure": 13.0,
+  "salary": 6188516.0,
+  "female_mgr": 2.6,
+  "roe": 5.7,
+  "equity_ratio": 71.9,
+  "revenue": 27541409000.0,
+  "growth": 3.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKE1",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6188516.0,
+   "pos": 27,
+   "n": 159,
+   "top": 73,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 13.0,
+   "pos": 16,
+   "n": 159,
+   "top": 84,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 2.6,
+   "pos": 29,
+   "n": 130,
+   "top": 71,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 3.5,
+   "pos": 20,
+   "n": 159,
+   "top": 80,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

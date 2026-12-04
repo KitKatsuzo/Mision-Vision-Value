@@ -1,0 +1,63 @@
+{
+ "edinet": "E01667",
+ "name": "株式会社小森コーポレーション",
+ "kana": "カブシキガイシャコモリコーポレーション",
+ "industry": "機械",
+ "sec": "6349",
+ "jcn": "9010601010719",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCBI",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 1098.0,
+  "age": 42.93,
+  "tenure": 17.95,
+  "salary": 7406383.0,
+  "female_mgr": 2.3,
+  "roe": 6.2,
+  "equity_ratio": 69.0,
+  "revenue": 118611000000.0,
+  "growth": 35.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCBI",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7406383.0,
+   "pos": 72,
+   "n": 159,
+   "top": 28,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 17.95,
+   "pos": 75,
+   "n": 159,
+   "top": 25,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 2.3,
+   "pos": 23,
+   "n": 130,
+   "top": 77,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 35.4,
+   "pos": 68,
+   "n": 159,
+   "top": 32,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

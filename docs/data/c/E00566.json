@@ -1,0 +1,62 @@
+{
+ "edinet": "E00566",
+ "name": "株式会社北紡",
+ "kana": "カブシキガイシャキタボウ",
+ "industry": "繊維製品",
+ "sec": "3409",
+ "jcn": "5220001002217",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKBG",
+  "submitted": "2026-06-29"
+ },
+ "metrics": {
+  "employees": 54.0,
+  "age": 45.16,
+  "tenure": 12.63,
+  "salary": 3555723.0,
+  "female_mgr": 25.0,
+  "equity_ratio": 54.7,
+  "revenue": 1506005000.0,
+  "growth": 81.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKBG",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 3555723.0,
+   "pos": 0,
+   "n": 37,
+   "top": 100,
+   "avg": 6018101.6
+  },
+  "tenure": {
+   "value": 12.63,
+   "pos": 8,
+   "n": 37,
+   "top": 92,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 25.0,
+   "pos": 85,
+   "n": 32,
+   "top": 15,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 81.3,
+   "pos": 100,
+   "n": 37,
+   "top": 1,
+   "avg": 14.6
+  }
+ },
+ "check": {}
+}

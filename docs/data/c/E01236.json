@@ -1,0 +1,63 @@
+{
+ "edinet": "E01236",
+ "name": "日本鋳造株式会社",
+ "kana": "ニッポンチュウゾウカブシキガイシャ",
+ "industry": "鉄鋼",
+ "sec": "5609",
+ "jcn": "8020001074100",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGG5",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 285.0,
+  "age": 42.7,
+  "tenure": 13.9,
+  "salary": 5850000.0,
+  "female_mgr": 2.8,
+  "roe": 1.32,
+  "equity_ratio": 54.23,
+  "revenue": 12290000000.0,
+  "growth": 1.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGG5",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5850000.0,
+   "pos": 9,
+   "n": 33,
+   "top": 91,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 13.9,
+   "pos": 6,
+   "n": 33,
+   "top": 94,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 2.8,
+   "pos": 54,
+   "n": 27,
+   "top": 46,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": 1.5,
+   "pos": 34,
+   "n": 33,
+   "top": 66,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

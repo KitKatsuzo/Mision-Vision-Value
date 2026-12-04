@@ -1,0 +1,63 @@
+{
+ "edinet": "E01379",
+ "name": "リョービ株式会社",
+ "kana": "リョービカブシキガイシャ",
+ "industry": "非鉄金属",
+ "sec": "5851",
+ "jcn": "8240001034478",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XT40",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 1684.0,
+  "age": 42.7,
+  "tenure": 18.5,
+  "salary": 7200138.0,
+  "female_mgr": 8.9,
+  "roe": 6.4,
+  "equity_ratio": 52.2,
+  "revenue": 309111000000.0,
+  "growth": 56.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XT40",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7200138.0,
+   "pos": 40,
+   "n": 26,
+   "top": 60,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 18.5,
+   "pos": 76,
+   "n": 26,
+   "top": 24,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 8.9,
+   "pos": 87,
+   "n": 24,
+   "top": 13,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 56.1,
+   "pos": 85,
+   "n": 27,
+   "top": 15,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

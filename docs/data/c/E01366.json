@@ -1,0 +1,63 @@
+{
+ "edinet": "E01366",
+ "name": "中国工業株式会社",
+ "kana": "チュウゴクコウギョウカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5974",
+ "jcn": "6240001006578",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHRE",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 260.0,
+  "age": 45.5,
+  "tenure": 21.5,
+  "salary": 5582000.0,
+  "female_mgr": 2.4,
+  "roe": 5.51,
+  "equity_ratio": 45.89,
+  "revenue": 13752000000.0,
+  "growth": 6.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHRE",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5582000.0,
+   "pos": 22,
+   "n": 61,
+   "top": 78,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 21.5,
+   "pos": 97,
+   "n": 61,
+   "top": 3,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 2.4,
+   "pos": 34,
+   "n": 48,
+   "top": 66,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 6.9,
+   "pos": 35,
+   "n": 61,
+   "top": 65,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

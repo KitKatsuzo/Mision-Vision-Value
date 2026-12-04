@@ -1,0 +1,112 @@
+{
+ "edinet": "E00010",
+ "name": "株式会社ホーブ",
+ "kana": "カブシキガイシャホーブ",
+ "industry": "水産・農林業",
+ "sec": "1382",
+ "jcn": "9450001002677",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z3MP",
+  "submitted": "2026-09-28"
+ },
+ "metrics": {
+  "employees": 27.0,
+  "age": 43.7,
+  "tenure": 13.9,
+  "salary": 4543032.0,
+  "equity_ratio": 62.9,
+  "revenue": 2372498000.0,
+  "growth": -8.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "バイオテクノロジーをラボラトリーからフィールドへ",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "消費者とともに日本の農業を考え、農業活性化の一助を担う",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "バイオテクノロジー技術を北海道の大地に根付かせよう",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "農業生産者と消費者をつなぐかけ橋となり",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "doc": "S100Z3MP",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 4543032.0,
+   "pos": 0,
+   "n": 10,
+   "top": 100,
+   "avg": 6469676.5
+  },
+  "tenure": {
+   "value": 13.9,
+   "pos": 44,
+   "n": 10,
+   "top": 56,
+   "avg": 14.1
+  },
+  "growth": {
+   "value": -8.9,
+   "pos": 0,
+   "n": 10,
+   "top": 100,
+   "avg": 23.6
+  }
+ },
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-8.9%",
+     "avg": "23.6%",
+     "pos": 0,
+     "n": 10,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

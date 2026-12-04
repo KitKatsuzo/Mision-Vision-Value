@@ -1,0 +1,63 @@
+{
+ "edinet": "E01051",
+ "name": "東洋合成工業株式会社",
+ "kana": "トウヨウゴウセイコウギョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4970",
+ "jcn": "6040001027017",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGHH",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 972.0,
+  "age": 37.0,
+  "tenure": 10.2,
+  "salary": 6746293.0,
+  "female_mgr": 6.0,
+  "roe": 10.3,
+  "equity_ratio": 41.0,
+  "revenue": 41956000000.0,
+  "growth": 26.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGHH",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6746293.0,
+   "pos": 35,
+   "n": 154,
+   "top": 65,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 10.2,
+   "pos": 4,
+   "n": 154,
+   "top": 96,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 6.0,
+   "pos": 50,
+   "n": 143,
+   "top": 50,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 26.6,
+   "pos": 73,
+   "n": 154,
+   "top": 27,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

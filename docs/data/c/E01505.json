@@ -1,0 +1,63 @@
+{
+ "edinet": "E01505",
+ "name": "ユニオンツール株式会社",
+ "kana": "ユニオンツールカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6278",
+ "jcn": "5010701010077",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSU7",
+  "submitted": "2026-03-24"
+ },
+ "metrics": {
+  "employees": 905.0,
+  "age": 42.2,
+  "tenure": 19.2,
+  "salary": 7144882.0,
+  "female_mgr": 9.9,
+  "roe": 8.0,
+  "equity_ratio": 90.7,
+  "revenue": 40165000000.0,
+  "growth": 42.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSU7",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7144882.0,
+   "pos": 65,
+   "n": 159,
+   "top": 35,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 19.2,
+   "pos": 85,
+   "n": 159,
+   "top": 15,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 9.9,
+   "pos": 90,
+   "n": 130,
+   "top": 10,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 42.6,
+   "pos": 77,
+   "n": 159,
+   "top": 23,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01493",
+ "name": "株式会社岡本工作機械製作所",
+ "kana": "カブシキガイシャオカモトコウサクキカイセイサクショ",
+ "industry": "機械",
+ "sec": "6125",
+ "jcn": "7070001009787",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKCW",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 504.0,
+  "age": 42.6,
+  "tenure": 15.8,
+  "salary": 6200000.0,
+  "female_mgr": 1.7,
+  "roe": 2.97,
+  "equity_ratio": 63.47,
+  "revenue": 42513000000.0,
+  "growth": 13.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKCW",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6200000.0,
+   "pos": 28,
+   "n": 159,
+   "top": 72,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 49,
+   "n": 159,
+   "top": 51,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 1.7,
+   "pos": 14,
+   "n": 130,
+   "top": 86,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 13.2,
+   "pos": 37,
+   "n": 159,
+   "top": 63,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

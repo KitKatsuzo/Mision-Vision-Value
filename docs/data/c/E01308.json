@@ -1,0 +1,63 @@
+{
+ "edinet": "E01308",
+ "name": "東邦亜鉛株式会社",
+ "kana": "トウホウアエンカブシキガイシャ",
+ "industry": "非鉄金属",
+ "sec": "5707",
+ "jcn": "9010001034863",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI2P",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 329.0,
+  "age": 47.5,
+  "tenure": 21.9,
+  "salary": 6195000.0,
+  "female_mgr": 8.0,
+  "roe": 40.37,
+  "equity_ratio": 13.76,
+  "revenue": 125550000000.0,
+  "growth": 1.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI2P",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6195000.0,
+   "pos": 24,
+   "n": 26,
+   "top": 76,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 21.9,
+   "pos": 100,
+   "n": 26,
+   "top": 1,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 8.0,
+   "pos": 83,
+   "n": 24,
+   "top": 17,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 1.0,
+   "pos": 8,
+   "n": 27,
+   "top": 92,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

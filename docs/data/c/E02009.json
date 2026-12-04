@@ -1,0 +1,63 @@
+{
+ "edinet": "E02009",
+ "name": "イリソ電子工業株式会社",
+ "kana": "イリソデンシコウギョウカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6908",
+ "jcn": "1020001053696",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100Z57M",
+  "submitted": "2026-09-30"
+ },
+ "metrics": {
+  "employees": 588.0,
+  "age": 41.3,
+  "tenure": 11.4,
+  "salary": 6999000.0,
+  "female_mgr": 1.2,
+  "roe": 3.6,
+  "equity_ratio": 78.6,
+  "revenue": 61961000000.0,
+  "growth": 41.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z57M",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6999000.0,
+   "pos": 45,
+   "n": 149,
+   "top": 55,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 11.4,
+   "pos": 8,
+   "n": 149,
+   "top": 92,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 1.2,
+   "pos": 6,
+   "n": 132,
+   "top": 94,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 41.3,
+   "pos": 81,
+   "n": 150,
+   "top": 19,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

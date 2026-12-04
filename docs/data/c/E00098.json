@@ -1,0 +1,63 @@
+{
+ "edinet": "E00098",
+ "name": "ライト工業株式会社",
+ "kana": "ライトコウギョウカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1926",
+ "jcn": "7010001008811",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIK2",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1028.0,
+  "age": 44.3,
+  "tenure": 17.5,
+  "salary": 9401000.0,
+  "female_mgr": 4.1,
+  "roe": 14.0,
+  "equity_ratio": 71.5,
+  "revenue": 139216000000.0,
+  "growth": 27.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIK2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9401000.0,
+   "pos": 69,
+   "n": 116,
+   "top": 31,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 17.5,
+   "pos": 67,
+   "n": 116,
+   "top": 33,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.1,
+   "pos": 60,
+   "n": 107,
+   "top": 40,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 27.1,
+   "pos": 51,
+   "n": 110,
+   "top": 49,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

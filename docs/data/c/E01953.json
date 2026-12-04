@@ -1,0 +1,63 @@
+{
+ "edinet": "E01953",
+ "name": "ローム株式会社",
+ "kana": "ロームカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6963",
+ "jcn": "9130001000052",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YF41",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 4199.0,
+  "age": 42.4,
+  "tenure": 14.0,
+  "salary": 8035000.0,
+  "female_mgr": 1.5,
+  "roe": -19.2,
+  "equity_ratio": 59.1,
+  "revenue": 481148000000.0,
+  "growth": 6.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YF41",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8035000.0,
+   "pos": 71,
+   "n": 149,
+   "top": 29,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 14.0,
+   "pos": 17,
+   "n": 149,
+   "top": 83,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 1.5,
+   "pos": 10,
+   "n": 132,
+   "top": 90,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 6.4,
+   "pos": 30,
+   "n": 150,
+   "top": 70,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

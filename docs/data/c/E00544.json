@@ -1,0 +1,63 @@
+{
+ "edinet": "E00544",
+ "name": "日清紡ホールディングス株式会社",
+ "kana": "ニッシンボウホールディングスカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "3105",
+ "jcn": "6010001034882",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XT05",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 175.0,
+  "age": 43.2,
+  "tenure": 17.7,
+  "salary": 7587846.0,
+  "female_mgr": 11.8,
+  "roe": 5.0,
+  "equity_ratio": 43.0,
+  "revenue": 502339000000.0,
+  "growth": -1.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XT05",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7587846.0,
+   "pos": 61,
+   "n": 149,
+   "top": 39,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 17.7,
+   "pos": 68,
+   "n": 149,
+   "top": 32,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 11.8,
+   "pos": 89,
+   "n": 132,
+   "top": 11,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": -1.6,
+   "pos": 15,
+   "n": 150,
+   "top": 85,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

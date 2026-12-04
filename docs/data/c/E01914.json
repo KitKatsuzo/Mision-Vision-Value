@@ -1,0 +1,63 @@
+{
+ "edinet": "E01914",
+ "name": "株式会社村田製作所",
+ "kana": "カブシキガイシャムラタセイサクショ",
+ "industry": "電気機器",
+ "sec": "6981",
+ "jcn": "4130001030475",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHPY",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 11174.0,
+  "age": 40.5,
+  "tenure": 14.4,
+  "salary": 8382000.0,
+  "female_mgr": 4.4,
+  "roe": 8.8,
+  "equity_ratio": 1493.58,
+  "revenue": 1830856000000.0,
+  "growth": 1.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHPY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8382000.0,
+   "pos": 78,
+   "n": 149,
+   "top": 22,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 14.4,
+   "pos": 20,
+   "n": 149,
+   "top": 80,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 4.4,
+   "pos": 40,
+   "n": 132,
+   "top": 60,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 1.0,
+   "pos": 19,
+   "n": 150,
+   "top": 81,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00026",
+ "name": "日本精鉱株式会社",
+ "kana": "ニホンセイコウカブシキガイシャ",
+ "industry": "非鉄金属",
+ "sec": "5729",
+ "jcn": "2011101016386",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIW1",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 86.0,
+  "age": 44.5,
+  "tenure": 16.8,
+  "salary": 7922245.0,
+  "female_mgr": 7.1,
+  "roe": 30.8,
+  "equity_ratio": 62.5,
+  "revenue": 40866654000.0,
+  "growth": 139.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIW1",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7922245.0,
+   "pos": 68,
+   "n": 26,
+   "top": 32,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 16.8,
+   "pos": 48,
+   "n": 26,
+   "top": 52,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 7.1,
+   "pos": 78,
+   "n": 24,
+   "top": 22,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 139.0,
+   "pos": 96,
+   "n": 27,
+   "top": 4,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

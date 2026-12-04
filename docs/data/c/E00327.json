@@ -1,0 +1,63 @@
+{
+ "edinet": "E00327",
+ "name": "株式会社ウエストホールディングス",
+ "kana": "カブシキガイシャウエストホールディングス",
+ "industry": "建設業",
+ "sec": "1407",
+ "jcn": "9240001016913",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZJ3R",
+  "submitted": "2026-11-24"
+ },
+ "metrics": {
+  "employees": 33.0,
+  "age": 45.0,
+  "tenure": 11.5,
+  "salary": 7351588000000.0,
+  "female_mgr": 4.1,
+  "roe": 20.7,
+  "equity_ratio": 25.3,
+  "revenue": 56649000000.0,
+  "growth": -15.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZJ3R",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7351588000000.0,
+   "pos": 100,
+   "n": 116,
+   "top": 1,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 11.5,
+   "pos": 6,
+   "n": 116,
+   "top": 94,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.1,
+   "pos": 60,
+   "n": 107,
+   "top": 40,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": -15.7,
+   "pos": 2,
+   "n": 110,
+   "top": 98,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

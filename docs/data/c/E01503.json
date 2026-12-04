@@ -1,0 +1,63 @@
+{
+ "edinet": "E01503",
+ "name": "富士精工株式会社",
+ "kana": "フジセイコウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6142",
+ "jcn": "5180301019188",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y6NR",
+  "submitted": "2026-05-27"
+ },
+ "metrics": {
+  "employees": 390.0,
+  "age": 43.8,
+  "tenure": 21.4,
+  "salary": 6097729.0,
+  "female_mgr": 2.7,
+  "roe": 3.5,
+  "equity_ratio": 73.4,
+  "revenue": 20465054000.0,
+  "growth": 1.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y6NR",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6097729.0,
+   "pos": 26,
+   "n": 159,
+   "top": 74,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 21.4,
+   "pos": 97,
+   "n": 159,
+   "top": 3,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 2.7,
+   "pos": 32,
+   "n": 130,
+   "top": 68,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 1.8,
+   "pos": 17,
+   "n": 159,
+   "top": 83,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

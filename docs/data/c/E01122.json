@@ -1,0 +1,63 @@
+{
+ "edinet": "E01122",
+ "name": "ＡＧＣ株式会社",
+ "kana": "エイジーシーカブシキガイシャ",
+ "industry": "ガラス・土石製品",
+ "sec": "5201",
+ "jcn": "2010001008650",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSTU",
+  "submitted": "2026-03-24"
+ },
+ "metrics": {
+  "employees": 8122.0,
+  "age": 43.4,
+  "tenure": 17.0,
+  "salary": 9053185.0,
+  "female_mgr": 6.2,
+  "roe": 4.74,
+  "equity_ratio": 7003.63,
+  "revenue": 2058832000000.0,
+  "growth": 21.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSTU",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9053185.0,
+   "pos": 93,
+   "n": 46,
+   "top": 7,
+   "avg": 6799936.5
+  },
+  "tenure": {
+   "value": 17.0,
+   "pos": 56,
+   "n": 46,
+   "top": 44,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 6.2,
+   "pos": 68,
+   "n": 41,
+   "top": 32,
+   "avg": 5.5
+  },
+  "growth": {
+   "value": 21.3,
+   "pos": 49,
+   "n": 48,
+   "top": 51,
+   "avg": 23.1
+  }
+ },
+ "check": {}
+}

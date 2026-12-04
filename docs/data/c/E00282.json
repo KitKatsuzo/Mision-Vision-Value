@@ -1,0 +1,63 @@
+{
+ "edinet": "E00282",
+ "name": "工藤建設株式会社",
+ "kana": "クドウケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1764",
+ "jcn": "5020001011279",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z4DE",
+  "submitted": "2026-09-28"
+ },
+ "metrics": {
+  "employees": 745.0,
+  "age": 43.9,
+  "tenure": 7.7,
+  "salary": 5134276.0,
+  "female_mgr": 25.2,
+  "roe": 9.3,
+  "equity_ratio": 27.0,
+  "revenue": 24619798000.0,
+  "growth": 44.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z4DE",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5134276.0,
+   "pos": 0,
+   "n": 116,
+   "top": 100,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 7.7,
+   "pos": 2,
+   "n": 116,
+   "top": 98,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 25.2,
+   "pos": 100,
+   "n": 107,
+   "top": 1,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 44.7,
+   "pos": 83,
+   "n": 110,
+   "top": 17,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

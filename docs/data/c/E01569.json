@@ -1,0 +1,63 @@
+{
+ "edinet": "E01569",
+ "name": "千代田化工建設株式会社",
+ "kana": "チヨダカコウケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "6366",
+ "jcn": "3020001018029",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEDH",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 1661.0,
+  "age": 42.3,
+  "tenure": 14.3,
+  "salary": 10793000.0,
+  "female_mgr": 4.9,
+  "roe": 123.09,
+  "equity_ratio": 22.2,
+  "revenue": 493942000000.0,
+  "growth": 58.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEDH",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 10793000.0,
+   "pos": 88,
+   "n": 116,
+   "top": 12,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 14.3,
+   "pos": 21,
+   "n": 116,
+   "top": 79,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.9,
+   "pos": 76,
+   "n": 107,
+   "top": 24,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 58.8,
+   "pos": 94,
+   "n": 110,
+   "top": 6,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

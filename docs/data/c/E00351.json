@@ -1,0 +1,63 @@
+{
+ "edinet": "E00351",
+ "name": "鳥越製粉株式会社",
+ "kana": "トリゴエセイフンカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2009",
+ "jcn": "5290001055183",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTAP",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 223.0,
+  "age": 42.9,
+  "tenure": 17.4,
+  "salary": 5326849.0,
+  "female_mgr": 0.0,
+  "roe": 3.1,
+  "equity_ratio": 79.1,
+  "revenue": 26250493000.0,
+  "growth": 15.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTAP",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5326849.0,
+   "pos": 22,
+   "n": 101,
+   "top": 78,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 17.4,
+   "pos": 78,
+   "n": 101,
+   "top": 22,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 95,
+   "top": 99,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 15.6,
+   "pos": 37,
+   "n": 102,
+   "top": 63,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

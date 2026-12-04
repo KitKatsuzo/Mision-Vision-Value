@@ -1,0 +1,63 @@
+{
+ "edinet": "E01165",
+ "name": "株式会社トーヨーアサノ",
+ "kana": "カブシキガイシャトーヨーアサノ",
+ "industry": "ガラス・土石製品",
+ "sec": "5271",
+ "jcn": "4080101001290",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y4LV",
+  "submitted": "2026-05-26"
+ },
+ "metrics": {
+  "employees": 139.0,
+  "age": 46.3,
+  "tenure": 14.1,
+  "salary": 5315000.0,
+  "female_mgr": 3.8,
+  "roe": -5.47,
+  "equity_ratio": 26.97,
+  "revenue": 11690853000.0,
+  "growth": -34.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y4LV",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5315000.0,
+   "pos": 11,
+   "n": 46,
+   "top": 89,
+   "avg": 6799936.5
+  },
+  "tenure": {
+   "value": 14.1,
+   "pos": 22,
+   "n": 46,
+   "top": 78,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 3.8,
+   "pos": 44,
+   "n": 41,
+   "top": 56,
+   "avg": 5.5
+  },
+  "growth": {
+   "value": -34.2,
+   "pos": 0,
+   "n": 48,
+   "top": 100,
+   "avg": 23.1
+  }
+ },
+ "check": {}
+}

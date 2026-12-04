@@ -1,0 +1,63 @@
+{
+ "edinet": "E01585",
+ "name": "日立建機株式会社",
+ "kana": "ヒタチケンキカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6305",
+ "jcn": "3010001026998",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIBR",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 5926.0,
+  "age": 41.1,
+  "tenure": 15.2,
+  "salary": 7744000.0,
+  "female_mgr": 3.0,
+  "roe": 8.6,
+  "equity_ratio": 4231.37,
+  "revenue": 1405493000000.0,
+  "growth": 37.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIBR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7744000.0,
+   "pos": 80,
+   "n": 159,
+   "top": 20,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 43,
+   "n": 159,
+   "top": 57,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 3.0,
+   "pos": 35,
+   "n": 130,
+   "top": 65,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 37.1,
+   "pos": 70,
+   "n": 159,
+   "top": 30,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01417",
+ "name": "リンナイ株式会社",
+ "kana": "リンナイカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5947",
+ "jcn": "2180001021323",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJCU",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 3470.0,
+  "age": 40.8,
+  "tenure": 19.2,
+  "salary": 7410733.0,
+  "female_mgr": 1.4,
+  "roe": 8.6,
+  "equity_ratio": 67.3,
+  "revenue": 470392000000.0,
+  "growth": 28.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJCU",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7410733.0,
+   "pos": 83,
+   "n": 61,
+   "top": 17,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 19.2,
+   "pos": 80,
+   "n": 61,
+   "top": 20,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 1.4,
+   "pos": 17,
+   "n": 48,
+   "top": 83,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 28.5,
+   "pos": 78,
+   "n": 61,
+   "top": 22,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

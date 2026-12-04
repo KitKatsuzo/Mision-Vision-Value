@@ -1,0 +1,63 @@
+{
+ "edinet": "E01721",
+ "name": "兼松エンジニアリング株式会社",
+ "kana": "カネマツエンジニアリングカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6402",
+ "jcn": "5490001000318",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YD22",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 272.0,
+  "age": 39.5,
+  "tenure": 13.5,
+  "salary": 7943000.0,
+  "female_mgr": 4.3,
+  "roe": 13.8,
+  "equity_ratio": 62.9,
+  "revenue": 14097938000.0,
+  "growth": 18.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YD22",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7943000.0,
+   "pos": 84,
+   "n": 159,
+   "top": 16,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 13.5,
+   "pos": 20,
+   "n": 159,
+   "top": 80,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 4.3,
+   "pos": 55,
+   "n": 130,
+   "top": 45,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 18.8,
+   "pos": 44,
+   "n": 159,
+   "top": 56,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00487",
+ "name": "旭松食品株式会社",
+ "kana": "アサヒマツショクヒンカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2911",
+ "jcn": "5100001022185",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI4Q",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 232.0,
+  "age": 42.1,
+  "tenure": 18.2,
+  "salary": 4468000.0,
+  "female_mgr": 8.7,
+  "roe": 2.8,
+  "equity_ratio": 81.4,
+  "revenue": 7686918000.0,
+  "growth": -4.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI4Q",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 4468000.0,
+   "pos": 0,
+   "n": 101,
+   "top": 100,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 18.2,
+   "pos": 86,
+   "n": 101,
+   "top": 14,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 8.7,
+   "pos": 37,
+   "n": 95,
+   "top": 63,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": -4.3,
+   "pos": 5,
+   "n": 102,
+   "top": 95,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E01478",
+ "name": "三浦工業株式会社",
+ "kana": "ミウラコウギョウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6005",
+ "jcn": "7500001003977",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEGC",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 3540.0,
+  "age": 40.6,
+  "tenure": 15.2,
+  "salary": 7339099.0,
+  "female_mgr": 3.8,
+  "roe": 12.4,
+  "equity_ratio": 2101.4,
+  "revenue": 268701000000.0,
+  "growth": 87.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEGC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7339099.0,
+   "pos": 69,
+   "n": 159,
+   "top": 31,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 43,
+   "n": 159,
+   "top": 57,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 3.8,
+   "pos": 48,
+   "n": 130,
+   "top": 52,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 87.2,
+   "pos": 97,
+   "n": 159,
+   "top": 3,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

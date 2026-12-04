@@ -1,0 +1,63 @@
+{
+ "edinet": "E00632",
+ "name": "ホクシン株式会社",
+ "kana": "ホクシンカブシキガイシャ",
+ "industry": "その他製品",
+ "sec": "7897",
+ "jcn": "5120101037593",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGLJ",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 167.0,
+  "age": 42.6,
+  "tenure": 17.6,
+  "salary": 5309000.0,
+  "female_mgr": 6.5,
+  "roe": -0.5,
+  "equity_ratio": 45.1,
+  "revenue": 10267632000.0,
+  "growth": -4.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGLJ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5309000.0,
+   "pos": 40,
+   "n": 41,
+   "top": 60,
+   "avg": 6035070.2
+  },
+  "tenure": {
+   "value": 17.6,
+   "pos": 72,
+   "n": 41,
+   "top": 28,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 6.5,
+   "pos": 44,
+   "n": 36,
+   "top": 56,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": -4.7,
+   "pos": 18,
+   "n": 41,
+   "top": 82,
+   "avg": 8.0
+  }
+ },
+ "check": {}
+}

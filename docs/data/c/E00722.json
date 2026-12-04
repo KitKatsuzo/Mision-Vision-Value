@@ -1,0 +1,63 @@
+{
+ "edinet": "E00722",
+ "name": "福島印刷株式会社",
+ "kana": "フクシマインサツカブシキカイシャ",
+ "industry": "その他製品",
+ "sec": "7870",
+ "jcn": "2220001005602",
+ "latest": {
+  "end": "2026-08-20",
+  "doc": "S100ZGN8",
+  "submitted": "2026-11-20"
+ },
+ "metrics": {
+  "employees": 421.0,
+  "age": 44.6,
+  "tenure": 18.0,
+  "salary": 5210911.0,
+  "female_mgr": 11.3,
+  "roe": 5.23,
+  "equity_ratio": 79.1,
+  "revenue": 6732820000.0,
+  "growth": -12.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZGN8",
+  "end": "2026-08-20"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5210911.0,
+   "pos": 30,
+   "n": 41,
+   "top": 70,
+   "avg": 6035070.2
+  },
+  "tenure": {
+   "value": 18.0,
+   "pos": 75,
+   "n": 41,
+   "top": 25,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 11.3,
+   "pos": 77,
+   "n": 36,
+   "top": 23,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": -12.3,
+   "pos": 10,
+   "n": 41,
+   "top": 90,
+   "avg": 8.0
+  }
+ },
+ "check": {}
+}

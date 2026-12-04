@@ -1,0 +1,63 @@
+{
+ "edinet": "E01412",
+ "name": "岡部株式会社",
+ "kana": "オカベカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5959",
+ "jcn": "7010601009878",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XUL3",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 618.0,
+  "age": 40.5,
+  "tenure": 14.7,
+  "salary": 6920000.0,
+  "female_mgr": 5.5,
+  "roe": 5.4,
+  "equity_ratio": 72.8,
+  "revenue": 69758000000.0,
+  "growth": 7.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XUL3",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6920000.0,
+   "pos": 73,
+   "n": 61,
+   "top": 27,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 14.7,
+   "pos": 21,
+   "n": 61,
+   "top": 79,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 5.5,
+   "pos": 71,
+   "n": 48,
+   "top": 29,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 7.6,
+   "pos": 37,
+   "n": 61,
+   "top": 63,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

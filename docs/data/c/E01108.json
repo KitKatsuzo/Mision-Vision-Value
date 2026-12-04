@@ -1,0 +1,63 @@
+{
+ "edinet": "E01108",
+ "name": "豊田合成株式会社",
+ "kana": "トヨダゴウセイカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "7282",
+ "jcn": "7180001045235",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YC23",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 6657.0,
+  "age": 44.1,
+  "tenure": 20.2,
+  "salary": 7453067.0,
+  "female_mgr": 4.0,
+  "roe": 11.2,
+  "equity_ratio": 4854.11,
+  "revenue": 1146772000000.0,
+  "growth": 38.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YC23",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7453067.0,
+   "pos": 55,
+   "n": 12,
+   "top": 45,
+   "avg": 7174495.1
+  },
+  "tenure": {
+   "value": 20.2,
+   "pos": 82,
+   "n": 12,
+   "top": 18,
+   "avg": 17.1
+  },
+  "female_mgr": {
+   "value": 4.0,
+   "pos": 56,
+   "n": 10,
+   "top": 44,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 38.1,
+   "pos": 55,
+   "n": 12,
+   "top": 45,
+   "avg": 42.9
+  }
+ },
+ "check": {}
+}

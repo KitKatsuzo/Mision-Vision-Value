@@ -1,0 +1,63 @@
+{
+ "edinet": "E00891",
+ "name": "大日本塗料株式会社",
+ "kana": "ダイニッポントリョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4611",
+ "jcn": "1120001026551",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHL6",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 710.0,
+  "age": 41.2,
+  "tenure": 16.0,
+  "salary": 6233100.0,
+  "female_mgr": 4.1,
+  "roe": 2.6,
+  "equity_ratio": 48.6,
+  "revenue": 93759000000.0,
+  "growth": 40.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHL6",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6233100.0,
+   "pos": 22,
+   "n": 154,
+   "top": 78,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 42,
+   "n": 154,
+   "top": 58,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 4.1,
+   "pos": 27,
+   "n": 143,
+   "top": 73,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 40.0,
+   "pos": 88,
+   "n": 154,
+   "top": 12,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

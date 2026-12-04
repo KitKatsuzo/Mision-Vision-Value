@@ -1,0 +1,63 @@
+{
+ "edinet": "E00250",
+ "name": "第一建設工業株式会社",
+ "kana": "ダイイチケンセツコウギョウカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1799",
+ "jcn": "4110001002922",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YILN",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1004.0,
+  "age": 39.1,
+  "tenure": 14.1,
+  "salary": 8391111.0,
+  "female_mgr": 0.5,
+  "roe": 7.14,
+  "equity_ratio": 86.52,
+  "revenue": 60003444000.0,
+  "growth": 40.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YILN",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8391111.0,
+   "pos": 48,
+   "n": 116,
+   "top": 52,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 14.1,
+   "pos": 20,
+   "n": 116,
+   "top": 80,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 0.5,
+   "pos": 5,
+   "n": 107,
+   "top": 95,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 40.4,
+   "pos": 79,
+   "n": 110,
+   "top": 21,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

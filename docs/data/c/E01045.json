@@ -1,0 +1,63 @@
+{
+ "edinet": "E01045",
+ "name": "上村工業株式会社",
+ "kana": "ウエムラコウギョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4966",
+ "jcn": "8120001077365",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIOW",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 284.0,
+  "age": 41.3,
+  "tenure": 15.3,
+  "salary": 8671762.0,
+  "female_mgr": 7.8,
+  "roe": 12.5,
+  "equity_ratio": 83.6,
+  "revenue": 91784000000.0,
+  "growth": 26.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIOW",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8671762.0,
+   "pos": 88,
+   "n": 154,
+   "top": 12,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 15.3,
+   "pos": 31,
+   "n": 154,
+   "top": 69,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 7.8,
+   "pos": 65,
+   "n": 143,
+   "top": 35,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 26.9,
+   "pos": 74,
+   "n": 154,
+   "top": 26,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

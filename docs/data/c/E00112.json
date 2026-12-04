@@ -1,0 +1,63 @@
+{
+ "edinet": "E00112",
+ "name": "東鉄工業株式会社",
+ "kana": "トウテツコウギョウカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1835",
+ "jcn": "6011101014147",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YA1U",
+  "submitted": "2026-06-11"
+ },
+ "metrics": {
+  "employees": 1714.0,
+  "age": 40.0,
+  "tenure": 14.0,
+  "salary": 9537215.0,
+  "female_mgr": 1.5,
+  "roe": 10.2,
+  "equity_ratio": 65.1,
+  "revenue": 163018353000.0,
+  "growth": 42.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YA1U",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9537215.0,
+   "pos": 72,
+   "n": 116,
+   "top": 28,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 14.0,
+   "pos": 19,
+   "n": 116,
+   "top": 81,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 1.5,
+   "pos": 22,
+   "n": 107,
+   "top": 78,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 42.1,
+   "pos": 81,
+   "n": 110,
+   "top": 19,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

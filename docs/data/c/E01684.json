@@ -1,0 +1,63 @@
+{
+ "edinet": "E01684",
+ "name": "靜甲株式会社",
+ "kana": "セイコウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6286",
+ "jcn": "5080001008518",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHL2",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 428.0,
+  "age": 39.0,
+  "tenure": 15.0,
+  "salary": 6005204.0,
+  "female_mgr": 6.6,
+  "roe": 7.4,
+  "equity_ratio": 58.7,
+  "revenue": 44895426000.0,
+  "growth": 43.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHL2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6005204.0,
+   "pos": 24,
+   "n": 159,
+   "top": 76,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.0,
+   "pos": 39,
+   "n": 159,
+   "top": 61,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 6.6,
+   "pos": 78,
+   "n": 130,
+   "top": 22,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 43.0,
+   "pos": 78,
+   "n": 159,
+   "top": 22,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

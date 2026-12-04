@@ -1,0 +1,63 @@
+{
+ "edinet": "E01808",
+ "name": "株式会社ヨコオ",
+ "kana": "カブシキガイシャヨコオ",
+ "industry": "電気機器",
+ "sec": "6800",
+ "jcn": "4011501004889",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI9J",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1012.0,
+  "age": 40.7,
+  "tenure": 10.8,
+  "salary": 8157992.0,
+  "female_mgr": 7.1,
+  "roe": 6.9,
+  "equity_ratio": 67.4,
+  "revenue": 90090000000.0,
+  "growth": 34.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI9J",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8157992.0,
+   "pos": 76,
+   "n": 149,
+   "top": 24,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 10.8,
+   "pos": 5,
+   "n": 149,
+   "top": 95,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 7.1,
+   "pos": 70,
+   "n": 132,
+   "top": 30,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 34.8,
+   "pos": 72,
+   "n": 150,
+   "top": 28,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

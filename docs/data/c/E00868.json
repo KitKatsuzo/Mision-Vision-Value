@@ -1,0 +1,63 @@
+{
+ "edinet": "E00868",
+ "name": "ケミプロ化成株式会社",
+ "kana": "ケミプロカセイカブシキカイシャ",
+ "industry": "化学",
+ "sec": "4960",
+ "jcn": "6140001007611",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIYR",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 222.0,
+  "age": 44.2,
+  "tenure": 15.8,
+  "salary": 5482000.0,
+  "female_mgr": 5.0,
+  "roe": 6.03,
+  "equity_ratio": 39.01,
+  "revenue": 8946058000.0,
+  "growth": -8.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIYR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5482000.0,
+   "pos": 8,
+   "n": 154,
+   "top": 92,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 38,
+   "n": 154,
+   "top": 62,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 5.0,
+   "pos": 37,
+   "n": 143,
+   "top": 63,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": -8.2,
+   "pos": 7,
+   "n": 154,
+   "top": 93,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

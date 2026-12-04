@@ -1,0 +1,63 @@
+{
+ "edinet": "E00343",
+ "name": "滝沢ハム株式会社",
+ "kana": "タキザワハムカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2293",
+ "jcn": "4060001017356",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGEP",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 301.0,
+  "age": 41.6,
+  "tenure": 13.5,
+  "salary": 4919000.0,
+  "female_mgr": 12.9,
+  "roe": -6.8,
+  "equity_ratio": 27.7,
+  "revenue": 26565217000.0,
+  "growth": -9.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGEP",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 4919000.0,
+   "pos": 10,
+   "n": 101,
+   "top": 90,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 13.5,
+   "pos": 24,
+   "n": 101,
+   "top": 76,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 12.9,
+   "pos": 71,
+   "n": 95,
+   "top": 29,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": -9.9,
+   "pos": 2,
+   "n": 102,
+   "top": 98,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

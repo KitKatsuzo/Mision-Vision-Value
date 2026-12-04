@@ -1,0 +1,62 @@
+{
+ "edinet": "E00633",
+ "name": "セブン工業株式会社",
+ "kana": "セブンコウギョウカブシキガイシャ",
+ "industry": "その他製品",
+ "sec": "7896",
+ "jcn": "1200001017170",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEA0",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 376.0,
+  "age": 42.5,
+  "tenure": 16.1,
+  "salary": 5440722.0,
+  "female_mgr": 0.0,
+  "equity_ratio": 55.7,
+  "revenue": 15589000000.0,
+  "growth": -2.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEA0",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5440722.0,
+   "pos": 45,
+   "n": 41,
+   "top": 55,
+   "avg": 6035070.2
+  },
+  "tenure": {
+   "value": 16.1,
+   "pos": 57,
+   "n": 41,
+   "top": 43,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 4,
+   "n": 36,
+   "top": 96,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": -2.7,
+   "pos": 20,
+   "n": 41,
+   "top": 80,
+   "avg": 8.0
+  }
+ },
+ "check": {}
+}

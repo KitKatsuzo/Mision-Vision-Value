@@ -1,0 +1,63 @@
+{
+ "edinet": "E00759",
+ "name": "日産化学株式会社",
+ "kana": "ニッサンカガクカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4021",
+ "jcn": "1010001008734",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIML",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 2107.0,
+  "age": 40.8,
+  "tenure": 15.9,
+  "salary": 8707047.0,
+  "female_mgr": 5.4,
+  "roe": 20.3,
+  "equity_ratio": 71.9,
+  "revenue": 279586000000.0,
+  "growth": 34.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIML",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8707047.0,
+   "pos": 88,
+   "n": 154,
+   "top": 12,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 15.9,
+   "pos": 40,
+   "n": 154,
+   "top": 60,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 5.4,
+   "pos": 40,
+   "n": 143,
+   "top": 60,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 34.4,
+   "pos": 82,
+   "n": 154,
+   "top": 18,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

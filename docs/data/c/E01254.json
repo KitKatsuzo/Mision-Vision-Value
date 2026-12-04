@@ -1,0 +1,55 @@
+{
+ "edinet": "E01254",
+ "name": "大平洋金属株式会社",
+ "kana": "タイヘイヨウキンゾクカブシキガイシャ",
+ "industry": "鉄鋼",
+ "sec": "5541",
+ "jcn": "2010001008717",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDBT",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 384.0,
+  "age": 43.3,
+  "tenure": 20.4,
+  "salary": 5610000.0,
+  "roe": 4.01,
+  "equity_ratio": 93.48,
+  "revenue": 9414000000.0,
+  "growth": -83.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDBT",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5610000.0,
+   "pos": 0,
+   "n": 33,
+   "top": 100,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 20.4,
+   "pos": 88,
+   "n": 33,
+   "top": 12,
+   "avg": 17.7
+  },
+  "growth": {
+   "value": -83.5,
+   "pos": 0,
+   "n": 33,
+   "top": 100,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00386",
+ "name": "岩塚製菓株式会社",
+ "kana": "イワツカセイカカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2221",
+ "jcn": "5110001023736",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ2N",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 781.0,
+  "age": 43.7,
+  "tenure": 16.9,
+  "salary": 5232404.0,
+  "female_mgr": 4.9,
+  "roe": 2.9,
+  "equity_ratio": 75.1,
+  "revenue": 28848672000.0,
+  "growth": 59.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJ2N",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5232404.0,
+   "pos": 19,
+   "n": 101,
+   "top": 81,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 16.9,
+   "pos": 70,
+   "n": 101,
+   "top": 30,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 4.9,
+   "pos": 15,
+   "n": 95,
+   "top": 85,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 59.9,
+   "pos": 91,
+   "n": 102,
+   "top": 9,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

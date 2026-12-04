@@ -1,0 +1,63 @@
+{
+ "edinet": "E01989",
+ "name": "株式会社エノモト",
+ "kana": "カブシキガイシャエノモト",
+ "industry": "電気機器",
+ "sec": "6928",
+ "jcn": "5090001008079",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YF9J",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 544.0,
+  "age": 40.1,
+  "tenure": 16.4,
+  "salary": 5232065.0,
+  "female_mgr": 0.0,
+  "roe": 5.4,
+  "equity_ratio": 67.8,
+  "revenue": 30415428000.0,
+  "growth": 11.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YF9J",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5232065.0,
+   "pos": 5,
+   "n": 149,
+   "top": 95,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 16.4,
+   "pos": 48,
+   "n": 149,
+   "top": 52,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 132,
+   "top": 98,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 11.6,
+   "pos": 37,
+   "n": 150,
+   "top": 63,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

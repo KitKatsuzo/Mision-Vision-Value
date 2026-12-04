@@ -1,0 +1,63 @@
+{
+ "edinet": "E00121",
+ "name": "佐田建設株式会社",
+ "kana": "サタケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1826",
+ "jcn": "9070001001420",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YILD",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 385.0,
+  "age": 45.1,
+  "tenure": 21.5,
+  "salary": 6636000.0,
+  "female_mgr": 1.9,
+  "roe": 7.2,
+  "equity_ratio": 44.8,
+  "revenue": 36769000000.0,
+  "growth": 37.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YILD",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6636000.0,
+   "pos": 12,
+   "n": 116,
+   "top": 88,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 21.5,
+   "pos": 98,
+   "n": 116,
+   "top": 2,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 1.9,
+   "pos": 29,
+   "n": 107,
+   "top": 71,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 37.9,
+   "pos": 72,
+   "n": 110,
+   "top": 28,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

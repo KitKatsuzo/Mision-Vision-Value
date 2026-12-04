@@ -1,0 +1,63 @@
+{
+ "edinet": "E00065",
+ "name": "鉄建建設株式会社",
+ "kana": "テッケンケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1815",
+ "jcn": "2010001008709",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGCF",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1693.0,
+  "age": 41.5,
+  "tenure": 16.3,
+  "salary": 9477172.0,
+  "female_mgr": 4.9,
+  "roe": 6.8,
+  "equity_ratio": 30.6,
+  "revenue": 179825000000.0,
+  "growth": 18.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGCF",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9477172.0,
+   "pos": 71,
+   "n": 116,
+   "top": 29,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 16.3,
+   "pos": 54,
+   "n": 116,
+   "top": 46,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.9,
+   "pos": 76,
+   "n": 107,
+   "top": 24,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 18.7,
+   "pos": 30,
+   "n": 110,
+   "top": 70,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

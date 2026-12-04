@@ -1,0 +1,63 @@
+{
+ "edinet": "E01550",
+ "name": "旭精機工業株式会社",
+ "kana": "アサヒセイキコウギョウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6111",
+ "jcn": "7180001079431",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHGQ",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 456.0,
+  "age": 45.6,
+  "tenure": 19.8,
+  "salary": 5657000.0,
+  "female_mgr": 2.9,
+  "roe": 5.68,
+  "equity_ratio": 59.1,
+  "revenue": 13393258000.0,
+  "growth": 3.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHGQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5657000.0,
+   "pos": 16,
+   "n": 159,
+   "top": 84,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 19.8,
+   "pos": 92,
+   "n": 159,
+   "top": 8,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 2.9,
+   "pos": 33,
+   "n": 130,
+   "top": 67,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 3.7,
+   "pos": 20,
+   "n": 159,
+   "top": 80,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

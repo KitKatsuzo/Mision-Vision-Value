@@ -1,0 +1,63 @@
+{
+ "edinet": "E01795",
+ "name": "株式会社ＴＢグループ",
+ "kana": "カブシキカイシャティービーグループ",
+ "industry": "電気機器",
+ "sec": "6775",
+ "jcn": "7010001005536",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YK9X",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 48.0,
+  "age": 47.6,
+  "tenure": 15.8,
+  "salary": 4947857.0,
+  "female_mgr": 7.4,
+  "roe": -35.99,
+  "equity_ratio": 34.8,
+  "revenue": 2460693000.0,
+  "growth": 1.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YK9X",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 4947857.0,
+   "pos": 3,
+   "n": 149,
+   "top": 97,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 34,
+   "n": 149,
+   "top": 66,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 7.4,
+   "pos": 74,
+   "n": 132,
+   "top": 26,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 1.6,
+   "pos": 23,
+   "n": 150,
+   "top": 77,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

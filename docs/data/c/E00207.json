@@ -1,0 +1,63 @@
+{
+ "edinet": "E00207",
+ "name": "北陸電気工事株式会社",
+ "kana": "ホクリクデンキコウジカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1930",
+ "jcn": "6230001003007",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI00",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1153.0,
+  "age": 40.0,
+  "tenure": 17.0,
+  "salary": 6598000.0,
+  "female_mgr": 2.8,
+  "roe": 8.6,
+  "equity_ratio": 74.3,
+  "revenue": 61028000000.0,
+  "growth": 32.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI00",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6598000.0,
+   "pos": 10,
+   "n": 116,
+   "top": 90,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 17.0,
+   "pos": 64,
+   "n": 116,
+   "top": 36,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 2.8,
+   "pos": 48,
+   "n": 107,
+   "top": 52,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 32.9,
+   "pos": 64,
+   "n": 110,
+   "top": 36,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

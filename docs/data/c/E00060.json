@@ -1,0 +1,63 @@
+{
+ "edinet": "E00060",
+ "name": "西松建設株式会社",
+ "kana": "ニシマツケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1820",
+ "jcn": "8010401021454",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEDU",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 2706.0,
+  "age": 43.8,
+  "tenure": 18.9,
+  "salary": 10618000.0,
+  "female_mgr": 1.0,
+  "roe": 13.11,
+  "equity_ratio": 28.4,
+  "revenue": 396030000000.0,
+  "growth": 22.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEDU",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 10618000.0,
+   "pos": 86,
+   "n": 116,
+   "top": 14,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 18.9,
+   "pos": 84,
+   "n": 116,
+   "top": 16,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 1.0,
+   "pos": 12,
+   "n": 107,
+   "top": 88,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 22.3,
+   "pos": 34,
+   "n": 110,
+   "top": 66,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

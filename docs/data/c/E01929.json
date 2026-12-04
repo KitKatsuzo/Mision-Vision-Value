@@ -1,0 +1,63 @@
+{
+ "edinet": "E01929",
+ "name": "ウシオ電機株式会社",
+ "kana": "ウシオデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6925",
+ "jcn": "1010001008651",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKRT",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 1475.0,
+  "age": 44.5,
+  "tenure": 20.4,
+  "salary": 7993595.0,
+  "female_mgr": 6.9,
+  "roe": 4.0,
+  "equity_ratio": 59.9,
+  "revenue": 179211000000.0,
+  "growth": 20.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKRT",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7993595.0,
+   "pos": 70,
+   "n": 149,
+   "top": 30,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 20.4,
+   "pos": 90,
+   "n": 149,
+   "top": 10,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 6.9,
+   "pos": 69,
+   "n": 132,
+   "top": 31,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 20.4,
+   "pos": 51,
+   "n": 150,
+   "top": 49,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

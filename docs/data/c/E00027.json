@@ -1,0 +1,63 @@
+{
+ "edinet": "E00027",
+ "name": "中外鉱業株式会社",
+ "kana": "チュウガイコウギョウカブシキガイシャ",
+ "industry": "非鉄金属",
+ "sec": "1491",
+ "jcn": "7010001008720",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKQY",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 150.0,
+  "age": 36.0,
+  "tenure": 8.0,
+  "salary": 6053518.0,
+  "female_mgr": 26.1,
+  "roe": 17.25,
+  "equity_ratio": 53.31,
+  "revenue": 281692181000.0,
+  "growth": 446.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKQY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6053518.0,
+   "pos": 20,
+   "n": 26,
+   "top": 80,
+   "avg": 7252330.6
+  },
+  "tenure": {
+   "value": 8.0,
+   "pos": 0,
+   "n": 26,
+   "top": 100,
+   "avg": 16.4
+  },
+  "female_mgr": {
+   "value": 26.1,
+   "pos": 100,
+   "n": 24,
+   "top": 1,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 446.0,
+   "pos": 100,
+   "n": 27,
+   "top": 1,
+   "avg": 50.2
+  }
+ },
+ "check": {}
+}

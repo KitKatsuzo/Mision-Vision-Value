@@ -1,0 +1,63 @@
+{
+ "edinet": "E01518",
+ "name": "株式会社石川製作所",
+ "kana": "カブシキガイシャイシカワセイサクショ",
+ "industry": "機械",
+ "sec": "6208",
+ "jcn": "6220001007685",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDE9",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 265.0,
+  "age": 41.8,
+  "tenure": 15.1,
+  "salary": 6349000.0,
+  "female_mgr": 10.5,
+  "roe": 10.4,
+  "equity_ratio": 22.7,
+  "revenue": 18473000000.0,
+  "growth": 52.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDE9",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6349000.0,
+   "pos": 31,
+   "n": 159,
+   "top": 69,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.1,
+   "pos": 41,
+   "n": 159,
+   "top": 59,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 10.5,
+   "pos": 93,
+   "n": 130,
+   "top": 7,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 52.9,
+   "pos": 85,
+   "n": 159,
+   "top": 15,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

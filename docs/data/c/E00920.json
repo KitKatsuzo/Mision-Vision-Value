@@ -1,0 +1,63 @@
+{
+ "edinet": "E00920",
+ "name": "アステラス製薬株式会社",
+ "kana": "アステラスセイヤクカブシキガイシャ",
+ "industry": "医薬品",
+ "sec": "4503",
+ "jcn": "5010001034966",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YBPK",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 4081.0,
+  "age": 42.5,
+  "tenure": 15.4,
+  "salary": 11315057.0,
+  "female_mgr": 19.7,
+  "roe": 17.4,
+  "equity_ratio": 1020.96,
+  "revenue": 2139245000000.0,
+  "growth": 65.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBPK",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 11315057.0,
+   "pos": 90,
+   "n": 31,
+   "top": 10,
+   "avg": 8797516.2
+  },
+  "tenure": {
+   "value": 15.4,
+   "pos": 43,
+   "n": 31,
+   "top": 57,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 19.7,
+   "pos": 82,
+   "n": 29,
+   "top": 18,
+   "avg": 16.0
+  },
+  "growth": {
+   "value": 65.0,
+   "pos": 87,
+   "n": 31,
+   "top": 13,
+   "avg": 28.3
+  }
+ },
+ "check": {}
+}

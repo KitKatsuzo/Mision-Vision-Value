@@ -1,0 +1,63 @@
+{
+ "edinet": "E01324",
+ "name": "小野建株式会社",
+ "kana": "オノケンカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "7414",
+ "jcn": "6320001000746",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YK40",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 994.0,
+  "age": 39.0,
+  "tenure": 8.0,
+  "salary": 5140348.0,
+  "female_mgr": 1.5,
+  "roe": -2.3,
+  "equity_ratio": 47.3,
+  "revenue": 253115000000.0,
+  "growth": 13.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YK40",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5140348.0,
+   "pos": 33,
+   "n": 13,
+   "top": 67,
+   "avg": 6549515.5
+  },
+  "tenure": {
+   "value": 8.0,
+   "pos": 0,
+   "n": 13,
+   "top": 100,
+   "avg": 13.3
+  },
+  "female_mgr": {
+   "value": 1.5,
+   "pos": 10,
+   "n": 11,
+   "top": 90,
+   "avg": 10.8
+  },
+  "growth": {
+   "value": 13.6,
+   "pos": 50,
+   "n": 13,
+   "top": 50,
+   "avg": 13.3
+  }
+ },
+ "check": {}
+}

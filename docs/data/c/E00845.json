@@ -1,0 +1,63 @@
+{
+ "edinet": "E00845",
+ "name": "積水化成品工業株式会社",
+ "kana": "セキスイカセイヒンコウギョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4228",
+ "jcn": "7120001065932",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI2M",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 437.0,
+  "age": 46.0,
+  "tenure": 19.4,
+  "salary": 7790000.0,
+  "female_mgr": 6.6,
+  "roe": 4.3,
+  "equity_ratio": 41.0,
+  "revenue": 113935000000.0,
+  "growth": -3.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI2M",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7790000.0,
+   "pos": 65,
+   "n": 154,
+   "top": 35,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 19.4,
+   "pos": 89,
+   "n": 154,
+   "top": 11,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 6.6,
+   "pos": 56,
+   "n": 143,
+   "top": 44,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": -3.1,
+   "pos": 12,
+   "n": 154,
+   "top": 88,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

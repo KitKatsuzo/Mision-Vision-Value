@@ -1,0 +1,63 @@
+{
+ "edinet": "E01887",
+ "name": "新電元工業株式会社",
+ "kana": "シンデンゲンコウギョウカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6844",
+ "jcn": "5010001008697",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHJ7",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1043.0,
+  "age": 42.81,
+  "tenure": 17.02,
+  "salary": 7458078.0,
+  "female_mgr": 1.5,
+  "roe": 8.2,
+  "equity_ratio": 50.2,
+  "revenue": 113836000000.0,
+  "growth": 23.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHJ7",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7458078.0,
+   "pos": 57,
+   "n": 149,
+   "top": 43,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 17.02,
+   "pos": 59,
+   "n": 149,
+   "top": 41,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 1.5,
+   "pos": 10,
+   "n": 132,
+   "top": 90,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 23.5,
+   "pos": 53,
+   "n": 150,
+   "top": 47,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

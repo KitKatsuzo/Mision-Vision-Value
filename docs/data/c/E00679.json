@@ -1,0 +1,63 @@
+{
+ "edinet": "E00679",
+ "name": "ナカバヤシ株式会社",
+ "kana": "ナカバヤシカブシキガイシャ",
+ "industry": "その他製品",
+ "sec": "7987",
+ "jcn": "4120001086023",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKAO",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 692.0,
+  "age": 42.7,
+  "tenure": 14.8,
+  "salary": 5537405.0,
+  "female_mgr": 4.5,
+  "roe": 6.5,
+  "equity_ratio": 56.9,
+  "revenue": 61598000000.0,
+  "growth": -2.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKAO",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5537405.0,
+   "pos": 52,
+   "n": 41,
+   "top": 48,
+   "avg": 6035070.2
+  },
+  "tenure": {
+   "value": 14.8,
+   "pos": 32,
+   "n": 41,
+   "top": 68,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.5,
+   "pos": 31,
+   "n": 36,
+   "top": 69,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": -2.4,
+   "pos": 25,
+   "n": 41,
+   "top": 75,
+   "avg": 8.0
+  }
+ },
+ "check": {}
+}

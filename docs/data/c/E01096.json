@@ -1,0 +1,63 @@
+{
+ "edinet": "E01096",
+ "name": "アキレス株式会社",
+ "kana": "アキレスカブシキガイシャ",
+ "industry": "化学",
+ "sec": "5142",
+ "jcn": "7011101000682",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJF9",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 1175.0,
+  "age": 43.0,
+  "tenure": 20.8,
+  "salary": 6208000.0,
+  "female_mgr": 4.1,
+  "roe": 5.1,
+  "equity_ratio": 51.8,
+  "revenue": 81802000000.0,
+  "growth": 7.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJF9",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6208000.0,
+   "pos": 20,
+   "n": 154,
+   "top": 80,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 20.8,
+   "pos": 95,
+   "n": 154,
+   "top": 5,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 4.1,
+   "pos": 27,
+   "n": 143,
+   "top": 73,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": 7.7,
+   "pos": 27,
+   "n": 154,
+   "top": 73,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

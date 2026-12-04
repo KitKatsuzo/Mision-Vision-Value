@@ -1,0 +1,63 @@
+{
+ "edinet": "E00408",
+ "name": "北海道コカ・コーラボトリング株式会社",
+ "kana": "ホッカイドウコカコーラボトリングカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2573",
+ "jcn": "9430001021794",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRTE",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 240.0,
+  "age": 40.2,
+  "tenure": 16.3,
+  "salary": 5790000.0,
+  "female_mgr": 10.8,
+  "roe": 3.9,
+  "equity_ratio": 79.9,
+  "revenue": 59086000000.0,
+  "growth": 13.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRTE",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5790000.0,
+   "pos": 35,
+   "n": 101,
+   "top": 65,
+   "avg": 93391589.7
+  },
+  "tenure": {
+   "value": 16.3,
+   "pos": 62,
+   "n": 101,
+   "top": 38,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 10.8,
+   "pos": 52,
+   "n": 95,
+   "top": 48,
+   "avg": 11.1
+  },
+  "growth": {
+   "value": 13.6,
+   "pos": 33,
+   "n": 102,
+   "top": 67,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

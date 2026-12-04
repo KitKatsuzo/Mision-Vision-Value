@@ -1,0 +1,63 @@
+{
+ "edinet": "E01666",
+ "name": "澁谷工業株式会社",
+ "kana": "シブヤコウギョウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6340",
+ "jcn": "7220001003337",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z359",
+  "submitted": "2026-09-24"
+ },
+ "metrics": {
+  "employees": 2146.0,
+  "age": 41.2,
+  "tenure": 17.9,
+  "salary": 6846655.0,
+  "female_mgr": 0.3,
+  "roe": 9.01,
+  "equity_ratio": 68.7,
+  "revenue": 135613000000.0,
+  "growth": 40.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z359",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6846655.0,
+   "pos": 47,
+   "n": 159,
+   "top": 53,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 17.9,
+   "pos": 74,
+   "n": 159,
+   "top": 26,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 0.3,
+   "pos": 5,
+   "n": 130,
+   "top": 95,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 40.9,
+   "pos": 75,
+   "n": 159,
+   "top": 25,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

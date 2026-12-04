@@ -1,0 +1,63 @@
+{
+ "edinet": "E01287",
+ "name": "日亜鋼業株式会社",
+ "kana": "ニチアコウギョウカブシキカイシャ",
+ "industry": "鉄鋼",
+ "sec": "5658",
+ "jcn": "7140001050536",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIXZ",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 354.0,
+  "age": 43.3,
+  "tenure": 18.8,
+  "salary": 6466000.0,
+  "female_mgr": 1.6,
+  "roe": 1.9,
+  "equity_ratio": 73.1,
+  "revenue": 33793398000.0,
+  "growth": 10.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIXZ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6466000.0,
+   "pos": 25,
+   "n": 33,
+   "top": 75,
+   "avg": 7415644.9
+  },
+  "tenure": {
+   "value": 18.8,
+   "pos": 67,
+   "n": 33,
+   "top": 33,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 1.6,
+   "pos": 25,
+   "n": 27,
+   "top": 75,
+   "avg": 3.2
+  },
+  "growth": {
+   "value": 10.0,
+   "pos": 69,
+   "n": 33,
+   "top": 31,
+   "avg": 3.9
+  }
+ },
+ "check": {}
+}

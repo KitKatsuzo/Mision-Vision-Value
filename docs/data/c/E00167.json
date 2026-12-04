@@ -1,0 +1,63 @@
+{
+ "edinet": "E00167",
+ "name": "株式会社佐藤渡辺",
+ "kana": "カブシキガイシャサトウワタナベ",
+ "industry": "建設業",
+ "sec": "1807",
+ "jcn": "5010401031200",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJEE",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 451.0,
+  "age": 44.2,
+  "tenure": 19.3,
+  "salary": 7089637.0,
+  "female_mgr": 4.3,
+  "roe": 4.0,
+  "equity_ratio": 69.84,
+  "revenue": 33704761000.0,
+  "growth": -10.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJEE",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7089637.0,
+   "pos": 23,
+   "n": 116,
+   "top": 77,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 19.3,
+   "pos": 92,
+   "n": 116,
+   "top": 8,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 4.3,
+   "pos": 66,
+   "n": 107,
+   "top": 34,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": -10.0,
+   "pos": 5,
+   "n": 110,
+   "top": 95,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

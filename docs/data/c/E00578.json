@@ -1,0 +1,63 @@
+{
+ "edinet": "E00578",
+ "name": "日東製網株式会社",
+ "kana": "ニットウセイモウカブシキガイシャ",
+ "industry": "繊維製品",
+ "sec": "3524",
+ "jcn": "3010401022044",
+ "latest": {
+  "end": "2026-04-30",
+  "doc": "S100YQZ2",
+  "submitted": "2026-07-23"
+ },
+ "metrics": {
+  "employees": 333.0,
+  "age": 40.83,
+  "tenure": 13.02,
+  "salary": 5103000.0,
+  "female_mgr": 0.0,
+  "roe": 8.8,
+  "equity_ratio": 25.3,
+  "revenue": 22104089000.0,
+  "growth": 20.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YQZ2",
+  "end": "2026-04-30"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5103000.0,
+   "pos": 17,
+   "n": 37,
+   "top": 83,
+   "avg": 6018101.6
+  },
+  "tenure": {
+   "value": 13.02,
+   "pos": 14,
+   "n": 37,
+   "top": 86,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 0,
+   "n": 32,
+   "top": 100,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 20.3,
+   "pos": 64,
+   "n": 37,
+   "top": 36,
+   "avg": 14.6
+  }
+ },
+ "check": {}
+}

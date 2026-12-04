@@ -1,0 +1,63 @@
+{
+ "edinet": "E00774",
+ "name": "デンカ株式会社",
+ "kana": "デンカカブシキカイシャ",
+ "industry": "化学",
+ "sec": "4061",
+ "jcn": "3010001008757",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCU0",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 4234.0,
+  "age": 40.8,
+  "tenure": 16.4,
+  "salary": 7555075.0,
+  "female_mgr": 5.7,
+  "roe": 5.2,
+  "equity_ratio": 45.6,
+  "revenue": 384247000000.0,
+  "growth": -0.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCU0",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7555075.0,
+   "pos": 56,
+   "n": 154,
+   "top": 44,
+   "avg": 7363187.9
+  },
+  "tenure": {
+   "value": 16.4,
+   "pos": 47,
+   "n": 154,
+   "top": 53,
+   "avg": 16.2
+  },
+  "female_mgr": {
+   "value": 5.7,
+   "pos": 44,
+   "n": 143,
+   "top": 56,
+   "avg": 8.6
+  },
+  "growth": {
+   "value": -0.2,
+   "pos": 15,
+   "n": 154,
+   "top": 85,
+   "avg": 20.7
+  }
+ },
+ "check": {}
+}

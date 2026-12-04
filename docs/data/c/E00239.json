@@ -1,0 +1,63 @@
+{
+ "edinet": "E00239",
+ "name": "株式会社大盛工業",
+ "kana": "カブシキガイシャオオモリコウギョウ",
+ "industry": "建設業",
+ "sec": "1844",
+ "jcn": "9011801002605",
+ "latest": {
+  "end": "2026-07-31",
+  "doc": "S100Z2GT",
+  "submitted": "2026-10-27"
+ },
+ "metrics": {
+  "employees": 93.0,
+  "age": 36.9,
+  "tenure": 9.1,
+  "salary": 7443319.0,
+  "female_mgr": 9.1,
+  "roe": 11.1,
+  "equity_ratio": 52.5,
+  "revenue": 8075297000.0,
+  "growth": 54.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z2GT",
+  "end": "2026-07-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7443319.0,
+   "pos": 26,
+   "n": 116,
+   "top": 74,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 9.1,
+   "pos": 3,
+   "n": 116,
+   "top": 97,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 9.1,
+   "pos": 98,
+   "n": 107,
+   "top": 2,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 54.0,
+   "pos": 92,
+   "n": 110,
+   "top": 8,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

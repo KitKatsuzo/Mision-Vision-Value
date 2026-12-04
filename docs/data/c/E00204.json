@@ -1,0 +1,63 @@
+{
+ "edinet": "E00204",
+ "name": "日本基礎技術株式会社",
+ "kana": "ニホンキソギジュツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1914",
+ "jcn": "9120001072753",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGM2",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 346.0,
+  "age": 43.7,
+  "tenure": 18.4,
+  "salary": 7989013.0,
+  "female_mgr": 0.3,
+  "roe": 7.0,
+  "equity_ratio": 64.12,
+  "revenue": 27353000000.0,
+  "growth": 23.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGM2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7989013.0,
+   "pos": 37,
+   "n": 116,
+   "top": 63,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 18.4,
+   "pos": 78,
+   "n": 116,
+   "top": 22,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 0.3,
+   "pos": 4,
+   "n": 107,
+   "top": 96,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 23.7,
+   "pos": 39,
+   "n": 110,
+   "top": 61,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

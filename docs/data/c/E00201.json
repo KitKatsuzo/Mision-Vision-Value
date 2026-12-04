@@ -1,0 +1,63 @@
+{
+ "edinet": "E00201",
+ "name": "名工建設株式会社",
+ "kana": "メイコウケンセツカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1869",
+ "jcn": "1180001027354",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YK2R",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 1110.0,
+  "age": 41.2,
+  "tenure": 18.1,
+  "salary": 8995000.0,
+  "female_mgr": 0.6,
+  "roe": 7.49,
+  "equity_ratio": 65.41,
+  "revenue": 96953000000.0,
+  "growth": 16.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YK2R",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8995000.0,
+   "pos": 60,
+   "n": 116,
+   "top": 40,
+   "avg": 63384288547.5
+  },
+  "tenure": {
+   "value": 18.1,
+   "pos": 75,
+   "n": 116,
+   "top": 25,
+   "avg": 16.0
+  },
+  "female_mgr": {
+   "value": 0.6,
+   "pos": 6,
+   "n": 107,
+   "top": 94,
+   "avg": 3.5
+  },
+  "growth": {
+   "value": 16.9,
+   "pos": 27,
+   "n": 110,
+   "top": 73,
+   "avg": 27.6
+  }
+ },
+ "check": {}
+}

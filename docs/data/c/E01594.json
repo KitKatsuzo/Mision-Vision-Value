@@ -1,0 +1,63 @@
+{
+ "edinet": "E01594",
+ "name": "ブラザー工業株式会社",
+ "kana": "ブラザーコウギョウカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6448",
+ "jcn": "8180001010997",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YECO",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 3997.0,
+  "age": 43.6,
+  "tenure": 13.9,
+  "salary": 8053735.0,
+  "female_mgr": 7.1,
+  "roe": 9.3,
+  "equity_ratio": 3066.67,
+  "revenue": 893464000000.0,
+  "growth": 25.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YECO",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 8053735.0,
+   "pos": 72,
+   "n": 149,
+   "top": 28,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 13.9,
+   "pos": 16,
+   "n": 149,
+   "top": 84,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 7.1,
+   "pos": 70,
+   "n": 132,
+   "top": 30,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 25.7,
+   "pos": 56,
+   "n": 150,
+   "top": 44,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

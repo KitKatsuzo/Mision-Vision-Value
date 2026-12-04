@@ -1,0 +1,63 @@
+{
+ "edinet": "E01670",
+ "name": "レオン自動機株式会社",
+ "kana": "レオンジドウキカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6272",
+ "jcn": "8060001004788",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFES",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 661.0,
+  "age": 45.2,
+  "tenure": 21.4,
+  "salary": 7170225.0,
+  "female_mgr": 3.0,
+  "roe": 9.5,
+  "equity_ratio": 79.1,
+  "revenue": 42014040000.0,
+  "growth": 58.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFES",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7170225.0,
+   "pos": 66,
+   "n": 159,
+   "top": 34,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 21.4,
+   "pos": 97,
+   "n": 159,
+   "top": 3,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 3.0,
+   "pos": 35,
+   "n": 130,
+   "top": 65,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 58.0,
+   "pos": 87,
+   "n": 159,
+   "top": 13,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

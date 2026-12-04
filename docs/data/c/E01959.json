@@ -1,0 +1,63 @@
+{
+ "edinet": "E01959",
+ "name": "日本シイエムケイ株式会社",
+ "kana": "ニッポンシイエムケイカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6958",
+ "jcn": "6011101016382",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHVS",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1129.0,
+  "age": 49.38,
+  "tenure": 20.09,
+  "salary": 6578757.0,
+  "female_mgr": 4.3,
+  "roe": 4.95,
+  "equity_ratio": 55.1,
+  "revenue": 100202000000.0,
+  "growth": 23.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHVS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6578757.0,
+   "pos": 30,
+   "n": 149,
+   "top": 70,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 20.09,
+   "pos": 87,
+   "n": 149,
+   "top": 13,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 4.3,
+   "pos": 39,
+   "n": 132,
+   "top": 61,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 23.0,
+   "pos": 52,
+   "n": 150,
+   "top": 48,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

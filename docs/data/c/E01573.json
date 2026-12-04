@@ -1,0 +1,63 @@
+{
+ "edinet": "E01573",
+ "name": "栗田工業株式会社",
+ "kana": "クリタコウギョウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6370",
+ "jcn": "8011101023170",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YBAT",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1677.0,
+  "age": 43.3,
+  "tenure": 16.0,
+  "salary": 10017000.0,
+  "female_mgr": 5.8,
+  "roe": 4.7,
+  "equity_ratio": 3117.58,
+  "revenue": 402889000000.0,
+  "growth": 39.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBAT",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 10017000.0,
+   "pos": 97,
+   "n": 159,
+   "top": 3,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 53,
+   "n": 159,
+   "top": 47,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 5.8,
+   "pos": 71,
+   "n": 130,
+   "top": 29,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 39.8,
+   "pos": 73,
+   "n": 159,
+   "top": 27,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E00572",
+ "name": "イチカワ株式会社",
+ "kana": "イチカワカブシキガイシャ",
+ "industry": "繊維製品",
+ "sec": "3513",
+ "jcn": "1010001000708",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE5G",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 523.0,
+  "age": 43.6,
+  "tenure": 23.7,
+  "salary": 6300000.0,
+  "female_mgr": 1.5,
+  "roe": 5.1,
+  "equity_ratio": 75.0,
+  "revenue": 14791000000.0,
+  "growth": 19.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE5G",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 6300000.0,
+   "pos": 58,
+   "n": 37,
+   "top": 42,
+   "avg": 6018101.6
+  },
+  "tenure": {
+   "value": 23.7,
+   "pos": 96,
+   "n": 37,
+   "top": 4,
+   "avg": 17.7
+  },
+  "female_mgr": {
+   "value": 1.5,
+   "pos": 3,
+   "n": 32,
+   "top": 97,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 19.7,
+   "pos": 61,
+   "n": 37,
+   "top": 39,
+   "avg": 14.6
+  }
+ },
+ "check": {}
+}

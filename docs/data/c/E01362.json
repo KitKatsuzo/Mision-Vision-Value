@@ -1,0 +1,63 @@
+{
+ "edinet": "E01362",
+ "name": "株式会社駒井ハルテック",
+ "kana": "カブシキガイシャコマイハルテック",
+ "industry": "金属製品",
+ "sec": "5915",
+ "jcn": "2120001028927",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKDC",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 486.0,
+  "age": 44.2,
+  "tenure": 15.2,
+  "salary": 5989446.0,
+  "female_mgr": 4.3,
+  "roe": 1.0,
+  "equity_ratio": 52.58,
+  "revenue": 34414000000.0,
+  "growth": 16.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKDC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 5989446.0,
+   "pos": 37,
+   "n": 61,
+   "top": 63,
+   "avg": 6514344.8
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 26,
+   "n": 61,
+   "top": 74,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 4.3,
+   "pos": 57,
+   "n": 48,
+   "top": 43,
+   "avg": 4.0
+  },
+  "growth": {
+   "value": 16.5,
+   "pos": 58,
+   "n": 61,
+   "top": 42,
+   "avg": 15.9
+  }
+ },
+ "check": {}
+}

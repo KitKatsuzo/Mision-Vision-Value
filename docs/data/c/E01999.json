@@ -1,0 +1,63 @@
+{
+ "edinet": "E01999",
+ "name": "日置電機株式会社",
+ "kana": "ヒオキデンキカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6866",
+ "jcn": "6100001010247",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XNNG",
+  "submitted": "2026-02-27"
+ },
+ "metrics": {
+  "employees": 809.0,
+  "age": 46.7,
+  "tenure": 21.3,
+  "salary": 10345989.0,
+  "female_mgr": 10.7,
+  "roe": 13.03,
+  "equity_ratio": 85.36,
+  "revenue": 40531817000.0,
+  "growth": 38.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XNNG",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 10345989.0,
+   "pos": 97,
+   "n": 149,
+   "top": 3,
+   "avg": 7483500.0
+  },
+  "tenure": {
+   "value": 21.3,
+   "pos": 95,
+   "n": 149,
+   "top": 5,
+   "avg": 16.5
+  },
+  "female_mgr": {
+   "value": 10.7,
+   "pos": 85,
+   "n": 132,
+   "top": 15,
+   "avg": 6.4
+  },
+  "growth": {
+   "value": 38.2,
+   "pos": 79,
+   "n": 150,
+   "top": 21,
+   "avg": 24.5
+  }
+ },
+ "check": {}
+}

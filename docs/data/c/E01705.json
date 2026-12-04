@@ -1,0 +1,63 @@
+{
+ "edinet": "E01705",
+ "name": "巴工業株式会社",
+ "kana": "トモエコウギョウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6309",
+ "jcn": "2010701018429",
+ "latest": {
+  "end": "2025-10-31",
+  "doc": "S100XHQ6",
+  "submitted": "2026-01-28"
+ },
+ "metrics": {
+  "employees": 483.0,
+  "age": 40.2,
+  "tenure": 13.7,
+  "salary": 9525000.0,
+  "female_mgr": 1.8,
+  "roe": 9.4,
+  "equity_ratio": 75.8,
+  "revenue": 59365470000.0,
+  "growth": 31.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XHQ6",
+  "end": "2025-10-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 9525000.0,
+   "pos": 96,
+   "n": 159,
+   "top": 4,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 13.7,
+   "pos": 21,
+   "n": 159,
+   "top": 79,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 1.8,
+   "pos": 15,
+   "n": 130,
+   "top": 85,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 31.5,
+   "pos": 63,
+   "n": 159,
+   "top": 37,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}

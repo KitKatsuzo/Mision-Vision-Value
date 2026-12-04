@@ -1,0 +1,63 @@
+{
+ "edinet": "E01698",
+ "name": "日本金銭機械株式会社",
+ "kana": "ニホンキンセンキカイカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6418",
+ "jcn": "7120001022181",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHD7",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 271.0,
+  "age": 43.1,
+  "tenure": 15.8,
+  "salary": 7861000.0,
+  "female_mgr": 3.7,
+  "roe": 13.8,
+  "equity_ratio": 68.6,
+  "revenue": 31557095000.0,
+  "growth": 57.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHD7",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-04",
+ "bench": {
+  "salary": {
+   "value": 7861000.0,
+   "pos": 82,
+   "n": 159,
+   "top": 18,
+   "avg": 7289902.6
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 49,
+   "n": 159,
+   "top": 51,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 3.7,
+   "pos": 47,
+   "n": 130,
+   "top": 53,
+   "avg": 4.9
+  },
+  "growth": {
+   "value": 57.5,
+   "pos": 87,
+   "n": 159,
+   "top": 13,
+   "avg": 25.6
+  }
+ },
+ "check": {}
+}
