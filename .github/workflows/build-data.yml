@@ -1,1 +1,44 @@
+# 毎日（日本時間の朝4時ごろ）データを作り直し、docs/data に保存する。
+# 最初の1週間ほどは、全社分がそろうまで少しずつ進む。そろった後は新しい報告書の分だけ動く。
+name: build-data
 
+on:
+  schedule:
+    - cron: '17 19 * * *'   # UTC 19:17 = 日本時間 4:17
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: データを作る
+        working-directory: pipeline
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GBIZ_TOKEN: ${{ secrets.GBIZ_TOKEN }}
+          MODEL: ${{ vars.MODEL }}
+          MAX_AI_COMPANIES: ${{ vars.MAX_AI_COMPANIES || '300' }}
+          TIME_BUDGET_MIN: '320'
+        run: python -m genkou.build --out ../docs/data --state state
+      - name: 保存する
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data pipeline/state
+          git diff --cached --quiet || git commit -m "データ更新 $(date -u +%Y-%m-%d)"
+          git push
