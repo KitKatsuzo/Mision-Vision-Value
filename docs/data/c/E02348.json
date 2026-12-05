@@ -1,0 +1,63 @@
+{
+ "edinet": "E02348",
+ "name": "フジプレアム株式会社",
+ "kana": "フジプレアムカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4237",
+ "jcn": "7140001061401",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH1C",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 118.0,
+  "age": 38.2,
+  "tenure": 12.3,
+  "salary": 4913494.0,
+  "female_mgr": 4.4,
+  "roe": -26.0,
+  "equity_ratio": 52.4,
+  "revenue": 8115010000.0,
+  "growth": -57.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH1C",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4913494.0,
+   "pos": 3,
+   "n": 200,
+   "top": 97,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 12.3,
+   "pos": 21,
+   "n": 200,
+   "top": 79,
+   "avg": 15.0
+  },
+  "female_mgr": {
+   "value": 4.4,
+   "pos": 26,
+   "n": 177,
+   "top": 74,
+   "avg": 9.9
+  },
+  "growth": {
+   "value": -57.8,
+   "pos": 1,
+   "n": 200,
+   "top": 99,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

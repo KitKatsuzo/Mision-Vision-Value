@@ -1,0 +1,63 @@
+{
+ "edinet": "E02285",
+ "name": "理研計器株式会社",
+ "kana": "リケンケイキカブシキガイシャ",
+ "industry": "精密機器",
+ "sec": "7734",
+ "jcn": "3011401006846",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIB1",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1147.0,
+  "age": 40.4,
+  "tenure": 15.4,
+  "salary": 7483747.0,
+  "female_mgr": 4.3,
+  "roe": 12.2,
+  "equity_ratio": 84.5,
+  "revenue": 55212234000.0,
+  "growth": 47.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIB1",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7483747.0,
+   "pos": 63,
+   "n": 50,
+   "top": 37,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 15.4,
+   "pos": 63,
+   "n": 50,
+   "top": 37,
+   "avg": 12.7
+  },
+  "female_mgr": {
+   "value": 4.3,
+   "pos": 21,
+   "n": 42,
+   "top": 79,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 47.8,
+   "pos": 78,
+   "n": 50,
+   "top": 22,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

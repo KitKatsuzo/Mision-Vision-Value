@@ -1,0 +1,63 @@
+{
+ "edinet": "E02121",
+ "name": "株式会社山王",
+ "kana": "カブシキガイシャサンノー",
+ "industry": "金属製品",
+ "sec": "3441",
+ "jcn": "3020001020348",
+ "latest": {
+  "end": "2026-07-31",
+  "doc": "S100ZA1D",
+  "submitted": "2026-10-28"
+ },
+ "metrics": {
+  "employees": 319.0,
+  "age": 42.3,
+  "tenure": 11.4,
+  "salary": 5200394.0,
+  "female_mgr": 4.5,
+  "roe": 16.0,
+  "equity_ratio": 58.3,
+  "revenue": 15531141000.0,
+  "growth": 64.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZA1D",
+  "end": "2026-07-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5200394.0,
+   "pos": 7,
+   "n": 88,
+   "top": 93,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 11.4,
+   "pos": 9,
+   "n": 88,
+   "top": 91,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 4.5,
+   "pos": 64,
+   "n": 71,
+   "top": 36,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 64.3,
+   "pos": 93,
+   "n": 88,
+   "top": 7,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E04826",
+ "name": "株式会社トーカイ",
+ "kana": "カブシキガイシャトーカイ",
+ "industry": "サービス業",
+ "sec": "9729",
+ "jcn": "8200001003544",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE2Y",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 2007.0,
+  "age": 41.3,
+  "tenure": 10.7,
+  "salary": 5510960.0,
+  "female_mgr": 8.4,
+  "roe": 7.2,
+  "equity_ratio": 73.0,
+  "revenue": 159664000000.0,
+  "growth": 29.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE2Y",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5510960.0,
+   "pos": 39,
+   "n": 550,
+   "top": 61,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 10.7,
+   "pos": 77,
+   "n": 550,
+   "top": 23,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 8.4,
+   "pos": 19,
+   "n": 444,
+   "top": 81,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 29.3,
+   "pos": 39,
+   "n": 555,
+   "top": 61,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

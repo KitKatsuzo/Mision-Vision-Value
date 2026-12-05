@@ -1,0 +1,63 @@
+{
+ "edinet": "E02194",
+ "name": "ユニプレス株式会社",
+ "kana": "ユニプレス　カブシキカイシャ",
+ "industry": "輸送用機器",
+ "sec": "5949",
+ "jcn": "7020001045218",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCON",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 1759.0,
+  "age": 45.1,
+  "tenure": 21.2,
+  "salary": 6949000.0,
+  "female_mgr": 3.9,
+  "roe": -6.3,
+  "equity_ratio": 45.4,
+  "revenue": 321943000000.0,
+  "growth": 26.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCON",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6949000.0,
+   "pos": 53,
+   "n": 78,
+   "top": 47,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 21.2,
+   "pos": 92,
+   "n": 78,
+   "top": 8,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 3.9,
+   "pos": 52,
+   "n": 71,
+   "top": 48,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 26.5,
+   "pos": 34,
+   "n": 78,
+   "top": 66,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

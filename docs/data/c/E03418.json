@@ -1,0 +1,63 @@
+{
+ "edinet": "E03418",
+ "name": "株式会社セリア",
+ "kana": "カブシキガイシャセリア",
+ "industry": "小売業",
+ "sec": "2782",
+ "jcn": "4200001013662",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH2R",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 566.0,
+  "age": 40.8,
+  "tenure": 9.5,
+  "salary": 5712526.0,
+  "female_mgr": 52.7,
+  "roe": 14.6,
+  "equity_ratio": 72.1,
+  "revenue": 255695000000.0,
+  "growth": 22.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH2R",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5712526.0,
+   "pos": 59,
+   "n": 312,
+   "top": 41,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 9.5,
+   "pos": 42,
+   "n": 312,
+   "top": 58,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 52.7,
+   "pos": 97,
+   "n": 289,
+   "top": 3,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 22.9,
+   "pos": 41,
+   "n": 314,
+   "top": 59,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

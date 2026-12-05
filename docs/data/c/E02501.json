@@ -1,0 +1,63 @@
+{
+ "edinet": "E02501",
+ "name": "高島株式会社",
+ "kana": "タカシマカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8007",
+ "jcn": "3010001034860",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCID",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 220.0,
+  "age": 43.5,
+  "tenure": 12.4,
+  "salary": 8404000.0,
+  "female_mgr": 7.1,
+  "roe": 5.2,
+  "equity_ratio": 40.6,
+  "revenue": 90642000000.0,
+  "growth": 22.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCID",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8404000.0,
+   "pos": 81,
+   "n": 297,
+   "top": 19,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 12.4,
+   "pos": 38,
+   "n": 296,
+   "top": 62,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 7.1,
+   "pos": 46,
+   "n": 236,
+   "top": 54,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 22.4,
+   "pos": 47,
+   "n": 296,
+   "top": 53,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

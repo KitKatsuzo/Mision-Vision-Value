@@ -1,0 +1,63 @@
+{
+ "edinet": "E02809",
+ "name": "ナガイレーベン株式会社",
+ "kana": "ナガイレーベンカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "7447",
+ "jcn": "5010001025214",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZIG2",
+  "submitted": "2026-11-18"
+ },
+ "metrics": {
+  "employees": 131.0,
+  "age": 42.9,
+  "tenure": 16.2,
+  "salary": 7104849.0,
+  "female_mgr": 0.0,
+  "roe": 6.6,
+  "equity_ratio": 92.6,
+  "revenue": 17205502000.0,
+  "growth": -3.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZIG2",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7104849.0,
+   "pos": 59,
+   "n": 297,
+   "top": 41,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 16.2,
+   "pos": 78,
+   "n": 296,
+   "top": 22,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 236,
+   "top": 97,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": -3.0,
+   "pos": 10,
+   "n": 296,
+   "top": 90,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

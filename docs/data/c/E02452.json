@@ -1,0 +1,63 @@
+{
+ "edinet": "E02452",
+ "name": "株式会社ユニバーサルエンターテインメント",
+ "kana": "カブシキガイシャユニバーサルエンターテインメント",
+ "industry": "機械",
+ "sec": "6425",
+ "jcn": "6010601025422",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XVDD",
+  "submitted": "2026-03-30"
+ },
+ "metrics": {
+  "employees": 1000.0,
+  "age": 45.0,
+  "tenure": 13.0,
+  "salary": 7410286.0,
+  "female_mgr": 4.2,
+  "roe": -92.7,
+  "equity_ratio": 34.7,
+  "revenue": 122827000000.0,
+  "growth": 35.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XVDD",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7410286.0,
+   "pos": 70,
+   "n": 210,
+   "top": 30,
+   "avg": 7277265.8
+  },
+  "tenure": {
+   "value": 13.0,
+   "pos": 20,
+   "n": 210,
+   "top": 80,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 4.2,
+   "pos": 54,
+   "n": 172,
+   "top": 46,
+   "avg": 5.3
+  },
+  "growth": {
+   "value": 35.8,
+   "pos": 67,
+   "n": 210,
+   "top": 33,
+   "avg": 29.9
+  }
+ },
+ "check": {}
+}

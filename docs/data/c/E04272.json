@@ -1,0 +1,60 @@
+{
+ "edinet": "E04272",
+ "name": "日本航空株式会社",
+ "kana": "ニホンコウクウカブシキガイシャ",
+ "industry": "空運業",
+ "sec": "9201",
+ "jcn": "7010701007666",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFIO",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 14627.0,
+  "age": 40.2,
+  "tenure": 14.9,
+  "salary": 10112000.0,
+  "female_mgr": 33.6,
+  "roe": 12.2,
+  "equity_ratio": 2586.99,
+  "revenue": 2012515000000.0,
+  "growth": 194.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFIO",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 10112000.0,
+   "pos": 100,
+   "n": 5,
+   "top": 1,
+   "avg": 7604277.8
+  },
+  "tenure": {
+   "value": 14.9,
+   "pos": 100,
+   "n": 5,
+   "top": 1,
+   "avg": 9.7
+  },
+  "female_mgr": {
+   "value": 33.6,
+   "pos": 100,
+   "n": 5,
+   "top": 1,
+   "avg": 22.7
+  },
+  "growth": {
+   "value": 194.8,
+   "n": 4
+  }
+ },
+ "check": {}
+}

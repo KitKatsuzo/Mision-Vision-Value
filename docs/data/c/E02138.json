@@ -1,0 +1,63 @@
+{
+ "edinet": "E02138",
+ "name": "近畿車輛株式会社",
+ "kana": "キンキシャリョウカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "7122",
+ "jcn": "5122001001729",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI50",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 989.0,
+  "age": 45.4,
+  "tenure": 21.3,
+  "salary": 6052000.0,
+  "female_mgr": 2.1,
+  "roe": 4.5,
+  "equity_ratio": 49.3,
+  "revenue": 37100000000.0,
+  "growth": -5.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI50",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6052000.0,
+   "pos": 19,
+   "n": 78,
+   "top": 81,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 21.3,
+   "pos": 94,
+   "n": 78,
+   "top": 6,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 2.1,
+   "pos": 21,
+   "n": 71,
+   "top": 79,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": -5.7,
+   "pos": 3,
+   "n": 78,
+   "top": 97,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

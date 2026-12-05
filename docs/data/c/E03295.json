@@ -1,0 +1,63 @@
+{
+ "edinet": "E03295",
+ "name": "株式会社安楽亭",
+ "kana": "カブシキガイシャアンラクテイ",
+ "industry": "小売業",
+ "sec": "7562",
+ "jcn": "9030001000302",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEJV",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 225.0,
+  "age": 36.9,
+  "tenure": 6.9,
+  "salary": 3903143.0,
+  "female_mgr": 9.6,
+  "roe": 10.8,
+  "equity_ratio": 32.1,
+  "revenue": 30789799000.0,
+  "growth": 31.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEJV",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 3903143.0,
+   "pos": 5,
+   "n": 312,
+   "top": 95,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 6.9,
+   "pos": 22,
+   "n": 312,
+   "top": 78,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 9.6,
+   "pos": 40,
+   "n": 289,
+   "top": 60,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 31.1,
+   "pos": 47,
+   "n": 314,
+   "top": 53,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

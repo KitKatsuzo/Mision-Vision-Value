@@ -1,0 +1,63 @@
+{
+ "edinet": "E02201",
+ "name": "株式会社ＴＢＫ",
+ "kana": "カブシキガイシャティービーケイ",
+ "industry": "輸送用機器",
+ "sec": "7277",
+ "jcn": "5012301001794",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YLAF",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 713.0,
+  "age": 42.3,
+  "tenure": 15.7,
+  "salary": 5845205.0,
+  "female_mgr": 6.3,
+  "roe": -0.4,
+  "equity_ratio": 55.5,
+  "revenue": 54756000000.0,
+  "growth": 7.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YLAF",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5845205.0,
+   "pos": 12,
+   "n": 78,
+   "top": 88,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 15.7,
+   "pos": 31,
+   "n": 78,
+   "top": 69,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 6.3,
+   "pos": 82,
+   "n": 71,
+   "top": 18,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 7.0,
+   "pos": 10,
+   "n": 78,
+   "top": 90,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

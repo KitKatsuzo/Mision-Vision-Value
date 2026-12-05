@@ -1,0 +1,63 @@
+{
+ "edinet": "E04596",
+ "name": "中日本興業株式会社",
+ "kana": "ナカニホンコウギョウカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "9643",
+ "jcn": "9180001031919",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJUB",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 61.0,
+  "age": 46.3,
+  "tenure": 13.4,
+  "salary": 5301000.0,
+  "female_mgr": 18.18,
+  "roe": 3.5,
+  "equity_ratio": 61.2,
+  "revenue": 4123430000.0,
+  "growth": 49.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJUB",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5301000.0,
+   "pos": 32,
+   "n": 550,
+   "top": 68,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 13.4,
+   "pos": 89,
+   "n": 550,
+   "top": 11,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 18.18,
+   "pos": 49,
+   "n": 444,
+   "top": 51,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 49.5,
+   "pos": 55,
+   "n": 555,
+   "top": 45,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

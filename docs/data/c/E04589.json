@@ -1,0 +1,63 @@
+{
+ "edinet": "E04589",
+ "name": "東京テアトル株式会社",
+ "kana": "トウキョウテアトルカブシキカイシャ",
+ "industry": "サービス業",
+ "sec": "9633",
+ "jcn": "3010001035000",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YL02",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 135.0,
+  "age": 43.1,
+  "tenure": 14.7,
+  "salary": 7583919.0,
+  "female_mgr": 23.6,
+  "roe": 5.2,
+  "equity_ratio": 55.7,
+  "revenue": 20655080000.0,
+  "growth": 58.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YL02",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7583919.0,
+   "pos": 83,
+   "n": 550,
+   "top": 17,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 14.7,
+   "pos": 93,
+   "n": 550,
+   "top": 7,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 23.6,
+   "pos": 63,
+   "n": 444,
+   "top": 37,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 58.2,
+   "pos": 60,
+   "n": 555,
+   "top": 40,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E03447",
+ "name": "株式会社バッファロー",
+ "kana": "カブシキガイシャ　バッファロー",
+ "industry": "小売業",
+ "sec": "3352",
+ "jcn": "1030001076804",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDDM",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 261.0,
+  "age": 39.5,
+  "tenure": 12.0,
+  "salary": 6453000.0,
+  "female_mgr": 0.0,
+  "roe": 6.97,
+  "equity_ratio": 66.1,
+  "revenue": 13706554000.0,
+  "growth": 37.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDDM",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6453000.0,
+   "pos": 76,
+   "n": 312,
+   "top": 24,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 12.0,
+   "pos": 59,
+   "n": 312,
+   "top": 41,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 289,
+   "top": 98,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 37.1,
+   "pos": 54,
+   "n": 314,
+   "top": 46,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

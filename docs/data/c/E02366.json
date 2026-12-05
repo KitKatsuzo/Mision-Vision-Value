@@ -1,0 +1,63 @@
+{
+ "edinet": "E02366",
+ "name": "三菱鉛筆株式会社",
+ "kana": "ミツビシエンピツカブシキガイシャ",
+ "industry": "その他製品",
+ "sec": "7976",
+ "jcn": "6010701009457",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRVX",
+  "submitted": "2026-03-23"
+ },
+ "metrics": {
+  "employees": 570.0,
+  "age": 40.9,
+  "tenure": 17.7,
+  "salary": 8284256.0,
+  "female_mgr": 6.4,
+  "roe": 4.7,
+  "equity_ratio": 75.7,
+  "revenue": 89814000000.0,
+  "growth": 45.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRVX",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8284256.0,
+   "pos": 91,
+   "n": 110,
+   "top": 9,
+   "avg": 68799478876.5
+  },
+  "tenure": {
+   "value": 17.7,
+   "pos": 83,
+   "n": 110,
+   "top": 17,
+   "avg": 13.6
+  },
+  "female_mgr": {
+   "value": 6.4,
+   "pos": 34,
+   "n": 92,
+   "top": 66,
+   "avg": 11.7
+  },
+  "growth": {
+   "value": 45.1,
+   "pos": 81,
+   "n": 110,
+   "top": 19,
+   "avg": 51.7
+  }
+ },
+ "check": {}
+}

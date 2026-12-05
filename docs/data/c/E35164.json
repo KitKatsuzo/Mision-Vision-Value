@@ -1,0 +1,63 @@
+{
+ "edinet": "E35164",
+ "name": "ベース株式会社",
+ "kana": "ベースカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "4481",
+ "jcn": "9010001063813",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XUKI",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 1246.0,
+  "age": 34.7,
+  "tenure": 5.1,
+  "salary": 6038927.0,
+  "female_mgr": 11.8,
+  "roe": 30.7,
+  "equity_ratio": 75.3,
+  "revenue": 21787441000.0,
+  "growth": 63.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XUKI",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6038927.0,
+   "pos": 32,
+   "n": 598,
+   "top": 68,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 5.1,
+   "pos": 39,
+   "n": 598,
+   "top": 61,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 11.8,
+   "pos": 38,
+   "n": 425,
+   "top": 62,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 63.9,
+   "pos": 62,
+   "n": 605,
+   "top": 38,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

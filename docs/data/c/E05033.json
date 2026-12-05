@@ -1,0 +1,67 @@
+{
+ "edinet": "E05033",
+ "name": "フューチャー株式会社",
+ "kana": "フューチャーカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "4722",
+ "jcn": "6010701018466",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTFP",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 377.0,
+  "age": 36.5,
+  "tenure": 6.0,
+  "salary": 7945188.0,
+  "female_mgr": 11.3,
+  "roe": 19.8,
+  "equity_ratio": 64.4,
+  "revenue": 75993000000.0,
+  "growth": 56.0
+ },
+ "flags": {
+  "benefit": [
+   "対象企業は持株会社であるフューチャー株式会社と主要子会社であるフューチャーアーキテクト株式会社と"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTFP",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7945188.0,
+   "pos": 80,
+   "n": 598,
+   "top": 20,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 6.0,
+   "pos": 46,
+   "n": 598,
+   "top": 54,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 11.3,
+   "pos": 36,
+   "n": 425,
+   "top": 64,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 56.0,
+   "pos": 57,
+   "n": 605,
+   "top": 43,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E37160",
+ "name": "株式会社網屋",
+ "kana": "カブシキガイシャアミヤ",
+ "industry": "情報・通信業",
+ "sec": "4258",
+ "jcn": "8010001036654",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTTR",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 183.0,
+  "age": 34.0,
+  "tenure": 5.2,
+  "salary": 5989000.0,
+  "female_mgr": 9.1,
+  "roe": 30.3,
+  "equity_ratio": 40.8,
+  "revenue": 5936430000.0,
+  "growth": 115.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTTR",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5989000.0,
+   "pos": 31,
+   "n": 598,
+   "top": 69,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 5.2,
+   "pos": 40,
+   "n": 598,
+   "top": 60,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 9.1,
+   "pos": 26,
+   "n": 425,
+   "top": 74,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 115.0,
+   "pos": 78,
+   "n": 605,
+   "top": 22,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

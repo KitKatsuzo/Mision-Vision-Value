@@ -1,0 +1,63 @@
+{
+ "edinet": "E31321",
+ "name": "株式会社ゼネラル・オイスター",
+ "kana": "カブシキガイシャゼネラルオイスター",
+ "industry": "小売業",
+ "sec": "3224",
+ "jcn": "5010001089060",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YMM9",
+  "submitted": "2026-06-29"
+ },
+ "metrics": {
+  "employees": 16.0,
+  "age": 46.1,
+  "tenure": 5.53,
+  "salary": 7668000.0,
+  "female_mgr": 0.0,
+  "roe": -11.4,
+  "equity_ratio": 50.8,
+  "revenue": 4304927000.0,
+  "growth": 69.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YMM9",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7668000.0,
+   "pos": 91,
+   "n": 312,
+   "top": 9,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 5.53,
+   "pos": 15,
+   "n": 312,
+   "top": 85,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 289,
+   "top": 98,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 69.5,
+   "pos": 73,
+   "n": 314,
+   "top": 27,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

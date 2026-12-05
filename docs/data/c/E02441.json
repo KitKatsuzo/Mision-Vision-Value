@@ -1,0 +1,63 @@
+{
+ "edinet": "E02441",
+ "name": "永大化工株式会社",
+ "kana": "エイダイカコウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "7877",
+ "jcn": "1120001019704",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJVJ",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 142.0,
+  "age": 43.8,
+  "tenure": 16.0,
+  "salary": 5898000.0,
+  "female_mgr": 15.9,
+  "roe": 4.6,
+  "equity_ratio": 73.2,
+  "revenue": 9220466000.0,
+  "growth": 11.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJVJ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5898000.0,
+   "pos": 20,
+   "n": 200,
+   "top": 80,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 51,
+   "n": 200,
+   "top": 49,
+   "avg": 15.0
+  },
+  "female_mgr": {
+   "value": 15.9,
+   "pos": 83,
+   "n": 177,
+   "top": 17,
+   "avg": 9.9
+  },
+  "growth": {
+   "value": 11.2,
+   "pos": 38,
+   "n": 200,
+   "top": 62,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

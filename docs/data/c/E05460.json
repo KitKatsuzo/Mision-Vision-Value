@@ -1,0 +1,63 @@
+{
+ "edinet": "E05460",
+ "name": "株式会社ディー・エヌ・エー",
+ "kana": "カブシキガイシャディーエヌエー",
+ "industry": "サービス業",
+ "sec": "2432",
+ "jcn": "4011001032721",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YLDV",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 1400.0,
+  "age": 38.6,
+  "tenure": 7.0,
+  "salary": 11179000.0,
+  "female_mgr": 12.3,
+  "roe": 8.0,
+  "equity_ratio": 2160.86,
+  "revenue": 147700000000.0,
+  "growth": 12.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YLDV",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 11179000.0,
+   "pos": 97,
+   "n": 550,
+   "top": 3,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 7.0,
+   "pos": 55,
+   "n": 550,
+   "top": 45,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 12.3,
+   "pos": 32,
+   "n": 444,
+   "top": 68,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 12.9,
+   "pos": 23,
+   "n": 555,
+   "top": 77,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

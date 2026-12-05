@@ -1,0 +1,63 @@
+{
+ "edinet": "E24392",
+ "name": "株式会社ボルテージ",
+ "kana": "カブシキガイシャボルテージ",
+ "industry": "情報・通信業",
+ "sec": "3639",
+ "jcn": "7011001036785",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z4MR",
+  "submitted": "2026-09-28"
+ },
+ "metrics": {
+  "employees": 132.0,
+  "age": 35.4,
+  "tenure": 10.2,
+  "salary": 5648574.0,
+  "female_mgr": 50.0,
+  "roe": -3.6,
+  "equity_ratio": 79.4,
+  "revenue": 2366733000.0,
+  "growth": -56.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z4MR",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5648574.0,
+   "pos": 23,
+   "n": 598,
+   "top": 77,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 10.2,
+   "pos": 78,
+   "n": 598,
+   "top": 22,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 50.0,
+   "pos": 99,
+   "n": 425,
+   "top": 1,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": -56.1,
+   "pos": 2,
+   "n": 605,
+   "top": 98,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E04109",
+ "name": "神戸電鉄株式会社",
+ "kana": "コウベデンテツカブシキカイシャ",
+ "industry": "陸運業",
+ "sec": "9046",
+ "jcn": "8140001015612",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YAZT",
+  "submitted": "2026-06-12"
+ },
+ "metrics": {
+  "employees": 436.0,
+  "age": 41.0,
+  "tenure": 19.9,
+  "salary": 5610000.0,
+  "female_mgr": 2.0,
+  "roe": 6.0,
+  "equity_ratio": 27.0,
+  "revenue": 23347000000.0,
+  "growth": 13.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YAZT",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5610000.0,
+   "pos": 30,
+   "n": 61,
+   "top": 70,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 19.9,
+   "pos": 92,
+   "n": 61,
+   "top": 8,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 2.0,
+   "pos": 0,
+   "n": 55,
+   "top": 100,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 13.8,
+   "pos": 20,
+   "n": 61,
+   "top": 80,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

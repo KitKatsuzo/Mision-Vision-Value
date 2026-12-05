@@ -1,0 +1,62 @@
+{
+ "edinet": "E02882",
+ "name": "ピープル株式会社",
+ "kana": "ピープルカブシキガイシャ",
+ "industry": "その他製品",
+ "sec": "7865",
+ "jcn": "8010001055217",
+ "latest": {
+  "end": "2026-01-20",
+  "doc": "S100XYGD",
+  "submitted": "2026-04-15"
+ },
+ "metrics": {
+  "employees": 40.0,
+  "age": 42.0,
+  "tenure": 14.0,
+  "salary": 6002892.0,
+  "female_mgr": 86.7,
+  "equity_ratio": 92.8,
+  "revenue": 1612901000.0,
+  "growth": -70.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XYGD",
+  "end": "2026-01-20"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6002892.0,
+   "pos": 55,
+   "n": 110,
+   "top": 45,
+   "avg": 68799478876.5
+  },
+  "tenure": {
+   "value": 14.0,
+   "pos": 48,
+   "n": 110,
+   "top": 52,
+   "avg": 13.6
+  },
+  "female_mgr": {
+   "value": 86.7,
+   "pos": 100,
+   "n": 92,
+   "top": 1,
+   "avg": 11.7
+  },
+  "growth": {
+   "value": -70.6,
+   "pos": 0,
+   "n": 110,
+   "top": 100,
+   "avg": 51.7
+  }
+ },
+ "check": {}
+}

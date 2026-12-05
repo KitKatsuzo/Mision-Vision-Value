@@ -1,0 +1,55 @@
+{
+ "edinet": "E03740",
+ "name": "ａｂｃ株式会社",
+ "kana": "エービーシーカブシキガイシャ",
+ "industry": "その他金融業",
+ "sec": "8783",
+ "jcn": "9010401047481",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZKP1",
+  "submitted": "2026-11-27"
+ },
+ "metrics": {
+  "employees": 28.0,
+  "age": 38.1,
+  "tenure": 3.2,
+  "salary": 6235000.0,
+  "roe": -3.387,
+  "equity_ratio": 6.5,
+  "revenue": 2603446000.0,
+  "growth": 10.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZKP1",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6235000.0,
+   "pos": 25,
+   "n": 41,
+   "top": 75,
+   "avg": 7894627.9
+  },
+  "tenure": {
+   "value": 3.2,
+   "pos": 8,
+   "n": 41,
+   "top": 92,
+   "avg": 10.0
+  },
+  "growth": {
+   "value": 10.6,
+   "pos": 15,
+   "n": 42,
+   "top": 85,
+   "avg": 73.6
+  }
+ },
+ "check": {}
+}

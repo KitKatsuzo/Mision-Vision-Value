@@ -1,0 +1,63 @@
+{
+ "edinet": "E02650",
+ "name": "川辺株式会社",
+ "kana": "カワベカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8123",
+ "jcn": "5011101004900",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YLIH",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 162.0,
+  "age": 48.0,
+  "tenure": 16.0,
+  "salary": 4966131.0,
+  "female_mgr": 12.5,
+  "roe": 2.6,
+  "equity_ratio": 58.4,
+  "revenue": 13036404000.0,
+  "growth": 20.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YLIH",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4966131.0,
+   "pos": 9,
+   "n": 297,
+   "top": 91,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 76,
+   "n": 296,
+   "top": 24,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 12.5,
+   "pos": 71,
+   "n": 236,
+   "top": 29,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 20.9,
+   "pos": 45,
+   "n": 296,
+   "top": 55,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

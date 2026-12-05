@@ -1,0 +1,63 @@
+{
+ "edinet": "E27063",
+ "name": "パンチ工業株式会社",
+ "kana": "パンチコウギョウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6165",
+ "jcn": "7010401054620",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE8P",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 660.0,
+  "age": 40.9,
+  "tenure": 15.6,
+  "salary": 5638020.0,
+  "female_mgr": 4.7,
+  "roe": 3.8,
+  "equity_ratio": 67.3,
+  "revenue": 42100000000.0,
+  "growth": 7.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE8P",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5638020.0,
+   "pos": 15,
+   "n": 210,
+   "top": 85,
+   "avg": 7277265.8
+  },
+  "tenure": {
+   "value": 15.6,
+   "pos": 50,
+   "n": 210,
+   "top": 50,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 4.7,
+   "pos": 63,
+   "n": 172,
+   "top": 37,
+   "avg": 5.3
+  },
+  "growth": {
+   "value": 7.0,
+   "pos": 24,
+   "n": 210,
+   "top": 76,
+   "avg": 29.9
+  }
+ },
+ "check": {}
+}

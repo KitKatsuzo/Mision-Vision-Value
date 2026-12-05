@@ -1,0 +1,63 @@
+{
+ "edinet": "E02116",
+ "name": "株式会社大日光・エンジニアリング",
+ "kana": "カブシキカイシャダイニッコウエンジニアリング",
+ "industry": "電気機器",
+ "sec": "6635",
+ "jcn": "4060001008446",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XUDS",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 246.0,
+  "age": 43.3,
+  "tenure": 13.3,
+  "salary": 4778103.0,
+  "female_mgr": 6.7,
+  "roe": 3.0,
+  "equity_ratio": 24.1,
+  "revenue": 36954622000.0,
+  "growth": 23.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XUDS",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4778103.0,
+   "pos": 2,
+   "n": 226,
+   "top": 98,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 13.3,
+   "pos": 25,
+   "n": 226,
+   "top": 75,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 6.7,
+   "pos": 67,
+   "n": 190,
+   "top": 33,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": 23.8,
+   "pos": 55,
+   "n": 229,
+   "top": 45,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

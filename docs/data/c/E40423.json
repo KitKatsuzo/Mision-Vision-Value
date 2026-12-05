@@ -1,0 +1,55 @@
+{
+ "edinet": "E40423",
+ "name": "株式会社トヨコー",
+ "kana": "カブシキガイシャトヨコー",
+ "industry": "精密機器",
+ "sec": "341A",
+ "jcn": "2080101010566",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFPI",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 48.0,
+  "age": 45.0,
+  "tenure": 5.5,
+  "salary": 5841000.0,
+  "roe": 22.0,
+  "equity_ratio": 55.78,
+  "revenue": 3133835000.0,
+  "growth": 199.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFPI",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5841000.0,
+   "pos": 16,
+   "n": 50,
+   "top": 84,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 5.5,
+   "pos": 12,
+   "n": 50,
+   "top": 88,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 199.5,
+   "pos": 98,
+   "n": 50,
+   "top": 2,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

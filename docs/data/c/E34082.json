@@ -1,0 +1,54 @@
+{
+ "edinet": "E34082",
+ "name": "ログリー株式会社",
+ "kana": "ログリーカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "6579",
+ "jcn": "9010001121488",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YNSQ",
+  "submitted": "2026-06-30"
+ },
+ "metrics": {
+  "employees": 34.0,
+  "age": 36.2,
+  "tenure": 6.7,
+  "salary": 5433000.0,
+  "equity_ratio": 45.5,
+  "revenue": 1423872000.0,
+  "growth": -46.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YNSQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5433000.0,
+   "pos": 36,
+   "n": 550,
+   "top": 64,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 6.7,
+   "pos": 52,
+   "n": 550,
+   "top": 48,
+   "avg": 7.5
+  },
+  "growth": {
+   "value": -46.9,
+   "pos": 3,
+   "n": 555,
+   "top": 97,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

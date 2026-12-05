@@ -1,0 +1,63 @@
+{
+ "edinet": "E04500",
+ "name": "北海道電力株式会社",
+ "kana": "ホッカイドウデンリョクカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9509",
+ "jcn": "4430001022351",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDWY",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 2400.0,
+  "age": 41.3,
+  "tenure": 18.2,
+  "salary": 8276143.0,
+  "female_mgr": 1.3,
+  "roe": 10.37,
+  "equity_ratio": 18.49,
+  "revenue": 855983000000.0,
+  "growth": 29.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDWY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8276143.0,
+   "pos": 52,
+   "n": 26,
+   "top": 48,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 18.2,
+   "pos": 44,
+   "n": 26,
+   "top": 56,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 1.3,
+   "pos": 0,
+   "n": 24,
+   "top": 100,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 29.0,
+   "pos": 52,
+   "n": 26,
+   "top": 48,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

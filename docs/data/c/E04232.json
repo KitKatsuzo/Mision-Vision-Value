@@ -1,0 +1,67 @@
+{
+ "edinet": "E04232",
+ "name": "株式会社ロジネットジャパン",
+ "kana": "カブシキガイシャロジネットジャパン",
+ "industry": "陸運業",
+ "sec": "9027",
+ "jcn": "5430001030460",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHHR",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 108.0,
+  "age": 41.2,
+  "tenure": 11.4,
+  "salary": 7308000.0,
+  "female_mgr": 20.4,
+  "roe": 12.6,
+  "equity_ratio": 57.6,
+  "revenue": 78008000000.0,
+  "growth": 14.7
+ },
+ "flags": {
+  "benefit": [
+   "従業員持株会制度毎月の給与や賞与の一定額から当社株式を購入する制度で、会社が購入費用の一部を"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHHR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7308000.0,
+   "pos": 68,
+   "n": 61,
+   "top": 32,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 11.4,
+   "pos": 17,
+   "n": 61,
+   "top": 83,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 20.4,
+   "pos": 98,
+   "n": 55,
+   "top": 2,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 14.7,
+   "pos": 26,
+   "n": 61,
+   "top": 74,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,67 @@
+{
+ "edinet": "E03545",
+ "name": "株式会社七十七銀行",
+ "kana": "カブシキガイシャシチジュウシチギンコウ",
+ "industry": "銀行業",
+ "sec": "8341",
+ "jcn": "1370001003352",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YAM0",
+  "submitted": "2026-06-15"
+ },
+ "metrics": {
+  "employees": 2190.0,
+  "age": 39.0,
+  "tenure": 16.0,
+  "salary": 7726000.0,
+  "female_mgr": 21.3,
+  "roe": 8.53,
+  "equity_ratio": 6.6,
+  "revenue": 211208000000.0,
+  "growth": 78.7
+ },
+ "flags": {
+  "benefit": [
+   "２ 「⑲その他」は主に持株会社・事業協同組合等が該当します"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YAM0",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7726000.0,
+   "pos": 59,
+   "n": 82,
+   "top": 41,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 33,
+   "n": 82,
+   "top": 67,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 21.3,
+   "pos": 71,
+   "n": 83,
+   "top": 29,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 78.7,
+   "pos": 78,
+   "n": 83,
+   "top": 22,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E02129",
+ "name": "株式会社名村造船所",
+ "kana": "カブシキガイシャナムラゾウセンショ",
+ "industry": "輸送用機器",
+ "sec": "7014",
+ "jcn": "5120001046100",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEFT",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 1158.0,
+  "age": 41.1,
+  "tenure": 17.2,
+  "salary": 6901000.0,
+  "female_mgr": 5.5,
+  "roe": 17.9,
+  "equity_ratio": 51.3,
+  "revenue": 159035000000.0,
+  "growth": 90.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEFT",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6901000.0,
+   "pos": 51,
+   "n": 78,
+   "top": 49,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 17.2,
+   "pos": 46,
+   "n": 78,
+   "top": 54,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 5.5,
+   "pos": 73,
+   "n": 71,
+   "top": 27,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 90.6,
+   "pos": 95,
+   "n": 78,
+   "top": 5,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

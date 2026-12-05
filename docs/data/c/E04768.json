@@ -1,0 +1,63 @@
+{
+ "edinet": "E04768",
+ "name": "株式会社ジャックス",
+ "kana": "カブシキガイシャジャックス",
+ "industry": "その他金融業",
+ "sec": "8584",
+ "jcn": "2440001001001",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEIM",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 2676.0,
+  "age": 40.4,
+  "tenure": 15.5,
+  "salary": 6765000.0,
+  "female_mgr": 19.0,
+  "roe": 5.62,
+  "equity_ratio": 7.91,
+  "revenue": 192315000000.0,
+  "growth": 17.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEIM",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6765000.0,
+   "pos": 42,
+   "n": 41,
+   "top": 58,
+   "avg": 7894627.9
+  },
+  "tenure": {
+   "value": 15.5,
+   "pos": 88,
+   "n": 41,
+   "top": 12,
+   "avg": 10.0
+  },
+  "female_mgr": {
+   "value": 19.0,
+   "pos": 52,
+   "n": 34,
+   "top": 48,
+   "avg": 20.6
+  },
+  "growth": {
+   "value": 17.2,
+   "pos": 22,
+   "n": 42,
+   "top": 78,
+   "avg": 73.6
+  }
+ },
+ "check": {}
+}

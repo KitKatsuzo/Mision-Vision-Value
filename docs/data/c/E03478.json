@@ -1,0 +1,66 @@
+{
+ "edinet": "E03478",
+ "name": "株式会社ペッパーフードサービス",
+ "kana": "カブシキガイシャペッパーフードサービス",
+ "industry": "小売業",
+ "sec": "3053",
+ "jcn": "7010601023532",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XULF",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 351.0,
+  "age": 40.2,
+  "tenure": 6.3,
+  "salary": 5277000.0,
+  "female_mgr": 14.0,
+  "equity_ratio": 57.1,
+  "revenue": 14553000000.0,
+  "growth": -23.2
+ },
+ "flags": {
+  "benefit": [
+   "(c)社内環境・確定拠出年金、従業員持株制度といった社員の資産形成をサポートする福利厚生の充実"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XULF",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5277000.0,
+   "pos": 44,
+   "n": 312,
+   "top": 56,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 6.3,
+   "pos": 19,
+   "n": 312,
+   "top": 81,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 14.0,
+   "pos": 55,
+   "n": 289,
+   "top": 45,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -23.2,
+   "pos": 6,
+   "n": 314,
+   "top": 94,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

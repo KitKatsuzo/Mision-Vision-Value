@@ -1,0 +1,63 @@
+{
+ "edinet": "E35287",
+ "name": "ランサーズ株式会社",
+ "kana": "ランサーズカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "4484",
+ "jcn": "6021001024617",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFEP",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 126.0,
+  "age": 36.0,
+  "tenure": 4.2,
+  "salary": 5414000.0,
+  "female_mgr": 20.0,
+  "roe": 6.6,
+  "equity_ratio": 38.0,
+  "revenue": 5437245000.0,
+  "growth": 33.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFEP",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5414000.0,
+   "pos": 15,
+   "n": 598,
+   "top": 85,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 4.2,
+   "pos": 28,
+   "n": 598,
+   "top": 72,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 20.0,
+   "pos": 70,
+   "n": 425,
+   "top": 30,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 33.5,
+   "pos": 40,
+   "n": 605,
+   "top": 60,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

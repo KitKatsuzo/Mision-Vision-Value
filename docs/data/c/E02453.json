@@ -1,0 +1,63 @@
+{
+ "edinet": "E02453",
+ "name": "エイベックス株式会社",
+ "kana": "エイベックスカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "7860",
+ "jcn": "7010401004245",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKQ4",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 85.0,
+  "age": 42.5,
+  "tenure": 12.8,
+  "salary": 7100000.0,
+  "female_mgr": 15.0,
+  "roe": 7.0,
+  "equity_ratio": 46.5,
+  "revenue": 146571000000.0,
+  "growth": 48.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKQ4",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7100000.0,
+   "pos": 68,
+   "n": 598,
+   "top": 32,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 12.8,
+   "pos": 89,
+   "n": 598,
+   "top": 11,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 15.0,
+   "pos": 53,
+   "n": 425,
+   "top": 47,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 48.9,
+   "pos": 53,
+   "n": 605,
+   "top": 47,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

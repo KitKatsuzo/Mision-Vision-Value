@@ -1,0 +1,63 @@
+{
+ "edinet": "E02578",
+ "name": "第一実業株式会社",
+ "kana": "ダイイチジツギョウカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8059",
+ "jcn": "5010001008714",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGOV",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 725.0,
+  "age": 40.8,
+  "tenure": 11.2,
+  "salary": 9720000.0,
+  "female_mgr": 2.7,
+  "roe": 11.7,
+  "equity_ratio": 51.52,
+  "revenue": 219140000000.0,
+  "growth": 48.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGOV",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9720000.0,
+   "pos": 91,
+   "n": 297,
+   "top": 9,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 11.2,
+   "pos": 28,
+   "n": 296,
+   "top": 72,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 2.7,
+   "pos": 21,
+   "n": 236,
+   "top": 79,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 48.0,
+   "pos": 79,
+   "n": 296,
+   "top": 21,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

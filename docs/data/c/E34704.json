@@ -1,0 +1,63 @@
+{
+ "edinet": "E34704",
+ "name": "株式会社あさくま",
+ "kana": "カブシキガイシャアサクマ",
+ "industry": "小売業",
+ "sec": "7678",
+ "jcn": "9180001066601",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100Y0LF",
+  "submitted": "2026-04-23"
+ },
+ "metrics": {
+  "employees": 156.0,
+  "age": 38.1,
+  "tenure": 3.7,
+  "salary": 4020000.0,
+  "female_mgr": 0.0,
+  "roe": 10.1,
+  "equity_ratio": 68.6,
+  "revenue": 10045883000.0,
+  "growth": 91.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y0LF",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4020000.0,
+   "pos": 7,
+   "n": 312,
+   "top": 93,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 3.7,
+   "pos": 8,
+   "n": 312,
+   "top": 92,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 289,
+   "top": 98,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 91.4,
+   "pos": 83,
+   "n": 314,
+   "top": 17,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

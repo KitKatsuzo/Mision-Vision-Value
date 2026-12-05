@@ -1,0 +1,63 @@
+{
+ "edinet": "E02414",
+ "name": "株式会社シード",
+ "kana": "カブシキガイシャシード",
+ "industry": "精密機器",
+ "sec": "7743",
+ "jcn": "7010001003408",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGWB",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 774.0,
+  "age": 36.8,
+  "tenure": 12.8,
+  "salary": 6002763.0,
+  "female_mgr": 24.6,
+  "roe": 6.1,
+  "equity_ratio": 30.8,
+  "revenue": 33942396000.0,
+  "growth": 17.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGWB",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6002763.0,
+   "pos": 18,
+   "n": 50,
+   "top": 82,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 12.8,
+   "pos": 49,
+   "n": 50,
+   "top": 51,
+   "avg": 12.7
+  },
+  "female_mgr": {
+   "value": 24.6,
+   "pos": 88,
+   "n": 42,
+   "top": 12,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 17.7,
+   "pos": 24,
+   "n": 50,
+   "top": 76,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

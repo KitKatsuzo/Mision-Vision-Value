@@ -1,0 +1,63 @@
+{
+ "edinet": "E02331",
+ "name": "株式会社ナカニシ",
+ "kana": "カブシキガイシャナカニシ",
+ "industry": "精密機器",
+ "sec": "7716",
+ "jcn": "1060001010545",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XU9P",
+  "submitted": "2026-03-27"
+ },
+ "metrics": {
+  "employees": 1107.0,
+  "age": 41.0,
+  "tenure": 11.8,
+  "salary": 5682289.0,
+  "female_mgr": 6.7,
+  "roe": -2.0,
+  "equity_ratio": 71.0,
+  "revenue": 81179143000.0,
+  "growth": 81.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XU9P",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5682289.0,
+   "pos": 12,
+   "n": 50,
+   "top": 88,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 11.8,
+   "pos": 33,
+   "n": 50,
+   "top": 67,
+   "avg": 12.7
+  },
+  "female_mgr": {
+   "value": 6.7,
+   "pos": 34,
+   "n": 42,
+   "top": 66,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 81.0,
+   "pos": 92,
+   "n": 50,
+   "top": 8,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

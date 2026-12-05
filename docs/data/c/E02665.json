@@ -1,0 +1,63 @@
+{
+ "edinet": "E02665",
+ "name": "株式会社トーホー",
+ "kana": "カブシキガイシャトーホー",
+ "industry": "卸売業",
+ "sec": "8142",
+ "jcn": "1140001002071",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100Y0S6",
+  "submitted": "2026-04-27"
+ },
+ "metrics": {
+  "employees": 162.0,
+  "age": 44.0,
+  "tenure": 16.4,
+  "salary": 6803772.0,
+  "female_mgr": 2.8,
+  "roe": 14.0,
+  "equity_ratio": 35.7,
+  "revenue": 259747000000.0,
+  "growth": 37.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y0S6",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6803772.0,
+   "pos": 50,
+   "n": 297,
+   "top": 50,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 16.4,
+   "pos": 80,
+   "n": 296,
+   "top": 20,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 2.8,
+   "pos": 22,
+   "n": 236,
+   "top": 78,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 37.7,
+   "pos": 69,
+   "n": 296,
+   "top": 31,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E04504",
+ "name": "中国電力株式会社",
+ "kana": "チュウゴクデンリョクカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9504",
+ "jcn": "4240001006753",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGCV",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 3584.0,
+  "age": 42.1,
+  "tenure": 20.1,
+  "salary": 8945510.0,
+  "female_mgr": 5.4,
+  "roe": 9.2,
+  "equity_ratio": 16.8,
+  "revenue": 1442302000000.0,
+  "growth": 26.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGCV",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8945510.0,
+   "pos": 76,
+   "n": 26,
+   "top": 24,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 20.1,
+   "pos": 84,
+   "n": 26,
+   "top": 16,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 5.4,
+   "pos": 48,
+   "n": 24,
+   "top": 52,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 26.9,
+   "pos": 40,
+   "n": 26,
+   "top": 60,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

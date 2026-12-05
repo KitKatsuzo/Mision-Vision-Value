@@ -1,0 +1,63 @@
+{
+ "edinet": "E05262",
+ "name": "西菱電機株式会社",
+ "kana": "セイリョウデンキカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "4341",
+ "jcn": "1140001078509",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFFX",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 418.0,
+  "age": 42.5,
+  "tenure": 15.6,
+  "salary": 6420000.0,
+  "female_mgr": 1.2,
+  "roe": 4.45,
+  "equity_ratio": 46.02,
+  "revenue": 20675000000.0,
+  "growth": 20.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFFX",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6420000.0,
+   "pos": 62,
+   "n": 550,
+   "top": 38,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 15.6,
+   "pos": 96,
+   "n": 550,
+   "top": 4,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 1.2,
+   "pos": 2,
+   "n": 444,
+   "top": 98,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 20.0,
+   "pos": 31,
+   "n": 555,
+   "top": 69,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

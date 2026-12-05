@@ -1,0 +1,63 @@
+{
+ "edinet": "E38722",
+ "name": "フラー株式会社",
+ "kana": "フラーカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "387A",
+ "jcn": "7050001033574",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z3K6",
+  "submitted": "2026-09-29"
+ },
+ "metrics": {
+  "employees": 207.0,
+  "age": 31.5,
+  "tenure": 3.9,
+  "salary": 5747000.0,
+  "female_mgr": 32.3,
+  "roe": 12.0,
+  "equity_ratio": 66.9,
+  "revenue": 2009583000.0,
+  "growth": 61.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z3K6",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5747000.0,
+   "pos": 26,
+   "n": 598,
+   "top": 74,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 3.9,
+   "pos": 23,
+   "n": 598,
+   "top": 77,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 32.3,
+   "pos": 89,
+   "n": 425,
+   "top": 11,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 61.4,
+   "pos": 60,
+   "n": 605,
+   "top": 40,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

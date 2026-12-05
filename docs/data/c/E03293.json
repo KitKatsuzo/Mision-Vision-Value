@@ -1,0 +1,63 @@
+{
+ "edinet": "E03293",
+ "name": "株式会社幸楽苑",
+ "kana": "カブシキガイシャコウラクエン",
+ "industry": "小売業",
+ "sec": "7554",
+ "jcn": "2380001005074",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCYB",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 581.0,
+  "age": 43.27,
+  "tenure": 14.07,
+  "salary": 5473000.0,
+  "female_mgr": 3.6,
+  "roe": 17.63,
+  "equity_ratio": 53.06,
+  "revenue": 29404657000.0,
+  "growth": 17.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCYB",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5473000.0,
+   "pos": 51,
+   "n": 312,
+   "top": 49,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 14.07,
+   "pos": 70,
+   "n": 312,
+   "top": 30,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 3.6,
+   "pos": 14,
+   "n": 289,
+   "top": 86,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 17.5,
+   "pos": 35,
+   "n": 314,
+   "top": 65,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

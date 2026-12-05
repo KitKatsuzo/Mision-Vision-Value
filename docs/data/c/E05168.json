@@ -1,0 +1,63 @@
+{
+ "edinet": "E05168",
+ "name": "株式会社ＡＣＣＥＳＳ",
+ "kana": "カブシキカイシャアクセス",
+ "industry": "情報・通信業",
+ "sec": "4813",
+ "jcn": "5010001009662",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100Y070",
+  "submitted": "2026-04-28"
+ },
+ "metrics": {
+  "employees": 331.0,
+  "age": 40.4,
+  "tenure": 10.0,
+  "salary": 7818948.0,
+  "female_mgr": 5.45,
+  "roe": -40.5,
+  "equity_ratio": 39.6,
+  "revenue": 19215583000.0,
+  "growth": 96.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y070",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7818948.0,
+   "pos": 79,
+   "n": 598,
+   "top": 21,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 10.0,
+   "pos": 77,
+   "n": 598,
+   "top": 23,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 5.45,
+   "pos": 12,
+   "n": 425,
+   "top": 88,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 96.8,
+   "pos": 73,
+   "n": 605,
+   "top": 27,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

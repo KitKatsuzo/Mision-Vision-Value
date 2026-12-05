@@ -1,0 +1,63 @@
+{
+ "edinet": "E02806",
+ "name": "横浜魚類株式会社",
+ "kana": "ヨコハマギョルイカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "7443",
+ "jcn": "5020001030634",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI62",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 76.0,
+  "age": 41.8,
+  "tenure": 17.8,
+  "salary": 6090067.0,
+  "female_mgr": 0.0,
+  "roe": 7.1,
+  "equity_ratio": 47.7,
+  "revenue": 20978848000.0,
+  "growth": 5.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI62",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6090067.0,
+   "pos": 32,
+   "n": 297,
+   "top": 68,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 17.8,
+   "pos": 90,
+   "n": 296,
+   "top": 10,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 236,
+   "top": 97,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 5.3,
+   "pos": 19,
+   "n": 296,
+   "top": 81,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E05463",
+ "name": "テクマトリックス株式会社",
+ "kana": "テクマトリックスカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "3762",
+ "jcn": "4010401058467",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YL8T",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 666.0,
+  "age": 38.0,
+  "tenure": 8.5,
+  "salary": 8464000.0,
+  "female_mgr": 5.3,
+  "roe": 20.5,
+  "equity_ratio": 655.15,
+  "revenue": 71733770000.0,
+  "growth": 96.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YL8T",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8464000.0,
+   "pos": 86,
+   "n": 598,
+   "top": 14,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 8.5,
+   "pos": 68,
+   "n": 598,
+   "top": 32,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 5.3,
+   "pos": 12,
+   "n": 425,
+   "top": 88,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 96.5,
+   "pos": 73,
+   "n": 605,
+   "top": 27,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

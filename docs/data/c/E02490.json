@@ -1,0 +1,63 @@
+{
+ "edinet": "E02490",
+ "name": "株式会社　トリケミカル研究所",
+ "kana": "カブシキガイシャ　トリケミカルケンキュウショ",
+ "industry": "化学",
+ "sec": "4369",
+ "jcn": "2090001008148",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100XYYG",
+  "submitted": "2026-04-24"
+ },
+ "metrics": {
+  "employees": 265.0,
+  "age": 34.5,
+  "tenure": 9.02,
+  "salary": 8377000.0,
+  "female_mgr": 9.7,
+  "roe": 16.3,
+  "equity_ratio": 76.5,
+  "revenue": 23883175000.0,
+  "growth": 106.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XYYG",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8377000.0,
+   "pos": 85,
+   "n": 200,
+   "top": 15,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 9.02,
+   "pos": 10,
+   "n": 200,
+   "top": 90,
+   "avg": 15.0
+  },
+  "female_mgr": {
+   "value": 9.7,
+   "pos": 70,
+   "n": 177,
+   "top": 30,
+   "avg": 9.9
+  },
+  "growth": {
+   "value": 106.3,
+   "pos": 98,
+   "n": 200,
+   "top": 2,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

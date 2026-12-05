@@ -1,0 +1,63 @@
+{
+ "edinet": "E34289",
+ "name": "霞ヶ関キャピタル株式会社",
+ "kana": "カスミガセキキャピタルカブシキカイシャ",
+ "industry": "不動産業",
+ "sec": "3498",
+ "jcn": "3370103000741",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZJUL",
+  "submitted": "2026-11-25"
+ },
+ "metrics": {
+  "employees": 453.0,
+  "age": 37.9,
+  "tenure": 2.3,
+  "salary": 17296000.0,
+  "female_mgr": 10.5,
+  "roe": 27.2,
+  "equity_ratio": 39.1,
+  "revenue": 163756000000.0,
+  "growth": 688.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZJUL",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 17296000.0,
+   "pos": 96,
+   "n": 129,
+   "top": 4,
+   "avg": 74006137.7
+  },
+  "tenure": {
+   "value": 2.3,
+   "pos": 5,
+   "n": 129,
+   "top": 95,
+   "avg": 7.1
+  },
+  "female_mgr": {
+   "value": 10.5,
+   "pos": 38,
+   "n": 86,
+   "top": 62,
+   "avg": 14.5
+  },
+  "growth": {
+   "value": 688.0,
+   "pos": 98,
+   "n": 128,
+   "top": 2,
+   "avg": 115.0
+  }
+ },
+ "check": {}
+}

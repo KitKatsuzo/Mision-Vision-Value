@@ -1,0 +1,63 @@
+{
+ "edinet": "E03021",
+ "name": "株式会社近鉄百貨店",
+ "kana": "カブシキガイシャキンテツヒャッカテン",
+ "industry": "小売業",
+ "sec": "8244",
+ "jcn": "3120001098201",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y5TO",
+  "submitted": "2026-05-25"
+ },
+ "metrics": {
+  "employees": 1503.0,
+  "age": 46.9,
+  "tenure": 22.2,
+  "salary": 5196000.0,
+  "female_mgr": 12.6,
+  "roe": 8.8,
+  "equity_ratio": 36.7,
+  "revenue": 125450000000.0,
+  "growth": 27.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y5TO",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5196000.0,
+   "pos": 39,
+   "n": 312,
+   "top": 61,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 22.2,
+   "pos": 97,
+   "n": 312,
+   "top": 3,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 12.6,
+   "pos": 52,
+   "n": 289,
+   "top": 48,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 27.8,
+   "pos": 45,
+   "n": 314,
+   "top": 55,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E37911",
+ "name": "ジャパニアス株式会社",
+ "kana": "ジャパニアスカブシキカイシャ",
+ "industry": "サービス業",
+ "sec": "9558",
+ "jcn": "6020001036275",
+ "latest": {
+  "end": "2025-11-30",
+  "doc": "S100XN61",
+  "submitted": "2026-02-25"
+ },
+ "metrics": {
+  "employees": 1805.0,
+  "age": 35.3,
+  "tenure": 3.8,
+  "salary": 4258000.0,
+  "female_mgr": 13.3,
+  "roe": 24.0,
+  "equity_ratio": 58.4,
+  "revenue": 12084720000.0,
+  "growth": 66.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XN61",
+  "end": "2025-11-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4258000.0,
+   "pos": 8,
+   "n": 550,
+   "top": 92,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 3.8,
+   "pos": 20,
+   "n": 550,
+   "top": 80,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 13.3,
+   "pos": 35,
+   "n": 444,
+   "top": 65,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 66.8,
+   "pos": 65,
+   "n": 555,
+   "top": 35,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

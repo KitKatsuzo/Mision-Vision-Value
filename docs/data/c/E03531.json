@@ -1,0 +1,63 @@
+{
+ "edinet": "E03531",
+ "name": "株式会社あおぞら銀行",
+ "kana": "カブシキガイシャアオゾラギンコウ",
+ "industry": "銀行業",
+ "sec": "8304",
+ "jcn": "9010001016861",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCRO",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 1928.0,
+  "age": 44.6,
+  "tenure": 16.6,
+  "salary": 9277000.0,
+  "female_mgr": 15.2,
+  "roe": 5.53,
+  "equity_ratio": 5.6,
+  "revenue": 242314000000.0,
+  "growth": 79.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCRO",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9277000.0,
+   "pos": 77,
+   "n": 82,
+   "top": 23,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 16.6,
+   "pos": 47,
+   "n": 82,
+   "top": 53,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 15.2,
+   "pos": 41,
+   "n": 83,
+   "top": 59,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 79.8,
+   "pos": 80,
+   "n": 83,
+   "top": 20,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

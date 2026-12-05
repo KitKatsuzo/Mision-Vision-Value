@@ -1,0 +1,63 @@
+{
+ "edinet": "E03421",
+ "name": "株式会社ナフコ",
+ "kana": "カブシキガイシャナフコ",
+ "industry": "小売業",
+ "sec": "2790",
+ "jcn": "7290801002705",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ0H",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1227.0,
+  "age": 41.7,
+  "tenure": 19.1,
+  "salary": 6134158.0,
+  "female_mgr": 1.6,
+  "roe": 0.1,
+  "equity_ratio": 70.8,
+  "revenue": 175272000000.0,
+  "growth": -15.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJ0H",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6134158.0,
+   "pos": 70,
+   "n": 312,
+   "top": 30,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 19.1,
+   "pos": 91,
+   "n": 312,
+   "top": 9,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 1.6,
+   "pos": 6,
+   "n": 289,
+   "top": 94,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -15.5,
+   "pos": 9,
+   "n": 314,
+   "top": 91,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

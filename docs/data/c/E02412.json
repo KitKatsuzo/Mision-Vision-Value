@@ -1,0 +1,67 @@
+{
+ "edinet": "E02412",
+ "name": "株式会社エフピコ",
+ "kana": "カブシキガイシャエフピコ",
+ "industry": "化学",
+ "sec": "7947",
+ "jcn": "5240001029984",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDYF",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 1024.0,
+  "age": 42.3,
+  "tenure": 15.6,
+  "salary": 7611000.0,
+  "female_mgr": 16.6,
+  "roe": 9.4,
+  "equity_ratio": 54.1,
+  "revenue": 240490000000.0,
+  "growth": 22.9
+ },
+ "flags": {
+  "benefit": [
+   "過去数年間の取り組みとして、退職金制度の見直しやグループ製造会社における各種手当の改定などを行ってまいりました"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDYF",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7611000.0,
+   "pos": 64,
+   "n": 200,
+   "top": 36,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 15.6,
+   "pos": 43,
+   "n": 200,
+   "top": 57,
+   "avg": 15.0
+  },
+  "female_mgr": {
+   "value": 16.6,
+   "pos": 84,
+   "n": 177,
+   "top": 16,
+   "avg": 9.9
+  },
+  "growth": {
+   "value": 22.9,
+   "pos": 63,
+   "n": 200,
+   "top": 37,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

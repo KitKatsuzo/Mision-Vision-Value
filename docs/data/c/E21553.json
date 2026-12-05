@@ -1,0 +1,63 @@
+{
+ "edinet": "E21553",
+ "name": "株式会社データホライゾン",
+ "kana": "カブシキガイシャデータホライゾン",
+ "industry": "情報・通信業",
+ "sec": "3628",
+ "jcn": "9240001012318",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YMTV",
+  "submitted": "2026-06-29"
+ },
+ "metrics": {
+  "employees": 239.0,
+  "age": 43.6,
+  "tenure": 8.0,
+  "salary": 5711000.0,
+  "female_mgr": 25.0,
+  "roe": 93.5,
+  "equity_ratio": 6.2,
+  "revenue": 5141099000.0,
+  "growth": 71.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YMTV",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5711000.0,
+   "pos": 24,
+   "n": 598,
+   "top": 76,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 8.0,
+   "pos": 66,
+   "n": 598,
+   "top": 34,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 25.0,
+   "pos": 78,
+   "n": 425,
+   "top": 22,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 71.9,
+   "pos": 65,
+   "n": 605,
+   "top": 35,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

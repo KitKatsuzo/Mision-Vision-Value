@@ -1,0 +1,63 @@
+{
+ "edinet": "E03044",
+ "name": "株式会社さいか屋",
+ "kana": "カブシキガイシャサイカヤ",
+ "industry": "小売業",
+ "sec": "8254",
+ "jcn": "3020001074170",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZHJV",
+  "submitted": "2026-11-17"
+ },
+ "metrics": {
+  "employees": 129.0,
+  "age": 53.4,
+  "tenure": 20.2,
+  "salary": 3745000.0,
+  "female_mgr": 24.2,
+  "roe": 6.29,
+  "equity_ratio": 10.99,
+  "revenue": 4591675000.0,
+  "growth": 90.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZHJV",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 3745000.0,
+   "pos": 3,
+   "n": 312,
+   "top": 97,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 20.2,
+   "pos": 94,
+   "n": 312,
+   "top": 6,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 24.2,
+   "pos": 80,
+   "n": 289,
+   "top": 20,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 90.0,
+   "pos": 82,
+   "n": 314,
+   "top": 18,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

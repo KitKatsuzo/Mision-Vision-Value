@@ -1,0 +1,63 @@
+{
+ "edinet": "E04955",
+ "name": "オリジナル設計株式会社",
+ "kana": "オリジナルセッケイカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "4642",
+ "jcn": "8011001065098",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XU33",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 333.0,
+  "age": 40.0,
+  "tenure": 11.4,
+  "salary": 7659116.0,
+  "female_mgr": 3.3,
+  "roe": 6.9,
+  "equity_ratio": 66.1,
+  "revenue": 8515210000.0,
+  "growth": 37.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XU33",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7659116.0,
+   "pos": 85,
+   "n": 550,
+   "top": 15,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 11.4,
+   "pos": 81,
+   "n": 550,
+   "top": 19,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 3.3,
+   "pos": 5,
+   "n": 444,
+   "top": 95,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 37.2,
+   "pos": 47,
+   "n": 555,
+   "top": 53,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

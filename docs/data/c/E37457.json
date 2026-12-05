@@ -1,0 +1,62 @@
+{
+ "edinet": "E37457",
+ "name": "株式会社ＴＯＲＩＣＯ",
+ "kana": "カブシキガイシャトリコ",
+ "industry": "小売業",
+ "sec": "7138",
+ "jcn": "5011201010526",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YNOG",
+  "submitted": "2026-06-30"
+ },
+ "metrics": {
+  "employees": 60.0,
+  "age": 35.0,
+  "tenure": 4.4,
+  "salary": 4262000.0,
+  "female_mgr": 0.0,
+  "equity_ratio": 72.3,
+  "revenue": 3187521000.0,
+  "growth": -40.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YNOG",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4262000.0,
+   "pos": 14,
+   "n": 312,
+   "top": 86,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 4.4,
+   "pos": 10,
+   "n": 312,
+   "top": 90,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 289,
+   "top": 98,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -40.9,
+   "pos": 2,
+   "n": 314,
+   "top": 98,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

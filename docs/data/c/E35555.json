@@ -1,0 +1,63 @@
+{
+ "edinet": "E35555",
+ "name": "エブレン株式会社",
+ "kana": "エブレンカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6599",
+ "jcn": "4010101000605",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI0V",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 87.0,
+  "age": 44.8,
+  "tenure": 13.1,
+  "salary": 4908000.0,
+  "female_mgr": 4.8,
+  "roe": 7.4,
+  "equity_ratio": 80.1,
+  "revenue": 3993635000.0,
+  "growth": 1.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI0V",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4908000.0,
+   "pos": 3,
+   "n": 226,
+   "top": 97,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 13.1,
+   "pos": 24,
+   "n": 226,
+   "top": 76,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 4.8,
+   "pos": 46,
+   "n": 190,
+   "top": 54,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": 1.8,
+   "pos": 27,
+   "n": 229,
+   "top": 73,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

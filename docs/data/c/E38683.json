@@ -1,0 +1,63 @@
+{
+ "edinet": "E38683",
+ "name": "株式会社グリッド",
+ "kana": "カブシキガイシャグリッド",
+ "industry": "情報・通信業",
+ "sec": "5582",
+ "jcn": "4010401084422",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z4LV",
+  "submitted": "2026-09-29"
+ },
+ "metrics": {
+  "employees": 139.0,
+  "age": 38.5,
+  "tenure": 3.1,
+  "salary": 8883000.0,
+  "female_mgr": 0.0,
+  "roe": 8.4,
+  "equity_ratio": 83.5,
+  "revenue": 3119079000.0,
+  "growth": 242.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z4LV",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8883000.0,
+   "pos": 90,
+   "n": 598,
+   "top": 10,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 3.1,
+   "pos": 13,
+   "n": 598,
+   "top": 87,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 425,
+   "top": 99,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 242.6,
+   "pos": 93,
+   "n": 605,
+   "top": 7,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

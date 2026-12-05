@@ -1,0 +1,63 @@
+{
+ "edinet": "E03473",
+ "name": "株式会社ハブ",
+ "kana": "カブシキガイシャハブ",
+ "industry": "小売業",
+ "sec": "3030",
+ "jcn": "8010001087103",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y764",
+  "submitted": "2026-05-28"
+ },
+ "metrics": {
+  "employees": 312.0,
+  "age": 34.9,
+  "tenure": 9.8,
+  "salary": 4773000.0,
+  "female_mgr": 11.3,
+  "roe": 19.5,
+  "equity_ratio": 50.7,
+  "revenue": 11335384000.0,
+  "growth": 375.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y764",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4773000.0,
+   "pos": 26,
+   "n": 312,
+   "top": 74,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 9.8,
+   "pos": 44,
+   "n": 312,
+   "top": 56,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 11.3,
+   "pos": 46,
+   "n": 289,
+   "top": 54,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 375.1,
+   "pos": 99,
+   "n": 314,
+   "top": 1,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

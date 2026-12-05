@@ -1,0 +1,63 @@
+{
+ "edinet": "E03061",
+ "name": "イオン株式会社",
+ "kana": "イオンカブシキガイシャ",
+ "industry": "小売業",
+ "sec": "8267",
+ "jcn": "6040001003380",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y5VH",
+  "submitted": "2026-05-25"
+ },
+ "metrics": {
+  "employees": 559.0,
+  "age": 49.3,
+  "tenure": 18.5,
+  "salary": 9329258.0,
+  "female_mgr": 18.1,
+  "roe": 6.4,
+  "equity_ratio": 7.9,
+  "revenue": 10715342000000.0,
+  "growth": 22.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y5VH",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9329258.0,
+   "pos": 98,
+   "n": 312,
+   "top": 2,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 18.5,
+   "pos": 89,
+   "n": 312,
+   "top": 11,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 18.1,
+   "pos": 65,
+   "n": 289,
+   "top": 35,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 22.9,
+   "pos": 41,
+   "n": 314,
+   "top": 59,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

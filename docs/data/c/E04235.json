@@ -1,0 +1,63 @@
+{
+ "edinet": "E04235",
+ "name": "日本郵船株式会社",
+ "kana": "ニッポンユウセンカブシキカイシャ",
+ "industry": "海運業",
+ "sec": "9101",
+ "jcn": "7010001023785",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YBT6",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 1370.0,
+  "age": 37.8,
+  "tenure": 13.9,
+  "salary": 15545044.0,
+  "female_mgr": 15.4,
+  "roe": 7.1,
+  "equity_ratio": 59.1,
+  "revenue": 2423689000000.0,
+  "growth": 6.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBT6",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 15545044.0,
+   "pos": 90,
+   "n": 11,
+   "top": 10,
+   "avg": 11200774.9
+  },
+  "tenure": {
+   "value": 13.9,
+   "pos": 60,
+   "n": 11,
+   "top": 40,
+   "avg": 12.9
+  },
+  "female_mgr": {
+   "value": 15.4,
+   "pos": 86,
+   "n": 8,
+   "top": 14,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": 6.3,
+   "pos": 20,
+   "n": 11,
+   "top": 80,
+   "avg": 18.4
+  }
+ },
+ "check": {}
+}

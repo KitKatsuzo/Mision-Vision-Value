@@ -1,0 +1,63 @@
+{
+ "edinet": "E35449",
+ "name": "木村工機株式会社",
+ "kana": "キムラコウキカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6231",
+ "jcn": "9120001077892",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCHD",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 386.0,
+  "age": 39.9,
+  "tenure": 13.4,
+  "salary": 8125336.0,
+  "female_mgr": 3.6,
+  "roe": 25.4,
+  "equity_ratio": 57.2,
+  "revenue": 17922379000.0,
+  "growth": 75.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCHD",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8125336.0,
+   "pos": 85,
+   "n": 210,
+   "top": 15,
+   "avg": 7277265.8
+  },
+  "tenure": {
+   "value": 13.4,
+   "pos": 23,
+   "n": 210,
+   "top": 77,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 3.6,
+   "pos": 45,
+   "n": 172,
+   "top": 55,
+   "avg": 5.3
+  },
+  "growth": {
+   "value": 75.7,
+   "pos": 91,
+   "n": 210,
+   "top": 9,
+   "avg": 29.9
+  }
+ },
+ "check": {}
+}

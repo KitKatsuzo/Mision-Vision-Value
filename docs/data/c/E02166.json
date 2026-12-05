@@ -1,0 +1,63 @@
+{
+ "edinet": "E02166",
+ "name": "本田技研工業株式会社",
+ "kana": "ホンダギケンコウギョウカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "7267",
+ "jcn": "6010401027577",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDD9",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 32547.0,
+  "age": 43.9,
+  "tenure": 21.0,
+  "salary": 9326000.0,
+  "female_mgr": 3.6,
+  "roe": -3.5,
+  "equity_ratio": 3035.91,
+  "revenue": 21796610000000.0,
+  "growth": 49.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDD9",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9326000.0,
+   "pos": 96,
+   "n": 78,
+   "top": 4,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 21.0,
+   "pos": 90,
+   "n": 78,
+   "top": 10,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 3.6,
+   "pos": 49,
+   "n": 71,
+   "top": 51,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 49.8,
+   "pos": 77,
+   "n": 78,
+   "top": 23,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

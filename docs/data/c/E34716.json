@@ -1,0 +1,63 @@
+{
+ "edinet": "E34716",
+ "name": "株式会社エヌ・シー・エヌ",
+ "kana": "カブシキガイシャエヌシーエヌ",
+ "industry": "サービス業",
+ "sec": "7057",
+ "jcn": "6200001017075",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCPU",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 100.0,
+  "age": 40.5,
+  "tenure": 8.8,
+  "salary": 6733972.0,
+  "female_mgr": 17.1,
+  "roe": 6.9,
+  "equity_ratio": 35.0,
+  "revenue": 8414212000.0,
+  "growth": -1.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCPU",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6733972.0,
+   "pos": 70,
+   "n": 550,
+   "top": 30,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 8.8,
+   "pos": 66,
+   "n": 550,
+   "top": 34,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 17.1,
+   "pos": 47,
+   "n": 444,
+   "top": 53,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": -1.8,
+   "pos": 12,
+   "n": 555,
+   "top": 88,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E40756",
+ "name": "株式会社みのや",
+ "kana": "カブシキガイシャミノヤ",
+ "industry": "小売業",
+ "sec": "386A",
+ "jcn": "5030001008183",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z3K3",
+  "submitted": "2026-09-28"
+ },
+ "metrics": {
+  "employees": 181.0,
+  "age": 45.0,
+  "tenure": 16.3,
+  "salary": 6523000.0,
+  "female_mgr": 0.0,
+  "roe": 5.9,
+  "equity_ratio": 41.9,
+  "revenue": 25666099000.0,
+  "growth": 41.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z3K3",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6523000.0,
+   "pos": 77,
+   "n": 312,
+   "top": 23,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 16.3,
+   "pos": 81,
+   "n": 312,
+   "top": 19,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 289,
+   "top": 98,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 41.8,
+   "pos": 59,
+   "n": 314,
+   "top": 41,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

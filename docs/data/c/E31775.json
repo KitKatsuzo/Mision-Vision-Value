@@ -1,0 +1,63 @@
+{
+ "edinet": "E31775",
+ "name": "株式会社ゆうちょ銀行",
+ "kana": "カブシキガイシャユウチョギンコウ",
+ "industry": "銀行業",
+ "sec": "7182",
+ "jcn": "5010001112730",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100Y9G1",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 10659.0,
+  "age": 45.8,
+  "tenure": 21.0,
+  "salary": 7295000.0,
+  "female_mgr": 20.8,
+  "roe": 5.75,
+  "equity_ratio": 4.06,
+  "revenue": 2852206000000.0,
+  "growth": 44.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y9G1",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7295000.0,
+   "pos": 51,
+   "n": 82,
+   "top": 49,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 21.0,
+   "pos": 86,
+   "n": 82,
+   "top": 14,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 20.8,
+   "pos": 68,
+   "n": 83,
+   "top": 32,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 44.2,
+   "pos": 38,
+   "n": 83,
+   "top": 62,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

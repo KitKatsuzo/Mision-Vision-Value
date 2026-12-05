@@ -1,0 +1,55 @@
+{
+ "edinet": "E04256",
+ "name": "東海汽船株式会社",
+ "kana": "トウカイキセンカブシキガイシャ",
+ "industry": "海運業",
+ "sec": "9173",
+ "jcn": "3010401020097",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTPA",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 195.0,
+  "age": 42.5,
+  "tenure": 15.7,
+  "salary": 8748246.0,
+  "roe": 7.3,
+  "equity_ratio": 25.4,
+  "revenue": 14288469000.0,
+  "growth": 32.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTPA",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8748246.0,
+   "pos": 30,
+   "n": 11,
+   "top": 70,
+   "avg": 11200774.9
+  },
+  "tenure": {
+   "value": 15.7,
+   "pos": 100,
+   "n": 11,
+   "top": 1,
+   "avg": 12.9
+  },
+  "growth": {
+   "value": 32.2,
+   "pos": 70,
+   "n": 11,
+   "top": 30,
+   "avg": 18.4
+  }
+ },
+ "check": {}
+}

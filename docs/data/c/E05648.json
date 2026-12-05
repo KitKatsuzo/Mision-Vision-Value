@@ -1,0 +1,63 @@
+{
+ "edinet": "E05648",
+ "name": "株式会社アドバンテッジリスクマネジメント",
+ "kana": "カブシキガイシャアドバンテッジリスクマネジメント",
+ "industry": "保険業",
+ "sec": "8769",
+ "jcn": "8013201007846",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKPM",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 450.0,
+  "age": 40.4,
+  "tenure": 6.5,
+  "salary": 6439000.0,
+  "female_mgr": 42.1,
+  "roe": 16.7,
+  "equity_ratio": 50.4,
+  "revenue": 9923752000.0,
+  "growth": 71.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKPM",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6439000.0,
+   "pos": 15,
+   "n": 14,
+   "top": 85,
+   "avg": 9258221.5
+  },
+  "tenure": {
+   "value": 6.5,
+   "pos": 54,
+   "n": 14,
+   "top": 46,
+   "avg": 9.0
+  },
+  "female_mgr": {
+   "value": 42.1,
+   "pos": 100,
+   "n": 15,
+   "top": 1,
+   "avg": 21.8
+  },
+  "growth": {
+   "value": 71.3,
+   "pos": 91,
+   "n": 12,
+   "top": 9,
+   "avg": 36.2
+  }
+ },
+ "check": {}
+}

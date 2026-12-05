@@ -1,0 +1,63 @@
+{
+ "edinet": "E04341",
+ "name": "鴻池運輸株式会社",
+ "kana": "コウノイケウンユカブシキガイシャ",
+ "industry": "陸運業",
+ "sec": "9025",
+ "jcn": "5120001079182",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGFS",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 9290.0,
+  "age": 44.0,
+  "tenure": 13.4,
+  "salary": 5867068.0,
+  "female_mgr": 4.8,
+  "roe": 9.3,
+  "equity_ratio": 53.1,
+  "revenue": 355555000000.0,
+  "growth": 18.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGFS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5867068.0,
+   "pos": 37,
+   "n": 61,
+   "top": 63,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 13.4,
+   "pos": 28,
+   "n": 61,
+   "top": 72,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 4.8,
+   "pos": 41,
+   "n": 55,
+   "top": 59,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 18.0,
+   "pos": 35,
+   "n": 61,
+   "top": 65,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

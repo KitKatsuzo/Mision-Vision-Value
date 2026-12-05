@@ -1,0 +1,63 @@
+{
+ "edinet": "E04242",
+ "name": "明海グループ株式会社",
+ "kana": "メイカイグループカブシキガイシャ",
+ "industry": "海運業",
+ "sec": "9115",
+ "jcn": "6140001011266",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGYV",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 106.0,
+  "age": 36.2,
+  "tenure": 7.5,
+  "salary": 7482000.0,
+  "female_mgr": 16.7,
+  "roe": 8.5,
+  "equity_ratio": 18.2,
+  "revenue": 61271647000.0,
+  "growth": 33.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGYV",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7482000.0,
+   "pos": 0,
+   "n": 11,
+   "top": 100,
+   "avg": 11200774.9
+  },
+  "tenure": {
+   "value": 7.5,
+   "pos": 0,
+   "n": 11,
+   "top": 100,
+   "avg": 12.9
+  },
+  "female_mgr": {
+   "value": 16.7,
+   "pos": 100,
+   "n": 8,
+   "top": 1,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": 33.7,
+   "pos": 80,
+   "n": 11,
+   "top": 20,
+   "avg": 18.4
+  }
+ },
+ "check": {}
+}

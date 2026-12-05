@@ -29,51 +29,101 @@
  "mvv": {
   "words": [
    {
-    "text": "パーパス： ・ＪＦＥスチール㈱ ねがう未来に、鉄で応える。",
+    "text": "ＪＦＥグループは、常に世界最高の技術をもって社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "挑戦。柔軟。誠実。",
     "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ねがう未来に、鉄で応える。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "くらしの礎を 創る・担う・つなぐ – Just For the Earth",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界をつなぐ。鉄でつなぐ。",
+    "kind": "パーパス",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "doc": "S100YCUD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "bench": {
   "salary": {
    "value": 12280000.0,
    "pos": 100,
-   "n": 33,
+   "n": 36,
    "top": 1,
-   "avg": 7415644.9
+   "avg": 7349174.5
   },
   "tenure": {
    "value": 23.5,
    "pos": 100,
-   "n": 33,
+   "n": 36,
    "top": 1,
-   "avg": 17.7
+   "avg": 17.3
   },
   "female_mgr": {
    "value": 2.4,
-   "pos": 48,
-   "n": 27,
-   "top": 52,
-   "avg": 3.2
+   "pos": 47,
+   "n": 30,
+   "top": 53,
+   "avg": 3.9
   },
   "growth": {
    "value": 4.0,
-   "pos": 42,
-   "n": 33,
-   "top": 58,
-   "avg": 3.9
+   "pos": 44,
+   "n": 36,
+   "top": 56,
+   "avg": 3.8
   }
  },
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "4%",
+     "avg": "3.8%",
+     "pos": 44,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

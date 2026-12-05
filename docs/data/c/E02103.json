@@ -1,0 +1,63 @@
+{
+ "edinet": "E02103",
+ "name": "株式会社ＳＵＭＣＯ",
+ "kana": "カブシキガイシャサムコ",
+ "industry": "金属製品",
+ "sec": "3436",
+ "jcn": "3010401046159",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRR5",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 5065.0,
+  "age": 42.7,
+  "tenure": 14.0,
+  "salary": 6411907.0,
+  "female_mgr": 2.6,
+  "roe": -2.0,
+  "equity_ratio": 51.3,
+  "revenue": 409670000000.0,
+  "growth": 22.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRR5",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6411907.0,
+   "pos": 56,
+   "n": 88,
+   "top": 44,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 14.0,
+   "pos": 21,
+   "n": 88,
+   "top": 79,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 2.6,
+   "pos": 39,
+   "n": 71,
+   "top": 61,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 22.0,
+   "pos": 63,
+   "n": 88,
+   "top": 37,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

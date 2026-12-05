@@ -1,0 +1,63 @@
+{
+ "edinet": "E03945",
+ "name": "スターツコーポレーション株式会社",
+ "kana": "スターツコーポレーションカブシキガイシャ",
+ "industry": "不動産業",
+ "sec": "8850",
+ "jcn": "9010001095583",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKTS",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 155.0,
+  "age": 37.47,
+  "tenure": 14.64,
+  "salary": 6581708.0,
+  "female_mgr": 21.6,
+  "roe": 13.93,
+  "equity_ratio": 53.51,
+  "revenue": 251911000000.0,
+  "growth": 28.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKTS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6581708.0,
+   "pos": 39,
+   "n": 129,
+   "top": 61,
+   "avg": 74006137.7
+  },
+  "tenure": {
+   "value": 14.64,
+   "pos": 93,
+   "n": 129,
+   "top": 7,
+   "avg": 7.1
+  },
+  "female_mgr": {
+   "value": 21.6,
+   "pos": 81,
+   "n": 86,
+   "top": 19,
+   "avg": 14.5
+  },
+  "growth": {
+   "value": 28.1,
+   "pos": 33,
+   "n": 128,
+   "top": 67,
+   "avg": 115.0
+  }
+ },
+ "check": {}
+}

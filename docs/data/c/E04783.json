@@ -1,0 +1,63 @@
+{
+ "edinet": "E04783",
+ "name": "ロイヤルホールディングス株式会社",
+ "kana": "ロイヤルホールディングスカブシキガイシャ",
+ "industry": "小売業",
+ "sec": "8179",
+ "jcn": "2290001017525",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSL6",
+  "submitted": "2026-03-24"
+ },
+ "metrics": {
+  "employees": 106.0,
+  "age": 46.9,
+  "tenure": 5.6,
+  "salary": 7612000.0,
+  "female_mgr": 32.0,
+  "roe": 10.8,
+  "equity_ratio": 39.2,
+  "revenue": 8080000000.0,
+  "growth": 115.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSL6",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7612000.0,
+   "pos": 90,
+   "n": 312,
+   "top": 10,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 5.6,
+   "pos": 16,
+   "n": 312,
+   "top": 84,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 32.0,
+   "pos": 87,
+   "n": 289,
+   "top": 13,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 115.9,
+   "pos": 88,
+   "n": 314,
+   "top": 12,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E32592",
+ "name": "株式会社ユニシアホールディングス",
+ "kana": "ユニシアホールディングス",
+ "industry": "小売業",
+ "sec": "3547",
+ "jcn": "8010901029204",
+ "latest": {
+  "end": "2025-11-30",
+  "doc": "S100XN24",
+  "submitted": "2026-02-25"
+ },
+ "metrics": {
+  "employees": 40.0,
+  "age": 40.3,
+  "tenure": 3.6,
+  "salary": 5837000.0,
+  "female_mgr": 3.4,
+  "roe": 22.7,
+  "equity_ratio": 42.3,
+  "revenue": 21091523000.0,
+  "growth": 323.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XN24",
+  "end": "2025-11-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5837000.0,
+   "pos": 62,
+   "n": 312,
+   "top": 38,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 3.6,
+   "pos": 7,
+   "n": 312,
+   "top": 93,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 3.4,
+   "pos": 12,
+   "n": 289,
+   "top": 88,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 323.2,
+   "pos": 98,
+   "n": 314,
+   "top": 2,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

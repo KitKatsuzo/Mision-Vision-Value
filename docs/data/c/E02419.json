@@ -1,0 +1,63 @@
+{
+ "edinet": "E02419",
+ "name": "株式会社三共",
+ "kana": "カブシキガイシャサンキョウ",
+ "industry": "機械",
+ "sec": "6417",
+ "jcn": "3011001057538",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI30",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 760.0,
+  "age": 44.4,
+  "tenure": 18.8,
+  "salary": 9319000.0,
+  "female_mgr": 4.1,
+  "roe": 17.6,
+  "equity_ratio": 86.5,
+  "revenue": 179211000000.0,
+  "growth": 111.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI30",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9319000.0,
+   "pos": 94,
+   "n": 210,
+   "top": 6,
+   "avg": 7277265.8
+  },
+  "tenure": {
+   "value": 18.8,
+   "pos": 83,
+   "n": 210,
+   "top": 17,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 4.1,
+   "pos": 52,
+   "n": 172,
+   "top": 48,
+   "avg": 5.3
+  },
+  "growth": {
+   "value": 111.2,
+   "pos": 97,
+   "n": 210,
+   "top": 3,
+   "avg": 29.9
+  }
+ },
+ "check": {}
+}

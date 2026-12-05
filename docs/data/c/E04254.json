@@ -1,0 +1,63 @@
+{
+ "edinet": "E04254",
+ "name": "栗林商船株式会社",
+ "kana": "クリバヤシショウセンカブシキガイシャ",
+ "industry": "海運業",
+ "sec": "9171",
+ "jcn": "8010001008678",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKD9",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 55.0,
+  "age": 42.9,
+  "tenure": 11.5,
+  "salary": 8468000.0,
+  "female_mgr": 5.0,
+  "roe": 11.6,
+  "equity_ratio": 41.4,
+  "revenue": 53825129000.0,
+  "growth": 18.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKD9",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8468000.0,
+   "pos": 10,
+   "n": 11,
+   "top": 90,
+   "avg": 11200774.9
+  },
+  "tenure": {
+   "value": 11.5,
+   "pos": 20,
+   "n": 11,
+   "top": 80,
+   "avg": 12.9
+  },
+  "female_mgr": {
+   "value": 5.0,
+   "pos": 36,
+   "n": 8,
+   "top": 64,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": 18.9,
+   "pos": 40,
+   "n": 11,
+   "top": 60,
+   "avg": 18.4
+  }
+ },
+ "check": {}
+}

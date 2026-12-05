@@ -1,0 +1,62 @@
+{
+ "edinet": "E30481",
+ "name": "株式会社ジャパンディスプレイ",
+ "kana": "カブシキガイシャジャパンディスプレイ",
+ "industry": "電気機器",
+ "sec": "6740",
+ "jcn": "6040001059563",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH91",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1214.0,
+  "age": 50.9,
+  "tenure": 23.2,
+  "salary": 6979000.0,
+  "female_mgr": 2.1,
+  "equity_ratio": -6.1,
+  "revenue": 132328000000.0,
+  "growth": -55.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH91",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6979000.0,
+   "pos": 47,
+   "n": 226,
+   "top": 53,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 23.2,
+   "pos": 96,
+   "n": 226,
+   "top": 4,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 2.1,
+   "pos": 13,
+   "n": 190,
+   "top": 87,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": -55.3,
+   "pos": 2,
+   "n": 229,
+   "top": 98,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

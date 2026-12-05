@@ -1,0 +1,63 @@
+{
+ "edinet": "E04110",
+ "name": "西日本鉄道株式会社",
+ "kana": "ニシニッポンテツドウカブシキガイシャ",
+ "industry": "陸運業",
+ "sec": "9031",
+ "jcn": "4290001009413",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YAAB",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 5009.0,
+  "age": 46.3,
+  "tenure": 18.0,
+  "salary": 6519510.0,
+  "female_mgr": 7.1,
+  "roe": 12.1,
+  "equity_ratio": 34.6,
+  "revenue": 474156000000.0,
+  "growth": 11.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YAAB",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6519510.0,
+   "pos": 50,
+   "n": 61,
+   "top": 50,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 18.0,
+   "pos": 81,
+   "n": 61,
+   "top": 19,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 7.1,
+   "pos": 59,
+   "n": 55,
+   "top": 41,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 11.0,
+   "pos": 17,
+   "n": 61,
+   "top": 83,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

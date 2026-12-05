@@ -1,0 +1,63 @@
+{
+ "edinet": "E33364",
+ "name": "ウォンテッドリー株式会社",
+ "kana": "ウォンテッドリーカブシキカイシャ",
+ "industry": "情報・通信業",
+ "sec": "3991",
+ "jcn": "9011001066673",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZJKG",
+  "submitted": "2026-11-24"
+ },
+ "metrics": {
+  "employees": 126.0,
+  "age": 32.6,
+  "tenure": 3.0,
+  "salary": 6771000.0,
+  "female_mgr": 9.1,
+  "roe": 26.1,
+  "equity_ratio": 79.3,
+  "revenue": 4477093000.0,
+  "growth": -0.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZJKG",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6771000.0,
+   "pos": 58,
+   "n": 598,
+   "top": 42,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 3.0,
+   "pos": 11,
+   "n": 598,
+   "top": 89,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 9.1,
+   "pos": 26,
+   "n": 425,
+   "top": 74,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": -0.5,
+   "pos": 15,
+   "n": 605,
+   "top": 85,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

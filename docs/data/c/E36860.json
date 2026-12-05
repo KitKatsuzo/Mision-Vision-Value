@@ -1,0 +1,54 @@
+{
+ "edinet": "E36860",
+ "name": "株式会社アスタリスク",
+ "kana": "カブシキガイシャアスタリスク",
+ "industry": "電気機器",
+ "sec": "6522",
+ "jcn": "3120001164267",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100Z5F3",
+  "submitted": "2026-11-26"
+ },
+ "metrics": {
+  "employees": 39.0,
+  "age": 45.5,
+  "tenure": 7.0,
+  "salary": 5683000.0,
+  "equity_ratio": 78.6,
+  "revenue": 1516720000.0,
+  "growth": -37.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z5F3",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5683000.0,
+   "pos": 12,
+   "n": 226,
+   "top": 88,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 7.0,
+   "pos": 6,
+   "n": 226,
+   "top": 94,
+   "avg": 15.5
+  },
+  "growth": {
+   "value": -37.0,
+   "pos": 5,
+   "n": 229,
+   "top": 95,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

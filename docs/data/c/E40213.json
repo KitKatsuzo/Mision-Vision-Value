@@ -1,0 +1,63 @@
+{
+ "edinet": "E40213",
+ "name": "黒田グループ株式会社",
+ "kana": "クロダグループカブシキカイシャ",
+ "industry": "その他製品",
+ "sec": "287A",
+ "jcn": "2010001186851",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFL2",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 67.0,
+  "age": 44.7,
+  "tenure": 7.7,
+  "salary": 8040531.0,
+  "female_mgr": 10.5,
+  "roe": 8.9,
+  "equity_ratio": 964.3,
+  "revenue": 122796000000.0,
+  "growth": 2902.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFL2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8040531.0,
+   "pos": 89,
+   "n": 110,
+   "top": 11,
+   "avg": 68799478876.5
+  },
+  "tenure": {
+   "value": 7.7,
+   "pos": 14,
+   "n": 110,
+   "top": 86,
+   "avg": 13.6
+  },
+  "female_mgr": {
+   "value": 10.5,
+   "pos": 56,
+   "n": 92,
+   "top": 44,
+   "avg": 11.7
+  },
+  "growth": {
+   "value": 2902.3,
+   "pos": 100,
+   "n": 110,
+   "top": 1,
+   "avg": 51.7
+  }
+ },
+ "check": {}
+}

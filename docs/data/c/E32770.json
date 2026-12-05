@@ -1,0 +1,62 @@
+{
+ "edinet": "E32770",
+ "name": "株式会社ＪＭＣ",
+ "kana": "カブシキガイシャジェイエムシー",
+ "industry": "非鉄金属",
+ "sec": "5704",
+ "jcn": "2020001035875",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSBE",
+  "submitted": "2026-03-24"
+ },
+ "metrics": {
+  "employees": 138.0,
+  "age": 38.9,
+  "tenure": 5.6,
+  "salary": 4755948.0,
+  "female_mgr": 5.6,
+  "equity_ratio": 57.5,
+  "revenue": 3223030000.0,
+  "growth": 33.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSBE",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4755948.0,
+   "pos": 0,
+   "n": 31,
+   "top": 100,
+   "avg": 7139666.3
+  },
+  "tenure": {
+   "value": 5.6,
+   "pos": 3,
+   "n": 31,
+   "top": 97,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 5.6,
+   "pos": 59,
+   "n": 28,
+   "top": 41,
+   "avg": 6.6
+  },
+  "growth": {
+   "value": 33.4,
+   "pos": 48,
+   "n": 32,
+   "top": 52,
+   "avg": 53.4
+  }
+ },
+ "check": {}
+}

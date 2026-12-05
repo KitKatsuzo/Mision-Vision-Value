@@ -1,0 +1,63 @@
+{
+ "edinet": "E05425",
+ "name": "エムスリー株式会社",
+ "kana": "エムスリーカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "2413",
+ "jcn": "1010401063016",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ25",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 750.0,
+  "age": 34.8,
+  "tenure": 4.0,
+  "salary": 9759000.0,
+  "female_mgr": 14.6,
+  "roe": 12.5,
+  "equity_ratio": 608.98,
+  "revenue": 351363000000.0,
+  "growth": 68.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJ25",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9759000.0,
+   "pos": 95,
+   "n": 550,
+   "top": 5,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 4.0,
+   "pos": 24,
+   "n": 550,
+   "top": 76,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 14.6,
+   "pos": 40,
+   "n": 444,
+   "top": 60,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 68.8,
+   "pos": 66,
+   "n": 555,
+   "top": 34,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

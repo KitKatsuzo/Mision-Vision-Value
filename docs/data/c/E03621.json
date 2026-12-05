@@ -1,0 +1,63 @@
+{
+ "edinet": "E03621",
+ "name": "楽天銀行株式会社",
+ "kana": "ラクテンギンコウカブシキガイシャ",
+ "industry": "銀行業",
+ "sec": "5838",
+ "jcn": "5010701022527",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGME",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 987.0,
+  "age": 37.4,
+  "tenure": 5.5,
+  "salary": 7072000.0,
+  "female_mgr": 17.1,
+  "roe": 21.7,
+  "equity_ratio": 2.2,
+  "revenue": 255579000000.0,
+  "growth": 141.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGME",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7072000.0,
+   "pos": 43,
+   "n": 82,
+   "top": 57,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 5.5,
+   "pos": 0,
+   "n": 82,
+   "top": 100,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 17.1,
+   "pos": 48,
+   "n": 83,
+   "top": 52,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 141.1,
+   "pos": 98,
+   "n": 83,
+   "top": 2,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

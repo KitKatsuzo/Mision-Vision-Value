@@ -1,0 +1,63 @@
+{
+ "edinet": "E04516",
+ "name": "静岡ガス株式会社",
+ "kana": "シズオカガスカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9543",
+ "jcn": "4080001002686",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTDX",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 657.0,
+  "age": 44.3,
+  "tenure": 20.9,
+  "salary": 7740918.0,
+  "female_mgr": 15.9,
+  "roe": 8.1,
+  "equity_ratio": 67.0,
+  "revenue": 201207000000.0,
+  "growth": 51.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTDX",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7740918.0,
+   "pos": 32,
+   "n": 26,
+   "top": 68,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 20.9,
+   "pos": 92,
+   "n": 26,
+   "top": 8,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 15.9,
+   "pos": 96,
+   "n": 24,
+   "top": 4,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 51.3,
+   "pos": 80,
+   "n": 26,
+   "top": 20,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

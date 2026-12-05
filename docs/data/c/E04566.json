@@ -1,0 +1,63 @@
+{
+ "edinet": "E04566",
+ "name": "株式会社ホテル、ニューグランド",
+ "kana": "カブシキガイシャホテルニューグランド",
+ "industry": "サービス業",
+ "sec": "9720",
+ "jcn": "7020001028858",
+ "latest": {
+  "end": "2025-11-30",
+  "doc": "S100XMSL",
+  "submitted": "2026-02-25"
+ },
+ "metrics": {
+  "employees": 232.0,
+  "age": 34.22,
+  "tenure": 11.81,
+  "salary": 4191000.0,
+  "female_mgr": 12.2,
+  "roe": 5.5,
+  "equity_ratio": 42.0,
+  "revenue": 6529518000.0,
+  "growth": 104.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XMSL",
+  "end": "2025-11-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4191000.0,
+   "pos": 7,
+   "n": 550,
+   "top": 93,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 11.81,
+   "pos": 82,
+   "n": 550,
+   "top": 18,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 12.2,
+   "pos": 32,
+   "n": 444,
+   "top": 68,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 104.3,
+   "pos": 79,
+   "n": 555,
+   "top": 21,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

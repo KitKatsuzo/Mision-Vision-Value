@@ -1,0 +1,63 @@
+{
+ "edinet": "E02688",
+ "name": "ニプロ株式会社",
+ "kana": "ニプロカブシキガイシャ",
+ "industry": "精密機器",
+ "sec": "8086",
+ "jcn": "8120001068678",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJLK",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 4714.0,
+  "age": 40.8,
+  "tenure": 13.3,
+  "salary": 6814000.0,
+  "female_mgr": 8.7,
+  "roe": 5.1,
+  "equity_ratio": 22.6,
+  "revenue": 660538000000.0,
+  "growth": 33.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJLK",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6814000.0,
+   "pos": 45,
+   "n": 50,
+   "top": 55,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 13.3,
+   "pos": 51,
+   "n": 50,
+   "top": 49,
+   "avg": 12.7
+  },
+  "female_mgr": {
+   "value": 8.7,
+   "pos": 49,
+   "n": 42,
+   "top": 51,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 33.5,
+   "pos": 51,
+   "n": 50,
+   "top": 49,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

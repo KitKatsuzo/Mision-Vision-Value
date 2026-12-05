@@ -1,0 +1,63 @@
+{
+ "edinet": "E26831",
+ "name": "三協立山株式会社",
+ "kana": "サンキョウタテヤマカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5932",
+ "jcn": "2230001010080",
+ "latest": {
+  "end": "2026-05-31",
+  "doc": "S100YYN7",
+  "submitted": "2026-08-26"
+ },
+ "metrics": {
+  "employees": 4472.0,
+  "age": 46.4,
+  "tenure": 22.6,
+  "salary": 5551000.0,
+  "female_mgr": 3.6,
+  "roe": -14.9,
+  "equity_ratio": 29.6,
+  "revenue": 357533000000.0,
+  "growth": 5.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YYN7",
+  "end": "2026-05-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5551000.0,
+   "pos": 20,
+   "n": 88,
+   "top": 80,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 22.6,
+   "pos": 98,
+   "n": 88,
+   "top": 2,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 3.6,
+   "pos": 51,
+   "n": 71,
+   "top": 49,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 5.0,
+   "pos": 22,
+   "n": 88,
+   "top": 78,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

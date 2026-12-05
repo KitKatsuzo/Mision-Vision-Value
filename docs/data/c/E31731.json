@@ -1,0 +1,63 @@
+{
+ "edinet": "E31731",
+ "name": "ベステラ株式会社",
+ "kana": "ベステラカブシキガイシャ",
+ "industry": "建設業",
+ "sec": "1433",
+ "jcn": "7010601021305",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100XZ7G",
+  "submitted": "2026-04-16"
+ },
+ "metrics": {
+  "employees": 121.0,
+  "age": 42.2,
+  "tenure": 5.3,
+  "salary": 6538000.0,
+  "female_mgr": 4.5,
+  "roe": 14.3,
+  "equity_ratio": 64.8,
+  "revenue": 11140386000.0,
+  "growth": 86.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XZ7G",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6538000.0,
+   "pos": 20,
+   "n": 148,
+   "top": 80,
+   "avg": 49681037893.4
+  },
+  "tenure": {
+   "value": 5.3,
+   "pos": 5,
+   "n": 148,
+   "top": 95,
+   "avg": 14.5
+  },
+  "female_mgr": {
+   "value": 4.5,
+   "pos": 65,
+   "n": 129,
+   "top": 35,
+   "avg": 4.6
+  },
+  "growth": {
+   "value": 86.7,
+   "pos": 96,
+   "n": 142,
+   "top": 4,
+   "avg": 32.1
+  }
+ },
+ "check": {}
+}

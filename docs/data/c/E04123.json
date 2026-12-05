@@ -1,0 +1,63 @@
+{
+ "edinet": "E04123",
+ "name": "広島電鉄株式会社",
+ "kana": "ヒロシマデンテツカブシキガイシャ",
+ "industry": "陸運業",
+ "sec": "9033",
+ "jcn": "9240001009470",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI48",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1550.0,
+  "age": 48.3,
+  "tenure": 17.2,
+  "salary": 5779680.0,
+  "female_mgr": 10.9,
+  "roe": 2.7,
+  "equity_ratio": 40.8,
+  "revenue": 37470000000.0,
+  "growth": 36.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI48",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5779680.0,
+   "pos": 32,
+   "n": 61,
+   "top": 68,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 17.2,
+   "pos": 67,
+   "n": 61,
+   "top": 33,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 10.9,
+   "pos": 87,
+   "n": 55,
+   "top": 13,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 36.8,
+   "pos": 67,
+   "n": 61,
+   "top": 33,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

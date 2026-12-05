@@ -1,0 +1,62 @@
+{
+ "edinet": "E39203",
+ "name": "ナイル株式会社",
+ "kana": "ナイルカブシキカイシャ",
+ "industry": "情報・通信業",
+ "sec": "5618",
+ "jcn": "9013301023560",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XV5Y",
+  "submitted": "2026-03-27"
+ },
+ "metrics": {
+  "employees": 251.0,
+  "age": 36.3,
+  "tenure": 3.7,
+  "salary": 6055000.0,
+  "female_mgr": 14.3,
+  "equity_ratio": 13.6,
+  "revenue": 6730288000.0,
+  "growth": 156.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XV5Y",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6055000.0,
+   "pos": 33,
+   "n": 598,
+   "top": 67,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 3.7,
+   "pos": 20,
+   "n": 598,
+   "top": 80,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 14.3,
+   "pos": 50,
+   "n": 425,
+   "top": 50,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 156.0,
+   "pos": 86,
+   "n": 605,
+   "top": 14,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

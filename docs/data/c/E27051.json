@@ -1,0 +1,63 @@
+{
+ "edinet": "E27051",
+ "name": "シュッピン株式会社",
+ "kana": "シュッピンカブシキカイシャ",
+ "industry": "小売業",
+ "sec": "3179",
+ "jcn": "9011101039728",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHC7",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 260.0,
+  "age": 36.0,
+  "tenure": 7.3,
+  "salary": 5934401.0,
+  "female_mgr": 16.7,
+  "roe": 16.5,
+  "equity_ratio": 56.7,
+  "revenue": 51924832000.0,
+  "growth": 19.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHC7",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5934401.0,
+   "pos": 64,
+   "n": 312,
+   "top": 36,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 7.3,
+   "pos": 26,
+   "n": 312,
+   "top": 74,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 16.7,
+   "pos": 64,
+   "n": 289,
+   "top": 36,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 19.5,
+   "pos": 39,
+   "n": 314,
+   "top": 61,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

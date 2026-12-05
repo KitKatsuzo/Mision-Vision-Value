@@ -1,0 +1,63 @@
+{
+ "edinet": "E02143",
+ "name": "いすゞ自動車株式会社",
+ "kana": "イスズジドウシャカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "7202",
+ "jcn": "5010701000904",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFBQ",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 9089.0,
+  "age": 40.1,
+  "tenure": 15.6,
+  "salary": 8376000.0,
+  "female_mgr": 5.3,
+  "roe": 9.5,
+  "equity_ratio": 2152.84,
+  "revenue": 3479074000000.0,
+  "growth": 38.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFBQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8376000.0,
+   "pos": 90,
+   "n": 78,
+   "top": 10,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 15.6,
+   "pos": 28,
+   "n": 78,
+   "top": 72,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 5.3,
+   "pos": 69,
+   "n": 71,
+   "top": 31,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 38.4,
+   "pos": 57,
+   "n": 78,
+   "top": 43,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

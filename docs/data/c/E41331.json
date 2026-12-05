@@ -1,0 +1,63 @@
+{
+ "edinet": "E41331",
+ "name": "株式会社ソフトテックス",
+ "kana": "カブシキガイシャソフトテックス",
+ "industry": "情報・通信業",
+ "sec": "550A",
+ "jcn": "4180001004425",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YA88",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 330.0,
+  "age": 39.3,
+  "tenure": 12.5,
+  "salary": 5713000.0,
+  "female_mgr": 2.63,
+  "roe": 16.4,
+  "equity_ratio": 69.3,
+  "revenue": 3639630000.0,
+  "growth": 19.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YA88",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5713000.0,
+   "pos": 24,
+   "n": 598,
+   "top": 76,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 12.5,
+   "pos": 87,
+   "n": 598,
+   "top": 13,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 2.63,
+   "pos": 4,
+   "n": 425,
+   "top": 96,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 19.5,
+   "pos": 28,
+   "n": 605,
+   "top": 72,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

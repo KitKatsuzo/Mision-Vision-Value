@@ -1,0 +1,63 @@
+{
+ "edinet": "E04209",
+ "name": "遠州トラック株式会社",
+ "kana": "エンシュウトラックカブシキガイシャ",
+ "industry": "陸運業",
+ "sec": "9057",
+ "jcn": "8080401017124",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YBRY",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 1122.0,
+  "age": 44.0,
+  "tenure": 9.0,
+  "salary": 5550124.0,
+  "female_mgr": 2.7,
+  "roe": 9.4,
+  "equity_ratio": 62.2,
+  "revenue": 49947000000.0,
+  "growth": 16.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBRY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5550124.0,
+   "pos": 28,
+   "n": 61,
+   "top": 72,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 9.0,
+   "pos": 5,
+   "n": 61,
+   "top": 95,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 2.7,
+   "pos": 6,
+   "n": 55,
+   "top": 94,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 16.8,
+   "pos": 32,
+   "n": 61,
+   "top": 68,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

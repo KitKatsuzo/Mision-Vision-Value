@@ -1,0 +1,55 @@
+{
+ "edinet": "E34221",
+ "name": "株式会社フロンティア",
+ "kana": "カブシキガイシャフロンティア",
+ "industry": "サービス業",
+ "sec": "4250",
+ "jcn": "8250001010775",
+ "latest": {
+  "end": "2025-11-30",
+  "doc": "S100XMWH",
+  "submitted": "2026-02-25"
+ },
+ "metrics": {
+  "employees": 20.0,
+  "age": 42.0,
+  "tenure": 5.7,
+  "salary": 3414000.0,
+  "roe": 16.3,
+  "equity_ratio": 56.4,
+  "revenue": 1686930000.0,
+  "growth": 0.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XMWH",
+  "end": "2025-11-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 3414000.0,
+   "pos": 1,
+   "n": 550,
+   "top": 99,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 5.7,
+   "pos": 42,
+   "n": 550,
+   "top": 58,
+   "avg": 7.5
+  },
+  "growth": {
+   "value": 0.6,
+   "pos": 13,
+   "n": 555,
+   "top": 87,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

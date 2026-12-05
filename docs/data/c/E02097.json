@@ -1,0 +1,63 @@
+{
+ "edinet": "E02097",
+ "name": "太洋テクノレックス株式会社",
+ "kana": "タイヨウテクノレックスカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6663",
+ "jcn": "9170001002004",
+ "latest": {
+  "end": "2025-12-20",
+  "doc": "S100XRF9",
+  "submitted": "2026-03-17"
+ },
+ "metrics": {
+  "employees": 165.0,
+  "age": 45.7,
+  "tenure": 20.0,
+  "salary": 5157664.0,
+  "female_mgr": 3.7,
+  "roe": 5.3,
+  "equity_ratio": 58.4,
+  "revenue": 3751667000.0,
+  "growth": -4.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRF9",
+  "end": "2025-12-20"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5157664.0,
+   "pos": 5,
+   "n": 226,
+   "top": 95,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 20.0,
+   "pos": 88,
+   "n": 226,
+   "top": 12,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 3.7,
+   "pos": 28,
+   "n": 190,
+   "top": 72,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": -4.2,
+   "pos": 17,
+   "n": 229,
+   "top": 83,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

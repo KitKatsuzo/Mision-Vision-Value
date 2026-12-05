@@ -1,0 +1,63 @@
+{
+ "edinet": "E02727",
+ "name": "株式会社　シャルレ",
+ "kana": "カブシキガイシャ　シャルレ",
+ "industry": "卸売業",
+ "sec": "9885",
+ "jcn": "6140001008568",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE1F",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 205.0,
+  "age": 46.4,
+  "tenure": 19.8,
+  "salary": 6102000.0,
+  "female_mgr": 29.7,
+  "roe": -23.8,
+  "equity_ratio": 76.5,
+  "revenue": 12932000000.0,
+  "growth": -16.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE1F",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6102000.0,
+   "pos": 33,
+   "n": 297,
+   "top": 67,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 19.8,
+   "pos": 95,
+   "n": 296,
+   "top": 5,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 29.7,
+   "pos": 95,
+   "n": 236,
+   "top": 5,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": -16.9,
+   "pos": 4,
+   "n": 296,
+   "top": 96,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E03213",
+ "name": "株式会社ショクブン",
+ "kana": "カブシキガイシャショクブン",
+ "industry": "小売業",
+ "sec": "9969",
+ "jcn": "5180001000563",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJTJ",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 349.0,
+  "age": 50.5,
+  "tenure": 13.1,
+  "salary": 3671000.0,
+  "female_mgr": 24.3,
+  "roe": -1.4,
+  "equity_ratio": 53.3,
+  "revenue": 6008331000.0,
+  "growth": -12.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJTJ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 3671000.0,
+   "pos": 2,
+   "n": 312,
+   "top": 98,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 13.1,
+   "pos": 64,
+   "n": 312,
+   "top": 36,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 24.3,
+   "pos": 80,
+   "n": 289,
+   "top": 20,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -12.6,
+   "pos": 11,
+   "n": 314,
+   "top": 89,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

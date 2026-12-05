@@ -1,0 +1,63 @@
+{
+ "edinet": "E03013",
+ "name": "株式会社髙島屋",
+ "kana": "カブシキガイシャタカシマヤ",
+ "industry": "小売業",
+ "sec": "8233",
+ "jcn": "5120001077467",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y4X5",
+  "submitted": "2026-05-20"
+ },
+ "metrics": {
+  "employees": 3463.0,
+  "age": 49.3,
+  "tenure": 25.3,
+  "salary": 7920000.0,
+  "female_mgr": 34.8,
+  "roe": -1.8,
+  "equity_ratio": 33.4,
+  "revenue": 492370000000.0,
+  "growth": -35.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y4X5",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7920000.0,
+   "pos": 92,
+   "n": 312,
+   "top": 8,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 25.3,
+   "pos": 99,
+   "n": 312,
+   "top": 1,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 34.8,
+   "pos": 90,
+   "n": 289,
+   "top": 10,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -35.3,
+   "pos": 4,
+   "n": 314,
+   "top": 96,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

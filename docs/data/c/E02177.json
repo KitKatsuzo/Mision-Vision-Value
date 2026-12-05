@@ -1,0 +1,63 @@
+{
+ "edinet": "E02177",
+ "name": "市光工業株式会社",
+ "kana": "イチコウコウギョウカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "7244",
+ "jcn": "9021001035727",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTYP",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 1359.0,
+  "age": 41.0,
+  "tenure": 17.0,
+  "salary": 6485796.0,
+  "female_mgr": 4.5,
+  "roe": 8.32,
+  "equity_ratio": 61.02,
+  "revenue": 117089000000.0,
+  "growth": -6.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTYP",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6485796.0,
+   "pos": 32,
+   "n": 226,
+   "top": 68,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 17.0,
+   "pos": 63,
+   "n": 226,
+   "top": 37,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 4.5,
+   "pos": 40,
+   "n": 190,
+   "top": 60,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": -6.7,
+   "pos": 14,
+   "n": 229,
+   "top": 86,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

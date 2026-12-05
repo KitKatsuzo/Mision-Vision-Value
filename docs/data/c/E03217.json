@@ -1,0 +1,63 @@
+{
+ "edinet": "E03217",
+ "name": "株式会社ファーストリテイリング",
+ "kana": "カブシキガイシャファーストリテイリング",
+ "industry": "小売業",
+ "sec": "9983",
+ "jcn": "9250001000684",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZKET",
+  "submitted": "2026-11-27"
+ },
+ "metrics": {
+  "employees": 1574.0,
+  "age": 38.0,
+  "tenure": 6.0,
+  "salary": 12887000.0,
+  "female_mgr": 21.2,
+  "roe": 21.2,
+  "equity_ratio": 9274.27,
+  "revenue": 3963389000000.0,
+  "growth": 72.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZKET",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 12887000.0,
+   "pos": 100,
+   "n": 312,
+   "top": 1,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 6.0,
+   "pos": 17,
+   "n": 312,
+   "top": 83,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 21.2,
+   "pos": 74,
+   "n": 289,
+   "top": 26,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 72.2,
+   "pos": 75,
+   "n": 314,
+   "top": 25,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

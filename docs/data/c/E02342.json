@@ -1,0 +1,63 @@
+{
+ "edinet": "E02342",
+ "name": "株式会社アルチザネットワークス",
+ "kana": "カブシキガイシャアルチザネットワークス",
+ "industry": "電気機器",
+ "sec": "6778",
+ "jcn": "2012801000217",
+ "latest": {
+  "end": "2026-07-31",
+  "doc": "S100Z9AN",
+  "submitted": "2026-10-22"
+ },
+ "metrics": {
+  "employees": 115.0,
+  "age": 39.3,
+  "tenure": 9.4,
+  "salary": 6252348.0,
+  "female_mgr": 0.0,
+  "roe": 4.5,
+  "equity_ratio": 83.8,
+  "revenue": 2499115000.0,
+  "growth": -45.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z9AN",
+  "end": "2026-07-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6252348.0,
+   "pos": 25,
+   "n": 226,
+   "top": 75,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 9.4,
+   "pos": 10,
+   "n": 226,
+   "top": 90,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 190,
+   "top": 98,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": -45.0,
+   "pos": 4,
+   "n": 229,
+   "top": 96,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,69 @@
+{
+ "edinet": "E38651",
+ "name": "株式会社キャスター",
+ "kana": "カブシキガイシャキャスター",
+ "industry": "サービス業",
+ "sec": "9331",
+ "jcn": "7020001107769",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZDCW",
+  "submitted": "2026-11-25"
+ },
+ "metrics": {
+  "employees": 440.0,
+  "age": 39.1,
+  "tenure": 4.8,
+  "salary": 3954000.0,
+  "female_mgr": 69.8,
+  "roe": 0.5,
+  "equity_ratio": 36.1,
+  "revenue": 4453921000.0,
+  "growth": 33.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "働くの全てを。",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "doc": "S100ZDCW",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 3954000.0,
+   "pos": 4,
+   "n": 550,
+   "top": 96,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 4.8,
+   "pos": 33,
+   "n": 550,
+   "top": 67,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 69.8,
+   "pos": 97,
+   "n": 444,
+   "top": 3,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 33.4,
+   "pos": 43,
+   "n": 555,
+   "top": 57,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

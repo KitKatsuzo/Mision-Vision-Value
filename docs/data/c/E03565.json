@@ -1,0 +1,63 @@
+{
+ "edinet": "E03565",
+ "name": "株式会社　富山銀行",
+ "kana": "カブシキガイシャ　トヤマギンコウ",
+ "industry": "銀行業",
+ "sec": "8365",
+ "jcn": "9230001011196",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFUZ",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 319.0,
+  "age": 41.8,
+  "tenure": 16.3,
+  "salary": 5713000.0,
+  "female_mgr": 3.0,
+  "roe": 3.52,
+  "equity_ratio": 5.5,
+  "revenue": 13771000000.0,
+  "growth": 62.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFUZ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5713000.0,
+   "pos": 10,
+   "n": 82,
+   "top": 90,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 16.3,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 3.0,
+   "pos": 1,
+   "n": 83,
+   "top": 99,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 62.7,
+   "pos": 61,
+   "n": 83,
+   "top": 39,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

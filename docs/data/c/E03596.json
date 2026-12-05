@@ -1,0 +1,63 @@
+{
+ "edinet": "E03596",
+ "name": "株式会社大分銀行",
+ "kana": "カブシキガイシャオオイタギンコウ",
+ "industry": "銀行業",
+ "sec": "8392",
+ "jcn": "7320001000084",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDA0",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 1495.0,
+  "age": 39.5,
+  "tenure": 15.9,
+  "salary": 7075000.0,
+  "female_mgr": 5.1,
+  "roe": 4.67,
+  "equity_ratio": 5.45,
+  "revenue": 99429000000.0,
+  "growth": 79.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDA0",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7075000.0,
+   "pos": 44,
+   "n": 82,
+   "top": 56,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 15.9,
+   "pos": 31,
+   "n": 82,
+   "top": 69,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 5.1,
+   "pos": 5,
+   "n": 83,
+   "top": 95,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 79.1,
+   "pos": 79,
+   "n": 83,
+   "top": 21,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

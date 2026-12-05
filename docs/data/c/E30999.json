@@ -1,0 +1,66 @@
+{
+ "edinet": "E30999",
+ "name": "日本ＰＣサービス株式会社",
+ "kana": "ニホンピーシーサービスカブシキカイシャ",
+ "industry": "サービス業",
+ "sec": "6025",
+ "jcn": "9120901014607",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZJKV",
+  "submitted": "2026-11-24"
+ },
+ "metrics": {
+  "employees": 304.0,
+  "age": 37.2,
+  "tenure": 5.5,
+  "salary": 4592000.0,
+  "female_mgr": 16.0,
+  "equity_ratio": 10.9,
+  "revenue": 8086792000.0,
+  "growth": 29.3
+ },
+ "flags": {
+  "benefit": [
+   "一方、福利厚生に関しては、従業員の資産形成を支援するため従業員持株会制度を導入しております"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZJKV",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4592000.0,
+   "pos": 15,
+   "n": 550,
+   "top": 85,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 5.5,
+   "pos": 40,
+   "n": 550,
+   "top": 60,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 16.0,
+   "pos": 43,
+   "n": 444,
+   "top": 57,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 29.3,
+   "pos": 39,
+   "n": 555,
+   "top": 61,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

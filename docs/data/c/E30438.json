@@ -1,0 +1,63 @@
+{
+ "edinet": "E30438",
+ "name": "ダイキョーニシカワ株式会社",
+ "kana": "ダイキョーニシカワカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4246",
+ "jcn": "3240001036909",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCYY",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 2647.0,
+  "age": 42.0,
+  "tenure": 16.2,
+  "salary": 5938000.0,
+  "female_mgr": 4.6,
+  "roe": 9.8,
+  "equity_ratio": 55.9,
+  "revenue": 165706000000.0,
+  "growth": 42.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCYY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5938000.0,
+   "pos": 21,
+   "n": 200,
+   "top": 79,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 16.2,
+   "pos": 55,
+   "n": 200,
+   "top": 45,
+   "avg": 15.0
+  },
+  "female_mgr": {
+   "value": 4.6,
+   "pos": 30,
+   "n": 177,
+   "top": 70,
+   "avg": 9.9
+  },
+  "growth": {
+   "value": 42.0,
+   "pos": 87,
+   "n": 200,
+   "top": 13,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

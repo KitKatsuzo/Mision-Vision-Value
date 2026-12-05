@@ -1,0 +1,63 @@
+{
+ "edinet": "E02275",
+ "name": "株式会社リコー",
+ "kana": "カブシキガイシャリコー",
+ "industry": "電気機器",
+ "sec": "7752",
+ "jcn": "2010801012579",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YBFF",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 4596.0,
+  "age": 45.4,
+  "tenure": 20.0,
+  "salary": 9061743.0,
+  "female_mgr": 10.0,
+  "roe": 5.09,
+  "equity_ratio": 2031.06,
+  "revenue": 2608314000000.0,
+  "growth": 48.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBFF",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9061743.0,
+   "pos": 86,
+   "n": 226,
+   "top": 14,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 20.0,
+   "pos": 88,
+   "n": 226,
+   "top": 12,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 10.0,
+   "pos": 84,
+   "n": 190,
+   "top": 16,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": 48.3,
+   "pos": 86,
+   "n": 229,
+   "top": 14,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

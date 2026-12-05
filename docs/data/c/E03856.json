@@ -1,0 +1,63 @@
+{
+ "edinet": "E03856",
+ "name": "三菱地所株式会社",
+ "kana": "ミツビシジショカブシキガイシャ",
+ "industry": "不動産業",
+ "sec": "8802",
+ "jcn": "2010001008774",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YBLA",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1286.0,
+  "age": 42.0,
+  "tenure": 16.0,
+  "salary": 17593300.0,
+  "female_mgr": 13.5,
+  "roe": 8.5,
+  "equity_ratio": 31.4,
+  "revenue": 1746148000000.0,
+  "growth": 29.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBLA",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 17593300.0,
+   "pos": 98,
+   "n": 129,
+   "top": 2,
+   "avg": 74006137.7
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 98,
+   "n": 129,
+   "top": 2,
+   "avg": 7.1
+  },
+  "female_mgr": {
+   "value": 13.5,
+   "pos": 58,
+   "n": 86,
+   "top": 42,
+   "avg": 14.5
+  },
+  "growth": {
+   "value": 29.4,
+   "pos": 35,
+   "n": 128,
+   "top": 65,
+   "avg": 115.0
+  }
+ },
+ "check": {}
+}

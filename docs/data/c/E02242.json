@@ -1,0 +1,63 @@
+{
+ "edinet": "E02242",
+ "name": "株式会社テイン",
+ "kana": "カブシキガイシャテイン",
+ "industry": "輸送用機器",
+ "sec": "7217",
+ "jcn": "1020001033780",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIDI",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 82.0,
+  "age": 45.7,
+  "tenure": 16.0,
+  "salary": 6054000.0,
+  "female_mgr": 15.0,
+  "roe": 5.2,
+  "equity_ratio": 76.0,
+  "revenue": 5594277000.0,
+  "growth": 12.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIDI",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6054000.0,
+   "pos": 21,
+   "n": 78,
+   "top": 79,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 34,
+   "n": 78,
+   "top": 66,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 15.0,
+   "pos": 99,
+   "n": 71,
+   "top": 1,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 12.5,
+   "pos": 13,
+   "n": 78,
+   "top": 87,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

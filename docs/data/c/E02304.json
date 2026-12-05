@@ -1,0 +1,63 @@
+{
+ "edinet": "E02304",
+ "name": "フクダ電子株式会社",
+ "kana": "フクダデンシカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6960",
+ "jcn": "7010001006880",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YLF7",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 786.0,
+  "age": 44.4,
+  "tenure": 15.1,
+  "salary": 9290565.0,
+  "female_mgr": 7.0,
+  "roe": 10.1,
+  "equity_ratio": 83.8,
+  "revenue": 139697000000.0,
+  "growth": 5.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YLF7",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9290565.0,
+   "pos": 88,
+   "n": 226,
+   "top": 12,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 15.1,
+   "pos": 38,
+   "n": 226,
+   "top": 62,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 7.0,
+   "pos": 70,
+   "n": 190,
+   "top": 30,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": 5.8,
+   "pos": 31,
+   "n": 229,
+   "top": 69,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

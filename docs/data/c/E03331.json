@@ -1,0 +1,63 @@
+{
+ "edinet": "E03331",
+ "name": "株式会社ハンズマン",
+ "kana": "カブシキカイシャハンズマン",
+ "industry": "小売業",
+ "sec": "7636",
+ "jcn": "9350001008222",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z3HP",
+  "submitted": "2026-09-24"
+ },
+ "metrics": {
+  "employees": 179.0,
+  "age": 48.0,
+  "tenure": 18.2,
+  "salary": 5743000.0,
+  "female_mgr": 11.4,
+  "roe": 5.7,
+  "equity_ratio": 72.6,
+  "revenue": 35251000000.0,
+  "growth": 14.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z3HP",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5743000.0,
+   "pos": 60,
+   "n": 312,
+   "top": 40,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 18.2,
+   "pos": 87,
+   "n": 312,
+   "top": 13,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 11.4,
+   "pos": 46,
+   "n": 289,
+   "top": 54,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 14.2,
+   "pos": 35,
+   "n": 314,
+   "top": 65,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

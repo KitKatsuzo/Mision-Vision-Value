@@ -1,0 +1,63 @@
+{
+ "edinet": "E02425",
+ "name": "株式会社きもと",
+ "kana": "カブシキガイシャキモト",
+ "industry": "化学",
+ "sec": "7908",
+ "jcn": "9011101005242",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100Y5JR",
+  "submitted": "2026-05-22"
+ },
+ "metrics": {
+  "employees": 341.0,
+  "age": 47.0,
+  "tenure": 24.0,
+  "salary": 5523000.0,
+  "female_mgr": 21.7,
+  "roe": 3.0,
+  "equity_ratio": 81.7,
+  "revenue": 10546000000.0,
+  "growth": -13.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y5JR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5523000.0,
+   "pos": 14,
+   "n": 200,
+   "top": 86,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 24.0,
+   "pos": 99,
+   "n": 200,
+   "top": 1,
+   "avg": 15.0
+  },
+  "female_mgr": {
+   "value": 21.7,
+   "pos": 90,
+   "n": 177,
+   "top": 10,
+   "avg": 9.9
+  },
+  "growth": {
+   "value": -13.8,
+   "pos": 6,
+   "n": 200,
+   "top": 94,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

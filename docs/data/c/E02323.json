@@ -1,0 +1,63 @@
+{
+ "edinet": "E02323",
+ "name": "シグマ光機株式会社",
+ "kana": "シグマコウキカブシキガイシャ",
+ "industry": "精密機器",
+ "sec": "7713",
+ "jcn": "8030001089741",
+ "latest": {
+  "end": "2026-05-31",
+  "doc": "S100YXKH",
+  "submitted": "2026-08-24"
+ },
+ "metrics": {
+  "employees": 386.0,
+  "age": 40.3,
+  "tenure": 13.8,
+  "salary": 5096410.0,
+  "female_mgr": 8.8,
+  "roe": 4.58,
+  "equity_ratio": 87.8,
+  "revenue": 11439434000.0,
+  "growth": 10.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YXKH",
+  "end": "2026-05-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5096410.0,
+   "pos": 4,
+   "n": 50,
+   "top": 96,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 13.8,
+   "pos": 57,
+   "n": 50,
+   "top": 43,
+   "avg": 12.7
+  },
+  "female_mgr": {
+   "value": 8.8,
+   "pos": 51,
+   "n": 42,
+   "top": 49,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 10.5,
+   "pos": 14,
+   "n": 50,
+   "top": 86,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

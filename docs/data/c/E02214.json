@@ -1,0 +1,63 @@
+{
+ "edinet": "E02214",
+ "name": "日本精機株式会社",
+ "kana": "ニッポンセイキカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "7287",
+ "jcn": "3110001023135",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHIT",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1453.0,
+  "age": 43.7,
+  "tenure": 18.3,
+  "salary": 6243000.0,
+  "female_mgr": 5.3,
+  "roe": 3.67,
+  "equity_ratio": 4029.37,
+  "revenue": 327894000000.0,
+  "growth": 46.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHIT",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6243000.0,
+   "pos": 27,
+   "n": 78,
+   "top": 73,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 18.3,
+   "pos": 73,
+   "n": 78,
+   "top": 27,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 5.3,
+   "pos": 69,
+   "n": 71,
+   "top": 31,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 46.6,
+   "pos": 73,
+   "n": 78,
+   "top": 27,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E03087",
+ "name": "マックスバリュ東海株式会社",
+ "kana": "マックスバリュトウカイカブシキガイシャ",
+ "industry": "小売業",
+ "sec": "8198",
+ "jcn": "1080101006499",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y494",
+  "submitted": "2026-05-18"
+ },
+ "metrics": {
+  "employees": 2457.0,
+  "age": 43.0,
+  "tenure": 10.0,
+  "salary": 5742962.0,
+  "female_mgr": 19.5,
+  "roe": 11.1,
+  "equity_ratio": 63.7,
+  "revenue": 384951000000.0,
+  "growth": 8.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y494",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5742962.0,
+   "pos": 59,
+   "n": 312,
+   "top": 41,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 10.0,
+   "pos": 45,
+   "n": 312,
+   "top": 55,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 19.5,
+   "pos": 68,
+   "n": 289,
+   "top": 32,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 8.5,
+   "pos": 26,
+   "n": 314,
+   "top": 74,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

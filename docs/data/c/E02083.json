@@ -1,0 +1,55 @@
+{
+ "edinet": "E02083",
+ "name": "ウインテスト株式会社",
+ "kana": "ウインテストカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6721",
+ "jcn": "3020001025396",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XW0L",
+  "submitted": "2026-03-31"
+ },
+ "metrics": {
+  "employees": 49.0,
+  "age": 53.0,
+  "tenure": 19.0,
+  "salary": 5273272.0,
+  "roe": -2.425,
+  "equity_ratio": 37.4,
+  "revenue": 429053000.0,
+  "growth": 39.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XW0L",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5273272.0,
+   "pos": 8,
+   "n": 226,
+   "top": 92,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 19.0,
+   "pos": 83,
+   "n": 226,
+   "top": 17,
+   "avg": 15.5
+  },
+  "growth": {
+   "value": 39.5,
+   "pos": 77,
+   "n": 229,
+   "top": 23,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

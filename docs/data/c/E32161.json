@@ -1,0 +1,63 @@
+{
+ "edinet": "E32161",
+ "name": "チエル株式会社",
+ "kana": "チエルカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "3933",
+ "jcn": "7011101025151",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YNS5",
+  "submitted": "2026-06-30"
+ },
+ "metrics": {
+  "employees": 59.0,
+  "age": 38.9,
+  "tenure": 6.6,
+  "salary": 6228000.0,
+  "female_mgr": 13.0,
+  "roe": 20.3,
+  "equity_ratio": 27.6,
+  "revenue": 10226074000.0,
+  "growth": 149.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YNS5",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6228000.0,
+   "pos": 38,
+   "n": 598,
+   "top": 62,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 6.6,
+   "pos": 53,
+   "n": 598,
+   "top": 47,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 13.0,
+   "pos": 44,
+   "n": 425,
+   "top": 56,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 149.7,
+   "pos": 84,
+   "n": 605,
+   "top": 16,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

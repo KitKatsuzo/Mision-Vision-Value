@@ -1,0 +1,63 @@
+{
+ "edinet": "E03032",
+ "name": "株式会社井筒屋",
+ "kana": "カブシキガイシャイヅツヤ",
+ "industry": "小売業",
+ "sec": "8260",
+ "jcn": "7290801000329",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y6HY",
+  "submitted": "2026-05-27"
+ },
+ "metrics": {
+  "employees": 548.0,
+  "age": 51.4,
+  "tenure": 19.2,
+  "salary": 3848550.0,
+  "female_mgr": 26.3,
+  "roe": 4.1,
+  "equity_ratio": 28.2,
+  "revenue": 21283000000.0,
+  "growth": -60.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y6HY",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 3848550.0,
+   "pos": 5,
+   "n": 312,
+   "top": 95,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 19.2,
+   "pos": 92,
+   "n": 312,
+   "top": 8,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 26.3,
+   "pos": 84,
+   "n": 289,
+   "top": 16,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -60.0,
+   "pos": 0,
+   "n": 314,
+   "top": 100,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

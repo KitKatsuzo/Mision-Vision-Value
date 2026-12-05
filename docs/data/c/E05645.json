@@ -1,0 +1,63 @@
+{
+ "edinet": "E05645",
+ "name": "株式会社リミックスポイント",
+ "kana": "カブシキガイシャリミックスポイント",
+ "industry": "情報・通信業",
+ "sec": "3825",
+ "jcn": "3010001110827",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJHT",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 170.0,
+  "age": 37.2,
+  "tenure": 4.0,
+  "salary": 5557000.0,
+  "female_mgr": 36.4,
+  "roe": -22.6,
+  "equity_ratio": 86.5,
+  "revenue": 17751000000.0,
+  "growth": -38.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJHT",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5557000.0,
+   "pos": 21,
+   "n": 598,
+   "top": 79,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 4.0,
+   "pos": 25,
+   "n": 598,
+   "top": 75,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 36.4,
+   "pos": 93,
+   "n": 425,
+   "top": 7,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": -38.3,
+   "pos": 3,
+   "n": 605,
+   "top": 97,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E31991",
+ "name": "株式会社マイネット",
+ "kana": "カブシキカイシャマイネット",
+ "industry": "情報・通信業",
+ "sec": "3928",
+ "jcn": "7010001100444",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRSE",
+  "submitted": "2026-03-27"
+ },
+ "metrics": {
+  "employees": 227.0,
+  "age": 38.7,
+  "tenure": 6.9,
+  "salary": 6566976.0,
+  "female_mgr": 12.6,
+  "roe": 15.6,
+  "equity_ratio": 32.4,
+  "revenue": 7478296000.0,
+  "growth": -29.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRSE",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6566976.0,
+   "pos": 51,
+   "n": 598,
+   "top": 49,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 6.9,
+   "pos": 56,
+   "n": 598,
+   "top": 44,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 12.6,
+   "pos": 43,
+   "n": 425,
+   "top": 57,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": -29.3,
+   "pos": 5,
+   "n": 605,
+   "top": 95,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

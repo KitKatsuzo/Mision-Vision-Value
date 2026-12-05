@@ -1,0 +1,63 @@
+{
+ "edinet": "E04293",
+ "name": "ケイヒン株式会社",
+ "kana": "ケイヒンカブシキガイシャ",
+ "industry": "倉庫・運輸関連",
+ "sec": "9312",
+ "jcn": "4010401009239",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHI4",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 302.0,
+  "age": 40.4,
+  "tenure": 15.3,
+  "salary": 6468000.0,
+  "female_mgr": 16.9,
+  "roe": 7.9,
+  "equity_ratio": 56.5,
+  "revenue": 50309000000.0,
+  "growth": -7.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHI4",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6468000.0,
+   "pos": 48,
+   "n": 34,
+   "top": 52,
+   "avg": 6830901.4
+  },
+  "tenure": {
+   "value": 15.3,
+   "pos": 36,
+   "n": 34,
+   "top": 64,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 16.9,
+   "pos": 89,
+   "n": 29,
+   "top": 11,
+   "avg": 9.3
+  },
+  "growth": {
+   "value": -7.0,
+   "pos": 12,
+   "n": 34,
+   "top": 88,
+   "avg": 10.7
+  }
+ },
+ "check": {}
+}

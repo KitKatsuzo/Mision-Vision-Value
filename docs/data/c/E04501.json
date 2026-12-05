@@ -1,0 +1,63 @@
+{
+ "edinet": "E04501",
+ "name": "東北電力株式会社",
+ "kana": "トウホクデンリョクカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9506",
+ "jcn": "4370001011311",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEK2",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 4587.0,
+  "age": 44.0,
+  "tenure": 19.8,
+  "salary": 8725434.0,
+  "female_mgr": 4.6,
+  "roe": 8.1,
+  "equity_ratio": 19.4,
+  "revenue": 2372420000000.0,
+  "growth": 12.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEK2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8725434.0,
+   "pos": 60,
+   "n": 26,
+   "top": 40,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 19.8,
+   "pos": 76,
+   "n": 26,
+   "top": 24,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 4.6,
+   "pos": 39,
+   "n": 24,
+   "top": 61,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 12.7,
+   "pos": 8,
+   "n": 26,
+   "top": 92,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

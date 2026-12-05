@@ -1,0 +1,63 @@
+{
+ "edinet": "E37115",
+ "name": "株式会社ブロードエンタープライズ",
+ "kana": "カブシキガイシャブロードエンタープライズ",
+ "industry": "情報・通信業",
+ "sec": "4415",
+ "jcn": "5120001103719",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSGS",
+  "submitted": "2026-03-23"
+ },
+ "metrics": {
+  "employees": 127.0,
+  "age": 29.7,
+  "tenure": 4.0,
+  "salary": 5465839.0,
+  "female_mgr": 18.2,
+  "roe": 29.4,
+  "equity_ratio": 15.1,
+  "revenue": 7413568000.0,
+  "growth": 196.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSGS",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5465839.0,
+   "pos": 18,
+   "n": 598,
+   "top": 82,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 4.0,
+   "pos": 25,
+   "n": 598,
+   "top": 75,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 18.2,
+   "pos": 64,
+   "n": 425,
+   "top": 36,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 196.5,
+   "pos": 89,
+   "n": 605,
+   "top": 11,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

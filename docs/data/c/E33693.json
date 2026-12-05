@@ -1,0 +1,63 @@
+{
+ "edinet": "E33693",
+ "name": "株式会社三十三フィナンシャルグループ",
+ "kana": "カブシキガイシャサンジュウサンフィナンシャルグループ",
+ "industry": "銀行業",
+ "sec": "7322",
+ "jcn": "2190001025439",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YD2K",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 60.0,
+  "age": 54.1,
+  "tenure": 30.11,
+  "salary": 10028000.0,
+  "female_mgr": 19.5,
+  "roe": 5.65,
+  "equity_ratio": 5.04,
+  "revenue": 93787000000.0,
+  "growth": 33.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YD2K",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 10028000.0,
+   "pos": 86,
+   "n": 82,
+   "top": 14,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 30.11,
+   "pos": 99,
+   "n": 82,
+   "top": 1,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 19.5,
+   "pos": 60,
+   "n": 83,
+   "top": 40,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 33.1,
+   "pos": 20,
+   "n": 83,
+   "top": 80,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

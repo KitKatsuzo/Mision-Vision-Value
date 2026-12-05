@@ -1,0 +1,94 @@
+{
+ "edinet": "E05268",
+ "name": "株式会社ＮＥＸＹＺ．Ｇｒｏｕｐ",
+ "kana": "カブシキガイシャネクシーズグループ",
+ "industry": "サービス業",
+ "sec": "4346",
+ "jcn": "1011001017948",
+ "latest": {
+  "end": "2025-09-30",
+  "doc": "S100XBEF",
+  "submitted": "2025-12-18"
+ },
+ "metrics": {
+  "employees": 41.0,
+  "age": 36.1,
+  "tenure": 9.33,
+  "salary": 5400000.0,
+  "female_mgr": 15.8,
+  "roe": 26.8,
+  "equity_ratio": 17.8,
+  "revenue": 28433000000.0,
+  "growth": 51.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "[企業理念]まだない常識を、次のあたりまえに。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "NEXYZ.Groupは、まだない新しい常識をいつも探し続け、次のあたりまえの実現に向けてチャレンジし続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "doc": "S100XBEF",
+  "end": "2025-09-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5400000.0,
+   "pos": 35,
+   "n": 550,
+   "top": 65,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 9.33,
+   "pos": 71,
+   "n": 550,
+   "top": 29,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 15.8,
+   "pos": 43,
+   "n": 444,
+   "top": 57,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 51.5,
+   "pos": 56,
+   "n": 555,
+   "top": 44,
+   "avg": 152.0
+  }
+ },
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51.5%",
+     "avg": "152%",
+     "pos": 56,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  }
+ }
+}

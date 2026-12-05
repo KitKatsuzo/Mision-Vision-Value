@@ -1,0 +1,63 @@
+{
+ "edinet": "E02444",
+ "name": "レック株式会社",
+ "kana": "レックカブシキガイシャ",
+ "industry": "化学",
+ "sec": "7874",
+ "jcn": "7010001128155",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIJB",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 703.0,
+  "age": 38.6,
+  "tenure": 11.1,
+  "salary": 5685000.0,
+  "female_mgr": 17.0,
+  "roe": 8.3,
+  "equity_ratio": 40.0,
+  "revenue": 68294000000.0,
+  "growth": 32.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIJB",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5685000.0,
+   "pos": 16,
+   "n": 200,
+   "top": 84,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 11.1,
+   "pos": 15,
+   "n": 200,
+   "top": 85,
+   "avg": 15.0
+  },
+  "female_mgr": {
+   "value": 17.0,
+   "pos": 84,
+   "n": 177,
+   "top": 16,
+   "avg": 9.9
+  },
+  "growth": {
+   "value": 32.8,
+   "pos": 79,
+   "n": 200,
+   "top": 21,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

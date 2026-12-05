@@ -1,0 +1,63 @@
+{
+ "edinet": "E03623",
+ "name": "株式会社セブン銀行",
+ "kana": "カブシキガイシャセブンギンコウ",
+ "industry": "銀行業",
+ "sec": "8410",
+ "jcn": "5010001073618",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YC1N",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 715.0,
+  "age": 41.1,
+  "tenure": 7.4,
+  "salary": 7734000.0,
+  "female_mgr": 23.2,
+  "roe": 4.83,
+  "equity_ratio": 18.14,
+  "revenue": 220025000000.0,
+  "growth": 61.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YC1N",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7734000.0,
+   "pos": 60,
+   "n": 82,
+   "top": 40,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 7.4,
+   "pos": 1,
+   "n": 82,
+   "top": 99,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 23.2,
+   "pos": 77,
+   "n": 83,
+   "top": 23,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 61.0,
+   "pos": 57,
+   "n": 83,
+   "top": 43,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

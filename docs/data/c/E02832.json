@@ -1,0 +1,63 @@
+{
+ "edinet": "E02832",
+ "name": "アルビス株式会社",
+ "kana": "アルビス　カブシキガイシャ",
+ "industry": "小売業",
+ "sec": "7475",
+ "jcn": "3230001012605",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YD39",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 954.0,
+  "age": 39.9,
+  "tenure": 10.4,
+  "salary": 5194000.0,
+  "female_mgr": 11.6,
+  "roe": 4.06,
+  "equity_ratio": 56.34,
+  "revenue": 100952000000.0,
+  "growth": 9.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YD39",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5194000.0,
+   "pos": 39,
+   "n": 312,
+   "top": 61,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 10.4,
+   "pos": 47,
+   "n": 312,
+   "top": 53,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 11.6,
+   "pos": 47,
+   "n": 289,
+   "top": 53,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 9.6,
+   "pos": 28,
+   "n": 314,
+   "top": 72,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

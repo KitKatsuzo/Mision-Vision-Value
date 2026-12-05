@@ -1,0 +1,63 @@
+{
+ "edinet": "E03391",
+ "name": "株式会社ワッツ",
+ "kana": "カブシキガイシャワッツ",
+ "industry": "小売業",
+ "sec": "2735",
+ "jcn": "4120001106103",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZJEV",
+  "submitted": "2026-11-24"
+ },
+ "metrics": {
+  "employees": 75.0,
+  "age": 46.4,
+  "tenure": 15.2,
+  "salary": 5083000.0,
+  "female_mgr": 9.8,
+  "roe": 8.5,
+  "equity_ratio": 53.5,
+  "revenue": 64504314000.0,
+  "growth": 10.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZJEV",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5083000.0,
+   "pos": 34,
+   "n": 312,
+   "top": 66,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 77,
+   "n": 312,
+   "top": 23,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 9.8,
+   "pos": 40,
+   "n": 289,
+   "top": 60,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 10.6,
+   "pos": 29,
+   "n": 314,
+   "top": 71,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

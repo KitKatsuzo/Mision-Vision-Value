@@ -1,0 +1,63 @@
+{
+ "edinet": "E04521",
+ "name": "広島ガス株式会社",
+ "kana": "ヒロシマガスカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9535",
+ "jcn": "2240001009205",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEHM",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 657.0,
+  "age": 44.3,
+  "tenure": 18.9,
+  "salary": 6019000.0,
+  "female_mgr": 7.7,
+  "roe": 3.01,
+  "equity_ratio": 54.2,
+  "revenue": 88396000000.0,
+  "growth": 15.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEHM",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6019000.0,
+   "pos": 4,
+   "n": 26,
+   "top": 96,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 18.9,
+   "pos": 60,
+   "n": 26,
+   "top": 40,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 7.7,
+   "pos": 80,
+   "n": 24,
+   "top": 20,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 15.1,
+   "pos": 12,
+   "n": 26,
+   "top": 88,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

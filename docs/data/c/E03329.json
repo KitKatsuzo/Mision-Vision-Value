@@ -1,0 +1,63 @@
+{
+ "edinet": "E03329",
+ "name": "株式会社壱番屋",
+ "kana": "カブシキカイシャイチバンヤ",
+ "industry": "小売業",
+ "sec": "7630",
+ "jcn": "4180001082132",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y73F",
+  "submitted": "2026-05-28"
+ },
+ "metrics": {
+  "employees": 705.0,
+  "age": 42.0,
+  "tenure": 12.1,
+  "salary": 6044000.0,
+  "female_mgr": 15.2,
+  "roe": 8.0,
+  "equity_ratio": 67.0,
+  "revenue": 65518000000.0,
+  "growth": 45.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y73F",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6044000.0,
+   "pos": 68,
+   "n": 312,
+   "top": 32,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 12.1,
+   "pos": 60,
+   "n": 312,
+   "top": 40,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 15.2,
+   "pos": 60,
+   "n": 289,
+   "top": 40,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 45.5,
+   "pos": 63,
+   "n": 314,
+   "top": 37,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,94 @@
+{
+ "edinet": "E38452",
+ "name": "アクシスコンサルティング株式会社",
+ "kana": "アクシスコンサルティングカブシキカイシャ",
+ "industry": "サービス業",
+ "sec": "9344",
+ "jcn": "5010001078311",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z3ZU",
+  "submitted": "2026-09-28"
+ },
+ "metrics": {
+  "employees": 183.0,
+  "age": 35.6,
+  "tenure": 2.5,
+  "salary": 8319000.0,
+  "female_mgr": 11.5,
+  "roe": 8.6,
+  "equity_ratio": 59.5,
+  "revenue": 8289000000.0,
+  "growth": 136.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "企業を取り巻く環境は大きく変化し、社会の課題解決と新しい価値やイノベーションの創出が求められております。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "doc": "S100Z3ZU",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8319000.0,
+   "pos": 89,
+   "n": 550,
+   "top": 11,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 2.5,
+   "pos": 7,
+   "n": 550,
+   "top": 93,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 11.5,
+   "pos": 30,
+   "n": 444,
+   "top": 70,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 136.0,
+   "pos": 88,
+   "n": 555,
+   "top": 12,
+   "avg": 152.0
+  }
+ },
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "136%",
+     "avg": "152%",
+     "pos": 88,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

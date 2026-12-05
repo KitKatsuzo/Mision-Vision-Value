@@ -1,0 +1,63 @@
+{
+ "edinet": "E03646",
+ "name": "株式会社　富山第一銀行",
+ "kana": "カブシキガイシャ　トヤマダイイチギンコウ",
+ "industry": "銀行業",
+ "sec": "7184",
+ "jcn": "8230001002106",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCB2",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 607.0,
+  "age": 39.8,
+  "tenure": 16.6,
+  "salary": 6863000.0,
+  "female_mgr": 12.3,
+  "roe": 8.57,
+  "equity_ratio": 11.66,
+  "revenue": 53147000000.0,
+  "growth": 87.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCB2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6863000.0,
+   "pos": 36,
+   "n": 82,
+   "top": 64,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 16.6,
+   "pos": 47,
+   "n": 82,
+   "top": 53,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 12.3,
+   "pos": 31,
+   "n": 83,
+   "top": 69,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 87.5,
+   "pos": 84,
+   "n": 83,
+   "top": 16,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

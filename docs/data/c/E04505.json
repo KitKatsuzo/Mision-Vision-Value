@@ -1,0 +1,63 @@
+{
+ "edinet": "E04505",
+ "name": "四国電力株式会社",
+ "kana": "シコクデンリョクカブシキカイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9507",
+ "jcn": "9470001001933",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH23",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 2111.0,
+  "age": 42.0,
+  "tenure": 18.5,
+  "salary": 8738019.0,
+  "female_mgr": 5.5,
+  "roe": 11.1,
+  "equity_ratio": 27.4,
+  "revenue": 761862000000.0,
+  "growth": 18.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH23",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8738019.0,
+   "pos": 64,
+   "n": 26,
+   "top": 36,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 18.5,
+   "pos": 50,
+   "n": 26,
+   "top": 50,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 5.5,
+   "pos": 57,
+   "n": 24,
+   "top": 43,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 18.7,
+   "pos": 16,
+   "n": 26,
+   "top": 84,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

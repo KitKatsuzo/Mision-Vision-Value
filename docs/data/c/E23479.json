@@ -1,0 +1,63 @@
+{
+ "edinet": "E23479",
+ "name": "株式会社シーボン",
+ "kana": "カブシキガイシャシーボン",
+ "industry": "化学",
+ "sec": "4926",
+ "jcn": "4010401012787",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIUO",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 713.0,
+  "age": 38.9,
+  "tenure": 12.6,
+  "salary": 4474448.0,
+  "female_mgr": 85.9,
+  "roe": 3.8,
+  "equity_ratio": 66.1,
+  "revenue": 9267050000.0,
+  "growth": 1.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIUO",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4474448.0,
+   "pos": 2,
+   "n": 200,
+   "top": 98,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 12.6,
+   "pos": 22,
+   "n": 200,
+   "top": 78,
+   "avg": 15.0
+  },
+  "female_mgr": {
+   "value": 85.9,
+   "pos": 100,
+   "n": 177,
+   "top": 1,
+   "avg": 9.9
+  },
+  "growth": {
+   "value": 1.2,
+   "pos": 19,
+   "n": 200,
+   "top": 81,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

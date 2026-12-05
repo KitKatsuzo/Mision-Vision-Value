@@ -1,0 +1,85 @@
+{
+ "edinet": "E33622",
+ "name": "株式会社カチタス",
+ "kana": "カブシキカイシャカチタス",
+ "industry": "不動産業",
+ "sec": "8919",
+ "jcn": "6070001016685",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGXU",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 809.0,
+  "age": 32.3,
+  "tenure": 6.2,
+  "salary": 5910000.0,
+  "female_mgr": 7.5,
+  "roe": 25.2,
+  "equity_ratio": 56.9,
+  "revenue": 151851000000.0,
+  "growth": 49.9
+ },
+ "flags": {
+  "benefit": [
+   "目的とした各種取組み（引き渡し後のお客様のお問合せ窓口の設置・シフト休の柔軟化・確定拠出年金の導入・エンゲージメントサーベイの定点観測）を実施しております"
+  ]
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "くらしに価値タス』ことを通じて、地域とお客様に。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "doc": "S100YGXU",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5910000.0,
+   "pos": 26,
+   "n": 129,
+   "top": 74,
+   "avg": 74006137.7
+  },
+  "tenure": {
+   "value": 6.2,
+   "pos": 48,
+   "n": 129,
+   "top": 52,
+   "avg": 7.1
+  },
+  "female_mgr": {
+   "value": 7.5,
+   "pos": 26,
+   "n": 86,
+   "top": 74,
+   "avg": 14.5
+  },
+  "growth": {
+   "value": 49.9,
+   "pos": 52,
+   "n": 128,
+   "top": 48,
+   "avg": 115.0
+  }
+ },
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

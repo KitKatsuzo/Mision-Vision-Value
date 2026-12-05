@@ -1,0 +1,67 @@
+{
+ "edinet": "E33390",
+ "name": "株式会社マネーフォワード",
+ "kana": "カブシキガイシャマネーフォワード",
+ "industry": "情報・通信業",
+ "sec": "3994",
+ "jcn": "6011101063359",
+ "latest": {
+  "end": "2025-11-30",
+  "doc": "S100XM4Q",
+  "submitted": "2026-02-19"
+ },
+ "metrics": {
+  "employees": 1707.0,
+  "age": 34.3,
+  "tenure": 2.9,
+  "salary": 7233561.0,
+  "female_mgr": 21.8,
+  "roe": 4.2,
+  "equity_ratio": 32.0,
+  "revenue": 50349943000.0,
+  "growth": 222.1
+ },
+ "flags": {
+  "benefit": [
+   "運用資産には上場株式（現物）・債券・投資信託・確定拠出年金を含む"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XM4Q",
+  "end": "2025-11-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7233561.0,
+   "pos": 70,
+   "n": 598,
+   "top": 30,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 2.9,
+   "pos": 9,
+   "n": 598,
+   "top": 91,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 21.8,
+   "pos": 72,
+   "n": 425,
+   "top": 28,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 222.1,
+   "pos": 91,
+   "n": 605,
+   "top": 9,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

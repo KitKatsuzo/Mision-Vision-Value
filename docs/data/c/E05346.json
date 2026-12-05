@@ -1,0 +1,63 @@
+{
+ "edinet": "E05346",
+ "name": "東京センチュリー株式会社",
+ "kana": "トウキョウセンチュリーカブシキガイシャ",
+ "industry": "その他金融業",
+ "sec": "8439",
+ "jcn": "6010401015821",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDRI",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 1101.0,
+  "age": 43.0,
+  "tenure": 16.0,
+  "salary": 9316000.0,
+  "female_mgr": 14.7,
+  "roe": 10.4,
+  "equity_ratio": 15.5,
+  "revenue": 1457670000000.0,
+  "growth": 14.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDRI",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9316000.0,
+   "pos": 75,
+   "n": 41,
+   "top": 25,
+   "avg": 7894627.9
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 92,
+   "n": 41,
+   "top": 8,
+   "avg": 10.0
+  },
+  "female_mgr": {
+   "value": 14.7,
+   "pos": 39,
+   "n": 34,
+   "top": 61,
+   "avg": 20.6
+  },
+  "growth": {
+   "value": 14.1,
+   "pos": 20,
+   "n": 42,
+   "top": 80,
+   "avg": 73.6
+  }
+ },
+ "check": {}
+}

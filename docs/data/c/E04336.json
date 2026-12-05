@@ -1,0 +1,63 @@
+{
+ "edinet": "E04336",
+ "name": "東京汽船株式会社",
+ "kana": "トウキョウキセンカブシキガイシャ",
+ "industry": "倉庫・運輸関連",
+ "sec": "9193",
+ "jcn": "7020001027926",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEHQ",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 238.0,
+  "age": 41.4,
+  "tenure": 17.5,
+  "salary": 10663000.0,
+  "female_mgr": 6.7,
+  "roe": 19.4,
+  "equity_ratio": 74.5,
+  "revenue": 13144203000.0,
+  "growth": 22.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEHQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 10663000.0,
+   "pos": 100,
+   "n": 34,
+   "top": 1,
+   "avg": 6830901.4
+  },
+  "tenure": {
+   "value": 17.5,
+   "pos": 70,
+   "n": 34,
+   "top": 30,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 6.7,
+   "pos": 39,
+   "n": 29,
+   "top": 61,
+   "avg": 9.3
+  },
+  "growth": {
+   "value": 22.8,
+   "pos": 88,
+   "n": 34,
+   "top": 12,
+   "avg": 10.7
+  }
+ },
+ "check": {}
+}

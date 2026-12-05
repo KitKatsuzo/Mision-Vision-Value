@@ -1,0 +1,63 @@
+{
+ "edinet": "E26231",
+ "name": "株式会社セルシス",
+ "kana": "カブシキガイシャセルシス",
+ "industry": "情報・通信業",
+ "sec": "3663",
+ "jcn": "1011101062869",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XVIW",
+  "submitted": "2026-03-31"
+ },
+ "metrics": {
+  "employees": 260.0,
+  "age": 38.1,
+  "tenure": 6.9,
+  "salary": 5756306.0,
+  "female_mgr": 33.3,
+  "roe": 35.5,
+  "equity_ratio": 54.0,
+  "revenue": 9471638000.0,
+  "growth": 37.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XVIW",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5756306.0,
+   "pos": 26,
+   "n": 598,
+   "top": 74,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 6.9,
+   "pos": 56,
+   "n": 598,
+   "top": 44,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 33.3,
+   "pos": 90,
+   "n": 425,
+   "top": 10,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 37.5,
+   "pos": 44,
+   "n": 605,
+   "top": 56,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

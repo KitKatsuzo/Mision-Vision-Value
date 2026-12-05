@@ -1,0 +1,63 @@
+{
+ "edinet": "E04243",
+ "name": "飯野海運株式会社",
+ "kana": "イイノカイウンカブシキガイシャ",
+ "industry": "海運業",
+ "sec": "9119",
+ "jcn": "6010001008655",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGFN",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 209.0,
+  "age": 38.6,
+  "tenure": 13.2,
+  "salary": 12850000.0,
+  "female_mgr": 4.9,
+  "roe": 10.1,
+  "equity_ratio": 45.6,
+  "revenue": 127295000000.0,
+  "growth": 22.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGFN",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 12850000.0,
+   "pos": 70,
+   "n": 11,
+   "top": 30,
+   "avg": 11200774.9
+  },
+  "tenure": {
+   "value": 13.2,
+   "pos": 40,
+   "n": 11,
+   "top": 60,
+   "avg": 12.9
+  },
+  "female_mgr": {
+   "value": 4.9,
+   "pos": 14,
+   "n": 8,
+   "top": 86,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": 22.3,
+   "pos": 50,
+   "n": 11,
+   "top": 50,
+   "avg": 18.4
+  }
+ },
+ "check": {}
+}

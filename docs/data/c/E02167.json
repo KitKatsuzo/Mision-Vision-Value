@@ -1,0 +1,63 @@
+{
+ "edinet": "E02167",
+ "name": "スズキ株式会社",
+ "kana": "スズキカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "7269",
+ "jcn": "8080401002431",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFG2",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 17871.0,
+  "age": 41.0,
+  "tenure": 18.0,
+  "salary": 8276061.0,
+  "female_mgr": 2.2,
+  "roe": 13.8,
+  "equity_ratio": 1753.03,
+  "revenue": 6292967000000.0,
+  "growth": 76.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFG2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8276061.0,
+   "pos": 87,
+   "n": 78,
+   "top": 13,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 18.0,
+   "pos": 65,
+   "n": 78,
+   "top": 35,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 2.2,
+   "pos": 25,
+   "n": 71,
+   "top": 75,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 76.4,
+   "pos": 92,
+   "n": 78,
+   "top": 8,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

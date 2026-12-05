@@ -1,0 +1,63 @@
+{
+ "edinet": "E02222",
+ "name": "株式会社エイチワン",
+ "kana": "カブシキガイシャエイチワン",
+ "industry": "金属製品",
+ "sec": "5989",
+ "jcn": "3030001011684",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFUA",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1023.0,
+  "age": 46.6,
+  "tenure": 22.9,
+  "salary": 7325206.0,
+  "female_mgr": 2.3,
+  "roe": 15.3,
+  "equity_ratio": 2820.58,
+  "revenue": 209659000000.0,
+  "growth": 22.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFUA",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7325206.0,
+   "pos": 86,
+   "n": 88,
+   "top": 14,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 22.9,
+   "pos": 100,
+   "n": 88,
+   "top": 1,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 2.3,
+   "pos": 33,
+   "n": 71,
+   "top": 67,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 22.9,
+   "pos": 66,
+   "n": 88,
+   "top": 34,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

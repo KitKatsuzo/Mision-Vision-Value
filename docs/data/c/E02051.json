@@ -1,0 +1,63 @@
+{
+ "edinet": "E02051",
+ "name": "アオイ電子株式会社",
+ "kana": "アオイデンシカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6832",
+ "jcn": "3470001000263",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YLRR",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 1489.0,
+  "age": 42.4,
+  "tenure": 17.2,
+  "salary": 4809061.0,
+  "female_mgr": 1.5,
+  "roe": 0.16,
+  "equity_ratio": 68.96,
+  "revenue": 38323311000.0,
+  "growth": -11.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YLRR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4809061.0,
+   "pos": 3,
+   "n": 226,
+   "top": 97,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 17.2,
+   "pos": 65,
+   "n": 226,
+   "top": 35,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 1.5,
+   "pos": 10,
+   "n": 190,
+   "top": 90,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": -11.6,
+   "pos": 11,
+   "n": 229,
+   "top": 89,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

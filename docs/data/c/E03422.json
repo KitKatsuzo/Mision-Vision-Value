@@ -1,0 +1,63 @@
+{
+ "edinet": "E03422",
+ "name": "株式会社カルラ",
+ "kana": "カブシキガイシャカルラ",
+ "industry": "小売業",
+ "sec": "2789",
+ "jcn": "9370001017691",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y72L",
+  "submitted": "2026-05-29"
+ },
+ "metrics": {
+  "employees": 250.0,
+  "age": 45.5,
+  "tenure": 13.0,
+  "salary": 4211587.0,
+  "female_mgr": 7.3,
+  "roe": 11.5,
+  "equity_ratio": 40.3,
+  "revenue": 7544571000.0,
+  "growth": 45.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y72L",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4211587.0,
+   "pos": 11,
+   "n": 312,
+   "top": 89,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 13.0,
+   "pos": 63,
+   "n": 312,
+   "top": 37,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 7.3,
+   "pos": 30,
+   "n": 289,
+   "top": 70,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 45.1,
+   "pos": 62,
+   "n": 314,
+   "top": 38,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

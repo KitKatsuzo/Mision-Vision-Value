@@ -1,0 +1,63 @@
+{
+ "edinet": "E27624",
+ "name": "株式会社カーリット",
+ "kana": "カブシキガイシャカーリット",
+ "industry": "化学",
+ "sec": "4275",
+ "jcn": "6010001156165",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIGR",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 543.0,
+  "age": 42.3,
+  "tenure": 16.0,
+  "salary": 6864529.0,
+  "female_mgr": 6.9,
+  "roe": 7.7,
+  "equity_ratio": 69.0,
+  "revenue": 36247000000.0,
+  "growth": 6.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIGR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6864529.0,
+   "pos": 43,
+   "n": 200,
+   "top": 57,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 51,
+   "n": 200,
+   "top": 49,
+   "avg": 15.0
+  },
+  "female_mgr": {
+   "value": 6.9,
+   "pos": 54,
+   "n": 177,
+   "top": 46,
+   "avg": 9.9
+  },
+  "growth": {
+   "value": 6.9,
+   "pos": 28,
+   "n": 200,
+   "top": 72,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

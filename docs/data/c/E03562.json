@@ -1,0 +1,63 @@
+{
+ "edinet": "E03562",
+ "name": "株式会社　山梨中央銀行",
+ "kana": "カブシキガイシャ　ヤマナシチュウオウギンコウ",
+ "industry": "銀行業",
+ "sec": "8360",
+ "jcn": "3090001002315",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YAZE",
+  "submitted": "2026-06-15"
+ },
+ "metrics": {
+  "employees": 1604.0,
+  "age": 38.7,
+  "tenure": 15.0,
+  "salary": 6739000.0,
+  "female_mgr": 7.4,
+  "roe": 4.48,
+  "equity_ratio": 5.08,
+  "revenue": 86104000000.0,
+  "growth": 85.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YAZE",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6739000.0,
+   "pos": 30,
+   "n": 82,
+   "top": 70,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 15.0,
+   "pos": 17,
+   "n": 82,
+   "top": 83,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 7.4,
+   "pos": 10,
+   "n": 83,
+   "top": 90,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 85.9,
+   "pos": 83,
+   "n": 83,
+   "top": 17,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

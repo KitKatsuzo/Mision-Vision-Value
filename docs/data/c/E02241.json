@@ -1,0 +1,63 @@
+{
+ "edinet": "E02241",
+ "name": "田中精密工業株式会社",
+ "kana": "タナカセイミツコウギョウカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "7218",
+ "jcn": "6230001001654",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH4P",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 428.0,
+  "age": 43.5,
+  "tenure": 19.1,
+  "salary": 5243607.0,
+  "female_mgr": 6.1,
+  "roe": 4.77,
+  "equity_ratio": 54.4,
+  "revenue": 43790459000.0,
+  "growth": 47.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH4P",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5243607.0,
+   "pos": 4,
+   "n": 78,
+   "top": 96,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 19.1,
+   "pos": 80,
+   "n": 78,
+   "top": 20,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 6.1,
+   "pos": 80,
+   "n": 71,
+   "top": 20,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 47.6,
+   "pos": 75,
+   "n": 78,
+   "top": 25,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

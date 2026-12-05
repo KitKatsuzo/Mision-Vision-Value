@@ -1,0 +1,63 @@
+{
+ "edinet": "E03583",
+ "name": "株式会社山陰合同銀行",
+ "kana": "カブシキガイシャサンインゴウドウギンコウ",
+ "industry": "銀行業",
+ "sec": "8381",
+ "jcn": "6280001000230",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YBU8",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 1720.0,
+  "age": 40.9,
+  "tenure": 17.1,
+  "salary": 7521000.0,
+  "female_mgr": 25.7,
+  "roe": 7.16,
+  "equity_ratio": 3.5,
+  "revenue": 167078000000.0,
+  "growth": 75.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBU8",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7521000.0,
+   "pos": 57,
+   "n": 82,
+   "top": 43,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 17.1,
+   "pos": 58,
+   "n": 82,
+   "top": 42,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 25.7,
+   "pos": 90,
+   "n": 83,
+   "top": 10,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 75.7,
+   "pos": 73,
+   "n": 83,
+   "top": 27,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

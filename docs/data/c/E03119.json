@@ -1,0 +1,63 @@
+{
+ "edinet": "E03119",
+ "name": "株式会社オークワ",
+ "kana": "カブシキガイシャオークワ",
+ "industry": "小売業",
+ "sec": "8217",
+ "jcn": "2170001002092",
+ "latest": {
+  "end": "2026-02-20",
+  "doc": "S100Y362",
+  "submitted": "2026-05-13"
+ },
+ "metrics": {
+  "employees": 1942.0,
+  "age": 47.6,
+  "tenure": 18.4,
+  "salary": 5154000.0,
+  "female_mgr": 3.9,
+  "roe": 0.4,
+  "equity_ratio": 57.5,
+  "revenue": 239549000000.0,
+  "growth": -6.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y362",
+  "end": "2026-02-20"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5154000.0,
+   "pos": 39,
+   "n": 312,
+   "top": 61,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 18.4,
+   "pos": 87,
+   "n": 312,
+   "top": 13,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 3.9,
+   "pos": 16,
+   "n": 289,
+   "top": 84,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -6.4,
+   "pos": 15,
+   "n": 314,
+   "top": 85,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

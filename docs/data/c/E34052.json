@@ -1,0 +1,63 @@
+{
+ "edinet": "E34052",
+ "name": "株式会社エーアイ",
+ "kana": "カブシキガイシャエーアイ",
+ "industry": "情報・通信業",
+ "sec": "4388",
+ "jcn": "8010001127602",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGJY",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 110.0,
+  "age": 42.8,
+  "tenure": 9.1,
+  "salary": 5290000.0,
+  "female_mgr": 20.0,
+  "roe": 4.85,
+  "equity_ratio": 87.04,
+  "revenue": 1850060000.0,
+  "growth": 144.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGJY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5290000.0,
+   "pos": 13,
+   "n": 598,
+   "top": 87,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 9.1,
+   "pos": 73,
+   "n": 598,
+   "top": 27,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 20.0,
+   "pos": 70,
+   "n": 425,
+   "top": 30,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 144.5,
+   "pos": 83,
+   "n": 605,
+   "top": 17,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E02070",
+ "name": "サン電子株式会社",
+ "kana": "サンデンシカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6736",
+ "jcn": "5180001087444",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKGG",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 215.0,
+  "age": 44.3,
+  "tenure": 14.3,
+  "salary": 5605362.0,
+  "female_mgr": 9.1,
+  "roe": 20.2,
+  "equity_ratio": 89.7,
+  "revenue": 9907137000.0,
+  "growth": -73.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKGG",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5605362.0,
+   "pos": 10,
+   "n": 226,
+   "top": 90,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 14.3,
+   "pos": 32,
+   "n": 226,
+   "top": 68,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 9.1,
+   "pos": 80,
+   "n": 190,
+   "top": 20,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": -73.4,
+   "pos": 0,
+   "n": 229,
+   "top": 100,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

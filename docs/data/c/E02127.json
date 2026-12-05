@@ -1,0 +1,63 @@
+{
+ "edinet": "E02127",
+ "name": "川崎重工業株式会社",
+ "kana": "カワサキジュウコウギョウカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "7012",
+ "jcn": "1140001005719",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100Y99Z",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 15361.0,
+  "age": 41.7,
+  "tenure": 15.3,
+  "salary": 9101888.0,
+  "female_mgr": 2.6,
+  "roe": 13.7,
+  "equity_ratio": 1050.57,
+  "revenue": 2311267000000.0,
+  "growth": 54.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y99Z",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9101888.0,
+   "pos": 94,
+   "n": 78,
+   "top": 6,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 15.3,
+   "pos": 24,
+   "n": 78,
+   "top": 76,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 2.6,
+   "pos": 32,
+   "n": 71,
+   "top": 68,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 54.0,
+   "pos": 82,
+   "n": 78,
+   "top": 18,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E27361",
+ "name": "株式会社ブロードリーフ",
+ "kana": "カブシキガイシャブロードリーフ",
+ "industry": "情報・通信業",
+ "sec": "3673",
+ "jcn": "3010701023163",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XS43",
+  "submitted": "2026-03-23"
+ },
+ "metrics": {
+  "employees": 723.0,
+  "age": 46.6,
+  "tenure": 13.4,
+  "salary": 6471000.0,
+  "female_mgr": 5.6,
+  "roe": 5.2,
+  "equity_ratio": 269.4,
+  "revenue": 20815301000.0,
+  "growth": 0.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XS43",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6471000.0,
+   "pos": 47,
+   "n": 598,
+   "top": 53,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 13.4,
+   "pos": 91,
+   "n": 598,
+   "top": 9,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 5.6,
+   "pos": 13,
+   "n": 425,
+   "top": 87,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 0.8,
+   "pos": 15,
+   "n": 605,
+   "top": 85,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

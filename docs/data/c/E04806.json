@@ -1,0 +1,63 @@
+{
+ "edinet": "E04806",
+ "name": "株式会社ＪＡＦＣＯ",
+ "kana": "カブシキガイシャジャフコ",
+ "industry": "証券、商品先物取引業",
+ "sec": "8595",
+ "jcn": "9010001019930",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCOQ",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 133.0,
+  "age": 43.0,
+  "tenure": 13.0,
+  "salary": 13656206.0,
+  "female_mgr": 11.4,
+  "roe": 4.8,
+  "equity_ratio": 85.0,
+  "revenue": 21619000000.0,
+  "growth": -21.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCOQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 13656206.0,
+   "pos": 90,
+   "n": 32,
+   "top": 10,
+   "avg": 9622330.0
+  },
+  "tenure": {
+   "value": 13.0,
+   "pos": 61,
+   "n": 32,
+   "top": 39,
+   "avg": 11.1
+  },
+  "female_mgr": {
+   "value": 11.4,
+   "pos": 50,
+   "n": 25,
+   "top": 50,
+   "avg": 13.6
+  },
+  "growth": {
+   "value": -21.9,
+   "pos": 3,
+   "n": 33,
+   "top": 97,
+   "avg": 82.0
+  }
+ },
+ "check": {}
+}

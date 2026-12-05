@@ -1,0 +1,63 @@
+{
+ "edinet": "E02228",
+ "name": "株式会社ジーテクト",
+ "kana": "カブシキガイシャジーテクト",
+ "industry": "金属製品",
+ "sec": "5970",
+ "jcn": "9030001023377",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIKX",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1220.0,
+  "age": 41.0,
+  "tenure": 16.0,
+  "salary": 7089134.0,
+  "female_mgr": 2.0,
+  "roe": 6.4,
+  "equity_ratio": 59.9,
+  "revenue": 333413000000.0,
+  "growth": 41.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIKX",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7089134.0,
+   "pos": 82,
+   "n": 88,
+   "top": 18,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 44,
+   "n": 88,
+   "top": 56,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 2.0,
+   "pos": 31,
+   "n": 71,
+   "top": 69,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 41.0,
+   "pos": 87,
+   "n": 88,
+   "top": 13,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

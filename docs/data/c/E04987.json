@@ -1,0 +1,63 @@
+{
+ "edinet": "E04987",
+ "name": "川崎地質株式会社",
+ "kana": "カワサキチシツカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "4673",
+ "jcn": "7010401037591",
+ "latest": {
+  "end": "2025-11-30",
+  "doc": "S100XN3U",
+  "submitted": "2026-02-25"
+ },
+ "metrics": {
+  "employees": 357.0,
+  "age": 42.0,
+  "tenure": 14.0,
+  "salary": 8237.0,
+  "female_mgr": 2.8,
+  "roe": 12.7,
+  "equity_ratio": 43.9,
+  "revenue": 12708831000.0,
+  "growth": 45.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XN3U",
+  "end": "2025-11-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8237.0,
+   "pos": 0,
+   "n": 550,
+   "top": 100,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 14.0,
+   "pos": 91,
+   "n": 550,
+   "top": 9,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 2.8,
+   "pos": 4,
+   "n": 444,
+   "top": 96,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 45.2,
+   "pos": 52,
+   "n": 555,
+   "top": 48,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

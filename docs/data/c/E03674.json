@@ -1,0 +1,63 @@
+{
+ "edinet": "E03674",
+ "name": "株式会社大東銀行",
+ "kana": "カブシキガイシャダイトウギンコウ",
+ "industry": "銀行業",
+ "sec": "8563",
+ "jcn": "7380001005689",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHKN",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 405.0,
+  "age": 40.1,
+  "tenure": 17.3,
+  "salary": 5707000.0,
+  "female_mgr": 15.5,
+  "roe": 5.51,
+  "equity_ratio": 3.34,
+  "revenue": 15499000000.0,
+  "growth": 20.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHKN",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5707000.0,
+   "pos": 9,
+   "n": 82,
+   "top": 91,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 17.3,
+   "pos": 62,
+   "n": 82,
+   "top": 38,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 15.5,
+   "pos": 43,
+   "n": 83,
+   "top": 57,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 20.3,
+   "pos": 9,
+   "n": 83,
+   "top": 91,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

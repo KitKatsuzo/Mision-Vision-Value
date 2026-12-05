@@ -1,0 +1,63 @@
+{
+ "edinet": "E26914",
+ "name": "阿波製紙株式会社",
+ "kana": "アワセイシカブシキガイシャ",
+ "industry": "パルプ・紙",
+ "sec": "3896",
+ "jcn": "8480001000084",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YL59",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 480.0,
+  "age": 40.3,
+  "tenure": 16.5,
+  "salary": 5226285.0,
+  "female_mgr": 7.4,
+  "roe": 12.91,
+  "equity_ratio": 21.9,
+  "revenue": 18494493000.0,
+  "growth": 23.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YL59",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5226285.0,
+   "pos": 9,
+   "n": 24,
+   "top": 91,
+   "avg": 6326323.6
+  },
+  "tenure": {
+   "value": 16.5,
+   "pos": 48,
+   "n": 24,
+   "top": 52,
+   "avg": 17.6
+  },
+  "female_mgr": {
+   "value": 7.4,
+   "pos": 75,
+   "n": 21,
+   "top": 25,
+   "avg": 5.7
+  },
+  "growth": {
+   "value": 23.1,
+   "pos": 87,
+   "n": 24,
+   "top": 13,
+   "avg": 12.9
+  }
+ },
+ "check": {}
+}

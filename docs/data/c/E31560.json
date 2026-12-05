@@ -1,0 +1,63 @@
+{
+ "edinet": "E31560",
+ "name": "株式会社メニコン",
+ "kana": "カブシキカイシャメニコン",
+ "industry": "精密機器",
+ "sec": "7780",
+ "jcn": "7180001017589",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIHS",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 1946.0,
+  "age": 38.37,
+  "tenure": 12.0,
+  "salary": 6314000.0,
+  "female_mgr": 11.6,
+  "roe": 6.6,
+  "equity_ratio": 48.5,
+  "revenue": 125605000000.0,
+  "growth": 25.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIHS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6314000.0,
+   "pos": 33,
+   "n": 50,
+   "top": 67,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 12.0,
+   "pos": 38,
+   "n": 50,
+   "top": 62,
+   "avg": 12.7
+  },
+  "female_mgr": {
+   "value": 11.6,
+   "pos": 67,
+   "n": 42,
+   "top": 33,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 25.4,
+   "pos": 37,
+   "n": 50,
+   "top": 63,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

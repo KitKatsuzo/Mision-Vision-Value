@@ -1,0 +1,63 @@
+{
+ "edinet": "E04996",
+ "name": "株式会社ジャストシステム",
+ "kana": "カブシキガイシャジャストシステム",
+ "industry": "情報・通信業",
+ "sec": "4686",
+ "jcn": "7480001000861",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHW4",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 293.0,
+  "age": 38.8,
+  "tenure": 13.5,
+  "salary": 16500050.0,
+  "female_mgr": 5.7,
+  "roe": 13.5,
+  "equity_ratio": 87.0,
+  "revenue": 51515000000.0,
+  "growth": 23.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHW4",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 16500050.0,
+   "pos": 100,
+   "n": 598,
+   "top": 1,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 13.5,
+   "pos": 91,
+   "n": 598,
+   "top": 9,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 5.7,
+   "pos": 13,
+   "n": 425,
+   "top": 87,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 23.6,
+   "pos": 32,
+   "n": 605,
+   "top": 68,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

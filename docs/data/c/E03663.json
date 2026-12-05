@@ -1,0 +1,63 @@
+{
+ "edinet": "E03663",
+ "name": "株式会社　愛媛銀行",
+ "kana": "カブシキガイシャ　エヒメギンコウ",
+ "industry": "銀行業",
+ "sec": "8541",
+ "jcn": "2500001000005",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YENS",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 1277.0,
+  "age": 38.8,
+  "tenure": 15.8,
+  "salary": 6556000.0,
+  "female_mgr": 14.5,
+  "roe": 5.15,
+  "equity_ratio": 4.67,
+  "revenue": 68517000000.0,
+  "growth": 62.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YENS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6556000.0,
+   "pos": 25,
+   "n": 82,
+   "top": 75,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 28,
+   "n": 82,
+   "top": 72,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 14.5,
+   "pos": 38,
+   "n": 83,
+   "top": 62,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 62.3,
+   "pos": 60,
+   "n": 83,
+   "top": 40,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

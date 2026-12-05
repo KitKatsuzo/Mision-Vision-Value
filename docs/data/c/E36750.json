@@ -1,0 +1,63 @@
+{
+ "edinet": "E36750",
+ "name": "ＡＩメカテック株式会社",
+ "kana": "アイメカテックカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6227",
+ "jcn": "6050001041264",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z3FB",
+  "submitted": "2026-09-24"
+ },
+ "metrics": {
+  "employees": 219.0,
+  "age": 45.8,
+  "tenure": 16.9,
+  "salary": 7656000.0,
+  "female_mgr": 3.7,
+  "roe": 28.1,
+  "equity_ratio": 48.2,
+  "revenue": 35244230000.0,
+  "growth": 140.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z3FB",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7656000.0,
+   "pos": 64,
+   "n": 226,
+   "top": 36,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 16.9,
+   "pos": 61,
+   "n": 226,
+   "top": 39,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 3.7,
+   "pos": 28,
+   "n": 190,
+   "top": 72,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": 140.0,
+   "pos": 98,
+   "n": 229,
+   "top": 2,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

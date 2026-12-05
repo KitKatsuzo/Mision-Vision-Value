@@ -1,0 +1,63 @@
+{
+ "edinet": "E04288",
+ "name": "乾汽船株式会社",
+ "kana": "イヌイキセンカブシキガイシャ",
+ "industry": "海運業",
+ "sec": "9308",
+ "jcn": "7010001086980",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YD46",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 82.0,
+  "age": 44.0,
+  "tenure": 14.0,
+  "salary": 8865000.0,
+  "female_mgr": 5.0,
+  "roe": 2.2,
+  "equity_ratio": 47.5,
+  "revenue": 33636000000.0,
+  "growth": -10.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YD46",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8865000.0,
+   "pos": 40,
+   "n": 11,
+   "top": 60,
+   "avg": 11200774.9
+  },
+  "tenure": {
+   "value": 14.0,
+   "pos": 70,
+   "n": 11,
+   "top": 30,
+   "avg": 12.9
+  },
+  "female_mgr": {
+   "value": 5.0,
+   "pos": 36,
+   "n": 8,
+   "top": 64,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": -10.5,
+   "pos": 10,
+   "n": 11,
+   "top": 90,
+   "avg": 18.4
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E31306",
+ "name": "ファーストコーポレーション株式会社",
+ "kana": "ファーストコーポレーションカブシキカイシャ",
+ "industry": "建設業",
+ "sec": "1430",
+ "jcn": "2012701011066",
+ "latest": {
+  "end": "2026-05-31",
+  "doc": "S100YXXB",
+  "submitted": "2026-08-24"
+ },
+ "metrics": {
+  "employees": 179.0,
+  "age": 42.0,
+  "tenure": 6.2,
+  "salary": 8809000.0,
+  "female_mgr": 3.2,
+  "roe": 18.0,
+  "equity_ratio": 34.5,
+  "revenue": 36417480000.0,
+  "growth": 20.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YXXB",
+  "end": "2026-05-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8809000.0,
+   "pos": 64,
+   "n": 148,
+   "top": 36,
+   "avg": 49681037893.4
+  },
+  "tenure": {
+   "value": 6.2,
+   "pos": 9,
+   "n": 148,
+   "top": 91,
+   "avg": 14.5
+  },
+  "female_mgr": {
+   "value": 3.2,
+   "pos": 49,
+   "n": 129,
+   "top": 51,
+   "avg": 4.6
+  },
+  "growth": {
+   "value": 20.7,
+   "pos": 34,
+   "n": 142,
+   "top": 66,
+   "avg": 32.1
+  }
+ },
+ "check": {}
+}

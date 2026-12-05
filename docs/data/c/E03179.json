@@ -1,0 +1,63 @@
+{
+ "edinet": "E03179",
+ "name": "株式会社カンセキ",
+ "kana": "カブシキガイシャ　カンセキ",
+ "industry": "小売業",
+ "sec": "9903",
+ "jcn": "8060001001208",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y67I",
+  "submitted": "2026-05-27"
+ },
+ "metrics": {
+  "employees": 280.0,
+  "age": 45.5,
+  "tenure": 20.2,
+  "salary": 5313000.0,
+  "female_mgr": 6.3,
+  "roe": 4.8,
+  "equity_ratio": 26.9,
+  "revenue": 35470795000.0,
+  "growth": -13.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y67I",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5313000.0,
+   "pos": 45,
+   "n": 312,
+   "top": 55,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 20.2,
+   "pos": 94,
+   "n": 312,
+   "top": 6,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 6.3,
+   "pos": 24,
+   "n": 289,
+   "top": 76,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -13.2,
+   "pos": 10,
+   "n": 314,
+   "top": 90,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

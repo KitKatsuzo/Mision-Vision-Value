@@ -1,0 +1,63 @@
+{
+ "edinet": "E04499",
+ "name": "関西電力株式会社",
+ "kana": "カンサイデンリョクカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9503",
+ "jcn": "3120001059632",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFXZ",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 8336.0,
+  "age": 42.4,
+  "tenure": 19.4,
+  "salary": 9389646.0,
+  "female_mgr": 4.8,
+  "roe": 11.7,
+  "equity_ratio": 35.1,
+  "revenue": 4056638000000.0,
+  "growth": 42.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFXZ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9389646.0,
+   "pos": 84,
+   "n": 26,
+   "top": 16,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 19.4,
+   "pos": 68,
+   "n": 26,
+   "top": 32,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 4.8,
+   "pos": 43,
+   "n": 24,
+   "top": 57,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 42.2,
+   "pos": 76,
+   "n": 26,
+   "top": 24,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

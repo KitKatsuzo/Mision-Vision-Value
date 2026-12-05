@@ -1,0 +1,63 @@
+{
+ "edinet": "E02245",
+ "name": "株式会社アルファ",
+ "kana": "カブシキガイシャアルファ",
+ "industry": "金属製品",
+ "sec": "3434",
+ "jcn": "1020001005862",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGLQ",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 403.0,
+  "age": 42.4,
+  "tenure": 16.0,
+  "salary": 6218252.0,
+  "female_mgr": 1.4,
+  "roe": 3.7,
+  "equity_ratio": 50.3,
+  "revenue": 72699000000.0,
+  "growth": 35.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGLQ",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6218252.0,
+   "pos": 48,
+   "n": 88,
+   "top": 52,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 44,
+   "n": 88,
+   "top": 56,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 1.4,
+   "pos": 19,
+   "n": 71,
+   "top": 81,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 35.2,
+   "pos": 80,
+   "n": 88,
+   "top": 20,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E04323",
+ "name": "アサガミ株式会社",
+ "kana": "アサガミカブシキガイシヤ",
+ "industry": "倉庫・運輸関連",
+ "sec": "9311",
+ "jcn": "2010001035562",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIGL",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 436.0,
+  "age": 48.0,
+  "tenure": 19.0,
+  "salary": 6258000.0,
+  "female_mgr": 0.0,
+  "roe": 8.0,
+  "equity_ratio": 51.6,
+  "revenue": 39123081000.0,
+  "growth": -5.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIGL",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6258000.0,
+   "pos": 36,
+   "n": 34,
+   "top": 64,
+   "avg": 6830901.4
+  },
+  "tenure": {
+   "value": 19.0,
+   "pos": 83,
+   "n": 34,
+   "top": 17,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 0,
+   "n": 29,
+   "top": 100,
+   "avg": 9.3
+  },
+  "growth": {
+   "value": -5.8,
+   "pos": 15,
+   "n": 34,
+   "top": 85,
+   "avg": 10.7
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E05015",
+ "name": "株式会社キタック",
+ "kana": "カブシキガイシャ　キタック",
+ "industry": "サービス業",
+ "sec": "4707",
+ "jcn": "2110001001637",
+ "latest": {
+  "end": "2025-10-20",
+  "doc": "S100XFRF",
+  "submitted": "2026-01-19"
+ },
+ "metrics": {
+  "employees": 190.0,
+  "age": 45.5,
+  "tenure": 13.1,
+  "salary": 5493569.0,
+  "female_mgr": 7.29,
+  "roe": 6.1,
+  "equity_ratio": 55.6,
+  "revenue": 3467586000.0,
+  "growth": 31.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XFRF",
+  "end": "2025-10-20"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5493569.0,
+   "pos": 38,
+   "n": 550,
+   "top": 62,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 13.1,
+   "pos": 88,
+   "n": 550,
+   "top": 12,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 7.29,
+   "pos": 16,
+   "n": 444,
+   "top": 84,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 31.8,
+   "pos": 41,
+   "n": 555,
+   "top": 59,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

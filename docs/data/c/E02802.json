@@ -1,0 +1,63 @@
+{
+ "edinet": "E02802",
+ "name": "伯東株式会社",
+ "kana": "ハクトウカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "7433",
+ "jcn": "7011101017256",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI3S",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 727.0,
+  "age": 43.86,
+  "tenure": 13.82,
+  "salary": 9675485.0,
+  "female_mgr": 11.0,
+  "roe": 7.5,
+  "equity_ratio": 41.6,
+  "revenue": 181178000000.0,
+  "growth": -5.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI3S",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9675485.0,
+   "pos": 91,
+   "n": 297,
+   "top": 9,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 13.82,
+   "pos": 51,
+   "n": 296,
+   "top": 49,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 11.0,
+   "pos": 68,
+   "n": 236,
+   "top": 32,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": -5.4,
+   "pos": 8,
+   "n": 296,
+   "top": 92,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

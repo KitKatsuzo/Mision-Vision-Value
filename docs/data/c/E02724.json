@@ -1,0 +1,63 @@
+{
+ "edinet": "E02724",
+ "name": "イノテック株式会社",
+ "kana": "イノテックカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "9880",
+ "jcn": "8020001019484",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ5D",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 211.0,
+  "age": 43.6,
+  "tenure": 14.9,
+  "salary": 8410465.0,
+  "female_mgr": 5.4,
+  "roe": 15.9,
+  "equity_ratio": 54.8,
+  "revenue": 46737733000.0,
+  "growth": 25.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJ5D",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8410465.0,
+   "pos": 79,
+   "n": 226,
+   "top": 21,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 14.9,
+   "pos": 36,
+   "n": 226,
+   "top": 64,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 5.4,
+   "pos": 52,
+   "n": 190,
+   "top": 48,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": 25.5,
+   "pos": 57,
+   "n": 229,
+   "top": 43,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

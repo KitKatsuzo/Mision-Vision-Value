@@ -1,0 +1,63 @@
+{
+ "edinet": "E32679",
+ "name": "九州旅客鉄道株式会社",
+ "kana": "キュウシュウリョカクテツドウカブシキカイシャ",
+ "industry": "陸運業",
+ "sec": "9142",
+ "jcn": "6290001012621",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100Y6HR",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 6483.0,
+  "age": 42.5,
+  "tenure": 13.4,
+  "salary": 6399403.0,
+  "female_mgr": 6.4,
+  "roe": 9.6,
+  "equity_ratio": 40.4,
+  "revenue": 500393000000.0,
+  "growth": 51.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y6HR",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6399403.0,
+   "pos": 48,
+   "n": 61,
+   "top": 52,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 13.4,
+   "pos": 28,
+   "n": 61,
+   "top": 72,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 6.4,
+   "pos": 53,
+   "n": 55,
+   "top": 47,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 51.9,
+   "pos": 82,
+   "n": 61,
+   "top": 18,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

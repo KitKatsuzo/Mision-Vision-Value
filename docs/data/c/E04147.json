@@ -1,0 +1,63 @@
+{
+ "edinet": "E04147",
+ "name": "東日本旅客鉄道株式会社",
+ "kana": "ヒガシニホンリョカクテツドウカブシキカイシャ",
+ "industry": "陸運業",
+ "sec": "9020",
+ "jcn": "9011001029597",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YC7N",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 39598.0,
+  "age": 39.8,
+  "tenure": 17.1,
+  "salary": 8191696.0,
+  "female_mgr": 9.0,
+  "roe": 8.4,
+  "equity_ratio": 28.2,
+  "revenue": 3084679000000.0,
+  "growth": 55.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YC7N",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8191696.0,
+   "pos": 83,
+   "n": 61,
+   "top": 17,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 17.1,
+   "pos": 65,
+   "n": 61,
+   "top": 35,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 9.0,
+   "pos": 76,
+   "n": 55,
+   "top": 24,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 55.9,
+   "pos": 87,
+   "n": 61,
+   "top": 13,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

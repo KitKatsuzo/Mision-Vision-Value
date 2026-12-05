@@ -1,0 +1,63 @@
+{
+ "edinet": "E05169",
+ "name": "日本エンタープライズ株式会社",
+ "kana": "ニホンエンタープライズカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "4829",
+ "jcn": "3011001033976",
+ "latest": {
+  "end": "2026-05-31",
+  "doc": "S100YZ0T",
+  "submitted": "2026-08-27"
+ },
+ "metrics": {
+  "employees": 70.0,
+  "age": 40.7,
+  "tenure": 7.9,
+  "salary": 6574000.0,
+  "female_mgr": 19.0,
+  "roe": 1.4,
+  "equity_ratio": 83.7,
+  "revenue": 4466872000.0,
+  "growth": 11.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YZ0T",
+  "end": "2026-05-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6574000.0,
+   "pos": 51,
+   "n": 598,
+   "top": 49,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 7.9,
+   "pos": 65,
+   "n": 598,
+   "top": 35,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 19.0,
+   "pos": 68,
+   "n": 425,
+   "top": 32,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 11.1,
+   "pos": 22,
+   "n": 605,
+   "top": 78,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

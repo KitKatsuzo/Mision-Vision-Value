@@ -1,0 +1,63 @@
+{
+ "edinet": "E04237",
+ "name": "川崎汽船株式会社",
+ "kana": "カワサキキセンカブシキカイシャ",
+ "industry": "海運業",
+ "sec": "9107",
+ "jcn": "8140001005720",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YC6B",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 962.0,
+  "age": 38.0,
+  "tenure": 13.4,
+  "salary": 14504365.0,
+  "female_mgr": 9.2,
+  "roe": 7.71,
+  "equity_ratio": 76.91,
+  "revenue": 1018364000000.0,
+  "growth": 34.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YC6B",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 14504365.0,
+   "pos": 80,
+   "n": 11,
+   "top": 20,
+   "avg": 11200774.9
+  },
+  "tenure": {
+   "value": 13.4,
+   "pos": 50,
+   "n": 11,
+   "top": 50,
+   "avg": 12.9
+  },
+  "female_mgr": {
+   "value": 9.2,
+   "pos": 57,
+   "n": 8,
+   "top": 43,
+   "avg": 8.5
+  },
+  "growth": {
+   "value": 34.5,
+   "pos": 90,
+   "n": 11,
+   "top": 10,
+   "avg": 18.4
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E02280",
+ "name": "セイコーグループ株式会社",
+ "kana": "セイコーグループカブシキガイシャ",
+ "industry": "精密機器",
+ "sec": "8050",
+ "jcn": "9010001034797",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHM2",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 175.0,
+  "age": 44.2,
+  "tenure": 15.8,
+  "salary": 9446162.0,
+  "female_mgr": 19.4,
+  "roe": 13.3,
+  "equity_ratio": 45.8,
+  "revenue": 335686000000.0,
+  "growth": 41.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHM2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9446162.0,
+   "pos": 86,
+   "n": 50,
+   "top": 14,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 71,
+   "n": 50,
+   "top": 29,
+   "avg": 12.7
+  },
+  "female_mgr": {
+   "value": 19.4,
+   "pos": 83,
+   "n": 42,
+   "top": 17,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 41.4,
+   "pos": 67,
+   "n": 50,
+   "top": 33,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

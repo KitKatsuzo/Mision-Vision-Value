@@ -1,0 +1,63 @@
+{
+ "edinet": "E41918",
+ "name": "株式会社ビーエイブル",
+ "kana": "カブシキカイシャビーエイブル",
+ "industry": "建設業",
+ "sec": "604A",
+ "jcn": "5380001016457",
+ "latest": {
+  "end": "2026-07-31",
+  "doc": "S100ZAWS",
+  "submitted": "2026-10-30"
+ },
+ "metrics": {
+  "employees": 224.0,
+  "age": 46.4,
+  "tenure": 6.1,
+  "salary": 5947000.0,
+  "female_mgr": 11.5,
+  "roe": 11.6,
+  "equity_ratio": 62.3,
+  "revenue": 9908530000.0,
+  "growth": 52.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZAWS",
+  "end": "2026-07-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5947000.0,
+   "pos": 10,
+   "n": 148,
+   "top": 90,
+   "avg": 49681037893.4
+  },
+  "tenure": {
+   "value": 6.1,
+   "pos": 8,
+   "n": 148,
+   "top": 92,
+   "avg": 14.5
+  },
+  "female_mgr": {
+   "value": 11.5,
+   "pos": 93,
+   "n": 129,
+   "top": 7,
+   "avg": 4.6
+  },
+  "growth": {
+   "value": 52.3,
+   "pos": 85,
+   "n": 142,
+   "top": 15,
+   "avg": 32.1
+  }
+ },
+ "check": {}
+}

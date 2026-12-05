@@ -1,0 +1,63 @@
+{
+ "edinet": "E03640",
+ "name": "株式会社東和銀行",
+ "kana": "カブシキガイシャトウワギンコウ",
+ "industry": "銀行業",
+ "sec": "8558",
+ "jcn": "2070001003514",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCZF",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 1207.0,
+  "age": 40.5,
+  "tenure": 16.9,
+  "salary": 6317000.0,
+  "female_mgr": 22.7,
+  "roe": -27.2,
+  "equity_ratio": 3.71,
+  "revenue": 43504000000.0,
+  "growth": 17.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCZF",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6317000.0,
+   "pos": 21,
+   "n": 82,
+   "top": 79,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 16.9,
+   "pos": 52,
+   "n": 82,
+   "top": 48,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 22.7,
+   "pos": 74,
+   "n": 83,
+   "top": 26,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 17.9,
+   "pos": 6,
+   "n": 83,
+   "top": 94,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

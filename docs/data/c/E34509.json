@@ -1,0 +1,63 @@
+{
+ "edinet": "E34509",
+ "name": "株式会社シノプス",
+ "kana": "カブシキガイシャシノプス",
+ "industry": "情報・通信業",
+ "sec": "4428",
+ "jcn": "2120001132027",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XUCN",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 110.0,
+  "age": 36.3,
+  "tenure": 4.8,
+  "salary": 6687000.0,
+  "female_mgr": 21.1,
+  "roe": 11.85,
+  "equity_ratio": 77.85,
+  "revenue": 2040717000.0,
+  "growth": 69.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XUCN",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6687000.0,
+   "pos": 55,
+   "n": 598,
+   "top": 45,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 4.8,
+   "pos": 36,
+   "n": 598,
+   "top": 64,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 21.1,
+   "pos": 71,
+   "n": 425,
+   "top": 29,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 69.8,
+   "pos": 64,
+   "n": 605,
+   "top": 36,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,81 @@
+{
+ "edinet": "E38443",
+ "name": "株式会社ＳＨＩＮＫＯ",
+ "kana": "カブシキガイシャシンコー",
+ "industry": "情報・通信業",
+ "sec": "7120",
+ "jcn": "7010501036634",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE1C",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 895.0,
+  "age": 39.8,
+  "tenure": 12.8,
+  "salary": 5420533.0,
+  "female_mgr": 3.2,
+  "roe": 33.6,
+  "equity_ratio": 25.9,
+  "revenue": 19383783000.0,
+  "growth": 39.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "当社の活動する現場は、人と人との接点の場であり、お客様、仲間、社会それぞれへの思いを大切に活動してまいります。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "doc": "S100YE1C",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5420533.0,
+   "pos": 16,
+   "n": 598,
+   "top": 84,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 12.8,
+   "pos": 89,
+   "n": 598,
+   "top": 11,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 3.2,
+   "pos": 5,
+   "n": 425,
+   "top": 95,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 39.6,
+   "pos": 46,
+   "n": 605,
+   "top": 54,
+   "avg": 483.0
+  }
+ },
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

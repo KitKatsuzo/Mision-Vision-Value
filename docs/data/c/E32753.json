@@ -1,0 +1,63 @@
+{
+ "edinet": "E32753",
+ "name": "ＷＡＳＨハウス株式会社",
+ "kana": "ウォシュハウスカブシキカイシャ",
+ "industry": "サービス業",
+ "sec": "6537",
+ "jcn": "7350001002813",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XVE0",
+  "submitted": "2026-03-30"
+ },
+ "metrics": {
+  "employees": 105.0,
+  "age": 42.0,
+  "tenure": 4.0,
+  "salary": 4135000.0,
+  "female_mgr": 16.7,
+  "roe": 0.62,
+  "equity_ratio": 39.68,
+  "revenue": 2529000000.0,
+  "growth": 18.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XVE0",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4135000.0,
+   "pos": 7,
+   "n": 550,
+   "top": 93,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 4.0,
+   "pos": 24,
+   "n": 550,
+   "top": 76,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 16.7,
+   "pos": 45,
+   "n": 444,
+   "top": 55,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 18.6,
+   "pos": 29,
+   "n": 555,
+   "top": 71,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

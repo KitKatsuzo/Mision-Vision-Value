@@ -1,0 +1,63 @@
+{
+ "edinet": "E02058",
+ "name": "株式会社鈴木",
+ "kana": "カブシキガイシャスズキ",
+ "industry": "電気機器",
+ "sec": "6785",
+ "jcn": "4100001005587",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z35F",
+  "submitted": "2026-09-24"
+ },
+ "metrics": {
+  "employees": 511.0,
+  "age": 41.3,
+  "tenure": 17.73,
+  "salary": 6483893.0,
+  "female_mgr": 7.8,
+  "roe": 11.8,
+  "equity_ratio": 66.4,
+  "revenue": 40445777000.0,
+  "growth": 55.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z35F",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6483893.0,
+   "pos": 31,
+   "n": 226,
+   "top": 69,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 17.73,
+   "pos": 72,
+   "n": 226,
+   "top": 28,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 7.8,
+   "pos": 75,
+   "n": 190,
+   "top": 25,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": 55.1,
+   "pos": 91,
+   "n": 229,
+   "top": 9,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

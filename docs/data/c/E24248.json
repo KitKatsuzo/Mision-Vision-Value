@@ -1,0 +1,63 @@
+{
+ "edinet": "E24248",
+ "name": "アゼアス株式会社",
+ "kana": "アゼアスカブシキカイシャ",
+ "industry": "卸売業",
+ "sec": "3161",
+ "jcn": "7010501008071",
+ "latest": {
+  "end": "2026-04-30",
+  "doc": "S100YSKW",
+  "submitted": "2026-07-29"
+ },
+ "metrics": {
+  "employees": 127.0,
+  "age": 48.3,
+  "tenure": 14.5,
+  "salary": 5101363.0,
+  "female_mgr": 13.8,
+  "roe": 2.0,
+  "equity_ratio": 80.7,
+  "revenue": 8289681000.0,
+  "growth": -13.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YSKW",
+  "end": "2026-04-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5101363.0,
+   "pos": 12,
+   "n": 297,
+   "top": 88,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 14.5,
+   "pos": 59,
+   "n": 296,
+   "top": 41,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 13.8,
+   "pos": 77,
+   "n": 236,
+   "top": 23,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": -13.2,
+   "pos": 5,
+   "n": 296,
+   "top": 95,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

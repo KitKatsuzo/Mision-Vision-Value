@@ -1,0 +1,63 @@
+{
+ "edinet": "E04148",
+ "name": "西日本旅客鉄道株式会社",
+ "kana": "ニシニホンリョカクテツドウカブシキガイシャ",
+ "industry": "陸運業",
+ "sec": "9021",
+ "jcn": "1120001059675",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCFK",
+  "submitted": "2026-06-16"
+ },
+ "metrics": {
+  "employees": 22524.0,
+  "age": 37.4,
+  "tenure": 13.7,
+  "salary": 7276931.0,
+  "female_mgr": 4.3,
+  "roe": 10.8,
+  "equity_ratio": 30.3,
+  "revenue": 1845840000000.0,
+  "growth": 79.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCFK",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7276931.0,
+   "pos": 65,
+   "n": 61,
+   "top": 35,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 13.7,
+   "pos": 33,
+   "n": 61,
+   "top": 67,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 4.3,
+   "pos": 38,
+   "n": 55,
+   "top": 62,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 79.0,
+   "pos": 95,
+   "n": 61,
+   "top": 5,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E02535",
+ "name": "佐藤商事株式会社",
+ "kana": "サトウショウジカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8065",
+ "jcn": "8010001034807",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFE8",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 661.0,
+  "age": 43.8,
+  "tenure": 14.3,
+  "salary": 8773000.0,
+  "female_mgr": 2.3,
+  "roe": 9.1,
+  "equity_ratio": 42.3,
+  "revenue": 292191000000.0,
+  "growth": 23.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFE8",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8773000.0,
+   "pos": 85,
+   "n": 297,
+   "top": 15,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 14.3,
+   "pos": 57,
+   "n": 296,
+   "top": 43,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 2.3,
+   "pos": 16,
+   "n": 236,
+   "top": 84,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 23.7,
+   "pos": 52,
+   "n": 296,
+   "top": 48,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

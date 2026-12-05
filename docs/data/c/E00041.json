@@ -32,11 +32,17 @@
  "bench": {
   "salary": {
    "value": 10606937.0,
-   "n": 3
+   "pos": 75,
+   "n": 5,
+   "top": 25,
+   "avg": 9117114.6
   },
   "tenure": {
    "value": 14.08,
-   "n": 3
+   "pos": 25,
+   "n": 5,
+   "top": 75,
+   "avg": 15.9
   },
   "female_mgr": {
    "value": 8.1,
@@ -44,7 +50,10 @@
   },
   "growth": {
    "value": 36.6,
-   "n": 3
+   "pos": 25,
+   "n": 5,
+   "top": 75,
+   "avg": 36.2
   }
  },
  "check": {}

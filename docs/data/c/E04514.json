@@ -1,0 +1,63 @@
+{
+ "edinet": "E04514",
+ "name": "東京瓦斯株式会社",
+ "kana": "トウキョガスカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9531",
+ "jcn": "6010401020516",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YH8W",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 3769.0,
+  "age": 43.3,
+  "tenure": 19.5,
+  "salary": 7840953.0,
+  "female_mgr": 12.8,
+  "roe": 13.2,
+  "equity_ratio": 44.1,
+  "revenue": 2834749000000.0,
+  "growth": 31.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YH8W",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7840953.0,
+   "pos": 36,
+   "n": 26,
+   "top": 64,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 19.5,
+   "pos": 72,
+   "n": 26,
+   "top": 28,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 12.8,
+   "pos": 87,
+   "n": 24,
+   "top": 13,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 31.6,
+   "pos": 64,
+   "n": 26,
+   "top": 36,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

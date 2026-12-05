@@ -1,0 +1,63 @@
+{
+ "edinet": "E05726",
+ "name": "ＣＤＳ株式会社",
+ "kana": "シーディーエスカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "2169",
+ "jcn": "9180301001381",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XULK",
+  "submitted": "2026-03-30"
+ },
+ "metrics": {
+  "employees": 301.0,
+  "age": 37.9,
+  "tenure": 13.6,
+  "salary": 5123580.0,
+  "female_mgr": 2.9,
+  "roe": 5.1,
+  "equity_ratio": 83.9,
+  "revenue": 8827238000.0,
+  "growth": 5.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XULK",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5123580.0,
+   "pos": 27,
+   "n": 550,
+   "top": 73,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 13.6,
+   "pos": 90,
+   "n": 550,
+   "top": 10,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 2.9,
+   "pos": 5,
+   "n": 444,
+   "top": 95,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 5.4,
+   "pos": 17,
+   "n": 555,
+   "top": 83,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

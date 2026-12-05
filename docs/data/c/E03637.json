@@ -1,0 +1,63 @@
+{
+ "edinet": "E03637",
+ "name": "株式会社　福島銀行",
+ "kana": "カブシキガイシャフクシマギンコウ",
+ "industry": "銀行業",
+ "sec": "8562",
+ "jcn": "4380001001393",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YCO6",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 414.0,
+  "age": 43.4,
+  "tenure": 19.0,
+  "salary": 5324000.0,
+  "female_mgr": 25.4,
+  "roe": 3.08,
+  "equity_ratio": 2.99,
+  "revenue": 15175000000.0,
+  "growth": 15.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YCO6",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5324000.0,
+   "pos": 2,
+   "n": 82,
+   "top": 98,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 19.0,
+   "pos": 77,
+   "n": 82,
+   "top": 23,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 25.4,
+   "pos": 88,
+   "n": 83,
+   "top": 12,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 15.1,
+   "pos": 4,
+   "n": 83,
+   "top": 96,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

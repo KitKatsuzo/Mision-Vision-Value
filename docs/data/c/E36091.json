@@ -1,0 +1,55 @@
+{
+ "edinet": "E36091",
+ "name": "バルミューダ株式会社",
+ "kana": "バルミューダカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6612",
+ "jcn": "1012701010928",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTCP",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 104.0,
+  "age": 43.0,
+  "tenure": 4.5,
+  "salary": 8143000.0,
+  "roe": -44.6,
+  "equity_ratio": 60.3,
+  "revenue": 10115000000.0,
+  "growth": -45.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTCP",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8143000.0,
+   "pos": 74,
+   "n": 226,
+   "top": 26,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 4.5,
+   "pos": 3,
+   "n": 226,
+   "top": 97,
+   "avg": 15.5
+  },
+  "growth": {
+   "value": -45.0,
+   "pos": 4,
+   "n": 229,
+   "top": 96,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

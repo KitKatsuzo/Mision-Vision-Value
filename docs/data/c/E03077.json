@@ -1,0 +1,63 @@
+{
+ "edinet": "E03077",
+ "name": "株式会社チヨダ",
+ "kana": "カブシキガイシャチヨダ",
+ "industry": "小売業",
+ "sec": "8185",
+ "jcn": "1011301004381",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y563",
+  "submitted": "2026-05-20"
+ },
+ "metrics": {
+  "employees": 1102.0,
+  "age": 48.7,
+  "tenure": 23.9,
+  "salary": 5354359.0,
+  "female_mgr": 5.1,
+  "roe": 0.5,
+  "equity_ratio": 70.3,
+  "revenue": 81377000000.0,
+  "growth": -8.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y563",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5354359.0,
+   "pos": 46,
+   "n": 312,
+   "top": 54,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 23.9,
+   "pos": 98,
+   "n": 312,
+   "top": 2,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 5.1,
+   "pos": 20,
+   "n": 289,
+   "top": 80,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -8.2,
+   "pos": 13,
+   "n": 314,
+   "top": 87,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

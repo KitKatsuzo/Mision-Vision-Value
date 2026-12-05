@@ -1,0 +1,63 @@
+{
+ "edinet": "E02404",
+ "name": "ピジョン株式会社",
+ "kana": "ピジョンカブシキガイシャ",
+ "industry": "その他製品",
+ "sec": "7956",
+ "jcn": "8010001027298",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XS40",
+  "submitted": "2026-03-19"
+ },
+ "metrics": {
+  "employees": 338.0,
+  "age": 42.8,
+  "tenure": 15.0,
+  "salary": 8274323.0,
+  "female_mgr": 26.4,
+  "roe": 10.4,
+  "equity_ratio": 75.3,
+  "revenue": 109170000000.0,
+  "growth": 17.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XS40",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8274323.0,
+   "pos": 90,
+   "n": 110,
+   "top": 10,
+   "avg": 68799478876.5
+  },
+  "tenure": {
+   "value": 15.0,
+   "pos": 58,
+   "n": 110,
+   "top": 42,
+   "avg": 13.6
+  },
+  "female_mgr": {
+   "value": 26.4,
+   "pos": 93,
+   "n": 92,
+   "top": 7,
+   "avg": 11.7
+  },
+  "growth": {
+   "value": 17.3,
+   "pos": 50,
+   "n": 110,
+   "top": 50,
+   "avg": 51.7
+  }
+ },
+ "check": {}
+}

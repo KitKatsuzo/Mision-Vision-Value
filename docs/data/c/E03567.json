@@ -1,0 +1,63 @@
+{
+ "edinet": "E03567",
+ "name": "株式会社福井銀行",
+ "kana": "カブシキガイシャフクイギンコウ",
+ "industry": "銀行業",
+ "sec": "8362",
+ "jcn": "9210001003641",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFJC",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 1235.0,
+  "age": 41.62,
+  "tenure": 16.02,
+  "salary": 6041000.0,
+  "female_mgr": 18.2,
+  "roe": 5.94,
+  "equity_ratio": 3.54,
+  "revenue": 79101000000.0,
+  "growth": 72.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFJC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6041000.0,
+   "pos": 16,
+   "n": 82,
+   "top": 84,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 16.02,
+   "pos": 36,
+   "n": 82,
+   "top": 64,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 18.2,
+   "pos": 52,
+   "n": 83,
+   "top": 48,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 72.7,
+   "pos": 71,
+   "n": 83,
+   "top": 29,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

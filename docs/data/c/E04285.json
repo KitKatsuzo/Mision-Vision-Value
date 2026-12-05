@@ -1,0 +1,63 @@
+{
+ "edinet": "E04285",
+ "name": "株式会社住友倉庫",
+ "kana": "カブシキガイシャスミトモソウコ",
+ "industry": "倉庫・運輸関連",
+ "sec": "9303",
+ "jcn": "7120001049002",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHFI",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 918.0,
+  "age": 37.9,
+  "tenure": 12.9,
+  "salary": 8441000.0,
+  "female_mgr": 2.8,
+  "roe": 6.1,
+  "equity_ratio": 61.2,
+  "revenue": 196244000000.0,
+  "growth": -15.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHFI",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8441000.0,
+   "pos": 91,
+   "n": 34,
+   "top": 9,
+   "avg": 6830901.4
+  },
+  "tenure": {
+   "value": 12.9,
+   "pos": 26,
+   "n": 34,
+   "top": 74,
+   "avg": 15.2
+  },
+  "female_mgr": {
+   "value": 2.8,
+   "pos": 25,
+   "n": 29,
+   "top": 75,
+   "avg": 9.3
+  },
+  "growth": {
+   "value": -15.2,
+   "pos": 6,
+   "n": 34,
+   "top": 94,
+   "avg": 10.7
+  }
+ },
+ "check": {}
+}

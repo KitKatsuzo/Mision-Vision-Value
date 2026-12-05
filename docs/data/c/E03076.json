@@ -1,0 +1,63 @@
+{
+ "edinet": "E03076",
+ "name": "ゼット株式会社",
+ "kana": "ゼットカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8135",
+ "jcn": "6120001023916",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJPU",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 422.0,
+  "age": 42.9,
+  "tenure": 14.9,
+  "salary": 6192000.0,
+  "female_mgr": 11.5,
+  "roe": 6.5,
+  "equity_ratio": 45.5,
+  "revenue": 58655000000.0,
+  "growth": 31.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJPU",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6192000.0,
+   "pos": 35,
+   "n": 297,
+   "top": 65,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 14.9,
+   "pos": 63,
+   "n": 296,
+   "top": 37,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 11.5,
+   "pos": 70,
+   "n": 236,
+   "top": 30,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 31.0,
+   "pos": 61,
+   "n": 296,
+   "top": 39,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

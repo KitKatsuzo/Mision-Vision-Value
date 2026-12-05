@@ -1,0 +1,63 @@
+{
+ "edinet": "E03092",
+ "name": "株式会社千趣会",
+ "kana": "カブシキガイシャ　センシュカイ",
+ "industry": "小売業",
+ "sec": "8165",
+ "jcn": "5120001066081",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XRKS",
+  "submitted": "2026-03-25"
+ },
+ "metrics": {
+  "employees": 489.0,
+  "age": 42.5,
+  "tenure": 10.3,
+  "salary": 6160000.0,
+  "female_mgr": 24.4,
+  "roe": 26.1,
+  "equity_ratio": 65.2,
+  "revenue": 42071000000.0,
+  "growth": -42.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRKS",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6160000.0,
+   "pos": 71,
+   "n": 312,
+   "top": 29,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 10.3,
+   "pos": 46,
+   "n": 312,
+   "top": 54,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 24.4,
+   "pos": 81,
+   "n": 289,
+   "top": 19,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -42.5,
+   "pos": 1,
+   "n": 314,
+   "top": 99,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

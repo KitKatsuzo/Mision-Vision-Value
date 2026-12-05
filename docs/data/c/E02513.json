@@ -1,0 +1,63 @@
+{
+ "edinet": "E02513",
+ "name": "三井物産株式会社",
+ "kana": "ミツイブッサンカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8031",
+ "jcn": "1010001008767",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YAVT",
+  "submitted": "2026-06-12"
+ },
+ "metrics": {
+  "employees": 5333.0,
+  "age": 42.0,
+  "tenure": 17.4,
+  "salary": 20589000.0,
+  "female_mgr": 12.0,
+  "roe": 10.22,
+  "equity_ratio": 3093.56,
+  "revenue": 13995222000000.0,
+  "growth": 19.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YAVT",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 20589000.0,
+   "pos": 100,
+   "n": 297,
+   "top": 1,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 17.4,
+   "pos": 88,
+   "n": 296,
+   "top": 12,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 12.0,
+   "pos": 71,
+   "n": 236,
+   "top": 29,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 19.0,
+   "pos": 39,
+   "n": 296,
+   "top": 61,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

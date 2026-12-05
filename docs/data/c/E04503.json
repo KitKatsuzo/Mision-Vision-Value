@@ -1,0 +1,63 @@
+{
+ "edinet": "E04503",
+ "name": "北陸電力株式会社",
+ "kana": "ホクリクデンリョクカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9505",
+ "jcn": "7230001003022",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE68",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 2301.0,
+  "age": 41.4,
+  "tenure": 20.1,
+  "salary": 8260680.0,
+  "female_mgr": 2.8,
+  "roe": 13.1,
+  "equity_ratio": 24.4,
+  "revenue": 786552000000.0,
+  "growth": 28.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE68",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8260680.0,
+   "pos": 48,
+   "n": 26,
+   "top": 52,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 20.1,
+   "pos": 84,
+   "n": 26,
+   "top": 16,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 2.8,
+   "pos": 20,
+   "n": 24,
+   "top": 80,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 28.2,
+   "pos": 48,
+   "n": 26,
+   "top": 52,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

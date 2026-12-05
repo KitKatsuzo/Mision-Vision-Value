@@ -1,0 +1,63 @@
+{
+ "edinet": "E02431",
+ "name": "ジオマテック株式会社",
+ "kana": "ジオマテックカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6907",
+ "jcn": "1020001015003",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKF2",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 296.0,
+  "age": 45.5,
+  "tenure": 24.3,
+  "salary": 5150700.0,
+  "female_mgr": 3.3,
+  "roe": 6.7,
+  "equity_ratio": 61.0,
+  "revenue": 6008753000.0,
+  "growth": -4.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKF2",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5150700.0,
+   "pos": 5,
+   "n": 226,
+   "top": 95,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 24.3,
+   "pos": 99,
+   "n": 226,
+   "top": 1,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 3.3,
+   "pos": 25,
+   "n": 190,
+   "top": 75,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": -4.0,
+   "pos": 18,
+   "n": 229,
+   "top": 82,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

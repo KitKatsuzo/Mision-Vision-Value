@@ -1,0 +1,63 @@
+{
+ "edinet": "E38523",
+ "name": "株式会社テクニスコ",
+ "kana": "カブシキカイシャテクニスコ",
+ "industry": "金属製品",
+ "sec": "2962",
+ "jcn": "7010701006313",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z3YV",
+  "submitted": "2026-09-25"
+ },
+ "metrics": {
+  "employees": 170.0,
+  "age": 43.7,
+  "tenure": 14.9,
+  "salary": 4934550.0,
+  "female_mgr": 21.6,
+  "roe": 0.33,
+  "equity_ratio": 25.66,
+  "revenue": 3745882000.0,
+  "growth": -31.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z3YV",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4934550.0,
+   "pos": 3,
+   "n": 88,
+   "top": 97,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 14.9,
+   "pos": 32,
+   "n": 88,
+   "top": 68,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 21.6,
+   "pos": 100,
+   "n": 71,
+   "top": 1,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": -31.7,
+   "pos": 1,
+   "n": 88,
+   "top": 99,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

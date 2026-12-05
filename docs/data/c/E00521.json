@@ -25,53 +25,166 @@
  "mvv": {
   "words": [
    {
-    "text": "人生に彩りを。",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "ビジョン：「旅を面白くする、ホスピタリティカンパニーへ」 バリュー：「お客さまに、仲間に、あなたに笑顔を。",
+    "text": "旅に笑顔を。人生に彩りを。",
     "kind": "ミッション",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "旅を面白くする、ホスピタリティカンパニーへ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客さまに、仲間に、あなたに笑顔を。",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "その人の旅にそっと寄り添う",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自分がやる 相手を思いやる チームで成し遂げる",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "まずは動こう 早く学ぼう",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "speed"
+    ]
+   },
+   {
+    "text": "地域に根付き 地域と共に",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ルールを守り 人を守る",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "doc": "S100YITQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "bench": {
   "salary": {
    "value": 4077000.0,
-   "pos": 0,
-   "n": 8,
-   "top": 100,
-   "avg": 6293333.4
+   "pos": 5,
+   "n": 550,
+   "top": 95,
+   "avg": 38850768.4
   },
   "tenure": {
    "value": 2.6,
-   "pos": 0,
-   "n": 8,
-   "top": 100,
-   "avg": 10.8
+   "pos": 8,
+   "n": 550,
+   "top": 92,
+   "avg": 7.5
   },
   "female_mgr": {
    "value": 15.6,
-   "n": 4
+   "pos": 42,
+   "n": 444,
+   "top": 58,
+   "avg": 22.6
   },
   "growth": {
    "value": 1205.7,
-   "pos": 100,
-   "n": 8,
+   "pos": 99,
+   "n": 555,
    "top": 1,
-   "avg": 183.1
+   "avg": 152.0
   }
  },
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1205.7%",
+     "avg": "152%",
+     "pos": 99,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.6年",
+     "avg": "7.5年",
+     "pos": 8,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "408万円",
+     "avg": "3,885万円",
+     "pos": 5,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

@@ -1,0 +1,67 @@
+{
+ "edinet": "E02739",
+ "name": "大丸エナウィン株式会社",
+ "kana": "ダイマルエナウィンカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "9818",
+ "jcn": "6120001031150",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YII7",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 478.0,
+  "age": 47.0,
+  "tenure": 12.6,
+  "salary": 5296000.0,
+  "female_mgr": 0.0,
+  "roe": 6.2,
+  "equity_ratio": 68.9,
+  "revenue": 32697622000.0,
+  "growth": 23.4
+ },
+ "flags": {
+  "reloc": [
+   "特に、地域限定の女性営業担当者が活躍できる環境を整備してまいります"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YII7",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5296000.0,
+   "pos": 14,
+   "n": 297,
+   "top": 86,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 12.6,
+   "pos": 40,
+   "n": 296,
+   "top": 60,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 236,
+   "top": 97,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 23.4,
+   "pos": 51,
+   "n": 296,
+   "top": 49,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

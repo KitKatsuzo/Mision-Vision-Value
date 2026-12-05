@@ -1,0 +1,63 @@
+{
+ "edinet": "E04510",
+ "name": "電源開発株式会社",
+ "kana": "デンゲンカイハツカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9513",
+ "jcn": "6010001050764",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YISC",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 1994.0,
+  "age": 41.6,
+  "tenure": 18.5,
+  "salary": 11883541.0,
+  "female_mgr": 2.2,
+  "roe": 4.3,
+  "equity_ratio": 37.6,
+  "revenue": 1182260000000.0,
+  "growth": 9.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YISC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 11883541.0,
+   "pos": 100,
+   "n": 26,
+   "top": 1,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 18.5,
+   "pos": 50,
+   "n": 26,
+   "top": 50,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 2.2,
+   "pos": 11,
+   "n": 24,
+   "top": 89,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 9.0,
+   "pos": 4,
+   "n": 26,
+   "top": 96,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

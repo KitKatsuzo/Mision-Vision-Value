@@ -1,0 +1,55 @@
+{
+ "edinet": "E04136",
+ "name": "秩父鉄道株式会社",
+ "kana": "チチブテツドウカブシキガイシャ",
+ "industry": "陸運業",
+ "sec": "9012",
+ "jcn": "6030001085016",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIV6",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 298.0,
+  "age": 42.04,
+  "tenure": 19.1,
+  "salary": 5164104.0,
+  "roe": 7.3,
+  "equity_ratio": 31.2,
+  "revenue": 5637702000.0,
+  "growth": 29.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YIV6",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5164104.0,
+   "pos": 18,
+   "n": 61,
+   "top": 82,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 19.1,
+   "pos": 88,
+   "n": 61,
+   "top": 12,
+   "avg": 15.3
+  },
+  "growth": {
+   "value": 29.5,
+   "pos": 56,
+   "n": 61,
+   "top": 44,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E39732",
+ "name": "フィットイージー株式会社",
+ "kana": "フィットイージーカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "212A",
+ "jcn": "3200001035344",
+ "latest": {
+  "end": "2025-10-31",
+  "doc": "S100XHWN",
+  "submitted": "2026-01-29"
+ },
+ "metrics": {
+  "employees": 65.0,
+  "age": 34.7,
+  "tenure": 2.3,
+  "salary": 5680326.0,
+  "female_mgr": 12.5,
+  "roe": 34.5,
+  "equity_ratio": 58.4,
+  "revenue": 9731508000.0,
+  "growth": 298.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XHWN",
+  "end": "2025-10-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5680326.0,
+   "pos": 44,
+   "n": 550,
+   "top": 56,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 2.3,
+   "pos": 5,
+   "n": 550,
+   "top": 95,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 12.5,
+   "pos": 33,
+   "n": 444,
+   "top": 67,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 298.2,
+   "pos": 95,
+   "n": 555,
+   "top": 5,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

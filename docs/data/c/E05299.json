@@ -1,0 +1,63 @@
+{
+ "edinet": "E05299",
+ "name": "株式会社ＮＪＳ",
+ "kana": "カブシキガイシヤエヌジエーエス",
+ "industry": "サービス業",
+ "sec": "2325",
+ "jcn": "6011101045308",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XV5A",
+  "submitted": "2026-03-30"
+ },
+ "metrics": {
+  "employees": 659.0,
+  "age": 42.0,
+  "tenure": 15.0,
+  "salary": 8494179.0,
+  "female_mgr": 2.4,
+  "roe": 8.0,
+  "equity_ratio": 81.2,
+  "revenue": 24854337000.0,
+  "growth": 28.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XV5A",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8494179.0,
+   "pos": 90,
+   "n": 550,
+   "top": 10,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 15.0,
+   "pos": 94,
+   "n": 550,
+   "top": 6,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 2.4,
+   "pos": 4,
+   "n": 444,
+   "top": 96,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 28.7,
+   "pos": 39,
+   "n": 555,
+   "top": 61,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

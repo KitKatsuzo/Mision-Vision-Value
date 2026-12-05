@@ -1,0 +1,63 @@
+{
+ "edinet": "E03051",
+ "name": "日本瓦斯株式会社",
+ "kana": "ニホンガスカブシキガイシャ",
+ "industry": "小売業",
+ "sec": "8174",
+ "jcn": "9010001061924",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEGP",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 1165.0,
+  "age": 39.8,
+  "tenure": 13.3,
+  "salary": 7027848.0,
+  "female_mgr": 3.2,
+  "roe": 22.0,
+  "equity_ratio": 40.9,
+  "revenue": 208480000000.0,
+  "growth": 28.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEGP",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7027848.0,
+   "pos": 82,
+   "n": 312,
+   "top": 18,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 13.3,
+   "pos": 66,
+   "n": 312,
+   "top": 34,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 3.2,
+   "pos": 11,
+   "n": 289,
+   "top": 89,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 28.3,
+   "pos": 45,
+   "n": 314,
+   "top": 55,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

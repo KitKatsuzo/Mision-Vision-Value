@@ -1,0 +1,63 @@
+{
+ "edinet": "E04426",
+ "name": "ソフトバンク株式会社",
+ "kana": "ソフトバンクカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "9434",
+ "jcn": "9010401052465",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE76",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 19150.0,
+  "age": 42.0,
+  "tenure": 14.8,
+  "salary": 8713000.0,
+  "female_mgr": 10.9,
+  "roe": 19.3,
+  "equity_ratio": 55.13,
+  "revenue": 3686229000000.0,
+  "growth": 10.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE76",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8713000.0,
+   "pos": 88,
+   "n": 598,
+   "top": 12,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 14.8,
+   "pos": 94,
+   "n": 598,
+   "top": 6,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 10.9,
+   "pos": 33,
+   "n": 425,
+   "top": 67,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 10.4,
+   "pos": 21,
+   "n": 605,
+   "top": 79,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

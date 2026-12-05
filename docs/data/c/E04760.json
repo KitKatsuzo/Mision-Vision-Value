@@ -1,0 +1,66 @@
+{
+ "edinet": "E04760",
+ "name": "株式会社電通グループ",
+ "kana": "カブシキガイシャデンツウグループ",
+ "industry": "サービス業",
+ "sec": "4324",
+ "jcn": "4010401048922",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XS0O",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 135.0,
+  "age": 45.0,
+  "tenure": 14.3,
+  "salary": 15959402.0,
+  "female_mgr": 21.7,
+  "equity_ratio": 1444.02,
+  "revenue": 1435245000000.0,
+  "growth": 32.2
+ },
+ "flags": {
+  "benefit": [
+   "(6) その他の課題当社は、当事業年度の個別決算において、海外事業の持株会社となるDentsu International Limitedの株式に実質価額"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XS0O",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 15959402.0,
+   "pos": 99,
+   "n": 550,
+   "top": 1,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 14.3,
+   "pos": 92,
+   "n": 550,
+   "top": 8,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 21.7,
+   "pos": 59,
+   "n": 444,
+   "top": 41,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 32.2,
+   "pos": 42,
+   "n": 555,
+   "top": 58,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

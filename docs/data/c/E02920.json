@@ -1,0 +1,63 @@
+{
+ "edinet": "E02920",
+ "name": "アトムリビンテック株式会社",
+ "kana": "アトムリビンテックカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "3426",
+ "jcn": "1010501007351",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z38M",
+  "submitted": "2026-09-25"
+ },
+ "metrics": {
+  "employees": 119.0,
+  "age": 43.3,
+  "tenure": 16.8,
+  "salary": 6906000.0,
+  "female_mgr": 0.0,
+  "roe": 3.69,
+  "equity_ratio": 90.0,
+  "revenue": 10506652000.0,
+  "growth": 5.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z38M",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6906000.0,
+   "pos": 76,
+   "n": 88,
+   "top": 24,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 16.8,
+   "pos": 56,
+   "n": 88,
+   "top": 44,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 6,
+   "n": 71,
+   "top": 94,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 5.2,
+   "pos": 26,
+   "n": 88,
+   "top": 74,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

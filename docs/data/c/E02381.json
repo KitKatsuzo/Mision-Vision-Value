@@ -1,0 +1,63 @@
+{
+ "edinet": "E02381",
+ "name": "マックス株式会社",
+ "kana": "マックスカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6454",
+ "jcn": "2010001057739",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHEY",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 977.0,
+  "age": 41.3,
+  "tenure": 16.5,
+  "salary": 10002000.0,
+  "female_mgr": 1.6,
+  "roe": 12.6,
+  "equity_ratio": 83.6,
+  "revenue": 99607000000.0,
+  "growth": 34.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHEY",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 10002000.0,
+   "pos": 96,
+   "n": 210,
+   "top": 4,
+   "avg": 7277265.8
+  },
+  "tenure": {
+   "value": 16.5,
+   "pos": 62,
+   "n": 210,
+   "top": 38,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 1.6,
+   "pos": 12,
+   "n": 172,
+   "top": 88,
+   "avg": 5.3
+  },
+  "growth": {
+   "value": 34.7,
+   "pos": 65,
+   "n": 210,
+   "top": 35,
+   "avg": 29.9
+  }
+ },
+ "check": {}
+}

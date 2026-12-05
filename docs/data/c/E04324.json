@@ -1,0 +1,63 @@
+{
+ "edinet": "E04324",
+ "name": "山九株式会社",
+ "kana": "サンキュウカブシキガイシャ",
+ "industry": "陸運業",
+ "sec": "9065",
+ "jcn": "7290801005328",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJRS",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 12452.0,
+  "age": 41.3,
+  "tenure": 15.2,
+  "salary": 7308000.0,
+  "female_mgr": 2.4,
+  "roe": 10.6,
+  "equity_ratio": 54.2,
+  "revenue": 631573000000.0,
+  "growth": 14.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJRS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7308000.0,
+   "pos": 68,
+   "n": 61,
+   "top": 32,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 15.2,
+   "pos": 48,
+   "n": 61,
+   "top": 52,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 2.4,
+   "pos": 4,
+   "n": 55,
+   "top": 96,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 14.0,
+   "pos": 22,
+   "n": 61,
+   "top": 78,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,62 @@
+{
+ "edinet": "E37304",
+ "name": "株式会社セイファート",
+ "kana": "カブシキガイシャセイファート",
+ "industry": "サービス業",
+ "sec": "9213",
+ "jcn": "6011001043048",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTQ4",
+  "submitted": "2026-03-30"
+ },
+ "metrics": {
+  "employees": 122.0,
+  "age": 38.3,
+  "tenure": 10.0,
+  "salary": 5079000.0,
+  "female_mgr": 25.9,
+  "equity_ratio": 57.8,
+  "revenue": 1928222000.0,
+  "growth": -15.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTQ4",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5079000.0,
+   "pos": 25,
+   "n": 550,
+   "top": 75,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 10.0,
+   "pos": 75,
+   "n": 550,
+   "top": 25,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 25.9,
+   "pos": 69,
+   "n": 444,
+   "top": 31,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": -15.6,
+   "pos": 8,
+   "n": 555,
+   "top": 92,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E04894",
+ "name": "ピー・シー・エー株式会社",
+ "kana": "ピーシーエーカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "9629",
+ "jcn": "4010001027327",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGVP",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 538.0,
+  "age": 40.0,
+  "tenure": 14.0,
+  "salary": 7000000.0,
+  "female_mgr": 10.8,
+  "roe": 12.4,
+  "equity_ratio": 53.3,
+  "revenue": 17306000000.0,
+  "growth": 29.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGVP",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7000000.0,
+   "pos": 65,
+   "n": 598,
+   "top": 35,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 14.0,
+   "pos": 92,
+   "n": 598,
+   "top": 8,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 10.8,
+   "pos": 33,
+   "n": 425,
+   "top": 67,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 29.3,
+   "pos": 36,
+   "n": 605,
+   "top": 64,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

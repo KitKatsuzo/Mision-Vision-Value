@@ -1,0 +1,63 @@
+{
+ "edinet": "E33777",
+ "name": "株式会社ジェイテックコーポレーション",
+ "kana": "カブシキガイシャジェイテックコーポレーション",
+ "industry": "金属製品",
+ "sec": "3446",
+ "jcn": "5140001023717",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z4HT",
+  "submitted": "2026-09-28"
+ },
+ "metrics": {
+  "employees": 58.0,
+  "age": 45.1,
+  "tenure": 5.6,
+  "salary": 6394931.0,
+  "female_mgr": 5.0,
+  "roe": 2.1,
+  "equity_ratio": 79.0,
+  "revenue": 1955936000.0,
+  "growth": 69.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z4HT",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6394931.0,
+   "pos": 53,
+   "n": 88,
+   "top": 47,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 5.6,
+   "pos": 5,
+   "n": 88,
+   "top": 95,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 5.0,
+   "pos": 68,
+   "n": 71,
+   "top": 32,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 69.9,
+   "pos": 94,
+   "n": 88,
+   "top": 6,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

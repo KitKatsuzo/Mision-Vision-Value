@@ -1,0 +1,63 @@
+{
+ "edinet": "E02635",
+ "name": "ソーダニッカ株式会社",
+ "kana": "ソーダニッカカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8158",
+ "jcn": "9010001048574",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFPG",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 301.0,
+  "age": 43.6,
+  "tenure": 16.0,
+  "salary": 7406895.0,
+  "female_mgr": 2.9,
+  "roe": 7.5,
+  "equity_ratio": 43.4,
+  "revenue": 66692000000.0,
+  "growth": 20.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFPG",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7406895.0,
+   "pos": 65,
+   "n": 297,
+   "top": 35,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 16.0,
+   "pos": 76,
+   "n": 296,
+   "top": 24,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 2.9,
+   "pos": 23,
+   "n": 236,
+   "top": 77,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 20.1,
+   "pos": 43,
+   "n": 296,
+   "top": 57,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

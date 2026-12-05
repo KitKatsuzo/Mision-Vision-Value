@@ -1,0 +1,63 @@
+{
+ "edinet": "E05368",
+ "name": "ディップ株式会社",
+ "kana": "ディップカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "2379",
+ "jcn": "6010401050785",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y510",
+  "submitted": "2026-05-20"
+ },
+ "metrics": {
+  "employees": 2663.0,
+  "age": 30.5,
+  "tenure": 5.6,
+  "salary": 5313000.0,
+  "female_mgr": 36.4,
+  "roe": 16.4,
+  "equity_ratio": 73.7,
+  "revenue": 54852760000.0,
+  "growth": 38.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y510",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5313000.0,
+   "pos": 32,
+   "n": 550,
+   "top": 68,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 5.6,
+   "pos": 41,
+   "n": 550,
+   "top": 59,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 36.4,
+   "pos": 83,
+   "n": 444,
+   "top": 17,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 38.8,
+   "pos": 48,
+   "n": 555,
+   "top": 52,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

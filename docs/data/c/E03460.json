@@ -1,0 +1,63 @@
+{
+ "edinet": "E03460",
+ "name": "株式会社ＺＯＡ",
+ "kana": "カブシキガイシャ　ゾア",
+ "industry": "小売業",
+ "sec": "3375",
+ "jcn": "6080101003228",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKCU",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 71.0,
+  "age": 44.0,
+  "tenure": 14.0,
+  "salary": 5115759.0,
+  "female_mgr": 2.6,
+  "roe": 10.7,
+  "equity_ratio": 60.4,
+  "revenue": 9523533000.0,
+  "growth": -0.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKCU",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5115759.0,
+   "pos": 37,
+   "n": 312,
+   "top": 63,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 14.0,
+   "pos": 70,
+   "n": 312,
+   "top": 30,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 2.6,
+   "pos": 9,
+   "n": 289,
+   "top": 91,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -0.9,
+   "pos": 18,
+   "n": 314,
+   "top": 82,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

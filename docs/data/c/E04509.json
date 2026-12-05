@@ -1,0 +1,63 @@
+{
+ "edinet": "E04509",
+ "name": "沖縄電力株式会社",
+ "kana": "オキナワデンリョクカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9511",
+ "jcn": "3360001008565",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGEA",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 1511.0,
+  "age": 43.9,
+  "tenure": 21.2,
+  "salary": 8079519.0,
+  "female_mgr": 7.3,
+  "roe": 5.0,
+  "equity_ratio": 25.0,
+  "revenue": 220177000000.0,
+  "growth": 24.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGEA",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8079519.0,
+   "pos": 40,
+   "n": 26,
+   "top": 60,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 21.2,
+   "pos": 96,
+   "n": 26,
+   "top": 4,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 7.3,
+   "pos": 74,
+   "n": 24,
+   "top": 26,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": 24.9,
+   "pos": 32,
+   "n": 26,
+   "top": 68,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

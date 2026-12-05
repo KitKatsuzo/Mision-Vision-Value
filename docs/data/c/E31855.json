@@ -1,0 +1,63 @@
+{
+ "edinet": "E31855",
+ "name": "タメニー株式会社",
+ "kana": "タメニーカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "6181",
+ "jcn": "3010701024252",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHBC",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 279.0,
+  "age": 42.4,
+  "tenure": 7.8,
+  "salary": 4394567.0,
+  "female_mgr": 52.0,
+  "roe": -100.7,
+  "equity_ratio": 22.2,
+  "revenue": 6036249000.0,
+  "growth": 8.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHBC",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4394567.0,
+   "pos": 11,
+   "n": 550,
+   "top": 89,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 7.8,
+   "pos": 60,
+   "n": 550,
+   "top": 40,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 52.0,
+   "pos": 93,
+   "n": 444,
+   "top": 7,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 8.3,
+   "pos": 20,
+   "n": 555,
+   "top": 80,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E03575",
+ "name": "株式会社滋賀銀行",
+ "kana": "カブシキガイシャシガギンコウ",
+ "industry": "銀行業",
+ "sec": "8366",
+ "jcn": "6160001000993",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YBKA",
+  "submitted": "2026-06-17"
+ },
+ "metrics": {
+  "employees": 1936.0,
+  "age": 37.66,
+  "tenure": 14.66,
+  "salary": 7320000.0,
+  "female_mgr": 19.0,
+  "roe": 4.46,
+  "equity_ratio": 6.63,
+  "revenue": 159056000000.0,
+  "growth": 61.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YBKA",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7320000.0,
+   "pos": 52,
+   "n": 82,
+   "top": 48,
+   "avg": 7841951.2
+  },
+  "tenure": {
+   "value": 14.66,
+   "pos": 15,
+   "n": 82,
+   "top": 85,
+   "avg": 17.4
+  },
+  "female_mgr": {
+   "value": 19.0,
+   "pos": 55,
+   "n": 83,
+   "top": 45,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 61.8,
+   "pos": 59,
+   "n": 83,
+   "top": 41,
+   "avg": 60.4
+  }
+ },
+ "check": {}
+}

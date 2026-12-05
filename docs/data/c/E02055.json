@@ -1,0 +1,63 @@
+{
+ "edinet": "E02055",
+ "name": "名古屋電機工業株式会社",
+ "kana": "ナゴヤデンキコウギョウカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6797",
+ "jcn": "7180001020428",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEDT",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 385.0,
+  "age": 42.1,
+  "tenure": 16.7,
+  "salary": 6568569.0,
+  "female_mgr": 1.9,
+  "roe": 6.5,
+  "equity_ratio": 82.1,
+  "revenue": 17307382000.0,
+  "growth": -0.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEDT",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6568569.0,
+   "pos": 33,
+   "n": 226,
+   "top": 67,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 16.7,
+   "pos": 58,
+   "n": 226,
+   "top": 42,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 1.9,
+   "pos": 11,
+   "n": 190,
+   "top": 89,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": -0.4,
+   "pos": 21,
+   "n": 229,
+   "top": 79,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

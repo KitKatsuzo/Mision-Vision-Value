@@ -1,0 +1,63 @@
+{
+ "edinet": "E04801",
+ "name": "中道リース株式会社",
+ "kana": "ナカミチリースカブシキガイシャ",
+ "industry": "その他金融業",
+ "sec": "8594",
+ "jcn": "1430001024094",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XSCO",
+  "submitted": "2026-03-23"
+ },
+ "metrics": {
+  "employees": 180.0,
+  "age": 40.0,
+  "tenure": 14.2,
+  "salary": 6197000.0,
+  "female_mgr": 9.5,
+  "roe": 8.8,
+  "equity_ratio": 8.6,
+  "revenue": 51233507000.0,
+  "growth": 30.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XSCO",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6197000.0,
+   "pos": 22,
+   "n": 41,
+   "top": 78,
+   "avg": 7894627.9
+  },
+  "tenure": {
+   "value": 14.2,
+   "pos": 75,
+   "n": 41,
+   "top": 25,
+   "avg": 10.0
+  },
+  "female_mgr": {
+   "value": 9.5,
+   "pos": 21,
+   "n": 34,
+   "top": 79,
+   "avg": 20.6
+  },
+  "growth": {
+   "value": 30.4,
+   "pos": 54,
+   "n": 42,
+   "top": 46,
+   "avg": 73.6
+  }
+ },
+ "check": {}
+}

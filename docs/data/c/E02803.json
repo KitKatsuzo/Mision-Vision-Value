@@ -1,0 +1,63 @@
+{
+ "edinet": "E02803",
+ "name": "株式会社オータケ",
+ "kana": "カブシキガイシャオータケ",
+ "industry": "卸売業",
+ "sec": "7434",
+ "jcn": "9180001029707",
+ "latest": {
+  "end": "2026-05-31",
+  "doc": "S100Z9XT",
+  "submitted": "2026-10-27"
+ },
+ "metrics": {
+  "employees": 297.0,
+  "age": 38.7,
+  "tenure": 12.3,
+  "salary": 5645000.0,
+  "female_mgr": 0.0,
+  "roe": 5.3,
+  "equity_ratio": 56.5,
+  "revenue": 35653685000.0,
+  "growth": 34.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z9XT",
+  "end": "2026-05-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5645000.0,
+   "pos": 24,
+   "n": 297,
+   "top": 76,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 12.3,
+   "pos": 37,
+   "n": 296,
+   "top": 63,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 236,
+   "top": 97,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 34.0,
+   "pos": 64,
+   "n": 296,
+   "top": 36,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

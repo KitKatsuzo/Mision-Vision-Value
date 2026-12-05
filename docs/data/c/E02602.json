@@ -1,0 +1,67 @@
+{
+ "edinet": "E02602",
+ "name": "三谷商事株式会社",
+ "kana": "ミタニショウジカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8066",
+ "jcn": "7210001004022",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJ7S",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 442.0,
+  "age": 41.2,
+  "tenure": 16.3,
+  "salary": 9229000.0,
+  "female_mgr": 1.8,
+  "roe": 13.2,
+  "equity_ratio": 59.2,
+  "revenue": 339031000000.0,
+  "growth": 13.3
+ },
+ "flags": {
+  "benefit": [
+   "環境や社宅の安全に配慮し、地域のハザードマップ等を確認し、安心して働ける環境、生活できる環"
+  ]
+ },
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJ7S",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9229000.0,
+   "pos": 88,
+   "n": 297,
+   "top": 12,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 16.3,
+   "pos": 79,
+   "n": 296,
+   "top": 21,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 1.8,
+   "pos": 11,
+   "n": 236,
+   "top": 89,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 13.3,
+   "pos": 30,
+   "n": 296,
+   "top": 70,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E31748",
+ "name": "日本郵政株式会社",
+ "kana": "ニッポンユウセイカブシキガイシャ",
+ "industry": "サービス業",
+ "sec": "6178",
+ "jcn": "5010001112697",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE7T",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 1261.0,
+  "age": 43.1,
+  "tenure": 15.9,
+  "salary": 8718000.0,
+  "female_mgr": 17.8,
+  "roe": 4.0,
+  "equity_ratio": 3.4,
+  "revenue": 11440586000000.0,
+  "growth": 1.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE7T",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8718000.0,
+   "pos": 91,
+   "n": 550,
+   "top": 9,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 15.9,
+   "pos": 96,
+   "n": 550,
+   "top": 4,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 17.8,
+   "pos": 48,
+   "n": 444,
+   "top": 52,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 1.6,
+   "pos": 14,
+   "n": 555,
+   "top": 86,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

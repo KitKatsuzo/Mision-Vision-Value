@@ -1,0 +1,63 @@
+{
+ "edinet": "E03181",
+ "name": "株式会社ベリテ",
+ "kana": "カブシキガイシャベリテ",
+ "industry": "小売業",
+ "sec": "9904",
+ "jcn": "3020001050312",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGMS",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 505.0,
+  "age": 38.27,
+  "tenure": 6.91,
+  "salary": 3432608.0,
+  "female_mgr": 70.9,
+  "roe": 7.4,
+  "equity_ratio": 49.7,
+  "revenue": 9441000000.0,
+  "growth": 29.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGMS",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 3432608.0,
+   "pos": 0,
+   "n": 312,
+   "top": 100,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 6.91,
+   "pos": 23,
+   "n": 312,
+   "top": 77,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 70.9,
+   "pos": 100,
+   "n": 289,
+   "top": 1,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 29.9,
+   "pos": 46,
+   "n": 314,
+   "top": 54,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

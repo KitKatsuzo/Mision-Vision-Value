@@ -1,0 +1,63 @@
+{
+ "edinet": "E02703",
+ "name": "モリト株式会社",
+ "kana": "モリトカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "9837",
+ "jcn": "3120001077568",
+ "latest": {
+  "end": "2025-11-30",
+  "doc": "S100XMFU",
+  "submitted": "2026-02-24"
+ },
+ "metrics": {
+  "employees": 73.0,
+  "age": 42.4,
+  "tenure": 10.6,
+  "salary": 7349241.0,
+  "female_mgr": 17.6,
+  "roe": 7.37,
+  "equity_ratio": 71.77,
+  "revenue": 56867188000.0,
+  "growth": 30.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XMFU",
+  "end": "2025-11-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7349241.0,
+   "pos": 64,
+   "n": 297,
+   "top": 36,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 10.6,
+   "pos": 24,
+   "n": 296,
+   "top": 76,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 17.6,
+   "pos": 84,
+   "n": 236,
+   "top": 16,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 30.3,
+   "pos": 59,
+   "n": 296,
+   "top": 41,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

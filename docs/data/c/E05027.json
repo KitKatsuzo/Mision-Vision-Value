@@ -1,0 +1,63 @@
+{
+ "edinet": "E05027",
+ "name": "日本オラクル株式会社",
+ "kana": "ニホンオラクルカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "4716",
+ "jcn": "4010401078085",
+ "latest": {
+  "end": "2026-05-31",
+  "doc": "S100YY0V",
+  "submitted": "2026-08-21"
+ },
+ "metrics": {
+  "employees": 2097.0,
+  "age": 45.3,
+  "tenure": 11.6,
+  "salary": 12982722.0,
+  "female_mgr": 16.1,
+  "roe": 34.5,
+  "equity_ratio": 55.6,
+  "revenue": 285073000000.0,
+  "growth": 32.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YY0V",
+  "end": "2026-05-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 12982722.0,
+   "pos": 98,
+   "n": 598,
+   "top": 2,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 11.6,
+   "pos": 85,
+   "n": 598,
+   "top": 15,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 16.1,
+   "pos": 58,
+   "n": 425,
+   "top": 42,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 32.8,
+   "pos": 39,
+   "n": 605,
+   "top": 61,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

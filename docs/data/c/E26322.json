@@ -1,0 +1,63 @@
+{
+ "edinet": "E26322",
+ "name": "ティーライフ株式会社",
+ "kana": "ティーライフカブシキカイシャ",
+ "industry": "小売業",
+ "sec": "3172",
+ "jcn": "3080001013429",
+ "latest": {
+  "end": "2026-07-31",
+  "doc": "S100Z9MO",
+  "submitted": "2026-10-23"
+ },
+ "metrics": {
+  "employees": 106.0,
+  "age": 41.3,
+  "tenure": 11.3,
+  "salary": 4719000.0,
+  "female_mgr": 19.0,
+  "roe": 3.5,
+  "equity_ratio": 75.6,
+  "revenue": 11141000000.0,
+  "growth": -12.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z9MO",
+  "end": "2026-07-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4719000.0,
+   "pos": 24,
+   "n": 312,
+   "top": 76,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 11.3,
+   "pos": 54,
+   "n": 312,
+   "top": 46,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 19.0,
+   "pos": 67,
+   "n": 289,
+   "top": 33,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": -12.5,
+   "pos": 11,
+   "n": 314,
+   "top": 89,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

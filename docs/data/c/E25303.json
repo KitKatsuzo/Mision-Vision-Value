@@ -1,0 +1,63 @@
+{
+ "edinet": "E25303",
+ "name": "カルビー株式会社",
+ "kana": "カルビーカブシキガイシャ",
+ "industry": "食料品",
+ "sec": "2229",
+ "jcn": "8010001133757",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YEHI",
+  "submitted": "2026-06-19"
+ },
+ "metrics": {
+  "employees": 3711.0,
+  "age": 42.2,
+  "tenure": 12.6,
+  "salary": 6856000.0,
+  "female_mgr": 26.4,
+  "roe": 8.3,
+  "equity_ratio": 64.3,
+  "revenue": 340151000000.0,
+  "growth": 38.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YEHI",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6856000.0,
+   "pos": 57,
+   "n": 123,
+   "top": 43,
+   "avg": 77876396.8
+  },
+  "tenure": {
+   "value": 12.6,
+   "pos": 25,
+   "n": 123,
+   "top": 75,
+   "avg": 14.4
+  },
+  "female_mgr": {
+   "value": 26.4,
+   "pos": 94,
+   "n": 115,
+   "top": 6,
+   "avg": 11.7
+  },
+  "growth": {
+   "value": 38.6,
+   "pos": 77,
+   "n": 125,
+   "top": 23,
+   "avg": 30.3
+  }
+ },
+ "check": {}
+}

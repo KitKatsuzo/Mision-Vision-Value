@@ -1,0 +1,63 @@
+{
+ "edinet": "E02324",
+ "name": "アクモス株式会社",
+ "kana": "アクモスカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "6888",
+ "jcn": "8010001009651",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z3H2",
+  "submitted": "2026-09-24"
+ },
+ "metrics": {
+  "employees": 320.0,
+  "age": 36.4,
+  "tenure": 11.7,
+  "salary": 5225000.0,
+  "female_mgr": 6.7,
+  "roe": 9.31,
+  "equity_ratio": 59.0,
+  "revenue": 7499000000.0,
+  "growth": 62.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z3H2",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5225000.0,
+   "pos": 12,
+   "n": 598,
+   "top": 88,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 11.7,
+   "pos": 85,
+   "n": 598,
+   "top": 15,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 6.7,
+   "pos": 16,
+   "n": 425,
+   "top": 84,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 62.5,
+   "pos": 61,
+   "n": 605,
+   "top": 39,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

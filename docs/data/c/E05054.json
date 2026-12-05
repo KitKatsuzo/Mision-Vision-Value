@@ -1,0 +1,63 @@
+{
+ "edinet": "E05054",
+ "name": "日本ラッド株式会社",
+ "kana": "ニッポンラッドカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "4736",
+ "jcn": "8010401094657",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGDA",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 285.0,
+  "age": 39.6,
+  "tenure": 13.0,
+  "salary": 5741000.0,
+  "female_mgr": 16.0,
+  "roe": 4.67,
+  "equity_ratio": 71.27,
+  "revenue": 4131839000.0,
+  "growth": 24.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGDA",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5741000.0,
+   "pos": 25,
+   "n": 598,
+   "top": 75,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 13.0,
+   "pos": 89,
+   "n": 598,
+   "top": 11,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 16.0,
+   "pos": 58,
+   "n": 425,
+   "top": 42,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 24.7,
+   "pos": 32,
+   "n": 605,
+   "top": 68,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E02296",
+ "name": "日東精工株式会社",
+ "kana": "ニットウセイコウカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5957",
+ "jcn": "2130001041813",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XVV3",
+  "submitted": "2026-03-31"
+ },
+ "metrics": {
+  "employees": 519.0,
+  "age": 42.3,
+  "tenure": 19.8,
+  "salary": 5774314.0,
+  "female_mgr": 6.5,
+  "roe": 6.1,
+  "equity_ratio": 63.0,
+  "revenue": 50238187000.0,
+  "growth": 24.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XVV3",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5774314.0,
+   "pos": 28,
+   "n": 88,
+   "top": 72,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 19.8,
+   "pos": 89,
+   "n": 88,
+   "top": 11,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 6.5,
+   "pos": 80,
+   "n": 71,
+   "top": 20,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 24.0,
+   "pos": 67,
+   "n": 88,
+   "top": 33,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

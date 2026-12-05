@@ -1,0 +1,54 @@
+{
+ "edinet": "E36464",
+ "name": "表示灯株式会社",
+ "kana": "ヒョウジトウカブシキカイシャ",
+ "industry": "サービス業",
+ "sec": "7368",
+ "jcn": "7180001040070",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKV6",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 432.0,
+  "age": 46.6,
+  "tenure": 10.9,
+  "salary": 5378000.0,
+  "female_mgr": 2.5,
+  "roe": 9.4,
+  "equity_ratio": 54.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKV6",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5378000.0,
+   "pos": 34,
+   "n": 550,
+   "top": 66,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 10.9,
+   "pos": 78,
+   "n": 550,
+   "top": 22,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 2.5,
+   "pos": 4,
+   "n": 444,
+   "top": 96,
+   "avg": 22.6
+  }
+ },
+ "check": {}
+}

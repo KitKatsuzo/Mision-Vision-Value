@@ -1,0 +1,63 @@
+{
+ "edinet": "E36321",
+ "name": "株式会社アクシージア",
+ "kana": "カブシキカイシャアクシージア",
+ "industry": "化学",
+ "sec": "4936",
+ "jcn": "6011101061957",
+ "latest": {
+  "end": "2026-07-31",
+  "doc": "S100Z9OJ",
+  "submitted": "2026-10-23"
+ },
+ "metrics": {
+  "employees": 129.0,
+  "age": 36.5,
+  "tenure": 3.4,
+  "salary": 5360000.0,
+  "female_mgr": 44.4,
+  "roe": -6.3,
+  "equity_ratio": 79.7,
+  "revenue": 13466653000.0,
+  "growth": 63.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z9OJ",
+  "end": "2026-07-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5360000.0,
+   "pos": 9,
+   "n": 200,
+   "top": 91,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 3.4,
+   "pos": 2,
+   "n": 200,
+   "top": 98,
+   "avg": 15.0
+  },
+  "female_mgr": {
+   "value": 44.4,
+   "pos": 99,
+   "n": 177,
+   "top": 1,
+   "avg": 9.9
+  },
+  "growth": {
+   "value": 63.9,
+   "pos": 94,
+   "n": 200,
+   "top": 6,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

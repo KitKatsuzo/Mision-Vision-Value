@@ -1,0 +1,63 @@
+{
+ "edinet": "E02180",
+ "name": "株式会社　ヤマダコーポレーション",
+ "kana": "カブシキガイシャ　ヤマダコーポレーション",
+ "industry": "機械",
+ "sec": "6392",
+ "jcn": "9010801012135",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJDP",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 220.0,
+  "age": 43.1,
+  "tenure": 18.1,
+  "salary": 7243594.0,
+  "female_mgr": 6.5,
+  "roe": 10.0,
+  "equity_ratio": 85.7,
+  "revenue": 16226000000.0,
+  "growth": 33.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJDP",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7243594.0,
+   "pos": 66,
+   "n": 210,
+   "top": 34,
+   "avg": 7277265.8
+  },
+  "tenure": {
+   "value": 18.1,
+   "pos": 76,
+   "n": 210,
+   "top": 24,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 6.5,
+   "pos": 78,
+   "n": 172,
+   "top": 22,
+   "avg": 5.3
+  },
+  "growth": {
+   "value": 33.0,
+   "pos": 63,
+   "n": 210,
+   "top": 37,
+   "avg": 29.9
+  }
+ },
+ "check": {}
+}

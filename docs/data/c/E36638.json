@@ -1,0 +1,63 @@
+{
+ "edinet": "E36638",
+ "name": "株式会社Ｅｎｊｉｎ",
+ "kana": "カブシキガイシャエンジン",
+ "industry": "サービス業",
+ "sec": "7370",
+ "jcn": "4120001145497",
+ "latest": {
+  "end": "2026-05-31",
+  "doc": "S100YXYC",
+  "submitted": "2026-08-21"
+ },
+ "metrics": {
+  "employees": 126.0,
+  "age": 30.6,
+  "tenure": 3.9,
+  "salary": 5565000.0,
+  "female_mgr": 20.0,
+  "roe": 5.3,
+  "equity_ratio": 85.9,
+  "revenue": 2699018000.0,
+  "growth": -12.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YXYC",
+  "end": "2026-05-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5565000.0,
+   "pos": 41,
+   "n": 550,
+   "top": 59,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 3.9,
+   "pos": 22,
+   "n": 550,
+   "top": 78,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 20.0,
+   "pos": 55,
+   "n": 444,
+   "top": 45,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": -12.0,
+   "pos": 9,
+   "n": 555,
+   "top": 91,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E02794",
+ "name": "東邦レマック株式会社",
+ "kana": "トウホウレマックカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "7422",
+ "jcn": "2010001005342",
+ "latest": {
+  "end": "2025-12-20",
+  "doc": "S100XRD8",
+  "submitted": "2026-03-17"
+ },
+ "metrics": {
+  "employees": 74.0,
+  "age": 45.3,
+  "tenure": 21.6,
+  "salary": 5007637.0,
+  "female_mgr": 6.25,
+  "roe": 0.4,
+  "equity_ratio": 67.4,
+  "revenue": 4547599000.0,
+  "growth": -29.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XRD8",
+  "end": "2025-12-20"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5007637.0,
+   "pos": 10,
+   "n": 297,
+   "top": 90,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 21.6,
+   "pos": 98,
+   "n": 296,
+   "top": 2,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 6.25,
+   "pos": 42,
+   "n": 236,
+   "top": 58,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": -29.1,
+   "pos": 2,
+   "n": 296,
+   "top": 98,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

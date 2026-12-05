@@ -1,0 +1,62 @@
+{
+ "edinet": "E02269",
+ "name": "黒田精工株式会社",
+ "kana": "クロダセイコウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "7726",
+ "jcn": "7020001070810",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YK6H",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 436.0,
+  "age": 42.2,
+  "tenure": 15.8,
+  "salary": 5902000.0,
+  "female_mgr": 3.0,
+  "equity_ratio": 39.2,
+  "revenue": 19501818000.0,
+  "growth": 8.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YK6H",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5902000.0,
+   "pos": 22,
+   "n": 210,
+   "top": 78,
+   "avg": 7277265.8
+  },
+  "tenure": {
+   "value": 15.8,
+   "pos": 52,
+   "n": 210,
+   "top": 48,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 3.0,
+   "pos": 36,
+   "n": 172,
+   "top": 64,
+   "avg": 5.3
+  },
+  "growth": {
+   "value": 8.1,
+   "pos": 27,
+   "n": 210,
+   "top": 73,
+   "avg": 29.9
+  }
+ },
+ "check": {}
+}

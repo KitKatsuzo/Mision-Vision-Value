@@ -1,0 +1,63 @@
+{
+ "edinet": "E02442",
+ "name": "トーソー株式会社",
+ "kana": "トーソーカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "5956",
+ "jcn": "6010001052315",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YHLG",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 652.0,
+  "age": 43.6,
+  "tenure": 12.2,
+  "salary": 5921000.0,
+  "female_mgr": 4.2,
+  "roe": 4.4,
+  "equity_ratio": 68.3,
+  "revenue": 23253616000.0,
+  "growth": 11.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YHLG",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5921000.0,
+   "pos": 31,
+   "n": 88,
+   "top": 69,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 12.2,
+   "pos": 13,
+   "n": 88,
+   "top": 87,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 4.2,
+   "pos": 56,
+   "n": 71,
+   "top": 44,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 11.5,
+   "pos": 41,
+   "n": 88,
+   "top": 59,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

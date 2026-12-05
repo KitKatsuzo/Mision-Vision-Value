@@ -1,0 +1,63 @@
+{
+ "edinet": "E02352",
+ "name": "ＩＭＶ株式会社",
+ "kana": "アイエムブイカブシキガイシャ",
+ "industry": "精密機器",
+ "sec": "7760",
+ "jcn": "3120001059756",
+ "latest": {
+  "end": "2025-09-30",
+  "doc": "S100XAL6",
+  "submitted": "2025-12-18"
+ },
+ "metrics": {
+  "employees": 212.0,
+  "age": 43.3,
+  "tenure": 12.4,
+  "salary": 8038000000.0,
+  "female_mgr": 0.0,
+  "roe": 17.5,
+  "equity_ratio": 51.0,
+  "revenue": 17941000000.0,
+  "growth": 55.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XAL6",
+  "end": "2025-09-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8038000000.0,
+   "pos": 100,
+   "n": 50,
+   "top": 1,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 12.4,
+   "pos": 45,
+   "n": 50,
+   "top": 55,
+   "avg": 12.7
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 0,
+   "n": 42,
+   "top": 100,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 55.0,
+   "pos": 82,
+   "n": 50,
+   "top": 18,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E26082",
+ "name": "ダブル・スコープ株式会社",
+ "kana": "ダブルスコープカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6619",
+ "jcn": "2020001077950",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100XZF3",
+  "submitted": "2026-04-17"
+ },
+ "metrics": {
+  "employees": 6.0,
+  "age": 41.0,
+  "tenure": 6.0,
+  "salary": 7742000.0,
+  "female_mgr": 0.0,
+  "roe": -27.6,
+  "equity_ratio": 78.5,
+  "revenue": 3630000000.0,
+  "growth": -87.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XZF3",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7742000.0,
+   "pos": 66,
+   "n": 226,
+   "top": 34,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 6.0,
+   "pos": 5,
+   "n": 226,
+   "top": 95,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 190,
+   "top": 98,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": -87.9,
+   "pos": 0,
+   "n": 229,
+   "top": 100,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

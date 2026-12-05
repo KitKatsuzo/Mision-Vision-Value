@@ -1,0 +1,55 @@
+{
+ "edinet": "E33382",
+ "name": "大阪油化工業株式会社",
+ "kana": "オオサカユカコウギョウカブシキガイシャ",
+ "industry": "化学",
+ "sec": "4124",
+ "jcn": "2120001149244",
+ "latest": {
+  "end": "2025-09-30",
+  "doc": "S100XDGQ",
+  "submitted": "2025-12-26"
+ },
+ "metrics": {
+  "employees": 41.0,
+  "age": 40.7,
+  "tenure": 10.4,
+  "salary": 5842000.0,
+  "roe": -1.9,
+  "equity_ratio": 88.8,
+  "revenue": 1178074000.0,
+  "growth": -3.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XDGQ",
+  "end": "2025-09-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5842000.0,
+   "pos": 19,
+   "n": 200,
+   "top": 81,
+   "avg": 7188973.6
+  },
+  "tenure": {
+   "value": 10.4,
+   "pos": 14,
+   "n": 200,
+   "top": 86,
+   "avg": 15.0
+  },
+  "growth": {
+   "value": -3.1,
+   "pos": 13,
+   "n": 200,
+   "top": 87,
+   "avg": 30.5
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E02333",
+ "name": "株式会社日本トリム",
+ "kana": "カブシキガイシャニホントリム",
+ "industry": "電気機器",
+ "sec": "6788",
+ "jcn": "8120001072952",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YF0Y",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 349.0,
+  "age": 44.16,
+  "tenure": 13.98,
+  "salary": 7233000.0,
+  "female_mgr": 6.2,
+  "roe": 8.5,
+  "equity_ratio": 65.8,
+  "revenue": 24159363000.0,
+  "growth": 48.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YF0Y",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7233000.0,
+   "pos": 55,
+   "n": 226,
+   "top": 45,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 13.98,
+   "pos": 29,
+   "n": 226,
+   "top": 71,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 6.2,
+   "pos": 62,
+   "n": 190,
+   "top": 38,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": 48.4,
+   "pos": 86,
+   "n": 229,
+   "top": 14,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

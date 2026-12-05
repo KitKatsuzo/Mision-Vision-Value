@@ -1,0 +1,63 @@
+{
+ "edinet": "E02163",
+ "name": "マツダ株式会社",
+ "kana": "マツダカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "7261",
+ "jcn": "3240001036223",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDZ1",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 22857.0,
+  "age": 42.5,
+  "tenure": 17.7,
+  "salary": 7112000.0,
+  "female_mgr": 5.8,
+  "roe": 1.9,
+  "equity_ratio": 42.5,
+  "revenue": 4918172000000.0,
+  "growth": 57.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDZ1",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7112000.0,
+   "pos": 64,
+   "n": 78,
+   "top": 36,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 17.7,
+   "pos": 59,
+   "n": 78,
+   "top": 41,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 5.8,
+   "pos": 76,
+   "n": 71,
+   "top": 24,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 57.6,
+   "pos": 84,
+   "n": 78,
+   "top": 16,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

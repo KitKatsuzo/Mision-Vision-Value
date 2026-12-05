@@ -1,0 +1,63 @@
+{
+ "edinet": "E36667",
+ "name": "株式会社エータイ",
+ "kana": "カブシキガイシャエータイ",
+ "industry": "サービス業",
+ "sec": "369A",
+ "jcn": "3011101038066",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZK71",
+  "submitted": "2026-11-26"
+ },
+ "metrics": {
+  "employees": 55.0,
+  "age": 40.6,
+  "tenure": 5.0,
+  "salary": 7347013.0,
+  "female_mgr": 7.1,
+  "roe": 17.4,
+  "equity_ratio": 81.4,
+  "revenue": 3440171000.0,
+  "growth": 93.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZK71",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7347013.0,
+   "pos": 81,
+   "n": 550,
+   "top": 19,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 5.0,
+   "pos": 35,
+   "n": 550,
+   "top": 65,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 7.1,
+   "pos": 15,
+   "n": 444,
+   "top": 85,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 93.0,
+   "pos": 75,
+   "n": 555,
+   "top": 25,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

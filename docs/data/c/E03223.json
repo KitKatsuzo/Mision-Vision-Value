@@ -1,0 +1,63 @@
+{
+ "edinet": "E03223",
+ "name": "株式会社大庄",
+ "kana": "カブシキガイシャダイショウ",
+ "industry": "小売業",
+ "sec": "9979",
+ "jcn": "2010801006663",
+ "latest": {
+  "end": "2026-08-31",
+  "doc": "S100ZDVV",
+  "submitted": "2026-11-20"
+ },
+ "metrics": {
+  "employees": 922.0,
+  "age": 48.1,
+  "tenure": 15.6,
+  "salary": 5000000.0,
+  "female_mgr": 8.8,
+  "roe": 3.5,
+  "equity_ratio": 40.7,
+  "revenue": 53088000000.0,
+  "growth": 48.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZDVV",
+  "end": "2026-08-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5000000.0,
+   "pos": 32,
+   "n": 312,
+   "top": 68,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 15.6,
+   "pos": 78,
+   "n": 312,
+   "top": 22,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 8.8,
+   "pos": 37,
+   "n": 289,
+   "top": 63,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 48.3,
+   "pos": 64,
+   "n": 314,
+   "top": 36,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

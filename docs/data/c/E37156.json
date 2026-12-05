@@ -1,0 +1,63 @@
+{
+ "edinet": "E37156",
+ "name": "湖北工業株式会社",
+ "kana": "コホクコウギョウカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "6524",
+ "jcn": "9160001007235",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XT3K",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 160.0,
+  "age": 44.7,
+  "tenure": 12.6,
+  "salary": 7139000.0,
+  "female_mgr": 6.5,
+  "roe": 12.8,
+  "equity_ratio": 82.8,
+  "revenue": 17454000000.0,
+  "growth": 19.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XT3K",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7139000.0,
+   "pos": 53,
+   "n": 226,
+   "top": 47,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 12.6,
+   "pos": 19,
+   "n": 226,
+   "top": 81,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 6.5,
+   "pos": 66,
+   "n": 190,
+   "top": 34,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": 19.4,
+   "pos": 48,
+   "n": 229,
+   "top": 52,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

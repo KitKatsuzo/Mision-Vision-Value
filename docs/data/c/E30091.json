@@ -1,0 +1,62 @@
+{
+ "edinet": "E30091",
+ "name": "株式会社ホットリンク",
+ "kana": "カブシキガイシャホットリンク",
+ "industry": "サービス業",
+ "sec": "3680",
+ "jcn": "6010001104149",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XTX2",
+  "submitted": "2026-03-26"
+ },
+ "metrics": {
+  "employees": 119.0,
+  "age": 34.0,
+  "tenure": 3.7,
+  "salary": 5716000.0,
+  "female_mgr": 34.0,
+  "equity_ratio": 260.53,
+  "revenue": 3651137000.0,
+  "growth": -44.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XTX2",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5716000.0,
+   "pos": 45,
+   "n": 550,
+   "top": 55,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 3.7,
+   "pos": 19,
+   "n": 550,
+   "top": 81,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 34.0,
+   "pos": 81,
+   "n": 444,
+   "top": 19,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": -44.4,
+   "pos": 3,
+   "n": 555,
+   "top": 97,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

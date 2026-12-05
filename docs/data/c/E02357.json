@@ -1,0 +1,62 @@
+{
+ "edinet": "E02357",
+ "name": "株式会社ジャパン・ティッシュエンジニアリング",
+ "kana": "カブシキガイシャジャパンティッシュエンジニアリング",
+ "industry": "精密機器",
+ "sec": "7774",
+ "jcn": "4180301011063",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YDBW",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 200.0,
+  "age": 39.7,
+  "tenure": 12.0,
+  "salary": 6112834.0,
+  "female_mgr": 36.4,
+  "equity_ratio": 89.6,
+  "revenue": 2182745000.0,
+  "growth": 3.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YDBW",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6112834.0,
+   "pos": 24,
+   "n": 50,
+   "top": 76,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 12.0,
+   "pos": 38,
+   "n": 50,
+   "top": 62,
+   "avg": 12.7
+  },
+  "female_mgr": {
+   "value": 36.4,
+   "pos": 95,
+   "n": 42,
+   "top": 5,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 3.8,
+   "pos": 10,
+   "n": 50,
+   "top": 90,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

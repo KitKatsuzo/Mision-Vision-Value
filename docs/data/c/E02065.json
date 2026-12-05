@@ -1,0 +1,63 @@
+{
+ "edinet": "E02065",
+ "name": "株式会社ＯＳＧコーポレーション",
+ "kana": "カブシキガイシャオーエスジーコーポレーション",
+ "industry": "電気機器",
+ "sec": "6757",
+ "jcn": "3120001061514",
+ "latest": {
+  "end": "2026-01-31",
+  "doc": "S100Y0OW",
+  "submitted": "2026-04-24"
+ },
+ "metrics": {
+  "employees": 201.0,
+  "age": 40.0,
+  "tenure": 13.0,
+  "salary": 5205000.0,
+  "female_mgr": 17.9,
+  "roe": 4.2,
+  "equity_ratio": 38.4,
+  "revenue": 8185210000.0,
+  "growth": -17.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y0OW",
+  "end": "2026-01-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5205000.0,
+   "pos": 6,
+   "n": 226,
+   "top": 94,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 13.0,
+   "pos": 23,
+   "n": 226,
+   "top": 77,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 17.9,
+   "pos": 97,
+   "n": 190,
+   "top": 3,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": -17.0,
+   "pos": 10,
+   "n": 229,
+   "top": 90,
+   "avg": 47.8
+  }
+ },
+ "check": {}
+}

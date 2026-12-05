@@ -1,0 +1,55 @@
+{
+ "edinet": "E33040",
+ "name": "テモナ株式会社",
+ "kana": "テモナカブシキガイシャ",
+ "industry": "情報・通信業",
+ "sec": "3985",
+ "jcn": "4010601036512",
+ "latest": {
+  "end": "2025-09-30",
+  "doc": "S100XBTL",
+  "submitted": "2025-12-22"
+ },
+ "metrics": {
+  "employees": 69.0,
+  "age": 33.13,
+  "tenure": 4.41,
+  "salary": 5342000000.0,
+  "roe": 10.5,
+  "equity_ratio": 42.0,
+  "revenue": 1832558000.0,
+  "growth": -23.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XBTL",
+  "end": "2025-09-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5342000000.0,
+   "pos": 100,
+   "n": 598,
+   "top": 1,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 4.41,
+   "pos": 31,
+   "n": 598,
+   "top": 69,
+   "avg": 7.3
+  },
+  "growth": {
+   "value": -23.8,
+   "pos": 7,
+   "n": 605,
+   "top": 93,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

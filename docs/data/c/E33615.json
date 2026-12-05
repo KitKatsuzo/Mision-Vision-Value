@@ -1,0 +1,63 @@
+{
+ "edinet": "E33615",
+ "name": "株式会社ジーニー",
+ "kana": "カブシキガイシャジーニー",
+ "industry": "情報・通信業",
+ "sec": "6562",
+ "jcn": "7010401087406",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YNBB",
+  "submitted": "2026-06-30"
+ },
+ "metrics": {
+  "employees": 460.0,
+  "age": 32.9,
+  "tenure": 2.9,
+  "salary": 6783000.0,
+  "female_mgr": 8.1,
+  "roe": 9.8,
+  "equity_ratio": 479.0,
+  "revenue": 13376857000.0,
+  "growth": -7.1
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YNBB",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6783000.0,
+   "pos": 58,
+   "n": 598,
+   "top": 42,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 2.9,
+   "pos": 9,
+   "n": 598,
+   "top": 91,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 8.1,
+   "pos": 20,
+   "n": 425,
+   "top": 80,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": -7.1,
+   "pos": 12,
+   "n": 605,
+   "top": 88,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

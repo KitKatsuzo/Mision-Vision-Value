@@ -1,0 +1,63 @@
+{
+ "edinet": "E31065",
+ "name": "イーレックス株式会社",
+ "kana": "イーレックスカブシキガイシャ",
+ "industry": "電気・ガス業",
+ "sec": "9517",
+ "jcn": "2010001066839",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YKV1",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 185.0,
+  "age": 38.9,
+  "tenure": 4.9,
+  "salary": 8857104.0,
+  "female_mgr": 7.0,
+  "roe": 7.9,
+  "equity_ratio": 902.11,
+  "revenue": 169170000000.0,
+  "growth": -26.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YKV1",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8857104.0,
+   "pos": 72,
+   "n": 26,
+   "top": 28,
+   "avg": 8316280.6
+  },
+  "tenure": {
+   "value": 4.9,
+   "pos": 12,
+   "n": 26,
+   "top": 88,
+   "avg": 15.7
+  },
+  "female_mgr": {
+   "value": 7.0,
+   "pos": 65,
+   "n": 24,
+   "top": 35,
+   "avg": 7.0
+  },
+  "growth": {
+   "value": -26.6,
+   "pos": 0,
+   "n": 26,
+   "top": 100,
+   "avg": 54.4
+  }
+ },
+ "check": {}
+}

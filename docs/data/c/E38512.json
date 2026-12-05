@@ -1,0 +1,63 @@
+{
+ "edinet": "E38512",
+ "name": "日本システムバンク株式会社",
+ "kana": "ニホンシステムバンクカブシキガイシャ",
+ "industry": "不動産業",
+ "sec": "5530",
+ "jcn": "8210001002628",
+ "latest": {
+  "end": "2026-06-30",
+  "doc": "S100Z3PM",
+  "submitted": "2026-09-24"
+ },
+ "metrics": {
+  "employees": 180.0,
+  "age": 44.1,
+  "tenure": 11.4,
+  "salary": 5054150.0,
+  "female_mgr": 14.7,
+  "roe": 11.8,
+  "equity_ratio": 37.0,
+  "revenue": 8094455000.0,
+  "growth": 19.5
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Z3PM",
+  "end": "2026-06-30"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5054150.0,
+   "pos": 12,
+   "n": 129,
+   "top": 88,
+   "avg": 74006137.7
+  },
+  "tenure": {
+   "value": 11.4,
+   "pos": 86,
+   "n": 129,
+   "top": 14,
+   "avg": 7.1
+  },
+  "female_mgr": {
+   "value": 14.7,
+   "pos": 68,
+   "n": 86,
+   "top": 32,
+   "avg": 14.5
+  },
+  "growth": {
+   "value": 19.5,
+   "pos": 27,
+   "n": 128,
+   "top": 73,
+   "avg": 115.0
+  }
+ },
+ "check": {}
+}

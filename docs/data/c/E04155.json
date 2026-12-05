@@ -1,0 +1,63 @@
+{
+ "edinet": "E04155",
+ "name": "新潟交通株式会社",
+ "kana": "ニイガタコウツウカブシキガイシャ",
+ "industry": "陸運業",
+ "sec": "9017",
+ "jcn": "7110001003728",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YI97",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 551.0,
+  "age": 48.4,
+  "tenure": 15.6,
+  "salary": 4400547.0,
+  "female_mgr": 10.4,
+  "roe": 5.9,
+  "equity_ratio": 35.5,
+  "revenue": 20331972000.0,
+  "growth": 40.8
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YI97",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4400547.0,
+   "pos": 0,
+   "n": 61,
+   "top": 100,
+   "avg": 6686830.6
+  },
+  "tenure": {
+   "value": 15.6,
+   "pos": 53,
+   "n": 61,
+   "top": 47,
+   "avg": 15.3
+  },
+  "female_mgr": {
+   "value": 10.4,
+   "pos": 85,
+   "n": 55,
+   "top": 15,
+   "avg": 7.2
+  },
+  "growth": {
+   "value": 40.8,
+   "pos": 73,
+   "n": 61,
+   "top": 27,
+   "avg": 32.7
+  }
+ },
+ "check": {}
+}

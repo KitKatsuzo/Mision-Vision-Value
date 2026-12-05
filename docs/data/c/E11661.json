@@ -1,0 +1,63 @@
+{
+ "edinet": "E11661",
+ "name": "フリュー株式会社",
+ "kana": "フリューカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6238",
+ "jcn": "3011001049510",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFJB",
+  "submitted": "2026-06-22"
+ },
+ "metrics": {
+  "employees": 512.0,
+  "age": 38.0,
+  "tenure": 9.0,
+  "salary": 6814823.0,
+  "female_mgr": 31.8,
+  "roe": 8.9,
+  "equity_ratio": 77.9,
+  "revenue": 44767484000.0,
+  "growth": 31.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFJB",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6814823.0,
+   "pos": 45,
+   "n": 210,
+   "top": 55,
+   "avg": 7277265.8
+  },
+  "tenure": {
+   "value": 9.0,
+   "pos": 5,
+   "n": 210,
+   "top": 95,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 31.8,
+   "pos": 99,
+   "n": 172,
+   "top": 1,
+   "avg": 5.3
+  },
+  "growth": {
+   "value": 31.4,
+   "pos": 60,
+   "n": 210,
+   "top": 40,
+   "avg": 29.9
+  }
+ },
+ "check": {}
+}

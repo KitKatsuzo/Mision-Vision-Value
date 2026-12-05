@@ -1,0 +1,63 @@
+{
+ "edinet": "E02438",
+ "name": "株式会社マルゼン",
+ "kana": "カブシキガイシャマルゼン",
+ "industry": "金属製品",
+ "sec": "5982",
+ "jcn": "3010501014528",
+ "latest": {
+  "end": "2026-02-28",
+  "doc": "S100Y6B9",
+  "submitted": "2026-05-26"
+ },
+ "metrics": {
+  "employees": 842.0,
+  "age": 40.0,
+  "tenure": 14.0,
+  "salary": 6757746.0,
+  "female_mgr": 0.0,
+  "roe": 10.4,
+  "equity_ratio": 70.1,
+  "revenue": 66782423000.0,
+  "growth": 26.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100Y6B9",
+  "end": "2026-02-28"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6757746.0,
+   "pos": 72,
+   "n": 88,
+   "top": 28,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 14.0,
+   "pos": 21,
+   "n": 88,
+   "top": 79,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 6,
+   "n": 71,
+   "top": 94,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 26.4,
+   "pos": 70,
+   "n": 88,
+   "top": 30,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

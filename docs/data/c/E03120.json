@@ -1,0 +1,54 @@
+{
+ "edinet": "E03120",
+ "name": "株式会社コメリ",
+ "kana": "カブシキガイシャコメリ",
+ "industry": "小売業",
+ "sec": "8218",
+ "jcn": "9110001002050",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJBF",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 3432.0,
+  "age": 38.9,
+  "tenure": 13.0,
+  "salary": 4901289.0,
+  "female_mgr": 22.3,
+  "roe": 5.8,
+  "equity_ratio": 65.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJBF",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4901289.0,
+   "pos": 28,
+   "n": 312,
+   "top": 72,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 13.0,
+   "pos": 63,
+   "n": 312,
+   "top": 37,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 22.3,
+   "pos": 77,
+   "n": 289,
+   "top": 23,
+   "avg": 16.1
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E33834",
+ "name": "信和株式会社",
+ "kana": "シンワカブシキガイシャ",
+ "industry": "金属製品",
+ "sec": "3447",
+ "jcn": "9010001162433",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YJZ0",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 145.0,
+  "age": 42.2,
+  "tenure": 10.2,
+  "salary": 5598000.0,
+  "female_mgr": 7.3,
+  "roe": 10.5,
+  "equity_ratio": 1247.22,
+  "revenue": 20138628000.0,
+  "growth": 25.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YJZ0",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5598000.0,
+   "pos": 22,
+   "n": 88,
+   "top": 78,
+   "avg": 6420152.3
+  },
+  "tenure": {
+   "value": 10.2,
+   "pos": 8,
+   "n": 88,
+   "top": 92,
+   "avg": 15.8
+  },
+  "female_mgr": {
+   "value": 7.3,
+   "pos": 82,
+   "n": 71,
+   "top": 18,
+   "avg": 4.1
+  },
+  "growth": {
+   "value": 25.4,
+   "pos": 69,
+   "n": 88,
+   "top": 31,
+   "avg": 158.6
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E32119",
+ "name": "株式会社ブラス",
+ "kana": "カブシキガイシャブラス",
+ "industry": "サービス業",
+ "sec": "2424",
+ "jcn": "5180001085084",
+ "latest": {
+  "end": "2026-07-31",
+  "doc": "S100ZA1V",
+  "submitted": "2026-10-27"
+ },
+ "metrics": {
+  "employees": 560.0,
+  "age": 28.7,
+  "tenure": 5.9,
+  "salary": 4266000.0,
+  "female_mgr": 28.7,
+  "roe": 6.2,
+  "equity_ratio": 33.3,
+  "revenue": 14315497000.0,
+  "growth": 25.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100ZA1V",
+  "end": "2026-07-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4266000.0,
+   "pos": 9,
+   "n": 550,
+   "top": 91,
+   "avg": 38850768.4
+  },
+  "tenure": {
+   "value": 5.9,
+   "pos": 45,
+   "n": 550,
+   "top": 55,
+   "avg": 7.5
+  },
+  "female_mgr": {
+   "value": 28.7,
+   "pos": 74,
+   "n": 444,
+   "top": 26,
+   "avg": 22.6
+  },
+  "growth": {
+   "value": 25.4,
+   "pos": 36,
+   "n": 555,
+   "top": 64,
+   "avg": 152.0
+  }
+ },
+ "check": {}
+}

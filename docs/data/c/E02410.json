@@ -1,0 +1,63 @@
+{
+ "edinet": "E02410",
+ "name": "理想科学工業株式会社",
+ "kana": "リソウカガクコウギョウカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6413",
+ "jcn": "9010401031452",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YE4Y",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 1529.0,
+  "age": 45.8,
+  "tenure": 22.1,
+  "salary": 8520952.0,
+  "female_mgr": 5.4,
+  "roe": 6.5,
+  "equity_ratio": 72.3,
+  "revenue": 78990000000.0,
+  "growth": 14.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YE4Y",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 8520952.0,
+   "pos": 87,
+   "n": 210,
+   "top": 13,
+   "avg": 7277265.8
+  },
+  "tenure": {
+   "value": 22.1,
+   "pos": 98,
+   "n": 210,
+   "top": 2,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 5.4,
+   "pos": 69,
+   "n": 172,
+   "top": 31,
+   "avg": 5.3
+  },
+  "growth": {
+   "value": 14.0,
+   "pos": 36,
+   "n": 210,
+   "top": 64,
+   "avg": 29.9
+  }
+ },
+ "check": {}
+}

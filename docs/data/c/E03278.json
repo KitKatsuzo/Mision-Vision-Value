@@ -1,0 +1,62 @@
+{
+ "edinet": "E03278",
+ "name": "マルシェ株式会社",
+ "kana": "マルシェカブシキガイシャ",
+ "industry": "小売業",
+ "sec": "7524",
+ "jcn": "2120001013697",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YML0",
+  "submitted": "2026-06-29"
+ },
+ "metrics": {
+  "employees": 127.0,
+  "age": 41.0,
+  "tenure": 11.0,
+  "salary": 4594304.0,
+  "female_mgr": 14.2,
+  "equity_ratio": 24.5,
+  "revenue": 4767664000.0,
+  "growth": 81.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YML0",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 4594304.0,
+   "pos": 20,
+   "n": 312,
+   "top": 80,
+   "avg": 5770638.0
+  },
+  "tenure": {
+   "value": 11.0,
+   "pos": 51,
+   "n": 312,
+   "top": 49,
+   "avg": 11.3
+  },
+  "female_mgr": {
+   "value": 14.2,
+   "pos": 56,
+   "n": 289,
+   "top": 44,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 81.4,
+   "pos": 78,
+   "n": 314,
+   "top": 22,
+   "avg": 56.5
+  }
+ },
+ "check": {}
+}

@@ -1,0 +1,63 @@
+{
+ "edinet": "E02183",
+ "name": "株式会社ユニバンス",
+ "kana": "カブシキガイシャユニバンス",
+ "industry": "輸送用機器",
+ "sec": "7254",
+ "jcn": "2080401006066",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YFXP",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 817.0,
+  "age": 45.4,
+  "tenure": 21.4,
+  "salary": 6921000.0,
+  "female_mgr": 2.1,
+  "roe": 3.3,
+  "equity_ratio": 59.9,
+  "revenue": 56542577000.0,
+  "growth": 15.2
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YFXP",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6921000.0,
+   "pos": 52,
+   "n": 78,
+   "top": 48,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 21.4,
+   "pos": 95,
+   "n": 78,
+   "top": 5,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 2.1,
+   "pos": 21,
+   "n": 71,
+   "top": 79,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 15.2,
+   "pos": 18,
+   "n": 78,
+   "top": 82,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}

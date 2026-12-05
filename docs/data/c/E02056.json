@@ -1,0 +1,81 @@
+{
+ "edinet": "E02056",
+ "name": "株式会社メイコー",
+ "kana": "カブシキガイシャメイコー",
+ "industry": "電気機器",
+ "sec": "6787",
+ "jcn": "3021001027639",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YIE8",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 565.0,
+  "age": 45.58,
+  "tenure": 15.37,
+  "salary": 7131677.0,
+  "female_mgr": 0.8,
+  "roe": 16.2,
+  "equity_ratio": 40.6,
+  "revenue": 240574000000.0,
+  "growth": 59.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "モノづくりを通してお客様に最高の製品とサービスを提供し社員と社会に幸福を",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "doc": "S100YIE8",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7131677.0,
+   "pos": 52,
+   "n": 226,
+   "top": 48,
+   "avg": 7428846.2
+  },
+  "tenure": {
+   "value": 15.37,
+   "pos": 42,
+   "n": 226,
+   "top": 58,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 0.8,
+   "pos": 4,
+   "n": 190,
+   "top": 96,
+   "avg": 6.5
+  },
+  "growth": {
+   "value": 59.0,
+   "pos": 92,
+   "n": 229,
+   "top": 8,
+   "avg": 47.8
+  }
+ },
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

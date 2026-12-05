@@ -1,0 +1,63 @@
+{
+ "edinet": "E02185",
+ "name": "株式会社メタルアート",
+ "kana": "カブシキガイシャメタルアート",
+ "industry": "鉄鋼",
+ "sec": "5644",
+ "jcn": "9160001013183",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YLLM",
+  "submitted": "2026-06-26"
+ },
+ "metrics": {
+  "employees": 545.0,
+  "age": 43.7,
+  "tenure": 17.1,
+  "salary": 6147000.0,
+  "female_mgr": 5.8,
+  "roe": 10.9,
+  "equity_ratio": 56.3,
+  "revenue": 45289000000.0,
+  "growth": 29.4
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YLLM",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6147000.0,
+   "pos": 23,
+   "n": 36,
+   "top": 77,
+   "avg": 7349174.5
+  },
+  "tenure": {
+   "value": 17.1,
+   "pos": 46,
+   "n": 36,
+   "top": 54,
+   "avg": 17.3
+  },
+  "female_mgr": {
+   "value": 5.8,
+   "pos": 83,
+   "n": 30,
+   "top": 17,
+   "avg": 3.9
+  },
+  "growth": {
+   "value": 29.4,
+   "pos": 97,
+   "n": 36,
+   "top": 3,
+   "avg": 3.8
+  }
+ },
+ "check": {}
+}

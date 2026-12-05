@@ -1,0 +1,63 @@
+{
+ "edinet": "E02505",
+ "name": "豊田通商株式会社",
+ "kana": "トヨタツウショウカブシキガイシャ",
+ "industry": "卸売業",
+ "sec": "8015",
+ "jcn": "6180001031731",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YD8J",
+  "submitted": "2026-06-18"
+ },
+ "metrics": {
+  "employees": 2466.0,
+  "age": 43.0,
+  "tenure": 16.7,
+  "salary": 14213845.0,
+  "female_mgr": 9.5,
+  "roe": 12.82,
+  "equity_ratio": 2990.71,
+  "revenue": 11561935000000.0,
+  "growth": 44.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YD8J",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 14213845.0,
+   "pos": 98,
+   "n": 297,
+   "top": 2,
+   "avg": 7180000.8
+  },
+  "tenure": {
+   "value": 16.7,
+   "pos": 82,
+   "n": 296,
+   "top": 18,
+   "avg": 13.1
+  },
+  "female_mgr": {
+   "value": 9.5,
+   "pos": 59,
+   "n": 236,
+   "top": 41,
+   "avg": 10.3
+  },
+  "growth": {
+   "value": 44.0,
+   "pos": 75,
+   "n": 296,
+   "top": 25,
+   "avg": 41.8
+  }
+ },
+ "check": {}
+}

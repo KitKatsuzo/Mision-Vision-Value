@@ -1,0 +1,63 @@
+{
+ "edinet": "E02265",
+ "name": "株式会社　島津製作所",
+ "kana": "カブシキガイシャ　シマヅセイサクショ",
+ "industry": "精密機器",
+ "sec": "7701",
+ "jcn": "6130001021068",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGJF",
+  "submitted": "2026-06-23"
+ },
+ "metrics": {
+  "employees": 3779.0,
+  "age": 43.9,
+  "tenure": 18.5,
+  "salary": 9240736.0,
+  "female_mgr": 5.7,
+  "roe": 11.4,
+  "equity_ratio": 76.6,
+  "revenue": 560728000000.0,
+  "growth": 31.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGJF",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 9240736.0,
+   "pos": 82,
+   "n": 50,
+   "top": 18,
+   "avg": 167847856.6
+  },
+  "tenure": {
+   "value": 18.5,
+   "pos": 90,
+   "n": 50,
+   "top": 10,
+   "avg": 12.7
+  },
+  "female_mgr": {
+   "value": 5.7,
+   "pos": 29,
+   "n": 42,
+   "top": 71,
+   "avg": 12.7
+  },
+  "growth": {
+   "value": 31.0,
+   "pos": 49,
+   "n": 50,
+   "top": 51,
+   "avg": 237.8
+  }
+ },
+ "check": {}
+}

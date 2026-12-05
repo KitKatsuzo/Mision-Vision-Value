@@ -1,0 +1,63 @@
+{
+ "edinet": "E35466",
+ "name": "コンピューターマネージメント株式会社",
+ "kana": "コンピューターマネージメントカブシキカイシャ",
+ "industry": "情報・通信業",
+ "sec": "4491",
+ "jcn": "8120001028938",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YGM1",
+  "submitted": "2026-06-24"
+ },
+ "metrics": {
+  "employees": 734.0,
+  "age": 38.9,
+  "tenure": 7.9,
+  "salary": 5387271.0,
+  "female_mgr": 10.5,
+  "roe": 13.2,
+  "equity_ratio": 72.5,
+  "revenue": 8235420000.0,
+  "growth": 26.9
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YGM1",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 5387271.0,
+   "pos": 15,
+   "n": 598,
+   "top": 85,
+   "avg": 15845666.4
+  },
+  "tenure": {
+   "value": 7.9,
+   "pos": 65,
+   "n": 598,
+   "top": 35,
+   "avg": 7.3
+  },
+  "female_mgr": {
+   "value": 10.5,
+   "pos": 31,
+   "n": 425,
+   "top": 69,
+   "avg": 17.1
+  },
+  "growth": {
+   "value": 26.9,
+   "pos": 34,
+   "n": 605,
+   "top": 66,
+   "avg": 483.0
+  }
+ },
+ "check": {}
+}

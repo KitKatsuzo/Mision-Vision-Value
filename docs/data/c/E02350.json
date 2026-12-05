@@ -1,0 +1,63 @@
+{
+ "edinet": "E02350",
+ "name": "タツモ株式会社",
+ "kana": "タツモカブシキガイシャ",
+ "industry": "機械",
+ "sec": "6266",
+ "jcn": "6260001018266",
+ "latest": {
+  "end": "2025-12-31",
+  "doc": "S100XS15",
+  "submitted": "2026-03-23"
+ },
+ "metrics": {
+  "employees": 449.0,
+  "age": 43.0,
+  "tenure": 15.0,
+  "salary": 6949297.0,
+  "female_mgr": 5.1,
+  "roe": 14.0,
+  "equity_ratio": 56.6,
+  "revenue": 35428641000.0,
+  "growth": 61.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100XS15",
+  "end": "2025-12-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 6949297.0,
+   "pos": 52,
+   "n": 210,
+   "top": 48,
+   "avg": 7277265.8
+  },
+  "tenure": {
+   "value": 15.0,
+   "pos": 41,
+   "n": 210,
+   "top": 59,
+   "avg": 15.5
+  },
+  "female_mgr": {
+   "value": 5.1,
+   "pos": 68,
+   "n": 172,
+   "top": 32,
+   "avg": 5.3
+  },
+  "growth": {
+   "value": 61.0,
+   "pos": 87,
+   "n": 210,
+   "top": 13,
+   "avg": 29.9
+  }
+ },
+ "check": {}
+}

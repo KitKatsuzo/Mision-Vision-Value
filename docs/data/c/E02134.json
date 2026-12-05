@@ -1,0 +1,63 @@
+{
+ "edinet": "E02134",
+ "name": "日本車輌製造株式会社",
+ "kana": "ニッポンシャリョウセイゾウカブシキガイシャ",
+ "industry": "輸送用機器",
+ "sec": "7102",
+ "jcn": "4180001022575",
+ "latest": {
+  "end": "2026-03-31",
+  "doc": "S100YK10",
+  "submitted": "2026-06-25"
+ },
+ "metrics": {
+  "employees": 2061.0,
+  "age": 40.3,
+  "tenure": 16.1,
+  "salary": 7026000.0,
+  "female_mgr": 0.3,
+  "roe": 15.88,
+  "equity_ratio": 53.9,
+  "revenue": 99971000000.0,
+  "growth": 6.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [],
+  "by": "none",
+  "doc": "S100YK10",
+  "end": "2026-03-31"
+ },
+ "updated": "2026-12-05",
+ "bench": {
+  "salary": {
+   "value": 7026000.0,
+   "pos": 60,
+   "n": 78,
+   "top": 40,
+   "avg": 88739922.3
+  },
+  "tenure": {
+   "value": 16.1,
+   "pos": 38,
+   "n": 78,
+   "top": 62,
+   "avg": 16.7
+  },
+  "female_mgr": {
+   "value": 0.3,
+   "pos": 4,
+   "n": 71,
+   "top": 96,
+   "avg": 4.5
+  },
+  "growth": {
+   "value": 6.3,
+   "pos": 9,
+   "n": 78,
+   "top": 91,
+   "avg": 42.2
+  }
+ },
+ "check": {}
+}
