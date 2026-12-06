@@ -16,6 +16,7 @@
   "tenure": 12.7,
   "salary": 5853004.0,
   "female_mgr": 8.3,
+  "male_leave": 75.0,
   "roe": 9.54,
   "equity_ratio": 44.3,
   "revenue": 36151700000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "信用第一",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTPB",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5853004.0,
@@ -50,6 +58,13 @@
    "n": 129,
    "top": 11,
    "avg": 4.6
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 50,
+   "n": 127,
+   "top": 50,
+   "avg": 71.1
   },
   "growth": {
    "value": 37.1,

@@ -16,6 +16,7 @@
   "tenure": 7.3,
   "salary": 5934401.0,
   "female_mgr": 16.7,
+  "male_leave": 100.0,
   "roe": 16.5,
   "equity_ratio": 56.7,
   "revenue": 51924832000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "テクノロジー",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "やる気こそ会社発展の原動力",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "４つのシンカ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "バリューチェーン・シナリオプランニング",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ムダ・ムリ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "実績に対し、適切な利益配分がされなくてはならない",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHC7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5934401.0,
@@ -50,6 +83,13 @@
    "n": 289,
    "top": 36,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
   },
   "growth": {
    "value": 19.5,

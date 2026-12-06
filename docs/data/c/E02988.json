@@ -16,6 +16,7 @@
   "tenure": 8.9,
   "salary": 4217000.0,
   "female_mgr": 8.2,
+  "male_leave": 96.3,
   "roe": 4.8,
   "equity_ratio": 53.8,
   "revenue": 38574085000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "常識を壊し、新たな価値と感動を生む。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XLTO",
   "end": "2025-11-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4217000.0,
@@ -50,6 +58,13 @@
    "n": 236,
    "top": 48,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 96.3,
+   "pos": 67,
+   "n": 222,
+   "top": 33,
+   "avg": 69.6
   },
   "growth": {
    "value": 45.2,

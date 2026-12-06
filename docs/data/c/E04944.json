@@ -16,6 +16,7 @@
   "tenure": 9.6,
   "salary": 4531559.0,
   "female_mgr": 7.4,
+  "male_leave": 84.6,
   "roe": 12.4,
   "equity_ratio": 57.8,
   "revenue": 30944787000.0,
@@ -27,12 +28,47 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ハリマで良かった！",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "高度化、多様化する顧客ニーズにマッチしたサービス品質の向上",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人財投資",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ＤＸ・ＡＩ投資",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "戦略的な投資",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ハリマでよかった！",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y7GN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4531559.0,
@@ -55,6 +91,13 @@
    "top": 83,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 84.6,
+   "pos": 61,
+   "n": 407,
+   "top": 39,
+   "avg": 69.3
+  },
   "growth": {
    "value": 23.8,
    "pos": 34,
@@ -63,5 +106,39 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "7.4%",
+     "avg": "22.6%",
+     "pos": 17,
+     "n": 444,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "84.6%",
+     "avg": "69.3%",
+     "pos": 61,
+     "n": 407,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

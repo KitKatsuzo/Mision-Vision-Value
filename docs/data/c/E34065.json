@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 3503.0,
   "female_mgr": 5.0,
+  "male_leave": 83.3,
   "roe": 1.71,
   "equity_ratio": 16.7,
   "revenue": 96768000000.0,
@@ -20,12 +21,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "車と家を地球環境に資するものづくりでつなぐ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ものづくり",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLYF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 5.0,
@@ -33,6 +48,13 @@
    "n": 190,
    "top": 52,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 54,
+   "n": 187,
+   "top": 46,
+   "avg": 77.9
   },
   "growth": {
    "value": 26.9,
@@ -42,5 +64,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

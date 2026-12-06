@@ -16,6 +16,7 @@
   "tenure": 17.9,
   "salary": 7512000.0,
   "female_mgr": 2.0,
+  "male_leave": 22.2,
   "roe": 11.3,
   "equity_ratio": 56.2,
   "revenue": 45797000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "３カ年経営計画（２０２５～２０２７）",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y9NL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7512000.0,
@@ -50,6 +58,13 @@
    "n": 129,
    "top": 73,
    "avg": 4.6
+  },
+  "male_leave": {
+   "value": 22.2,
+   "pos": 8,
+   "n": 127,
+   "top": 92,
+   "avg": 71.1
   },
   "growth": {
    "value": 23.1,

@@ -21,12 +21,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "教えたいと教わりたいをていねいに紡ぐ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "さらに、もっとおもしろいことはできないかを考える前向きな姿勢（and play it all）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "顧客生涯価値）の向上を目指すとともに、学習塾市場を中心とした顧客基盤の拡張を推進してまいります。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YSR5",
   "end": "2026-04-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4590000.0,
@@ -50,5 +70,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 16.2,
   "salary": 8593782.0,
   "female_mgr": 4.4,
+  "male_leave": 90.0,
   "roe": 18.2,
   "equity_ratio": 57.5,
   "revenue": 84240000000.0,
@@ -27,12 +28,55 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "三菱化工機グループ2050経営ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "経営ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "CO2・気候変動",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "資源循環",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "GX事業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "持続可能な発展に挑戦し、快適な社会を実現",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "モノづくりに根ざした確かな技術と徹底した品質管理に基づく高品質な製品・設備を提供し社会の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK3Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8593782.0,
@@ -55,6 +99,13 @@
    "top": 43,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 66,
+   "n": 179,
+   "top": 34,
+   "avg": 77.0
+  },
   "growth": {
    "value": 85.4,
    "pos": 94,
@@ -63,5 +114,31 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "85.4%",
+     "avg": "29.9%",
+     "pos": 94,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

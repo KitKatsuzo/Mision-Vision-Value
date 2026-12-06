@@ -16,6 +16,7 @@
   "tenure": 5.9,
   "salary": 5514000.0,
   "female_mgr": 48.7,
+  "male_leave": 20.0,
   "roe": 25.7,
   "equity_ratio": 59.8,
   "revenue": 18646255000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "いい仕事・いい人生",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XBEJ",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5514000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 9,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 20.0,
+   "pos": 10,
+   "n": 407,
+   "top": 90,
+   "avg": 69.3
   },
   "growth": {
    "value": 97.6,

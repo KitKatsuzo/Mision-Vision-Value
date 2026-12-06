@@ -15,6 +15,7 @@
   "age": 41.6,
   "tenure": 19.5,
   "salary": 9970353.0,
+  "male_leave": 66.8,
   "roe": 11.0,
   "equity_ratio": 72.4,
   "revenue": 750742000000.0,
@@ -22,12 +23,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "環境に優しい、持続可能な、より良い社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFY8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9970353.0,
@@ -43,6 +53,13 @@
    "top": 5,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 66.8,
+   "pos": 38,
+   "n": 127,
+   "top": 62,
+   "avg": 71.1
+  },
   "growth": {
    "value": 32.5,
    "pos": 58,
@@ -51,5 +68,10 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

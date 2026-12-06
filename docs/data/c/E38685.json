@@ -16,6 +16,7 @@
   "tenure": 5.22,
   "salary": 4307495.0,
   "female_mgr": 0.0,
+  "male_leave": 92.9,
   "roe": 16.3,
   "equity_ratio": 67.6,
   "revenue": 4629119000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ユニークであれ。革新的であれ。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "すべての企業とITを近づけ、社会の推進力を生み出す",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "行動理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "s）が運営する就労支援事業においては、継続的なコスト管理と全社的な運営体制の最適化",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKIG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4307495.0,
@@ -51,6 +78,13 @@
    "top": 99,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 92.9,
+   "pos": 61,
+   "n": 377,
+   "top": 39,
+   "avg": 78.7
+  },
   "growth": {
    "value": 36.9,
    "pos": 44,
@@ -59,5 +93,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "36.9%",
+     "avg": "483%",
+     "pos": 44,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

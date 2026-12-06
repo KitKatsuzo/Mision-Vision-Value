@@ -22,12 +22,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界にチャレンジするインターネットサービスを創る",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XCQC",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6547000.0,
@@ -51,5 +60,23 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-62.1%",
+     "avg": "483%",
+     "pos": 1,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

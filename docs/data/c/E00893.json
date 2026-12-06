@@ -16,6 +16,7 @@
   "tenure": 18.4,
   "salary": 8787000.0,
   "female_mgr": 4.9,
+  "male_leave": 65.7,
   "roe": 11.1,
   "equity_ratio": 37.4,
   "revenue": 589795000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "塗料で人を幸せにする",
+    "kind": "ミッション",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "KP way",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "利益と公正",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ミッション・ビジョン・バリュー",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHKQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8787000.0,
@@ -51,6 +76,13 @@
    "top": 68,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 65.7,
+   "pos": 22,
+   "n": 171,
+   "top": 78,
+   "avg": 78.6
+  },
   "growth": {
    "value": 40.7,
    "pos": 86,
@@ -59,5 +91,35 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.4年",
+     "avg": "15年",
+     "pos": 85,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "879万円",
+     "avg": "719万円",
+     "pos": 92,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

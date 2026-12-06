@@ -15,6 +15,7 @@
   "age": 28.0,
   "tenure": 3.3,
   "salary": 4132000.0,
+  "male_leave": 78.3,
   "roe": 40.0,
   "equity_ratio": 247.44,
   "revenue": 17423340000.0,
@@ -22,12 +23,30 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新たなITサービスの誕生と成長をネットワークインフラの側面から支え、社会の発展へ寄与する。",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "新たなITサービスの誕生と成長をネットワークインフラの側面から支え、社会の発展へ寄与します。",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6J0",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4132000.0,
@@ -43,6 +62,13 @@
    "top": 85,
    "avg": 7.3
   },
+  "male_leave": {
+   "value": 78.3,
+   "pos": 41,
+   "n": 377,
+   "top": 59,
+   "avg": 78.7
+  },
   "growth": {
    "value": 344.1,
    "pos": 96,
@@ -51,5 +77,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

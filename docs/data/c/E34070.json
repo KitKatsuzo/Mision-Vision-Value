@@ -16,18 +16,31 @@
   "tenure": 2.9,
   "salary": 5427000.0,
   "female_mgr": 45.5,
+  "male_leave": 66.7,
   "equity_ratio": 53.8,
   "revenue": 2133609000.0,
   "growth": -23.0
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業・エンドユーザーの枠を超えた全ての利用者が豊かになるサービスを提供する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "観光ビジョン実現プログラム2020",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YMRC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5427000.0,
@@ -49,6 +62,13 @@
    "n": 444,
    "top": 10,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 40,
+   "n": 407,
+   "top": 60,
+   "avg": 69.3
   },
   "growth": {
    "value": -23.0,

@@ -16,6 +16,7 @@
   "tenure": 18.7,
   "salary": 6510000.0,
   "female_mgr": 4.0,
+  "male_leave": 25.0,
   "roe": 1.9,
   "equity_ratio": 75.2,
   "revenue": 14563116000.0,
@@ -23,12 +24,42 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ＣＲＥＡＴＥ―創造―",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "安全・安心なモノづくり",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＥＳＧ企業として地球環境に貢献",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会に省資源とＣＯ２削減で貢献する",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKN6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6510000.0,
@@ -51,6 +82,13 @@
    "top": 44,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 25.0,
+   "pos": 5,
+   "n": 72,
+   "top": 95,
+   "avg": 73.4
+  },
   "growth": {
    "value": -8.5,
    "pos": 1,
@@ -59,5 +97,31 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-8.5%",
+     "avg": "42.2%",
+     "pos": 1,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

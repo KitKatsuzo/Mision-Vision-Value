@@ -16,6 +16,7 @@
   "tenure": 11.9,
   "salary": 7303000.0,
   "female_mgr": 13.6,
+  "male_leave": 100.0,
   "roe": 11.26,
   "equity_ratio": 75.3,
   "revenue": 41758749000.0,
@@ -27,12 +28,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "空間に思いを馳せ、人々の笑顔を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTJA",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7303000.0,
@@ -55,6 +65,13 @@
    "top": 64,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 31.3,
    "pos": 41,
@@ -63,5 +80,23 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.3%",
+     "avg": "152%",
+     "pos": 41,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

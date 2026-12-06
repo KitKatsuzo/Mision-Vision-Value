@@ -16,6 +16,7 @@
   "tenure": 18.1,
   "salary": 7338702.0,
   "female_mgr": 3.7,
+  "male_leave": 92.6,
   "roe": 5.8,
   "equity_ratio": 54.0,
   "revenue": 223686000000.0,
@@ -27,12 +28,43 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "SOC Vision2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "SOCN2050",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "環境解決企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "脱石炭への挑戦",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "を踏まえた、人財に対する考え方の中核をなす概念です。",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH1Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7338702.0,
@@ -55,6 +87,13 @@
    "top": 62,
    "avg": 5.4
   },
+  "male_leave": {
+   "value": 92.6,
+   "pos": 71,
+   "n": 43,
+   "top": 29,
+   "avg": 74.6
+  },
   "growth": {
    "value": 21.4,
    "pos": 52,
@@ -63,5 +102,27 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.4%",
+     "avg": "22.4%",
+     "pos": 52,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

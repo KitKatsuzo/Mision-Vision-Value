@@ -16,6 +16,7 @@
   "tenure": 7.3,
   "salary": 7571000.0,
   "female_mgr": 8.8,
+  "male_leave": 41.7,
   "roe": 5.45,
   "equity_ratio": 35.55,
   "revenue": 120432000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "住生活に関するビジネスを基軸として、生活文化の向上と地球環境の保全に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全安心でサステナブルな(持続可能な)社会を創造する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFNF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7571000.0,
@@ -51,6 +69,13 @@
    "top": 44,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 41.7,
+   "pos": 21,
+   "n": 222,
+   "top": 79,
+   "avg": 69.6
+  },
   "growth": {
    "value": 7.6,
    "pos": 22,
@@ -59,5 +84,27 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7.6%",
+     "avg": "41.8%",
+     "pos": 22,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

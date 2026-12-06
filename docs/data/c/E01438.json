@@ -16,6 +16,7 @@
   "tenure": 16.2,
   "salary": 6186246.0,
   "female_mgr": 7.4,
+  "male_leave": 90.0,
   "roe": -0.03,
   "equity_ratio": 63.95,
   "revenue": 62045000000.0,
@@ -23,12 +24,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "加藤発條製作所",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "パイオラックス ウェイ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "弾性（Elasticity）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "人と社会を技術でつなぎ、心弾む未来を実現する",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "PIOLAX ESG Vision2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "エネルギー、大気への排出、廃棄物",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "安心して働ける活気ある職場づくり",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDNF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6186246.0,
@@ -51,6 +93,13 @@
    "top": 16,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 68,
+   "n": 73,
+   "top": 32,
+   "avg": 66.2
+  },
   "growth": {
    "value": 12.5,
    "pos": 45,
@@ -59,5 +108,14 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

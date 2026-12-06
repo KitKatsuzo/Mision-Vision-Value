@@ -16,6 +16,7 @@
   "tenure": 11.4,
   "salary": 4273000.0,
   "female_mgr": 0.0,
+  "male_leave": 100.0,
   "roe": 0.37,
   "equity_ratio": 77.66,
   "revenue": 8869760000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人・物・金は企業にとって限度がある。限度あるものを最高に活かすのが事業である。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZJE8",
   "end": "2026-08-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4273000.0,
@@ -50,6 +58,13 @@
    "n": 177,
    "top": 99,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
   },
   "growth": {
    "value": -17.3,

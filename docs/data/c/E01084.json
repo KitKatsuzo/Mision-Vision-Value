@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 9952943.0,
   "female_mgr": 6.0,
+  "male_leave": 98.0,
   "roe": 9.4,
   "equity_ratio": 36.0,
   "revenue": 8105891000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "責任ある変革者",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "GRIT",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "GROWTH",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "全社員の働きがい・成長実感を極限まで高める",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "真に働く",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCS3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9952943.0,
@@ -51,6 +84,13 @@
    "top": 60,
    "avg": 7.5
   },
+  "male_leave": {
+   "value": 98.0,
+   "pos": 67,
+   "n": 7,
+   "top": 33,
+   "avg": 88.6
+  },
   "growth": {
    "value": 21.2,
    "pos": 62,
@@ -59,5 +99,56 @@
    "avg": 8.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.2%",
+     "avg": "8.4%",
+     "pos": 62,
+     "n": 9,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17年",
+     "avg": "16.2年",
+     "pos": 56,
+     "n": 9,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "995万円",
+     "avg": "874万円",
+     "pos": 75,
+     "n": 9,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

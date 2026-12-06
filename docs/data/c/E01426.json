@@ -22,12 +22,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "誠実と和",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "感謝の心をもって、従業員の幸せと株主の幸せを追求し、社会の幸せに結びつけます",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "企業行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "環境方針",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ＳＤＧｓ取り組み方針",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJDZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6465343.0,
@@ -51,5 +86,47 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.4年",
+     "avg": "15.8年",
+     "pos": 75,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "647万円",
+     "avg": "642万円",
+     "pos": 61,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

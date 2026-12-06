@@ -16,6 +16,7 @@
   "tenure": 15.7,
   "salary": 6799927.0,
   "female_mgr": 5.1,
+  "male_leave": 95.2,
   "roe": 8.4,
   "equity_ratio": 85.2,
   "revenue": 40722469000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "和、信頼、技術",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "常に発展する技術者集団",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "発展の成果を社会に常に還元する企業",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK7V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6799927.0,
@@ -51,6 +74,13 @@
    "top": 89,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 95.2,
+   "pos": 62,
+   "n": 377,
+   "top": 38,
+   "avg": 78.7
+  },
   "growth": {
    "value": 20.2,
    "pos": 29,
@@ -59,5 +89,18 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

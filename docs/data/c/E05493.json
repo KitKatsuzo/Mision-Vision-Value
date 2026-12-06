@@ -16,6 +16,7 @@
   "tenure": 11.38,
   "salary": 5650241.0,
   "female_mgr": 1.84,
+  "male_leave": 60.0,
   "roe": 7.7,
   "equity_ratio": 30.9,
   "revenue": 45212000000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人材が企業力の本質である",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFC3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5650241.0,
@@ -51,6 +61,13 @@
    "top": 97,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 34,
+   "n": 407,
+   "top": 66,
+   "avg": 69.3
+  },
   "growth": {
    "value": 13.6,
    "pos": 24,
@@ -59,5 +76,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

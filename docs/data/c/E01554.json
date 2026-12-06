@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 5949000.0,
   "female_mgr": 6.1,
+  "male_leave": 86.7,
   "roe": 11.0,
   "equity_ratio": 68.0,
   "revenue": 55909000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "グループ経営ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "グループ経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "アネスト岩田フィロソフィ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF9W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5949000.0,
@@ -50,6 +68,13 @@
    "n": 172,
    "top": 25,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 86.7,
+   "pos": 58,
+   "n": 179,
+   "top": 42,
+   "avg": 77.0
   },
   "growth": {
    "value": 32.1,

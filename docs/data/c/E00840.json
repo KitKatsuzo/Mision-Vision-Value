@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 8717118.0,
   "female_mgr": 8.0,
+  "male_leave": 97.3,
   "roe": 4.0,
   "equity_ratio": 2349.17,
   "revenue": 1668754000000.0,
@@ -23,12 +24,62 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地球環境との調和の中で、材料・物質の革新と創出を通して高品質の製品とサービスを顧客に提供し、もって広く社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "環境と調和した循環型社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "®とRose",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "®とは、当社グループが目指す未来社会実現のため、提供する製品",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "®製品、QOL向上貢献価値の高いものをRose",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "®製品の売上収益比率の拡大）",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "®/ Rose",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "®製品売上収益比率、GHG排出量削減率、重大事故件数、重大な法令",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGUI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8717118.0,
@@ -51,6 +102,13 @@
    "top": 39,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 97.3,
+   "pos": 70,
+   "n": 171,
+   "top": 30,
+   "avg": 78.6
+  },
   "growth": {
    "value": 3.5,
    "pos": 22,
@@ -59,5 +117,31 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "3.5%",
+     "avg": "30.5%",
+     "pos": 22,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

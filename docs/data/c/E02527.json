@@ -16,6 +16,7 @@
   "tenure": 13.9,
   "salary": 9586150.0,
   "female_mgr": 5.1,
+  "male_leave": 31.3,
   "roe": 10.9,
   "equity_ratio": 24.7,
   "revenue": 63235000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "環境・エネルギーに強い機械総合商社",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人財方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "信頼と貢献",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "チェーン全体でのビジネス捕捉力を強化",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEID",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9586150.0,
@@ -51,6 +78,13 @@
    "top": 63,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 31.3,
+   "pos": 12,
+   "n": 222,
+   "top": 88,
+   "avg": 69.6
+  },
   "growth": {
    "value": 13.1,
    "pos": 29,
@@ -59,5 +93,14 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

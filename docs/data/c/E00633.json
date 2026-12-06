@@ -16,18 +16,48 @@
   "tenure": 16.1,
   "salary": 5440722.0,
   "female_mgr": 0.0,
+  "male_leave": 50.0,
   "equity_ratio": 55.7,
   "revenue": 15589000000.0,
   "growth": -2.7
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "行持報恩",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "伝えたい 届けたい WOOD IDEA",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Create New7 “投資を力に！成果を形に！”",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "真実と努力",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "seven philosophy（社員手帳）",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEA0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5440722.0,
@@ -50,6 +80,13 @@
    "top": 97,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 12,
+   "n": 83,
+   "top": 88,
+   "avg": 77.4
+  },
   "growth": {
    "value": -2.7,
    "pos": 17,
@@ -58,5 +95,35 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.1年",
+     "avg": "13.6年",
+     "pos": 70,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "544万円",
+     "avg": "6,879,948万円",
+     "pos": 38,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

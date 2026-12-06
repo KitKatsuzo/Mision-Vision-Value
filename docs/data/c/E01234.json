@@ -16,6 +16,7 @@
   "tenure": 17.7,
   "salary": 8019000.0,
   "female_mgr": 2.1,
+  "male_leave": 64.5,
   "roe": 4.8,
   "equity_ratio": 3690.48,
   "revenue": 304341000000.0,
@@ -28,12 +29,43 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "環境に一番やさしい鉄屋",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "国際的視野に立ち、活力に溢れ、信頼される企業体質をもとに、魅力ある商品を提供することによって社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "事業とモノづくり力の変革で収益力を向上させＥＳＧ経営を実践",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "従業員の幸せと会社の発展",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLIN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8019000.0,
@@ -56,6 +88,13 @@
    "top": 67,
    "avg": 3.9
   },
+  "male_leave": {
+   "value": 64.5,
+   "pos": 43,
+   "n": 31,
+   "top": 57,
+   "avg": 65.7
+  },
   "growth": {
    "value": 17.0,
    "pos": 81,
@@ -64,5 +103,60 @@
    "avg": 3.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17%",
+     "avg": "3.8%",
+     "pos": 81,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.7年",
+     "avg": "17.3年",
+     "pos": 50,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "802万円",
+     "avg": "735万円",
+     "pos": 80,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 7.8,
   "salary": 5188000.0,
   "female_mgr": 31.6,
+  "male_leave": 83.3,
   "roe": 12.7,
   "equity_ratio": 34.2,
   "revenue": 4475801000.0,
@@ -28,12 +29,24 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "可能性を羽ばたかせる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "強みが輝く世界をつくる",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y1BL",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5188000.0,
@@ -55,6 +68,13 @@
    "n": 444,
    "top": 22,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 59,
+   "n": 407,
+   "top": 41,
+   "avg": 69.3
   },
   "growth": {
    "value": 72.6,

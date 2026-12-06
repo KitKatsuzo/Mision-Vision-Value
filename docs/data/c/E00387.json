@@ -16,6 +16,7 @@
   "tenure": 14.6,
   "salary": 10244628.0,
   "female_mgr": 22.2,
+  "male_leave": 50.0,
   "roe": 28.5,
   "equity_ratio": 79.7,
   "revenue": 78781000000.0,
@@ -27,12 +28,58 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "喜びを創り喜びを提供する",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人様に喜んでいただく",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "感謝と報恩",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "創意と工夫",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "本氣と誠実",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "今日一人熱狂的ファンを創る",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "全員参画による超現場主義経営",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "を全従業員が理解を深め、共有化を図る目的で、経営哲学（",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCOO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10244628.0,
@@ -55,6 +102,13 @@
    "top": 9,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 15,
+   "n": 115,
+   "top": 85,
+   "avg": 81.6
+  },
   "growth": {
    "value": 144.7,
    "pos": 98,
@@ -63,5 +117,39 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.6年",
+     "avg": "14.4年",
+     "pos": 43,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,024万円",
+     "avg": "7,788万円",
+     "pos": 97,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

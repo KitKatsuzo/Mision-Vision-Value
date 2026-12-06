@@ -16,6 +16,7 @@
   "tenure": 9.56,
   "salary": 5119000.0,
   "female_mgr": 50.0,
+  "male_leave": 100.0,
   "roe": 18.3,
   "equity_ratio": 41.5,
   "revenue": 11505397000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "どこにもないふつう",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "新しいサービスビジネス",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK7L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5119000.0,
@@ -50,6 +63,13 @@
    "n": 425,
    "top": 1,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
   },
   "growth": {
    "value": 88.3,

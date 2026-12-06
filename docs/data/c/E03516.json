@@ -16,6 +16,7 @@
   "tenure": 15.6,
   "salary": 8979626.0,
   "female_mgr": 22.7,
+  "male_leave": 100.0,
   "roe": 6.9,
   "equity_ratio": 1671.35,
   "revenue": 445094000000.0,
@@ -27,12 +28,24 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "諸悪莫作、衆善奉行",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人財力主義",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6K0",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8979626.0,
@@ -54,6 +67,13 @@
    "n": 289,
    "top": 23,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
   },
   "growth": {
    "value": 34.3,

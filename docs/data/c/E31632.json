@@ -16,6 +16,7 @@
   "tenure": 13.0,
   "salary": 11881994.0,
   "female_mgr": 8.4,
+  "male_leave": 84.0,
   "roe": 12.4,
   "equity_ratio": 27.6,
   "revenue": 2677582000000.0,
@@ -27,12 +28,64 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Ｏｉｌ ＆ Ｎｅｗ エネルギーと、その先へ。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "収益力最大化",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "成長機会の追求",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "生産性向上",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "三位一体の資本政策",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "私たちは、地球と人間と社会の調和と共生を図り、無限に広がる未来に向けての持続的発展をめざします。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "人材の活躍推進・健康増進・働きがいの向上",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "デジタル変革（ＤＸ）",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI3A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11881994.0,
@@ -55,6 +108,13 @@
    "top": 40,
    "avg": 7.5
   },
+  "male_leave": {
+   "value": 84.0,
+   "pos": 33,
+   "n": 7,
+   "top": 67,
+   "avg": 88.6
+  },
   "growth": {
    "value": 9.7,
    "pos": 50,
@@ -63,5 +123,64 @@
    "avg": 8.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13年",
+     "avg": "16.2年",
+     "pos": 0,
+     "n": 9,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,188万円",
+     "avg": "874万円",
+     "pos": 100,
+     "n": 9,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.7%",
+     "avg": "8.4%",
+     "pos": 50,
+     "n": 9,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 17.8,
   "salary": 8089641.0,
   "female_mgr": 7.7,
+  "male_leave": 102.7,
   "roe": 1.0,
   "equity_ratio": 57.0,
   "revenue": 808447000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世のため人のため、他人（ひと）のやれないことをやる",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "Kuraray Vision 2026",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "独自の技術に新たな要素を取り込み、顧客、社会、地球に貢献し、持続的に成長するスペシャリティ化学企業",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "２．人材獲得と配置",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "３．人材育成",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "＜私たちの信条＞の実現を目指し、社員一人ひとりが可能性を追い求めて挑戦する文化を推進します。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSSZ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8089641.0,
@@ -51,6 +94,13 @@
    "top": 41,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 102.7,
+   "pos": 97,
+   "n": 171,
+   "top": 3,
+   "avg": 78.6
+  },
   "growth": {
    "value": 28.5,
    "pos": 75,
@@ -59,5 +109,60 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.5%",
+     "avg": "30.5%",
+     "pos": 75,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.8年",
+     "avg": "15年",
+     "pos": 80,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "809万円",
+     "avg": "719万円",
+     "pos": 77,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

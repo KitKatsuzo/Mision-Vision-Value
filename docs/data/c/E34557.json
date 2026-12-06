@@ -16,6 +16,7 @@
   "tenure": 4.2,
   "salary": 6760000.0,
   "female_mgr": 38.7,
+  "male_leave": 100.0,
   "roe": 7.87,
   "equity_ratio": 72.19,
   "revenue": 4577997000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "生まれるべきものが生まれ 広がるべきものが広がり 残るべきものが残る世界の実現",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "世界をつなぎ、アタラシイを創る",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "Makuake HR Policy",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "生産性の向上",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "評価と報酬制度の整合性と連動性強化",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100X9BR",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6760000.0,
@@ -50,6 +78,13 @@
    "n": 425,
    "top": 5,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
   },
   "growth": {
    "value": -0.9,

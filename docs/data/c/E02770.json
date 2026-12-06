@@ -16,6 +16,7 @@
   "tenure": 7.5,
   "salary": 9138707.0,
   "female_mgr": 13.9,
+  "male_leave": 101.7,
   "roe": 11.1,
   "equity_ratio": 81.7,
   "revenue": 441383000000.0,
@@ -23,12 +24,51 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "時間価値",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "プロセスイノベーション",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "組織構築",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "サプライチェーン強靱化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ガバナンス",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "s To Grow）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "s To Growの考え方を基に各種制度",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YB3N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9138707.0,
@@ -51,6 +91,13 @@
    "top": 23,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 101.7,
+   "pos": 96,
+   "n": 222,
+   "top": 4,
+   "avg": 69.6
+  },
   "growth": {
    "value": 20.5,
    "pos": 44,
@@ -59,5 +106,23 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.5%",
+     "avg": "41.8%",
+     "pos": 44,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

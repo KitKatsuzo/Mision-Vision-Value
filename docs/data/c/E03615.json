@@ -16,6 +16,7 @@
   "tenure": 16.9,
   "salary": 11665000.0,
   "female_mgr": 12.2,
+  "male_leave": 96.0,
   "roe": 11.47,
   "equity_ratio": 3.74,
   "revenue": 9085438000000.0,
@@ -27,12 +28,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "〈みずほ〉の企業理念",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "企業活動の根本的考え方",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "にふさわしくない行為",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF8Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11665000.0,
@@ -54,6 +72,13 @@
    "n": 83,
    "top": 71,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 96.0,
+   "pos": 9,
+   "n": 82,
+   "top": 91,
+   "avg": 102.3
   },
   "growth": {
    "value": 129.3,

@@ -16,6 +16,7 @@
   "tenure": 19.2,
   "salary": 7104411.0,
   "female_mgr": 4.3,
+  "male_leave": 100.0,
   "roe": 8.25,
   "equity_ratio": 58.3,
   "revenue": 9692993000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ぜったい 成しとげる",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "企業は生活協同体である",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "価値創造企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "常に健康で信義誠実を守り 楽しい職場をつくろう",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "コンプライアンス方針",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHZL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7104411.0,
@@ -51,6 +84,13 @@
    "top": 45,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 179,
+   "top": 12,
+   "avg": 77.0
+  },
   "growth": {
    "value": 9.9,
    "pos": 29,
@@ -59,5 +99,56 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.9%",
+     "avg": "29.9%",
+     "pos": 29,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.2年",
+     "avg": "15.5年",
+     "pos": 87,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "710万円",
+     "avg": "728万円",
+     "pos": 61,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

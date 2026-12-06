@@ -16,6 +16,7 @@
   "tenure": 3.0,
   "salary": 5219659.0,
   "female_mgr": 33.3,
+  "male_leave": 100.0,
   "roe": 37.6,
   "equity_ratio": 78.8,
   "revenue": 3392422000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Mission",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Vision",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Value",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ひとを幸せにする",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "私たちは在宅療養に新しい価値の創造を行い、すべての人が安心して暮らせる社会を実現します",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSJZ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5219659.0,
@@ -51,6 +84,13 @@
    "top": 10,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 184.4,
    "pos": 88,
@@ -59,5 +99,56 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3年",
+     "avg": "7.3年",
+     "pos": 11,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "522万円",
+     "avg": "1,585万円",
+     "pos": 11,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "184.4%",
+     "avg": "483%",
+     "pos": 88,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

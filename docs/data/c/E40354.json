@@ -16,6 +16,7 @@
   "tenure": 4.4,
   "salary": 6411000.0,
   "female_mgr": 47.0,
+  "male_leave": 50.0,
   "roe": 4.4,
   "equity_ratio": 24.1,
   "revenue": 1068695000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ヒラメキあふれる世界をつくる",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "スピード",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "Self-starter",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "flier business",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "本の要約サービスflier",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "バリュー",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y68H",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6411000.0,
@@ -51,6 +86,13 @@
    "top": 3,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 14,
+   "n": 377,
+   "top": 86,
+   "avg": 78.7
+  },
   "growth": {
    "value": 106.8,
    "pos": 75,
@@ -59,5 +101,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

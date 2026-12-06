@@ -22,12 +22,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "喜びや成長の糧となる環境を人々から与えられている事に感謝し、不屈不撓の精神で価値ある未来の創造に挑戦し続ける",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "不動産IT革命により不動産取引に関わる全ての人の満足を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Big Data × Technology で不動産の未来は私たちが動かす",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "不動産マーケティングプラットフォーマー",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6Q0",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6477000.0,
@@ -51,5 +80,31 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16.7%",
+     "avg": "483%",
+     "pos": 25,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

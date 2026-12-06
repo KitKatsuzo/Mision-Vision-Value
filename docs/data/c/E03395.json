@@ -16,6 +16,7 @@
   "tenure": 11.3,
   "salary": 5116000.0,
   "female_mgr": 14.3,
+  "male_leave": 33.3,
   "roe": 12.2,
   "equity_ratio": 57.0,
   "revenue": 225719000000.0,
@@ -23,12 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "食を通して好循環型の社会をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域社会の生活文化向上に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "和して向上 日々感謝",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5WR",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5116000.0,
@@ -51,6 +75,13 @@
    "top": 43,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 21,
+   "n": 266,
+   "top": 79,
+   "avg": 65.8
+  },
   "growth": {
    "value": 38.2,
    "pos": 56,
@@ -59,5 +90,14 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

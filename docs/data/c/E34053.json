@@ -16,6 +16,7 @@
   "tenure": 3.6,
   "salary": 5085757.0,
   "female_mgr": 8.6,
+  "male_leave": 0.0,
   "roe": 11.17,
   "equity_ratio": 44.21,
   "revenue": 35127000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "教育で人生を新しく。",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XCTM",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5085757.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 81,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 407,
+   "top": 97,
+   "avg": 69.3
   },
   "growth": {
    "value": 35.6,

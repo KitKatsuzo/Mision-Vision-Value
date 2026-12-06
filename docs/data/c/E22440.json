@@ -16,6 +16,7 @@
   "tenure": 6.1,
   "salary": 6234677.0,
   "female_mgr": 8.3,
+  "male_leave": 57.9,
   "roe": 6.6,
   "equity_ratio": 36.6,
   "revenue": 610497000000.0,
@@ -27,12 +28,64 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人々が安心して健康に暮らせるよう、地域のヘルスケアを支える",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "経営のスピードアップと市場開拓の強化",
+    "kind": "パーパス",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "ＩＴ技術の駆使と長年培った医薬品流通技術の融合・進化",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "長期ビジョン2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "垣根を越えて 薬の先へ “つなぐ”ことで医療の未来を革新する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "次代を見据えたビジネスモデルの革新―フェーズ２－",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "知の探索",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "知の深化",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDSN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6234677.0,
@@ -55,6 +108,13 @@
    "top": 47,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 57.9,
+   "pos": 33,
+   "n": 222,
+   "top": 67,
+   "avg": 69.6
+  },
   "growth": {
    "value": 5.5,
    "pos": 19,
@@ -63,5 +123,60 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6.1年",
+     "avg": "13.1年",
+     "pos": 7,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "623万円",
+     "avg": "718万円",
+     "pos": 35,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.5%",
+     "avg": "41.8%",
+     "pos": 19,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

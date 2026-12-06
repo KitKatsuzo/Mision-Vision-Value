@@ -16,6 +16,7 @@
   "tenure": 5.4,
   "salary": 5171376.0,
   "female_mgr": 5.4,
+  "male_leave": 56.3,
   "roe": 22.03,
   "equity_ratio": 550.94,
   "revenue": 29826000000.0,
@@ -28,11 +29,12 @@
  },
  "mvv": {
   "words": [],
-  "by": "none",
+  "by": "fail",
+  "v": 2,
   "doc": "S100XSQQ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5171376.0,
@@ -54,6 +56,13 @@
    "n": 34,
    "top": 91,
    "avg": 20.6
+  },
+  "male_leave": {
+   "value": 56.3,
+   "pos": 0,
+   "n": 28,
+   "top": 100,
+   "avg": 89.8
   },
   "growth": {
    "value": 24.8,

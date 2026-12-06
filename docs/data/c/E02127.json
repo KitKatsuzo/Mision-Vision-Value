@@ -16,6 +16,7 @@
   "tenure": 15.3,
   "salary": 9101888.0,
   "female_mgr": 2.6,
+  "male_leave": 48.0,
   "roe": 13.7,
   "equity_ratio": 1050.57,
   "revenue": 2311267000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界の人々の豊かな生活と地球環境の未来に貢献する“Global Kawasaki”",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全安心リモート社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "近未来モビリティ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y99Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9101888.0,
@@ -51,6 +76,13 @@
    "top": 68,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 48.0,
+   "pos": 11,
+   "n": 72,
+   "top": 89,
+   "avg": 73.4
+  },
   "growth": {
    "value": 54.0,
    "pos": 82,
@@ -59,5 +91,14 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

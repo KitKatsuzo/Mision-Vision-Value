@@ -16,6 +16,7 @@
   "tenure": 18.1,
   "salary": 6502178.0,
   "female_mgr": 7.3,
+  "male_leave": 52.4,
   "roe": 2.47,
   "equity_ratio": 59.0,
   "revenue": 202049000000.0,
@@ -23,12 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新しい幸せを、わかすこと。",
+    "kind": "ミッション",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "きれいな地球を次の世代へ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "すべては挑戦から始まる",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUKL",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6502178.0,
@@ -51,6 +73,13 @@
    "top": 18,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 52.4,
+   "pos": 32,
+   "n": 73,
+   "top": 68,
+   "avg": 66.2
+  },
   "growth": {
    "value": 13.4,
    "pos": 47,
@@ -59,5 +88,52 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.1年",
+     "avg": "15.8年",
+     "pos": 72,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "650万円",
+     "avg": "642万円",
+     "pos": 64,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.4%",
+     "avg": "158.6%",
+     "pos": 47,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

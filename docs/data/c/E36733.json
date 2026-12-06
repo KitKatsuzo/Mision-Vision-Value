@@ -22,12 +22,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "毎日の暮らし",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ライフイベント",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "失敗を恐れず挑戦することで、飛躍的に成長できる組織",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XC6R",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6590596.0,
@@ -51,5 +71,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-24.2%",
+     "avg": "483%",
+     "pos": 6,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

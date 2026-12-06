@@ -16,6 +16,7 @@
   "tenure": 20.8,
   "salary": 5995119.0,
   "female_mgr": 21.57,
+  "male_leave": 100.0,
   "roe": 5.6,
   "equity_ratio": 50.0,
   "revenue": 13856000000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "リンコーグループ経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "みなと から今を支え、明日を拓く。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "お客様の心を大切にし、未来を見つめ、新しい社会・豊かな人間環境を創造する企業を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHZP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5995119.0,
@@ -51,6 +72,13 @@
    "top": 4,
    "avg": 9.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 26,
+   "top": 18,
+   "avg": 68.1
+  },
   "growth": {
    "value": 9.2,
    "pos": 53,
@@ -59,5 +87,27 @@
    "avg": 10.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.2%",
+     "avg": "10.7%",
+     "pos": 53,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

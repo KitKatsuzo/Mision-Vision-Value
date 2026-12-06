@@ -16,6 +16,7 @@
   "tenure": 15.8,
   "salary": 6518809.0,
   "female_mgr": 11.4,
+  "male_leave": 71.1,
   "roe": 20.1,
   "equity_ratio": 76.9,
   "revenue": 137516000000.0,
@@ -23,12 +24,57 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人を挑戦に導き、人と自然の可能性をひろげる",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "PLAY EARTH 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業と環境の二つの側面におけるサステナビリティの両立",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Play（遊ぶ）",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Imagine（想像する）",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Engage（挑戦する）",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "スポーツと環境を第一に考え、仕事と遊びに境界を引かない暮らしを営む",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGJI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6518809.0,
@@ -51,6 +97,13 @@
    "top": 43,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 71.1,
+   "pos": 26,
+   "n": 32,
+   "top": 74,
+   "avg": 78.6
+  },
   "growth": {
    "value": 40.0,
    "pos": 80,
@@ -59,5 +112,27 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40%",
+     "avg": "900.8%",
+     "pos": 80,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

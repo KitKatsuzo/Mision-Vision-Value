@@ -16,6 +16,7 @@
   "tenure": 16.4,
   "salary": 7923000.0,
   "female_mgr": 9.09,
+  "male_leave": 75.0,
   "roe": 9.08,
   "equity_ratio": 63.5,
   "revenue": 37735000000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "わが国炭素工業分野のパイオニアとして、人と社会に貢献する企業であり続ける",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "愛と科学の社会を目指す、夢と技術のある会社",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT3M",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7923000.0,
@@ -51,6 +68,13 @@
    "top": 14,
    "avg": 5.4
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 52,
+   "n": 43,
+   "top": 48,
+   "avg": 74.6
+  },
   "growth": {
    "value": 19.5,
    "pos": 48,
@@ -59,5 +83,10 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

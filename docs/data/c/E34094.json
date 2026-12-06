@@ -22,12 +22,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "機会格差を解消し、持続的に挑戦できる世界へ",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKM3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7225000.0,
@@ -58,5 +67,23 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-22.3%",
+     "avg": "152%",
+     "pos": 6,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

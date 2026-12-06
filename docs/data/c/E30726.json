@@ -16,6 +16,7 @@
   "tenure": 4.6,
   "salary": 7720000.0,
   "female_mgr": 11.8,
+  "male_leave": 33.3,
   "roe": 10.8,
   "equity_ratio": 30.7,
   "revenue": 54581745000.0,
@@ -27,12 +28,27 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "不動産を安心と信頼のできる財産としてグローバルに提供し、社会に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "21世紀を代表する不動産会社を創る",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XHS4",
   "end": "2025-10-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7720000.0,
@@ -55,6 +71,13 @@
    "top": 50,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 16,
+   "n": 78,
+   "top": 84,
+   "avg": 68.1
+  },
   "growth": {
    "value": 59.5,
    "pos": 59,
@@ -63,5 +86,14 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

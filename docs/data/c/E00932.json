@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 13507769.0,
   "female_mgr": 21.2,
+  "male_leave": 93.4,
   "roe": 22.1,
   "equity_ratio": 1230.91,
   "revenue": 1257941000000.0,
@@ -23,12 +24,63 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "革新的な医薬品とサービスの提供を通じて新しい価値を創造し、世界の医療と人々の健康に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "患者中心の高度で持続可能な医療を実現する、ヘルスケア産業のトップイノベーター",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "患者中心",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "フロンティア精神",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "真に価値あるソリューションだけが選ばれる",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "イノベーションの追求",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Value Delivery",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "成長基盤",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTBJ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13507769.0,
@@ -51,6 +103,13 @@
    "top": 22,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 93.4,
+   "pos": 59,
+   "n": 40,
+   "top": 41,
+   "avg": 83.3
+  },
   "growth": {
    "value": 25.8,
    "pos": 55,
@@ -59,5 +118,60 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25.8%",
+     "avg": "86.9%",
+     "pos": 55,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15年",
+     "avg": "9.8年",
+     "pos": 76,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,351万円",
+     "avg": "855万円",
+     "pos": 96,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

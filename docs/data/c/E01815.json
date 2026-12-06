@@ -15,6 +15,7 @@
   "age": 48.6,
   "tenure": 24.4,
   "salary": 6826486.0,
+  "male_leave": 83.3,
   "roe": 11.2,
   "equity_ratio": 69.8,
   "revenue": 448250000000.0,
@@ -22,12 +23,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人材のダイバーシティ",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "強い社員",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI0D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6826486.0,
@@ -43,6 +61,13 @@
    "top": 1,
    "avg": 15.5
   },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 54,
+   "n": 187,
+   "top": 46,
+   "avg": 77.9
+  },
   "growth": {
    "value": 115.9,
    "pos": 97,
@@ -51,5 +76,56 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "83.3%",
+     "avg": "77.9%",
+     "pos": 54,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "24.4年",
+     "avg": "15.5年",
+     "pos": 99,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "683万円",
+     "avg": "743万円",
+     "pos": 41,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

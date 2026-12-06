@@ -16,6 +16,7 @@
   "tenure": 12.4,
   "salary": 6645344.0,
   "female_mgr": 11.5,
+  "male_leave": 87.5,
   "roe": 22.2,
   "equity_ratio": 65.6,
   "revenue": 17151415000.0,
@@ -28,12 +29,27 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "高付加価値サービスの創造・提供を通じて お客様の満足と豊かな社会の発展に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "次世代SIビジネス",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFRS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6645344.0,
@@ -56,6 +72,13 @@
    "top": 64,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 87.5,
+   "pos": 53,
+   "n": 377,
+   "top": 47,
+   "avg": 78.7
+  },
   "growth": {
    "value": 40.0,
    "pos": 46,
@@ -64,5 +87,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40%",
+     "avg": "483%",
+     "pos": 46,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

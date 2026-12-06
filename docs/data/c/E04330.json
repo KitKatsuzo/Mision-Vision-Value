@@ -16,6 +16,7 @@
   "tenure": 17.8,
   "salary": 8190262.0,
   "female_mgr": 0.8,
+  "male_leave": 60.0,
   "roe": 5.5,
   "equity_ratio": 78.3,
   "revenue": 57893484000.0,
@@ -23,12 +24,48 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "笑顔溢れる活気のある企業へ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "安心でき、やりがいを感じることができる企業へ",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠実で誇りある仕事",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Challenge ～つなぐ物流で未来へ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "和を重んじた つなぐ物流で、地域・港湾の発展に寄与する",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE7Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8190262.0,
@@ -51,6 +88,13 @@
    "top": 96,
    "avg": 9.3
   },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 36,
+   "n": 26,
+   "top": 64,
+   "avg": 68.1
+  },
   "growth": {
    "value": 11.2,
    "pos": 67,
@@ -59,5 +103,18 @@
    "avg": 10.7
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

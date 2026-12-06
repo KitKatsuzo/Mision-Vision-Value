@@ -16,6 +16,7 @@
   "tenure": 13.4,
   "salary": 5867068.0,
   "female_mgr": 4.8,
+  "male_leave": 96.4,
   "roe": 9.3,
   "equity_ratio": 53.1,
   "revenue": 355555000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちの約束：期待を超えなければ、仕事ではない",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "私たちの約束",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "私たちの覚悟",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "技術で、人が、高みを目指す",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGFS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5867068.0,
@@ -50,6 +73,13 @@
    "n": 55,
    "top": 59,
    "avg": 7.2
+  },
+  "male_leave": {
+   "value": 96.4,
+   "pos": 63,
+   "n": 58,
+   "top": 37,
+   "avg": 77.8
   },
   "growth": {
    "value": 18.0,

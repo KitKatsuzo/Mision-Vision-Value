@@ -16,6 +16,7 @@
   "tenure": 15.8,
   "salary": 10396546.0,
   "female_mgr": 34.1,
+  "male_leave": 98.4,
   "roe": 10.4,
   "equity_ratio": 24.9,
   "revenue": 3330831000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ORIX Group Purpose & Culture",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Purpose",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Culture",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "世界の人口増加・動態変化",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ORIX Group Growth Strategy 2035",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "コアバリュー",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "コアケイパビリティ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "サプライヤー行動指針",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG5L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10396546.0,
@@ -50,6 +93,13 @@
    "n": 34,
    "top": 15,
    "avg": 20.6
+  },
+  "male_leave": {
+   "value": 98.4,
+   "pos": 63,
+   "n": 28,
+   "top": 37,
+   "avg": 89.8
   },
   "growth": {
    "value": 32.8,

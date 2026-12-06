@@ -15,6 +15,7 @@
   "age": 37.2,
   "tenure": 12.4,
   "salary": 5805000.0,
+  "male_leave": 66.6,
   "roe": 10.4,
   "equity_ratio": 76.8,
   "revenue": 8976977000.0,
@@ -22,12 +23,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "技術で社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業にとって、最大の資源は人材である",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5RH",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5805000.0,
@@ -43,6 +60,13 @@
    "top": 15,
    "avg": 7.5
   },
+  "male_leave": {
+   "value": 66.6,
+   "pos": 37,
+   "n": 407,
+   "top": 63,
+   "avg": 69.3
+  },
   "growth": {
    "value": 10.0,
    "pos": 21,
@@ -51,5 +75,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

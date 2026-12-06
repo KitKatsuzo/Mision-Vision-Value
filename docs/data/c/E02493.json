@@ -28,12 +28,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "付加価値を創造する力",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZJO1",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7002000.0,
@@ -64,5 +73,23 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "191.7%",
+     "avg": "158.6%",
+     "pos": 99,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

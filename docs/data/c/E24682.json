@@ -22,12 +22,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "共創・共生",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "空白の治療領域",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XNE5",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13758000.0,
@@ -58,5 +72,10 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

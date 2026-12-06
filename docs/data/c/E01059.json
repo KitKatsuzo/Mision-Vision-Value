@@ -15,6 +15,7 @@
   "age": 35.0,
   "tenure": 10.7,
   "salary": 5705000.0,
+  "male_leave": 55.6,
   "roe": 12.3,
   "equity_ratio": 76.3,
   "revenue": 9604030000.0,
@@ -22,12 +23,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "いい会社",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "世の中の女性を一人でも多く髪から美しくする",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "旬報店システム",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "コタベーシック",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "コタプリンシプル",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "創業理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "基本理念",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYQN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5705000.0,
@@ -42,6 +85,13 @@
    "n": 200,
    "top": 86,
    "avg": 15.0
+  },
+  "male_leave": {
+   "value": 55.6,
+   "pos": 14,
+   "n": 171,
+   "top": 86,
+   "avg": 78.6
   },
   "growth": {
    "value": 10.5,

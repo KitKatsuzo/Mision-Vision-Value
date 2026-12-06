@@ -16,6 +16,7 @@
   "tenure": 11.3,
   "salary": 6924864.0,
   "female_mgr": 14.2,
+  "male_leave": 56.7,
   "roe": 17.3,
   "equity_ratio": 68.0,
   "revenue": 48926000000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "会計事務所とともに中小企業の発展に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "MJS DXコンサルティング",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人材の確保と育成、成長機会の創出",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "社会的人格の錬成",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKDZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6924864.0,
@@ -51,6 +80,13 @@
    "top": 51,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 56.7,
+   "pos": 18,
+   "n": 377,
+   "top": 82,
+   "avg": 78.7
+  },
   "growth": {
    "value": 33.7,
    "pos": 41,
@@ -59,5 +95,18 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 13.6,
   "salary": 6616000.0,
   "female_mgr": 5.8,
+  "male_leave": 81.3,
   "roe": 27.8,
   "equity_ratio": 11.5,
   "revenue": 196189000000.0,
@@ -23,12 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "美しい地球を次世代へ、人と環境にやさしいモノづくりを目指して",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "One Kasai",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "１．社会の信用を \"\"Gain Trust from Society\"\"",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YNJP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6616000.0,
@@ -51,6 +73,13 @@
    "top": 24,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 81.3,
+   "pos": 61,
+   "n": 72,
+   "top": 39,
+   "avg": 73.4
+  },
   "growth": {
    "value": 34.0,
    "pos": 48,
@@ -59,5 +88,10 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

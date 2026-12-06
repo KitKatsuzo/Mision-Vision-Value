@@ -16,6 +16,7 @@
   "tenure": 15.6,
   "salary": 5958761.0,
   "female_mgr": 14.6,
+  "male_leave": 60.0,
   "roe": 3.4,
   "equity_ratio": 77.6,
   "revenue": 28895673000.0,
@@ -23,12 +24,61 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "オハラグループは、常に個性的な新しい価値を創造して、強い企業を構築し、オハラグループ全員の幸福と社会の繁栄に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "オプティクス技術への貢献",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "価値協創による新ビジネス創出",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "コア組織能力・コアプロセスの強化",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "生活・文化の向上",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "フロンティア開拓",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "地球環境の改善",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ひかる素材",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XHTP",
   "end": "2025-10-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5958761.0,
@@ -51,6 +101,13 @@
    "top": 2,
    "avg": 5.4
   },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 27,
+   "n": 43,
+   "top": 73,
+   "avg": 74.6
+  },
   "growth": {
    "value": 22.8,
    "pos": 58,
@@ -59,5 +116,60 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.8%",
+     "avg": "22.4%",
+     "pos": 58,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.6年",
+     "avg": "16.2年",
+     "pos": 40,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "596万円",
+     "avg": "680万円",
+     "pos": 31,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

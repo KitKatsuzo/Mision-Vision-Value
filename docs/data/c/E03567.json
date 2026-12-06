@@ -16,6 +16,7 @@
   "tenure": 16.02,
   "salary": 6041000.0,
   "female_mgr": 18.2,
+  "male_leave": 141.7,
   "roe": 5.94,
   "equity_ratio": 3.54,
   "revenue": 79101000000.0,
@@ -23,12 +24,63 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域産業の育成・発展と地域に暮らす人々の豊かな生活の実現",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "行動理念",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "感動の瞬間（とき）を、ともに。",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "地域価値循環モデル（※）",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域価値循環モデルの実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Vision2032",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "長期ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFJC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6041000.0,
@@ -51,6 +103,13 @@
    "top": 48,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 141.7,
+   "pos": 100,
+   "n": 82,
+   "top": 1,
+   "avg": 102.3
+  },
   "growth": {
    "value": 72.7,
    "pos": 71,
@@ -59,5 +118,18 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

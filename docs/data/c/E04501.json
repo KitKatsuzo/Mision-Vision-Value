@@ -16,6 +16,7 @@
   "tenure": 19.8,
   "salary": 8725434.0,
   "female_mgr": 4.6,
+  "male_leave": 103.0,
   "roe": 8.1,
   "equity_ratio": 19.4,
   "revenue": 2372420000000.0,
@@ -23,12 +24,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "よりそうｎｅｘｔ＋PLUS",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "地域社会との共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "より、そう、ちから。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "よりそうｎｅｘｔ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "カーボンニュートラルチャレンジ2050",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "知的財産権の保護",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "の多様化インフラ経年化",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEK2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8725434.0,
@@ -51,6 +95,13 @@
    "top": 61,
    "avg": 7.0
   },
+  "male_leave": {
+   "value": 103.0,
+   "pos": 83,
+   "n": 25,
+   "top": 17,
+   "avg": 91.6
+  },
   "growth": {
    "value": 12.7,
    "pos": 8,
@@ -59,5 +110,56 @@
    "avg": 54.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.7%",
+     "avg": "54.4%",
+     "pos": 8,
+     "n": 26,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.6%",
+     "avg": "7%",
+     "pos": 39,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "103%",
+     "avg": "91.6%",
+     "pos": 83,
+     "n": 25,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

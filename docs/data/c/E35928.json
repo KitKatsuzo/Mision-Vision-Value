@@ -16,6 +16,7 @@
   "tenure": 4.7,
   "salary": 7122000.0,
   "female_mgr": 33.3,
+  "male_leave": 73.0,
   "roe": 12.0,
   "equity_ratio": 49.8,
   "revenue": 48975000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Innovate",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Commit",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ボスの毎日をポジティブに、人生を豊かにできるのか？",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ブランド創出力",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "IPTOS",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "会社のMissionは自分のMissionと重なっている",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y415",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7122000.0,
@@ -50,6 +83,13 @@
    "n": 177,
    "top": 3,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 73.0,
+   "pos": 31,
+   "n": 171,
+   "top": 69,
+   "avg": 78.6
   },
   "growth": {
    "value": 72.5,

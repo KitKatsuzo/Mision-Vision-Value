@@ -16,6 +16,7 @@
   "tenure": 21.6,
   "salary": 5007637.0,
   "female_mgr": 6.25,
+  "male_leave": 0.0,
   "roe": 0.4,
   "equity_ratio": 67.4,
   "revenue": 4547599000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創造・開拓・奉仕",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "すべての人に感動体験を提供する",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRD8",
   "end": "2025-12-20"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5007637.0,
@@ -51,6 +66,13 @@
    "top": 58,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 222,
+   "top": 98,
+   "avg": 69.6
+  },
   "growth": {
    "value": -29.1,
    "pos": 2,
@@ -59,5 +81,23 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-29.1%",
+     "avg": "41.8%",
+     "pos": 2,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-12-20",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

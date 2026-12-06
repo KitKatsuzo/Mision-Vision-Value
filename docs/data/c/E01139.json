@@ -16,6 +16,7 @@
   "tenure": 21.3,
   "salary": 6971000.0,
   "female_mgr": 7.1,
+  "male_leave": 96.2,
   "roe": 9.0,
   "equity_ratio": 72.5,
   "revenue": 142908000000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "マテリアル×プロセスの独自技術で変化する社会の欠かせない推進役へ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "成長基盤の確立",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y4PM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6971000.0,
@@ -51,6 +68,13 @@
    "top": 24,
    "avg": 5.4
   },
+  "male_leave": {
+   "value": 96.2,
+   "pos": 76,
+   "n": 43,
+   "top": 24,
+   "avg": 74.6
+  },
   "growth": {
    "value": 12.0,
    "pos": 30,
@@ -59,5 +83,14 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

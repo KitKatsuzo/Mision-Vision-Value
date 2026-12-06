@@ -15,6 +15,7 @@
   "age": 35.2,
   "tenure": 2.8,
   "salary": 9397000.0,
+  "male_leave": 75.0,
   "roe": 27.8,
   "equity_ratio": 49.3,
   "revenue": 13396474000.0,
@@ -22,12 +23,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "データによって人の価値を最大化する",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "PLAY&AID",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XAX3",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9397000.0,
@@ -42,6 +55,13 @@
    "n": 598,
    "top": 93,
    "avg": 7.3
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 35,
+   "n": 377,
+   "top": 65,
+   "avg": 78.7
   },
   "growth": {
    "value": 146.0,

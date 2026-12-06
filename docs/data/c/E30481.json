@@ -16,18 +16,28 @@
   "tenure": 23.2,
   "salary": 6979000.0,
   "female_mgr": 2.1,
+  "male_leave": 93.0,
   "equity_ratio": -6.1,
   "revenue": 132328000000.0,
   "growth": -55.3
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "今までにない発想と、限りない技術の追求をもって、人々が躍動する世界を創造し続ける。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH91",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6979000.0,
@@ -50,6 +60,13 @@
    "top": 87,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 93.0,
+   "pos": 70,
+   "n": 187,
+   "top": 30,
+   "avg": 77.9
+  },
   "growth": {
    "value": -55.3,
    "pos": 2,
@@ -58,5 +75,23 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-55.3%",
+     "avg": "47.8%",
+     "pos": 2,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

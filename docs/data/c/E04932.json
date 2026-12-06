@@ -16,6 +16,7 @@
   "tenure": 9.6,
   "salary": 3980637.0,
   "female_mgr": 9.5,
+  "male_leave": 100.0,
   "roe": 6.4,
   "equity_ratio": 58.9,
   "revenue": 36505822000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様第一主義に徹する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJP6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 3980637.0,
@@ -51,6 +61,13 @@
    "top": 77,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 16.3,
    "pos": 27,
@@ -59,5 +76,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 4.0,
   "salary": 9759000.0,
   "female_mgr": 14.6,
+  "male_leave": 81.5,
   "roe": 12.5,
   "equity_ratio": 608.98,
   "revenue": 351363000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "More Contributions to More Doctors",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "あらゆる方法で解決する",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "汚職・贈収賄防止",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ25",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9759000.0,
@@ -50,6 +68,13 @@
    "n": 444,
    "top": 60,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 81.5,
+   "pos": 57,
+   "n": 407,
+   "top": 43,
+   "avg": 69.3
   },
   "growth": {
    "value": 68.8,

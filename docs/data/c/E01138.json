@@ -16,6 +16,7 @@
   "tenure": 18.9,
   "salary": 7812740.0,
   "female_mgr": 22.4,
+  "male_leave": 95.9,
   "roe": 7.7,
   "equity_ratio": 63.8,
   "revenue": 737441000000.0,
@@ -27,12 +28,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "愛業至誠：良品と均質 奉仕と信用 協力と発展",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "私たちTOTOグループは、社会の発展に貢献し、世界の人々から信頼される企業を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "販売した製品の使用",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC72",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7812740.0,
@@ -55,6 +78,13 @@
    "top": 1,
    "avg": 5.4
   },
+  "male_leave": {
+   "value": 95.9,
+   "pos": 74,
+   "n": 43,
+   "top": 26,
+   "avg": 74.6
+  },
   "growth": {
    "value": 14.3,
    "pos": 38,
@@ -63,5 +93,18 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

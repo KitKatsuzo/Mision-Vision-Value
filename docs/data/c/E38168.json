@@ -16,6 +16,7 @@
   "tenure": 8.17,
   "salary": 5028000.0,
   "female_mgr": 27.1,
+  "male_leave": 42.9,
   "roe": 12.2,
   "equity_ratio": 50.8,
   "revenue": 20600612000.0,
@@ -27,12 +28,36 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会の持続可能性",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "求める人財像",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "愛と喜びのある食卓をいつまでも",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "愛と喜びのある食卓",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD6O",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5028000.0,
@@ -55,6 +80,13 @@
    "top": 5,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 42.9,
+   "pos": 11,
+   "n": 115,
+   "top": 89,
+   "avg": 81.6
+  },
   "growth": {
    "value": 45.4,
    "pos": 80,
@@ -63,5 +95,10 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

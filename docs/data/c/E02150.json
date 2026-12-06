@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 7538000.0,
   "female_mgr": 5.2,
+  "male_leave": 66.7,
   "roe": 3.83,
   "equity_ratio": 66.33,
   "revenue": 403800000000.0,
@@ -27,12 +28,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人々の生活を豊かに。イノベーションをドライブし続ける。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "性的指向・性自認",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGCO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7538000.0,
@@ -55,6 +70,13 @@
    "top": 33,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 27,
+   "n": 72,
+   "top": 73,
+   "avg": 73.4
+  },
   "growth": {
    "value": 87.5,
    "pos": 94,
@@ -63,5 +85,23 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "87.5%",
+     "avg": "42.2%",
+     "pos": 94,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

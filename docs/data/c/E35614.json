@@ -16,6 +16,7 @@
   "tenure": 3.8,
   "salary": 8301000.0,
   "female_mgr": 9.3,
+  "male_leave": 35.7,
   "roe": 19.5,
   "equity_ratio": 31.4,
   "revenue": 109953000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "最新のテクノロジーと独自のデータベースを活用し、不動産を流通・再生・運用し、世界を変える。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z9OL",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8301000.0,
@@ -50,6 +58,13 @@
    "n": 86,
    "top": 66,
    "avg": 14.5
+  },
+  "male_leave": {
+   "value": 35.7,
+   "pos": 21,
+   "n": 78,
+   "top": 79,
+   "avg": 68.1
   },
   "growth": {
    "value": 112.0,

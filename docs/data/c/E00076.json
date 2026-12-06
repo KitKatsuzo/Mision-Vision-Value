@@ -16,6 +16,7 @@
   "tenure": 19.45,
   "salary": 7873224.0,
   "female_mgr": 3.1,
+  "male_leave": 88.3,
   "roe": 12.3,
   "equity_ratio": 49.1,
   "revenue": 272468000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "いかなる時も、人や社会に“活力と豊かさ”を生み出す快適環境を創り、守る",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまと、社会と、人と、共に成長し続ける総合設備企業へ",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIKH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7873224.0,
@@ -51,6 +69,13 @@
    "top": 52,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 88.3,
+   "pos": 63,
+   "n": 127,
+   "top": 37,
+   "avg": 71.1
+  },
   "growth": {
    "value": 24.1,
    "pos": 41,
@@ -59,5 +84,14 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

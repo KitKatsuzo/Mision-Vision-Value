@@ -15,6 +15,7 @@
   "age": 38.8,
   "tenure": 13.4,
   "salary": 5745000.0,
+  "male_leave": 100.0,
   "roe": 11.1,
   "equity_ratio": 74.8,
   "revenue": 8655781000.0,
@@ -22,12 +23,52 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "永遠に伸びる会社",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "社員一人ひとりが幸せになれる会社",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "社会に貢献できる会社",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "四つの心",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "情報を通じて、お客様や社会に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "仕事を通じて自己啓発し、人格向上を図ろう",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC6U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5745000.0,
@@ -43,6 +84,13 @@
    "top": 9,
    "avg": 7.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 44.5,
    "pos": 49,
@@ -51,5 +99,60 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.4年",
+     "avg": "7.3年",
+     "pos": 91,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "574万円",
+     "avg": "1,585万円",
+     "pos": 26,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "78.7%",
+     "pos": 79,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

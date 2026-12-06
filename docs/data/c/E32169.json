@@ -16,6 +16,7 @@
   "tenure": 13.3,
   "salary": 6234524.0,
   "female_mgr": 9.8,
+  "male_leave": 0.0,
   "roe": 1.8,
   "equity_ratio": 22.5,
   "revenue": 112726000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "心のこもった製品をおとどけします",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK9A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6234524.0,
@@ -50,6 +58,13 @@
    "n": 190,
    "top": 17,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 187,
+   "top": 99,
+   "avg": 77.9
   },
   "growth": {
    "value": -16.2,

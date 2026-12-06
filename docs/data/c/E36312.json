@@ -16,6 +16,7 @@
   "tenure": 5.2,
   "salary": 4657470.0,
   "female_mgr": 12.5,
+  "male_leave": 3.8,
   "roe": -9.8,
   "equity_ratio": 74.5,
   "revenue": 710496000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "独自の技術とノウハウを開発し、地域社会にとって価値のある新しいインターネットサービスを提供する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域社会の活性化",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3C1",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4657470.0,
@@ -51,6 +68,13 @@
    "top": 58,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 3.8,
+   "pos": 5,
+   "n": 377,
+   "top": 95,
+   "avg": 78.7
+  },
   "growth": {
    "value": -2.4,
    "pos": 13,
@@ -59,5 +83,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 3.8,
   "salary": 13310922.0,
   "female_mgr": 5.4,
+  "male_leave": 55.6,
   "roe": 35.8,
   "equity_ratio": 770.73,
   "revenue": 148332000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Beyond the Edge - 変化の一番先に立ち、次への扉をともに開く。 -",
+    "kind": "パーパス",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "を共有して伴走する真のパートナーとして、戦略策定から企画",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y69G",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13310922.0,
@@ -51,6 +66,13 @@
    "top": 89,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 55.6,
+   "pos": 30,
+   "n": 407,
+   "top": 70,
+   "avg": 69.3
+  },
   "growth": {
    "value": 157.3,
    "pos": 89,
@@ -59,5 +81,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 7.6,
   "salary": 6413000.0,
   "female_mgr": 12.5,
+  "male_leave": 33.3,
   "roe": 6.1,
   "equity_ratio": 53.5,
   "revenue": 22073528000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "クリエイティブ魂に火をつける",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "人と地球の“らしさ”カンパニー",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ZカルチャーSPAと脱炭素の両立",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ＺカルチャーＳＰＡと脱炭素の両立",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YS4J",
   "end": "2026-04-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6413000.0,
@@ -50,6 +73,13 @@
    "n": 289,
    "top": 50,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 21,
+   "n": 266,
+   "top": 79,
+   "avg": 65.8
   },
   "growth": {
    "value": 64.6,

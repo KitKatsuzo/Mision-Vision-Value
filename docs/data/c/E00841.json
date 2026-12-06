@@ -16,6 +16,7 @@
   "tenure": 22.6,
   "salary": 8802203.0,
   "female_mgr": 8.7,
+  "male_leave": 62.5,
   "roe": 9.5,
   "equity_ratio": 65.0,
   "revenue": 70705000000.0,
@@ -28,12 +29,57 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Challenge 1000",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "独創力で、“一歩先行く提案”型企業へ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界への足場づくりと世界展開の加速",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "多様性を認め、挑戦を後押しする風土の醸成",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "全員参加型",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "積極経営",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "MEGLIO",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "長寿命化",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSPO",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8802203.0,
@@ -56,6 +102,13 @@
    "top": 36,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 62.5,
+   "pos": 21,
+   "n": 171,
+   "top": 79,
+   "avg": 78.6
+  },
   "growth": {
    "value": 30.6,
    "pos": 76,
@@ -64,5 +117,52 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "30.6%",
+     "avg": "30.5%",
+     "pos": 76,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.7%",
+     "avg": "9.9%",
+     "pos": 64,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "62.5%",
+     "avg": "78.6%",
+     "pos": 21,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

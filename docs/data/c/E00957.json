@@ -16,6 +16,7 @@
   "tenure": 14.1,
   "salary": 7501079.0,
   "female_mgr": 14.6,
+  "male_leave": 75.0,
   "roe": 1.0,
   "equity_ratio": 39.0,
   "revenue": 33090000000.0,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "医薬品を中核としたトータルヘルスケアで人々の健康で豊かな生活に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBOB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7501079.0,
@@ -51,6 +62,13 @@
    "top": 67,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 32,
+   "n": 40,
+   "top": 68,
+   "avg": 83.3
+  },
   "growth": {
    "value": 1.8,
    "pos": 29,
@@ -59,5 +77,39 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.1年",
+     "avg": "9.8年",
+     "pos": 71,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "750万円",
+     "avg": "855万円",
+     "pos": 35,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

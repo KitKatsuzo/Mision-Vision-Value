@@ -16,6 +16,7 @@
   "tenure": 8.2,
   "salary": 6795947.0,
   "female_mgr": 12.2,
+  "male_leave": 100.0,
   "roe": 22.1,
   "equity_ratio": 80.1,
   "revenue": 8374549000.0,
@@ -29,12 +30,42 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Speciality for Customer",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界で最も優れた固定資産管理ソリューションを提供する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "１人ひとりのSpecialityが輝く",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "に共鳴する人財を選び抜くIT人材を奪い合うのではなく、未経験者や異業種からの挑戦者を見出し、選び抜く。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "に共鳴する人財を採用する。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD0F",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6795947.0,
@@ -57,6 +88,13 @@
    "top": 59,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 25.2,
    "pos": 33,
@@ -65,5 +103,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25.2%",
+     "avg": "483%",
+     "pos": 33,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

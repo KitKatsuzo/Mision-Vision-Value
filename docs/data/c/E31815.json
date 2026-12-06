@@ -16,6 +16,7 @@
   "tenure": 8.1,
   "salary": 5481000.0,
   "female_mgr": 38.9,
+  "male_leave": 0.0,
   "roe": 1.9,
   "equity_ratio": 40.2,
   "revenue": 15085851000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "食から始まる日本創再生",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "食べる、食べていただく仕事を通して、なりたい自分になる",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z9PF",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5481000.0,
@@ -50,6 +63,13 @@
    "n": 444,
    "top": 14,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 407,
+   "top": 97,
+   "avg": 69.3
   },
   "growth": {
    "value": 51.3,

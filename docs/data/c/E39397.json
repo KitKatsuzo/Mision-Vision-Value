@@ -22,12 +22,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "情報インフラを共創し、世界をより良くする",
+    "kind": "ミッション",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XV0K",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6523000.0,
@@ -51,5 +60,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

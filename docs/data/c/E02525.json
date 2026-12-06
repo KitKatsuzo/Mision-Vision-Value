@@ -16,6 +16,7 @@
   "tenure": 11.4,
   "salary": 8391849.0,
   "female_mgr": 2.2,
+  "male_leave": 75.7,
   "roe": 10.5,
   "equity_ratio": 39.5,
   "revenue": 545027000000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人間尊重",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "YUASA vision 370",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Reborn 2031",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "進取と創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナビリティ宣言",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "自分らしさ",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGZX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8391849.0,
@@ -51,6 +86,13 @@
    "top": 85,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 75.7,
+   "pos": 52,
+   "n": 222,
+   "top": 48,
+   "avg": 69.6
+  },
   "growth": {
    "value": 17.8,
    "pos": 37,
@@ -59,5 +101,23 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.8%",
+     "avg": "41.8%",
+     "pos": 37,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 26.5,
   "salary": 7446807.0,
   "female_mgr": 2.8,
+  "male_leave": 98.0,
   "roe": 9.5,
   "equity_ratio": 33.0,
   "revenue": 655435000000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "東武グループ経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "挑戦と協創で進化させる社会と沿線",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y8FK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7446807.0,
@@ -51,6 +67,13 @@
    "top": 91,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 98.0,
+   "pos": 67,
+   "n": 58,
+   "top": 33,
+   "avg": 77.8
+  },
   "growth": {
    "value": 29.5,
    "pos": 56,
@@ -59,5 +82,27 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "29.5%",
+     "avg": "32.7%",
+     "pos": 56,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 18.5,
   "salary": 10139000.0,
   "female_mgr": 0.0,
+  "male_leave": 100.0,
   "roe": 9.4,
   "equity_ratio": 561.41,
   "revenue": 506861000000.0,
@@ -28,12 +29,36 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "潤いを創造し 豊かさに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ステークホルダーの信頼を高める誠実な企業活動を実践し、持続的な企業価値の向上を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界をフィールドに豊かなビール体験、顧客体験を創造する企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTM0",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10139000.0,
@@ -56,6 +81,13 @@
    "top": 99,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
+  },
   "growth": {
    "value": 15.9,
    "pos": 37,
@@ -64,5 +96,31 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.9%",
+     "avg": "30.3%",
+     "pos": 37,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 16.2,
   "salary": 8582880.0,
   "female_mgr": 4.2,
+  "male_leave": 21.2,
   "roe": 17.3,
   "equity_ratio": 53.7,
   "revenue": 106176000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "くらし空間",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン２０３５",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人的資本への投資（デジタル化・人材教育）",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD9X",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8582880.0,
@@ -51,6 +71,13 @@
    "top": 41,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 21.2,
+   "pos": 7,
+   "n": 127,
+   "top": 93,
+   "avg": 71.1
+  },
   "growth": {
    "value": 26.7,
    "pos": 48,
@@ -59,5 +86,10 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 19.2,
   "salary": 6481721.0,
   "female_mgr": 2.3,
+  "male_leave": 68.5,
   "roe": -21.7,
   "equity_ratio": 2332.92,
   "revenue": 240444000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世にない新しいものを提案し、世に新しい風を吹き込み、豊かな社会作りに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "LMガイド（Linear Motion Guide：直線運動案内）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ものづくりサービス業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サクセッションプラン",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRWN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6481721.0,
@@ -51,6 +76,13 @@
    "top": 77,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 68.5,
+   "pos": 29,
+   "n": 179,
+   "top": 71,
+   "avg": 77.0
+  },
   "growth": {
    "value": -24.4,
    "pos": 3,
@@ -59,5 +91,10 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

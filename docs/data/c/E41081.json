@@ -22,12 +22,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "フェアに挑戦できる、未来を創る。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "貯蓄から投資へ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XI5B",
   "end": "2025-10-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6738000.0,
@@ -51,5 +66,27 @@
    "avg": 82.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "315.9%",
+     "avg": "82%",
+     "pos": 97,
+     "n": 33,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

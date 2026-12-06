@@ -16,6 +16,7 @@
   "tenure": 11.6,
   "salary": 5965656.0,
   "female_mgr": 11.2,
+  "male_leave": 83.3,
   "roe": 10.9,
   "equity_ratio": 72.0,
   "revenue": 17807679000.0,
@@ -27,12 +28,51 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "あなたに信頼されるITサービス",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Quest Vision2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Quest For More",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "働きがいにあふれる職場",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "成長意欲・チャレンジ精神を促す人材育成の仕組みづくり",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "Story） （図：６つのコミットメント）",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAQJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5965656.0,
@@ -55,6 +95,13 @@
    "top": 65,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 47,
+   "n": 377,
+   "top": 53,
+   "avg": 78.7
+  },
   "growth": {
    "value": 50.8,
    "pos": 54,
@@ -63,5 +110,60 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11.6年",
+     "avg": "7.3年",
+     "pos": 85,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "597万円",
+     "avg": "1,585万円",
+     "pos": 31,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "50.8%",
+     "avg": "483%",
+     "pos": 54,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 17.9,
   "salary": 6769000.0,
   "female_mgr": 6.5,
+  "male_leave": 85.7,
   "roe": 14.2,
   "equity_ratio": 71.0,
   "revenue": 41061218000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "奉仕努力",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "おいしい笑顔をお届けします",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "おいしい笑顔をお届けする",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCRS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6769000.0,
@@ -50,6 +68,13 @@
    "n": 115,
    "top": 75,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 41,
+   "n": 115,
+   "top": 59,
+   "avg": 81.6
   },
   "growth": {
    "value": 31.3,

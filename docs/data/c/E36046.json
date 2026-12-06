@@ -16,6 +16,7 @@
   "tenure": 4.4,
   "salary": 7526000.0,
   "female_mgr": 40.0,
+  "male_leave": 100.0,
   "roe": 5.39,
   "equity_ratio": 67.61,
   "revenue": 13883000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人の時間（とき）を、解き放つ。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Forever vivid",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Uniqueな価値",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Forever vivid 人の時間（とき）を、解き放つ。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Unique な感性と 思考で生み出した製品やサービスで、すべての人を年齢から解き放ち、新たな価値観で輝かせる",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Forever vivid 人の時間（とき）を、解き放つ。 Untether time.",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "アンチエイジング",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Promises（No limits／Never boring／Always true）",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z9QW",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7526000.0,
@@ -50,6 +93,13 @@
    "n": 177,
    "top": 2,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
   },
   "growth": {
    "value": -59.1,

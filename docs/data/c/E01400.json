@@ -16,6 +16,7 @@
   "tenure": 14.3,
   "salary": 6331000.0,
   "female_mgr": 2.9,
+  "male_leave": 67.7,
   "roe": 2.3,
   "equity_ratio": 66.0,
   "revenue": 58277000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "進化と躍進",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "NETUREN VISION 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人を育て、活力ある企業グループを目指す。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "Aggressive Challenge One NETUREN 2026",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIP6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6331000.0,
@@ -51,6 +76,13 @@
    "top": 57,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 67.7,
+   "pos": 46,
+   "n": 73,
+   "top": 54,
+   "avg": 66.2
+  },
   "growth": {
    "value": 9.9,
    "pos": 38,
@@ -59,5 +91,10 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

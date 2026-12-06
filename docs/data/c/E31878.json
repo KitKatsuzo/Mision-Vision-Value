@@ -16,6 +16,7 @@
   "tenure": 3.2,
   "salary": 6647000.0,
   "female_mgr": 5.8,
+  "male_leave": 75.8,
   "roe": 55.4,
   "equity_ratio": 71.2,
   "revenue": 60286000000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ITサービスで企業の成長を継続的に支援します",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "日本を代表する企業になる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ユニークネス",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ラクスリーダーシッププリンシプル（RLP）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ラクスAWARD",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "の実現のため、事業を推進してまいります。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YL65",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6647000.0,
@@ -51,6 +86,13 @@
    "top": 86,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 75.8,
+   "pos": 38,
+   "n": 377,
+   "top": 62,
+   "avg": 78.7
+  },
   "growth": {
    "value": 192.2,
    "pos": 89,
@@ -59,5 +101,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

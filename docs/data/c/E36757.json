@@ -16,6 +16,7 @@
   "tenure": 8.7,
   "salary": 4612000.0,
   "female_mgr": 22.2,
+  "male_leave": 100.0,
   "roe": 8.5,
   "equity_ratio": 15.1,
   "revenue": 11533017000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様、関わる全ての人と喜びと感動を分かち合う",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "誇りの持てる家族のような会社であり続ける",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "あらゆる人の幸せに関わる日本一のおもてなし集団",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "屋台屋博多劇場",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "夢を持ち、限りなき挑戦をしていく。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "おもてなし",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "全社方針会",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ブライダル周年祭",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHIO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4612000.0,
@@ -51,6 +100,13 @@
    "top": 24,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 160.7,
    "pos": 93,
@@ -59,5 +115,56 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.7年",
+     "avg": "11.3年",
+     "pos": 37,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "461万円",
+     "avg": "577万円",
+     "pos": 22,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "160.7%",
+     "avg": "56.5%",
+     "pos": 93,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

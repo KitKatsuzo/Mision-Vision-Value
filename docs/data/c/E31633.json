@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 7693479.0,
   "female_mgr": 8.8,
+  "male_leave": 53.8,
   "roe": 27.29,
   "equity_ratio": 652.87,
   "revenue": 113832000000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Integrity 誠心誠意・真摯であれ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Value Matters 今までなかったものを。世界の価値になるものを。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Empower Evolution. つなごう、テクノロジーの進化を。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Value Matters",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティポリシー",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGAR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7693479.0,
@@ -50,6 +78,13 @@
    "n": 177,
    "top": 34,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 53.8,
+   "pos": 14,
+   "n": 171,
+   "top": 86,
+   "avg": 78.6
   },
   "growth": {
    "value": 18.9,

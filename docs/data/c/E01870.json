@@ -16,6 +16,7 @@
   "tenure": 11.2,
   "salary": 7059000.0,
   "female_mgr": 12.5,
+  "male_leave": 100.0,
   "roe": 31.1,
   "equity_ratio": 71.2,
   "revenue": 31507067000.0,
@@ -27,12 +28,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Creating OPTOPIA（光の理想郷の創造）",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "柔軟でフラットな組織",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH8U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7059000.0,
@@ -55,6 +70,13 @@
    "top": 7,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": 254.4,
    "pos": 99,
@@ -63,5 +85,23 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "254.4%",
+     "avg": "47.8%",
+     "pos": 99,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

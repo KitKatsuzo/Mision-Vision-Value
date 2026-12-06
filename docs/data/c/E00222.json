@@ -15,6 +15,7 @@
   "age": 44.6,
   "tenure": 14.9,
   "salary": 6734000.0,
+  "male_leave": 100.0,
   "roe": 1.8,
   "equity_ratio": 85.5,
   "revenue": 7338120000.0,
@@ -22,12 +23,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "全従業員の物心両面の幸福を追求し、社会の進歩発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "デザインと環境で世界をリードする",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "全従業員の物心両面の幸福の追求",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "挑戦・一丸・誠実",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUAO",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6734000.0,
@@ -43,6 +76,13 @@
    "top": 60,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 81,
+   "n": 127,
+   "top": 19,
+   "avg": 71.1
+  },
   "growth": {
    "value": -40.0,
    "pos": 1,
@@ -51,5 +91,60 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.9年",
+     "avg": "14.5年",
+     "pos": 40,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "673万円",
+     "avg": "4,968,104万円",
+     "pos": 24,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-40%",
+     "avg": "32.1%",
+     "pos": 1,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

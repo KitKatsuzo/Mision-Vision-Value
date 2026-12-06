@@ -16,6 +16,7 @@
   "tenure": 19.0,
   "salary": 6193000.0,
   "female_mgr": 3.5,
+  "male_leave": 97.1,
   "roe": 3.1,
   "equity_ratio": 46.0,
   "revenue": 436650000000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と社会の未来を笑顔でつなぐ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "家電とICTの力で生活インフラのHubになる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "常に相手の立場に立って考え行動する",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "持続可能で誰ひとり取り残さない社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "高齢社会のレジリエンス強化支援",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Joshinグループ行動宣言",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ビジネスモデル整理表",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "常に相手の立場にたって行動する",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHVK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6193000.0,
@@ -51,6 +100,13 @@
    "top": 87,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 97.1,
+   "pos": 72,
+   "n": 266,
+   "top": 28,
+   "avg": 65.8
+  },
   "growth": {
    "value": 6.6,
    "pos": 23,
@@ -59,5 +115,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

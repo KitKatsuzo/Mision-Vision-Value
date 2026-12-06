@@ -16,6 +16,7 @@
   "tenure": 8.0,
   "salary": 5742000.0,
   "female_mgr": 32.1,
+  "male_leave": 89.5,
   "roe": 1.7,
   "equity_ratio": 20.3,
   "revenue": 69512000000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "パーフェクト（完璧）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域の患者に選ばれ信頼される調剤薬局グループ",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "や外部のステークホルダーも交えて情報の整理",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YXWI",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5742000.0,
@@ -51,6 +72,13 @@
    "top": 22,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 89.5,
+   "pos": 64,
+   "n": 407,
+   "top": 36,
+   "avg": 69.3
+  },
   "growth": {
    "value": 34.7,
    "pos": 45,
@@ -59,5 +87,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

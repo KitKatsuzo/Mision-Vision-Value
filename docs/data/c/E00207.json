@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 6598000.0,
   "female_mgr": 2.8,
+  "male_leave": 102.7,
   "roe": 8.6,
   "equity_ratio": 74.3,
   "revenue": 61028000000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "③仕事を通して社会の発展に貢献し、健康で幸せな人生を目指す。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "サステナビリティ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "電気の安定供給",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安心・安全な設備の提供",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI00",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6598000.0,
@@ -51,6 +79,13 @@
    "top": 57,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 102.7,
+   "pos": 92,
+   "n": 127,
+   "top": 8,
+   "avg": 71.1
+  },
   "growth": {
    "value": 32.9,
    "pos": 61,
@@ -59,5 +94,43 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17年",
+     "avg": "14.5年",
+     "pos": 69,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "660万円",
+     "avg": "4,968,104万円",
+     "pos": 20,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

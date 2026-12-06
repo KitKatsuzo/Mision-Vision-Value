@@ -16,6 +16,7 @@
   "tenure": 4.4,
   "salary": 6624000.0,
   "female_mgr": 52.9,
+  "male_leave": 100.0,
   "roe": 3.37,
   "equity_ratio": 34.4,
   "revenue": 40456000000.0,
@@ -23,12 +24,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "パーパス",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Ｅａｔ＆チャレンジ2030",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナビリティ",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Ｅａｔ＋＆の幸せ",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "食を通じて、ワクワクする未来",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6XK",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6624000.0,
@@ -51,6 +85,13 @@
    "top": 1,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
+  },
   "growth": {
    "value": 31.0,
    "pos": 67,
@@ -59,5 +100,56 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31%",
+     "avg": "30.3%",
+     "pos": 67,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.4年",
+     "avg": "14.4年",
+     "pos": 0,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "662万円",
+     "avg": "7,788万円",
+     "pos": 53,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 9.6,
   "salary": 5570000.0,
   "female_mgr": 4.4,
+  "male_leave": 100.0,
   "roe": 11.0,
   "equity_ratio": 54.5,
   "revenue": 416514000000.0,
@@ -27,12 +28,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Better Life with Community（地域社会の人々に、より充実した生活を）",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ベルク行動基準",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "安全かつ衛生的な職場環境を維持し、従業員の健康を重視した快適な職場環境に努めます",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y4X3",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5570000.0,
@@ -55,6 +78,13 @@
    "top": 82,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 40.2,
    "pos": 57,
@@ -63,5 +93,39 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.6年",
+     "avg": "11.3年",
+     "pos": 43,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "557万円",
+     "avg": "577万円",
+     "pos": 55,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

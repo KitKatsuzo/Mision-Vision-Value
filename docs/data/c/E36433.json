@@ -16,6 +16,7 @@
   "tenure": 5.5,
   "salary": 5025000.0,
   "female_mgr": 13.9,
+  "male_leave": 100.0,
   "roe": -10.6,
   "equity_ratio": 31.8,
   "revenue": 10040393000.0,
@@ -27,12 +28,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "研究成果を社会に還元し、キーマテリアルを世界に向けて発信する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客へマテリアルソリューションを提供し、社会の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5QW",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5025000.0,
@@ -55,6 +73,13 @@
    "top": 31,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 83,
+   "top": 18,
+   "avg": 77.4
+  },
   "growth": {
    "value": 111.1,
    "pos": 93,
@@ -63,5 +88,14 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

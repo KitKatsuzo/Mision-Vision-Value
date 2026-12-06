@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 10641000.0,
   "female_mgr": 2.9,
+  "male_leave": 80.0,
   "roe": 11.3,
   "equity_ratio": 2812.4,
   "revenue": 1359611000000.0,
@@ -27,12 +28,47 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "進取と共創。ガスで未来を拓く。The Gas Professionals",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "エレクトロニクス事業の拡大",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Commercial, Operations, Resilience and Execution（CORE）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "進取の気概（イノベーティブマインド）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "2026のオペレーショナル",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "2026）進捗報告",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YB9P",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10641000.0,
@@ -55,6 +91,13 @@
    "top": 86,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 44,
+   "n": 171,
+   "top": 56,
+   "avg": 78.6
+  },
   "growth": {
    "value": 42.0,
    "pos": 87,
@@ -63,5 +106,14 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

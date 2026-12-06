@@ -16,6 +16,7 @@
   "tenure": 7.8,
   "salary": 6111202.0,
   "female_mgr": 8.3,
+  "male_leave": 0.0,
   "roe": 10.1,
   "equity_ratio": 25.3,
   "revenue": 3254456000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは、人間愛に基づき行動し、人にやさしい、地球にもやさしい社会を創造します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "不動産のサービスで、サステナブルな社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、人間愛に基づいて行動し、人にやさしい・地球にもやさしい社会を創造します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XAPZ",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6111202.0,
@@ -51,6 +77,13 @@
    "top": 71,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 78,
+   "top": 97,
+   "avg": 68.1
+  },
   "growth": {
    "value": 76.7,
    "pos": 72,
@@ -59,5 +92,27 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "76.7%",
+     "avg": "115%",
+     "pos": 72,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

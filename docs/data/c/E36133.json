@@ -22,12 +22,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "喜びを企画して世の中を面白くする",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ダイバーシティの考え方に基づき、多様な",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XVNJ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5264000.0,
@@ -51,5 +65,10 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

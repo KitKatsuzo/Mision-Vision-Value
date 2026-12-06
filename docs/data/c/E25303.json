@@ -16,6 +16,7 @@
   "tenure": 12.6,
   "salary": 6856000.0,
   "female_mgr": 26.4,
+  "male_leave": 102.5,
   "roe": 8.3,
   "equity_ratio": 64.3,
   "revenue": 340151000000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは、自然の恵みを大切に活かし、おいしさと楽しさを創造して、人々の健やかなくらしに貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEHI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6856000.0,
@@ -51,6 +61,13 @@
    "top": 6,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 102.5,
+   "pos": 91,
+   "n": 115,
+   "top": 9,
+   "avg": 81.6
+  },
   "growth": {
    "value": 38.6,
    "pos": 77,
@@ -59,5 +76,23 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.6%",
+     "avg": "30.3%",
+     "pos": 77,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

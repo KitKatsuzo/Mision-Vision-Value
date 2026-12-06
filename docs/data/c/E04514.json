@@ -16,6 +16,7 @@
   "tenure": 19.5,
   "salary": 7840953.0,
   "female_mgr": 12.8,
+  "male_leave": 100.0,
   "roe": 13.2,
   "equity_ratio": 44.1,
   "revenue": 2834749000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Compass2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "CO2ネット・ゼロ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "価値共創",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH8W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7840953.0,
@@ -51,6 +71,13 @@
    "top": 13,
    "avg": 7.0
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 65,
+   "n": 25,
+   "top": 35,
+   "avg": 91.6
+  },
   "growth": {
    "value": 31.6,
    "pos": 64,
@@ -59,5 +86,10 @@
    "avg": 54.4
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

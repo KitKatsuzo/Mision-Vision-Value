@@ -16,6 +16,7 @@
   "tenure": 17.7,
   "salary": 4950000.0,
   "female_mgr": 8.4,
+  "male_leave": 50.0,
   "roe": 4.2,
   "equity_ratio": 19.7,
   "revenue": 40754887000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "健康とおいしさ（健康民主主義、おいしさ民主主義）",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "健康とおいしさ",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "マルヨシクオリティ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "マネジメントイノベーション",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "戦略イノベーション",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "マーチャンダイジングイノベーション",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5AV",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4950000.0,
@@ -51,6 +94,13 @@
    "top": 66,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 29,
+   "n": 266,
+   "top": 71,
+   "avg": 65.8
+  },
   "growth": {
    "value": 7.5,
    "pos": 24,
@@ -59,5 +109,52 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.7年",
+     "avg": "11.3年",
+     "pos": 84,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "495万円",
+     "avg": "577万円",
+     "pos": 30,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7.5%",
+     "avg": "56.5%",
+     "pos": 24,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

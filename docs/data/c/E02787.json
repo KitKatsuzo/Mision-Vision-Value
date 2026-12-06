@@ -16,6 +16,7 @@
   "tenure": 14.9,
   "salary": 5026612.0,
   "female_mgr": 3.2,
+  "male_leave": 100.0,
   "roe": 13.58,
   "equity_ratio": 57.9,
   "revenue": 9691188000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新たな商品開発スキーム×ブランディング発信×成長投資による持続的成長基盤の構築",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "変革基盤の確立と次の成長ステージへの始動",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "限りなき発展を目指し、社員と株主、取引先との共存共栄をはかり豊かな生活を創造し、そして社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJCQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5026612.0,
@@ -51,6 +77,13 @@
    "top": 75,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 84.7,
    "pos": 92,
@@ -59,5 +92,56 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "84.7%",
+     "avg": "41.8%",
+     "pos": 92,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.9年",
+     "avg": "13.1年",
+     "pos": 63,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "503万円",
+     "avg": "718万円",
+     "pos": 10,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

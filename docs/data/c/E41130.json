@@ -20,12 +20,44 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と物の移動をつなぎ、ともに豊かな未来を創ります。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "商用車の未来をともに作る",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "HINOウェイ",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK16",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

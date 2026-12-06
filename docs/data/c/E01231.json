@@ -16,6 +16,7 @@
   "tenure": 15.5,
   "salary": 8322000.0,
   "female_mgr": 3.8,
+  "male_leave": 1.55,
   "roe": 7.74,
   "equity_ratio": 44.0,
   "revenue": 2436581000000.0,
@@ -28,12 +29,63 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "KOBELCOが実現したい未来",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "KOBELCOの使命・存在意義",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "KOBELCOの３つの約束",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "KOBELCOの６つの誓い",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "安全・安心で豊かな暮らしの中で、今と未来の人々が夢や希望を叶えられる世界。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "変革を通じたサステナビリティ経営の強化",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "経営基盤領域",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "価値創造領域",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCDA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8322000.0,
@@ -56,6 +108,13 @@
    "top": 34,
    "avg": 3.9
   },
+  "male_leave": {
+   "value": 1.55,
+   "pos": 3,
+   "n": 31,
+   "top": 97,
+   "avg": 65.7
+  },
   "growth": {
    "value": 17.0,
    "pos": 81,
@@ -64,5 +123,31 @@
    "avg": 3.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17%",
+     "avg": "3.8%",
+     "pos": 81,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

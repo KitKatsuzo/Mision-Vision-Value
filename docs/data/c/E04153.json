@@ -16,6 +16,7 @@
   "tenure": 18.1,
   "salary": 8365521.0,
   "female_mgr": 3.3,
+  "male_leave": 97.0,
   "roe": 8.1,
   "equity_ratio": 35.9,
   "revenue": 422414000000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "東京を走らせる力",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "あたりまえ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ワクワク",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ＷＯＲＫ×ＬＩＦＥ ＳＭＩＬＥ ＡＣＴＩＯＮ ～社員一人ひとりの最大活躍のために～",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHLQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8365521.0,
@@ -51,6 +77,13 @@
    "top": 80,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 97.0,
+   "pos": 65,
+   "n": 58,
+   "top": 35,
+   "avg": 77.8
+  },
   "growth": {
    "value": 37.6,
    "pos": 68,
@@ -59,5 +92,64 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.1年",
+     "avg": "15.3年",
+     "pos": 84,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "837万円",
+     "avg": "669万円",
+     "pos": 90,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.3%",
+     "avg": "7.2%",
+     "pos": 20,
+     "n": 55,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "97%",
+     "avg": "77.8%",
+     "pos": 65,
+     "n": 58,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

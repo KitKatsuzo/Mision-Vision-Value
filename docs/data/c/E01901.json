@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 8209409.0,
   "female_mgr": 11.0,
+  "male_leave": 97.1,
   "roe": 11.21,
   "equity_ratio": 67.14,
   "revenue": 333081000000.0,
@@ -23,12 +24,57 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "おもしろおかしく",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "真のグローバルカンパニー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人財（※１）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "MAXIMIZE VALUE（※３）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Joy and Fun for All おもしろおかしくをあらゆる生命へ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "MAXIMIZE VALUE",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "MLMAP2028",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ユニークなソリューションで、あらゆる生命のヘルスケアジャーニーを変革し、社会価値を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSIJ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8209409.0,
@@ -51,6 +97,13 @@
    "top": 13,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 97.1,
+   "pos": 76,
+   "n": 187,
+   "top": 24,
+   "avg": 77.9
+  },
   "growth": {
    "value": 48.5,
    "pos": 87,
@@ -59,5 +112,27 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "48.5%",
+     "avg": "47.8%",
+     "pos": 87,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

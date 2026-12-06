@@ -16,6 +16,7 @@
   "tenure": 2.2,
   "salary": 6198000.0,
   "female_mgr": 0.0,
+  "male_leave": 60.0,
   "roe": 32.8,
   "equity_ratio": 81.3,
   "revenue": 14273231000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人間の閃きが生み出し、人間の手が創り出す輝きを、世界へ。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "HUMAN MADE",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y17X",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6198000.0,
@@ -50,6 +63,13 @@
    "n": 289,
    "top": 98,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 36,
+   "n": 266,
+   "top": 64,
+   "avg": 65.8
   },
   "growth": {
    "value": 340.8,

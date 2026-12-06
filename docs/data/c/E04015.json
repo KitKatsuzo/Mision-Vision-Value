@@ -22,12 +22,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "豊かで快適な暮らしの創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y721",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7784000.0,
@@ -51,5 +60,23 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-0.6%",
+     "avg": "115%",
+     "pos": 13,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 12.9,
   "salary": 5689000.0,
   "female_mgr": 10.2,
+  "male_leave": 40.0,
   "roe": 5.2,
   "equity_ratio": 74.6,
   "revenue": 29061044000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "何事にも無理なく、堅実に、しかも進取、独創、能率的に経営し、信用を第一におく",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "信用第一主義",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "目指すべき企業像",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "５つの企業理念(社是)",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "企業行動規範",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC9S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5689000.0,
@@ -50,6 +78,13 @@
    "n": 236,
    "top": 38,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 40.0,
+   "pos": 18,
+   "n": 222,
+   "top": 82,
+   "avg": 69.6
   },
   "growth": {
    "value": -2.3,

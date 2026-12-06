@@ -16,6 +16,7 @@
   "tenure": 18.5,
   "salary": 6188970.0,
   "female_mgr": 5.4,
+  "male_leave": 118.1,
   "roe": 8.4,
   "equity_ratio": 35.7,
   "revenue": 1004749000000.0,
@@ -27,12 +28,27 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "美と健康、清潔で快適な生活を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "世の中のお役に立ち続ける",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEVF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6188970.0,
@@ -55,6 +71,13 @@
    "top": 62,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 118.1,
+   "pos": 98,
+   "n": 222,
+   "top": 2,
+   "avg": 69.6
+  },
   "growth": {
    "value": 17.2,
    "pos": 36,
@@ -63,5 +86,52 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.2%",
+     "avg": "41.8%",
+     "pos": 36,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.5年",
+     "avg": "13.1年",
+     "pos": 93,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "619万円",
+     "avg": "718万円",
+     "pos": 34,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

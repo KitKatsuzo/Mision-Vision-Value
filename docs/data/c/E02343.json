@@ -23,12 +23,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "1. 高品質の製品をより低コスト、短納期で対応する顧客ニーズを充足するため、顧客が必要とする仕様",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "1. 顧客からの受注を最優先する",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z4CW",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5140000.0,
@@ -59,5 +75,10 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

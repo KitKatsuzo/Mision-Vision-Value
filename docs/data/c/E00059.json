@@ -16,6 +16,7 @@
   "tenure": 14.8,
   "salary": 8304000.0,
   "female_mgr": 2.5,
+  "male_leave": 95.5,
   "roe": 7.9,
   "equity_ratio": 45.1,
   "revenue": 135207000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "わが社はもっと豊かな社会づくりに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "先端の建設企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "地域脱炭素推進",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "SBTネットゼロ※２",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YXXI",
   "end": "2026-05-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8304000.0,
@@ -51,6 +78,13 @@
    "top": 62,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 95.5,
+   "pos": 72,
+   "n": 127,
+   "top": 28,
+   "avg": 71.1
+  },
   "growth": {
    "value": 6.6,
    "pos": 13,
@@ -59,5 +93,10 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

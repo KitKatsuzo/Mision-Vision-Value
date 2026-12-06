@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 9585195.0,
   "female_mgr": 9.2,
+  "male_leave": 101.1,
   "roe": 6.4,
   "equity_ratio": 610.78,
   "revenue": 2328515000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営理念",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "自利利他 公私一如",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人こそ最重要の経営資源",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "にも通じるものであります。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAUO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9585195.0,
@@ -50,6 +73,13 @@
    "n": 177,
    "top": 33,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 101.1,
+   "pos": 96,
+   "n": 171,
+   "top": 4,
+   "avg": 78.6
   },
   "growth": {
    "value": -15.8,

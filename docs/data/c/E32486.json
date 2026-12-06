@@ -16,6 +16,7 @@
   "tenure": 2.0,
   "salary": 3962000.0,
   "female_mgr": 25.0,
+  "male_leave": 0.5,
   "roe": 4.9,
   "equity_ratio": 29.3,
   "revenue": 6465324000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "夢をカタチに！和食を世界に！",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUW1",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 3962000.0,
@@ -51,6 +61,13 @@
    "top": 13,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 0.5,
+   "pos": 6,
+   "n": 78,
+   "top": 94,
+   "avg": 68.1
+  },
   "growth": {
    "value": 77.5,
    "pos": 72,
@@ -59,5 +76,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

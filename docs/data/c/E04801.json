@@ -16,6 +16,7 @@
   "tenure": 14.2,
   "salary": 6197000.0,
   "female_mgr": 9.5,
+  "male_leave": 100.0,
   "roe": 8.8,
   "equity_ratio": 8.6,
   "revenue": 51233507000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営の理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営の目的",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSCO",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6197000.0,
@@ -50,6 +63,13 @@
    "n": 34,
    "top": 79,
    "avg": 20.6
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 80,
+   "n": 28,
+   "top": 20,
+   "avg": 89.8
   },
   "growth": {
    "value": 30.4,

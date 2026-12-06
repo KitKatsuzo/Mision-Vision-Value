@@ -16,6 +16,7 @@
   "tenure": 17.5,
   "salary": 6920841.0,
   "female_mgr": 5.7,
+  "male_leave": 80.0,
   "roe": 7.0,
   "equity_ratio": 67.7,
   "revenue": 55636075000.0,
@@ -23,12 +24,30 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ともに挑み ともに繋ぐ 常にお客様目線で上質な価値を創出する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "化学の力で未来を創り、技術と信頼で社会に貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ15",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6920841.0,
@@ -51,6 +70,13 @@
    "top": 59,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 44,
+   "n": 171,
+   "top": 56,
+   "avg": 78.6
+  },
   "growth": {
    "value": 15.4,
    "pos": 46,
@@ -59,5 +85,18 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

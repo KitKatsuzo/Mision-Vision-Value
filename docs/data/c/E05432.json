@@ -22,12 +22,61 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会全体に対して、どのような使命を果たすか",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営姿勢（約束）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "存在意義",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "経営姿勢",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "行動指針",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "デジタル情報化社会に貢献する経営",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "① 変化に強い経営環境の変化や技術革新をチャンスと捉えて行動し、常に勝ち残る企業体質を築きます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "（共有する",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH2V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5631000.0,
@@ -58,5 +107,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-9.9%",
+     "avg": "483%",
+     "pos": 11,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

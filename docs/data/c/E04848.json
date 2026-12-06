@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 7175084.0,
   "female_mgr": 1.2,
+  "male_leave": 39.7,
   "roe": 8.9,
   "equity_ratio": 46.6,
   "revenue": 214954000000.0,
@@ -27,12 +28,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "わがグループは総合レンタル業のパイオニアとして経済社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "（総合レンタル業のパイオニアとして経済社会に貢献する）を職務執行の拠り所にするとともに、倫理規程",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XB09",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7175084.0,
@@ -55,6 +73,13 @@
    "top": 98,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 39.7,
+   "pos": 18,
+   "n": 407,
+   "top": 82,
+   "avg": 69.3
+  },
   "growth": {
    "value": 32.9,
    "pos": 43,
@@ -63,5 +88,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

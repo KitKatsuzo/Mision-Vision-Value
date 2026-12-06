@@ -15,6 +15,7 @@
   "age": 33.2,
   "tenure": 4.6,
   "salary": 9262000.0,
+  "male_leave": 100.0,
   "roe": 13.39,
   "equity_ratio": 65.1,
   "revenue": 3418693000.0,
@@ -22,12 +23,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "MISSION",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "VISION",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "VALUE",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "経営者の支援と輩出を通じて日本国経済に貢献する",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "挑戦者たちとパートナーとなり、相互の成長と広がりを実現する場。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "経営に科学を、組織に熱量を、企業に変革を。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XS2Y",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9262000.0,
@@ -43,6 +81,13 @@
    "top": 68,
    "avg": 7.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 46.5,
    "pos": 53,
@@ -51,5 +96,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46.5%",
+     "avg": "152%",
+     "pos": 53,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

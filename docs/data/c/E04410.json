@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 13983167.0,
   "female_mgr": 18.8,
+  "male_leave": 93.0,
   "roe": 5.8,
   "equity_ratio": 77.6,
   "revenue": 484418000000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "コンテンツの力で、“世界”を変える。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "日テレ、開国！ Gear up, go global",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "及び経営",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "正確で速やかな報道、良質なコンテンツの提供と、多彩な文化の創造により、人々の生活を豊かなものにする。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y9BG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13983167.0,
@@ -51,6 +77,13 @@
    "top": 33,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 93.0,
+   "pos": 61,
+   "n": 377,
+   "top": 39,
+   "avg": 78.7
+  },
   "growth": {
    "value": 19.2,
    "pos": 28,
@@ -59,5 +92,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.2%",
+     "avg": "483%",
+     "pos": 28,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

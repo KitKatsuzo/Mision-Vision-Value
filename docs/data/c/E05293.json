@@ -16,6 +16,7 @@
   "tenure": 8.7,
   "salary": 4488619.0,
   "female_mgr": 24.3,
+  "male_leave": 100.0,
   "roe": 9.1,
   "equity_ratio": 80.0,
   "revenue": 6252070000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "変化への挑戦",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "脱炭素×建築DX",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "HCDs（Housing Carbon Neutrality Digital Solutions）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "住まいと暮らし、環境を支える",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSPG",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4488619.0,
@@ -51,6 +78,13 @@
    "top": 35,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 33.1,
    "pos": 43,
@@ -59,5 +93,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "33.1%",
+     "avg": "152%",
+     "pos": 43,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

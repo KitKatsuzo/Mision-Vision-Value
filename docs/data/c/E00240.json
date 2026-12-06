@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 6072938.0,
   "female_mgr": 10.4,
+  "male_leave": 36.4,
   "roe": 1.4,
   "equity_ratio": 48.32,
   "revenue": 31456837000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "積水ハウスとのアライアンスを基軸に道内トップへ復活",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "住まいづくりを通して、お客様、地域、社員を豊かにする（Enrich People by Housing）",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XHBD",
   "end": "2025-10-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6072938.0,
@@ -51,6 +67,13 @@
    "top": 8,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 36.4,
+   "pos": 15,
+   "n": 127,
+   "top": 85,
+   "avg": 71.1
+  },
   "growth": {
    "value": 1.3,
    "pos": 11,
@@ -59,5 +82,39 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.2年",
+     "avg": "14.5年",
+     "pos": 44,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "607万円",
+     "avg": "4,968,104万円",
+     "pos": 12,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

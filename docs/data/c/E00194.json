@@ -16,6 +16,7 @@
   "tenure": 15.8,
   "salary": 11768023.0,
   "female_mgr": 4.2,
+  "male_leave": 42.5,
   "roe": 22.5,
   "equity_ratio": 56.2,
   "revenue": 256228000000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地球と社会と私たちの未来に、安全・快適・信頼の空間価値を届ける",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人材戦略を基盤とした人づくりの実現により企業価値を高める",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "空間価値創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Stage2030",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGXY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11768023.0,
@@ -51,6 +81,13 @@
    "top": 41,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 42.5,
+   "pos": 20,
+   "n": 127,
+   "top": 80,
+   "avg": 71.1
+  },
   "growth": {
    "value": 57.3,
    "pos": 89,
@@ -59,5 +96,35 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "57.3%",
+     "avg": "32.1%",
+     "pos": 89,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

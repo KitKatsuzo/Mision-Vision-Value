@@ -16,6 +16,7 @@
   "tenure": 4.2,
   "salary": 7482387.0,
   "female_mgr": 9.6,
+  "male_leave": 100.0,
   "roe": 4.1,
   "equity_ratio": 61.7,
   "revenue": 3138857000.0,
@@ -28,12 +29,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ご満足いただけるソリューションを提供、社会の一隅を照らす存在でありたい",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6B0",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7482387.0,
@@ -56,6 +66,13 @@
    "top": 72,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 48.1,
    "pos": 53,
@@ -64,5 +81,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

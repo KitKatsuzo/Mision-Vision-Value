@@ -16,6 +16,7 @@
   "tenure": 13.9,
   "salary": 5964000.0,
   "female_mgr": 3.2,
+  "male_leave": 53.9,
   "roe": 4.8,
   "equity_ratio": 25.3,
   "revenue": 48321000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "PROTECT×CHANGE",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "環境を守る。未来を変える。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU1D",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5964000.0,
@@ -51,6 +66,13 @@
    "top": 85,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 53.9,
+   "pos": 17,
+   "n": 83,
+   "top": 83,
+   "avg": 77.4
+  },
   "growth": {
    "value": 27.8,
    "pos": 66,
@@ -59,5 +81,10 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

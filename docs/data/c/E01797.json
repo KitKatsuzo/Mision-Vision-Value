@@ -16,6 +16,7 @@
   "tenure": 14.2,
   "salary": 7438263.0,
   "female_mgr": 14.0,
+  "male_leave": 42.9,
   "roe": 7.7,
   "equity_ratio": 60.3,
   "revenue": 134910000000.0,
@@ -28,12 +29,40 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "未来社会に音で貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "音に関わる製品やソリューションを通して世界中に豊かで快適な空間・楽しさ・喜び・安心安全を提供する",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "豊かで快適な空間・楽しさ・喜び・安心安全を提供",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "強い意志",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJIM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7438263.0,
@@ -56,6 +85,13 @@
    "top": 5,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 42.9,
+   "pos": 6,
+   "n": 187,
+   "top": 94,
+   "avg": 77.9
+  },
   "growth": {
    "value": 48.1,
    "pos": 85,
@@ -64,5 +100,14 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

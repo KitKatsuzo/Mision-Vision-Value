@@ -16,6 +16,7 @@
   "tenure": 7.4,
   "salary": 5906468.0,
   "female_mgr": 11.8,
+  "male_leave": 50.0,
   "roe": 14.0,
   "equity_ratio": 43.6,
   "revenue": 232199000000.0,
@@ -27,12 +28,19 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "願望実現",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI5T",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5906468.0,
@@ -54,6 +62,13 @@
    "n": 289,
    "top": 52,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 29,
+   "n": 266,
+   "top": 71,
+   "avg": 65.8
   },
   "growth": {
    "value": 37.8,

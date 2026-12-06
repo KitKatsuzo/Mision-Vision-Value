@@ -16,6 +16,7 @@
   "tenure": 13.5,
   "salary": 5594710.0,
   "female_mgr": 2.3,
+  "male_leave": 100.0,
   "roe": 1.6,
   "equity_ratio": 39.4,
   "revenue": 6798180000.0,
@@ -23,12 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界の人々の健康と豊かな暮らしに貢献し、人々に喜ばれ、信頼される企業になる",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "ＦＵＪＩＬＡＴＥＸ ＷＡＹ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "世界の人々の健康と豊かな暮らしに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGMK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5594710.0,
@@ -51,6 +75,13 @@
    "top": 93,
    "avg": 4.9
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 75,
+   "n": 15,
+   "top": 25,
+   "avg": 80.0
+  },
   "growth": {
    "value": -16.6,
    "pos": 0,
@@ -59,5 +90,39 @@
    "avg": 28.6
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.5年",
+     "avg": "16.3年",
+     "pos": 0,
+     "n": 16,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "559万円",
+     "avg": "652万円",
+     "pos": 7,
+     "n": 16,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

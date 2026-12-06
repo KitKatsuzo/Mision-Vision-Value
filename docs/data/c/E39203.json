@@ -16,18 +16,35 @@
   "tenure": 3.7,
   "salary": 6055000.0,
   "female_mgr": 14.3,
+  "male_leave": 100.0,
   "equity_ratio": 13.6,
   "revenue": 6730288000.0,
   "growth": 156.0
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "幸せを、後世に。",
+    "kind": "ミッション",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "日本を変革する矢",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XV5Y",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6055000.0,
@@ -50,6 +67,13 @@
    "top": 50,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 156.0,
    "pos": 86,
@@ -58,5 +82,52 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.7年",
+     "avg": "7.3年",
+     "pos": 20,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "606万円",
+     "avg": "1,585万円",
+     "pos": 33,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "156%",
+     "avg": "483%",
+     "pos": 86,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

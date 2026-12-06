@@ -16,6 +16,7 @@
   "tenure": 15.6,
   "salary": 5638020.0,
   "female_mgr": 4.7,
+  "male_leave": 100.0,
   "roe": 3.8,
   "equity_ratio": 67.3,
   "revenue": 42100000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ものづくりによる信頼、真摯な技術、自由な創造力で、次世代の豊かな未来をカタチづくる",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Vision60",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ありたい姿",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ＶＣ28",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "収益性の改善",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "次の成長に向けた基盤構築",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE8P",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5638020.0,
@@ -51,6 +89,13 @@
    "top": 37,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 179,
+   "top": 12,
+   "avg": 77.0
+  },
   "growth": {
    "value": 7.0,
    "pos": 24,
@@ -59,5 +104,31 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7%",
+     "avg": "29.9%",
+     "pos": 24,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

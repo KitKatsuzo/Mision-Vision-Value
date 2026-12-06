@@ -16,6 +16,7 @@
   "tenure": 14.9,
   "salary": 4934550.0,
   "female_mgr": 21.6,
+  "male_leave": 100.0,
   "roe": 0.33,
   "equity_ratio": 25.66,
   "revenue": 3745882000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "The TECNISCO WAY",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "高度なクロスエッジ®Technologyへの継続的なチャレンジによって人びとの喜びの実現の一助となる",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "高度なクロスエッジ®Technologyへの継続的なチャレンジによって人々の喜びの実現の一助になる",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "VISION 2023",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人々の喜びの実現の一助になる",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "メタライズ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "の重要な要素であり、当社は事業経営、組織経営の両面で、The TECNISCO",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "に沿った経営を実践することで、持続的な社会の実現への貢献に取り組んでいます。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3YV",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4934550.0,
@@ -51,6 +100,13 @@
    "top": 1,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 73,
+   "top": 16,
+   "avg": 66.2
+  },
   "growth": {
    "value": -31.7,
    "pos": 1,
@@ -59,5 +115,27 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-31.7%",
+     "avg": "158.6%",
+     "pos": 1,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

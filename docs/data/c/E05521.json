@@ -16,6 +16,7 @@
   "tenure": 7.5,
   "salary": 8486193.0,
   "female_mgr": 25.0,
+  "male_leave": 72.7,
   "roe": 18.8,
   "equity_ratio": 74.7,
   "revenue": 16600000000.0,
@@ -27,12 +28,32 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様の次世代ビジネスの成功を先端IT技術でリードし、お客様とIT業界にイノベーションを起こす",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "いつでも、だれでも、どんなことでも",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCBQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8486193.0,
@@ -55,6 +76,13 @@
    "top": 22,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 72.7,
+   "pos": 32,
+   "n": 377,
+   "top": 68,
+   "avg": 78.7
+  },
   "growth": {
    "value": 125.3,
    "pos": 79,
@@ -63,5 +91,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "125.3%",
+     "avg": "483%",
+     "pos": 79,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -22,12 +22,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Technology Makes Happiness",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "社員第一主義",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XNNH",
   "end": "2025-11-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6580000.0,
@@ -51,5 +65,35 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.3年",
+     "avg": "13.1年",
+     "pos": 2,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "658万円",
+     "avg": "718万円",
+     "pos": 43,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

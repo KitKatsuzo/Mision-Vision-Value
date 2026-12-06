@@ -16,6 +16,7 @@
   "tenure": 18.5,
   "salary": 9873000.0,
   "female_mgr": 5.0,
+  "male_leave": 100.0,
   "roe": 8.83,
   "equity_ratio": 9.2,
   "revenue": 266118000000.0,
@@ -29,12 +30,57 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営姿勢",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動規範",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "潤いと活力ある地域の明日を創る",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "最適のサービスで信頼に応える",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "感謝の心でベストをつくす",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "新たな価値を創造・提供し続ける企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "環境方針",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBIB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9873000.0,
@@ -57,6 +103,13 @@
    "top": 96,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 53.9,
    "pos": 51,
@@ -65,5 +118,31 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "53.9%",
+     "avg": "60.4%",
+     "pos": 51,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

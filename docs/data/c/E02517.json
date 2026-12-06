@@ -16,6 +16,7 @@
   "tenure": 13.0,
   "salary": 10058000.0,
   "female_mgr": 7.3,
+  "male_leave": 126.7,
   "roe": 9.3,
   "equity_ratio": 47.3,
   "revenue": 832745000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人を愛し、敬う",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "IK Vision 2030",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ありたい姿",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "マテリアリティに関わるリスク・機会と主な取り組み",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "稲畑産業コンプライアンス宣言",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YB2W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10058000.0,
@@ -50,6 +83,13 @@
    "n": 236,
    "top": 53,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 126.7,
+   "pos": 99,
+   "n": 222,
+   "top": 1,
+   "avg": 69.6
   },
   "growth": {
    "value": 22.3,

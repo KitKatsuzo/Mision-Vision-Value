@@ -22,12 +22,51 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と産業の可能性を解き放つ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人的資本の高度化・価値最大化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "あらゆる産業とFintechの融合",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "Challenge the Possibilities（可能性に挑戦しよう）",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Keep It Fun（日常に遊び心を）",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "に基づいた５つのSet of",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "を設けており、Set of",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU0E",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10230000.0,
@@ -51,5 +90,23 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "4.3%",
+     "avg": "152%",
+     "pos": 16,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

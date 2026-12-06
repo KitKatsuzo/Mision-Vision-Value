@@ -16,6 +16,7 @@
   "tenure": 8.6,
   "salary": 6967000.0,
   "female_mgr": 24.7,
+  "male_leave": 100.0,
   "roe": 7.5,
   "equity_ratio": 19.6,
   "revenue": 44795000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "感動のあるエアライン",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "１．安全運航に徹します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJFT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6967000.0,
@@ -51,10 +66,22 @@
    "top": 25,
    "avg": 22.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 50,
+   "n": 5,
+   "top": 50,
+   "avg": 95.4
+  },
   "growth": {
    "value": 112.0,
    "n": 4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

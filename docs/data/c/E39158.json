@@ -16,6 +16,7 @@
   "tenure": 9.1,
   "salary": 5973000.0,
   "female_mgr": 18.8,
+  "male_leave": 75.0,
   "roe": 13.8,
   "equity_ratio": 38.6,
   "revenue": 9925390000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Mobility’s Transformer",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世の中のあらゆる移動を支える、BPOプレイヤーへの新化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "複雑で煩わしい業務",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "より心地よく、よりシンプルに、より高品質のサービス",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "移動を止めない安心を創造するモビリティ・インフラカンパニー",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ガバナンス",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGEJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5973000.0,
@@ -51,6 +89,13 @@
    "top": 50,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 50,
+   "n": 407,
+   "top": 50,
+   "avg": 69.3
+  },
   "growth": {
    "value": 54.6,
    "pos": 59,
@@ -59,5 +104,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "54.6%",
+     "avg": "152%",
+     "pos": 59,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 5.0,
   "salary": 4335000.0,
   "female_mgr": 4.9,
+  "male_leave": 85.7,
   "roe": 16.0,
   "equity_ratio": 65.8,
   "revenue": 21106860000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自転車の〔新しいアタリマエ〕を創る",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "交通安全の確保",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ヒト・ハコ・モノ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y0CE",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4335000.0,
@@ -51,6 +71,13 @@
    "top": 81,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 64,
+   "n": 266,
+   "top": 36,
+   "avg": 65.8
+  },
   "growth": {
    "value": 84.2,
    "pos": 80,
@@ -59,5 +86,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 4.3,
   "salary": 5280124.0,
   "female_mgr": 16.7,
+  "male_leave": 75.0,
   "roe": 14.1,
   "equity_ratio": 85.0,
   "revenue": 924633000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Challenge together.",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ビジョン（Vision）：達成したいことは何か？",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "価値（Values）：達成するうえで大切な信念は何か？",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "方法（Methods）：達成するためにどうするか？",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "① クラウドを活用したお客様の成功を真摯に考え、実践して参ります",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU41",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5280124.0,
@@ -51,6 +81,13 @@
    "top": 40,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 35,
+   "n": 377,
+   "top": 65,
+   "avg": 78.7
+  },
   "growth": {
    "value": 60.2,
    "pos": 60,
@@ -59,5 +96,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

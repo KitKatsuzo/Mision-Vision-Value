@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 9358808.0,
   "female_mgr": 2.3,
+  "male_leave": 101.9,
   "roe": 18.7,
   "equity_ratio": 25.1,
   "revenue": 794306000000.0,
@@ -27,12 +28,61 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ビジョン",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "マテリアリティ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "社会との共感",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "豊かな環境の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "進取の精神の実践",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ経営を実践し、建設の未来を切り拓く 真のグローバル・ゼネラルコントラクター",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF3Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9358808.0,
@@ -55,6 +105,13 @@
    "top": 66,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 101.9,
+   "pos": 90,
+   "n": 127,
+   "top": 10,
+   "avg": 71.1
+  },
   "growth": {
    "value": 73.3,
    "pos": 93,
@@ -63,5 +120,27 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "73.3%",
+     "avg": "32.1%",
+     "pos": 93,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 13.5,
   "salary": 4919000.0,
   "female_mgr": 12.9,
+  "male_leave": 100.0,
   "roe": -6.8,
   "equity_ratio": 27.7,
   "revenue": 26565217000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "より良い食品を通じて食文化の向上と健康増進に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGEP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4919000.0,
@@ -51,6 +61,13 @@
    "top": 30,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
+  },
   "growth": {
    "value": -9.9,
    "pos": 2,
@@ -59,5 +76,35 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.5年",
+     "avg": "14.4年",
+     "pos": 31,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "492万円",
+     "avg": "7,788万円",
+     "pos": 8,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

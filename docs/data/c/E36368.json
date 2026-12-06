@@ -16,6 +16,7 @@
   "tenure": 12.2,
   "salary": 5007000.0,
   "female_mgr": 10.0,
+  "male_leave": 50.0,
   "equity_ratio": 39.75,
   "revenue": 6485529000.0,
   "growth": 21.0
@@ -28,12 +29,39 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "デバイス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "どうあるべきか",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Fact・Think・Act",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "行動指針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ものづくり力",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHLM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5007000.0,
@@ -55,6 +83,13 @@
    "n": 190,
    "top": 16,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 11,
+   "n": 187,
+   "top": 89,
+   "avg": 77.9
   },
   "growth": {
    "value": 21.0,

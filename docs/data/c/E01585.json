@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 7744000.0,
   "female_mgr": 3.0,
+  "male_leave": 53.0,
   "roe": 8.6,
   "equity_ratio": 4231.37,
   "revenue": 1405493000000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "豊かな大地、豊かな街を未来へ 安全で持続可能な社会の実現に貢献します",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Challenge Customer Communication",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "オープン戦略",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "LANDCROS",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "LAND",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Customer",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Reliable",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "革新的な製品・サービス・ソリューションを協創し、ともに新たな価値を創造し続ける",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIBR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7744000.0,
@@ -51,6 +100,13 @@
    "top": 64,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 53.0,
+   "pos": 13,
+   "n": 179,
+   "top": 87,
+   "avg": 77.0
+  },
   "growth": {
    "value": 37.1,
    "pos": 68,
@@ -59,5 +115,35 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.1%",
+     "avg": "29.9%",
+     "pos": 68,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

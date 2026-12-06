@@ -16,6 +16,7 @@
   "tenure": 15.74,
   "salary": 10056995.0,
   "female_mgr": 11.9,
+  "male_leave": 101.4,
   "roe": 8.7,
   "equity_ratio": 737.48,
   "revenue": 1010676000000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちの存在意義",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界の人々の健康と安心、心の豊かさの実現",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDN3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10056995.0,
@@ -51,6 +67,13 @@
    "top": 28,
    "avg": 12.7
   },
+  "male_leave": {
+   "value": 101.4,
+   "pos": 100,
+   "n": 41,
+   "top": 1,
+   "avg": 84.2
+  },
   "growth": {
    "value": 34.7,
    "pos": 59,
@@ -59,5 +82,39 @@
    "avg": 237.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.74年",
+     "avg": "12.7年",
+     "pos": 69,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,006万円",
+     "avg": "16,785万円",
+     "pos": 94,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

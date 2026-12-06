@@ -15,6 +15,7 @@
   "age": 45.0,
   "tenure": 17.0,
   "salary": 10575428.0,
+  "male_leave": 73.3,
   "roe": 17.8,
   "equity_ratio": 63.6,
   "revenue": 660712000000.0,
@@ -22,12 +23,65 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営理念",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "三和グローバルビジョン２０３０",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "ＥＳＧマテリアリティ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "安全、安心、快適を提供することにより社会に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さますべてが満足する商品、サービスを提供します",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界の各地域で評価されるグローバルな企業グループとなります",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "コンプライアンス行動規範",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "お客さまの信頼の向上のために感謝と誠意をもって業務活動を行ないます",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFHH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10575428.0,
@@ -43,6 +97,13 @@
    "top": 40,
    "avg": 15.8
   },
+  "male_leave": {
+   "value": 73.3,
+   "pos": 49,
+   "n": 73,
+   "top": 51,
+   "avg": 66.2
+  },
   "growth": {
    "value": 40.9,
    "pos": 86,
@@ -51,5 +112,18 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

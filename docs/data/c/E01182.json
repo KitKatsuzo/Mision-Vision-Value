@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 7397108.0,
   "female_mgr": 6.3,
+  "male_leave": 59.6,
   "roe": 4.3,
   "equity_ratio": 2534.85,
   "revenue": 2070203000000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人間として何が正しいのか",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "京セラフィロソフィ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "を尊重し、多様な人材が働きがいをもって活躍できることが重要であると考えています。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF47",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7397108.0,
@@ -51,6 +72,13 @@
    "top": 37,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 59.6,
+   "pos": 19,
+   "n": 187,
+   "top": 81,
+   "avg": 77.9
+  },
   "growth": {
    "value": 12.6,
    "pos": 41,
@@ -59,5 +87,39 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16年",
+     "avg": "15.5年",
+     "pos": 49,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "740万円",
+     "avg": "743万円",
+     "pos": 57,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

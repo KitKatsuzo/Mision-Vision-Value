@@ -16,6 +16,7 @@
   "tenure": 16.8,
   "salary": 8308584.0,
   "female_mgr": 0.9,
+  "male_leave": 100.0,
   "roe": 6.4,
   "equity_ratio": 60.9,
   "revenue": 167960000000.0,
@@ -23,12 +24,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "わが社は誠実と創造をもって事にあたり 建設を通じ社会に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "わが社は挑戦する企業体質のもと 人間と環境を大切にし 感動的価値の創造をめざします",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "FUKUDA VISION 2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "誇る、繋ぐ、挑む。そして、未来を創る。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "わが社は挑戦する企業体質のもと人間と環境を大切にし、感動的価値の創造を目指します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "いのちと暮らしを守る",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT0V",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8308584.0,
@@ -51,6 +95,13 @@
    "top": 92,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 81,
+   "n": 127,
+   "top": 19,
+   "avg": 71.1
+  },
   "growth": {
    "value": -6.6,
    "pos": 7,
@@ -59,5 +110,27 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-6.6%",
+     "avg": "32.1%",
+     "pos": 7,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

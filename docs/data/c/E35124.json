@@ -16,6 +16,7 @@
   "tenure": 2.74,
   "salary": 7594000.0,
   "female_mgr": 8.5,
+  "male_leave": 88.89,
   "roe": 12.0,
   "equity_ratio": 29.9,
   "revenue": 9529226000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "働くことを楽しみ、創造性を発揮できる",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Integrity Driven（チーム・顧客・社会に対して誠実に）",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "一歩先の働き方",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "の最大化を図ってまいります。",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "の啓発活動の実施",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSJP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7594000.0,
@@ -51,6 +84,13 @@
    "top": 77,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 88.89,
+   "pos": 54,
+   "n": 377,
+   "top": 46,
+   "avg": 78.7
+  },
   "growth": {
    "value": 182.6,
    "pos": 88,
@@ -59,5 +99,31 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "182.6%",
+     "avg": "483%",
+     "pos": 88,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

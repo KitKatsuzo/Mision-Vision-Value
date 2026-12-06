@@ -16,6 +16,7 @@
   "tenure": 12.1,
   "salary": 12015894.0,
   "female_mgr": 10.6,
+  "male_leave": 100.0,
   "roe": 17.0,
   "equity_ratio": 1252.27,
   "revenue": 1067665000000.0,
@@ -27,12 +28,44 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "われらの信条",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "わが国の福利を増進するの分子を播種栽培す",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "integration 1.1",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "持続可能性への対応",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "効率的かつ持続可能なサプライチェーンの変革をリードするソリューションプロバイダー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGCZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 12015894.0,
@@ -55,6 +88,13 @@
    "top": 34,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 39.0,
    "pos": 71,
@@ -63,5 +103,27 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39%",
+     "avg": "41.8%",
+     "pos": 71,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

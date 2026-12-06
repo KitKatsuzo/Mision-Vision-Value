@@ -16,6 +16,7 @@
   "tenure": 15.15,
   "salary": 7414720.0,
   "female_mgr": 5.3,
+  "male_leave": 125.0,
   "roe": 6.4,
   "equity_ratio": 80.1,
   "revenue": 38042000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "連邦経営",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT6S",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7414720.0,
@@ -50,6 +58,13 @@
    "n": 190,
    "top": 49,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 125.0,
+   "pos": 98,
+   "n": 187,
+   "top": 2,
+   "avg": 77.9
   },
   "growth": {
    "value": -4.9,

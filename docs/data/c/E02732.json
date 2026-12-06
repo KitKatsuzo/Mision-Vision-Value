@@ -16,6 +16,7 @@
   "tenure": 14.0,
   "salary": 6812349.0,
   "female_mgr": 4.3,
+  "male_leave": 35.5,
   "roe": 6.3,
   "equity_ratio": 29.5,
   "revenue": 398820000000.0,
@@ -30,12 +31,44 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "快適で豊かな住環境の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Brand-New JKHD 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "価値提案によるパートナーとの結びつき強化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "持続可能な経営基盤構築",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人的資本経営の実践",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ4A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6812349.0,
@@ -58,6 +91,13 @@
    "top": 67,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 35.5,
+   "pos": 15,
+   "n": 222,
+   "top": 85,
+   "avg": 69.6
+  },
   "growth": {
    "value": 6.0,
    "pos": 20,
@@ -66,5 +106,27 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6%",
+     "avg": "41.8%",
+     "pos": 20,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

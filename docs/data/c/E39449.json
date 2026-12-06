@@ -22,12 +22,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ミッション",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "バリュー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "瞬く間に時間が過ぎた",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "子どもの夢中を育て、応援する",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "なりたい",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTN4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5661000.0,
@@ -51,5 +85,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

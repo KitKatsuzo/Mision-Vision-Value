@@ -16,6 +16,7 @@
   "tenure": 12.7,
   "salary": 6023000.0,
   "female_mgr": 9.8,
+  "male_leave": 80.0,
   "roe": 5.8,
   "equity_ratio": 45.4,
   "revenue": 20532915000.0,
@@ -23,12 +24,48 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営品質の向上",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の意思を尊重し、お客様にとってより品質の高いロジスティクス・サービスを提供する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "オペレーションからソリューションへ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "美しく魅力のある会社サンリツの実現を目指します",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "オペレーション",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "美しく魅力のある会社サンリツ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFGT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6023000.0,
@@ -51,6 +88,13 @@
    "top": 43,
    "avg": 9.3
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 68,
+   "n": 26,
+   "top": 32,
+   "avg": 68.1
+  },
   "growth": {
    "value": 10.8,
    "pos": 61,
@@ -59,5 +103,10 @@
    "avg": 10.7
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

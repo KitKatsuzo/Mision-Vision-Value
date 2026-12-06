@@ -16,6 +16,7 @@
   "tenure": 14.4,
   "salary": 5549866.0,
   "female_mgr": 39.6,
+  "male_leave": 80.0,
   "roe": 2.3,
   "equity_ratio": 75.3,
   "revenue": 16112480000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "大切な想いの、すぐそばに。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "人を想う気持ちに寄り添い、“生きる”をもっと、美しく。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "適所適材・役割の明確化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "成長支援",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XV8N",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5549866.0,
@@ -51,6 +76,13 @@
    "top": 5,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 39,
+   "n": 32,
+   "top": 61,
+   "avg": 78.6
+  },
   "growth": {
    "value": 36.3,
    "pos": 78,
@@ -59,5 +91,10 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

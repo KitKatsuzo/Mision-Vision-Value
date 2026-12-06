@@ -16,6 +16,7 @@
   "tenure": 9.6,
   "salary": 8739000.0,
   "female_mgr": 12.2,
+  "male_leave": 133.3,
   "roe": 22.7,
   "equity_ratio": 51.9,
   "revenue": 64139920000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "マーケットデザインで価値をつなげる。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "を重要経営指標の一つとし、経済及び環境に与える影響をモニタリングしていきます。",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSDA",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8739000.0,
@@ -51,6 +66,13 @@
    "top": 59,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 133.3,
+   "pos": 99,
+   "n": 377,
+   "top": 1,
+   "avg": 78.7
+  },
   "growth": {
    "value": 74.7,
    "pos": 65,
@@ -59,5 +81,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 14.2,
   "salary": 6853737.0,
   "female_mgr": 5.6,
+  "male_leave": 116.2,
   "roe": 5.5,
   "equity_ratio": 34.0,
   "revenue": 421563000000.0,
@@ -23,12 +24,63 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "順理則裕",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "なすべきことをする、なすべからざることはしない。順理を貫くことで、世の中をゆたかにし、自らも成長する。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "speed"
+    ]
+   },
+   {
+    "text": "ＴＯＹＯＢＯ ＰＶＶｓ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "サステナブル・ビジョン2030",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "つくりかえる・仕込む４年",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "2030中計",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "素材＋サイエンスで人と地球に求められるソリューションを創造し続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナブル・グロースの実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGRC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6853737.0,
@@ -51,6 +103,13 @@
    "top": 62,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 116.2,
+   "pos": 99,
+   "n": 171,
+   "top": 1,
+   "avg": 78.6
+  },
   "growth": {
    "value": 12.2,
    "pos": 39,
@@ -59,5 +118,35 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.2%",
+     "avg": "30.5%",
+     "pos": 39,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

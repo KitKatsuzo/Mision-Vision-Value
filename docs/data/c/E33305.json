@@ -16,6 +16,7 @@
   "tenure": 5.9,
   "salary": 4380789.0,
   "female_mgr": 7.7,
+  "male_leave": 83.3,
   "roe": 14.37,
   "equity_ratio": 71.81,
   "revenue": 9856728000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Mission、Vision、Value",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ワークライフをハッピーに！",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ユニフォームの常識を変え、日本の働くを変える",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "困難にワクワクする。",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "と方針の浸透",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTR8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4380789.0,
@@ -50,6 +78,13 @@
    "n": 289,
    "top": 68,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 61,
+   "n": 266,
+   "top": 39,
+   "avg": 65.8
   },
   "growth": {
    "value": 92.7,

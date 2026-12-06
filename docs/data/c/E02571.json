@@ -22,12 +22,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "に適った企業活動を行うとともに、当社が置かれた経営環境を踏まえた最適なコーポレート",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YISR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6093935.0,
@@ -51,5 +66,14 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

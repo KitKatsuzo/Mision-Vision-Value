@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 6088649.0,
   "female_mgr": 8.4,
+  "male_leave": 90.9,
   "roe": 15.8,
   "equity_ratio": 70.9,
   "revenue": 24351168000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべてのステークホルダーから選ばれる企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "中核事業の拡大",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "次期成長事業の創出",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "事業基盤の強化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "社会とＩＴの未来をともにつなぐ（Connecting people one world）",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIII",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6088649.0,
@@ -51,6 +84,13 @@
    "top": 78,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 90.9,
+   "pos": 58,
+   "n": 377,
+   "top": 42,
+   "avg": 78.7
+  },
   "growth": {
    "value": 31.3,
    "pos": 38,
@@ -59,5 +99,18 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -23,12 +23,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新たな挑戦を恐れず、たゆまぬ革新性をもって、社会の豊かさ、喜び、未来に貢献し続ける",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "変化する市場ニーズに迅速に対応し、最速のスピードと最高のクオリティをもって顧客満足No.1を達成する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "トラベルコ",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKIK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4886000.0,
@@ -59,5 +82,35 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "104.2%",
+     "avg": "483%",
+     "pos": 75,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

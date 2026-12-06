@@ -16,18 +16,45 @@
   "tenure": 4.6,
   "salary": 5095000.0,
   "female_mgr": 48.8,
+  "male_leave": 100.0,
   "equity_ratio": 33.2,
   "revenue": 1594782000.0,
   "growth": -85.1
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "クライアントと共に歩む企業",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "クライアント企業へのインターネット広告に関する最新の情報と広告運用の提供",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "日本のデジタルマーケティング業界における専門家の育成",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "Beyond the Internet Advertising",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XVWO",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5095000.0,
@@ -50,6 +77,13 @@
    "top": 9,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": -85.1,
    "pos": 1,
@@ -58,5 +92,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

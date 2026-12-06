@@ -23,12 +23,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "家族の健康を支え 笑顔をふやす",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "の浸透や人材投資",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "に基づいて",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "未来の社会に貢献すると同時に、全メンバーの金銭的",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "バリュー",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z9X4",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5783000.0,
@@ -59,5 +92,43 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.5年",
+     "avg": "7.5年",
+     "pos": 30,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "578万円",
+     "avg": "3,885万円",
+     "pos": 47,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -22,12 +22,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お互いに誠実でたゆまず前進し、軽くて強くて使いよい工具を創り、社会に貢献しよう",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "信用・誠実・協調・創造・実行",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "KTC vision 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "今までの概念を覆す",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "リーディングカンパニーの伝統を活かす",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJPO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5815766.0,
@@ -51,5 +84,31 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5%",
+     "avg": "158.6%",
+     "pos": 22,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

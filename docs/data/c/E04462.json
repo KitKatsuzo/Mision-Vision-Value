@@ -16,6 +16,7 @@
   "tenure": 23.3,
   "salary": 15770000.0,
   "female_mgr": 23.7,
+  "male_leave": 77.8,
   "roe": 1.0,
   "equity_ratio": 37.3,
   "revenue": 551865000000.0,
@@ -27,12 +28,46 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "フジテレビ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Group Vision 2026-2030 Ver.1.0",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "本ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "共創・共生",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "一気通貫モデル",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "2026-2030 Ver.",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHYX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 15770000.0,
@@ -55,6 +90,13 @@
    "top": 25,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 77.8,
+   "pos": 40,
+   "n": 377,
+   "top": 60,
+   "avg": 78.7
+  },
   "growth": {
    "value": 5.1,
    "pos": 17,
@@ -63,5 +105,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

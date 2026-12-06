@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 7947497.0,
   "female_mgr": 10.0,
+  "male_leave": 90.1,
   "roe": 5.1,
   "equity_ratio": 1087.41,
   "revenue": 465330000000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界中の人々のこころ豊かなくらし",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "顧客体験",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ヤマハクオリティー（品質指針）",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ヤマハウェイ （行動指針）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ヤマハクオリティー",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ヤマハウェイ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ヤマハフィロソフィー",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJE7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7947497.0,
@@ -51,6 +100,13 @@
    "top": 48,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 90.1,
+   "pos": 60,
+   "n": 83,
+   "top": 40,
+   "avg": 77.4
+  },
   "growth": {
    "value": 14.0,
    "pos": 46,
@@ -59,5 +115,14 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

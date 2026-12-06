@@ -16,6 +16,7 @@
   "tenure": 17.8,
   "salary": 17843699.0,
   "female_mgr": 10.4,
+  "male_leave": 91.9,
   "roe": 13.61,
   "equity_ratio": 2663.18,
   "revenue": 8265841000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自然と共生する社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ネイチャーポジティブ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "自然を回復軌道に乗せるために生物多様性の損失を止め、反転させるための緊急の行動をとる",
+    "kind": "ミッション",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "責任ある企業行動のためのデューデリジェンスガイダンス",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAY4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 17843699.0,
@@ -51,6 +78,13 @@
    "top": 36,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 91.9,
+   "pos": 64,
+   "n": 222,
+   "top": 36,
+   "avg": 69.6
+  },
   "growth": {
    "value": -2.9,
    "pos": 10,
@@ -59,5 +93,39 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "10.4%",
+     "avg": "10.3%",
+     "pos": 64,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "91.9%",
+     "avg": "69.6%",
+     "pos": 64,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

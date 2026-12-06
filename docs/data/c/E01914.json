@@ -16,6 +16,7 @@
   "tenure": 14.4,
   "salary": 8382000.0,
   "female_mgr": 4.4,
+  "male_leave": 87.0,
   "roe": 8.8,
   "equity_ratio": 1493.58,
   "revenue": 1830856000000.0,
@@ -23,12 +24,59 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "独自の製品を供給して文化の発展に貢献する",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Innovator in Electronics",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Vision2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ムラタのイノベーションで社会価値と経済価値の好循環を生み出し、豊かな社会の実現に貢献していく",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "環境・社会へのインパクト",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自社財務への機会・リスク",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "中期方針2027",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "文化の発展に貢献する",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHPY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8382000.0,
@@ -51,6 +99,13 @@
    "top": 61,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 87.0,
+   "pos": 63,
+   "n": 187,
+   "top": 37,
+   "avg": 77.9
+  },
   "growth": {
    "value": 1.0,
    "pos": 24,
@@ -59,5 +114,27 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1%",
+     "avg": "47.8%",
+     "pos": 24,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

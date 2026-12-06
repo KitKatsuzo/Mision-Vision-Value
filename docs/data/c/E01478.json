@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 7339099.0,
   "female_mgr": 3.8,
+  "male_leave": 83.2,
   "roe": 12.4,
   "equity_ratio": 2101.4,
   "revenue": 268701000000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "熱・水・環境の分野で、環境に優しい社会、きれいで快適な生活の創造に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEGC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7339099.0,
@@ -51,6 +67,13 @@
    "top": 52,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 83.2,
+   "pos": 49,
+   "n": 179,
+   "top": 51,
+   "avg": 77.0
+  },
   "growth": {
    "value": 87.2,
    "pos": 94,
@@ -59,5 +82,27 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "87.2%",
+     "avg": "29.9%",
+     "pos": 94,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

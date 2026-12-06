@@ -16,6 +16,7 @@
   "tenure": 21.7,
   "salary": 6651711.0,
   "female_mgr": 1.3,
+  "male_leave": 95.2,
   "roe": 10.6,
   "equity_ratio": 66.9,
   "revenue": 72445000000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "北海電工VISION100",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "技術を磨き、未来を創る",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会インフラ建設への永続的貢献",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人財育成基本方針",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH4H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6651711.0,
@@ -51,6 +80,13 @@
    "top": 84,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 95.2,
+   "pos": 71,
+   "n": 127,
+   "top": 29,
+   "avg": 71.1
+  },
   "growth": {
    "value": 21.5,
    "pos": 35,
@@ -59,5 +95,14 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

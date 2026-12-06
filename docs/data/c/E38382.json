@@ -15,6 +15,7 @@
   "age": 40.9,
   "tenure": 5.8,
   "salary": 4452000.0,
+  "male_leave": 66.7,
   "roe": 17.8,
   "equity_ratio": 37.0,
   "revenue": 6699865000.0,
@@ -22,12 +23,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "食を通じてあふれる感動",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK6C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4452000.0,
@@ -42,6 +50,13 @@
    "n": 312,
    "top": 84,
    "avg": 11.3
+  },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 44,
+   "n": 266,
+   "top": 56,
+   "avg": 65.8
   },
   "growth": {
    "value": 70.3,

@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 1973.0,
   "female_mgr": 7.8,
+  "male_leave": 80.0,
   "roe": 13.8,
   "equity_ratio": 42.0,
   "revenue": 220638000000.0,
@@ -20,12 +21,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "われわれは、熱意を持って日本国の国家と国民に信頼されるチェーンストアを創り、地域の人々の生活向上に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z0OS",
   "end": "2026-06-20"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 7.8,
@@ -33,6 +44,13 @@
    "n": 289,
    "top": 68,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 266,
+   "top": 44,
+   "avg": 65.8
   },
   "growth": {
    "value": 42.7,
@@ -42,5 +60,14 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

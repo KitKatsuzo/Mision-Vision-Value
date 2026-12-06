@@ -27,12 +27,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新たな価値を創造し、世界のお客様に信頼される会社を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ミッション・ステートメント",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ダイバーシティ＆インクルージョン ポリシー",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHS4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6466000.0,
@@ -63,5 +85,44 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25.7%",
+     "avg": "41.8%",
+     "pos": 55,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "10.8%",
+     "avg": "10.3%",
+     "pos": 67,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

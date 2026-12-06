@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 21125472.0,
   "female_mgr": 13.1,
+  "male_leave": 52.6,
   "roe": 8.5,
   "equity_ratio": 2578.33,
   "revenue": 18915995000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "DEAR",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "アップを図っています。",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "DEAR（多彩",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YB25",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 21125472.0,
@@ -50,6 +68,13 @@
    "n": 236,
    "top": 27,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 52.6,
+   "pos": 31,
+   "n": 222,
+   "top": 69,
+   "avg": 69.6
   },
   "growth": {
    "value": 9.6,

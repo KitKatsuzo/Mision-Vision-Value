@@ -22,12 +22,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "MAXIMIZE CORPORATE VALUE",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "IR-navi",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "効率的な資本市場の形成",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "”に基づいた事業活動を通じて、持続可能な社会の実現に向けて貢献し続けます",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUGF",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6285000.0,
@@ -51,5 +75,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 18.6,
   "salary": 5112000.0,
   "female_mgr": 39.7,
+  "male_leave": 100.0,
   "roe": 11.0,
   "equity_ratio": 70.5,
   "revenue": 14955340000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客さまのファッションやライフスタイルを彩る、本質的なゆたかさを提供し続ける",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "もっと、こころ動く日々へ。 コックスは、お客さまのファッションやライフスタイルを彩る、本質的なゆたかさを提供し続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、ファッションを通じてお客さまとともによりよい未来を創り、サステナブルな事業活動を行います",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y4RA",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5112000.0,
@@ -51,6 +76,13 @@
    "top": 7,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 12.6,
    "pos": 32,
@@ -59,5 +91,14 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

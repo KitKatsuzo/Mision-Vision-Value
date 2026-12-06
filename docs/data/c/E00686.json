@@ -15,6 +15,7 @@
   "age": 36.0,
   "tenure": 13.0,
   "salary": 5875176.0,
+  "male_leave": 50.0,
   "roe": 5.1,
   "equity_ratio": 72.3,
   "revenue": 23563886000.0,
@@ -22,12 +23,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様からお客様へ、安心で豊かな未来を願い包装の“カタチ”を創り続ける",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安心・安全な製品を、安定供給することで物流という社会基盤を支える",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様と社会の様々なニーズに応える最適な製品を開発、製造、納入できる体制を整備し、豊かな未来をクリエイトする",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "（約束する価値）",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK0Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5875176.0,
@@ -43,6 +75,13 @@
    "top": 96,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 21,
+   "n": 22,
+   "top": 79,
+   "avg": 76.5
+  },
   "growth": {
    "value": 9.1,
    "pos": 30,
@@ -51,5 +90,14 @@
    "avg": 12.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

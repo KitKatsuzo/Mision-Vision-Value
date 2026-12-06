@@ -22,12 +22,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "良品質な塗料を通して、広く社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "時代の要求する製品",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "愛される商品",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "業界の先駆者たれ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "お客様に一番近いメーカーであり続けよう",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJCY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6737000.0,
@@ -51,5 +83,14 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

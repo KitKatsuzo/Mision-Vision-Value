@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 17593300.0,
   "female_mgr": 13.5,
+  "male_leave": 129.1,
   "roe": 8.5,
   "equity_ratio": 31.4,
   "revenue": 1746148000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "まちづくりを通じて社会に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人を、想う力。街を、想う力。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "三菱三綱領",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "アド投資機会の拡充と、新興国におけるパートナーとの事業推進を展開します。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBLA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 17593300.0,
@@ -51,6 +76,13 @@
    "top": 42,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 129.1,
+   "pos": 100,
+   "n": 78,
+   "top": 1,
+   "avg": 68.1
+  },
   "growth": {
    "value": 29.4,
    "pos": 35,
@@ -59,5 +91,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

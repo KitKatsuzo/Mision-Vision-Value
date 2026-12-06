@@ -16,6 +16,7 @@
   "tenure": 2.7,
   "salary": 6880000.0,
   "female_mgr": 24.0,
+  "male_leave": 1.667,
   "roe": 45.63,
   "equity_ratio": 59.46,
   "revenue": 2004484000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "誰でも、何処でも、簡単に、自由に、M&Aが出来る社会を実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "全力で応援",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "成約できる環境",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "HIGH‐FIVE",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YNO3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6880000.0,
@@ -51,6 +78,13 @@
    "top": 24,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 1.667,
+   "pos": 3,
+   "n": 377,
+   "top": 97,
+   "avg": 78.7
+  },
   "growth": {
    "value": 294.8,
    "pos": 95,
@@ -59,5 +93,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

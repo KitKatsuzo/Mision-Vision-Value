@@ -16,6 +16,7 @@
   "tenure": 10.8,
   "salary": 7386835.0,
   "female_mgr": 4.4,
+  "male_leave": 94.0,
   "roe": 6.96,
   "equity_ratio": 66.4,
   "revenue": 54365224000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ＴＯＷＡビジョン2032",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "クォーター・リード",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "～Let’s grow our healthy tree!～",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "の継承と技術の伝承をＴＯＷＡアカデミーでＴＯＷＡアカデミーを中心に、ＴＯＷＡの根幹である",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YERT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7386835.0,
@@ -50,6 +73,13 @@
    "n": 172,
    "top": 43,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 94.0,
+   "pos": 71,
+   "n": 179,
+   "top": 29,
+   "avg": 77.0
   },
   "growth": {
    "value": 7.3,

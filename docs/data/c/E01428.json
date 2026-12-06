@@ -15,6 +15,7 @@
   "age": 41.5,
   "tenure": 15.3,
   "salary": 4897000.0,
+  "male_leave": 75.0,
   "roe": 6.2,
   "equity_ratio": 60.8,
   "revenue": 6411686000.0,
@@ -22,12 +23,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "常に学び 研究し 創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "成長への種まきと対応の基盤づくり",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEUJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4897000.0,
@@ -43,6 +61,13 @@
    "top": 39,
    "avg": 13.6
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 37,
+   "n": 83,
+   "top": 63,
+   "avg": 77.4
+  },
   "growth": {
    "value": 18.7,
    "pos": 54,
@@ -51,5 +76,27 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.7%",
+     "avg": "51.7%",
+     "pos": 54,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

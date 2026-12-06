@@ -16,6 +16,7 @@
   "tenure": 10.6,
   "salary": 6477000.0,
   "female_mgr": 13.2,
+  "male_leave": 71.4,
   "roe": 22.9,
   "equity_ratio": 50.1,
   "revenue": 30867394000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人の鼓動、もっと社会へ。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "既存ビジネスの付加価値向上と新しいビジネスの創出による更なるＮＣＤバリューの追求",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "企業価値向上に向けた経営基盤の強化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "最適なグループ事業体制の再構築",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Vision2026",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "グループビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Vision2029",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "地球環境の保護",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEMH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6477000.0,
@@ -51,6 +98,13 @@
    "top": 55,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 71.4,
+   "pos": 30,
+   "n": 377,
+   "top": 70,
+   "avg": 78.7
+  },
   "growth": {
    "value": 50.2,
    "pos": 54,
@@ -59,5 +113,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

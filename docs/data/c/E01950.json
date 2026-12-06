@@ -16,6 +16,7 @@
   "tenure": 20.16,
   "salary": 10977033.0,
   "female_mgr": 4.5,
+  "male_leave": 60.0,
   "roe": 57.6,
   "equity_ratio": 1097.5,
   "revenue": 1128610000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "先端技術を先端で支える",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "The Advantest Way",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "INTEGRITY",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動指針",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "本質を究める",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動基準",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "グランドデザイン",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKTA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10977033.0,
@@ -50,6 +93,13 @@
    "n": 190,
    "top": 60,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 21,
+   "n": 187,
+   "top": 79,
+   "avg": 77.9
   },
   "growth": {
    "value": 170.7,

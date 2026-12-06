@@ -16,6 +16,7 @@
   "tenure": 12.6,
   "salary": 7583000.0,
   "female_mgr": 6.3,
+  "male_leave": 100.0,
   "roe": 7.3,
   "equity_ratio": 27.1,
   "revenue": 366060000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "流通の森",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XQSG",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7583000.0,
@@ -50,6 +58,13 @@
    "n": 236,
    "top": 58,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
   },
   "growth": {
    "value": 22.7,

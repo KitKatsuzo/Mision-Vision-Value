@@ -16,6 +16,7 @@
   "tenure": 1.8,
   "salary": 15986000.0,
   "female_mgr": 14.5,
+  "male_leave": 62.5,
   "roe": 43.2,
   "equity_ratio": 267.67,
   "revenue": 11512844000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Joint Initiativeサービス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "コンサルタント人員数",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "全世界のコンサルタントをAIエージェント化する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Be a “Growth” Infrastructure",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYQX",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 15986000.0,
@@ -50,6 +73,13 @@
    "n": 444,
    "top": 61,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 62.5,
+   "pos": 36,
+   "n": 407,
+   "top": 64,
+   "avg": 69.3
   },
   "growth": {
    "value": 2658.0,

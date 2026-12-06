@@ -16,6 +16,7 @@
   "tenure": 16.5,
   "salary": 5226285.0,
   "female_mgr": 7.4,
+  "male_leave": 92.3,
   "roe": 12.91,
   "equity_ratio": 21.9,
   "revenue": 18494493000.0,
@@ -23,12 +24,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "顧客に最適な機能を提供し、環境にやさしく、便利で快適な生活と文化を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "道徳経済合一",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "阿波製紙は、謙虚に学びつづけ、助け合い、自ら変化にチャレンジしていく人財を求める",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "何のために働いているのか",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "将来のありたい姿",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YL59",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5226285.0,
@@ -51,6 +85,13 @@
    "top": 25,
    "avg": 5.7
   },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 62,
+   "n": 22,
+   "top": 38,
+   "avg": 76.5
+  },
   "growth": {
    "value": 23.1,
    "pos": 87,
@@ -59,5 +100,31 @@
    "avg": 12.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23.1%",
+     "avg": "12.9%",
+     "pos": 87,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

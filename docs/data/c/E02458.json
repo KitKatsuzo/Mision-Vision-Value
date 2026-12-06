@@ -16,6 +16,7 @@
   "tenure": 9.0,
   "salary": 8550112.0,
   "female_mgr": 24.5,
+  "male_leave": 35.3,
   "roe": 15.5,
   "equity_ratio": 84.6,
   "revenue": 93669000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界の子供たちと人々に夢と希望を届ける創発企業",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界中の人々を魅了する、アニメーションのトップランナーとして進化し続ける。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEQC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8550112.0,
@@ -50,6 +63,13 @@
    "n": 425,
    "top": 23,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 35.3,
+   "pos": 10,
+   "n": 377,
+   "top": 90,
+   "avg": 78.7
   },
   "growth": {
    "value": 64.3,

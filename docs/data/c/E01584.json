@@ -15,6 +15,7 @@
   "age": 43.3,
   "tenure": 17.2,
   "salary": 5793000.0,
+  "male_leave": 86.1,
   "roe": 7.1,
   "equity_ratio": 54.1,
   "revenue": 58415000000.0,
@@ -22,12 +23,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Plus Decade 2031",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "４つの価値観を実践し、世界基準の成長を実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "４つの価値観",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHUP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5793000.0,
@@ -43,6 +63,13 @@
    "top": 31,
    "avg": 15.5
   },
+  "male_leave": {
+   "value": 86.1,
+   "pos": 56,
+   "n": 179,
+   "top": 44,
+   "avg": 77.0
+  },
   "growth": {
    "value": -0.4,
    "pos": 14,
@@ -51,5 +78,10 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

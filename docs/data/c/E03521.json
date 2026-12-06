@@ -16,6 +16,7 @@
   "tenure": 23.6,
   "salary": 8964463.0,
   "female_mgr": 29.8,
+  "male_leave": 112.9,
   "roe": 12.5,
   "equity_ratio": 50.8,
   "revenue": 545626000000.0,
@@ -23,12 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客さまの暮らしを豊かにする、“特別な”百貨店を中核とした小売グループ",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "個客業へのビジネスモデル変革",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "を最大化します。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD7C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8964463.0,
@@ -51,6 +73,13 @@
    "top": 14,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 112.9,
+   "pos": 98,
+   "n": 266,
+   "top": 2,
+   "avg": 65.8
+  },
   "growth": {
    "value": 30.4,
    "pos": 47,
@@ -59,5 +88,27 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "30.4%",
+     "avg": "56.5%",
+     "pos": 47,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

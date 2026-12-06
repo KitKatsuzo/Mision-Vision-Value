@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 811.0,
   "female_mgr": 4.0,
+  "male_leave": 42.9,
   "roe": 16.93,
   "equity_ratio": 61.21,
   "revenue": 21243859000.0,
@@ -20,12 +21,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "インフラ整備の総合ソリューションパートナーとして、サステナブルで安心・安全な社会の実現に貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "VISION 2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Plan C³",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "グループの成長を自律的に支える人的資本構成の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG9T",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 4.0,
@@ -33,6 +62,13 @@
    "n": 43,
    "top": 46,
    "avg": 5.4
+  },
+  "male_leave": {
+   "value": 42.9,
+   "pos": 4,
+   "n": 43,
+   "top": 96,
+   "avg": 74.6
   },
   "growth": {
    "value": 8.9,
@@ -42,5 +78,22 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

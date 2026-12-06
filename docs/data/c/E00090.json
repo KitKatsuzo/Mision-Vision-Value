@@ -16,6 +16,7 @@
   "tenure": 14.7,
   "salary": 10399403.0,
   "female_mgr": 5.2,
+  "male_leave": 82.8,
   "roe": 10.0,
   "equity_ratio": 39.7,
   "revenue": 1273136000000.0,
@@ -23,12 +24,51 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "役職員の健康なくして成果なし",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "健康ＨＡＳＥＫＯ元気ＰＬＡＮ",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "人権の尊重",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "・ありたい姿",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "都市と人間の最適な生活環境を創造し、社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "あらゆるステークホルダーの期待に応えるため、自信と誇りを持ち、総合力と行動力で進化し続ける。",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJVQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10399403.0,
@@ -51,6 +91,13 @@
    "top": 25,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 82.8,
+   "pos": 57,
+   "n": 127,
+   "top": 43,
+   "avg": 71.1
+  },
   "growth": {
    "value": 39.9,
    "pos": 72,
@@ -59,5 +106,56 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.7年",
+     "avg": "14.5年",
+     "pos": 38,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,040万円",
+     "avg": "4,968,104万円",
+     "pos": 87,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.9%",
+     "avg": "32.1%",
+     "pos": 72,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

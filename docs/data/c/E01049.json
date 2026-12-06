@@ -16,6 +16,7 @@
   "tenure": 12.8,
   "salary": 7468001.0,
   "female_mgr": 23.9,
+  "male_leave": 100.0,
   "roe": 5.4,
   "equity_ratio": 72.2,
   "revenue": 330193000000.0,
@@ -27,12 +28,53 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "化粧品で人々に夢と希望を与え、明るい世の中をつくりたい",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "英知と感性を融合し、独自の美しい価値と文化を創造する。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "美しい知恵 人へ、地球へ。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "正しきことに従う心",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "Vision for Lifelong Beauty Partner－Milestone2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ戦略",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人材育成理念",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSUW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7468001.0,
@@ -55,6 +97,13 @@
    "top": 8,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
+  },
   "growth": {
    "value": 46.8,
    "pos": 91,
@@ -63,5 +112,27 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46.8%",
+     "avg": "30.5%",
+     "pos": 91,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

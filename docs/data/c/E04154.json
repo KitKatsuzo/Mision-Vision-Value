@@ -16,6 +16,7 @@
   "tenure": 15.5,
   "salary": 8715652.0,
   "female_mgr": 9.8,
+  "male_leave": 128.6,
   "roe": 6.9,
   "equity_ratio": 32.9,
   "revenue": 513286000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "でかける人を、ほほえむ人へ。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "はたらく人を、ほほえむ人へ。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "西武グループ人財戦略",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEFI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8715652.0,
@@ -50,6 +68,13 @@
    "n": 55,
    "top": 20,
    "avg": 7.2
+  },
+  "male_leave": {
+   "value": 128.6,
+   "pos": 98,
+   "n": 58,
+   "top": 2,
+   "avg": 77.8
   },
   "growth": {
    "value": 29.3,

@@ -16,6 +16,7 @@
   "tenure": 16.8,
   "salary": 9261812.0,
   "female_mgr": 8.9,
+  "male_leave": 90.0,
   "roe": 15.8,
   "equity_ratio": 42.3,
   "revenue": 105554000000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様の期待に応える対応力",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "高い技術と革新性を常に追求する姿勢",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "安心と喜びあふれる空間を創造する会社",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "建設業を通じて豊かな人間生活に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK21",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9261812.0,
@@ -51,6 +83,13 @@
    "top": 10,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 65,
+   "n": 127,
+   "top": 35,
+   "avg": 71.1
+  },
   "growth": {
    "value": 51.6,
    "pos": 84,
@@ -59,5 +98,31 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51.6%",
+     "avg": "32.1%",
+     "pos": 84,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

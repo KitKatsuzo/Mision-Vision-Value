@@ -16,6 +16,7 @@
   "tenure": 13.2,
   "salary": 7195984.0,
   "female_mgr": 1.7,
+  "male_leave": 60.0,
   "roe": 15.3,
   "equity_ratio": 72.6,
   "revenue": 10800467000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "薄膜技術で世界の産業科学に貢献する",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z9F4",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7195984.0,
@@ -50,6 +58,13 @@
    "n": 172,
    "top": 87,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 19,
+   "n": 179,
+   "top": 81,
+   "avg": 77.0
   },
   "growth": {
    "value": 68.7,

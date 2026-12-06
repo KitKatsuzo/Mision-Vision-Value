@@ -16,6 +16,7 @@
   "tenure": 7.9,
   "salary": 5297720.0,
   "female_mgr": 10.4,
+  "male_leave": 83.3,
   "roe": 22.2,
   "equity_ratio": 60.5,
   "revenue": 551701000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "神戸物産グループサプライチェーン行動規範",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XHUJ",
   "end": "2025-10-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5297720.0,
@@ -50,6 +58,13 @@
    "n": 236,
    "top": 36,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 59,
+   "n": 222,
+   "top": 41,
+   "avg": 69.6
   },
   "growth": {
    "value": 52.4,

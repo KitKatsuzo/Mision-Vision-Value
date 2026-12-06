@@ -16,18 +16,66 @@
   "tenure": 7.0,
   "salary": 6147000.0,
   "female_mgr": 33.8,
+  "male_leave": 50.0,
   "equity_ratio": 5.4,
   "revenue": 6608055000.0,
   "growth": -30.0
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様が最適・快適な購買環境で、簡単便利に保険を購入いただく",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "保険の小売業",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "人生は有限、可能性は無限！",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "固定給制",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "人とテクノロジーを深化させ進化する会社",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人財・人的資本経営",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "最適・快適な購買環境で、簡単便利に保険を購入いただく",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "売りに行く",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XB5U",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6147000.0,
@@ -50,6 +98,13 @@
    "top": 14,
    "avg": 21.8
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 14,
+   "n": 15,
+   "top": 86,
+   "avg": 73.3
+  },
   "growth": {
    "value": -30.0,
    "pos": 9,
@@ -58,5 +113,14 @@
    "avg": 36.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

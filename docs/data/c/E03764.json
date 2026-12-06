@@ -16,6 +16,7 @@
   "tenure": 11.0,
   "salary": 7901258.0,
   "female_mgr": 23.4,
+  "male_leave": 80.0,
   "roe": 8.8,
   "equity_ratio": 12.8,
   "revenue": 97716000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "“Social Value & Justice” comes first",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "異次元の世界",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "異次元に向けた重点施策",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "& Justice” comes first",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "& Justice”ＫＰＩの結果及びCO2排出量の削減方針",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "＆ジャスティス推進室が中心となり、関係部門と連携して施策の企画",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "＆ジャスティス推進室及び総合リスク",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGI5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7901258.0,
@@ -50,6 +88,13 @@
    "n": 25,
    "top": 12,
    "avg": 13.6
+  },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 43,
+   "n": 23,
+   "top": 57,
+   "avg": 80.4
   },
   "growth": {
    "value": 20.7,

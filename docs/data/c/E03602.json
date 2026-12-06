@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 6395000.0,
   "female_mgr": 32.5,
+  "male_leave": 109.7,
   "roe": 6.36,
   "equity_ratio": 4.68,
   "revenue": 80322000000.0,
@@ -27,12 +28,27 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域から親しまれ、信頼され、地域社会の発展に寄与する銀行",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "行動特性",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCM2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6395000.0,
@@ -55,6 +71,13 @@
    "top": 1,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 109.7,
+   "pos": 80,
+   "n": 82,
+   "top": 20,
+   "avg": 102.3
+  },
   "growth": {
    "value": 40.9,
    "pos": 30,
@@ -63,5 +86,14 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

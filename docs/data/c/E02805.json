@@ -16,6 +16,7 @@
   "tenure": 14.0,
   "salary": 5555050.0,
   "female_mgr": 18.6,
+  "male_leave": 75.0,
   "roe": 2.9,
   "equity_ratio": 71.7,
   "revenue": 43052503000.0,
@@ -27,12 +28,50 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ホームユース製品の販売と情報発信を通じて、社会の発展、自社の成長を実現するとともに、人々の暮らす環境を豊かにする。",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "中山福グループの役職員行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "社会の発展・自社の成長を実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "人々の暮らす環境を支え豊かにする",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、環境に配慮した商品開発に努めるとともに、環境関係法令を遵守した企業活動を実践してまいります。",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFRP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5555050.0,
@@ -55,6 +94,13 @@
    "top": 13,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 51,
+   "n": 222,
+   "top": 49,
+   "avg": 69.6
+  },
   "growth": {
    "value": 0.8,
    "pos": 14,
@@ -63,5 +109,18 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

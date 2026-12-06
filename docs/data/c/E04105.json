@@ -16,6 +16,7 @@
   "tenure": 19.3,
   "salary": 8132131.0,
   "female_mgr": 7.4,
+  "male_leave": 100.0,
   "roe": 10.4,
   "equity_ratio": 37.5,
   "revenue": 332471000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "京阪グループ経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "美しい京阪沿線、世界とつながる京阪グループへ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "くらしと観光を彩るまちづくり企業",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCVR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8132131.0,
@@ -50,6 +68,13 @@
    "n": 55,
    "top": 36,
    "avg": 7.2
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 58,
+   "top": 18,
+   "avg": 77.8
   },
   "growth": {
    "value": 28.8,

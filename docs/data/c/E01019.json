@@ -16,6 +16,7 @@
   "tenure": 15.4,
   "salary": 8102383.0,
   "female_mgr": 23.7,
+  "male_leave": 100.0,
   "roe": 4.9,
   "equity_ratio": 73.1,
   "revenue": 48492000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "SMILEプラン",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD9M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8102383.0,
@@ -50,6 +58,13 @@
    "n": 177,
    "top": 9,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
   },
   "growth": {
    "value": 6.6,

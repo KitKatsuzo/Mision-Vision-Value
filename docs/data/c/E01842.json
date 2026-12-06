@@ -16,6 +16,7 @@
   "tenure": 16.8,
   "salary": 8096000.0,
   "female_mgr": 5.7,
+  "male_leave": 81.8,
   "roe": 10.1,
   "equity_ratio": 83.3,
   "revenue": 28501956000.0,
@@ -27,12 +28,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべての行動を通して 人へ 社会へ 世界へ貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "温暖化防止",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI2O",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8096000.0,
@@ -55,6 +70,13 @@
    "top": 46,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 81.8,
+   "pos": 50,
+   "n": 187,
+   "top": 50,
+   "avg": 77.9
+  },
   "growth": {
    "value": 25.9,
    "pos": 58,
@@ -63,5 +85,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

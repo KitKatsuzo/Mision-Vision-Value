@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 690.0,
   "female_mgr": 0.0,
+  "male_leave": 0.0,
   "roe": 39.2,
   "equity_ratio": 94.44,
   "revenue": 16602585000.0,
@@ -25,12 +26,22 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Ｍ＆Ａ Ｔｅｃｈにより未来のＭ＆Ａ市場を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XDNQ",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 0.0,
@@ -38,6 +49,13 @@
    "n": 444,
    "top": 99,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 407,
+   "top": 97,
+   "avg": 69.3
   },
   "growth": {
    "value": 92.1,
@@ -47,5 +65,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "92.1%",
+     "avg": "152%",
+     "pos": 74,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

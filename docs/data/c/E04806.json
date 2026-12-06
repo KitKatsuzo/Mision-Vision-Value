@@ -16,6 +16,7 @@
   "tenure": 13.0,
   "salary": 13656206.0,
   "female_mgr": 11.4,
+  "male_leave": 25.0,
   "roe": 4.8,
   "equity_ratio": 85.0,
   "revenue": 21619000000.0,
@@ -23,12 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "挑戦への投資で、成長への循環をつくりだす",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "新事業の創造にコミットし、ともに未来を切り開く",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "当事者たる覚悟でやり抜く",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCOQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13656206.0,
@@ -51,6 +75,13 @@
    "top": 50,
    "avg": 13.6
   },
+  "male_leave": {
+   "value": 25.0,
+   "pos": 5,
+   "n": 23,
+   "top": 95,
+   "avg": 80.4
+  },
   "growth": {
    "value": -21.9,
    "pos": 3,
@@ -59,5 +90,31 @@
    "avg": 82.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-21.9%",
+     "avg": "82%",
+     "pos": 3,
+     "n": 33,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

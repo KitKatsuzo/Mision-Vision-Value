@@ -16,6 +16,7 @@
   "tenure": 16.6,
   "salary": 7581785.0,
   "female_mgr": 1.6,
+  "male_leave": 88.0,
   "roe": 2.0,
   "equity_ratio": 76.0,
   "revenue": 77277000000.0,
@@ -29,12 +30,30 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "デジタルの活用により自らが変革することで最適なモノづくりとあらたな価値創出を実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "特徴ある製品・技術・サービスを開発・提供し、持続的な成長を通じて、豊かな未来の創造に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUK7",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7581785.0,
@@ -57,6 +76,13 @@
    "top": 78,
    "avg": 3.9
   },
+  "male_leave": {
+   "value": 88.0,
+   "pos": 78,
+   "n": 31,
+   "top": 22,
+   "avg": 65.7
+  },
   "growth": {
    "value": 17.1,
    "pos": 86,
@@ -65,5 +91,31 @@
    "avg": 3.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.1%",
+     "avg": "3.8%",
+     "pos": 86,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

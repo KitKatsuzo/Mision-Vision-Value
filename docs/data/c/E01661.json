@@ -16,16 +16,41 @@
   "tenure": 15.3,
   "salary": 9202714.0,
   "female_mgr": 5.6,
+  "male_leave": 77.4,
   "equity_ratio": 16.7
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "TOYO VISION 2040",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "エンジニアリングで地球と社会のサステナビリティに貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "人権基本方針",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI4K",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9202714.0,
@@ -47,7 +72,19 @@
    "n": 129,
    "top": 20,
    "avg": 4.6
+  },
+  "male_leave": {
+   "value": 77.4,
+   "pos": 53,
+   "n": 127,
+   "top": 47,
+   "avg": 71.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

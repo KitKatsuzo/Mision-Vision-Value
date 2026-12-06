@@ -16,6 +16,7 @@
   "tenure": 9.2,
   "salary": 6497000.0,
   "female_mgr": 57.4,
+  "male_leave": 72.7,
   "roe": -2.6,
   "equity_ratio": 53.9,
   "revenue": 308496000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会の問題点を解決する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "PASONA GROUP VISION 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Well-being産業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "未来をともに創る人財の発掘",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "Pasona Way",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YW7F",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6497000.0,
@@ -51,6 +84,13 @@
    "top": 5,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 72.7,
+   "pos": 47,
+   "n": 407,
+   "top": 53,
+   "avg": 69.3
+  },
   "growth": {
    "value": -15.7,
    "pos": 7,
@@ -59,5 +99,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

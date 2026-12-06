@@ -16,6 +16,7 @@
   "tenure": 5.8,
   "salary": 5800682.0,
   "female_mgr": 23.0,
+  "male_leave": 50.0,
   "roe": -32.5,
   "equity_ratio": 28.8,
   "revenue": 2860676000.0,
@@ -29,12 +30,32 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "評価制度",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "を制定いたしました。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "に共感し、高い専門性と挑戦意欲を持つ人材の獲得と育成が不可欠です。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XNDX",
   "end": "2025-11-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5800682.0,
@@ -57,6 +78,13 @@
    "top": 39,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 25,
+   "n": 407,
+   "top": 75,
+   "avg": 69.3
+  },
   "growth": {
    "value": 176.2,
    "pos": 90,
@@ -65,5 +93,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "176.2%",
+     "avg": "152%",
+     "pos": 90,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

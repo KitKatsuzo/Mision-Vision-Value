@@ -15,6 +15,7 @@
   "age": 43.7,
   "tenure": 18.0,
   "salary": 8560679.0,
+  "male_leave": 46.2,
   "roe": 9.7,
   "equity_ratio": 68.1,
   "revenue": 47058000000.0,
@@ -22,12 +23,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人材開発は仕事そのもの、人材育成が最も重要な仕事である",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "企業理念",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動指針",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCWL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8560679.0,
@@ -43,6 +63,13 @@
    "top": 23,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 46.2,
+   "pos": 23,
+   "n": 127,
+   "top": 77,
+   "avg": 71.1
+  },
   "growth": {
    "value": 35.3,
    "pos": 62,
@@ -51,5 +78,10 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

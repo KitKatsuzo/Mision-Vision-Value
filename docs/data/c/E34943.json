@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 1094.0,
   "female_mgr": 36.4,
+  "male_leave": 100.0,
   "roe": 10.4,
   "equity_ratio": 39.0,
   "revenue": 163808000000.0,
@@ -20,12 +21,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様に喜んで戴ける店をつくる",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y4K3",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 36.4,
@@ -33,6 +43,13 @@
    "n": 289,
    "top": 9,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
   },
   "growth": {
    "value": 36.2,
@@ -42,5 +59,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -22,12 +22,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創造性豊かな活力に満ちた役職員により、伝統を守りつつ、いかなる時代、いかなる環境にも適合する会社を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "長期ビジョン",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "4世紀をつなぐ企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "創造性豊かな活力に満ちた役職員により、伝統を守りつつ、いかなる時代、いかなる環境にも適合する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "に基づき、環境",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YINX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6811155.0,
@@ -51,5 +86,27 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.8%",
+     "avg": "22.4%",
+     "pos": 44,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

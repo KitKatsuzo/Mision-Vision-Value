@@ -16,6 +16,7 @@
   "tenure": 17.4,
   "salary": 8384000.0,
   "female_mgr": 6.9,
+  "male_leave": 92.8,
   "roe": 4.5,
   "equity_ratio": 1236.45,
   "revenue": 2585077000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "東レ理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営基本方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "企業行動指針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "コーポレートスローガン",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "企業文化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "すべての人が健やかに心地よく暮らす世界",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "2050”(",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFG9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8384000.0,
@@ -50,6 +93,13 @@
    "n": 38,
    "top": 65,
    "avg": 14.3
+  },
+  "male_leave": {
+   "value": 92.8,
+   "pos": 61,
+   "n": 32,
+   "top": 39,
+   "avg": 78.6
   },
   "growth": {
    "value": 16.0,

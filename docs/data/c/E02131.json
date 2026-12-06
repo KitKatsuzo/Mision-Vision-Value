@@ -16,6 +16,7 @@
   "tenure": 15.6,
   "salary": 6856000.0,
   "female_mgr": 1.6,
+  "male_leave": 25.0,
   "roe": 18.87,
   "equity_ratio": 28.65,
   "revenue": 47016000000.0,
@@ -27,12 +28,22 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "技術と誠意で社会に役立つ価値を創造し豊かな未来に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJMY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6856000.0,
@@ -55,6 +66,13 @@
    "top": 86,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 25.0,
+   "pos": 5,
+   "n": 72,
+   "top": 95,
+   "avg": 73.4
+  },
   "growth": {
    "value": 42.3,
    "pos": 66,
@@ -63,5 +81,27 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42.3%",
+     "avg": "42.2%",
+     "pos": 66,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

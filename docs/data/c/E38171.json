@@ -22,12 +22,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Where It Starts / ことのはじまり",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Get Together / 和をひろげる",
+    "kind": "ミッション",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "インスタベース",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGUZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7348000.0,
@@ -51,5 +70,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 5.8,
   "salary": 7138000.0,
   "female_mgr": 23.1,
+  "male_leave": 100.0,
   "roe": 32.4,
   "equity_ratio": 35.8,
   "revenue": 32916875000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ミッション、ビジョン、バリュー",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHL1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7138000.0,
@@ -50,6 +58,13 @@
    "n": 86,
    "top": 15,
    "avg": 14.5
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
   },
   "growth": {
    "value": 93.4,

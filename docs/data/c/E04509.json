@@ -16,6 +16,7 @@
   "tenure": 21.2,
   "salary": 8079519.0,
   "female_mgr": 7.3,
+  "male_leave": 79.5,
   "roe": 5.0,
   "equity_ratio": 25.0,
   "revenue": 220177000000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "未来基盤創造フェーズ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "サプライチェーン毎の安定供給と収益力強化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "おきでんグループ経営ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGEA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8079519.0,
@@ -51,6 +72,13 @@
    "top": 26,
    "avg": 7.0
   },
+  "male_leave": {
+   "value": 79.5,
+   "pos": 17,
+   "n": 25,
+   "top": 83,
+   "avg": 91.6
+  },
   "growth": {
    "value": 24.9,
    "pos": 32,
@@ -59,5 +87,27 @@
    "avg": 54.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "24.9%",
+     "avg": "54.4%",
+     "pos": 32,
+     "n": 26,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

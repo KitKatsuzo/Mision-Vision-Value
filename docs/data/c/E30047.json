@@ -16,6 +16,7 @@
   "tenure": 4.0,
   "salary": 5540000.0,
   "female_mgr": 15.3,
+  "male_leave": 75.0,
   "roe": 19.6,
   "equity_ratio": 226.98,
   "revenue": 29221000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "生活機会の最大化",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YERG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5540000.0,
@@ -50,6 +58,13 @@
    "n": 425,
    "top": 45,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 35,
+   "n": 377,
+   "top": 65,
+   "avg": 78.7
   },
   "growth": {
    "value": 91.3,

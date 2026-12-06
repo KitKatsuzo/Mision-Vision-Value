@@ -16,6 +16,7 @@
   "tenure": 5.6,
   "salary": 7612000.0,
   "female_mgr": 32.0,
+  "male_leave": 100.0,
   "roe": 10.8,
   "equity_ratio": 39.2,
   "revenue": 8080000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "食とホスピタリティで、地域と社会を笑顔にする",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "変革から成長、そして飛躍へ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "ブランド",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "グローバル",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSL6",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7612000.0,
@@ -51,6 +89,13 @@
    "top": 13,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 115.9,
    "pos": 88,
@@ -59,5 +104,31 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "115.9%",
+     "avg": "56.5%",
+     "pos": 88,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

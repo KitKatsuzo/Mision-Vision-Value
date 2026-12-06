@@ -16,6 +16,7 @@
   "tenure": 3.1,
   "salary": 8101000.0,
   "female_mgr": 28.1,
+  "male_leave": 128.6,
   "roe": 1.4,
   "equity_ratio": 59.8,
   "revenue": 2765460000.0,
@@ -27,12 +28,43 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "あらゆる判断を、Data-Informedに。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "すべての人がデータという武器を有効に用いて論理的に考え、合理的に判断する社会",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "クライアントを、AI-Informedに。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "行動指針（＝高いマインドを持ち、行動に移していく実現力）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "アセットベースの人材育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z45E",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8101000.0,
@@ -55,6 +87,13 @@
    "top": 28,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 128.6,
+   "pos": 99,
+   "n": 407,
+   "top": 1,
+   "avg": 69.3
+  },
   "growth": {
    "value": 161.6,
    "pos": 89,
@@ -63,5 +102,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

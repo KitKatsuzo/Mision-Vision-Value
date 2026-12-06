@@ -16,6 +16,7 @@
   "tenure": 10.8,
   "salary": 8894000.0,
   "female_mgr": 8.9,
+  "male_leave": 66.7,
   "roe": 18.9,
   "equity_ratio": 48.4,
   "revenue": 119164000000.0,
@@ -27,12 +28,28 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地球の環境保全に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "WX(※)環境企業",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFHS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8894000.0,
@@ -55,6 +72,13 @@
    "top": 80,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 40,
+   "n": 407,
+   "top": 60,
+   "avg": 69.3
+  },
   "growth": {
    "value": 74.6,
    "pos": 68,
@@ -63,5 +87,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

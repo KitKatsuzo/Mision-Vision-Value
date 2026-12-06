@@ -22,12 +22,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私達の未来を考える ～すべては持続可能な社会のために～",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私達＝社会の一員",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "変化をとらえ、進化につなげる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "SPIRIT of Challenge",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ミッション・ビジョン・バリュー",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "総合エネルギー事業会社",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "会社の成長",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHVT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8238000.0,
@@ -51,5 +94,14 @@
    "avg": 54.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

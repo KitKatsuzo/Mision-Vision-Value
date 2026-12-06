@@ -16,6 +16,7 @@
   "tenure": 5.3,
   "salary": 6523701.0,
   "female_mgr": 9.5,
+  "male_leave": 33.3,
   "roe": 1.2,
   "equity_ratio": 76.4,
   "revenue": 52097000000.0,
@@ -27,12 +28,49 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ブランドマップ（パーパス、ビジョン、バリュー、スピリット）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "毎日をもっと、もっと、ここちよく",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "まだ気づかない、その先へ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "アイデア・創造性",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "多彩な商品・サービス",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "すべてにチャレンジ 変化を恐れず、共に力を合わせて未来を切り拓こう！",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFT7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6523701.0,
@@ -55,6 +93,13 @@
    "top": 41,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 14,
+   "n": 222,
+   "top": 86,
+   "avg": 69.6
+  },
   "growth": {
    "value": -3.1,
    "pos": 9,
@@ -63,5 +108,27 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-3.1%",
+     "avg": "41.8%",
+     "pos": 9,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

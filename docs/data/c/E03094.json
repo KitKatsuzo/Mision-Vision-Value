@@ -16,6 +16,7 @@
   "tenure": 24.0,
   "salary": 2666667.0,
   "female_mgr": 11.8,
+  "male_leave": 30.0,
   "roe": 5.8,
   "equity_ratio": 67.3,
   "revenue": 268295000000.0,
@@ -28,12 +29,35 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域のお客様の日々の暮らしを“より”豊かにする。なくてはならない存在として地域を支える。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域の多様なニーズに応え幸せを創出する",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "サステナビリティ推進委員会",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y650",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 2666667.0,
@@ -56,6 +80,13 @@
    "top": 52,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 30.0,
+   "pos": 18,
+   "n": 266,
+   "top": 82,
+   "avg": 65.8
+  },
   "growth": {
    "value": 13.3,
    "pos": 33,
@@ -64,5 +95,72 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "24年",
+     "avg": "11.3年",
+     "pos": 99,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "267万円",
+     "avg": "577万円",
+     "pos": 0,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.8%",
+     "avg": "16.1%",
+     "pos": 48,
+     "n": 289,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "30%",
+     "avg": "65.8%",
+     "pos": 18,
+     "n": 266,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

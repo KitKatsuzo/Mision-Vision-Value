@@ -16,6 +16,7 @@
   "tenure": 13.9,
   "salary": 9453434.0,
   "female_mgr": 1.5,
+  "male_leave": 75.0,
   "roe": 4.0,
   "equity_ratio": 53.0,
   "revenue": 125497000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "社会から認められ社会から求められる企業として永遠に発展する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ24",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9453434.0,
@@ -51,6 +66,13 @@
    "top": 80,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 50,
+   "n": 127,
+   "top": 50,
+   "avg": 71.1
+  },
   "growth": {
    "value": 23.2,
    "pos": 39,
@@ -59,5 +81,10 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

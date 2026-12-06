@@ -16,6 +16,7 @@
   "tenure": 19.0,
   "salary": 6074000.0,
   "female_mgr": 16.8,
+  "male_leave": 50.0,
   "roe": 3.29,
   "equity_ratio": 57.4,
   "revenue": 37351144000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "真の価値を追求し、その喜びを分かち合う",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "独自性を磨き、どこよりもおいしい商品を提供することで、感動と笑顔をお届けする",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "持続可能な社会の実現に貢献し、ステークホルダーとの信頼を築く",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "中村屋は、創意工夫と挑戦で、これからのくらしに溶け込む、喜んでもらえる食を提案する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "おいしい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "チェーン",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF3Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6074000.0,
@@ -51,6 +89,13 @@
    "top": 20,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 15,
+   "n": 115,
+   "top": 85,
+   "avg": 81.6
+  },
   "growth": {
    "value": 13.0,
    "pos": 29,
@@ -59,5 +104,31 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13%",
+     "avg": "30.3%",
+     "pos": 29,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

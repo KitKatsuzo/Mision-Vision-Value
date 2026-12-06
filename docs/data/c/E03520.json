@@ -16,6 +16,7 @@
   "tenure": 5.3,
   "salary": 5067877.0,
   "female_mgr": 0.0,
+  "male_leave": 78.2,
   "roe": 27.4,
   "equity_ratio": 50.0,
   "revenue": 48597000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世の中の新たな当たり前を創り出す",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y644",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5067877.0,
@@ -50,6 +58,13 @@
    "n": 289,
    "top": 98,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 78.2,
+   "pos": 54,
+   "n": 266,
+   "top": 46,
+   "avg": 65.8
   },
   "growth": {
    "value": 108.5,

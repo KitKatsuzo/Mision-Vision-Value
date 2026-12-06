@@ -16,6 +16,7 @@
   "tenure": 12.2,
   "salary": 7456000.0,
   "female_mgr": 21.7,
+  "male_leave": 82.4,
   "roe": 9.4,
   "equity_ratio": 1749.49,
   "revenue": 912248000000.0,
@@ -27,12 +28,36 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "売上高３兆円",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "製造物流IT小売業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サーキュラー（循環）ビジネスの推進",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "持続可能な調達",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIMF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7456000.0,
@@ -55,6 +80,13 @@
    "top": 25,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 82.4,
+   "pos": 59,
+   "n": 266,
+   "top": 41,
+   "avg": 65.8
+  },
   "growth": {
    "value": 12.4,
    "pos": 32,
@@ -63,5 +95,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

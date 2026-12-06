@@ -16,6 +16,7 @@
   "tenure": 19.2,
   "salary": 7410733.0,
   "female_mgr": 1.4,
+  "male_leave": 63.8,
   "roe": 8.6,
   "equity_ratio": 67.3,
   "revenue": 470392000000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Creating a healthier way of living（リンナイは、健全で心地よい暮らし方を創造します）",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJCU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7410733.0,
@@ -51,6 +61,13 @@
    "top": 81,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 63.8,
+   "pos": 36,
+   "n": 73,
+   "top": 64,
+   "avg": 66.2
+  },
   "growth": {
    "value": 28.5,
    "pos": 74,
@@ -59,5 +76,23 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.5%",
+     "avg": "158.6%",
+     "pos": 74,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

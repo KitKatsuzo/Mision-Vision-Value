@@ -16,6 +16,7 @@
   "tenure": 13.1,
   "salary": 8474000.0,
   "female_mgr": 1.9,
+  "male_leave": 64.0,
   "roe": 8.9,
   "equity_ratio": 11554.44,
   "revenue": 211264000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "英知をつなげる小さな会社",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJDW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8474000.0,
@@ -50,6 +58,13 @@
    "n": 190,
    "top": 89,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 64.0,
+   "pos": 24,
+   "n": 187,
+   "top": 76,
+   "avg": 77.9
   },
   "growth": {
    "value": 29.1,

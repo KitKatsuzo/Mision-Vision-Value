@@ -16,6 +16,7 @@
   "tenure": 4.3,
   "salary": 8069000.0,
   "female_mgr": 42.9,
+  "male_leave": 0.0,
   "roe": 12.9,
   "equity_ratio": 56.1,
   "revenue": 34409000000.0,
@@ -28,12 +29,24 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "働く女性を 最高水準のエデュケアと介護サービスで支援します。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "働く女性の支援",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTK0",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8069000.0,
@@ -55,6 +68,13 @@
    "n": 444,
    "top": 12,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 407,
+   "top": 97,
+   "avg": 69.3
   },
   "growth": {
    "value": 39.0,

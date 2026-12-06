@@ -16,6 +16,7 @@
   "tenure": 20.8,
   "salary": 7822251.0,
   "female_mgr": 2.9,
+  "male_leave": 61.1,
   "roe": 8.8,
   "equity_ratio": 76.0,
   "revenue": 195373000000.0,
@@ -23,12 +24,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "咲かせよう。ひと、まち、みらい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "既存事業の強化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "成長戦略の推進",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "経営基盤の強化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "BLOOMING VISION 2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "挑戦のつぼみを満開の花へ",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "―――――――――――――――――――――――――――――",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEVQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7822251.0,
@@ -51,6 +93,13 @@
    "top": 45,
    "avg": 3.9
   },
+  "male_leave": {
+   "value": 61.1,
+   "pos": 33,
+   "n": 31,
+   "top": 67,
+   "avg": 65.7
+  },
   "growth": {
    "value": -3.1,
    "pos": 20,
@@ -59,5 +108,27 @@
    "avg": 3.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-3.1%",
+     "avg": "3.8%",
+     "pos": 20,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

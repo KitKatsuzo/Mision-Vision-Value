@@ -16,6 +16,7 @@
   "tenure": 7.2,
   "salary": 6374052.0,
   "female_mgr": 11.9,
+  "male_leave": 46.2,
   "roe": 18.1,
   "equity_ratio": 83.1,
   "revenue": 57976000000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "技術を磨き 産業を支え 未来を拓く",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全最優先",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人をつなぐ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人をつなぐＪＭ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Work by ３G（トリプルジェネレーション）",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHDN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6374052.0,
@@ -51,6 +83,13 @@
    "top": 69,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 46.2,
+   "pos": 20,
+   "n": 407,
+   "top": 80,
+   "avg": 69.3
+  },
   "growth": {
    "value": 52.6,
    "pos": 57,
@@ -59,5 +98,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

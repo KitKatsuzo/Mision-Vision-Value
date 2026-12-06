@@ -16,6 +16,7 @@
   "tenure": 14.4,
   "salary": 7928000.0,
   "female_mgr": 8.2,
+  "male_leave": 46.7,
   "roe": 10.0,
   "equity_ratio": 74.0,
   "revenue": 70034000000.0,
@@ -23,12 +24,61 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "THE ESPEC MIND",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "経済的価値",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "社会的価値",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ESPEC Vision 2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "信託型従業員持株インセンティブ・プラン（E-Ship®）",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "企業は公器",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ経営",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "環境創造技術",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG4Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7928000.0,
@@ -51,6 +101,13 @@
    "top": 24,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 46.7,
+   "pos": 8,
+   "n": 187,
+   "top": 92,
+   "avg": 77.9
+  },
   "growth": {
    "value": 67.3,
    "pos": 94,
@@ -59,5 +116,56 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.4年",
+     "avg": "15.5年",
+     "pos": 33,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "793万円",
+     "avg": "743万円",
+     "pos": 71,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "67.3%",
+     "avg": "47.8%",
+     "pos": 94,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

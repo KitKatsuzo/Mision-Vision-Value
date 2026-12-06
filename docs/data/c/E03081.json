@@ -16,6 +16,7 @@
   "tenure": 18.87,
   "salary": 6042000.0,
   "female_mgr": 5.9,
+  "male_leave": 105.4,
   "roe": 4.88,
   "equity_ratio": 62.5,
   "revenue": 456010000000.0,
@@ -23,12 +24,67 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "全従業員の物心両面の幸福を追求すると共にお客様と地域社会に貢献し続ける企業となる",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "地域密着ライフスタイル総合（創造）企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "全従業員の物心両面の幸福（しあわせ）を追求するとともに、お客様と地域社会に貢献し続ける企業となる",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "平和堂グループのサステナビリティ・ビジョン",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "組織力向上ワークショップ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "脱炭素社会の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "廃棄物の削減と資源循環の推進",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "教え、教えられる",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y2FB",
   "end": "2026-02-20"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6042000.0,
@@ -51,6 +107,13 @@
    "top": 77,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 105.4,
+   "pos": 97,
+   "n": 266,
+   "top": 3,
+   "avg": 65.8
+  },
   "growth": {
    "value": 3.7,
    "pos": 21,
@@ -59,5 +122,60 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.87年",
+     "avg": "11.3年",
+     "pos": 90,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-20",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "604万円",
+     "avg": "577万円",
+     "pos": 68,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-20",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "3.7%",
+     "avg": "56.5%",
+     "pos": 21,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-02-20",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

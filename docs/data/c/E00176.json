@@ -16,6 +16,7 @@
   "tenure": 14.6,
   "salary": 8193176.0,
   "female_mgr": 2.1,
+  "male_leave": 72.2,
   "roe": 10.9,
   "equity_ratio": 52.3,
   "revenue": 95259000000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人の成長と企業の成長を両立し持続可能な社会の実現に貢献する真に強靭な企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "本業における技術と経験を磨き上げ、競争力強化に努める",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人を基軸とした経営の実践",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "豊かな地域社会づくりに貢献する生活基盤創造企業",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEPV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8193176.0,
@@ -51,6 +80,13 @@
    "top": 70,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 72.2,
+   "pos": 47,
+   "n": 127,
+   "top": 53,
+   "avg": 71.1
+  },
   "growth": {
    "value": 11.9,
    "pos": 18,
@@ -59,5 +95,31 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.9%",
+     "avg": "32.1%",
+     "pos": 18,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

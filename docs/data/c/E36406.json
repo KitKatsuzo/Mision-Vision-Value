@@ -16,6 +16,7 @@
   "tenure": 6.9,
   "salary": 6241116.0,
   "female_mgr": 5.8,
+  "male_leave": 62.5,
   "roe": 9.9,
   "equity_ratio": 75.6,
   "revenue": 5289122000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "金融の力を解き放つ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "(LTV)の向上",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKOR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6241116.0,
@@ -50,6 +63,13 @@
    "n": 34,
    "top": 85,
    "avg": 20.6
+  },
+  "male_leave": {
+   "value": 62.5,
+   "pos": 7,
+   "n": 28,
+   "top": 93,
+   "avg": 89.8
   },
   "growth": {
    "value": 46.0,

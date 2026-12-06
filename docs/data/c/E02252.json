@@ -16,6 +16,7 @@
   "tenure": 14.2,
   "salary": 7819903.0,
   "female_mgr": 1.3,
+  "male_leave": 2.157,
   "roe": 9.7,
   "equity_ratio": 42.2,
   "revenue": 285024000000.0,
@@ -23,12 +24,42 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新明和グループは、たゆまぬ技術革新で、安心な社会と快適な暮らしを支え続け、人々の幸せに貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "意識醸成",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "人権尊重と社内環境整備",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "2030－価値創造による持続的成長－［SG-",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFNV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7819903.0,
@@ -51,6 +82,13 @@
    "top": 89,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 2.157,
+   "pos": 3,
+   "n": 72,
+   "top": 97,
+   "avg": 73.4
+  },
   "growth": {
    "value": 31.5,
    "pos": 43,
@@ -59,5 +97,60 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.5%",
+     "avg": "42.2%",
+     "pos": 43,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.2年",
+     "avg": "16.7年",
+     "pos": 16,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "782万円",
+     "avg": "8,874万円",
+     "pos": 83,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

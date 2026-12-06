@@ -16,6 +16,7 @@
   "tenure": 11.1,
   "salary": 9149000.0,
   "female_mgr": 5.2,
+  "male_leave": 92.3,
   "roe": 33.2,
   "equity_ratio": 74.7,
   "revenue": 24442721000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "４つの柱",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "BE 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "顧客満足を第一としたプロフェッショナル集団として、新たな価値創造を通じて社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "世の中に創造業を増やす",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD7D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9149000.0,
@@ -51,6 +79,13 @@
    "top": 89,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 59,
+   "n": 377,
+   "top": 41,
+   "avg": 78.7
+  },
   "growth": {
    "value": 37.6,
    "pos": 44,
@@ -59,5 +94,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.6%",
+     "avg": "483%",
+     "pos": 44,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 20.5,
   "salary": 5739384.0,
   "female_mgr": 6.0,
+  "male_leave": 100.0,
   "roe": 8.2,
   "equity_ratio": 55.9,
   "revenue": 43128000000.0,
@@ -23,12 +24,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Creating for the Future",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安心・安全",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "挑戦と創造",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "誠実な行動",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "共栄と調和",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "モノ造りを通じて未来を開くイノベーションに挑戦し心豊かな社会の発展に貢献します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJZD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5739384.0,
@@ -51,6 +95,13 @@
    "top": 40,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": 6.6,
    "pos": 34,
@@ -59,5 +110,35 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.6%",
+     "avg": "47.8%",
+     "pos": 34,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

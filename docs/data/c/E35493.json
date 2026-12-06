@@ -16,6 +16,7 @@
   "tenure": 5.7,
   "salary": 4552000.0,
   "female_mgr": 28.6,
+  "male_leave": 100.0,
   "roe": 9.5,
   "equity_ratio": 19.2,
   "revenue": 18345950000.0,
@@ -29,12 +30,31 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ハコからチエへ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "DXプラットフォーム企業",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "全体を捉え経営参画意識が高く、提案力を持った専門性の高い人材",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y7I7",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4552000.0,
@@ -57,6 +77,13 @@
    "top": 1,
    "avg": 9.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 26,
+   "top": 18,
+   "avg": 68.1
+  },
   "growth": {
    "value": 81.7,
    "pos": 100,
@@ -65,5 +92,10 @@
    "avg": 10.7
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

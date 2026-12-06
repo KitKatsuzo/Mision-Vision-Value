@@ -16,6 +16,7 @@
   "tenure": 15.8,
   "salary": 8506166.0,
   "female_mgr": 9.1,
+  "male_leave": 91.1,
   "roe": 9.54,
   "equity_ratio": 40.04,
   "revenue": 931265000000.0,
@@ -25,24 +26,9 @@
  "mvv": {
   "words": [
    {
-    "text": "時代や環境の変化に応じた“食”の新たな可能性の追求を通じて、社会課題を解決すること",
-    "kind": "ミッション",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
     "text": "創業の理念と５つの遺伝子",
-    "kind": "経営理念",
+    "kind": "ミッション",
     "themes": []
-   },
-   {
-    "text": "サステナビリティ行動宣言",
-    "kind": "行動指針",
-    "themes": [
-     "society"
-    ]
    },
    {
     "text": "GOOD FOODS 2030",
@@ -51,15 +37,18 @@
    },
    {
     "text": "心と体を豊かにする新しい食",
-    "kind": "その他",
+    "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "社会課題を解決する新しい食",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
+    "text": "統合報告書2025",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "人財マネジメントポリシー",
+    "kind": "ビジョン",
+    "themes": []
    },
    {
     "text": "健やかな生活とサステナブルな未来の実現",
@@ -67,13 +56,24 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "GOOD FOODS Recipe2",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "国際人権章典",
+    "kind": "バリュー",
+    "themes": []
    }
   ],
-  "by": "ai",
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHOQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8506166.0,
@@ -96,6 +96,13 @@
    "top": 33,
    "avg": 8.7
   },
+  "male_leave": {
+   "value": 91.1,
+   "pos": 50,
+   "n": 9,
+   "top": 50,
+   "avg": 90.8
+  },
   "growth": {
    "value": 34.2,
    "pos": 70,
@@ -105,23 +112,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "34.2%",
-     "avg": "24.8%",
-     "pos": 70,
-     "n": 11,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

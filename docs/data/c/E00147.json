@@ -16,6 +16,7 @@
   "tenure": 18.35,
   "salary": 10382444.0,
   "female_mgr": 5.3,
+  "male_leave": 100.0,
   "roe": 10.09,
   "equity_ratio": 39.14,
   "revenue": 645737000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "CX150",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "”喜び”を実現する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "次世代経営人財",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "価値のゲートキーパー",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG3E",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10382444.0,
@@ -50,6 +73,13 @@
    "n": 129,
    "top": 23,
    "avg": 4.6
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 81,
+   "n": 127,
+   "top": 19,
+   "avg": 71.1
   },
   "growth": {
    "value": 28.8,

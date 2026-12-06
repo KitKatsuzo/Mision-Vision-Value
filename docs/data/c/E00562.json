@@ -15,6 +15,7 @@
   "age": 43.86,
   "tenure": 19.71,
   "salary": 7140994.0,
+  "male_leave": 74.2,
   "roe": 10.3,
   "equity_ratio": 71.8,
   "revenue": 171765000000.0,
@@ -22,12 +23,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "のびのび いきいき ぴちぴち",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "五ゲン主義（原理・原則・現場・現物・現実）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "感を持ち、不条理",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH1G",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7140994.0,
@@ -42,6 +60,13 @@
    "n": 47,
    "top": 28,
    "avg": 16.8
+  },
+  "male_leave": {
+   "value": 74.2,
+   "pos": 29,
+   "n": 32,
+   "top": 71,
+   "avg": 78.6
   },
   "growth": {
    "value": 56.5,

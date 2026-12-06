@@ -16,6 +16,7 @@
   "tenure": 13.1,
   "salary": 7357000.0,
   "female_mgr": 3.2,
+  "male_leave": 31.3,
   "roe": 9.2,
   "equity_ratio": 36.0,
   "revenue": 924114000000.0,
@@ -23,12 +24,62 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創造・先取り・挑戦",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナビリティ・ビジョン2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "バローグループ中期３ヵ年経営計画",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "創造・先取・挑戦",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "バロー経済圏",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "バローグループは持続可能な社会の実現に向け、事業活動を通した全員活動によって地域社会の発展と社会文化の向上に貢献します",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人材の基礎作り",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "現場力強化",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHUD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7357000.0,
@@ -51,6 +102,13 @@
    "top": 89,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 31.3,
+   "pos": 20,
+   "n": 266,
+   "top": 80,
+   "avg": 65.8
+  },
   "growth": {
    "value": 26.2,
    "pos": 44,
@@ -59,5 +117,31 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26.2%",
+     "avg": "56.5%",
+     "pos": 44,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

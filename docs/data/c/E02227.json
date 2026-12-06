@@ -15,6 +15,7 @@
   "age": 43.0,
   "tenure": 19.0,
   "salary": 6255434.0,
+  "male_leave": 122.2,
   "roe": 14.4,
   "equity_ratio": 34.8,
   "revenue": 33951000000.0,
@@ -22,12 +23,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安永にしかできないこと グローバルニッチNo.1",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "何か新しいことに挑戦しよう！",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFR1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6255434.0,
@@ -43,6 +58,13 @@
    "top": 23,
    "avg": 16.7
   },
+  "male_leave": {
+   "value": 122.2,
+   "pos": 100,
+   "n": 72,
+   "top": 1,
+   "avg": 73.4
+  },
   "growth": {
    "value": 17.0,
    "pos": 21,
@@ -51,5 +73,23 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17%",
+     "avg": "42.2%",
+     "pos": 21,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

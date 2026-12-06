@@ -16,6 +16,7 @@
   "tenure": 15.5,
   "salary": 6765000.0,
   "female_mgr": 19.0,
+  "male_leave": 100.0,
   "roe": 5.62,
   "equity_ratio": 7.91,
   "revenue": 192315000000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創業の精神",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営理念",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "信為萬事本（信を万事の本と為す）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "信義は全てのものごとの基本である",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "夢のある未来",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "豊かな社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "アジアのコンシューマーファイナンスカンパニーとしてトップブランドを確立する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Do next!",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEIM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6765000.0,
@@ -51,6 +98,13 @@
    "top": 48,
    "avg": 20.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 80,
+   "n": 28,
+   "top": 20,
+   "avg": 89.8
+  },
   "growth": {
    "value": 17.2,
    "pos": 22,
@@ -59,5 +113,10 @@
    "avg": 73.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

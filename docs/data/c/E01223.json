@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 7249765.0,
   "female_mgr": 9.8,
+  "male_leave": 74.2,
   "roe": 5.7,
   "equity_ratio": 82.7,
   "revenue": 46189000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "どこにもないモノをつくる",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTP9",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7249765.0,
@@ -50,6 +58,13 @@
    "n": 43,
    "top": 12,
    "avg": 5.4
+  },
+  "male_leave": {
+   "value": 74.2,
+   "pos": 48,
+   "n": 43,
+   "top": 52,
+   "avg": 74.6
   },
   "growth": {
    "value": 22.4,

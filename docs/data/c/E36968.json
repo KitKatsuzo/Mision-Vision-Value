@@ -16,6 +16,7 @@
   "tenure": 6.6,
   "salary": 5676000.0,
   "female_mgr": 7.9,
+  "male_leave": 75.0,
   "roe": 5.5,
   "equity_ratio": 40.1,
   "revenue": 11261332000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "エコシステム",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XCE0",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5676000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 82,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 50,
+   "n": 407,
+   "top": 50,
+   "avg": 69.3
   },
   "growth": {
    "value": 61.2,

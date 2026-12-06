@@ -15,6 +15,7 @@
   "age": 36.4,
   "tenure": 8.8,
   "salary": 4771000.0,
+  "male_leave": 0.0,
   "roe": 5.3,
   "equity_ratio": 77.4,
   "revenue": 35371072000.0,
@@ -22,12 +23,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "活力ある個人を創造し食文化の向上に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様第一主義",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y11L",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4771000.0,
@@ -43,6 +60,13 @@
    "top": 63,
    "avg": 11.3
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 5,
+   "n": 266,
+   "top": 95,
+   "avg": 65.8
+  },
   "growth": {
    "value": 19.0,
    "pos": 38,
@@ -51,5 +75,27 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19%",
+     "avg": "56.5%",
+     "pos": 38,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

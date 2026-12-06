@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 6427000.0,
   "female_mgr": 7.7,
+  "male_leave": 77.8,
   "roe": 10.3,
   "equity_ratio": 66.6,
   "revenue": 22724908000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "100年先までも選ばれ続ける企業へ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "基盤事業の質的転換",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "プライムビジネスの拡大",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "新領域へのチャレンジ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI9M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6427000.0,
@@ -51,6 +76,13 @@
    "top": 82,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 77.8,
+   "pos": 40,
+   "n": 377,
+   "top": 60,
+   "avg": 78.7
+  },
   "growth": {
    "value": 23.3,
    "pos": 31,
@@ -59,5 +91,23 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23.3%",
+     "avg": "483%",
+     "pos": 31,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

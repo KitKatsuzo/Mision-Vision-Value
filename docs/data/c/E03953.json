@@ -15,6 +15,7 @@
   "age": 41.4,
   "tenure": 10.5,
   "salary": 6092415.0,
+  "male_leave": 29.4,
   "roe": 8.42,
   "equity_ratio": 30.21,
   "revenue": 138332189000.0,
@@ -22,12 +23,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "社員のため",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "社員の家族のため",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "社員のため、社員の家族のため、顧客・取引先のため、株主のため、地域社会のため、ひいては国家のために当社を経営する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YB7Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6092415.0,
@@ -43,6 +73,13 @@
    "top": 18,
    "avg": 7.1
   },
+  "male_leave": {
+   "value": 29.4,
+   "pos": 12,
+   "n": 78,
+   "top": 88,
+   "avg": 68.1
+  },
   "growth": {
    "value": 16.4,
    "pos": 26,
@@ -51,5 +88,39 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.5年",
+     "avg": "7.1年",
+     "pos": 82,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "609万円",
+     "avg": "7,401万円",
+     "pos": 30,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

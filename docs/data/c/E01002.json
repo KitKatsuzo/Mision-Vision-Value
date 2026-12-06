@@ -16,6 +16,7 @@
   "tenure": 15.3,
   "salary": 7745921.0,
   "female_mgr": 6.5,
+  "male_leave": 96.7,
   "roe": 5.7,
   "equity_ratio": 46.2,
   "revenue": 462343000000.0,
@@ -23,12 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "希望ある化学で、難題を打ち破る。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "技術の探求と革新の心で、未来につながる価値を創出し、社会の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "地球環境と人々の健康、そして豊かな未来社会に貢献するスペシャリティ化学企業",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD42",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7745921.0,
@@ -51,6 +75,13 @@
    "top": 49,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 96.7,
+   "pos": 69,
+   "n": 171,
+   "top": 31,
+   "avg": 78.6
+  },
   "growth": {
    "value": -29.4,
    "pos": 3,
@@ -59,5 +90,56 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-29.4%",
+     "avg": "30.5%",
+     "pos": 3,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.3年",
+     "avg": "15年",
+     "pos": 39,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "775万円",
+     "avg": "719万円",
+     "pos": 68,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

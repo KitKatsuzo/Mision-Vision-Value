@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 7439918.0,
   "female_mgr": 16.4,
+  "male_leave": 100.0,
   "roe": 7.4,
   "equity_ratio": 53.1,
   "revenue": 1450585000000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様の生活に豊かさと余裕を提供しよう",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の生活に豊かさと余裕を提供する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5EY",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7439918.0,
@@ -51,6 +68,13 @@
    "top": 37,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 58.4,
    "pos": 68,
@@ -59,5 +83,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

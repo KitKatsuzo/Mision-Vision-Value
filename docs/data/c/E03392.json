@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 524.0,
   "female_mgr": 55.4,
+  "male_leave": 100.0,
   "roe": 6.7,
   "equity_ratio": 21.6,
   "revenue": 10315902000.0,
@@ -20,12 +21,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ジュエリーに愛と夢を込めて bijou de famille（ビジュ ド ファミーユ）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "bijou de familleという習慣が広がるほど世界が幸せになる",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZJWN",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 55.4,
@@ -33,6 +48,13 @@
    "n": 289,
    "top": 2,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
   },
   "growth": {
    "value": 17.5,
@@ -42,5 +64,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

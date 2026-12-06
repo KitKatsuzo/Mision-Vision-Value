@@ -16,6 +16,7 @@
   "tenure": 9.1,
   "salary": 6616090.0,
   "female_mgr": 11.7,
+  "male_leave": 78.2,
   "roe": 13.73,
   "equity_ratio": 30.5,
   "revenue": 263020000000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新天地開拓",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "信頼と挑戦",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "目指す姿",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動規範",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFZK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6616090.0,
@@ -51,6 +77,13 @@
    "top": 70,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 78.2,
+   "pos": 55,
+   "n": 407,
+   "top": 45,
+   "avg": 69.3
+  },
   "growth": {
    "value": 66.7,
    "pos": 65,
@@ -59,5 +92,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "66.7%",
+     "avg": "152%",
+     "pos": 65,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

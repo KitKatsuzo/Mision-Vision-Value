@@ -16,6 +16,7 @@
   "tenure": 19.97,
   "salary": 10227913.0,
   "female_mgr": 5.5,
+  "male_leave": 60.0,
   "roe": 7.81,
   "equity_ratio": 0.89,
   "revenue": 114211000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営の長期的展望",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIQY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10227913.0,
@@ -50,6 +58,13 @@
    "n": 34,
    "top": 88,
    "avg": 20.6
+  },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 4,
+   "n": 28,
+   "top": 96,
+   "avg": 89.8
   },
   "growth": {
    "value": 279.0,

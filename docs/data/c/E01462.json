@@ -16,6 +16,7 @@
   "tenure": 12.5,
   "salary": 5385000.0,
   "female_mgr": 5.9,
+  "male_leave": 83.3,
   "roe": 8.31,
   "equity_ratio": 69.4,
   "revenue": 21760764000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "リスクマネジメント規程",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHPR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5385000.0,
@@ -50,6 +58,13 @@
    "n": 71,
    "top": 23,
    "avg": 4.1
+  },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 60,
+   "n": 73,
+   "top": 40,
+   "avg": 66.2
   },
   "growth": {
    "value": 16.1,

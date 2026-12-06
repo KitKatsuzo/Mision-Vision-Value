@@ -16,6 +16,7 @@
   "tenure": 13.0,
   "salary": 7477272.0,
   "female_mgr": 7.7,
+  "male_leave": 100.0,
   "roe": 6.0,
   "equity_ratio": 38.2,
   "revenue": 20973000000.0,
@@ -28,12 +29,39 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "アイザワ宣言",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "働きがい",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "働きやすさ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "感を持つ伴走者へお客さま社会プロフェッショナリズム",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIEX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7477272.0,
@@ -56,6 +84,13 @@
    "top": 71,
    "avg": 13.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 23,
+   "top": 27,
+   "avg": 80.4
+  },
   "growth": {
    "value": 30.7,
    "pos": 50,
@@ -64,5 +99,43 @@
    "avg": 82.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13年",
+     "avg": "11.1年",
+     "pos": 61,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "748万円",
+     "avg": "962万円",
+     "pos": 16,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

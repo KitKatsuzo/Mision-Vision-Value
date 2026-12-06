@@ -16,6 +16,7 @@
   "tenure": 18.5,
   "salary": 8502918.0,
   "female_mgr": 3.7,
+  "male_leave": 86.3,
   "roe": 11.6,
   "equity_ratio": 60.4,
   "revenue": 83797000000.0,
@@ -23,12 +24,64 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは、見えないところにこそ、誠実に技術を提供して、社会から必要とされる企業であり続ける",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "見えないところにこそ、私たちのプライドがある",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安全第一",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "信用確立",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "技術発展",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "使命（Mission）：安全・安心な国土造りに貢献する会社",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "価値観（Value）：基礎工事における総合技術力と効率的な経営",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "あるべき姿（Vision）：信頼される技術力に培われた、環境・防災工事を主力とした基礎工事のエキスパートであり続ける",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIDU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8502918.0,
@@ -51,6 +104,13 @@
    "top": 48,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 86.3,
+   "pos": 60,
+   "n": 127,
+   "top": 40,
+   "avg": 71.1
+  },
   "growth": {
    "value": 26.8,
    "pos": 49,
@@ -59,5 +119,14 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 21.5,
   "salary": 9742000.0,
   "female_mgr": 17.0,
+  "male_leave": 111.9,
   "roe": 6.89,
   "equity_ratio": 4.45,
   "revenue": 246860000000.0,
@@ -29,12 +30,30 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客さま・地域の期待を超えた総合金融サービスの展開",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "高い志と誇りを持って時代の変化に適応し、お客さまとともに成長する総合力№１の地域金融グループ",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEOV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9742000.0,
@@ -57,6 +76,13 @@
    "top": 54,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 111.9,
+   "pos": 84,
+   "n": 82,
+   "top": 16,
+   "avg": 102.3
+  },
   "growth": {
    "value": 78.3,
    "pos": 77,
@@ -65,5 +91,18 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

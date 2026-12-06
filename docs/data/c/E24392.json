@@ -16,6 +16,7 @@
   "tenure": 10.2,
   "salary": 5648574.0,
   "female_mgr": 50.0,
+  "male_leave": 100.0,
   "roe": -3.6,
   "equity_ratio": 79.4,
   "revenue": 2366733000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "アート＆ビジネス",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "恋愛と戦いのドラマ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z4MR",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5648574.0,
@@ -50,6 +63,13 @@
    "n": 425,
    "top": 1,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
   },
   "growth": {
    "value": -56.1,

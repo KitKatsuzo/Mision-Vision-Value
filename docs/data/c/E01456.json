@@ -16,6 +16,7 @@
   "tenure": 17.6,
   "salary": 5491901.0,
   "female_mgr": 2.2,
+  "male_leave": 90.0,
   "roe": -7.0,
   "equity_ratio": 75.6,
   "revenue": 10992897000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "他社ではできない製品と他社の追随を許さない高い技術力",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "価値基準",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営理念",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "経営ビジョン",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGVK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5491901.0,
@@ -50,6 +73,13 @@
    "n": 172,
    "top": 79,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 66,
+   "n": 179,
+   "top": 34,
+   "avg": 77.0
   },
   "growth": {
    "value": -10.6,

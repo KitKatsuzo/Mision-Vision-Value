@@ -16,6 +16,7 @@
   "tenure": 16.9,
   "salary": 6119245.0,
   "female_mgr": 6.0,
+  "male_leave": 76.9,
   "roe": 3.7,
   "equity_ratio": 52.7,
   "revenue": 41266000000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "誠意をもって人と事に當ろう",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人と環境の理想的な調和をめざして",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "次の100 年を創る-All for the Future-",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "次の100年を創る －Ａｌｌ ｆｏｒｔｈｅ Ｆｕｔｕｒｅ－",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XAQD",
   "end": "2025-09-30"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6119245.0,
@@ -51,6 +77,13 @@
    "top": 26,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 76.9,
+   "pos": 40,
+   "n": 179,
+   "top": 60,
+   "avg": 77.0
+  },
   "growth": {
    "value": 10.0,
    "pos": 29,
@@ -59,5 +92,14 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

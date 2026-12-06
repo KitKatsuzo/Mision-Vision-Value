@@ -16,6 +16,7 @@
   "tenure": 16.1,
   "salary": 8458000.0,
   "female_mgr": 5.5,
+  "male_leave": 98.0,
   "roe": 8.7,
   "equity_ratio": 54.4,
   "revenue": 2030302000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Going Forward Beyond Borders",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "エネルギートランジション2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "エネルギートランジション2050",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFQT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8458000.0,
@@ -50,6 +68,13 @@
    "n": 24,
    "top": 43,
    "avg": 7.0
+  },
+  "male_leave": {
+   "value": 98.0,
+   "pos": 50,
+   "n": 25,
+   "top": 50,
+   "avg": 91.6
   },
   "growth": {
    "value": 27.6,

@@ -16,6 +16,7 @@
   "tenure": 11.2,
   "salary": 9852000.0,
   "female_mgr": 11.8,
+  "male_leave": 79.7,
   "roe": 22.1,
   "equity_ratio": 78.8,
   "revenue": 195365000000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営理念",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "感性開発企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "CAPCOM-SHIP",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "最高のコンテンツで世界中の人々を夢中にさせる企業",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCGO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9852000.0,
@@ -50,6 +78,13 @@
    "n": 425,
    "top": 62,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 79.7,
+   "pos": 43,
+   "n": 377,
+   "top": 57,
+   "avg": 78.7
   },
   "growth": {
    "value": 77.5,

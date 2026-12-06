@@ -16,6 +16,7 @@
   "tenure": 6.9,
   "salary": 6000000.0,
   "female_mgr": 87.8,
+  "male_leave": 100.0,
   "roe": 11.0,
   "equity_ratio": 39.7,
   "revenue": 17593000000.0,
@@ -27,12 +28,33 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "共働き家族や子育て家族こそが、“日本の伸びしろ”",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "の共有、情報共有や情報管理の徹底を推進していくことが必要となります。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "心と創造力を同時に育みます。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z9L4",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6000000.0,
@@ -55,6 +77,13 @@
    "top": 1,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 46.7,
    "pos": 53,
@@ -63,5 +92,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46.7%",
+     "avg": "152%",
+     "pos": 53,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

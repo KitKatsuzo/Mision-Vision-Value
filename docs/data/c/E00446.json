@@ -16,6 +16,7 @@
   "tenure": 17.8,
   "salary": 7726943.0,
   "female_mgr": 28.3,
+  "male_leave": 66.7,
   "roe": 10.0,
   "equity_ratio": 51.4,
   "revenue": 716144000000.0,
@@ -28,12 +29,39 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "N-FIT(Nichirei Future Innovative Tactics) 2035",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "SULS（サルス）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "持続可能な食の調達と循環型社会の実現",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "》食からひろがる幸せを、ニチレイが未来へつなぐ 《",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCCS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7726943.0,
@@ -56,6 +84,13 @@
    "top": 4,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 27,
+   "n": 115,
+   "top": 73,
+   "avg": 81.6
+  },
   "growth": {
    "value": 18.8,
    "pos": 42,
@@ -64,5 +99,39 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.8年",
+     "avg": "14.4年",
+     "pos": 84,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "773万円",
+     "avg": "7,788万円",
+     "pos": 76,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

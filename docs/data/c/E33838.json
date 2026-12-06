@@ -16,6 +16,7 @@
   "tenure": 5.2,
   "salary": 9714000.0,
   "female_mgr": 10.6,
+  "male_leave": 79.3,
   "roe": 5.3,
   "equity_ratio": 1141.4,
   "revenue": 27154000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ありがとう",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "LESS IS MORE",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "・キャリア志向を質",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z383",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9714000.0,
@@ -50,6 +68,13 @@
    "n": 444,
    "top": 74,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 79.3,
+   "pos": 55,
+   "n": 407,
+   "top": 45,
+   "avg": 69.3
   },
   "growth": {
    "value": 32.0,

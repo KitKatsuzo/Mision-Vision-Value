@@ -16,6 +16,7 @@
   "tenure": 10.6,
   "salary": 7417000.0,
   "female_mgr": 18.2,
+  "male_leave": 122.0,
   "roe": 15.2,
   "equity_ratio": 58.1,
   "revenue": 17247009000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ミッション、ビジョン、バリュー",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "IT基盤の提供により社会の仕組みを支える",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人々の生活に価値をもたらし、新たな信頼性を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "探究と研鑽",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "対話と創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z2KC",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7417000.0,
@@ -51,6 +86,13 @@
    "top": 36,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 122.0,
+   "pos": 98,
+   "n": 377,
+   "top": 2,
+   "avg": 78.7
+  },
   "growth": {
    "value": 50.1,
    "pos": 54,
@@ -59,5 +101,31 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "50.1%",
+     "avg": "483%",
+     "pos": 54,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -22,12 +22,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "善いビジネスで未来に実りを。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "日本一のインパクト企業グループへ。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "楽しいお買い物で、みんなトクするソーシャルグッドマーケットを創る",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Kuradashi",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "を持つ従業員が活躍し続けられるよう、人材育成",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z4S4",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6413000.0,
@@ -51,5 +83,43 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.5年",
+     "avg": "11.3年",
+     "pos": 3,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "641万円",
+     "avg": "577万円",
+     "pos": 74,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

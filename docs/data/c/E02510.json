@@ -16,17 +16,47 @@
   "tenure": 20.5,
   "salary": 8899403.0,
   "female_mgr": 2.0,
+  "male_leave": 42.9,
   "roe": 3.6,
   "equity_ratio": 32.6
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "OVOL長期ビジョン2030 “Paper, and beyond”",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "長期ビジョン2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "紙業界の枠を超えたエクセレントカンパニー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "グループ内外のコミュニケーションを拡充し、機能やサービスなどの提供価値を圧倒的に高める",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "社会と地球環境のよりよい未来を拓きます",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF3W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8899403.0,
@@ -48,7 +78,19 @@
    "n": 236,
    "top": 86,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 42.9,
+   "pos": 22,
+   "n": 222,
+   "top": 78,
+   "avg": 69.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

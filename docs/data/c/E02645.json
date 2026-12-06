@@ -22,12 +22,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "もの言わぬものに、もの言わせるものづくり",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "私たちは、常に社会と生活者を見つめ、たゆまぬ創造と変革を行い、より充実した生活にしよう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKP8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7392000.0,
@@ -51,5 +66,27 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-2.7%",
+     "avg": "900.8%",
+     "pos": 17,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

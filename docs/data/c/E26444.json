@@ -16,6 +16,7 @@
   "tenure": 4.0,
   "salary": 4800000.0,
   "female_mgr": 28.4,
+  "male_leave": 75.0,
   "roe": 18.5,
   "equity_ratio": 43.6,
   "revenue": 49079000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "高齢者生活サービスを中心として、お客様お一人おひとりの価値観を大切にし、お客様にあった魅力的な生活を提案します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "豊かで実りある高齢社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様への約束",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会への約束",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "高齢者生活サービスを中心として、お客様お一人おひとりの価値観を大切にし、お客様にあった魅力的な生活を提案する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z4FH",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4800000.0,
@@ -51,6 +89,13 @@
    "top": 27,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 50,
+   "n": 407,
+   "top": 50,
+   "avg": 69.3
+  },
   "growth": {
    "value": 68.8,
    "pos": 66,
@@ -59,5 +104,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

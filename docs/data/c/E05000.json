@@ -16,6 +16,7 @@
   "tenure": 9.6,
   "salary": 9023870.0,
   "female_mgr": 18.6,
+  "male_leave": 100.0,
   "roe": 6.5,
   "equity_ratio": 437.23,
   "revenue": 2036366000000.0,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "顧客生涯価値）の最大化を図るとともに、広告にとどまらない収益機会の拡大を目指していきます。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBXD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9023870.0,
@@ -51,6 +62,13 @@
    "top": 34,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 29.9,
    "pos": 36,
@@ -59,5 +77,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 16.2,
   "salary": 6604000.0,
   "female_mgr": 2.7,
+  "male_leave": 33.3,
   "roe": 8.32,
   "equity_ratio": 57.76,
   "revenue": 21455242000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "TOYO ADVANCE ５",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKHR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6604000.0,
@@ -50,6 +58,13 @@
    "n": 71,
    "top": 59,
    "avg": 4.1
+  },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 21,
+   "n": 73,
+   "top": 79,
+   "avg": 66.2
   },
   "growth": {
    "value": 8.7,

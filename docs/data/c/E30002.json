@@ -16,6 +16,7 @@
   "tenure": 6.4,
   "salary": 6109000.0,
   "female_mgr": 34.0,
+  "male_leave": 100.0,
   "roe": 9.9,
   "equity_ratio": 33.4,
   "revenue": 108537000000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "著作物の健全なる創造サイクルの実現",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "MORE CONTENT FOR MORE PEOPLE!",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "成長と可能性",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "MORE CONTENT FOR MORE PEOPLE!（ひとつでも多くのコンテンツを、ひとりでも多くの人へ）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "を軸にした経営",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y71R",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6109000.0,
@@ -51,6 +83,13 @@
    "top": 9,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 3.6,
    "pos": 17,
@@ -59,5 +98,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "3.6%",
+     "avg": "483%",
+     "pos": 17,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

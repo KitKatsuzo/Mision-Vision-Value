@@ -16,6 +16,7 @@
   "tenure": 6.5,
   "salary": 6439000.0,
   "female_mgr": 42.1,
+  "male_leave": 87.5,
   "roe": 16.7,
   "equity_ratio": 50.4,
   "revenue": 9923752000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業の元気を創り出す",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "安心して働ける環境",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "活力ある個と組織",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "人材こそが最も重要な経営資源",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "The Advantage way",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "新規市場の創造と既存市場の革新",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "（常識にとらわれず、市場を創造し、革新する。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKPM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6439000.0,
@@ -51,6 +98,13 @@
    "top": 1,
    "avg": 21.8
   },
+  "male_leave": {
+   "value": 87.5,
+   "pos": 57,
+   "n": 15,
+   "top": 43,
+   "avg": 73.3
+  },
   "growth": {
    "value": 71.3,
    "pos": 91,
@@ -59,5 +113,35 @@
    "avg": 36.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "71.3%",
+     "avg": "36.2%",
+     "pos": 91,
+     "n": 12,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

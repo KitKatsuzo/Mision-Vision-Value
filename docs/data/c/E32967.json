@@ -16,6 +16,7 @@
   "tenure": 4.6,
   "salary": 10862278.0,
   "female_mgr": 7.7,
+  "male_leave": 75.0,
   "roe": 3.1,
   "equity_ratio": 1359.04,
   "revenue": 87622000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ミッション／経営理念",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン／目指すべき企業の姿",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営原則／レノバのコミットメント",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "／目指すべき企業の姿 日本とアジアにおけるエネルギー変革のリーディング",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD7F",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10862278.0,
@@ -51,6 +76,13 @@
    "top": 20,
    "avg": 7.0
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 12,
+   "n": 25,
+   "top": 88,
+   "avg": 91.6
+  },
   "growth": {
    "value": 200.0,
    "pos": 96,
@@ -59,5 +91,23 @@
    "avg": 54.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "200%",
+     "avg": "54.4%",
+     "pos": 96,
+     "n": 26,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

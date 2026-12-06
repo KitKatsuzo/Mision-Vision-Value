@@ -16,6 +16,7 @@
   "tenure": 16.9,
   "salary": 5232404.0,
   "female_mgr": 4.9,
+  "male_leave": 23.5,
   "roe": 2.9,
   "equity_ratio": 75.1,
   "revenue": 28848672000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "一歩先の取組みを確かな力に変えてゆこう！",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "米(マイ)ミライ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人事基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人事基本理念",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ2N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5232404.0,
@@ -50,6 +73,13 @@
    "n": 115,
    "top": 86,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 23.5,
+   "pos": 3,
+   "n": 115,
+   "top": 97,
+   "avg": 81.6
   },
   "growth": {
    "value": 59.9,

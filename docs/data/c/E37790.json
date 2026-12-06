@@ -16,6 +16,7 @@
   "tenure": 7.9,
   "salary": 5783000.0,
   "female_mgr": 13.0,
+  "male_leave": 66.7,
   "roe": -6.1,
   "equity_ratio": 64.0,
   "revenue": 4779287000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "DXを実現するITパートナーとして、変化を前向きに受け止め、変革を自ら起こし、新しい価値を創造し続ける",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "株式会社（本社：東京都千代田区、代表取締役社長：岩崎博之）と資本",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "が遵守できる組織にするために、経営管理体制",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU4M",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5783000.0,
@@ -51,6 +72,13 @@
    "top": 56,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 25,
+   "n": 377,
+   "top": 75,
+   "avg": 78.7
+  },
   "growth": {
    "value": 16.5,
    "pos": 25,
@@ -59,5 +87,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16.5%",
+     "avg": "483%",
+     "pos": 25,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

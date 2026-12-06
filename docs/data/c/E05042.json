@@ -16,6 +16,7 @@
   "tenure": 11.0,
   "salary": 4918000.0,
   "female_mgr": 3.4,
+  "male_leave": 100.0,
   "roe": 11.1,
   "equity_ratio": 82.7,
   "revenue": 6316537000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "永遠に続く会社づくり",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "成長と挑戦",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "人財との共生",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "を持つ人財が互いの視点",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZIUS",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4918000.0,
@@ -51,6 +77,13 @@
    "top": 94,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 11.5,
    "pos": 22,
@@ -59,5 +92,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.5%",
+     "avg": "483%",
+     "pos": 22,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 11.0,
   "salary": 5732098.0,
   "female_mgr": 17.5,
+  "male_leave": 90.0,
   "roe": 24.2,
   "equity_ratio": 61.4,
   "revenue": 17314800000.0,
@@ -23,12 +24,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "心技の融和",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "独立系情報サービス企業として、持続的な企業価値向上と社会への貢献",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Growing Value 2026",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "提供価値を高め、お客様に必要とされる企業",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地球温暖化及び気候変動による環境変化",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJU2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5732098.0,
@@ -51,6 +87,13 @@
    "top": 38,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 57,
+   "n": 377,
+   "top": 43,
+   "avg": 78.7
+  },
   "growth": {
    "value": 42.9,
    "pos": 48,
@@ -59,5 +102,18 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

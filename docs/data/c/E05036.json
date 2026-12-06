@@ -16,6 +16,7 @@
   "tenure": 11.5,
   "salary": 9456000.0,
   "female_mgr": 26.0,
+  "male_leave": 108.3,
   "roe": 9.01,
   "equity_ratio": 65.58,
   "revenue": 50588000000.0,
@@ -23,12 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界をフィールドに先進のICTをもって新しい価値を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "テクノロジーとアイデアで、社会にポジティブなインパクトを与え続ける企業グループへ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "2030策定時の想定を大幅に上回る環境変化が生じています。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSXA",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9456000.0,
@@ -51,6 +75,13 @@
    "top": 20,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 108.3,
+   "pos": 96,
+   "n": 377,
+   "top": 4,
+   "avg": 78.7
+  },
   "growth": {
    "value": 5.5,
    "pos": 18,
@@ -59,5 +90,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.5%",
+     "avg": "483%",
+     "pos": 18,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

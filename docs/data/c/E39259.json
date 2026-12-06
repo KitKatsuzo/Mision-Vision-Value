@@ -22,12 +22,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人を起点に。空間をデジタルに。未来を変える仕組みをつくる。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "価値をつなげば、未来はもっと良くなる。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "あたりまえ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "・TECHNOLOGY 最先端のテクノロジーを人のために。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XBKO",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7043025.0,
@@ -51,5 +77,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

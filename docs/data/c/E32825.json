@@ -16,6 +16,7 @@
   "tenure": 4.5,
   "salary": 5780000.0,
   "female_mgr": 0.0,
+  "male_leave": 80.0,
   "roe": 13.5,
   "equity_ratio": 80.1,
   "revenue": 2902765000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "MISSION",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "VISION",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "VALUE",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ワークフローのチカラを全ての企業へ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "企業行動基準",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "企業理念（MISSION・VISION・VALUE）",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE46",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5780000.0,
@@ -50,6 +83,13 @@
    "n": 425,
    "top": 99,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 44,
+   "n": 377,
+   "top": 56,
+   "avg": 78.7
   },
   "growth": {
    "value": 37.3,

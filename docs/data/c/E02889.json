@@ -15,6 +15,7 @@
   "age": 38.3,
   "tenure": 6.2,
   "salary": 6484000.0,
+  "male_leave": 28.6,
   "roe": 6.9,
   "equity_ratio": 608.0,
   "revenue": 388733000000.0,
@@ -23,11 +24,12 @@
  "flags": {},
  "mvv": {
   "words": [],
-  "by": "none",
+  "by": "fail",
+  "v": 2,
   "doc": "S100YEXL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6484000.0,
@@ -42,6 +44,13 @@
    "n": 312,
    "top": 82,
    "avg": 11.3
+  },
+  "male_leave": {
+   "value": 28.6,
+   "pos": 18,
+   "n": 266,
+   "top": 82,
+   "avg": 65.8
   },
   "growth": {
    "value": 63.4,

@@ -16,6 +16,7 @@
   "tenure": 5.2,
   "salary": 4217490.0,
   "female_mgr": 33.9,
+  "male_leave": 25.0,
   "roe": 16.7,
   "equity_ratio": 54.8,
   "revenue": 3656915000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "To Entertain People～より多くの人々を楽しませるために～",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "お客様一人ひとりのための感動体験",
+    "kind": "ミッション",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6RF",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4217490.0,
@@ -51,6 +67,13 @@
    "top": 12,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 25.0,
+   "pos": 17,
+   "n": 266,
+   "top": 83,
+   "avg": 65.8
+  },
   "growth": {
    "value": 50.3,
    "pos": 66,
@@ -59,5 +82,39 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "33.9%",
+     "avg": "16.1%",
+     "pos": 88,
+     "n": 289,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "25%",
+     "avg": "65.8%",
+     "pos": 17,
+     "n": 266,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

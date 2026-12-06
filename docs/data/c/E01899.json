@@ -16,6 +16,7 @@
   "tenure": 12.2,
   "salary": 6407907.0,
   "female_mgr": 4.7,
+  "male_leave": 28.6,
   "roe": 8.2,
   "equity_ratio": 61.0,
   "revenue": 27995000000.0,
@@ -23,12 +24,65 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "∫IΣS（シムス）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "∫IΣS",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "挑戦する社風への変革",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "安心・安全で快適な社会の実現",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "持続可能な地球環境の実現",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人間性の尊重",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "環境を大切にする無駄のない物づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "脱炭素社会実現への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKEP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6407907.0,
@@ -51,6 +105,13 @@
    "top": 56,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 28.6,
+   "pos": 3,
+   "n": 187,
+   "top": 97,
+   "avg": 77.9
+  },
   "growth": {
    "value": 17.3,
    "pos": 46,
@@ -59,5 +120,31 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.3%",
+     "avg": "47.8%",
+     "pos": 46,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 13.8,
   "salary": 5741095.0,
   "female_mgr": 21.7,
+  "male_leave": 75.0,
   "roe": -3.6,
   "equity_ratio": 80.2,
   "revenue": 21469000000.0,
@@ -23,12 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "肌と心がよろこぶ、今と未来へ。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "肌心地から、感動を生み出す フィールウェアのアツギへ。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ATG賞（明るく・楽しく・元気にチャレンジしま賞）",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKV3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5741095.0,
@@ -51,6 +73,13 @@
    "top": 24,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 32,
+   "n": 32,
+   "top": 68,
+   "avg": 78.6
+  },
   "growth": {
    "value": 0.1,
    "pos": 24,
@@ -59,5 +88,27 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "0.1%",
+     "avg": "900.8%",
+     "pos": 24,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

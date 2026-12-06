@@ -16,6 +16,7 @@
   "tenure": 15.6,
   "salary": 7023000.0,
   "female_mgr": 3.1,
+  "male_leave": 87.2,
   "roe": 5.3,
   "equity_ratio": 72.0,
   "revenue": 235888000000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ともに創る ともに喜ぶ",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "ものづくりサービス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業基盤の改革",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "コトづくり",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "チェーンの強化",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFQC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7023000.0,
@@ -51,6 +81,13 @@
    "top": 63,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 87.2,
+   "pos": 60,
+   "n": 179,
+   "top": 40,
+   "avg": 77.0
+  },
   "growth": {
    "value": 36.5,
    "pos": 67,
@@ -59,5 +96,10 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

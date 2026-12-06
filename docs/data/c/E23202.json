@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 7733539.0,
   "female_mgr": 10.3,
+  "male_leave": 97.0,
   "roe": 13.6,
   "equity_ratio": 55.7,
   "revenue": 615761000000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "未来ビジョン2050",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Next Design 2030",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "酪農は大地の力を豊かにし、その豊かな大地から生み出された牛乳・乳製品は最高の栄養食品として健やかな精神と強靭な身体を育む",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健土健民",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "存在意義・志",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Love Earth. Love Life.",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "雪印メグミルク バリュー",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "雪印メグミルクグループ 企業行動憲章",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC5I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7733539.0,
@@ -51,6 +98,13 @@
    "top": 52,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 97.0,
+   "pos": 56,
+   "n": 115,
+   "top": 44,
+   "avg": 81.6
+  },
   "growth": {
    "value": 10.3,
    "pos": 20,
@@ -59,5 +113,10 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

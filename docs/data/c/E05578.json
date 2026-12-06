@@ -23,12 +23,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "BPaaS生産革命",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "お客様への価値あるサービスの提供",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "カスタマーサクセス－顧客企業の生産性向上に寄与し、顧客企業の成長を支える",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHB3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4754475.0,
@@ -59,5 +81,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

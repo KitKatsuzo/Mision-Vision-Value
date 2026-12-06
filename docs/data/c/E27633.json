@@ -16,6 +16,7 @@
   "tenure": 15.3,
   "salary": 13199000.0,
   "female_mgr": 8.4,
+  "male_leave": 100.0,
   "roe": 11.2,
   "equity_ratio": 26.3,
   "revenue": 1246048000000.0,
@@ -27,12 +28,60 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "GROUP VISION 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "誰もが自分らしく、いきいきと輝ける未来の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "価値を創造する企業グループへ",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "東急不動産ホールディングスグループ人権方針",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "東急リゾートタウン蓼科",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "チェーンにおける地域および関わっている自然の特性を踏まえ、物理的",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "チェーン段階別に依存",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "チェーンにおける自然への依存",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHXW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13199000.0,
@@ -55,6 +104,13 @@
    "top": 69,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
+  },
   "growth": {
    "value": 26.0,
    "pos": 32,
@@ -63,5 +119,27 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26%",
+     "avg": "115%",
+     "pos": 32,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

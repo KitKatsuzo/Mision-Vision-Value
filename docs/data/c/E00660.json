@@ -16,6 +16,7 @@
   "tenure": 19.6,
   "salary": 6372617.0,
   "female_mgr": 3.8,
+  "male_leave": 91.3,
   "roe": 3.8,
   "equity_ratio": 26.6,
   "revenue": 666770000000.0,
@@ -25,7 +26,49 @@
  "mvv": {
   "words": [
    {
-    "text": "すなわち経営理念「世界中の人々へ やさしい未来をつむぐ」そのものです。",
+    "text": "世界中の人々へ やさしい未来をつむぐ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠意と熱意を持つ者が事を成す",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "３つの生きる",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ものづくりへのこだわり",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域社会とのきずな",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全で働きがいのある企業風土",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠意と熱意",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "やさしい未来",
     "kind": "パーパス",
     "themes": [
      "society"
@@ -33,10 +76,11 @@
    }
   ],
   "by": "rule",
+  "v": 2,
   "doc": "S100YJ8D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6372617.0,
@@ -59,6 +103,13 @@
    "top": 65,
    "avg": 5.7
   },
+  "male_leave": {
+   "value": 91.3,
+   "pos": 57,
+   "n": 22,
+   "top": 43,
+   "avg": 76.5
+  },
   "growth": {
    "value": 8.9,
    "pos": 26,
@@ -70,6 +121,39 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.6年",
+     "avg": "17.6年",
+     "pos": 74,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "637万円",
+     "avg": "633万円",
+     "pos": 61,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

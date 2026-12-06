@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 6378250.0,
   "female_mgr": 6.7,
+  "male_leave": 30.0,
   "roe": 4.5,
   "equity_ratio": 54.7,
   "revenue": 43293000000.0,
@@ -23,12 +24,42 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "健康で、明るく、楽しい食文化の提供によって社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "高付加価値創造企業",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "六甲バター サステナビリティ宣言",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "生活者・地球環境・従業員・地域社会",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSYQ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6378250.0,
@@ -51,6 +82,13 @@
    "top": 73,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 30.0,
+   "pos": 6,
+   "n": 115,
+   "top": 94,
+   "avg": 81.6
+  },
   "growth": {
    "value": -21.4,
    "pos": 1,
@@ -59,5 +97,56 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15年",
+     "avg": "14.4年",
+     "pos": 47,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "638万円",
+     "avg": "7,788万円",
+     "pos": 47,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-21.4%",
+     "avg": "30.3%",
+     "pos": 1,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

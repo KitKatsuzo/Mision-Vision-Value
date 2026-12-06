@@ -16,6 +16,7 @@
   "tenure": 5.3,
   "salary": 6812000.0,
   "female_mgr": 16.7,
+  "male_leave": 100.0,
   "roe": 15.2,
   "equity_ratio": 25.6,
   "revenue": 69158274000.0,
@@ -27,12 +28,50 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Find the Value",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "“作る”から“活かす”社会の実現へ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "プロフェッショナルとは学び続ける人",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "スター・マイカ・ウェイ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "①オープン＆フラットコミュニケーションはオープン＆フラット",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "を体現し、模範となった従業員へメッセージカードを贈ります。",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XM43",
   "end": "2025-11-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6812000.0,
@@ -55,6 +94,13 @@
    "top": 25,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
+  },
   "growth": {
    "value": 87.4,
    "pos": 74,
@@ -63,5 +109,43 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.3年",
+     "avg": "7.1年",
+     "pos": 42,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "681万円",
+     "avg": "7,401万円",
+     "pos": 45,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

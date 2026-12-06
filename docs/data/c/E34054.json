@@ -16,6 +16,7 @@
   "tenure": 6.0,
   "salary": 6813000.0,
   "female_mgr": 14.6,
+  "male_leave": 46.0,
   "roe": 16.6,
   "equity_ratio": 67.8,
   "revenue": 98810000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "光フィロソフィ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業ビジョン",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "グループ経営方式",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "経営の目的",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "一人ひかる 皆ひかる 何もかもひかる",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "各事業の目指すべき姿",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "VITAL LIFE",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "一人ひかる",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XBX1",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6813000.0,
@@ -50,6 +93,13 @@
    "n": 92,
    "top": 27,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 46.0,
+   "pos": 7,
+   "n": 83,
+   "top": 93,
+   "avg": 77.4
   },
   "growth": {
    "value": 130.9,

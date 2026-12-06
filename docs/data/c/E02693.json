@@ -16,6 +16,7 @@
   "tenure": 11.4,
   "salary": 6177892.0,
   "female_mgr": 12.9,
+  "male_leave": 100.0,
   "roe": 8.1,
   "equity_ratio": 45.2,
   "revenue": 71524000000.0,
@@ -23,12 +24,62 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会価値創出企業",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会が求める真の価値",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "強い仲間意識",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "フォーバルパーソンとしての基盤づくり",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "主体性の発揮",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "適正で合理的な行動",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "誠実・公正な行動",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "真の理念経営",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEZW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6177892.0,
@@ -51,6 +102,13 @@
    "top": 27,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 38.8,
    "pos": 70,
@@ -59,5 +117,18 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 2.3,
   "salary": 5737000.0,
   "female_mgr": 38.7,
+  "male_leave": 100.0,
   "roe": 80.4,
   "equity_ratio": 43.6,
   "revenue": 9865283000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "はたらく人をエンパワメントする",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "世の中にシゲキをつくる",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "設置型健康社食",
+    "kind": "ミッション",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZJLJ",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5737000.0,
@@ -51,6 +71,13 @@
    "top": 14,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 926.6,
    "pos": 98,
@@ -59,5 +86,35 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.3年",
+     "avg": "7.5年",
+     "pos": 5,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "574万円",
+     "avg": "3,885万円",
+     "pos": 46,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

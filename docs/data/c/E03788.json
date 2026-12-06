@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 848.0,
   "female_mgr": 19.8,
+  "male_leave": 43.0,
   "roe": 14.7,
   "equity_ratio": 34.9,
   "revenue": 32260000000.0,
@@ -24,12 +25,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様にご満足いただける金融サービスの提供を通じて、国民経済の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG9I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 19.8,
@@ -37,6 +47,13 @@
    "n": 25,
    "top": 29,
    "avg": 13.6
+  },
+  "male_leave": {
+   "value": 43.0,
+   "pos": 9,
+   "n": 23,
+   "top": 91,
+   "avg": 80.4
   },
   "growth": {
    "value": 55.8,
@@ -46,5 +63,10 @@
    "avg": 82.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

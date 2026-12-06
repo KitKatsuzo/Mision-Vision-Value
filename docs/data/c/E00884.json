@@ -16,6 +16,7 @@
   "tenure": 18.6,
   "salary": 8220000.0,
   "female_mgr": 5.6,
+  "male_leave": 102.5,
   "roe": 10.62,
   "equity_ratio": 81.4,
   "revenue": 127859000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業を通じてよりよい社会を建設しよう",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "・働き方の多様化への対応不足による従業員エンゲージメントの低下、及び人財の獲得難",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC0P",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8220000.0,
@@ -51,6 +69,13 @@
    "top": 62,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 102.5,
+   "pos": 96,
+   "n": 171,
+   "top": 4,
+   "avg": 78.6
+  },
   "growth": {
    "value": -21.3,
    "pos": 4,
@@ -59,5 +84,68 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.6年",
+     "avg": "15年",
+     "pos": 87,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "822万円",
+     "avg": "719万円",
+     "pos": 82,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.6%",
+     "avg": "9.9%",
+     "pos": 38,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "102.5%",
+     "avg": "78.6%",
+     "pos": 96,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

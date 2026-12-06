@@ -16,6 +16,7 @@
   "tenure": 16.8,
   "salary": 6986000.0,
   "female_mgr": 5.5,
+  "male_leave": 21.6,
   "roe": 13.87,
   "equity_ratio": 82.58,
   "revenue": 536636000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様により良い商品、サービスを提供することにより喜びと満足のある生活に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全でおいしい商品",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "確実なサービス",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Smiles for All.すべては、笑顔のために。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDW0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6986000.0,
@@ -51,6 +78,13 @@
    "top": 82,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 21.6,
+   "pos": 2,
+   "n": 115,
+   "top": 98,
+   "avg": 81.6
+  },
   "growth": {
    "value": 48.4,
    "pos": 83,
@@ -59,5 +93,10 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

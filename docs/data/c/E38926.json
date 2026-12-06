@@ -16,6 +16,7 @@
   "tenure": 11.5,
   "salary": 6789000.0,
   "female_mgr": 11.6,
+  "male_leave": 64.7,
   "roe": 11.1,
   "equity_ratio": 66.6,
   "revenue": 34322000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "独創と融合",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "環境に優しい空気のソリューションを届ける。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "クライメイト・ニュートラルな未来実現のため、空気処理技術のイノベーション・リーダーであり続ける。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTV5",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6789000.0,
@@ -51,6 +74,13 @@
    "top": 7,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 64.7,
+   "pos": 22,
+   "n": 179,
+   "top": 78,
+   "avg": 77.0
+  },
   "growth": {
    "value": 97.2,
    "pos": 96,
@@ -59,5 +89,27 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "97.2%",
+     "avg": "29.9%",
+     "pos": 96,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

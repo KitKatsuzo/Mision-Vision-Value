@@ -16,6 +16,7 @@
   "tenure": 10.2,
   "salary": 6746293.0,
   "female_mgr": 6.0,
+  "male_leave": 100.0,
   "roe": 10.3,
   "equity_ratio": 41.0,
   "revenue": 41956000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "常に安全を最優先します",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "伝える・伝わる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "安全を最優先",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "国際人権章典",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGHH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6746293.0,
@@ -51,6 +78,13 @@
    "top": 54,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
+  },
   "growth": {
    "value": 26.6,
    "pos": 71,
@@ -59,5 +93,10 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

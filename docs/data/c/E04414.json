@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 84.0,
   "female_mgr": 17.6,
+  "male_leave": 100.0,
   "roe": 6.51,
   "equity_ratio": 80.1,
   "revenue": 339487000000.0,
@@ -24,12 +25,31 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "より魅力的かつ社会から求められる情報やコンテンツを提供し夢や希望を持ち続けられる社会の実現に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "BREAKOUT STATION！新しい時代のテレビ朝日 経営計画2023-2025",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ビジネスと人権に関する指導原則",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCD2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 17.6,
@@ -37,6 +57,13 @@
    "n": 425,
    "top": 37,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
   },
   "growth": {
    "value": 13.8,
@@ -46,5 +73,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

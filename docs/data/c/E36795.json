@@ -16,6 +16,7 @@
   "tenure": 2.91,
   "salary": 7705000.0,
   "female_mgr": 11.8,
+  "male_leave": 75.0,
   "roe": 2.3,
   "equity_ratio": 58.9,
   "revenue": 2118043000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべてのビジネスに、一歩先行くCXを。",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZJVK",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7705000.0,
@@ -50,6 +58,13 @@
    "n": 425,
    "top": 62,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 35,
+   "n": 377,
+   "top": 65,
+   "avg": 78.7
   },
   "growth": {
    "value": 34.9,

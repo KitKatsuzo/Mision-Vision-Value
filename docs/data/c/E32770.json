@@ -16,18 +16,45 @@
   "tenure": 5.6,
   "salary": 4755948.0,
   "female_mgr": 5.6,
+  "male_leave": 0.0,
   "equity_ratio": 57.5,
   "revenue": 3223030000.0,
   "growth": 33.4
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ＭＡＤＥ ＢＹ ＪＭＣ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ものづくりに知性を。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "全ての患者さんが安全に心臓カテーテル治療を受けられることを目指す",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "持続可能な社会の実現を、ものづくりの現場から加速させる。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSBE",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4755948.0,
@@ -50,6 +77,13 @@
    "top": 41,
    "avg": 6.6
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 0,
+   "n": 25,
+   "top": 100,
+   "avg": 77.7
+  },
   "growth": {
    "value": 33.4,
    "pos": 48,
@@ -58,5 +92,14 @@
    "avg": 53.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

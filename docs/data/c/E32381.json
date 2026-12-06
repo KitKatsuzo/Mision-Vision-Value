@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 1099.0,
   "female_mgr": 8.7,
+  "male_leave": 86.0,
   "roe": 4.4,
   "equity_ratio": 22.4,
   "revenue": 100571000000.0,
@@ -20,12 +21,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "健康で明るい社会の実現に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "ドラッグストアビジネスから地域コネクティッドビジネスへ",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域とつながる場所がある",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域をつなげるコミュニティがある",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YUHC",
   "end": "2026-05-15"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 8.7,
@@ -33,6 +65,13 @@
    "n": 289,
    "top": 64,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 86.0,
+   "pos": 65,
+   "n": 266,
+   "top": 35,
+   "avg": 65.8
   },
   "growth": {
    "value": 21.3,
@@ -42,5 +81,14 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

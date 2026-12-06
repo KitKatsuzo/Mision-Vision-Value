@@ -16,6 +16,7 @@
   "tenure": 17.7,
   "salary": 7211000.0,
   "female_mgr": 18.1,
+  "male_leave": 100.0,
   "roe": 5.29,
   "equity_ratio": 6.57,
   "revenue": 108556000000.0,
@@ -29,12 +30,65 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客さま・地域社会との共存共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "活気ある企業風土の醸成",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "健全性の確保と企業価値の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "経営理念",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "百十四銀行 行動指針",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "総合コンサルティング・グループ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "総合コンサルティング・グループの進化により、地域のみんなとウェルビーイングな社会を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "ウェルビーイングな地域社会の創造（＝環境・社会価値の創出）",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YA4U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7211000.0,
@@ -57,6 +111,13 @@
    "top": 49,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 48.5,
    "pos": 40,
@@ -65,5 +126,60 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "48.5%",
+     "avg": "60.4%",
+     "pos": 40,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.7年",
+     "avg": "17.4年",
+     "pos": 63,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "721万円",
+     "avg": "784万円",
+     "pos": 48,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

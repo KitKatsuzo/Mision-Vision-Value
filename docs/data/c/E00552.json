@@ -16,6 +16,7 @@
   "tenure": 15.7,
   "salary": 5804955.0,
   "female_mgr": 9.0,
+  "male_leave": 66.7,
   "roe": 7.15,
   "equity_ratio": 69.4,
   "revenue": 119377000000.0,
@@ -31,12 +32,60 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "やさしく、あったかい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "高機能商品",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "地域ＮＯ.１サービス",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "みらい生活創造企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "前年よりも成長",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "ＣＦ（Create the Future）140ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ありたい姿",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Innovations Aiming at Sustainable Growth of Nikke",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XLV8",
   "end": "2025-11-30"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5804955.0,
@@ -59,6 +108,13 @@
    "top": 49,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 21,
+   "n": 32,
+   "top": 79,
+   "avg": 78.6
+  },
   "growth": {
    "value": 12.0,
    "pos": 46,
@@ -67,5 +123,31 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12%",
+     "avg": "900.8%",
+     "pos": 46,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 15.9,
   "salary": 8707047.0,
   "female_mgr": 5.4,
+  "male_leave": 75.4,
   "roe": 20.3,
   "equity_ratio": 71.9,
   "revenue": 279586000000.0,
@@ -23,12 +24,56 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会が求める価値を提供し、地球環境の保護、人類の生存と発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人と自然の豊かさを希求し成長する未来創造企業",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "日産化学グループ人権方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "レスポンシブル・ケアに関する基本方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "社会動向に合致したサステナビリティ戦略の立案と社内啓蒙ならびに情報の発信",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "チェーン全体で、水利用、GHG排出、大気",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "チェーン上流の水利用、陸上",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIML",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8707047.0,
@@ -51,6 +96,13 @@
    "top": 63,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 75.4,
+   "pos": 36,
+   "n": 171,
+   "top": 64,
+   "avg": 78.6
+  },
   "growth": {
    "value": 34.4,
    "pos": 80,
@@ -59,5 +111,31 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.4%",
+     "avg": "30.5%",
+     "pos": 80,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

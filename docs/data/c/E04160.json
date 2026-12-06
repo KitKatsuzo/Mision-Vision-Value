@@ -16,6 +16,7 @@
   "tenure": 11.1,
   "salary": 5275024.0,
   "female_mgr": 6.9,
+  "male_leave": 68.4,
   "roe": 6.1,
   "equity_ratio": 71.9,
   "revenue": 55580000000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域共栄 未来創成",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全は全てに優先する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人と環境にやさしい社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "実現に向けた多様な人材、視点を確保する。",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHAF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5275024.0,
@@ -51,6 +83,13 @@
    "top": 44,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 68.4,
+   "pos": 35,
+   "n": 58,
+   "top": 65,
+   "avg": 77.8
+  },
   "growth": {
    "value": 43.2,
    "pos": 78,
@@ -59,5 +98,47 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.9%",
+     "avg": "7.2%",
+     "pos": 56,
+     "n": 55,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "68.4%",
+     "avg": "77.8%",
+     "pos": 35,
+     "n": 58,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

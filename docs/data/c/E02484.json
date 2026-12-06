@@ -16,6 +16,7 @@
   "tenure": 5.7,
   "salary": 5800000.0,
   "female_mgr": 34.6,
+  "male_leave": 100.0,
   "roe": 16.09,
   "equity_ratio": 37.5,
   "revenue": 63223000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ヘルスケアのリーディングカンパニー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "医食の研究で貢献",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z9MI",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5800000.0,
@@ -50,6 +63,13 @@
    "n": 115,
    "top": 1,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
   },
   "growth": {
    "value": 5.0,

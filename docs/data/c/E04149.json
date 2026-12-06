@@ -16,6 +16,7 @@
   "tenure": 16.3,
   "salary": 8605695.0,
   "female_mgr": 2.8,
+  "male_leave": 99.0,
   "roe": 11.4,
   "equity_ratio": 46.6,
   "revenue": 2006218000000.0,
@@ -27,12 +28,31 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "日本の大動脈と社会基盤の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "業務改革",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "収益の拡大",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD7H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8605695.0,
@@ -55,6 +75,13 @@
    "top": 91,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 99.0,
+   "pos": 70,
+   "n": 58,
+   "top": 30,
+   "avg": 77.8
+  },
   "growth": {
    "value": 114.5,
    "pos": 98,
@@ -63,5 +90,10 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

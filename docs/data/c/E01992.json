@@ -16,6 +16,7 @@
   "tenure": 16.3,
   "salary": 5931566.0,
   "female_mgr": 5.9,
+  "male_leave": 25.0,
   "roe": 1.4,
   "equity_ratio": 80.7,
   "revenue": 12857567000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "コネクタメーカーとして、世界に貢献できる企業になる。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "KEL VISION 2030",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJK1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5931566.0,
@@ -50,6 +63,13 @@
    "n": 190,
    "top": 42,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 25.0,
+   "pos": 2,
+   "n": 187,
+   "top": 98,
+   "avg": 77.9
   },
   "growth": {
    "value": 0.5,

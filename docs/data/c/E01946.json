@@ -16,6 +16,7 @@
   "tenure": 15.3,
   "salary": 11444000.0,
   "female_mgr": 1.1,
+  "male_leave": 94.3,
   "roe": 9.3,
   "equity_ratio": 89.2,
   "revenue": 857831000000.0,
@@ -27,12 +28,49 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "厳密と透明",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "one FANUC",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "サービスファースト",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "未来に残そう、自然と資源",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "若手社員研修",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "speed"
+    ]
+   },
+   {
+    "text": "1on1面談",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG3Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11444000.0,
@@ -55,6 +93,13 @@
    "top": 94,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 94.3,
+   "pos": 73,
+   "n": 187,
+   "top": 27,
+   "avg": 77.9
+  },
   "growth": {
    "value": 17.0,
    "pos": 45,
@@ -63,5 +108,43 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.3年",
+     "avg": "15.5年",
+     "pos": 41,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,144万円",
+     "avg": "743万円",
+     "pos": 97,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

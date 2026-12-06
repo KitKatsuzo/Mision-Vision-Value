@@ -16,6 +16,7 @@
   "tenure": 7.5,
   "salary": 5144000.0,
   "female_mgr": 6.0,
+  "male_leave": 70.0,
   "roe": 9.5,
   "equity_ratio": 81.0,
   "revenue": 30219000000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "家庭では味わえない美味しい料理",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "気持ちよいサービス",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "仲間の物心両面の幸福と社会の発展貢献",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT8X",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5144000.0,
@@ -51,6 +72,13 @@
    "top": 77,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 70.0,
+   "pos": 47,
+   "n": 266,
+   "top": 53,
+   "avg": 65.8
+  },
   "growth": {
    "value": 91.6,
    "pos": 83,
@@ -59,5 +87,39 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.5年",
+     "avg": "11.3年",
+     "pos": 28,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "514万円",
+     "avg": "577万円",
+     "pos": 38,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

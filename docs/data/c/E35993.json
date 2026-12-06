@@ -16,6 +16,7 @@
   "tenure": 5.1,
   "salary": 5903049.0,
   "female_mgr": 34.6,
+  "male_leave": 100.0,
   "roe": 3.6,
   "equity_ratio": 36.0,
   "revenue": 1630179000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新たな食体験を創り上げ、人生をもっとHappyに。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Happy",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XBJI",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5903049.0,
@@ -50,6 +63,13 @@
    "n": 444,
    "top": 19,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
   },
   "growth": {
    "value": -15.9,

@@ -16,6 +16,7 @@
   "tenure": 19.3,
   "salary": 7620952.0,
   "female_mgr": 2.7,
+  "male_leave": 55.9,
   "roe": 7.2,
   "equity_ratio": 58.0,
   "revenue": 202167000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ビジョン・ミッション・バリュー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "企業スローガン",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "私たちだからできる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "(目指す姿",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGAC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7620952.0,
@@ -50,6 +73,13 @@
    "n": 71,
    "top": 65,
    "avg": 4.5
+  },
+  "male_leave": {
+   "value": 55.9,
+   "pos": 18,
+   "n": 72,
+   "top": 82,
+   "avg": 73.4
   },
   "growth": {
    "value": 26.3,

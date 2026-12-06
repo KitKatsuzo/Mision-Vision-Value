@@ -16,6 +16,7 @@
   "tenure": 9.0,
   "salary": 4413809.0,
   "female_mgr": 16.5,
+  "male_leave": 76.8,
   "roe": 12.1,
   "equity_ratio": 87.5,
   "revenue": 378624000000.0,
@@ -28,12 +29,19 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "コンプライアンス管理規程",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5F0",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4413809.0,
@@ -55,6 +63,13 @@
    "n": 289,
    "top": 37,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 76.8,
+   "pos": 52,
+   "n": 266,
+   "top": 48,
+   "avg": 65.8
   },
   "growth": {
    "value": 55.2,

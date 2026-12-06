@@ -16,6 +16,7 @@
   "tenure": 7.3,
   "salary": 8059000.0,
   "female_mgr": 8.7,
+  "male_leave": 30.1,
   "roe": 12.4,
   "equity_ratio": 46.6,
   "revenue": 783434000000.0
@@ -26,12 +27,51 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域のお住まいのすべての方が、健康に毎日を楽しめる世界（ブルーゾーン）を実現する",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "笑顔と感動のあるお店",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域の共通資本（コモンズ）になる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域の共通資本（コモンズ）になる存在",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "おかげさま",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "進化する",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC3L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8059000.0,
@@ -53,7 +93,48 @@
    "n": 289,
    "top": 64,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 30.1,
+   "pos": 19,
+   "n": 266,
+   "top": 81,
+   "avg": 65.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.3年",
+     "avg": "11.3年",
+     "pos": 26,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "806万円",
+     "avg": "577万円",
+     "pos": 93,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

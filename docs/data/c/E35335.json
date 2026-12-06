@@ -16,6 +16,7 @@
   "tenure": 4.7,
   "salary": 4565000.0,
   "female_mgr": 64.1,
+  "male_leave": 66.7,
   "roe": 15.0,
   "equity_ratio": 83.8,
   "revenue": 4815813000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "COCO way",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFVI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4565000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 3,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 40,
+   "n": 407,
+   "top": 60,
+   "avg": 69.3
   },
   "growth": {
    "value": 33.2,

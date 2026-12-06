@@ -16,6 +16,7 @@
   "tenure": 5.0,
   "salary": 5311124.0,
   "female_mgr": 27.6,
+  "male_leave": 75.0,
   "roe": 10.1,
   "equity_ratio": 60.8,
   "revenue": 10964067000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "三者利益の共存",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z4GS",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5311124.0,
@@ -50,6 +58,13 @@
    "n": 15,
    "top": 29,
    "avg": 21.8
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 46,
+   "n": 15,
+   "top": 54,
+   "avg": 73.3
   },
   "growth": {
    "value": 110.9,

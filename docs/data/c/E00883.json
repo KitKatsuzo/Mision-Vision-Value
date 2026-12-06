@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 8654000.0,
   "female_mgr": 28.7,
+  "male_leave": 90.1,
   "roe": 11.3,
   "equity_ratio": 2352.49,
   "revenue": 1688633000000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "豊かな共生世界の実現",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "花王ウェイ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ESG力評価指標",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "パートナーとの共創による事業構築",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "世界の人々のサステナブルな暮らし、さらにはその周りに広がる社会や地球のためにある",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "正道を歩む",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "天祐は常に道を正して待つべし",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Kirei Lifestyle Plan（KLP）",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT6G",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8654000.0,
@@ -51,6 +100,13 @@
    "top": 4,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 90.1,
+   "pos": 56,
+   "n": 171,
+   "top": 44,
+   "avg": 78.6
+  },
   "growth": {
    "value": 19.0,
    "pos": 53,
@@ -59,5 +115,14 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

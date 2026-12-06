@@ -16,6 +16,7 @@
   "tenure": 18.1,
   "salary": 9949714.0,
   "female_mgr": 8.9,
+  "male_leave": 94.5,
   "roe": 12.9,
   "equity_ratio": 1459.71,
   "revenue": 10586781000000.0,
@@ -29,12 +30,31 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "優れた自主技術・製品の開発を通じて社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "サーキュラーエコノミー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ネイチャーポジティブ",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGBO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9949714.0,
@@ -57,6 +77,13 @@
    "top": 21,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 94.5,
+   "pos": 74,
+   "n": 187,
+   "top": 26,
+   "avg": 77.9
+  },
   "growth": {
    "value": 3.1,
    "pos": 28,
@@ -65,5 +92,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

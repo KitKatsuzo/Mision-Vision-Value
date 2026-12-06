@@ -16,6 +16,7 @@
   "tenure": 11.3,
   "salary": 6113061.0,
   "female_mgr": 5.7,
+  "male_leave": 71.4,
   "roe": 10.2,
   "equity_ratio": 67.2,
   "revenue": 37020000000.0,
@@ -23,12 +24,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "永続する企業",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "夢を持って夢に挑戦",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちアイ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "時代の変化に適応し、知恵とITの融合により、未来を切り拓く新たな価値を創造します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "誇り 誠実 挑戦",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU2G",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6113061.0,
@@ -51,6 +87,13 @@
    "top": 87,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 71.4,
+   "pos": 30,
+   "n": 377,
+   "top": 70,
+   "avg": 78.7
+  },
   "growth": {
    "value": 41.4,
    "pos": 47,
@@ -59,5 +102,31 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41.4%",
+     "avg": "483%",
+     "pos": 47,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

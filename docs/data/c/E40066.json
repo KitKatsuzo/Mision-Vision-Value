@@ -16,6 +16,7 @@
   "tenure": 5.3,
   "salary": 5481159.0,
   "female_mgr": 3.6,
+  "male_leave": 40.0,
   "roe": 8.0,
   "equity_ratio": 44.5,
   "revenue": 17895282000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "イマをHAPPYに！",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "GARDEN",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6WH",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5481159.0,
@@ -50,6 +63,13 @@
    "n": 289,
    "top": 86,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 40.0,
+   "pos": 23,
+   "n": 266,
+   "top": 77,
+   "avg": 65.8
   },
   "growth": {
    "value": 129.3,

@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 223.0,
   "female_mgr": 19.1,
+  "male_leave": 100.0,
   "roe": 11.4,
   "equity_ratio": 35.7,
   "revenue": 14041061000.0,
@@ -25,12 +26,24 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "手づくり",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "のもと、グループ各社の経緯に基づく",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3BG",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 19.1,
@@ -38,6 +51,13 @@
    "n": 289,
    "top": 32,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
   },
   "growth": {
    "value": -10.6,

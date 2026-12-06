@@ -16,6 +16,7 @@
   "tenure": 9.7,
   "salary": 11548000.0,
   "female_mgr": 19.6,
+  "male_leave": 100.0,
   "roe": 19.6,
   "equity_ratio": 6.1,
   "revenue": 52660000000.0,
@@ -27,12 +28,58 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様の豊かな人生をサポートする。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "個人投資家にとって価値のある金融商品・サービスを提供する。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "投資をまじめに、おもしろく。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安定した取引環境",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様起点",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "こだわり",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "チームワーク",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFPS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11548000.0,
@@ -55,6 +102,13 @@
    "top": 38,
    "avg": 13.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 23,
+   "top": 27,
+   "avg": 80.4
+  },
   "growth": {
    "value": 73.3,
    "pos": 66,
@@ -63,5 +117,18 @@
    "avg": 82.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

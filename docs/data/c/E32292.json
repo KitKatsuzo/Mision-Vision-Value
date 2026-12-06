@@ -16,6 +16,7 @@
   "tenure": 9.9,
   "salary": 7864340.0,
   "female_mgr": 40.2,
+  "male_leave": 100.0,
   "roe": 10.5,
   "equity_ratio": 44.4,
   "revenue": 1644762000000.0,
@@ -27,12 +28,50 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "SGHビジョン2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Grow the new Story. 新しい物流で、新しい社会を、共に育む。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "お客さまおよび社会において、必要不可欠な存在（＝インフラ）であり続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "SGH Story 2027",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "第７次エネルギー基本計画",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "マテリアリティ",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y9P7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7864340.0,
@@ -55,6 +94,13 @@
    "top": 1,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 58,
+   "top": 18,
+   "avg": 77.8
+  },
   "growth": {
    "value": 3.5,
    "pos": 7,
@@ -63,5 +109,18 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

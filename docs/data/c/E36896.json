@@ -27,12 +27,43 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "プロジェクト型社会の創出",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "第１ 企業の概況 ３ 事業の内容",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "次世代を率いるプロフェッショナル人材の輩出",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "コンサル×事業開発",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "及びこれに準じた",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUQY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6656000.0,
@@ -63,5 +94,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

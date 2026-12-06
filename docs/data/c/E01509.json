@@ -16,6 +16,7 @@
   "tenure": 16.3,
   "salary": 6890000.0,
   "female_mgr": 6.3,
+  "male_leave": 100.0,
   "roe": 3.6,
   "equity_ratio": 88.73,
   "revenue": 27289000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "開発は企業の保険なり",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFFT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6890000.0,
@@ -50,6 +58,13 @@
    "n": 172,
    "top": 23,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 179,
+   "top": 12,
+   "avg": 77.0
   },
   "growth": {
    "value": 7.9,

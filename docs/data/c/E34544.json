@@ -16,6 +16,7 @@
   "tenure": 6.7,
   "salary": 8015138.0,
   "female_mgr": 26.1,
+  "male_leave": 100.0,
   "roe": 1.2,
   "equity_ratio": 37.6,
   "revenue": 6229675000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Statement",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XCYG",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8015138.0,
@@ -50,6 +58,13 @@
    "n": 425,
    "top": 20,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
   },
   "growth": {
    "value": -38.3,

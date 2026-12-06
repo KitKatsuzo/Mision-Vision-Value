@@ -16,6 +16,7 @@
   "tenure": 16.03,
   "salary": 8418000.0,
   "female_mgr": 2.0,
+  "male_leave": 100.0,
   "roe": 6.8,
   "equity_ratio": 37.8,
   "revenue": 139779000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "会社は社会の公器であることの精神に立ち業界をリードする技術とサービスをもって広く社会の発展に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "パラダイムシフト",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "浜から食卓までを網羅し繋ぐ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIWE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8418000.0,
@@ -51,6 +71,13 @@
    "top": 86,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 21.1,
    "pos": 45,
@@ -59,5 +86,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

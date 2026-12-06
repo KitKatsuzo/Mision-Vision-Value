@@ -16,6 +16,7 @@
   "tenure": 12.4,
   "salary": 8243000.0,
   "female_mgr": 1.6,
+  "male_leave": 66.7,
   "roe": 12.8,
   "equity_ratio": 72.7,
   "revenue": 40526520000.0,
@@ -27,12 +28,38 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "価値共創とサステナ",
+    "kind": "パーパス",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "豊かに暮らせる街",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "夢を感じる日常",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "地域の発展",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK4B",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8243000.0,
@@ -55,6 +82,13 @@
    "top": 77,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 37,
+   "n": 127,
+   "top": 63,
+   "avg": 71.1
+  },
   "growth": {
    "value": 45.0,
    "pos": 79,
@@ -63,5 +97,14 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

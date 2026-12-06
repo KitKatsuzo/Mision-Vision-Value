@@ -16,6 +16,7 @@
   "tenure": 5.1,
   "salary": 5553000.0,
   "female_mgr": 7.8,
+  "male_leave": 50.0,
   "roe": 7.2,
   "equity_ratio": 174.18,
   "revenue": 5722227000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "テクノロジーに想像力を載せる",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "トリプルアイズ１５の約束",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZJM5",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5553000.0,
@@ -50,6 +63,13 @@
    "n": 425,
    "top": 81,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 14,
+   "n": 377,
+   "top": 86,
+   "avg": 78.7
   },
   "growth": {
    "value": 136.0,

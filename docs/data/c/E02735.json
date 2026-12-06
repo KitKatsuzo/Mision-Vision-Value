@@ -15,6 +15,7 @@
   "age": 48.4,
   "tenure": 21.0,
   "salary": 7285000.0,
+  "male_leave": 92.3,
   "roe": 9.8,
   "equity_ratio": 59.8,
   "revenue": 171280000000.0,
@@ -22,12 +23,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "思いやりの心を磨き、関わる人すべてに喜びと感動を与える",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安全で安心な、人とクルマにやさしい社会づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "カー用品・二輪用品等販売事業",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC2P",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7285000.0,
@@ -43,6 +64,13 @@
    "top": 2,
    "avg": 13.1
   },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 65,
+   "n": 222,
+   "top": 35,
+   "avg": 69.6
+  },
   "growth": {
    "value": 15.7,
    "pos": 33,
@@ -51,5 +79,14 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

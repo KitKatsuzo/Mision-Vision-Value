@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 7576626.0,
   "female_mgr": 6.3,
+  "male_leave": 75.0,
   "roe": 6.6,
   "equity_ratio": 61.5,
   "revenue": 11857057000.0,
@@ -23,12 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人を育てる",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "技術を育てる",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "クリーン、ヘルス、セーフティの分野で新市場を育てる",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTH9",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7576626.0,
@@ -51,6 +75,13 @@
    "top": 67,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 37,
+   "n": 83,
+   "top": 63,
+   "avg": 77.4
+  },
   "growth": {
    "value": 16.2,
    "pos": 48,
@@ -59,5 +90,10 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

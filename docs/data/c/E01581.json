@@ -15,6 +15,7 @@
   "age": 43.8,
   "tenure": 12.6,
   "salary": 4921000.0,
+  "male_leave": 66.7,
   "roe": 6.4,
   "equity_ratio": 43.3,
   "revenue": 4110588000.0,
@@ -22,12 +23,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会から信頼される製品、信頼される会社をつくります",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHXB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4921000.0,
@@ -43,6 +54,13 @@
    "top": 82,
    "avg": 15.5
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 26,
+   "n": 179,
+   "top": 74,
+   "avg": 77.0
+  },
   "growth": {
    "value": 22.4,
    "pos": 46,
@@ -51,5 +69,14 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 8559521.0,
   "female_mgr": 4.5,
+  "male_leave": 86.7,
   "roe": 10.7,
   "equity_ratio": 66.4,
   "revenue": 114071000000.0,
@@ -27,12 +28,63 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "日本信号グループ理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "私たちの使命",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安全と信頼",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Realize-EV100",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "環境変化に適応したリスク管理とガバナンス",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自らの成長に向けてチャレンジすること（ヒトづくり）",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "交通インフラを支えるに相応しい人材",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "私たちの行動規範",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAO1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8559521.0,
@@ -55,6 +107,13 @@
    "top": 60,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 86.7,
+   "pos": 62,
+   "n": 187,
+   "top": 38,
+   "avg": 77.9
+  },
   "growth": {
    "value": 34.1,
    "pos": 70,
@@ -63,5 +122,35 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.1%",
+     "avg": "47.8%",
+     "pos": 70,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,18 +16,62 @@
   "tenure": 18.9,
   "salary": 6866000.0,
   "female_mgr": 2.1,
+  "male_leave": 69.2,
   "equity_ratio": 50.5,
   "revenue": 26877854000.0,
   "growth": -16.9
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人類社会に役立つ存在感あふれる、開かれた、独自性ある、自己実現の場である企業を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "エレクトロニクス",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "メカトロニクス",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ケミトロニクス",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "危機を乗り越え、オリジンの未来を創ろう",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "緊急経営改革2026",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "気候変動など地球環境問題への配慮",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJF6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6866000.0,
@@ -50,6 +94,13 @@
    "top": 87,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 69.2,
+   "pos": 31,
+   "n": 187,
+   "top": 69,
+   "avg": 77.9
+  },
   "growth": {
    "value": -16.9,
    "pos": 10,
@@ -58,5 +109,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

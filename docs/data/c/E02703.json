@@ -16,6 +16,7 @@
   "tenure": 10.6,
   "salary": 7349241.0,
   "female_mgr": 17.6,
+  "male_leave": 50.0,
   "roe": 7.37,
   "equity_ratio": 71.77,
   "revenue": 56867188000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自育自成",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "を目指します。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XMFU",
   "end": "2025-11-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7349241.0,
@@ -50,6 +63,13 @@
    "n": 236,
    "top": 16,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 27,
+   "n": 222,
+   "top": 73,
+   "avg": 69.6
   },
   "growth": {
    "value": 30.3,

@@ -16,6 +16,7 @@
   "tenure": 15.4,
   "salary": 6355624.0,
   "female_mgr": 10.5,
+  "male_leave": 50.0,
   "roe": 2.9,
   "equity_ratio": 54.9,
   "revenue": 26400941000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "KAWANISHI2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Vision2027 事業領域の拡大",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "2027達成に向けた投資の実施 （ASEAN投資／国内",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF5T",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6355624.0,
@@ -50,6 +68,13 @@
    "n": 29,
    "top": 36,
    "avg": 9.3
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 22,
+   "n": 26,
+   "top": 78,
+   "avg": 68.1
   },
   "growth": {
    "value": 11.8,

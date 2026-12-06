@@ -16,6 +16,7 @@
   "tenure": 16.4,
   "salary": 7190000.0,
   "female_mgr": 3.8,
+  "male_leave": 42.9,
   "roe": 5.7,
   "equity_ratio": 76.7,
   "revenue": 16272345000.0,
@@ -23,12 +24,63 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "計測を通じ、お客様と共に社会と人の安全を実現し、安心な未来をつくる",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "販売、市場",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "技術、開発",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "品質、生産",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人事、労務、働きがい",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "魅力あふれる製品・サービスを提供する",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "新しい計測のカタチを提供する",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "既存分野の深耕とサービスの拡充・創出により持続的な事業の成長を目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSGM",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7190000.0,
@@ -51,6 +103,13 @@
    "top": 70,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 42.9,
+   "pos": 6,
+   "n": 187,
+   "top": 94,
+   "avg": 77.9
+  },
   "growth": {
    "value": 12.2,
    "pos": 40,
@@ -59,5 +118,47 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.4年",
+     "avg": "15.5年",
+     "pos": 54,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "719万円",
+     "avg": "743万円",
+     "pos": 53,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

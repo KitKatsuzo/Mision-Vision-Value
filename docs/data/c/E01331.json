@@ -16,6 +16,7 @@
   "tenure": 12.0,
   "salary": 5010000.0,
   "female_mgr": 11.4,
+  "male_leave": 100.0,
   "roe": 0.7,
   "equity_ratio": 54.8,
   "revenue": 6305943000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "モノづくりを通じて社会の発展と創造に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "製造業の品質向上と合理化に貢献",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "アルファフレームシステム",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "100年の技術で日本のモノづくりを支える～“PASSION & CHALLENGE”～",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "(1) 会社の経営の基本方針",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "(4) 中長期的な会社の経営戦略",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGNV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5010000.0,
@@ -51,6 +89,13 @@
    "top": 11,
    "avg": 6.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 25,
+   "top": 12,
+   "avg": 77.7
+  },
   "growth": {
    "value": -15.2,
    "pos": 0,
@@ -59,5 +104,31 @@
    "avg": 53.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-15.2%",
+     "avg": "53.4%",
+     "pos": 0,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

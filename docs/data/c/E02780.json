@@ -16,6 +16,7 @@
   "tenure": 22.1,
   "salary": 7448830.0,
   "female_mgr": 4.9,
+  "male_leave": 100.0,
   "roe": 9.3,
   "equity_ratio": 36.0,
   "revenue": 2486647000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "第３の創業期",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "事業機会の拡大",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFRU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7448830.0,
@@ -50,6 +63,13 @@
    "n": 236,
    "top": 64,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
   },
   "growth": {
    "value": 11.1,

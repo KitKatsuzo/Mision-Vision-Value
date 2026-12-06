@@ -16,6 +16,7 @@
   "tenure": 17.7,
   "salary": 6713000.0,
   "female_mgr": 13.6,
+  "male_leave": 50.0,
   "roe": 12.9,
   "equity_ratio": 42.5,
   "revenue": 13576000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "資本コストや株価を意識した経営の実現に向けた対応",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "付加価値",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "得意分野",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "お客さまの信頼がすべて",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH08",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6713000.0,
@@ -51,6 +76,13 @@
    "top": 46,
    "avg": 13.6
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 18,
+   "n": 23,
+   "top": 82,
+   "avg": 80.4
+  },
   "growth": {
    "value": 25.0,
    "pos": 38,
@@ -59,5 +91,10 @@
    "avg": 82.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

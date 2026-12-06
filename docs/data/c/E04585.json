@@ -16,6 +16,7 @@
   "tenure": 14.1,
   "salary": 8632825.0,
   "female_mgr": 23.0,
+  "male_leave": 100.0,
   "roe": 8.4,
   "equity_ratio": 58.3,
   "revenue": 185333000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ものがたり",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "◆10年後に目指す姿：世界で愛されるコンテンツを数多く創造発信している",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI7S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8632825.0,
@@ -51,6 +66,13 @@
    "top": 26,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 57.7,
    "pos": 57,
@@ -59,5 +81,23 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "57.7%",
+     "avg": "483%",
+     "pos": 57,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

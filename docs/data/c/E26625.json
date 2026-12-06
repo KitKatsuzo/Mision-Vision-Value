@@ -16,6 +16,7 @@
   "tenure": 8.3,
   "salary": 5168000.0,
   "female_mgr": 56.5,
+  "male_leave": 100.0,
   "roe": 5.6,
   "equity_ratio": 48.7,
   "revenue": 3714674000.0,
@@ -23,12 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "法令の遵守",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "環境保全への寄与",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お取引先との信頼関係の確立",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUYQ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5168000.0,
@@ -51,6 +73,13 @@
    "top": 5,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": -14.8,
    "pos": 8,
@@ -59,5 +88,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

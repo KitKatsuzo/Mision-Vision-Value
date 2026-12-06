@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 7648361.0,
   "female_mgr": 0.0,
+  "male_leave": 33.0,
   "roe": 5.5,
   "equity_ratio": 54.6,
   "revenue": 359948000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様のニーズにお応えし 社会に必要とされる企業になる",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "全てのステークホルダーへの、継続的な正しい貢献",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "貢献・協働・賞賛",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHJV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7648361.0,
@@ -51,6 +74,13 @@
    "top": 97,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 33.0,
+   "pos": 13,
+   "n": 222,
+   "top": 87,
+   "avg": 69.6
+  },
   "growth": {
    "value": 0.0,
    "pos": 14,
@@ -59,5 +89,18 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

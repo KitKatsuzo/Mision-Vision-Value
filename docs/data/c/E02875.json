@@ -16,6 +16,7 @@
   "tenure": 16.1,
   "salary": 6902000.0,
   "female_mgr": 0.0,
+  "male_leave": 100.0,
   "roe": 9.0,
   "equity_ratio": 53.5,
   "revenue": 26992825000.0,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "技術商社として、お客様のベストパートナーであり続け、ともに成長する",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLNO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6902000.0,
@@ -51,6 +62,13 @@
    "top": 97,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 44.7,
    "pos": 77,
@@ -59,5 +77,14 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

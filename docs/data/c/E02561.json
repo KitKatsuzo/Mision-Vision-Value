@@ -15,6 +15,7 @@
   "age": 42.0,
   "tenure": 11.0,
   "salary": 7636000.0,
+  "male_leave": 83.3,
   "roe": 6.5,
   "equity_ratio": 39.9,
   "revenue": 158751000000.0,
@@ -22,12 +23,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域社会と地域産業の持続的成長に信頼のサプライチェーンで貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様にとって かけがえのない鋼材パートナーへ",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAX9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7636000.0,
@@ -43,6 +66,13 @@
    "top": 73,
    "avg": 13.1
   },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 59,
+   "n": 222,
+   "top": 41,
+   "avg": 69.6
+  },
   "growth": {
    "value": 36.2,
    "pos": 67,
@@ -51,5 +81,18 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

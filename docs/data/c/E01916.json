@@ -22,12 +22,62 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "製品を通じて社会に貢献するとともにお客様の満足と信頼が得られる製品づくり",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠意、熱意、創意",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "努力一筋、全社一丸、品質一心",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "新しい価値創造への挑戦",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "、コンプライアンス意識の更なる浸透",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "等の違いにとらわれない多様な人財の採用と、人財育成に計画的に取り組んでまいります。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "等の違いにとらわれない環境整備に取り組んでまいります。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGCM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 3771000.0,
@@ -51,5 +101,39 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "29.7%",
+     "avg": "42.2%",
+     "pos": 36,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

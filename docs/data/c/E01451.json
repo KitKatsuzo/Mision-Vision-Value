@@ -16,6 +16,7 @@
   "tenure": 19.0,
   "salary": 6417144.0,
   "female_mgr": 0.0,
+  "male_leave": 44.0,
   "roe": 3.5,
   "equity_ratio": 74.0,
   "revenue": 41468624000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "信頼に応えるモノづくりを通じて社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "くらしの快適さのための機能的な収納空間の実現と快適で創造的なオフィス空間の実現",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "独自性のある高品質な製品をお客さまにお届けする",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z9XX",
   "end": "2026-07-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6417144.0,
@@ -51,6 +76,13 @@
    "top": 94,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 44.0,
+   "pos": 22,
+   "n": 73,
+   "top": 78,
+   "avg": 66.2
+  },
   "growth": {
    "value": 5.9,
    "pos": 30,
@@ -59,5 +91,31 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.9%",
+     "avg": "158.6%",
+     "pos": 30,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

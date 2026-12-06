@@ -16,6 +16,7 @@
   "tenure": 17.7,
   "salary": 8585760.0,
   "female_mgr": 13.3,
+  "male_leave": 91.7,
   "roe": 9.9,
   "equity_ratio": 64.1,
   "revenue": 58556000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Value ＆ Quality",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "THE VALQUA WAY",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "理と利（理念と利益）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "Well-being経営",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC38",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8585760.0,
@@ -50,6 +73,13 @@
    "n": 177,
    "top": 20,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 91.7,
+   "pos": 62,
+   "n": 171,
+   "top": 38,
+   "avg": 78.6
   },
   "growth": {
    "value": 10.1,

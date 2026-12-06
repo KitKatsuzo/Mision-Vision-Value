@@ -16,6 +16,7 @@
   "tenure": 18.2,
   "salary": 4468000.0,
   "female_mgr": 8.7,
+  "male_leave": 100.0,
   "roe": 2.8,
   "equity_ratio": 81.4,
   "revenue": 7686918000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "わが社の企業理念＝ＳＤＧｓの目指す方向",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Soybeans for the Future",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI4Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4468000.0,
@@ -50,6 +73,13 @@
    "n": 115,
    "top": 63,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
   },
   "growth": {
    "value": -4.3,

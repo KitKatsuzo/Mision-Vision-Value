@@ -16,6 +16,7 @@
   "tenure": 19.8,
   "salary": 7958396.0,
   "female_mgr": 3.5,
+  "male_leave": 57.1,
   "roe": 9.2,
   "equity_ratio": 70.0,
   "revenue": 163114000000.0,
@@ -28,12 +29,60 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Mission",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Vision",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Value",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "今と未来",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "行動規範を理解・実践し、社会及びステークホルダーの期待に応える倫理観を持ち行動していく",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "変革と挑戦",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "100年に一度",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "（リケンＮＰＲの目指す姿",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHYP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7958396.0,
@@ -56,6 +105,13 @@
    "top": 56,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 57.1,
+   "pos": 15,
+   "n": 179,
+   "top": 85,
+   "avg": 77.0
+  },
   "growth": {
    "value": 17.7,
    "pos": 41,
@@ -64,5 +120,27 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.7%",
+     "avg": "29.9%",
+     "pos": 41,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

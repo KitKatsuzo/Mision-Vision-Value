@@ -16,6 +16,7 @@
   "tenure": 3.6,
   "salary": 8494000.0,
   "female_mgr": 9.0,
+  "male_leave": 95.8,
   "roe": 9.5,
   "equity_ratio": 66.1,
   "revenue": 295536000000.0,
@@ -27,12 +28,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "判断の基準はお客様",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBP0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8494000.0,
@@ -55,6 +65,13 @@
    "top": 62,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 95.8,
+   "pos": 71,
+   "n": 266,
+   "top": 29,
+   "avg": 65.8
+  },
   "growth": {
    "value": 19.9,
    "pos": 39,
@@ -63,5 +80,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

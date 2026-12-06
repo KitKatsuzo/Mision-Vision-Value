@@ -16,6 +16,7 @@
   "tenure": 11.3,
   "salary": 6762000.0,
   "female_mgr": 12.5,
+  "male_leave": 100.0,
   "roe": 8.3,
   "equity_ratio": 58.1,
   "revenue": 23833543000.0,
@@ -27,12 +28,39 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ビジネスを通じ、相手の幸せが自らの喜びと感ずる境地を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "speed"
+    ]
+   },
+   {
+    "text": "能力評価",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "コンピテンシー評価",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "スペシャリスト",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHAZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6762000.0,
@@ -55,6 +83,13 @@
    "top": 67,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": -7.3,
    "pos": 11,
@@ -63,5 +98,43 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11.3年",
+     "avg": "7.5年",
+     "pos": 81,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "676万円",
+     "avg": "3,885万円",
+     "pos": 71,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

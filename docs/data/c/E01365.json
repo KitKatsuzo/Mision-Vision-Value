@@ -15,6 +15,7 @@
   "age": 45.4,
   "tenure": 17.9,
   "salary": 5382000.0,
+  "male_leave": 66.7,
   "roe": 8.0,
   "equity_ratio": 69.7,
   "revenue": 23747299000.0,
@@ -22,12 +23,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "奉仕の心",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "企業行動規範",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJYT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5382000.0,
@@ -42,6 +55,13 @@
    "n": 88,
    "top": 30,
    "avg": 15.8
+  },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 43,
+   "n": 73,
+   "top": 57,
+   "avg": 66.2
   },
   "growth": {
    "value": 3.4,

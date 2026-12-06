@@ -16,6 +16,7 @@
   "tenure": 3.34,
   "salary": 5437000.0,
   "female_mgr": 13.6,
+  "male_leave": 73.3,
   "roe": 25.8,
   "equity_ratio": 68.3,
   "revenue": 13345406000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "いい未来をつくる",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "いい未来",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "OPEN DATA, OPEN SCIENCE！",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "VISION2031",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "お店を元気に、街を元気に！",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YSPI",
   "end": "2026-04-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5437000.0,
@@ -51,6 +83,13 @@
    "top": 53,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 73.3,
+   "pos": 32,
+   "n": 377,
+   "top": 68,
+   "avg": 78.7
+  },
   "growth": {
    "value": 210.6,
    "pos": 91,
@@ -59,5 +98,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

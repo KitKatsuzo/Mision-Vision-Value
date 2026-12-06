@@ -16,6 +16,7 @@
   "tenure": 3.0,
   "salary": 8314000.0,
   "female_mgr": 9.3,
+  "male_leave": 60.0,
   "roe": 20.7,
   "equity_ratio": 76.0,
   "revenue": 6109227000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "“100年後の世界を良くする会社”を増やす",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT4I",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8314000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 79,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 34,
+   "n": 407,
+   "top": 66,
+   "avg": 69.3
   },
   "growth": {
    "value": 130.9,

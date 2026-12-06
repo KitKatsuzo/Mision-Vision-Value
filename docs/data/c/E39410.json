@@ -16,6 +16,7 @@
   "tenure": 5.8,
   "salary": 6330000.0,
   "female_mgr": 30.4,
+  "male_leave": 0.0,
   "roe": 27.4,
   "equity_ratio": 35.6,
   "revenue": 2759255000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会に可能性の卵を。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "CREATE FUTURE BASE",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "アットパーキングクラウド",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XS1R",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6330000.0,
@@ -51,6 +71,13 @@
    "top": 13,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 377,
+   "top": 99,
+   "avg": 78.7
+  },
   "growth": {
    "value": 94.5,
    "pos": 72,
@@ -59,5 +86,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

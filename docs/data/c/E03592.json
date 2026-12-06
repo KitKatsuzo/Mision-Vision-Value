@@ -16,6 +16,7 @@
   "tenure": 15.3,
   "salary": 5499000.0,
   "female_mgr": 9.8,
+  "male_leave": 100.0,
   "roe": 3.35,
   "equity_ratio": 3.97,
   "revenue": 25754000000.0,
@@ -27,12 +28,27 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "動かす人",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "お客さま支援ビジネスの多様化",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE9H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5499000.0,
@@ -55,6 +71,13 @@
    "top": 84,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 49.1,
    "pos": 42,
@@ -63,5 +86,39 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.8%",
+     "avg": "17.1%",
+     "pos": 16,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "102.3%",
+     "pos": 40,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 14.7,
   "salary": 6920000.0,
   "female_mgr": 5.5,
+  "male_leave": 76.9,
   "roe": 5.4,
   "equity_ratio": 72.8,
   "revenue": 69758000000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安全・安心の提供を通じて社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "okabe コーポレートビジョン 2040",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人とのつながりと価値を創造するグローバルメーカー",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "気候変動、地球温暖化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "環境保全、脱炭素、資源循環の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUL3",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6920000.0,
@@ -51,6 +86,13 @@
    "top": 28,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 76.9,
+   "pos": 53,
+   "n": 73,
+   "top": 47,
+   "avg": 66.2
+  },
   "growth": {
    "value": 7.6,
    "pos": 33,
@@ -59,5 +101,31 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7.6%",
+     "avg": "158.6%",
+     "pos": 33,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -15,6 +15,7 @@
   "age": 42.2,
   "tenure": 18.4,
   "salary": 5413045.0,
+  "male_leave": 50.0,
   "roe": 4.8,
   "equity_ratio": 30.8,
   "revenue": 51919000000.0,
@@ -22,12 +23,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "J-VISION 30",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "技術で夢を -Make our dreams by Technology-",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "既存事業の強化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "新事業の創出",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "電動化・軽量化に集中した電動化サプライヤーへの転換",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJJI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5413045.0,
@@ -42,6 +70,13 @@
    "n": 88,
    "top": 25,
    "avg": 15.8
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 28,
+   "n": 73,
+   "top": 72,
+   "avg": 66.2
   },
   "growth": {
    "value": 13.7,

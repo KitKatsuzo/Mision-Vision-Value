@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 6729386.0,
   "female_mgr": 9.4,
+  "male_leave": 56.7,
   "roe": 8.7,
   "equity_ratio": 58.9,
   "revenue": 1256896000000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "セコムグループ ロードマップ2027",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "社業を通じ、社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業と社会が共に持続的に発展することが重要である",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "会社の発展と社員の向上は一体不可分",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YICV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6729386.0,
@@ -51,6 +81,13 @@
    "top": 78,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 56.7,
+   "pos": 31,
+   "n": 407,
+   "top": 69,
+   "avg": 69.3
+  },
   "growth": {
    "value": 19.7,
    "pos": 31,
@@ -59,5 +96,43 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18年",
+     "avg": "7.5年",
+     "pos": 98,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "673万円",
+     "avg": "3,885万円",
+     "pos": 70,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

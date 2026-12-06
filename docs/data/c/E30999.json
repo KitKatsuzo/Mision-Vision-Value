@@ -16,6 +16,7 @@
   "tenure": 5.5,
   "salary": 4592000.0,
   "female_mgr": 16.0,
+  "male_leave": 66.7,
   "equity_ratio": 10.9,
   "revenue": 8086792000.0,
   "growth": 29.3
@@ -26,12 +27,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "１人ひとりのお客様に最適なスマートライフを！",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまにありがとうと言って頂ける、社会に必要とされるサービス",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "の浸透と組織全体のレベルアップを推進してまいります。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZJKV",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4592000.0,
@@ -54,6 +77,13 @@
    "top": 57,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 40,
+   "n": 407,
+   "top": 60,
+   "avg": 69.3
+  },
   "growth": {
    "value": 29.3,
    "pos": 39,
@@ -62,5 +92,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

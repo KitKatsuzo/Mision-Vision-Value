@@ -16,6 +16,7 @@
   "tenure": 16.3,
   "salary": 4880000.0,
   "female_mgr": 4.3,
+  "male_leave": 75.0,
   "roe": 4.0,
   "equity_ratio": 50.2,
   "revenue": 65845000000.0,
@@ -23,12 +24,30 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは医療を必要とする人と支える人の架け橋となり、健康でより豊かな生活に貢献することですべての人々を笑顔にします。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "未来をつくるための変革と挑戦",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF50",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4880000.0,
@@ -51,6 +70,13 @@
    "top": 79,
    "avg": 12.7
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 16,
+   "n": 41,
+   "top": 84,
+   "avg": 84.2
+  },
   "growth": {
    "value": 13.2,
    "pos": 18,
@@ -59,5 +85,56 @@
    "avg": 237.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.3年",
+     "avg": "12.7年",
+     "pos": 76,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "488万円",
+     "avg": "16,785万円",
+     "pos": 2,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.2%",
+     "avg": "237.8%",
+     "pos": 18,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

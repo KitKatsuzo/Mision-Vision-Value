@@ -16,6 +16,7 @@
   "tenure": 14.4,
   "salary": 11966894.0,
   "female_mgr": 1.3,
+  "male_leave": 84.6,
   "roe": 13.8,
   "equity_ratio": 63.2,
   "revenue": 229784000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "海上物流で、共に世界の今をつくる責任、未来へとつなぐ責任を果たす",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "クリーンでサステナブルな海上輸送における必要不可欠な存在",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCN8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11966894.0,
@@ -51,6 +69,13 @@
    "top": 100,
    "avg": 8.5
   },
+  "male_leave": {
+   "value": 84.6,
+   "pos": 60,
+   "n": 6,
+   "top": 40,
+   "avg": 70.4
+  },
   "growth": {
    "value": 17.3,
    "pos": 30,
@@ -59,5 +84,14 @@
    "avg": 18.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -21,12 +21,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Make Wave, Make World 世界が知らない世界をつくれ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "社会実装を超える",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自律的なプロフェッショナル集団の形成",
+    "kind": "ビジョン",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "コンピタンス",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z32B",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7858196.0,
@@ -50,5 +76,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

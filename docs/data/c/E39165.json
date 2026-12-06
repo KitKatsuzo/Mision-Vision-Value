@@ -16,6 +16,7 @@
   "tenure": 7.3,
   "salary": 6143000.0,
   "female_mgr": 1.5,
+  "male_leave": 76.9,
   "roe": 12.9,
   "equity_ratio": 77.9,
   "revenue": 7951022000.0,
@@ -27,12 +28,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "生徒の成績を上げる指導を通じて社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "生徒第一主義",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYSK",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6143000.0,
@@ -55,6 +70,13 @@
    "top": 97,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 76.9,
+   "pos": 53,
+   "n": 407,
+   "top": 47,
+   "avg": 69.3
+  },
   "growth": {
    "value": 35.0,
    "pos": 45,
@@ -63,5 +85,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

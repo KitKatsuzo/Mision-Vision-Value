@@ -16,6 +16,7 @@
   "tenure": 14.99,
   "salary": 8044000.0,
   "female_mgr": 6.7,
+  "male_leave": 56.9,
   "roe": -2.3,
   "equity_ratio": 26.0,
   "revenue": 569265000000.0,
@@ -23,12 +24,42 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ともにつくる、つぎをつくる。～いつでもどこでもお客様とともに～",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "気候変動への対応",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "循環経済への対応",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "生態系への配慮",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "東芝テックグループ人権方針",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHCF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8044000.0,
@@ -51,6 +82,13 @@
    "top": 33,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 56.9,
+   "pos": 16,
+   "n": 187,
+   "top": 84,
+   "avg": 77.9
+  },
   "growth": {
    "value": 27.8,
    "pos": 61,
@@ -59,5 +97,14 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

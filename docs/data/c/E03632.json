@@ -16,6 +16,7 @@
   "tenure": 19.1,
   "salary": 7400000.0,
   "female_mgr": 25.6,
+  "male_leave": 100.0,
   "roe": 6.66,
   "equity_ratio": 2.91,
   "revenue": 235927000000.0,
@@ -27,12 +28,63 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "長期ビジョン",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "北海道の魅力度・幸福度をともに日本一へ",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "新たな成長へのチャレンジ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "ポラリス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ファクトシート",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "専門項目",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人材・組織変革戦略",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "人財づくり",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBAP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7400000.0,
@@ -55,6 +107,13 @@
    "top": 11,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 89.6,
    "pos": 87,
@@ -63,5 +122,60 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.1年",
+     "avg": "17.4年",
+     "pos": 78,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "740万円",
+     "avg": "784万円",
+     "pos": 54,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "89.6%",
+     "avg": "60.4%",
+     "pos": 87,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 9.9,
   "salary": 5579071.0,
   "female_mgr": 9.4,
+  "male_leave": 87.5,
   "roe": 20.4,
   "equity_ratio": 69.5,
   "revenue": 52649756000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Heart to Heart",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "技術要請",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "チームアルプス",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "アルプス技研企業倫理憲章",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTGN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5579071.0,
@@ -51,6 +76,13 @@
    "top": 78,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 87.5,
+   "pos": 63,
+   "n": 407,
+   "top": 37,
+   "avg": 69.3
+  },
   "growth": {
    "value": 34.1,
    "pos": 44,
@@ -59,5 +91,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

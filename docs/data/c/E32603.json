@@ -16,6 +16,7 @@
   "tenure": 7.7,
   "salary": 5648000.0,
   "female_mgr": 5.26,
+  "male_leave": 100.0,
   "roe": 26.2,
   "equity_ratio": 71.1,
   "revenue": 5500786000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人生を抱きしめるクラウド",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業コンテンツ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業エリア",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業ツール",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "超高齢社会の地域包括ケアをクラウドで支える",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XAZ4",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5648000.0,
@@ -51,6 +81,13 @@
    "top": 89,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 164.4,
    "pos": 86,
@@ -59,5 +96,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

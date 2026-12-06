@@ -25,23 +25,20 @@
  "mvv": {
   "words": [
    {
-    "text": "[企業理念]まだない常識を、次のあたりまえに。",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "NEXYZ.Groupは、まだない新しい常識をいつも探し続け、次のあたりまえの実現に向けてチャレンジし続けます。",
+    "text": "新しい価値を広げ、ワクワクする未来を。",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    }
   ],
   "by": "rule",
+  "v": 2,
   "doc": "S100XBEF",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5400000.0,
@@ -89,6 +86,10 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

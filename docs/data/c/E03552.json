@@ -16,6 +16,7 @@
   "tenure": 19.6,
   "salary": 6571000.0,
   "female_mgr": 9.6,
+  "male_leave": 100.0,
   "roe": 6.75,
   "equity_ratio": 3.73,
   "revenue": 50273000000.0,
@@ -27,12 +28,63 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域の皆さまの信頼をもとに、存在感のある銀行を目指し、豊かな社会づくりに貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "パーパス",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "筑波銀行 未来戦略デザイン",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "～地域のために 未来のために～",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "何のために存在するのか",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "未来戦略デザイン",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Rising Innovation 2028",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "筑波プライド",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDJN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6571000.0,
@@ -55,6 +107,13 @@
    "top": 85,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 37.1,
    "pos": 22,
@@ -63,5 +122,14 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

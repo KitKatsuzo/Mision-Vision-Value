@@ -15,6 +15,7 @@
   "age": 41.3,
   "tenure": 4.0,
   "salary": 7475000.0,
+  "male_leave": 50.0,
   "roe": 23.2,
   "equity_ratio": 53.2,
   "revenue": 7084115000.0,
@@ -22,12 +23,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Tech Tomorrow ～テクノロジーを活用して、わたしたちがつくった新しいサービスで、昨日よりも便利な生活を創る～",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG4N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7475000.0,
@@ -42,6 +50,13 @@
    "n": 598,
    "top": 75,
    "avg": 7.3
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 14,
+   "n": 377,
+   "top": 86,
+   "avg": 78.7
   },
   "growth": {
    "value": 30.6,

@@ -16,6 +16,7 @@
   "tenure": 4.4,
   "salary": 5882000.0,
   "female_mgr": 3.0,
+  "male_leave": 33.3,
   "roe": 8.9,
   "equity_ratio": 55.7,
   "revenue": 6840816000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "AI×セキュリティで新しい価値を創る",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Mission",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Vision",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTNP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5882000.0,
@@ -51,6 +71,13 @@
    "top": 96,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 8,
+   "n": 377,
+   "top": 92,
+   "avg": 78.7
+  },
   "growth": {
    "value": 102.5,
    "pos": 75,
@@ -59,5 +86,23 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "102.5%",
+     "avg": "483%",
+     "pos": 75,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

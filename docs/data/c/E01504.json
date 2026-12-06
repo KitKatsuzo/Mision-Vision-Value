@@ -16,6 +16,7 @@
   "tenure": 14.4,
   "salary": 6197248.0,
   "female_mgr": 4.0,
+  "male_leave": 68.2,
   "roe": 5.2,
   "equity_ratio": 58.1,
   "revenue": 80572000000.0,
@@ -23,12 +24,51 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創造力とイノベーションでモノづくりの未来を切り拓く",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ソディック・グループ企業倫理憲章",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "企業行動基準（コンプライアンス指針）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "一体感のある人財マネジメントの推進",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "人財の多様性を重視した採用と登用の継続",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "未来を創る",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUQM",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6197248.0,
@@ -51,6 +91,13 @@
    "top": 50,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 68.2,
+   "pos": 28,
+   "n": 179,
+   "top": 72,
+   "avg": 77.0
+  },
   "growth": {
    "value": 7.2,
    "pos": 25,
@@ -59,5 +106,56 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7.2%",
+     "avg": "29.9%",
+     "pos": 25,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4%",
+     "avg": "5.3%",
+     "pos": 50,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "68.2%",
+     "avg": "77%",
+     "pos": 28,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

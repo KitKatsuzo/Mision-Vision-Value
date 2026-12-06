@@ -16,6 +16,7 @@
   "tenure": 14.9,
   "salary": 8571467.0,
   "female_mgr": 11.3,
+  "male_leave": 75.5,
   "roe": -10.9,
   "equity_ratio": 24.2,
   "revenue": 12007888000000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Re:Nissan",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ニッサン・ソーシャルプログラム2030（NSP2030）",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "大気並みにクリーンな排出ガス",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "NSP2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Ecosystem Services and the Automotive Sector",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH2B",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8571467.0,
@@ -50,6 +78,13 @@
    "n": 71,
    "top": 4,
    "avg": 4.5
+  },
+  "male_leave": {
+   "value": 75.5,
+   "pos": 48,
+   "n": 72,
+   "top": 52,
+   "avg": 73.4
   },
   "growth": {
    "value": 42.5,

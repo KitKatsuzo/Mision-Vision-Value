@@ -16,6 +16,7 @@
   "tenure": 18.1,
   "salary": 7394704.0,
   "female_mgr": 4.3,
+  "male_leave": 81.8,
   "roe": 7.0,
   "equity_ratio": 65.4,
   "revenue": 77994000000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "粉体技術の開発を通して社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自然環境の保護に努め、次世代のための環境保全に取り組む",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "来たらざるを頼むなかれ 我に備えあるを頼む",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人材集団の形成",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XB4O",
   "end": "2025-09-30"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7394704.0,
@@ -51,6 +80,13 @@
    "top": 45,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 81.8,
+   "pos": 48,
+   "n": 179,
+   "top": 52,
+   "avg": 77.0
+  },
   "growth": {
    "value": 28.4,
    "pos": 52,
@@ -59,5 +95,14 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

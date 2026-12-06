@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 4989000.0,
   "female_mgr": 26.8,
+  "male_leave": 100.0,
   "roe": 2.72,
   "equity_ratio": 2.19,
   "revenue": 12245000000.0,
@@ -23,12 +24,65 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "１．地域社会の発展に貢献し、信頼され、愛される銀行となる。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "２．常に魅力あるサービスを提供し、お客さまのニーズに積極的に応える。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域社会の発展に貢献し、信頼され愛される銀行となる",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "株式会社しまぎん地域事業投資",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域経済の発展",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域社会への貢献",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "２．常に魅力あるサービスを提供し、お客様のニーズに積極的に応える。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHPP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4989000.0,
@@ -51,6 +105,13 @@
    "top": 6,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 49.1,
    "pos": 42,
@@ -59,5 +120,14 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

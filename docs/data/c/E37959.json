@@ -16,6 +16,7 @@
   "tenure": 3.3,
   "salary": 5641000.0,
   "female_mgr": 33.3,
+  "male_leave": 66.7,
   "roe": -81.9,
   "equity_ratio": 78.1,
   "revenue": 3122000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "FIXERのテクノロジーで日本中のDXを成就する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "FIX（＝成就）",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YZBJ",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5641000.0,
@@ -50,6 +63,13 @@
    "n": 425,
    "top": 10,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 25,
+   "n": 377,
+   "top": 75,
+   "avg": 78.7
   },
   "growth": {
    "value": -72.5,

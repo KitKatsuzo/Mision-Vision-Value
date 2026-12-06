@@ -16,6 +16,7 @@
   "tenure": 15.4,
   "salary": 6668835.0,
   "female_mgr": 26.1,
+  "male_leave": 88.9,
   "roe": 8.42,
   "equity_ratio": 5296.01,
   "revenue": 472770000000.0,
@@ -23,12 +24,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "サービス先端企業",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "顧客満足主義の実践",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "取引先との相互利益の尊重",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "創造的革新の社風創り",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "GLOBAL NEO FINANCE COMPANY～金融をコアとしたグローバルな総合生活サービスグループ～",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ビジネスを創り拡大させる“夢中力人材”",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "エンゲージメントを高めて組織パフォーマンスを最大化",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCDE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6668835.0,
@@ -51,6 +95,13 @@
    "top": 30,
    "avg": 20.6
   },
+  "male_leave": {
+   "value": 88.9,
+   "pos": 48,
+   "n": 28,
+   "top": 52,
+   "avg": 89.8
+  },
   "growth": {
    "value": 58.1,
    "pos": 68,
@@ -59,5 +110,31 @@
    "avg": 73.6
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "58.1%",
+     "avg": "73.6%",
+     "pos": 68,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

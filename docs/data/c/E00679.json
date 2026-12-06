@@ -16,6 +16,7 @@
   "tenure": 14.8,
   "salary": 5537405.0,
   "female_mgr": 4.5,
+  "male_leave": 100.0,
   "roe": 6.5,
   "equity_ratio": 56.9,
   "revenue": 61598000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Ｉｔ‘ｓ ｆｏｒ ＳＭＩＬＥ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "生命関連産業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "It’s for SMILE",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKAO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5537405.0,
@@ -50,6 +68,13 @@
    "n": 92,
    "top": 76,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 83,
+   "top": 18,
+   "avg": 77.4
   },
   "growth": {
    "value": -2.4,

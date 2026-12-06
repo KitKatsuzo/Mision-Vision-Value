@@ -23,12 +23,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "共生(ともいき)",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "自主自律",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "街づくり",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "共生（ともいき）",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y62K",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8587000.0,
@@ -59,5 +83,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

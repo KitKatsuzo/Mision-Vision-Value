@@ -16,6 +16,7 @@
   "tenure": 10.28,
   "salary": 8242230.0,
   "female_mgr": 13.7,
+  "male_leave": 100.0,
   "roe": 9.2,
   "equity_ratio": 34.4,
   "revenue": 1057765000000.0,
@@ -27,12 +28,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "住友の事業精神",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "より良い社会資産を創造し、それを後世に残していく",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "信用と創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI5D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8242230.0,
@@ -55,6 +78,13 @@
    "top": 39,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
+  },
   "growth": {
    "value": 12.6,
    "pos": 22,
@@ -63,5 +93,27 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.6%",
+     "avg": "115%",
+     "pos": 22,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

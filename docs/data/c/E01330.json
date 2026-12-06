@@ -16,6 +16,7 @@
   "tenure": 15.5,
   "salary": 7781000.0,
   "female_mgr": 6.1,
+  "male_leave": 84.2,
   "roe": 12.2,
   "equity_ratio": 1916.24,
   "revenue": 1181716000000.0,
@@ -29,12 +30,60 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "目指す姿",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "持続可能で豊かな社会の実現",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "素材の力を引き出す技術で、持続可能で豊かな社会の実現に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "相互の理解と尊重",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ビジネスと人権に関する指導原則",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "2030を策定いたしました。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "2030へ繋がる成長",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCV0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7781000.0,
@@ -57,6 +106,13 @@
    "top": 33,
    "avg": 6.6
   },
+  "male_leave": {
+   "value": 84.2,
+   "pos": 54,
+   "n": 25,
+   "top": 46,
+   "avg": 77.7
+  },
   "growth": {
    "value": 50.9,
    "pos": 71,
@@ -65,5 +121,14 @@
    "avg": 53.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

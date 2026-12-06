@@ -16,6 +16,7 @@
   "tenure": 18.1,
   "salary": 8087000.0,
   "female_mgr": 5.9,
+  "male_leave": 95.7,
   "roe": 2.2,
   "equity_ratio": 2663.64,
   "revenue": 1413251000000.0,
@@ -23,12 +24,51 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "エプソンウェイ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Epson 25 Renewed",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "省・小・精の技術",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ENGINEERED FUTURE 2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "環境ビジョン2050",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "カーボンマイナス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "地下資源（※５）消費ゼロ",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ6A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8087000.0,
@@ -51,6 +91,13 @@
    "top": 42,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 95.7,
+   "pos": 74,
+   "n": 187,
+   "top": 26,
+   "avg": 77.9
+  },
   "growth": {
    "value": 25.2,
    "pos": 57,
@@ -59,5 +106,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

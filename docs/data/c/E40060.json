@@ -16,18 +16,56 @@
   "tenure": 2.4,
   "salary": 4972000.0,
   "female_mgr": 24.1,
+  "male_leave": 91.7,
   "equity_ratio": 69.7,
   "revenue": 4782585000.0,
   "growth": 237.9
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Terra Way",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "をベースとした採用基準",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "と世界を変える人財の育成に向け、Terra",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "に基づく行動評価、フィードバックによる社員の成長の支援",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "、専門スキル、パフォーマンス）に基づく表彰制度",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "をベースとした期待役割から逆算した研修制度の実施",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XY8O",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4972000.0,
@@ -50,6 +88,13 @@
    "top": 23,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 91.7,
+   "pos": 58,
+   "n": 377,
+   "top": 42,
+   "avg": 78.7
+  },
   "growth": {
    "value": 237.9,
    "pos": 92,
@@ -58,5 +103,39 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.4年",
+     "avg": "7.3年",
+     "pos": 4,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "497万円",
+     "avg": "1,585万円",
+     "pos": 7,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

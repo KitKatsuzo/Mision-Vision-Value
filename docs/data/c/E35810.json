@@ -16,6 +16,7 @@
   "tenure": 25.4,
   "salary": 11177000.0,
   "female_mgr": 17.7,
+  "male_leave": 114.0,
   "roe": 8.15,
   "equity_ratio": 4.65,
   "revenue": 251214000000.0,
@@ -32,12 +33,32 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "グループサステナビリティ基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "の実現を図っています。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "を持つ従事者が、自らの意志や気付きをもとに能力を発揮できる職場づくりを進めています。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCZN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11177000.0,
@@ -60,6 +81,13 @@
    "top": 50,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 114.0,
+   "pos": 86,
+   "n": 82,
+   "top": 14,
+   "avg": 102.3
+  },
   "growth": {
    "value": 72.0,
    "pos": 70,
@@ -68,5 +96,14 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

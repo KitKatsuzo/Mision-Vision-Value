@@ -16,17 +16,67 @@
   "tenure": 15.2,
   "salary": 11600212.0,
   "female_mgr": 3.8,
+  "male_leave": 69.0,
   "roe": 10.1,
   "equity_ratio": 56.1
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "顧客第一",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "大気をまもり、未来をひらく。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "グリーンテクノロジー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ロボティクスオートメーション",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Innovative Engineering",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "私たちの技術と創意を通じて、産業社会の高度化と地球環境との調和を図り、人々の豊かな暮らしに貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "世界の知を、現場のカタチに。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "実現のために、私たちはエネルギー",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCPQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11600212.0,
@@ -48,7 +98,27 @@
    "n": 129,
    "top": 47,
    "avg": 4.6
+  },
+  "male_leave": {
+   "value": 69.0,
+   "pos": 40,
+   "n": 127,
+   "top": 60,
+   "avg": 71.1
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

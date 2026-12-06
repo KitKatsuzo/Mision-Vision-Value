@@ -16,6 +16,7 @@
   "tenure": 11.0,
   "salary": 4682373.0,
   "female_mgr": 11.4,
+  "male_leave": 100.0,
   "roe": 9.9,
   "equity_ratio": 45.8,
   "revenue": 16056227000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "コーヒーをコアに人と環境にやさしい企業を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人と環境に優しい企業",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTDG",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4682373.0,
@@ -51,6 +68,13 @@
    "top": 41,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
+  },
   "growth": {
    "value": 5.5,
    "pos": 12,
@@ -59,5 +83,10 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

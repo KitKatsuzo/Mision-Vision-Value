@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 7638734.0,
   "female_mgr": 12.5,
+  "male_leave": 90.9,
   "roe": 6.0,
   "equity_ratio": 39.7,
   "revenue": 103763000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自然の恵みをくらしに活かす",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "NEW HARIMA 2026",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Harima Vision 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "テーマ達成度（成果評価）",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEIE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7638734.0,
@@ -50,6 +73,13 @@
    "n": 177,
    "top": 22,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 90.9,
+   "pos": 59,
+   "n": 171,
+   "top": 41,
+   "avg": 78.6
   },
   "growth": {
    "value": 36.4,

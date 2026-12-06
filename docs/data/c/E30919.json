@@ -16,6 +16,7 @@
   "tenure": 2.8,
   "salary": 5962000.0,
   "female_mgr": 19.0,
+  "male_leave": 100.0,
   "roe": 20.4,
   "equity_ratio": 35.5,
   "revenue": 29660382000.0,
@@ -27,12 +28,38 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "インターネットマーケティングを通じて豊かな世界を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "トークンエコノミー(代用通貨経済圏)",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "モッピー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "価値の開花、未来豊穣",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU6S",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5962000.0,
@@ -55,6 +82,13 @@
    "top": 32,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 26.7,
    "pos": 34,
@@ -63,5 +97,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

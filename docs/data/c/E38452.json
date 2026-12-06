@@ -16,6 +16,7 @@
   "tenure": 2.5,
   "salary": 8319000.0,
   "female_mgr": 11.5,
+  "male_leave": 37.5,
   "roe": 8.6,
   "equity_ratio": 59.5,
   "revenue": 8289000000.0,
@@ -25,19 +26,60 @@
  "mvv": {
   "words": [
    {
-    "text": "企業を取り巻く環境は大きく変化し、社会の課題解決と新しい価値やイノベーションの創出が求められております。",
+    "text": "人が活きる、人を活かす。～人的資本の最大化・最適化・再配置～",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "事業を通じて、新しい価値を創造し、すべての人が活き活きと働く社会創りをめざします。",
     "kind": "ビジョン",
     "themes": [
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "ハイエンド人材をあまねく活用できる社会",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "ハイエンド人材をあまねく活用できる世界の実現",
+    "kind": "パーパス",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "エコシステムの循環による持続的拡張（遠心力）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "こうありたい",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Professional・Try・Respect・Enjoy",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "AXIS人権方針",
+    "kind": "ミッション",
+    "themes": []
    }
   ],
   "by": "rule",
+  "v": 2,
   "doc": "S100Z3ZU",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8319000.0,
@@ -59,6 +101,13 @@
    "n": 444,
    "top": 70,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 37.5,
+   "pos": 17,
+   "n": 407,
+   "top": 83,
+   "avg": 69.3
   },
   "growth": {
    "value": 136.0,
@@ -87,6 +136,10 @@
    ]
   },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

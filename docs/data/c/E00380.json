@@ -16,6 +16,7 @@
   "tenure": 15.9,
   "salary": 5220000.0,
   "female_mgr": 7.4,
+  "male_leave": 100.0,
   "roe": 9.19,
   "equity_ratio": 66.3,
   "revenue": 120303000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "利害相反する人を含めて、集団の生存性を高める",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEFS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5220000.0,
@@ -50,6 +58,13 @@
    "n": 115,
    "top": 68,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
   },
   "growth": {
    "value": 27.4,

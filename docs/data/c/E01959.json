@@ -16,6 +16,7 @@
   "tenure": 20.09,
   "salary": 6578757.0,
   "female_mgr": 4.3,
+  "male_leave": 100.0,
   "roe": 4.95,
   "equity_ratio": 55.1,
   "revenue": 100202000000.0,
@@ -23,12 +24,51 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "発展と永続",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界最高レベルの安全安心なプリント配線板",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "CMKグループ行動宣言",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "［働きやすさ］＋［働きがい］会社と社員がともに成長する企業に向けて",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "私たちCMKグループは、社員の精神的",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHVS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6578757.0,
@@ -51,6 +91,13 @@
    "top": 62,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": 23.0,
    "pos": 53,
@@ -59,5 +106,43 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "20.09年",
+     "avg": "15.5年",
+     "pos": 89,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "658万円",
+     "avg": "743万円",
+     "pos": 34,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

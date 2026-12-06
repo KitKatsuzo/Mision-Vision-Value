@@ -16,6 +16,7 @@
   "tenure": 17.9,
   "salary": 9404000.0,
   "female_mgr": 4.0,
+  "male_leave": 89.7,
   "roe": 14.0,
   "equity_ratio": 55.1,
   "revenue": 103728000000.0,
@@ -23,12 +24,63 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と知と技術で、可能性に満ちた“余白”を、ともに。",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "事業的価値",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "社会的価値",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Growth Navigator（成長をナビゲートし、ともに創りあげる集団）",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "Expand Customer Reach",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Transformation 2026",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人と知と技術",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "健康経営",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE5P",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9404000.0,
@@ -51,6 +103,13 @@
    "top": 69,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 89.7,
+   "pos": 63,
+   "n": 222,
+   "top": 37,
+   "avg": 69.6
+  },
   "growth": {
    "value": -13.1,
    "pos": 6,
@@ -59,5 +118,47 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.9年",
+     "avg": "13.1年",
+     "pos": 91,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "940万円",
+     "avg": "718万円",
+     "pos": 89,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

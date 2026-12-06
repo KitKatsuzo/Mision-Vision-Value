@@ -16,6 +16,7 @@
   "tenure": 7.3,
   "salary": 6105000.0,
   "female_mgr": 16.6,
+  "male_leave": 0.0,
   "roe": 11.6,
   "equity_ratio": 38.7,
   "revenue": 5499307000.0,
@@ -23,12 +24,65 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "売り手よし",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "買い手よし",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世間よし",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "つまらない",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "我社は、お客様へ提供する情報、技術、接客の対価を収益とします。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "我社は、会社の繁栄と共に社員の生活向上に努めます。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "社員は、お客様に最善の知識とアドバイスを提供すべく、常に、勉強を怠りません。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員は、お客様に喜びと感動を与えられるよう日夜精進します。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YT4P",
   "end": "2026-04-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6105000.0,
@@ -51,6 +105,13 @@
    "top": 27,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 78,
+   "top": 97,
+   "avg": 68.1
+  },
   "growth": {
    "value": 20.3,
    "pos": 29,
@@ -59,5 +120,43 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.3年",
+     "avg": "7.1年",
+     "pos": 61,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "610万円",
+     "avg": "7,401万円",
+     "pos": 31,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

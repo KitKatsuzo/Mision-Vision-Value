@@ -16,6 +16,7 @@
   "tenure": 14.8,
   "salary": 8882000.0,
   "female_mgr": 13.4,
+  "male_leave": 86.2,
   "roe": 3.5,
   "equity_ratio": 55.1,
   "revenue": 767351000000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Shaping The Future 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "企業は社会の公器",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "われわれの働きで われわれの生活を向上し よりよい社会をつくりましょう",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営のスタンス",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "SF2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジネスと人権に関する指導原則（UNGP）",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "GEMBA DX企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "に基づく経営のスタンス 当社グループでは、すべてのステークホルダーに対して、事業を通じて",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG81",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8882000.0,
@@ -51,6 +98,13 @@
    "top": 5,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 86.2,
+   "pos": 60,
+   "n": 187,
+   "top": 40,
+   "avg": 77.9
+  },
   "growth": {
    "value": 0.6,
    "pos": 23,
@@ -59,5 +113,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

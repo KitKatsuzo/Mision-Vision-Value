@@ -19,12 +19,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自律型AIでROIを向上させる",
+    "kind": "ミッション",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTNG",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "growth": {
    "value": 245.4,
@@ -34,5 +43,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

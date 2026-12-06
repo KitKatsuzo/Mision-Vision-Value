@@ -22,12 +22,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "時代の顔を創る",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "価値のある商品の提供",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "プレミアムラグジュアリーブランドの創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTL6",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5520000.0,
@@ -51,5 +70,23 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "24.7%",
+     "avg": "56.5%",
+     "pos": 42,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

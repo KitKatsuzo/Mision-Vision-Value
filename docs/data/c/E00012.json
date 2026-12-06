@@ -16,6 +16,7 @@
   "tenure": 16.5,
   "salary": 9268717.0,
   "female_mgr": 3.8,
+  "male_leave": 85.7,
   "roe": 9.5,
   "equity_ratio": 36.1,
   "revenue": 334612000000.0,
@@ -25,19 +26,37 @@
  "mvv": {
   "words": [
    {
-    "text": "人間尊重を経営の基本に、健康で心豊かな生活と食文化に貢献し、社会とともに成長することを目指しております。",
+    "text": "Gear Up Kyokuyo 2027",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "事業基盤",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "財務基盤",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ステークホルダーとのパートナーシップ",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "人間尊重",
     "kind": "経営理念",
-    "themes": [
-     "care",
-     "society"
-    ]
+    "themes": []
    }
   ],
-  "by": "ai",
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE8K",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9268717.0,
@@ -60,6 +79,13 @@
    "top": 89,
    "avg": 8.7
   },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 38,
+   "n": 9,
+   "top": 62,
+   "avg": 90.8
+  },
   "growth": {
    "value": 32.0,
    "pos": 60,
@@ -68,39 +94,5 @@
    "avg": 24.8
   }
  },
- "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16.5年",
-     "avg": "13.6年",
-     "pos": 100,
-     "n": 11,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "927万円",
-     "avg": "625万円",
-     "pos": 100,
-     "n": 11,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

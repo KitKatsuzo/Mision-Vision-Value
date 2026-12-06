@@ -16,18 +16,33 @@
   "tenure": 5.0,
   "salary": 7027000.0,
   "female_mgr": 17.6,
+  "male_leave": 100.0,
   "equity_ratio": 42.7,
   "revenue": 50370000000.0,
   "growth": 46.3
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と地球を健康にする",
+    "kind": "パーパス",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "Sustainability First（サステナビリティ・ファースト）",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSL3",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7027000.0,
@@ -50,6 +65,13 @@
    "top": 18,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
+  },
   "growth": {
    "value": 46.3,
    "pos": 81,
@@ -58,5 +80,35 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5年",
+     "avg": "14.4年",
+     "pos": 2,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "703万円",
+     "avg": "7,788万円",
+     "pos": 62,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

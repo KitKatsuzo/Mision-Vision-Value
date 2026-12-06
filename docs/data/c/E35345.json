@@ -16,6 +16,7 @@
   "tenure": 3.04,
   "salary": 9321000.0,
   "female_mgr": 29.7,
+  "male_leave": 83.3,
   "roe": 7.4,
   "equity_ratio": 72.6,
   "revenue": 4747946000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "AIで、人類の進化と人々の幸福に貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "AI inside X",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "X=様々な環境",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "様々な環境",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJYU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9321000.0,
@@ -51,6 +80,13 @@
    "top": 14,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 47,
+   "n": 377,
+   "top": 53,
+   "avg": 78.7
+  },
   "growth": {
    "value": 43.4,
    "pos": 49,
@@ -59,5 +95,39 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.04年",
+     "avg": "7.3年",
+     "pos": 12,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "932万円",
+     "avg": "1,585万円",
+     "pos": 92,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

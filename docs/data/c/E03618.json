@@ -16,6 +16,7 @@
   "tenure": 20.9,
   "salary": 9901000.0,
   "female_mgr": 26.4,
+  "male_leave": 1.571,
   "roe": 8.66,
   "equity_ratio": 4.28,
   "revenue": 277468000000.0,
@@ -27,12 +28,24 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ＮＥＸＴ ＳＴＡＧＥ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "を制定しました。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBV5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9901000.0,
@@ -54,6 +67,13 @@
    "n": 83,
    "top": 9,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 1.571,
+   "pos": 0,
+   "n": 82,
+   "top": 100,
+   "avg": 102.3
   },
   "growth": {
    "value": 56.1,

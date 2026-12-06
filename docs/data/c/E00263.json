@@ -21,12 +21,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "多様化する世界に驚きと感動を与え続けるためにたゆまぬ努力で挑戦し続ける。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XC79",
   "end": "2025-09-30"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6923000.0,
@@ -50,5 +60,27 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "36.7%",
+     "avg": "32.1%",
+     "pos": 66,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

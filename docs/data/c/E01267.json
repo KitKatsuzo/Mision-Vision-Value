@@ -16,6 +16,7 @@
   "tenure": 14.3,
   "salary": 8609216.0,
   "female_mgr": 5.1,
+  "male_leave": 92.3,
   "roe": 7.3,
   "equity_ratio": 2306.8,
   "revenue": 3018891000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "GMB2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "豊かな社会と自然の循環にコミットする“命を支えるプラットフォーマー”",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "クボタグローバルアイデンティティ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "For Earth, For Life",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XR0M",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8609216.0,
@@ -51,6 +76,13 @@
    "top": 32,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 69,
+   "n": 179,
+   "top": 31,
+   "avg": 77.0
+  },
   "growth": {
    "value": 37.4,
    "pos": 69,
@@ -59,5 +91,10 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

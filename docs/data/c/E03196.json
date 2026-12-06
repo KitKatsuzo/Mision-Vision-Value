@@ -15,6 +15,7 @@
   "age": 45.1,
   "tenure": 16.1,
   "salary": 6122000.0,
+  "male_leave": 60.0,
   "roe": 23.0,
   "equity_ratio": 45.3,
   "revenue": 72726000000.0,
@@ -22,12 +23,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お値打ち",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z1WR",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6122000.0,
@@ -42,6 +50,13 @@
    "n": 312,
    "top": 20,
    "avg": 11.3
+  },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 36,
+   "n": 266,
+   "top": 64,
+   "avg": 65.8
   },
   "growth": {
    "value": 56.0,

@@ -16,6 +16,7 @@
   "tenure": 10.6,
   "salary": 7661204.0,
   "female_mgr": 4.8,
+  "male_leave": 88.0,
   "roe": 18.7,
   "equity_ratio": 48.1,
   "revenue": 83725442000.0,
@@ -27,12 +28,24 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "開発型企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "イノベーター",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCRC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7661204.0,
@@ -54,6 +67,13 @@
    "n": 190,
    "top": 54,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 88.0,
+   "pos": 64,
+   "n": 187,
+   "top": 36,
+   "avg": 77.9
   },
   "growth": {
    "value": 40.7,

@@ -16,6 +16,7 @@
   "tenure": 10.9,
   "salary": 8237000.0,
   "female_mgr": 16.7,
+  "male_leave": 100.0,
   "roe": 6.1,
   "equity_ratio": 72.4,
   "revenue": 36169313000.0,
@@ -29,12 +30,22 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "システム（機器）のソリューションを提供し、顧客と共に発展する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDEK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8237000.0,
@@ -57,6 +68,13 @@
    "top": 3,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": -51.9,
    "pos": 3,
@@ -65,5 +83,14 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 15.5,
   "salary": 10746000.0,
   "female_mgr": 10.4,
+  "male_leave": 44.4,
   "roe": 8.4,
   "equity_ratio": 54.8,
   "revenue": 88685565000.0,
@@ -23,12 +24,42 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "顧客の信頼をもとに、たゆまなく発展する会社",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客のニーズをつかみ、持続可能な社会づくりに貢献する会社",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業の生命は、社員の成長と発展によって支えられる",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "のもと次世代を見据えたDX改革で、果敢に独自の創意性を高める",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTG9",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10746000.0,
@@ -51,6 +82,13 @@
    "top": 36,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 44.4,
+   "pos": 24,
+   "n": 222,
+   "top": 76,
+   "avg": 69.6
+  },
   "growth": {
    "value": 48.9,
    "pos": 80,
@@ -59,5 +97,47 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.5年",
+     "avg": "13.1年",
+     "pos": 72,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,075万円",
+     "avg": "718万円",
+     "pos": 95,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

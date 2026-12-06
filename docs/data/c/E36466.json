@@ -16,6 +16,7 @@
   "tenure": 16.6,
   "salary": 5349000.0,
   "female_mgr": 5.3,
+  "male_leave": 62.5,
   "roe": 4.7,
   "equity_ratio": 32.0,
   "revenue": 111037517000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "感謝即実行",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "革新と挑戦と夢",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "日本の食の力でWell-beingな世界に貢献する食の総合グループ。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "商品開発力",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGHF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5349000.0,
@@ -51,6 +76,13 @@
    "top": 83,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 62.5,
+   "pos": 22,
+   "n": 115,
+   "top": 78,
+   "avg": 81.6
+  },
   "growth": {
    "value": 12.3,
    "pos": 25,
@@ -59,5 +91,23 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.3%",
+     "avg": "30.3%",
+     "pos": 25,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

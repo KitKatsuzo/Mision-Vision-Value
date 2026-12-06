@@ -16,6 +16,7 @@
   "tenure": 5.9,
   "salary": 4266000.0,
   "female_mgr": 28.7,
+  "male_leave": 92.8,
   "roe": 6.2,
   "equity_ratio": 33.3,
   "revenue": 14315497000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "完全貸切ゲストハウス・ウエディングプランナー一貫制・オープンキッチン",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZA1V",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4266000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 26,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 92.8,
+   "pos": 67,
+   "n": 407,
+   "top": 33,
+   "avg": 69.3
   },
   "growth": {
    "value": 25.4,

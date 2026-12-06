@@ -16,6 +16,7 @@
   "tenure": 18.5,
   "salary": 6937985.0,
   "female_mgr": 3.9,
+  "male_leave": 63.6,
   "roe": 9.0,
   "equity_ratio": 68.2,
   "revenue": 49125000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "チェーンの低炭素化の推進に伴い、原材料の調達、自社の操業、製品の輸送に係るコストが増加小",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XMF0",
   "end": "2025-11-30"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6937985.0,
@@ -50,6 +58,13 @@
    "n": 177,
    "top": 79,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 63.6,
+   "pos": 22,
+   "n": 171,
+   "top": 78,
+   "avg": 78.6
   },
   "growth": {
    "value": 21.9,

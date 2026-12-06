@@ -15,6 +15,7 @@
   "age": 34.9,
   "tenure": 3.0,
   "salary": 8550000.0,
+  "male_leave": 92.9,
   "roe": 44.1,
   "equity_ratio": 48.12,
   "revenue": 11996000000.0,
@@ -22,12 +23,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Move fast",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Wow Users",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Go Beyond",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "第５ 企業の状況 ５ 従業員の状況 (1)及び(2)",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "資格取得支援制度",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "特定資格取得報奨金",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFZ6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8550000.0,
@@ -43,6 +78,13 @@
    "top": 89,
    "avg": 7.3
   },
+  "male_leave": {
+   "value": 92.9,
+   "pos": 61,
+   "n": 377,
+   "top": 39,
+   "avg": 78.7
+  },
   "growth": {
    "value": 149.4,
    "pos": 84,
@@ -51,5 +93,35 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3年",
+     "avg": "7.3年",
+     "pos": 11,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "855万円",
+     "avg": "1,585万円",
+     "pos": 87,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

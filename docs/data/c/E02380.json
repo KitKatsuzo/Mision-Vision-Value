@@ -16,6 +16,7 @@
   "tenure": 17.6,
   "salary": 7796981.0,
   "female_mgr": 2.8,
+  "male_leave": 80.0,
   "roe": 2.3,
   "equity_ratio": 2655.61,
   "revenue": 442316000000.0,
@@ -27,12 +28,45 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "喜ばれる企業",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人材重視",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "人こそ企業の決め手",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Innovative quality company -新たな価値を創造し続ける-",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Innovative quality company ―新たな価値を創造し続ける―",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCXB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7796981.0,
@@ -55,6 +89,13 @@
    "top": 63,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 58,
+   "n": 72,
+   "top": 42,
+   "avg": 73.4
+  },
   "growth": {
    "value": 26.4,
    "pos": 32,
@@ -63,5 +104,27 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26.4%",
+     "avg": "42.2%",
+     "pos": 32,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

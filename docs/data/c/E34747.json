@@ -16,6 +16,7 @@
   "tenure": 4.0,
   "salary": 3975000.0,
   "female_mgr": 14.3,
+  "male_leave": 75.0,
   "roe": -51.9,
   "equity_ratio": 41.6,
   "revenue": 7683476000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "街に永く愛される、粋で鯔背な店づくり～期待以上が当り前、それが我等の心意気～",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y07P",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 3975000.0,
@@ -50,6 +58,13 @@
    "n": 289,
    "top": 43,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 51,
+   "n": 266,
+   "top": 49,
+   "avg": 65.8
   },
   "growth": {
    "value": 112.9,

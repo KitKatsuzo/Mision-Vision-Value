@@ -16,6 +16,7 @@
   "tenure": 14.9,
   "salary": 6857870.0,
   "female_mgr": 2.5,
+  "male_leave": 62.0,
   "roe": 8.9,
   "equity_ratio": 70.5,
   "revenue": 61889000000.0,
@@ -23,12 +24,66 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創意工夫",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "卓越した技術と製品により社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "株主の利益を尊重し、社員の人格を大切にする",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "環境と共生し、国際標準に準拠しつつ、永遠の発展を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "創意工夫を社是とし、独自の技術と製品をもって顧客の要望と信頼にこたえる",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界に活躍する企業として総合開発力を結集し、新製品・新需要の開発に挑戦する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "経営の基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安全はみんなの責任である",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDP5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6857870.0,
@@ -51,6 +106,13 @@
    "top": 88,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 62.0,
+   "pos": 20,
+   "n": 171,
+   "top": 80,
+   "avg": 78.6
+  },
   "growth": {
    "value": 13.0,
    "pos": 41,
@@ -59,5 +121,60 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.9年",
+     "avg": "15年",
+     "pos": 34,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "686万円",
+     "avg": "719万円",
+     "pos": 43,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13%",
+     "avg": "30.5%",
+     "pos": 41,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

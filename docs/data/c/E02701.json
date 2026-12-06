@@ -16,6 +16,7 @@
   "tenure": 14.7,
   "salary": 7526000.0,
   "female_mgr": 8.7,
+  "male_leave": 32.5,
   "roe": 8.8,
   "equity_ratio": 60.4,
   "revenue": 320043000000.0,
@@ -30,12 +31,19 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "はTRUSCO＋CSV（Creating Shared",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRJW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7526000.0,
@@ -57,6 +65,13 @@
    "n": 236,
    "top": 45,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 32.5,
+   "pos": 13,
+   "n": 222,
+   "top": 87,
+   "avg": 69.6
   },
   "growth": {
    "value": 41.1,

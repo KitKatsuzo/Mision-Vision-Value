@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 1838.0,
   "female_mgr": 46.2,
+  "male_leave": 100.0,
   "roe": 5.2,
   "equity_ratio": 25.1,
   "revenue": 24850683000.0,
@@ -20,12 +21,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "子どもから高齢者まで全世代が繋がり、お互いを支え合う地域づくりに貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK3E",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 46.2,
@@ -33,6 +43,13 @@
    "n": 289,
    "top": 5,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
   },
   "growth": {
    "value": 27.4,
@@ -42,5 +59,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

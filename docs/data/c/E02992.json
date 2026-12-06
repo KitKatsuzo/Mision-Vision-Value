@@ -16,6 +16,7 @@
   "tenure": 16.8,
   "salary": 6655993.0,
   "female_mgr": 5.7,
+  "male_leave": 66.7,
   "roe": 7.87,
   "equity_ratio": 66.34,
   "revenue": 76360006000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "エリアNo.１の存在価値のあるパートナーになる",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKYA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6655993.0,
@@ -50,6 +63,13 @@
    "n": 236,
    "top": 60,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 42,
+   "n": 222,
+   "top": 58,
+   "avg": 69.6
   },
   "growth": {
    "value": 12.7,

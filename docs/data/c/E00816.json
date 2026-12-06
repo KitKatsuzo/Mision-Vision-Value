@@ -16,6 +16,7 @@
   "tenure": 15.5,
   "salary": 9866204.0,
   "female_mgr": 17.1,
+  "male_leave": 129.4,
   "roe": 7.7,
   "equity_ratio": 1706.5,
   "revenue": 496826000000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新しい価値",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会的価値の創造",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "経済的価値の創造",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Teamwork/Wa（チームワーク/和・輪）",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "2030”をベースに、徹底的に議論して作り上げたものです。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "2030”です。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "2030をベースに、CxOを中心に徹底的に議論し、作り上げたのがこのPrinciplesです。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XPTY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9866204.0,
@@ -51,6 +98,13 @@
    "top": 46,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 129.4,
+   "pos": 99,
+   "n": 40,
+   "top": 1,
+   "avg": 83.3
+  },
   "growth": {
    "value": 41.0,
    "pos": 61,
@@ -59,5 +113,31 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41%",
+     "avg": "86.9%",
+     "pos": 61,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

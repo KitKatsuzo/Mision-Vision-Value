@@ -16,6 +16,7 @@
   "tenure": 9.3,
   "salary": 7472000.0,
   "female_mgr": 8.0,
+  "male_leave": 61.8,
   "roe": 16.2,
   "equity_ratio": 891.38,
   "revenue": 345395000000.0,
@@ -27,12 +28,19 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "インターネットイニシアティブ",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHYH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7472000.0,
@@ -54,6 +62,13 @@
    "n": 425,
    "top": 80,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 61.8,
+   "pos": 22,
+   "n": 377,
+   "top": 78,
+   "avg": 78.7
   },
   "growth": {
    "value": 52.6,

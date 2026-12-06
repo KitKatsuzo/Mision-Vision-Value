@@ -16,6 +16,7 @@
   "tenure": 18.7,
   "salary": 9704451.0,
   "female_mgr": 18.1,
+  "male_leave": 80.6,
   "roe": 25.4,
   "equity_ratio": 3041.71,
   "revenue": 947749000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ケア事業部のリスクおよび機会の一例（３段階評価の内、中程度以上を抜粋） 内容対応策移行リスク",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y90T",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9704451.0,
@@ -50,6 +58,13 @@
    "n": 42,
    "top": 20,
    "avg": 12.7
+  },
+  "male_leave": {
+   "value": 80.6,
+   "pos": 30,
+   "n": 41,
+   "top": 70,
+   "avg": 84.2
   },
   "growth": {
    "value": 43.3,

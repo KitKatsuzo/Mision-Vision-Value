@@ -16,6 +16,7 @@
   "tenure": 12.1,
   "salary": 6408182.0,
   "female_mgr": 3.8,
+  "male_leave": 50.0,
   "roe": 7.1,
   "equity_ratio": 34.6,
   "revenue": 64149000000.0,
@@ -28,12 +29,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域のヘルスケアに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "マルティプライビジョン２０３０",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "経営戦略と一体となった人事を実践し、グループ各社および各従業員と共に、未来を切り開く企業であり続ける。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YXFY",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6408182.0,
@@ -56,6 +79,13 @@
    "top": 71,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 27,
+   "n": 222,
+   "top": 73,
+   "avg": 69.6
+  },
   "growth": {
    "value": 16.3,
    "pos": 34,
@@ -64,5 +94,39 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.1年",
+     "avg": "13.1年",
+     "pos": 35,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "641万円",
+     "avg": "718万円",
+     "pos": 39,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

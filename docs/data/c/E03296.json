@@ -16,17 +16,35 @@
   "tenure": 11.6,
   "salary": 8046000.0,
   "female_mgr": 1.7,
+  "male_leave": 73.3,
   "roe": 14.3,
   "equity_ratio": 82.8
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "声のする方に、進化する。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "可処分所得",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "の体現がサステナビリティ及びＳＤＧｓの達成につながる。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGNI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8046000.0,
@@ -48,6 +66,13 @@
    "n": 289,
    "top": 94,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 73.3,
+   "pos": 49,
+   "n": 266,
+   "top": 51,
+   "avg": 65.8
   }
  },
  "check": {}

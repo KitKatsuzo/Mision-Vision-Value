@@ -16,6 +16,7 @@
   "tenure": 13.3,
   "salary": 4778103.0,
   "female_mgr": 6.7,
+  "male_leave": 100.0,
   "roe": 3.0,
   "equity_ratio": 24.1,
   "revenue": 36954622000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべてのステークホルダーから信頼され、期待され、愛される企業集団を目指し、技術とアイデアで社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＤＮＥ ＷＡＹ 長期経営計画2030",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUDS",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4778103.0,
@@ -51,6 +67,13 @@
    "top": 33,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": 23.8,
    "pos": 55,
@@ -59,5 +82,14 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

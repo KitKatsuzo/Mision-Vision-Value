@@ -16,6 +16,7 @@
   "tenure": 11.7,
   "salary": 6174000.0,
   "female_mgr": 4.3,
+  "male_leave": 100.0,
   "roe": 9.8,
   "equity_ratio": 22.1,
   "revenue": 2478950000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "確かな技術とあくなき挑戦で、創造社会を切り拓く",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Society5.0",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YR8L",
   "end": "2026-04-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6174000.0,
@@ -51,6 +67,13 @@
    "top": 62,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": 40.7,
    "pos": 79,
@@ -59,5 +82,27 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.7%",
+     "avg": "47.8%",
+     "pos": 79,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

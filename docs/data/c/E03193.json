@@ -16,6 +16,7 @@
   "tenure": 11.3,
   "salary": 6620000.0,
   "female_mgr": 2.6,
+  "male_leave": 14.3,
   "roe": 10.7,
   "equity_ratio": 76.5,
   "revenue": 116838000000.0,
@@ -27,12 +28,66 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様から褒められる店を創ろう！",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "プロの技と、プロの味と、プロの誇りを。次のステージは、挑戦の先にある。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "快適な食空間、心温まる接客、そして美味しい料理は人々を幸せにします",
+    "kind": "ミッション",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "褒められる店",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "食に困らない豊かな社会の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "全てのステークホルダーとの共栄",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "採用の多様化",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "公平な登用・環境整備",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHJQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6620000.0,
@@ -55,6 +110,13 @@
    "top": 91,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 14.3,
+   "pos": 14,
+   "n": 266,
+   "top": 86,
+   "avg": 65.8
+  },
   "growth": {
    "value": 37.8,
    "pos": 55,
@@ -63,5 +125,89 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.8%",
+     "avg": "56.5%",
+     "pos": 55,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11.3年",
+     "avg": "11.3年",
+     "pos": 54,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "662万円",
+     "avg": "577万円",
+     "pos": 77,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.6%",
+     "avg": "16.1%",
+     "pos": 9,
+     "n": 289,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "14.3%",
+     "avg": "65.8%",
+     "pos": 14,
+     "n": 266,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

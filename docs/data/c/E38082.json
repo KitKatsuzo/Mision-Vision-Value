@@ -16,17 +16,42 @@
   "tenure": 9.0,
   "salary": 5932000.0,
   "female_mgr": 23.7,
+  "male_leave": 109.1,
   "roe": 5.4,
   "equity_ratio": 28.0
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "将来に目指す姿",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "価値観・行動指針",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ユニークさ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "安全を全ての基盤とし、安心かつ高品質で、シンプルでありながら心のこもった快適な航空サービスを、身近な価格で提供する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJR8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5932000.0,
@@ -48,7 +73,19 @@
    "n": 5,
    "top": 50,
    "avg": 22.7
+  },
+  "male_leave": {
+   "value": 109.1,
+   "pos": 75,
+   "n": 5,
+   "top": 25,
+   "avg": 95.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

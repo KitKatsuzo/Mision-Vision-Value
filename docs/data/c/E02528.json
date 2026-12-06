@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 18402971.0,
   "female_mgr": 11.2,
+  "male_leave": 79.6,
   "roe": 12.9,
   "equity_ratio": 3880.87,
   "revenue": 7337259000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Enriching lives and the world",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "マテリアリティ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "環境方針",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "林産物調達方針",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YARD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 18402971.0,
@@ -51,6 +76,13 @@
    "top": 31,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 79.6,
+   "pos": 55,
+   "n": 222,
+   "top": 45,
+   "avg": 69.6
+  },
   "growth": {
    "value": 33.5,
    "pos": 64,
@@ -59,5 +91,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

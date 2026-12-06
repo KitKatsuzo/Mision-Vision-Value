@@ -15,6 +15,7 @@
   "age": 46.7,
   "tenure": 13.9,
   "salary": 5009000.0,
+  "male_leave": 0.4,
   "roe": 3.0,
   "equity_ratio": 69.3,
   "revenue": 8084610000.0,
@@ -22,12 +23,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会とお客様のニーズに積極的に応え、企業の発展と社員の豊かさを追求する。",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YADW",
   "end": "2026-03-20"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5009000.0,
@@ -43,6 +54,13 @@
    "top": 62,
    "avg": 15.3
   },
+  "male_leave": {
+   "value": 0.4,
+   "pos": 4,
+   "n": 58,
+   "top": 96,
+   "avg": 77.8
+  },
   "growth": {
    "value": 4.2,
    "pos": 10,
@@ -51,5 +69,39 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.9年",
+     "avg": "15.3年",
+     "pos": 38,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-20",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "501万円",
+     "avg": "669万円",
+     "pos": 10,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-20",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

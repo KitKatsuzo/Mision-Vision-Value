@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 7066472.0,
   "female_mgr": 4.2,
+  "male_leave": 100.0,
   "roe": 11.8,
   "equity_ratio": 52.7,
   "revenue": 135591000000.0,
@@ -23,12 +24,30 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新しい価値を創造して、能力を発揮し、社業の発展に努め、社会に貢献するとともに、株主に報い、社員の福利厚生を図る",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "社員一人一人が個性、自主性、創造性を発揮し生き生きと働く",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XHVV",
   "end": "2025-10-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7066472.0,
@@ -51,6 +70,13 @@
    "top": 68,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 46.6,
    "pos": 78,
@@ -59,5 +85,56 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46.6%",
+     "avg": "41.8%",
+     "pos": 78,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15年",
+     "avg": "13.1年",
+     "pos": 65,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "707万円",
+     "avg": "718万円",
+     "pos": 58,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

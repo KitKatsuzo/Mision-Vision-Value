@@ -16,6 +16,7 @@
   "tenure": 13.3,
   "salary": 6349000.0,
   "female_mgr": 20.8,
+  "male_leave": 75.0,
   "roe": 5.0,
   "equity_ratio": 69.7,
   "revenue": 12688000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "森下“仁財”の活躍推進",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ぶれない軸",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE3I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6349000.0,
@@ -50,6 +63,13 @@
    "n": 46,
    "top": 26,
    "avg": 17.6
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 32,
+   "n": 40,
+   "top": 68,
+   "avg": 83.3
   },
   "growth": {
    "value": 32.7,

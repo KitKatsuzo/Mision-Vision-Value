@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 8415000.0,
   "female_mgr": 20.5,
+  "male_leave": 106.9,
   "roe": 8.71,
   "equity_ratio": 9.6,
   "revenue": 366704000000.0,
@@ -29,12 +30,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域社会の繁栄に奉仕する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域社会の繁栄に奉仕する～地域の成長を牽引し、ともに未来を創造する～",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEHZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8415000.0,
@@ -57,6 +75,13 @@
    "top": 35,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 106.9,
+   "pos": 72,
+   "n": 82,
+   "top": 28,
+   "avg": 102.3
+  },
   "growth": {
    "value": 166.3,
    "pos": 100,
@@ -65,5 +90,31 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "166.3%",
+     "avg": "60.4%",
+     "pos": 100,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

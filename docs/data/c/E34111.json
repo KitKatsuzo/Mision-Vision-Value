@@ -16,6 +16,7 @@
   "tenure": 12.0,
   "salary": 7992996.0,
   "female_mgr": 16.7,
+  "male_leave": 33.3,
   "roe": 28.37,
   "equity_ratio": 44.0,
   "revenue": 31091716000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "至誠と創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z429",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7992996.0,
@@ -51,6 +61,13 @@
    "top": 40,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 8,
+   "n": 377,
+   "top": 92,
+   "avg": 78.7
+  },
   "growth": {
    "value": 91.9,
    "pos": 71,
@@ -59,5 +76,23 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "91.9%",
+     "avg": "483%",
+     "pos": 71,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

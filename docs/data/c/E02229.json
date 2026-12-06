@@ -16,6 +16,7 @@
   "tenure": 18.17,
   "salary": 6142335.0,
   "female_mgr": 1.1,
+  "male_leave": 70.6,
   "roe": 8.6,
   "equity_ratio": 31.8,
   "revenue": 291866000000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "わたしたちは世界的視野に立ち、高い志と誠をもって価値を創造し、国家社会に貢献すると共に豊かな未来を築く事に全力を尽くす。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "足廻り機能領域の専門メーカーとして世界No.１を目指す",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人間尊重",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "利益確保",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHFG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6142335.0,
@@ -51,6 +77,13 @@
    "top": 91,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 70.6,
+   "pos": 34,
+   "n": 72,
+   "top": 66,
+   "avg": 73.4
+  },
   "growth": {
    "value": 52.1,
    "pos": 78,
@@ -59,5 +92,27 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "52.1%",
+     "avg": "42.2%",
+     "pos": 78,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

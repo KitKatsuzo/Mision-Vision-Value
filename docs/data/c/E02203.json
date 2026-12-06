@@ -16,6 +16,7 @@
   "tenure": 17.4,
   "salary": 6270036.0,
   "female_mgr": 4.0,
+  "male_leave": 88.6,
   "roe": 7.3,
   "equity_ratio": 5274.06,
   "revenue": 303933000000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "喜びの創造（お客様の喜び、社会の喜び、私たちの喜び）",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "安全最優先",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "最高品質",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "納期厳守",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "競争力あるものづくり",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "スピード",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "脱炭素社会づくりをはじめ、環境負荷の最小化に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBAF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6270036.0,
@@ -51,6 +100,13 @@
    "top": 44,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 88.6,
+   "pos": 77,
+   "n": 72,
+   "top": 23,
+   "avg": 73.4
+  },
   "growth": {
    "value": 16.4,
    "pos": 19,
@@ -59,5 +115,35 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16.4%",
+     "avg": "42.2%",
+     "pos": 19,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

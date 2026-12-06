@@ -16,6 +16,7 @@
   "tenure": 3.5,
   "salary": 3362000.0,
   "female_mgr": 42.9,
+  "male_leave": 100.0,
   "roe": 11.4,
   "equity_ratio": 26.2,
   "revenue": 4761203000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "商売繁盛応援企業、日本一！",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y111",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 3362000.0,
@@ -50,6 +58,13 @@
    "n": 92,
    "top": 1,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 83,
+   "top": 18,
+   "avg": 77.4
   },
   "growth": {
    "value": 126.0,

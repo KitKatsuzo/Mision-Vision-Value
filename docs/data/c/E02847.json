@@ -15,6 +15,7 @@
   "age": 42.2,
   "tenure": 16.6,
   "salary": 11687000.0,
+  "male_leave": 64.0,
   "roe": 14.3,
   "equity_ratio": 60.2,
   "revenue": 45220147000.0,
@@ -22,12 +23,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "みんなで良くなろう",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "理化学(分析)",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3XS",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11687000.0,
@@ -42,6 +55,13 @@
    "n": 296,
    "top": 18,
    "avg": 13.1
+  },
+  "male_leave": {
+   "value": 64.0,
+   "pos": 39,
+   "n": 222,
+   "top": 61,
+   "avg": 69.6
   },
   "growth": {
    "value": 53.5,

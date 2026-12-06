@@ -16,6 +16,7 @@
   "tenure": 9.5,
   "salary": 8192000.0,
   "female_mgr": 16.9,
+  "male_leave": 93.5,
   "roe": 4.6,
   "equity_ratio": 42.9,
   "revenue": 40319000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Life is Rare",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Toward 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "チームＪＣＲ",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF19",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8192000.0,
@@ -51,6 +71,13 @@
    "top": 49,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 93.5,
+   "pos": 62,
+   "n": 40,
+   "top": 38,
+   "avg": 83.3
+  },
   "growth": {
    "value": -21.1,
    "pos": 16,
@@ -59,5 +86,10 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 3.9,
   "salary": 4724000.0,
   "female_mgr": 28.6,
+  "male_leave": 75.0,
   "roe": 8.0,
   "equity_ratio": 87.8,
   "revenue": 11321381000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Ｗｅ Ｇｕａｒｄ Ａｌｌ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100X9H5",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4724000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 26,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 50,
+   "n": 407,
+   "top": 50,
+   "avg": 69.3
   },
   "growth": {
    "value": 14.0,

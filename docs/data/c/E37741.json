@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 411.0,
   "female_mgr": 6.6,
+  "male_leave": 66.6,
   "roe": 7.3,
   "equity_ratio": 65.1,
   "revenue": 40923000000.0,
@@ -20,12 +21,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "おいしくて安全、安心な商品を消費者にお届けし、同時に地球環境に配慮した企業経営を目指します",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y62P",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 6.6,
@@ -33,6 +44,13 @@
    "n": 115,
    "top": 74,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 66.6,
+   "pos": 25,
+   "n": 115,
+   "top": 75,
+   "avg": 81.6
   },
   "growth": {
    "value": -0.3,
@@ -42,5 +60,14 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

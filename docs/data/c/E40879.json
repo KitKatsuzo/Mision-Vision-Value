@@ -16,18 +16,56 @@
   "tenure": 9.2,
   "salary": 8028000.0,
   "female_mgr": 33.3,
+  "male_leave": 100.0,
   "roe": 11.2,
   "equity_ratio": 25.6,
   "revenue": 58471441000.0
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "成長戦略",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "人と社会と新しい価値をつなぎ、幸せをつくる",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "つぎの価値を測る",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "社員が、企業理念に共鳴し、お互いに信頼し合い、ともに成長し続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "人材戦略の３つの柱",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYT8",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8028000.0,
@@ -49,7 +87,52 @@
    "n": 86,
    "top": 8,
    "avg": 14.5
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.2年",
+     "avg": "7.1年",
+     "pos": 75,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "803万円",
+     "avg": "7,401万円",
+     "pos": 68,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

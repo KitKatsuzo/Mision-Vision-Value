@@ -16,6 +16,7 @@
   "tenure": 22.0,
   "salary": 8274183.0,
   "female_mgr": 7.3,
+  "male_leave": 98.7,
   "roe": 7.6,
   "equity_ratio": 36.4,
   "revenue": 418732000000.0,
@@ -28,12 +29,62 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "かけがえのない時間（とき）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ゆたかなくらし",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "上質と感動",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ＵＰＤＡＴＥ 小田急～地域価値創造型企業に向けて～",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "地域価値創造型企業に向けて",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまの“かけがえのない時間（とき）”と“ゆたかなくらし”の実現に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＵＰＤＡＴＥ 小田急",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ経営の推進",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIM7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8274183.0,
@@ -56,6 +107,13 @@
    "top": 39,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 98.7,
+   "pos": 68,
+   "n": 58,
+   "top": 32,
+   "avg": 77.8
+  },
   "growth": {
    "value": 16.7,
    "pos": 30,
@@ -64,5 +122,31 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16.7%",
+     "avg": "32.7%",
+     "pos": 30,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

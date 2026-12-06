@@ -15,6 +15,7 @@
   "age": 45.5,
   "tenure": 20.9,
   "salary": 4858000.0,
+  "male_leave": 0.0,
   "roe": 3.5,
   "equity_ratio": 75.3,
   "revenue": 10715238000.0,
@@ -22,12 +23,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "感性技術で未来を拓く",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球は着替えることができないから",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGQR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4858000.0,
@@ -43,6 +58,13 @@
    "top": 22,
    "avg": 16.8
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 32,
+   "top": 97,
+   "avg": 78.6
+  },
   "growth": {
    "value": 42.7,
    "pos": 85,
@@ -51,5 +73,10 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

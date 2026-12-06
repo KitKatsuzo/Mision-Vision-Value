@@ -22,12 +22,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新しい酒文化を創造する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "驚きと感動で世界中をワクワクさせる",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "私たちの挑戦が世界の新しいスタンダードを創り出す",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "組織力の底上げ",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3LJ",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5451000.0,
@@ -51,5 +77,23 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "77.8%",
+     "avg": "30.3%",
+     "pos": 94,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

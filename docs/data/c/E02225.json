@@ -16,6 +16,7 @@
   "tenure": 15.3,
   "salary": 7034000.0,
   "female_mgr": 2.1,
+  "male_leave": 73.7,
   "roe": 6.9,
   "equity_ratio": 83.9,
   "revenue": 29092989000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Ｔｈｅ Ｂｅｓｔ Ｓｕｒｖｉｖｏｒ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "自分のためにチャレンジしよう。皆のために助け合おう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCH0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7034000.0,
@@ -51,6 +66,13 @@
    "top": 79,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 73.7,
+   "pos": 41,
+   "n": 72,
+   "top": 59,
+   "avg": 73.4
+  },
   "growth": {
    "value": 30.6,
    "pos": 40,
@@ -59,5 +81,23 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "30.6%",
+     "avg": "42.2%",
+     "pos": 40,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 6830000.0,
   "female_mgr": 9.0,
+  "male_leave": 50.0,
   "roe": 8.5,
   "equity_ratio": 70.4,
   "revenue": 31484000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "仕事を通じて世界に喜びと感謝の輪を広げる",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI3M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6830000.0,
@@ -50,6 +58,13 @@
    "n": 43,
    "top": 17,
    "avg": 5.4
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 14,
+   "n": 43,
+   "top": 86,
+   "avg": 74.6
   },
   "growth": {
    "value": 21.5,

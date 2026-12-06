@@ -16,6 +16,7 @@
   "tenure": 18.5,
   "salary": 9240736.0,
   "female_mgr": 5.7,
+  "male_leave": 75.0,
   "roe": 11.4,
   "equity_ratio": 76.6,
   "revenue": 560728000000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "科学技術で社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人と地球の健康",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "島津グループサステナビリティ憲章",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Leadership & Diversity",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "島津グループ企業倫理規程",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "島津グループ企業倫理行動ガイドライン",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "島津グループ人権方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "・島津グループサステナビリティ憲章のもと、役員および従業員が共有",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGJF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9240736.0,
@@ -51,6 +100,13 @@
    "top": 71,
    "avg": 12.7
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 16,
+   "n": 41,
+   "top": 84,
+   "avg": 84.2
+  },
   "growth": {
    "value": 31.0,
    "pos": 49,
@@ -59,5 +115,39 @@
    "avg": 237.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.5年",
+     "avg": "12.7年",
+     "pos": 90,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "924万円",
+     "avg": "16,785万円",
+     "pos": 82,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

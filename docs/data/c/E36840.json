@@ -16,6 +16,7 @@
   "tenure": 7.0,
   "salary": 6775000.0,
   "female_mgr": 15.2,
+  "male_leave": 0.0,
   "roe": 14.3,
   "equity_ratio": 74.0,
   "revenue": 7774309000.0,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "情報技術の先進的活用により顧客企業と社会の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYRG",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6775000.0,
@@ -51,6 +62,13 @@
    "top": 46,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 377,
+   "top": 99,
+   "avg": 78.7
+  },
   "growth": {
    "value": 43.5,
    "pos": 49,
@@ -59,5 +77,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

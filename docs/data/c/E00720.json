@@ -16,6 +16,7 @@
   "tenure": 15.4,
   "salary": 5419000.0,
   "female_mgr": 11.1,
+  "male_leave": 100.0,
   "roe": 5.9,
   "equity_ratio": 57.3,
   "revenue": 34479000000.0,
@@ -27,12 +28,50 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "溢れるほどの情熱をもって、革新しつづける",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "顧客の圧倒的支持を得るワンストップソリューションを提供し、ロイヤルカスタマー比率を高め続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "経営の基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "責任ある行動をしよう",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "お客様に感謝しよう",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "仲良く朗らかに元気よく働こう",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEOH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5419000.0,
@@ -55,6 +94,13 @@
    "top": 39,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 83,
+   "top": 18,
+   "avg": 77.4
+  },
   "growth": {
    "value": 12.7,
    "pos": 43,
@@ -63,5 +109,27 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.7%",
+     "avg": "51.7%",
+     "pos": 43,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

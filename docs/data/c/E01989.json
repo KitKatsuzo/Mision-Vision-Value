@@ -16,6 +16,7 @@
   "tenure": 16.4,
   "salary": 5232065.0,
   "female_mgr": 0.0,
+  "male_leave": 138.0,
   "roe": 5.4,
   "equity_ratio": 67.8,
   "revenue": 30415428000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営の中心は人であり、健全なものづくりを通じて、豊かな社会の実現に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "金型の技術で未来を創る ～より小さく より速く 最先端の技術で暮らしとビジネスのベストパートナーを目指す～",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営の中心は人",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "エノモト企業倫理行動指針",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF9J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5232065.0,
@@ -51,6 +78,13 @@
    "top": 98,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 138.0,
+   "pos": 99,
+   "n": 187,
+   "top": 1,
+   "avg": 77.9
+  },
   "growth": {
    "value": 11.6,
    "pos": 39,
@@ -59,5 +93,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

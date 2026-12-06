@@ -16,6 +16,7 @@
   "tenure": 18.5,
   "salary": 9375000.0,
   "female_mgr": 4.5,
+  "male_leave": 100.0,
   "roe": 12.1,
   "equity_ratio": 83.8,
   "revenue": 54337041000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Make CX Amazing ～未知の顧客体験を世界に～",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "イノベーションによる新しい価値づくりを通じ、これからも一貫して持続的な成長を果たしてまいります",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "イノベーション",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGWC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9375000.0,
@@ -51,6 +76,13 @@
    "top": 41,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 179,
+   "top": 12,
+   "avg": 77.0
+  },
   "growth": {
    "value": 122.0,
    "pos": 99,
@@ -59,5 +91,31 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "122%",
+     "avg": "29.9%",
+     "pos": 99,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

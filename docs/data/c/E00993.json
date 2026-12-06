@@ -16,6 +16,7 @@
   "tenure": 18.1,
   "salary": 9082540.0,
   "female_mgr": 18.6,
+  "male_leave": 92.0,
   "roe": 6.4,
   "equity_ratio": 56.6,
   "revenue": 225092000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "香りを原点とする革新的な技術を通して、新しい価値を創造し続ける",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ありたい姿",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Vision 2040",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人にやさしく、環境にやさしく",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGT4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9082540.0,
@@ -51,6 +78,13 @@
    "top": 14,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 92.0,
+   "pos": 63,
+   "n": 171,
+   "top": 37,
+   "avg": 78.6
+  },
   "growth": {
    "value": 38.6,
    "pos": 83,
@@ -59,5 +93,27 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.6%",
+     "avg": "30.5%",
+     "pos": 83,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

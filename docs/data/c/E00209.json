@@ -15,6 +15,7 @@
   "age": 41.5,
   "tenure": 16.6,
   "salary": 6059872.0,
+  "male_leave": 63.3,
   "roe": 6.0,
   "equity_ratio": 45.5,
   "revenue": 53693589000.0,
@@ -22,12 +23,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "純情 情熱 希望",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人間創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "技術創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "事業創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGU2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6059872.0,
@@ -43,6 +72,13 @@
    "top": 38,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 63.3,
+   "pos": 34,
+   "n": 127,
+   "top": 66,
+   "avg": 71.1
+  },
   "growth": {
    "value": 13.7,
    "pos": 21,
@@ -51,5 +87,23 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.7%",
+     "avg": "32.1%",
+     "pos": 21,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

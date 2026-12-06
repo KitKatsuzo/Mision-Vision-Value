@@ -16,6 +16,7 @@
   "tenure": 10.0,
   "salary": 11426000.0,
   "female_mgr": 17.7,
+  "male_leave": 75.0,
   "roe": 11.1,
   "equity_ratio": 5.7,
   "revenue": 334518000000.0,
@@ -27,12 +28,65 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "グループの社会における存在意義",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "大切にする価値観",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "共に歩み、未来をひらく 多様な幸せと希望に満ちた世界へ",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "いちばん、人を考える",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "一生涯のパートナー",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "保険サービス業",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "多様な人財が可能性を最大限に発揮し、挑戦と変革を実現する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "多様な幸せと希望に満ちた世界の実現",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC7A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11426000.0,
@@ -55,6 +109,13 @@
    "top": 57,
    "avg": 21.8
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 46,
+   "n": 15,
+   "top": 54,
+   "avg": 73.3
+  },
   "growth": {
    "value": 62.8,
    "pos": 82,
@@ -63,5 +124,85 @@
    "avg": 36.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10年",
+     "avg": "9年",
+     "pos": 69,
+     "n": 14,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,143万円",
+     "avg": "926万円",
+     "pos": 69,
+     "n": 14,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "17.7%",
+     "avg": "21.8%",
+     "pos": 43,
+     "n": 15,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "75%",
+     "avg": "73.3%",
+     "pos": 46,
+     "n": 15,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "62.8%",
+     "avg": "36.2%",
+     "pos": 82,
+     "n": 12,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

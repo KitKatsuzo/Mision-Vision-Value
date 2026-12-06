@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 18555000.0,
   "female_mgr": 11.1,
+  "male_leave": 103.2,
   "roe": 8.7,
   "equity_ratio": 32.4,
   "revenue": 2709747000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "GROUP DNA",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "GROUP MISSION",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "GROUP MATERIALITY",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営理念",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHUO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 18555000.0,
@@ -50,6 +73,13 @@
    "n": 86,
    "top": 56,
    "avg": 14.5
+  },
+  "male_leave": {
+   "value": 103.2,
+   "pos": 97,
+   "n": 78,
+   "top": 3,
+   "avg": 68.1
   },
   "growth": {
    "value": 29.0,

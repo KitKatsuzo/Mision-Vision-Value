@@ -16,6 +16,7 @@
   "tenure": 11.8,
   "salary": 7408678.0,
   "female_mgr": 7.5,
+  "male_leave": 100.0,
   "roe": 4.7,
   "equity_ratio": 33.7,
   "revenue": 42812010000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業行動憲章",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "第２ 事業の状況 ３ 事業等のリスク",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "戦略リスク",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEWH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7408678.0,
@@ -50,6 +68,13 @@
    "n": 236,
    "top": 51,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
   },
   "growth": {
    "value": -1.5,

@@ -16,6 +16,7 @@
   "tenure": 9.3,
   "salary": 5015045.0,
   "female_mgr": 5.8,
+  "male_leave": 38.5,
   "roe": 4.6,
   "equity_ratio": 56.2,
   "revenue": 11139339000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは志を高く持ち常に未来を創造し、社会の持続と発展に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "人と現場を守り抜く",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YNWZ",
   "end": "2026-04-20"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5015045.0,
@@ -51,6 +67,13 @@
    "top": 88,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 38.5,
+   "pos": 17,
+   "n": 407,
+   "top": 83,
+   "avg": 69.3
+  },
   "growth": {
    "value": 14.8,
    "pos": 26,
@@ -59,5 +82,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "14.8%",
+     "avg": "152%",
+     "pos": 26,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-04-20",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

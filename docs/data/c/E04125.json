@@ -15,6 +15,7 @@
   "age": 42.7,
   "tenure": 18.0,
   "salary": 5873976.0,
+  "male_leave": 87.5,
   "roe": 6.8,
   "equity_ratio": 47.8,
   "revenue": 40132000000.0,
@@ -22,12 +23,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安全・安心を未来へ",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "“つなぐ”で価値を最大化",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD7X",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5873976.0,
@@ -43,6 +59,13 @@
    "top": 19,
    "avg": 15.3
   },
+  "male_leave": {
+   "value": 87.5,
+   "pos": 49,
+   "n": 58,
+   "top": 51,
+   "avg": 77.8
+  },
   "growth": {
    "value": 17.5,
    "pos": 33,
@@ -51,5 +74,14 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

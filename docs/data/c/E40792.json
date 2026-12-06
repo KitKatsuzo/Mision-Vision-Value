@@ -16,18 +16,42 @@
   "tenure": 6.4,
   "salary": 7026000.0,
   "female_mgr": 29.1,
+  "male_leave": 33.3,
   "roe": 59.0,
   "equity_ratio": 69.9,
   "revenue": 6923000000.0
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "日本の代表的なグローバルテックカンパニーになる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "AIやDXを活用しお客様の生産性や成長を向上する",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "AIやDX（デジタルトランスフォーメーション）を活用し、お客様の生産性向上と成長を支援する",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XS80",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7026000.0,
@@ -49,7 +73,23 @@
    "n": 444,
    "top": 25,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 14,
+   "n": 407,
+   "top": 86,
+   "avg": 69.3
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

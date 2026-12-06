@@ -16,6 +16,7 @@
   "tenure": 12.3,
   "salary": 4798246.0,
   "female_mgr": 12.0,
+  "male_leave": 100.0,
   "roe": 10.3,
   "equity_ratio": 48.1,
   "revenue": 20192379000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様の発展をトータルでサポートし、お客様にお喜びいただき、社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Change the office mirai",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "オフィスの未来を変える",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境貢献",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人材育成・ダイバーシティ",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZBQZ",
   "end": "2026-08-20"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4798246.0,
@@ -51,6 +89,13 @@
    "top": 29,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 17.4,
    "pos": 36,
@@ -59,5 +104,47 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "12%",
+     "avg": "10.3%",
+     "pos": 71,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-08-20",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "69.6%",
+     "pos": 82,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-08-20",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

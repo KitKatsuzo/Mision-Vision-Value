@@ -16,6 +16,7 @@
   "tenure": 7.0,
   "salary": 7894000.0,
   "female_mgr": 23.5,
+  "male_leave": 0.0,
   "roe": 13.6,
   "equity_ratio": 54.1,
   "revenue": 44430241000.0,
@@ -28,12 +29,46 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "持続可能社会実現の一翼を担う",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "En-Vision2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サーキュラーエコノミーをリードする",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "(5) 長期戦略",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サーキュラーエコノミー総合プラットフォーム企業になる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "創業企業・循環企業・求道企業",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z2QT",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7894000.0,
@@ -56,6 +91,13 @@
    "top": 1,
    "avg": 3.9
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 0,
+   "n": 31,
+   "top": 100,
+   "avg": 65.7
+  },
   "growth": {
    "value": -22.5,
    "pos": 3,
@@ -64,5 +106,10 @@
    "avg": 3.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

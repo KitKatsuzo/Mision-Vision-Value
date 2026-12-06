@@ -16,6 +16,7 @@
   "tenure": 9.8,
   "salary": 4773000.0,
   "female_mgr": 11.3,
+  "male_leave": 92.9,
   "roe": 19.5,
   "equity_ratio": 50.7,
   "revenue": 11335384000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "従業員重視の経営",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "英国ＰＵＢ文化を日本において広く普及させるため、英国風ＰＵＢを通じてお客様に感動を与える感動文化創造事業を展開する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "長期的な企業競争力の確保",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "戦略策定研修",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y764",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4773000.0,
@@ -51,6 +79,13 @@
    "top": 54,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 92.9,
+   "pos": 70,
+   "n": 266,
+   "top": 30,
+   "avg": 65.8
+  },
   "growth": {
    "value": 375.1,
    "pos": 99,
@@ -59,5 +94,56 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.8年",
+     "avg": "11.3年",
+     "pos": 44,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "477万円",
+     "avg": "577万円",
+     "pos": 26,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "375.1%",
+     "avg": "56.5%",
+     "pos": 99,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 6.3,
   "salary": 5277000.0,
   "female_mgr": 14.0,
+  "male_leave": 20.0,
   "equity_ratio": 57.1,
   "revenue": 14553000000.0,
   "growth": -23.2
@@ -26,12 +27,27 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様の笑顔・お取引先の笑顔・皆が喜ぶ私の仕事・地域社会も豊かにします",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ステーキを日本の食文化へ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XULF",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5277000.0,
@@ -54,6 +70,13 @@
    "top": 45,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 20.0,
+   "pos": 15,
+   "n": 266,
+   "top": 85,
+   "avg": 65.8
+  },
   "growth": {
    "value": -23.2,
    "pos": 6,
@@ -62,5 +85,14 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

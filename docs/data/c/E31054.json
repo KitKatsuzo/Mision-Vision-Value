@@ -16,6 +16,7 @@
   "tenure": 11.1,
   "salary": 13365000.0,
   "female_mgr": 6.3,
+  "male_leave": 75.0,
   "roe": 15.3,
   "equity_ratio": 81.6,
   "revenue": 6141932000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "信頼・誇り・夢",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様（株式公開企業、投資家、市場関係者）の公正な資本競争力の向上とグローバルな資本経済の発展に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "現状維持は即堕落という意識のもと、日々自らの問題点を探し続け、改善を怠ることのないよう強い意志と具体的な行動を実践する",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "マーケット・シェア",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YATA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13365000.0,
@@ -51,6 +80,13 @@
    "top": 87,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 50,
+   "n": 407,
+   "top": 50,
+   "avg": 69.3
+  },
   "growth": {
    "value": -26.9,
    "pos": 5,
@@ -59,5 +95,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

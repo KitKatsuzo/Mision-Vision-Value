@@ -16,6 +16,7 @@
   "tenure": 22.0,
   "salary": 6331000.0,
   "female_mgr": 1.2,
+  "male_leave": 50.0,
   "roe": 2.8,
   "equity_ratio": 59.9,
   "revenue": 287736000000.0,
@@ -27,12 +28,61 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自然との共生",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Vision 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "環境経営を基軸として、持続可能な社会の発展に貢献する企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "長期経営ビジョン",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "北越グループサステナビリティ基本方針",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "北越グループダイバーシティ基本方針",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "多様性の確保のための人材育成及び社内環境整備方針",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "人間本位の企業",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YITB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6331000.0,
@@ -55,6 +105,13 @@
    "top": 95,
    "avg": 5.7
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 21,
+   "n": 22,
+   "top": 79,
+   "avg": 76.5
+  },
   "growth": {
    "value": 10.0,
    "pos": 35,
@@ -63,5 +120,43 @@
    "avg": 12.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "1.2%",
+     "avg": "5.7%",
+     "pos": 5,
+     "n": 21,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "50%",
+     "avg": "76.5%",
+     "pos": 21,
+     "n": 22,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

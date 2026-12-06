@@ -16,6 +16,7 @@
   "tenure": 14.4,
   "salary": 9801912.0,
   "female_mgr": 8.6,
+  "male_leave": 100.0,
   "roe": 15.6,
   "equity_ratio": 1114.52,
   "revenue": 958285000000.0,
@@ -23,12 +24,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "E-Vision2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "E-Vision2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "グローバルエクセレントカンパニーとして、持続可能な社会の実現に欠かせない企業になる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "削減貢献量／他",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "6億人に水を届ける",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "CO₂約１億トン相当の温室効果ガスを削減する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "14Åへの挑戦",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XS6E",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9801912.0,
@@ -51,6 +93,13 @@
    "top": 15,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 179,
+   "top": 12,
+   "avg": 77.0
+  },
   "growth": {
    "value": 58.9,
    "pos": 85,
@@ -59,5 +108,27 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "58.9%",
+     "avg": "29.9%",
+     "pos": 85,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -15,6 +15,7 @@
   "age": 40.7,
   "tenure": 12.3,
   "salary": 6937000.0,
+  "male_leave": 100.0,
   "roe": 11.4,
   "equity_ratio": 77.4,
   "revenue": 25458430000.0,
@@ -22,12 +23,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "柔軟で斬新な考えを持ち続ける",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "真のグローバル企業",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ3G",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6937000.0,
@@ -42,6 +55,13 @@
    "n": 226,
    "top": 82,
    "avg": 15.5
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
   },
   "growth": {
    "value": 20.8,

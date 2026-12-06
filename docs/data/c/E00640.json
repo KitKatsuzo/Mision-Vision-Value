@@ -16,6 +16,7 @@
   "tenure": 12.3,
   "salary": 4795000.0,
   "female_mgr": 0.0,
+  "male_leave": 0.0,
   "roe": 4.6,
   "equity_ratio": 71.7,
   "revenue": 23456344000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自己革新",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "創意工夫",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "積極果敢",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "会社を愛し、商品を愛し、仕事に誇りを持つ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "品質は顧客の信頼を生み、信頼は会社を育てる",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLHV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4795000.0,
@@ -51,6 +84,13 @@
    "top": 97,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 83,
+   "top": 99,
+   "avg": 77.4
+  },
   "growth": {
    "value": -29.1,
    "pos": 4,
@@ -59,5 +99,31 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-29.1%",
+     "avg": "51.7%",
+     "pos": 4,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

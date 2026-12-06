@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 5888022.0,
   "female_mgr": 0.0,
+  "male_leave": 75.0,
   "roe": 6.0,
   "equity_ratio": 78.2,
   "revenue": 11221529000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべてのステークホルダーとの調和のもと、共存の精神で200年企業をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYF7",
   "end": "2026-05-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5888022.0,
@@ -51,6 +61,13 @@
    "top": 100,
    "avg": 5.7
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 40,
+   "n": 22,
+   "top": 60,
+   "avg": 76.5
+  },
   "growth": {
    "value": 11.3,
    "pos": 48,
@@ -59,5 +76,10 @@
    "avg": 12.9
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

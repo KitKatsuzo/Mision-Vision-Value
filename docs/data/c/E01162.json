@@ -16,6 +16,7 @@
   "tenure": 16.3,
   "salary": 7702271.0,
   "female_mgr": 3.5,
+  "male_leave": 84.2,
   "roe": 6.6,
   "equity_ratio": 47.9,
   "revenue": 322960000000.0,
@@ -27,12 +28,42 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Vision 2030：先端素材とソリューションで持続可能な社会の実現に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "信頼の絆",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "スピード",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "先端素材とソリューションで、持続可能な社会の実現に貢献する",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU85",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7702271.0,
@@ -55,6 +86,13 @@
    "top": 67,
    "avg": 5.4
   },
+  "male_leave": {
+   "value": 84.2,
+   "pos": 67,
+   "n": 43,
+   "top": 33,
+   "avg": 74.6
+  },
   "growth": {
    "value": 24.8,
    "pos": 64,
@@ -63,5 +101,18 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

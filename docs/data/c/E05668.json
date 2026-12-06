@@ -16,6 +16,7 @@
   "tenure": 10.8,
   "salary": 4902000.0,
   "female_mgr": 28.6,
+  "male_leave": 33.0,
   "roe": 9.0,
   "equity_ratio": 39.3,
   "revenue": 12153429000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "５０Ｘ（フィフティー・エックス）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人が命、人が宝、人が財産",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "機会損失の排除",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHNL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4902000.0,
@@ -50,6 +68,13 @@
    "n": 444,
    "top": 26,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 33.0,
+   "pos": 13,
+   "n": 407,
+   "top": 87,
+   "avg": 69.3
   },
   "growth": {
    "value": 72.1,

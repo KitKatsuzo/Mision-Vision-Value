@@ -16,6 +16,7 @@
   "tenure": 4.5,
   "salary": 7979000.0,
   "female_mgr": 27.3,
+  "male_leave": 100.0,
   "roe": 12.7,
   "equity_ratio": 44.7,
   "revenue": 38928746000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "SAVE the DIGITAL WORLD",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH90",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7979000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 29,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
   },
   "growth": {
    "value": 33.4,

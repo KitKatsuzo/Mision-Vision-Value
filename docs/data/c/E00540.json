@@ -16,6 +16,7 @@
   "tenure": 17.6,
   "salary": 7751383.0,
   "female_mgr": 3.3,
+  "male_leave": 74.0,
   "roe": 5.0,
   "equity_ratio": 2716.1,
   "revenue": 2037063000000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "TB Way",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "トヨタ紡織グループ行動指針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "地球環境保護を重視した企業活動の推進",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ものづくり",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "気候関連財務情報開示タスクフォース（TCFD※）",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y9AH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7751383.0,
@@ -51,6 +81,13 @@
    "top": 56,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 74.0,
+   "pos": 42,
+   "n": 72,
+   "top": 58,
+   "avg": 73.4
+  },
   "growth": {
    "value": 43.3,
    "pos": 69,
@@ -59,5 +96,10 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

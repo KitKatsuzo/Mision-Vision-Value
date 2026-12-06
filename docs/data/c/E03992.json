@@ -16,6 +16,7 @@
   "tenure": 5.0,
   "salary": 7902346.0,
   "female_mgr": 7.6,
+  "male_leave": 100.0,
   "roe": 14.7,
   "equity_ratio": 17.0,
   "revenue": 137029000000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "パーパス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "行動理念",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Ideal to Real",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "感仕事を通じて社会的責任を果たす",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGKW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7902346.0,
@@ -51,6 +81,13 @@
    "top": 73,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
+  },
   "growth": {
    "value": 73.4,
    "pos": 69,
@@ -59,5 +96,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

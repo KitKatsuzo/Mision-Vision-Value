@@ -16,6 +16,7 @@
   "tenure": 19.7,
   "salary": 4702000.0,
   "female_mgr": 10.0,
+  "male_leave": 100.0,
   "roe": 35.7,
   "equity_ratio": 27.6,
   "revenue": 15982000000.0,
@@ -23,12 +24,65 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客さまに選ばれる会社になることを目指して",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ミッション・ビジョン・バリュー",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "未来を素敵にする",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "かけがえのないブランドになる",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "今を楽しみ、ニッコーファンをつくる",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "美しい水を創り、世界の水環境に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "水ビジネスでイノベーションを起こし、お客様に選ばれるリーディングブランドになる",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "水処理技術の提供を通じて世界の水環境を守る",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDSD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4702000.0,
@@ -51,6 +105,13 @@
    "top": 10,
    "avg": 5.4
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 43,
+   "top": 14,
+   "avg": 74.6
+  },
   "growth": {
    "value": 27.1,
    "pos": 68,
@@ -59,5 +120,31 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27.1%",
+     "avg": "22.4%",
+     "pos": 68,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

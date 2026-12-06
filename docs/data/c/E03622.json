@@ -16,6 +16,7 @@
   "tenure": 19.3,
   "salary": 8371000.0,
   "female_mgr": 10.3,
+  "male_leave": 100.0,
   "roe": 5.1,
   "equity_ratio": 5.1,
   "revenue": 261941000000.0,
@@ -27,12 +28,45 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "使命・存在意義（パーパス）",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "将来のあるべき姿（ビジョン）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "地域の豊かな未来を共創する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "地域に選ばれ、地域の信頼に応える、地域価値向上企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "チェーン上の人権リスクの把握及び重要度の高いリスクの特定",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE1V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8371000.0,
@@ -55,6 +89,13 @@
    "top": 79,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 78.2,
    "pos": 76,
@@ -63,5 +104,18 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

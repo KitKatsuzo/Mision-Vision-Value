@@ -16,6 +16,7 @@
   "tenure": 7.6,
   "salary": 6112395.0,
   "female_mgr": 7.7,
+  "male_leave": 2.0,
   "roe": 6.6,
   "equity_ratio": 63.4,
   "revenue": 2634554000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "勇者たらんと。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XCY2",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6112395.0,
@@ -50,6 +58,13 @@
    "n": 425,
    "top": 82,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 2.0,
+   "pos": 4,
+   "n": 377,
+   "top": 96,
+   "avg": 78.7
   },
   "growth": {
    "value": 21.7,

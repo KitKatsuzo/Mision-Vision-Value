@@ -22,12 +22,48 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "街づくり",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "地域活性化",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人々が\"\"安心\"\"して住める街づくり",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人々が\"\"快適\"\"に暮らせる街づくり",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "拓く力、街に息吹。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "夢がかなう世界に。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH26",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5970000.0,
@@ -51,5 +87,14 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

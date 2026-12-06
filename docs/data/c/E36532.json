@@ -15,6 +15,7 @@
   "age": 33.74,
   "tenure": 4.16,
   "salary": 5437406.0,
+  "male_leave": 66.7,
   "roe": 3.33,
   "equity_ratio": 43.95,
   "revenue": 2306479000.0,
@@ -22,12 +23,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と企業の架け橋となる価値ある情報サービスを提供し、人々の生活向上と社会発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "６つのバリュー",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "・アイデンティティ",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XCJL",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5437406.0,
@@ -43,6 +63,13 @@
    "top": 73,
    "avg": 7.3
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 25,
+   "n": 377,
+   "top": 75,
+   "avg": 78.7
+  },
   "growth": {
    "value": 26.1,
    "pos": 34,
@@ -51,5 +78,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

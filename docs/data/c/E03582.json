@@ -16,6 +16,7 @@
   "tenure": 16.1,
   "salary": 5404000.0,
   "female_mgr": 8.8,
+  "male_leave": 115.4,
   "roe": 3.2,
   "equity_ratio": 4.4,
   "revenue": 18991000000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域社会への貢献と健全経営",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域を支え地域社会の発展に全力を尽くす",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "プロフェッショナル人財を育成する",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "強靭な経営体質を構築する",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "人権の尊重",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "食品・飲料",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "の多様性への対応不足による従業員のモチべーションの低下や若年層の早期退職",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDT2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5404000.0,
@@ -51,6 +98,13 @@
    "top": 88,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 115.4,
+   "pos": 88,
+   "n": 82,
+   "top": 12,
+   "avg": 102.3
+  },
   "growth": {
    "value": 42.8,
    "pos": 33,
@@ -59,5 +113,72 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.1年",
+     "avg": "17.4年",
+     "pos": 38,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "540万円",
+     "avg": "784万円",
+     "pos": 4,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.8%",
+     "avg": "17.1%",
+     "pos": 12,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "115.4%",
+     "avg": "102.3%",
+     "pos": 88,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

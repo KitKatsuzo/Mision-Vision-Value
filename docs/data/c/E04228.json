@@ -16,6 +16,7 @@
   "tenure": 8.6,
   "salary": 5827000.0,
   "female_mgr": 5.3,
+  "male_leave": 81.8,
   "roe": 17.6,
   "equity_ratio": 44.0,
   "revenue": 57972556000.0,
@@ -27,12 +28,57 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安心をずっと、驚きをもっと。人と技術とＩＴで、新たな価値を創造し、豊かな明日へつなぎます。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ヒガシグループVISION2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "お客様に最高のサービスをお届けするために変革し続ける企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Evolution for Customers－全進で未来へ“シンカ”－",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な企業活動（環境、社会、コーポレートガバナンス）の推進",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安心をずっと、驚きをもっと。人と技術とITで、新たな価値を創造し、豊かな明日へつなぎます。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y848",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5827000.0,
@@ -55,6 +101,13 @@
    "top": 53,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 81.8,
+   "pos": 44,
+   "n": 58,
+   "top": 56,
+   "avg": 77.8
+  },
   "growth": {
    "value": 107.4,
    "pos": 97,
@@ -63,5 +116,31 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "107.4%",
+     "avg": "32.7%",
+     "pos": 97,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

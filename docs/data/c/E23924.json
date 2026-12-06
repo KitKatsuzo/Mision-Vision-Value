@@ -16,6 +16,7 @@
   "tenure": 12.5,
   "salary": 12595575.0,
   "female_mgr": 9.4,
+  "male_leave": 71.0,
   "roe": 13.7,
   "equity_ratio": 5791.94,
   "revenue": 355869000000.0,
@@ -23,12 +24,64 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "未来の可能性を解き放つ (The vision to unlock possibilities)",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "“安心・安全・健康”であふれる未来へ",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "未来の可能性を解き放つ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健康応援企業",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "ウェルビーイング応援企業",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "日本の介護を変える。そして、日本の未来を創る。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "未来の介護",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC6Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 12595575.0,
@@ -51,6 +104,13 @@
    "top": 93,
    "avg": 21.8
   },
+  "male_leave": {
+   "value": 71.0,
+   "pos": 36,
+   "n": 15,
+   "top": 64,
+   "avg": 73.3
+  },
   "growth": {
    "value": -91.5,
    "pos": 0,
@@ -59,5 +119,39 @@
    "avg": 36.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.5年",
+     "avg": "9年",
+     "pos": 77,
+     "n": 14,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,260万円",
+     "avg": "926万円",
+     "pos": 85,
+     "n": 14,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

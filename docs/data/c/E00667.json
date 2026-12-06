@@ -23,12 +23,59 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "深い知性と燃える情熱をもって新しい価値の創造に努め、社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "良い品はお徳です",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "発想力と創造力で、”あなた”にずっと寄り添う",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "就業規則",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "経理規程",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "内部通報手続",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "財務報告に係る内部統制に関する規程",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "・目指す姿",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y4MZ",
   "end": "2026-02-28"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5441000.0,
@@ -59,5 +106,27 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5%",
+     "avg": "51.7%",
+     "pos": 28,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

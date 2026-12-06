@@ -15,6 +15,7 @@
   "age": 37.6,
   "tenure": 10.5,
   "salary": 4903465.0,
+  "male_leave": 23.8,
   "roe": 7.3,
   "equity_ratio": 75.4,
   "revenue": 46919738000.0,
@@ -22,12 +23,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会の繁栄に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客のニーズに応える",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員の生活向上に努める",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU5A",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4903465.0,
@@ -43,6 +67,13 @@
    "top": 92,
    "avg": 15.5
   },
+  "male_leave": {
+   "value": 23.8,
+   "pos": 4,
+   "n": 179,
+   "top": 96,
+   "avg": 77.0
+  },
   "growth": {
    "value": 6.7,
    "pos": 24,
@@ -51,5 +82,43 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.5年",
+     "avg": "15.5年",
+     "pos": 8,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "490万円",
+     "avg": "728万円",
+     "pos": 1,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

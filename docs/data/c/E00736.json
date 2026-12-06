@@ -23,12 +23,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "感動プロデュース企業へ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "野いちご",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人が、心が、すべて。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "個を活かしながら、全体の調和を重んじる",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSPB",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6111246.0,
@@ -59,5 +83,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

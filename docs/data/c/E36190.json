@@ -16,6 +16,7 @@
   "tenure": 8.8,
   "salary": 9377000.0,
   "female_mgr": 10.5,
+  "male_leave": 110.6,
   "roe": 5.9,
   "equity_ratio": 1546.13,
   "revenue": 201676000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Sawai Group Vision 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ジェネリック医薬品を通じて、すべての人々の健康に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YITS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9377000.0,
@@ -51,6 +66,13 @@
    "top": 82,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 110.6,
+   "pos": 95,
+   "n": 40,
+   "top": 5,
+   "avg": 83.3
+  },
   "growth": {
    "value": 4.1,
    "pos": 31,
@@ -59,5 +81,35 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.8年",
+     "avg": "9.8年",
+     "pos": 48,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "938万円",
+     "avg": "855万円",
+     "pos": 71,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

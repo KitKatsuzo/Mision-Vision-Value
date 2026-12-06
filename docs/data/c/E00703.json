@@ -16,6 +16,7 @@
   "tenure": 15.7,
   "salary": 7419000.0,
   "female_mgr": 10.1,
+  "male_leave": 87.5,
   "roe": 0.9,
   "equity_ratio": 2433.56,
   "revenue": 73394000000.0,
@@ -23,12 +24,59 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Nissha Philosophy",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "事業機会の創出",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "リスクの低減",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "経営基盤の強化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ガバナンスの推進",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Diversity and Inclusion",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "私たちは世界に広がる多様な人材能力と情熱を結集し、継続的な技術の創出と経済",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "Customer is Our Priority私たちは、お客さま価値の最大化を追求します。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XS06",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7419000.0,
@@ -51,6 +99,13 @@
    "top": 46,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 87.5,
+   "pos": 59,
+   "n": 83,
+   "top": 41,
+   "avg": 77.4
+  },
   "growth": {
    "value": -35.0,
    "pos": 3,
@@ -59,5 +114,43 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "10.1%",
+     "avg": "11.7%",
+     "pos": 54,
+     "n": 92,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "87.5%",
+     "avg": "77.4%",
+     "pos": 59,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

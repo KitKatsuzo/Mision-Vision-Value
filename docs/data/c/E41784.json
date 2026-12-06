@@ -16,6 +16,7 @@
   "tenure": 3.5,
   "salary": 8794000.0,
   "female_mgr": 15.6,
+  "male_leave": 100.0,
   "roe": 43.1,
   "equity_ratio": 32.6,
   "revenue": 41446000000.0,
@@ -23,12 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "移動で人を幸せに。",
+    "kind": "ミッション",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "日本を動かす、社会インフラへ。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "次の時代をつくる",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YZFU",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8794000.0,
@@ -51,6 +73,13 @@
    "top": 44,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 393.1,
    "pos": 96,
@@ -59,5 +88,39 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.5年",
+     "avg": "7.3年",
+     "pos": 17,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "879万円",
+     "avg": "1,585万円",
+     "pos": 89,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

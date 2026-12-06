@@ -16,6 +16,7 @@
   "tenure": 17.6,
   "salary": 10122665.0,
   "female_mgr": 13.1,
+  "male_leave": 94.1,
   "roe": 23.9,
   "equity_ratio": 1167.25,
   "revenue": 3502971000000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "に共感し、自発的、主体的に働き貢献したいと思う意欲や愛着を表す指標。",
+    "kind": "パーパス",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YM3K",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10122665.0,
@@ -51,6 +61,13 @@
    "top": 6,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 94.1,
+   "pos": 72,
+   "n": 187,
+   "top": 28,
+   "avg": 77.9
+  },
   "growth": {
    "value": -2.3,
    "pos": 20,
@@ -59,5 +76,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

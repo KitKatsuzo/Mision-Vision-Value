@@ -16,6 +16,7 @@
   "tenure": 2.6,
   "salary": 6425000.0,
   "female_mgr": 21.1,
+  "male_leave": 100.0,
   "equity_ratio": 40.7,
   "revenue": 22657413000.0,
   "growth": 191.6
@@ -26,12 +27,27 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人とテクノロジーが調和する未来を創り、個の幸せと社会の発展に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "個のためのインフラになる",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XBLZ",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6425000.0,
@@ -54,6 +70,13 @@
    "top": 29,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 191.6,
    "pos": 89,
@@ -62,5 +85,39 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.6年",
+     "avg": "7.3年",
+     "pos": 5,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "642万円",
+     "avg": "1,585万円",
+     "pos": 46,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

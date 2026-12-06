@@ -16,6 +16,7 @@
   "tenure": 17.8,
   "salary": 8776664.0,
   "female_mgr": 0.6,
+  "male_leave": 36.4,
   "roe": 8.5,
   "equity_ratio": 44.1,
   "revenue": 104748000000.0,
@@ -23,12 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "品質と安全",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "内外一致 同心協力",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "すべてのステークホルダーの期待に応えられる企業",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHAB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8776664.0,
@@ -51,6 +73,13 @@
    "top": 94,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 36.4,
+   "pos": 15,
+   "n": 127,
+   "top": 85,
+   "avg": 71.1
+  },
   "growth": {
    "value": 17.5,
    "pos": 29,
@@ -59,5 +88,14 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

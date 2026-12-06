@@ -16,6 +16,7 @@
   "tenure": 15.71,
   "salary": 7796000.0,
   "female_mgr": 10.7,
+  "male_leave": 66.6,
   "roe": 31.2,
   "equity_ratio": 36.1,
   "revenue": 176191339000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "クオリティの追求",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "価値創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "コメ食のインフラ企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "市場や顧客のニーズの変化に対応するだけでなく、変化を自ら創造し、市場や顧客に対して新しい商品やサービスを提供していきます",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSQ8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7796000.0,
@@ -51,6 +79,13 @@
    "top": 33,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 66.6,
+   "pos": 41,
+   "n": 222,
+   "top": 59,
+   "avg": 69.6
+  },
   "growth": {
    "value": 63.4,
    "pos": 86,
@@ -59,5 +94,27 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "63.4%",
+     "avg": "41.8%",
+     "pos": 86,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

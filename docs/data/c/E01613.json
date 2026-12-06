@@ -16,6 +16,7 @@
   "tenure": 15.1,
   "salary": 6949736.0,
   "female_mgr": 2.3,
+  "male_leave": 58.7,
   "roe": 9.27,
   "equity_ratio": 44.9,
   "revenue": 349477000000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創造・奉仕・協力",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "Reaching new heights ～新たなステージへ～",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XQP3",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6949736.0,
@@ -51,6 +67,13 @@
    "top": 77,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 58.7,
+   "pos": 17,
+   "n": 179,
+   "top": 83,
+   "avg": 77.0
+  },
   "growth": {
    "value": 69.9,
    "pos": 89,
@@ -59,5 +82,27 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "69.9%",
+     "avg": "29.9%",
+     "pos": 89,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

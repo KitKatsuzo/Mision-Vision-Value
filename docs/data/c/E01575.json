@@ -16,6 +16,7 @@
   "tenure": 12.8,
   "salary": 9749814.0,
   "female_mgr": 3.0,
+  "male_leave": 70.0,
   "roe": 10.2,
   "equity_ratio": 51.2,
   "revenue": 745280000000.0,
@@ -27,12 +28,58 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "JGC's Purpose and Values",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Enhancing planetary health",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "JGC'ｓ Purpose and Values",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "挑戦の５年",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "BSP2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人と地球の健やかな未来づくりに貢献していく",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "BSP2025",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人財グランドデザイン2030",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEFQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9749814.0,
@@ -55,6 +102,13 @@
    "top": 53,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 70.0,
+   "pos": 41,
+   "n": 127,
+   "top": 59,
+   "avg": 71.1
+  },
   "growth": {
    "value": 74.0,
    "pos": 95,
@@ -63,5 +117,27 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "74%",
+     "avg": "32.1%",
+     "pos": 95,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

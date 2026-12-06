@@ -15,6 +15,7 @@
   "age": 41.1,
   "tenure": 18.1,
   "salary": 5841328.0,
+  "male_leave": 70.0,
   "roe": 6.2,
   "equity_ratio": 74.9,
   "revenue": 64436043000.0,
@@ -22,12 +23,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安定供給、安全の確保、天然ガスの普及拡大",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIW6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5841328.0,
@@ -43,6 +53,13 @@
    "top": 60,
    "avg": 15.7
   },
+  "male_leave": {
+   "value": 70.0,
+   "pos": 8,
+   "n": 25,
+   "top": 92,
+   "avg": 91.6
+  },
   "growth": {
    "value": 23.1,
    "pos": 28,
@@ -51,5 +68,10 @@
    "avg": 54.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

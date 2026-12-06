@@ -16,6 +16,7 @@
   "tenure": 17.7,
   "salary": 5740000.0,
   "female_mgr": 7.0,
+  "male_leave": 88.2,
   "roe": 5.6,
   "equity_ratio": 77.2,
   "revenue": 81308000000.0,
@@ -27,12 +28,35 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "映像を通じて豊かな未来社会を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "テクノロジーの可能性を追求し 映像を通じて 豊かな未来社会を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自由闊達で創造的に活躍できる企業文化",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEV1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5740000.0,
@@ -55,6 +79,13 @@
    "top": 30,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 88.2,
+   "pos": 65,
+   "n": 187,
+   "top": 35,
+   "avg": 77.9
+  },
   "growth": {
    "value": -6.3,
    "pos": 15,
@@ -63,5 +94,27 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-6.3%",
+     "avg": "47.8%",
+     "pos": 15,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

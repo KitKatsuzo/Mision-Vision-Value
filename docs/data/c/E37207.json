@@ -19,12 +19,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "成長を楽しむ",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "プロフェッショナルとして尊重する",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "持続可能な医療（Sustainable Medicine）の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "サイエンスと専門性の融合によって新たな医療を切り拓く",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "・常に社会的意義を考える",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z4GF",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8844000.0,
@@ -41,5 +74,14 @@
    "avg": 7.3
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

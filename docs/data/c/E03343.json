@@ -16,6 +16,7 @@
   "tenure": 14.7,
   "salary": 6312868.0,
   "female_mgr": 14.5,
+  "male_leave": 78.0,
   "roe": 9.1,
   "equity_ratio": 41.4,
   "revenue": 97764000000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "生活のよりどころ・最強の生活インフラを目指す",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "従業員の働き易い職場環境を絶えず整備する",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "身体安全",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "健康維持",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XAET",
   "end": "2025-09-20"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6312868.0,
@@ -51,6 +81,13 @@
    "top": 42,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 78.0,
+   "pos": 54,
+   "n": 266,
+   "top": 46,
+   "avg": 65.8
+  },
   "growth": {
    "value": 1.6,
    "pos": 19,
@@ -59,5 +96,43 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.7年",
+     "avg": "11.3年",
+     "pos": 74,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2025-09-20",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "631万円",
+     "avg": "577万円",
+     "pos": 74,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2025-09-20",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

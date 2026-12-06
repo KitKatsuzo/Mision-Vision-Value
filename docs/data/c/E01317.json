@@ -16,6 +16,7 @@
   "tenure": 20.3,
   "salary": 7296288.0,
   "female_mgr": 7.9,
+  "male_leave": 86.9,
   "roe": 1.3,
   "equity_ratio": 2312.94,
   "revenue": 1510704000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "LIXIL人権方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "LIXIL Behaviors（３つの行動）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "Zero Carbon and Circular Living（CO2ゼロと循環型の暮らし）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "資源の循環利用の促進",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業プロセス",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "インパクトの拡大",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD5L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7296288.0,
@@ -50,6 +83,13 @@
    "n": 71,
    "top": 11,
    "avg": 4.1
+  },
+  "male_leave": {
+   "value": 86.9,
+   "pos": 64,
+   "n": 73,
+   "top": 36,
+   "avg": 66.2
   },
   "growth": {
    "value": 5.7,

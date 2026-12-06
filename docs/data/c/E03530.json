@@ -16,6 +16,7 @@
   "tenure": 13.1,
   "salary": 8558000.0,
   "female_mgr": 22.2,
+  "male_leave": 95.0,
   "roe": 10.4,
   "equity_ratio": 5.0,
   "revenue": 774058000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "次世代の金融、共に築き切り拓く未来",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "構成要素",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "基本戦略",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "次世代金融",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "第４のメガバンクの中核",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "持続的な成長の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "SBI新生銀行グループ行動憲章",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDBB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8558000.0,
@@ -51,6 +94,13 @@
    "top": 27,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 95.0,
+   "pos": 7,
+   "n": 82,
+   "top": 93,
+   "avg": 102.3
+  },
   "growth": {
    "value": 107.3,
    "pos": 91,
@@ -59,5 +109,18 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

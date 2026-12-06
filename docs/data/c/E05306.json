@@ -16,6 +16,7 @@
   "tenure": 5.4,
   "salary": 5173000.0,
   "female_mgr": 21.4,
+  "male_leave": 0.0,
   "roe": 20.2,
   "equity_ratio": 60.0,
   "revenue": 43325923000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "子育て支援を通じて笑顔溢れる社会づくりに貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "未来(あす)を生きる力を培う",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "長期経営ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "・保育理念",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF75",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5173000.0,
@@ -51,6 +79,13 @@
    "top": 42,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 407,
+   "top": 97,
+   "avg": 69.3
+  },
   "growth": {
    "value": 26.0,
    "pos": 36,
@@ -59,5 +94,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

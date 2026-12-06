@@ -16,6 +16,7 @@
   "tenure": 1.9,
   "salary": 6443000.0,
   "female_mgr": 11.3,
+  "male_leave": 66.7,
   "roe": 8.0,
   "equity_ratio": 36.4,
   "revenue": 40399528000.0,
@@ -28,12 +29,42 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Introduction LOOP 人と企業の成長が循環する社会へ",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "Intelligence LOOP for X 知の循環を生み出し、企業変革を加速する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "先端技術とタレントの統合ソリューションプラットフォーマー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "in the loop 人と企業の成長が循環する社会へ",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZA18",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6443000.0,
@@ -56,6 +87,13 @@
    "top": 71,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 40,
+   "n": 407,
+   "top": 60,
+   "avg": 69.3
+  },
   "growth": {
    "value": 207.9,
    "pos": 92,
@@ -64,5 +102,31 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "207.9%",
+     "avg": "152%",
+     "pos": 92,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 15.9,
   "salary": 9389000.0,
   "female_mgr": 0.0,
+  "male_leave": 50.0,
   "roe": 13.1,
   "equity_ratio": 77.0,
   "revenue": 14903189000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "パーパス",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "スローガン",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ひたむきに防食技術を追求し、社会基盤の価値をまもり続けることにより、安全安心な日常を次代につなげます",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "いまある“価値”を次代へ！",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF2C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9389000.0,
@@ -51,6 +77,13 @@
    "top": 98,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 26,
+   "n": 127,
+   "top": 74,
+   "avg": 71.1
+  },
   "growth": {
    "value": 15.4,
    "pos": 26,
@@ -59,5 +92,14 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

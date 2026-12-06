@@ -16,6 +16,7 @@
   "tenure": 13.3,
   "salary": 6517563.0,
   "female_mgr": 40.0,
+  "male_leave": 69.2,
   "roe": 20.2,
   "equity_ratio": 63.3,
   "revenue": 39371101000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちはWaku-Wakuする未来創りに参加します",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y7D7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6517563.0,
@@ -51,6 +61,13 @@
    "top": 5,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 69.2,
+   "pos": 28,
+   "n": 377,
+   "top": 72,
+   "avg": 78.7
+  },
   "growth": {
    "value": 41.6,
    "pos": 47,
@@ -59,5 +76,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

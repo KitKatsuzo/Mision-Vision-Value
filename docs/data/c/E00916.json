@@ -16,6 +16,7 @@
   "tenure": 14.5,
   "salary": 6569000.0,
   "female_mgr": 0.6,
+  "male_leave": 8.6,
   "roe": 7.24,
   "equity_ratio": 85.1,
   "revenue": 109707000000.0,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "多くの顧客に利益と喜びを与え、社会に貢献することを最大の使命",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ5K",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6569000.0,
@@ -51,6 +62,13 @@
    "top": 97,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 8.6,
+   "pos": 4,
+   "n": 171,
+   "top": 96,
+   "avg": 78.6
+  },
   "growth": {
    "value": 24.3,
    "pos": 69,
@@ -59,5 +77,14 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

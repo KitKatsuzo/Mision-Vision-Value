@@ -16,6 +16,7 @@
   "tenure": 10.45,
   "salary": 5419000.0,
   "female_mgr": 7.3,
+  "male_leave": 37.5,
   "roe": 7.17,
   "equity_ratio": 59.46,
   "revenue": 58919000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "暮らしのお役立ち企業",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKSL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5419000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 84,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 37.5,
+   "pos": 17,
+   "n": 407,
+   "top": 83,
+   "avg": 69.3
   },
   "growth": {
    "value": 7.3,

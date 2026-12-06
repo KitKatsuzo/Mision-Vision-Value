@@ -15,6 +15,7 @@
   "age": 48.2,
   "tenure": 26.0,
   "salary": 9441140.0,
+  "male_leave": 100.0,
   "roe": 8.1,
   "equity_ratio": 91.0,
   "revenue": 32281157000.0,
@@ -22,12 +23,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業の安全を図り、経営の安定を図り、共に生活の向上を図る。そして、事業を通じて社会に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様お役立ち精神",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHFR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9441140.0,
@@ -43,6 +61,13 @@
    "top": 1,
    "avg": 15.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 179,
+   "top": 12,
+   "avg": 77.0
+  },
   "growth": {
    "value": 113.7,
    "pos": 98,
@@ -51,5 +76,14 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

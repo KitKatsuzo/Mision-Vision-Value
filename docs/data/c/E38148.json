@@ -16,6 +16,7 @@
   "tenure": 9.0,
   "salary": 6009000.0,
   "female_mgr": 4.5,
+  "male_leave": 104.0,
   "roe": 15.5,
   "equity_ratio": 42.2,
   "revenue": 87855000000.0,
@@ -27,12 +28,30 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "われわれは、創造・改革・挑戦の信念をもって、人間生活・産業・自然との共生を目指し、社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "事業の永続性を高め、環境創造企業として進化する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKY3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6009000.0,
@@ -55,6 +74,13 @@
    "top": 92,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 104.0,
+   "pos": 98,
+   "n": 407,
+   "top": 2,
+   "avg": 69.3
+  },
   "growth": {
    "value": 35.2,
    "pos": 45,
@@ -63,5 +89,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "35.2%",
+     "avg": "152%",
+     "pos": 45,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

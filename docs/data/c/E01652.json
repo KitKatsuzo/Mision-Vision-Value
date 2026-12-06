@@ -15,6 +15,7 @@
   "age": 41.4,
   "tenure": 13.4,
   "salary": 5781772.0,
+  "male_leave": 20.0,
   "roe": 5.8,
   "equity_ratio": 76.7,
   "revenue": 12715003000.0,
@@ -22,12 +23,30 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安全でより良き製品を作り、社会の繁栄と人々の幸福に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "に基づき、全社員が誠実な企業活動を行います。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUXN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5781772.0,
@@ -43,6 +62,13 @@
    "top": 77,
    "avg": 15.5
   },
+  "male_leave": {
+   "value": 20.0,
+   "pos": 3,
+   "n": 179,
+   "top": 97,
+   "avg": 77.0
+  },
   "growth": {
    "value": 34.4,
    "pos": 64,
@@ -51,5 +77,43 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.4年",
+     "avg": "15.5年",
+     "pos": 23,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "578万円",
+     "avg": "728万円",
+     "pos": 19,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

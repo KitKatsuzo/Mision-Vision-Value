@@ -16,6 +16,7 @@
   "tenure": 14.0,
   "salary": 5960000.0,
   "female_mgr": 4.3,
+  "male_leave": 23.1,
   "roe": 12.7,
   "equity_ratio": 65.9,
   "revenue": 26025002000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "従業員の幸せを追求すると共に、価値ある製品づくりに真心で挑み、世界の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "常にスピードを重視します。",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU8H",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5960000.0,
@@ -51,6 +69,13 @@
    "top": 41,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 23.1,
+   "pos": 17,
+   "n": 73,
+   "top": 83,
+   "avg": 66.2
+  },
   "growth": {
    "value": 32.6,
    "pos": 77,
@@ -59,5 +84,43 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14年",
+     "avg": "15.8年",
+     "pos": 21,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "596万円",
+     "avg": "642万円",
+     "pos": 37,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 22.8,
   "salary": 11235252.0,
   "female_mgr": 0.0,
+  "male_leave": 83.3,
   "roe": 7.8,
   "equity_ratio": 52.2,
   "revenue": 56659000000.0,
@@ -27,12 +28,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "橋梁、建築、沿岸構造物等の社会インフラの建設、保全・更新の事業を通じ、豊かな国土と明るい社会創りに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人権の尊重",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDPT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11235252.0,
@@ -55,6 +70,13 @@
    "top": 94,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 60,
+   "n": 73,
+   "top": 40,
+   "avg": 66.2
+  },
   "growth": {
    "value": -2.3,
    "pos": 10,
@@ -63,5 +85,10 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

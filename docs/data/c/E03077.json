@@ -16,6 +16,7 @@
   "tenure": 23.9,
   "salary": 5354359.0,
   "female_mgr": 5.1,
+  "male_leave": 100.0,
   "roe": 0.5,
   "equity_ratio": 70.3,
   "revenue": 81377000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業行動指針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "基本方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動基準",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y563",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5354359.0,
@@ -50,6 +68,13 @@
    "n": 289,
    "top": 80,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
   },
   "growth": {
    "value": -8.2,

@@ -16,18 +16,28 @@
   "tenure": 4.27,
   "salary": 7115000.0,
   "female_mgr": 14.8,
+  "male_leave": 82.0,
   "equity_ratio": -40.19,
   "revenue": 7795270000.0,
   "growth": -16.6
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "多様性を活かし、テクノロジーで世界を変える",
+    "kind": "ミッション",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XVZN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7115000.0,
@@ -50,6 +60,13 @@
    "top": 48,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 82.0,
+   "pos": 46,
+   "n": 377,
+   "top": 54,
+   "avg": 78.7
+  },
   "growth": {
    "value": -16.6,
    "pos": 8,
@@ -58,5 +75,35 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "14.8%",
+     "avg": "17.1%",
+     "pos": 52,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "82%",
+     "avg": "78.7%",
+     "pos": 46,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

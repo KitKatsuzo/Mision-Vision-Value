@@ -16,6 +16,7 @@
   "tenure": 17.5,
   "salary": 9198043.0,
   "female_mgr": 7.6,
+  "male_leave": 96.0,
   "roe": 7.3,
   "equity_ratio": 31.2,
   "revenue": 1203506000000.0,
@@ -27,12 +28,55 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安心・快適",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人の尊重",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人権の尊重に関する基本理念",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "人権の尊重に関する基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ビジネスと人権に関する指導原則",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "（私たちは何を大切に考えるのか）お客様原点すべてはお客様のために。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠実誠実であり続けることから、私たちへの信頼が生まれます。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCBL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9198043.0,
@@ -55,6 +99,13 @@
    "top": 31,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 96.0,
+   "pos": 60,
+   "n": 58,
+   "top": 40,
+   "avg": 77.8
+  },
   "growth": {
    "value": 61.3,
    "pos": 88,
@@ -63,5 +114,10 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

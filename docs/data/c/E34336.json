@@ -16,6 +16,7 @@
   "tenure": 3.8,
   "salary": 5267000.0,
   "female_mgr": 5.4,
+  "male_leave": 50.0,
   "roe": 23.4,
   "equity_ratio": 47.0,
   "revenue": 35878100000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "シアワセを、自分から。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "元気と笑顔と〇〇で、シアワセを届ける。",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XHK4",
   "end": "2025-10-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5267000.0,
@@ -50,6 +63,13 @@
    "n": 289,
    "top": 78,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 29,
+   "n": 266,
+   "top": 71,
+   "avg": 65.8
   },
   "growth": {
    "value": 166.3,

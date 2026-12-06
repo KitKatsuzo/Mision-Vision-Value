@@ -15,6 +15,7 @@
   "age": 39.1,
   "tenure": 3.6,
   "salary": 10315000.0,
+  "male_leave": 69.2,
   "roe": 5.7,
   "equity_ratio": 54.2,
   "revenue": 8148088000.0,
@@ -22,12 +23,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ヒトの進化を共創する",
+    "kind": "ミッション",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "ヒトが楽しむ力が躍動する社会",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "共創・創造のプロとして、進化を担う",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "一流であれ",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y69Y",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10315000.0,
@@ -43,6 +73,13 @@
    "top": 83,
    "avg": 7.5
   },
+  "male_leave": {
+   "value": 69.2,
+   "pos": 44,
+   "n": 407,
+   "top": 56,
+   "avg": 69.3
+  },
   "growth": {
    "value": 38.0,
    "pos": 47,
@@ -51,5 +88,31 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38%",
+     "avg": "152%",
+     "pos": 47,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

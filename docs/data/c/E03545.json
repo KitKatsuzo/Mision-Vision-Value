@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 7726000.0,
   "female_mgr": 21.3,
+  "male_leave": 98.2,
   "roe": 8.53,
   "equity_ratio": 6.6,
   "revenue": 211208000000.0,
@@ -27,12 +28,38 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域の繁栄を願い、地域社会に奉仕する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Vision 2030",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "なりたい姿",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人材戦略",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAM0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7726000.0,
@@ -55,6 +82,13 @@
    "top": 29,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 98.2,
+   "pos": 18,
+   "n": 82,
+   "top": 82,
+   "avg": 102.3
+  },
   "growth": {
    "value": 78.7,
    "pos": 78,
@@ -63,5 +97,14 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

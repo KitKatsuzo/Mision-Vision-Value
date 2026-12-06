@@ -15,6 +15,7 @@
   "age": 44.0,
   "tenure": 14.0,
   "salary": 5449000.0,
+  "male_leave": 83.3,
   "roe": 3.4,
   "equity_ratio": 60.8,
   "revenue": 14620266000.0,
@@ -22,12 +23,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "食と食の文化を通じてお客様に満足と幸せを提供する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "“おいしい”で世界をつなぐ",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC0N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5449000.0,
@@ -43,6 +59,13 @@
    "top": 61,
    "avg": 14.4
   },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 38,
+   "n": 115,
+   "top": 62,
+   "avg": 81.6
+  },
   "growth": {
    "value": -5.4,
    "pos": 3,
@@ -51,5 +74,39 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14年",
+     "avg": "14.4年",
+     "pos": 39,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "545万円",
+     "avg": "7,788万円",
+     "pos": 27,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

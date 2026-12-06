@@ -16,6 +16,7 @@
   "tenure": 18.5,
   "salary": 11883541.0,
   "female_mgr": 2.2,
+  "male_leave": 110.0,
   "roe": 4.3,
   "equity_ratio": 37.6,
   "revenue": 1182260000000.0,
@@ -23,12 +24,56 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人々の求めるエネルギーを不断に提供し、日本と世界の持続可能な発展に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "よりょく",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "エネルギー供給",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "気候変動対応",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人の尊重",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "CO2フリー電源の拡大",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "電源のゼロエミッション化",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "電力ネットワークの安定化・増強",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YISC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11883541.0,
@@ -51,6 +96,13 @@
    "top": 89,
    "avg": 7.0
   },
+  "male_leave": {
+   "value": 110.0,
+   "pos": 100,
+   "n": 25,
+   "top": 1,
+   "avg": 91.6
+  },
   "growth": {
    "value": 9.0,
    "pos": 4,
@@ -59,5 +111,10 @@
    "avg": 54.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

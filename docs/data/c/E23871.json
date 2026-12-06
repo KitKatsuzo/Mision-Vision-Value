@@ -16,6 +16,7 @@
   "tenure": 4.4,
   "salary": 5246000.0,
   "female_mgr": 12.2,
+  "male_leave": 57.1,
   "roe": 22.0,
   "equity_ratio": 31.2,
   "revenue": 51380632000.0,
@@ -27,12 +28,51 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "教育ＩＣＴ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "企業・自治体ＤＸ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ＦＡロボット",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人と社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "映像＆ＩＴ事業",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "映像＆ＩＴ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ロボティクス",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLV9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5246000.0,
@@ -55,6 +95,13 @@
    "top": 8,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 57.1,
+   "pos": 17,
+   "n": 187,
+   "top": 83,
+   "avg": 77.9
+  },
   "growth": {
    "value": 48.8,
    "pos": 88,
@@ -63,5 +110,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

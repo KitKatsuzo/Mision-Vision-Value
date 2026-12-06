@@ -16,6 +16,7 @@
   "tenure": 5.6,
   "salary": 5093803.0,
   "female_mgr": 19.7,
+  "male_leave": 90.0,
   "roe": 22.6,
   "equity_ratio": 35.0,
   "revenue": 52651000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "おいしさの中心、安心の先頭へ。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "高品質で安全・安心な飲料・食品を安定的に供給することを通じて、消費者の生活インフラを継続的に支える社会的責任を果たす",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "働く意義",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIP0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5093803.0,
@@ -51,6 +74,13 @@
    "top": 12,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 48,
+   "n": 115,
+   "top": 52,
+   "avg": 81.6
+  },
   "growth": {
    "value": 107.4,
    "pos": 98,
@@ -59,5 +89,14 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 6934000.0,
   "female_mgr": 1.7,
+  "male_leave": 80.7,
   "roe": 9.32,
   "equity_ratio": 53.69,
   "revenue": 61186000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "東京計器ビジョン2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "基盤強化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ経営",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ方針",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YMS0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6934000.0,
@@ -50,6 +73,13 @@
    "n": 42,
    "top": 93,
    "avg": 12.7
+  },
+  "male_leave": {
+   "value": 80.7,
+   "pos": 32,
+   "n": 41,
+   "top": 68,
+   "avg": 84.2
   },
   "growth": {
    "value": 47.4,

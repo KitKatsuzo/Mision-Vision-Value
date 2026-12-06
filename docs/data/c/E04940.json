@@ -16,6 +16,7 @@
   "tenure": 16.6,
   "salary": 5876385.0,
   "female_mgr": 11.1,
+  "male_leave": 80.0,
   "roe": 6.7,
   "equity_ratio": 78.3,
   "revenue": 30308366000.0,
@@ -27,12 +28,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "顧客企業と生活者のよい関係づくりをトータルサポート",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIWH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5876385.0,
@@ -55,6 +65,13 @@
    "top": 72,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 407,
+   "top": 44,
+   "avg": 69.3
+  },
   "growth": {
    "value": 8.3,
    "pos": 20,
@@ -63,5 +80,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 5.3,
   "salary": 8598000.0,
   "female_mgr": 16.3,
+  "male_leave": 73.8,
   "roe": 14.9,
   "equity_ratio": 944.36,
   "revenue": 167483000000.0,
@@ -27,12 +28,31 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "研修と教育を通じた人材開発",
+    "kind": "パーパス",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "のビジュアルイメージ ）",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z35K",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8598000.0,
@@ -55,6 +75,13 @@
    "top": 56,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 73.8,
+   "pos": 48,
+   "n": 407,
+   "top": 52,
+   "avg": 69.3
+  },
   "growth": {
    "value": 12.7,
    "pos": 23,
@@ -63,5 +90,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

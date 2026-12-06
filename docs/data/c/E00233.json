@@ -16,6 +16,7 @@
   "tenure": 17.9,
   "salary": 7747438.0,
   "female_mgr": 7.0,
+  "male_leave": 78.6,
   "roe": 12.2,
   "equity_ratio": 59.2,
   "revenue": 61719065000.0,
@@ -27,12 +28,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "総合たてものサービス企業",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "LIVZON DREAM 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "建物に命を吹き込む",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIC7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7747438.0,
@@ -54,6 +72,13 @@
    "n": 129,
    "top": 13,
    "avg": 4.6
+  },
+  "male_leave": {
+   "value": 78.6,
+   "pos": 55,
+   "n": 127,
+   "top": 45,
+   "avg": 71.1
   },
   "growth": {
    "value": 25.6,

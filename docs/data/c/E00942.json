@@ -16,6 +16,7 @@
   "tenure": 13.8,
   "salary": 8505000.0,
   "female_mgr": 31.0,
+  "male_leave": 92.3,
   "roe": 12.1,
   "equity_ratio": 62.1,
   "revenue": 343725000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Well-being",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ロートグループコンプライアンス行動指針",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE5N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8505000.0,
@@ -50,6 +63,13 @@
    "n": 46,
    "top": 4,
    "avg": 17.6
+  },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 56,
+   "n": 40,
+   "top": 44,
+   "avg": 83.3
   },
   "growth": {
    "value": 72.2,

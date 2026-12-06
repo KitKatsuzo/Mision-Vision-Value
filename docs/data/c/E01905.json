@@ -16,6 +16,7 @@
   "tenure": 15.9,
   "salary": 8575000.0,
   "female_mgr": 6.3,
+  "male_leave": 88.0,
   "roe": 15.7,
   "equity_ratio": 59.9,
   "revenue": 179353000000.0,
@@ -23,12 +24,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ビジョン2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "最先端テクノロジーに挑戦するお客様とイノベーションを共創する、グローバルリーダー*になる",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "最先端テクノロジーに挑戦するお客様とイノベーションを共創する、グローバルリーダーになる",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "YOKOGUSHI 2.0",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Evolving Growth 2.0 -A New Horizon-",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIDD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8575000.0,
@@ -51,6 +85,13 @@
    "top": 37,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 88.0,
+   "pos": 64,
+   "n": 187,
+   "top": 36,
+   "avg": 77.9
+  },
   "growth": {
    "value": 29.6,
    "pos": 63,
@@ -59,5 +100,27 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "29.6%",
+     "avg": "47.8%",
+     "pos": 63,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

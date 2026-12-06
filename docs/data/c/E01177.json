@@ -16,18 +16,50 @@
   "tenure": 17.3,
   "salary": 4494000.0,
   "female_mgr": 0.0,
+  "male_leave": 66.7,
   "equity_ratio": 21.2,
   "revenue": 4982780000.0,
   "growth": 2.5
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人にやさしい快適な生活環境づくりに貢献します。そして、独創性と活力ある人材で、小さな巨人をめざします。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様が満足する商品とは何か",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "100期へ向けて新たな時代への挑戦 Challenge of a new era",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人にやさしい快適な生活環境づくりに貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJHR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4494000.0,
@@ -50,6 +82,13 @@
    "top": 98,
    "avg": 5.4
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 39,
+   "n": 43,
+   "top": 61,
+   "avg": 74.6
+  },
   "growth": {
    "value": 2.5,
    "pos": 14,
@@ -58,5 +97,35 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "2.5%",
+     "avg": "22.4%",
+     "pos": 14,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

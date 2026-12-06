@@ -16,6 +16,7 @@
   "tenure": 18.1,
   "salary": 8347789.0,
   "female_mgr": 3.7,
+  "male_leave": 80.2,
   "roe": 1.4,
   "equity_ratio": 1166.8,
   "revenue": 2534203000000.0,
@@ -27,12 +28,67 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ART for Human Possibilities～人はもっと幸せになれる～",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "コア事業の競争力を高め、人の可能性を拡げる新技術を獲得し、人の悦びと環境が共生する社会をヤマハ発動機らしい挑戦で実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Challenge & Growth 多様な社員にチャレンジの機会を！ヤマハ発動機らしいチャレンジで個人と会社の成長を！",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "顧客の期待を超える価値の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "仕事をする自分に誇りが持てる企業風土の実現",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "グローバルリスク・コンプライアンス経営委員会",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "モビリティの楽しさ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "感動創造企業",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRTH",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8347789.0,
@@ -55,6 +111,13 @@
    "top": 50,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 80.2,
+   "pos": 59,
+   "n": 72,
+   "top": 41,
+   "avg": 73.4
+  },
   "growth": {
    "value": 39.8,
    "pos": 62,
@@ -63,5 +126,64 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.1年",
+     "avg": "16.7年",
+     "pos": 69,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "835万円",
+     "avg": "8,874万円",
+     "pos": 88,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.8%",
+     "avg": "42.2%",
+     "pos": 62,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 8242752.0,
   "female_mgr": 6.8,
+  "male_leave": 93.8,
   "roe": 6.4,
   "equity_ratio": 52.0,
   "revenue": 811638000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "カガクでネガイをカナエル会社－カネカ",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "実験カンパニー",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "Value Creating Company",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ＥＳＧ憲章",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人と、技術の創造的融合により未来を切り拓く価値を共創し、地球環境とゆたかな暮らしに貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "の推進）地域に根差した事業展開を可能にするグローバルネットワークが強みです。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIFD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8242752.0,
@@ -51,6 +89,13 @@
    "top": 47,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 93.8,
+   "pos": 65,
+   "n": 171,
+   "top": 35,
+   "avg": 78.6
+  },
   "growth": {
    "value": 17.4,
    "pos": 48,
@@ -59,5 +104,27 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.4%",
+     "avg": "30.5%",
+     "pos": 48,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

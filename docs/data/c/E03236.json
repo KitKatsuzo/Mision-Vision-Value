@@ -16,6 +16,7 @@
   "tenure": 14.5,
   "salary": 4691656.0,
   "female_mgr": 8.6,
+  "male_leave": 2.8,
   "roe": -3.7,
   "equity_ratio": 35.2,
   "revenue": 73193000000.0,
@@ -27,12 +28,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様の喜びが私たちの喜びです",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様に喜びと満足を提供し、社員自ら改善、改革、成長しながら社会に必要とされ、貢献し続ける競争力No.1の企業を目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "メンタル",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDD5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4691656.0,
@@ -55,6 +78,13 @@
    "top": 65,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 2.8,
+   "pos": 12,
+   "n": 266,
+   "top": 88,
+   "avg": 65.8
+  },
   "growth": {
    "value": 8.9,
    "pos": 27,
@@ -63,5 +93,43 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.5年",
+     "avg": "11.3年",
+     "pos": 73,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "469万円",
+     "avg": "577万円",
+     "pos": 23,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 18.2,
   "salary": 6661745.0,
   "female_mgr": 4.2,
+  "male_leave": 38.9,
   "roe": 4.5,
   "equity_ratio": 34.3,
   "revenue": 259154000000.0,
@@ -27,12 +28,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "成長と進化",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "樹とともに、人と暮らしをつなぎ、はぐくみ、彩りある未来をつくります",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "及び雇用形態等による無意識の偏見や思い込みにとらわれることなく、お互いの考え方や",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI3N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6661745.0,
@@ -55,6 +78,13 @@
    "top": 68,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 38.9,
+   "pos": 17,
+   "n": 222,
+   "top": 83,
+   "avg": 69.6
+  },
   "growth": {
    "value": 12.9,
    "pos": 29,
@@ -63,5 +93,18 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

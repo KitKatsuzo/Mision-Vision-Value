@@ -22,12 +22,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Matching, Change your business",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "テクノロジーで世界の雇用にもっとも貢献する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "顧客が目的を達成し、心から満足するサービスを目指す",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSOH",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7000000.0,
@@ -51,5 +70,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

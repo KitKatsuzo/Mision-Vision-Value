@@ -15,6 +15,7 @@
   "age": 47.1,
   "tenure": 21.0,
   "salary": 5100215.0,
+  "male_leave": 50.0,
   "roe": 1.9,
   "equity_ratio": 34.0,
   "revenue": 37199649000.0,
@@ -22,12 +23,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "日本一質の高いスーパーマーケットをめざします",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "日本一質の高いスーパーマーケットを目指す",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6GL",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5100215.0,
@@ -42,6 +55,13 @@
    "n": 312,
    "top": 5,
    "avg": 11.3
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 29,
+   "n": 266,
+   "top": 71,
+   "avg": 65.8
   },
   "growth": {
    "value": -4.5,

@@ -23,12 +23,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべてのことが信頼を築くものでなければならない。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Kind to the Earth（地球に優しく）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Q・U・I・C・K",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界に通じる技術、営業、経営を目指したい",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZKC0",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6443273.0,
@@ -59,5 +83,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

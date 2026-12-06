@@ -16,6 +16,7 @@
   "tenure": 12.8,
   "salary": 5420533.0,
   "female_mgr": 3.2,
+  "male_leave": 50.0,
   "roe": 33.6,
   "equity_ratio": 25.9,
   "revenue": 19383783000.0,
@@ -25,19 +26,22 @@
  "mvv": {
   "words": [
    {
-    "text": "当社の活動する現場は、人と人との接点の場であり、お客様、仲間、社会それぞれへの思いを大切に活動してまいります。",
+    "text": "想う(感情をこめて思う)",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "、行動基準/",
     "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
+    "themes": []
    }
   ],
   "by": "rule",
+  "v": 2,
   "doc": "S100YE1C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5420533.0,
@@ -60,6 +64,13 @@
    "top": 95,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 14,
+   "n": 377,
+   "top": 86,
+   "avg": 78.7
+  },
   "growth": {
    "value": 39.6,
    "pos": 46,
@@ -68,14 +79,5 @@
    "avg": 483.0
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

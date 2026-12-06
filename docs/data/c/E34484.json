@@ -16,6 +16,7 @@
   "tenure": 4.6,
   "salary": 5995894.0,
   "female_mgr": 14.3,
+  "male_leave": 66.7,
   "roe": 39.4,
   "equity_ratio": 13.6,
   "revenue": 15731198000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "全てがWINの世界を創る",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Win-Winの5つの約束",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Smart Marketing for Your Life",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "すべての人に価値ある体験を創りつづける",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "Smart Marketing For Your Life",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTO4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5995894.0,
@@ -50,6 +78,13 @@
    "n": 444,
    "top": 61,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 40,
+   "n": 407,
+   "top": 60,
+   "avg": 69.3
   },
   "growth": {
    "value": 34.7,

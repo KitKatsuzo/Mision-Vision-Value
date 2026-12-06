@@ -16,6 +16,7 @@
   "tenure": 12.6,
   "salary": 5296000.0,
   "female_mgr": 0.0,
+  "male_leave": 84.6,
   "roe": 6.2,
   "equity_ratio": 68.9,
   "revenue": 32697622000.0,
@@ -27,12 +28,22 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "のもとで自らの役割を再定義し、グループとしての総合力を最大限に発揮し、持続的な成長",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YII7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5296000.0,
@@ -55,6 +66,13 @@
    "top": 97,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 84.6,
+   "pos": 60,
+   "n": 222,
+   "top": 40,
+   "avg": 69.6
+  },
   "growth": {
    "value": 23.4,
    "pos": 51,
@@ -63,5 +81,14 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

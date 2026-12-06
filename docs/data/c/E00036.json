@@ -16,6 +16,7 @@
   "tenure": 17.5,
   "salary": 8098633.0,
   "female_mgr": 2.6,
+  "male_leave": 82.4,
   "roe": 9.4,
   "equity_ratio": 50.7,
   "revenue": 209717000000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "総合資源会社",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "日鉄鉱業グループは、豊かな未来社会づくりに貢献するとともに、社員一人一人が生き生きと誇りを持って働ける企業を目指します",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI8I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8098633.0,
@@ -48,6 +64,10 @@
    "value": 2.6,
    "n": 3
   },
+  "male_leave": {
+   "value": 82.4,
+   "n": 4
+  },
   "growth": {
    "value": 40.7,
    "pos": 75,
@@ -56,5 +76,39 @@
    "avg": 36.2
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.5年",
+     "avg": "15.9年",
+     "pos": 75,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "810万円",
+     "avg": "912万円",
+     "pos": 50,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

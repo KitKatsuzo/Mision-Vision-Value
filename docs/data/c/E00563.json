@@ -16,6 +16,7 @@
   "tenure": 21.3,
   "salary": 4707000.0,
   "female_mgr": 10.7,
+  "male_leave": 100.0,
   "roe": 2.7,
   "equity_ratio": 52.9,
   "revenue": 13783753000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは、ひとびとの生活をより楽しく、快適にすることをサポートします。",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJEV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4707000.0,
@@ -50,6 +58,13 @@
    "n": 38,
    "top": 46,
    "avg": 14.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 32,
+   "top": 18,
+   "avg": 78.6
   },
   "growth": {
    "value": 23.7,

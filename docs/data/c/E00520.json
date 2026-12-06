@@ -16,6 +16,7 @@
   "tenure": 19.1,
   "salary": 6522406.0,
   "female_mgr": 6.0,
+  "male_leave": 85.7,
   "roe": 0.4,
   "equity_ratio": 72.8,
   "revenue": 130918000000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創りかえる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "社会的利益と経済的利益の両立を基本に、資源循環モデルをグローバルに展開する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "独自技術の掛け合わせで、より良い環境と快適な暮らしに貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "革新的な“バイオマテリアル×デバイス”の提供により、明るい未来を描く",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGEM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6522406.0,
@@ -51,6 +81,13 @@
    "top": 73,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 45,
+   "n": 32,
+   "top": 55,
+   "avg": 78.6
+  },
   "growth": {
    "value": 5.3,
    "pos": 37,
@@ -59,5 +96,27 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.3%",
+     "avg": "900.8%",
+     "pos": 37,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

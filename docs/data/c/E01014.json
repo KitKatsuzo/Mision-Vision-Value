@@ -22,12 +22,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "快適でより豊かな社会づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "グッドマインド",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "グッドパートナー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "グッドテクノ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "迅速に対応する",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGAU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7604000.0,
@@ -51,5 +82,14 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

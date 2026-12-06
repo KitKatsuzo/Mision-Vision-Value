@@ -16,6 +16,7 @@
   "tenure": 17.7,
   "salary": 7587846.0,
   "female_mgr": 11.8,
+  "male_leave": 100.0,
   "roe": 5.0,
   "equity_ratio": 43.0,
   "revenue": 502339000000.0,
@@ -23,12 +24,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "挑戦と変革。地球と人びとの未来を創る。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "環境負荷への認識と配慮",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "コンプライアンスの徹底",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "公正かつ透明な取引",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "地球環境にやさしい製品やサービスを提供し、すべての人びとにとって安心・安全な社会を誠実に実現",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT05",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7587846.0,
@@ -51,6 +87,13 @@
    "top": 11,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": -1.6,
    "pos": 20,
@@ -59,5 +102,31 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-1.6%",
+     "avg": "47.8%",
+     "pos": 20,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

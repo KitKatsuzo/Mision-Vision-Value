@@ -16,6 +16,7 @@
   "tenure": 9.6,
   "salary": 6034616.0,
   "female_mgr": 8.3,
+  "male_leave": 100.0,
   "roe": 12.6,
   "equity_ratio": 36.5,
   "revenue": 26828000000.0,
@@ -29,12 +30,47 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "確かな技術にまごころこめて ～人と技術を磨き、新たな顧客価値を創出する～",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "サステナブルな社会の実現",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "従来にはない新しい製品やサービスの創出",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "新しい市場への参入および新しい販売先や顧客の獲得",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自社だけでなく他と協力して新たな分野への進出",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDDF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6034616.0,
@@ -57,6 +93,13 @@
    "top": 10,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 92,
+   "n": 72,
+   "top": 8,
+   "avg": 73.4
+  },
   "growth": {
    "value": 40.1,
    "pos": 64,
@@ -65,5 +108,18 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

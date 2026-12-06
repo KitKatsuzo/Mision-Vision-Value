@@ -16,6 +16,7 @@
   "tenure": 5.4,
   "salary": 6360000.0,
   "female_mgr": 13.0,
+  "male_leave": 100.0,
   "roe": 24.9,
   "equity_ratio": 89.3,
   "revenue": 4068430000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Commerce OS for the Agent Era",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "Build the Invisible Engine",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "コマースに熱狂を。Love Commerce.",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YRYV",
   "end": "2026-04-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6360000.0,
@@ -50,6 +68,13 @@
    "n": 425,
    "top": 56,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
   },
   "growth": {
    "value": 60.4,

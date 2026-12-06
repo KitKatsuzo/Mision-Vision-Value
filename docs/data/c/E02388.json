@@ -16,6 +16,7 @@
   "tenure": 19.4,
   "salary": 6844000.0,
   "female_mgr": 6.2,
+  "male_leave": 100.0,
   "roe": 7.9,
   "equity_ratio": 84.4,
   "revenue": 115116000000.0,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "従業員同士の多様性を認め、相手に寄り添う気持ちを持ち、協力し合える職場づくり",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE3Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6844000.0,
@@ -51,6 +62,13 @@
    "top": 51,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
+  },
   "growth": {
    "value": 24.3,
    "pos": 69,
@@ -59,5 +77,64 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.4年",
+     "avg": "15年",
+     "pos": 91,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "684万円",
+     "avg": "719万円",
+     "pos": 41,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.2%",
+     "avg": "9.9%",
+     "pos": 49,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "78.6%",
+     "pos": 84,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

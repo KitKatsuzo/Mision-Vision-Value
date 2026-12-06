@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 114.0,
   "female_mgr": 11.8,
+  "male_leave": 100.0,
   "roe": 9.2,
   "equity_ratio": 9.3,
   "revenue": 169118000000.0,
@@ -20,12 +21,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Try ＆ Discover（挑戦と発見）による価値の創造を通じて、人と社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "“Try & Discover”を、ひとつの力に。ひとりの安心から、社会の成長へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "Try & Discover 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "３つの基本方針",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Try＆Discover（挑戦と発見）による価値の創造を通じて、人と社会に貢献するグループを目指します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "の多様化",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y9UP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 11.8,
@@ -33,6 +77,13 @@
    "n": 15,
    "top": 79,
    "avg": 21.8
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 15,
+   "top": 14,
+   "avg": 73.3
   },
   "growth": {
    "value": 28.1,
@@ -42,5 +93,60 @@
    "avg": 36.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.1%",
+     "avg": "36.2%",
+     "pos": 18,
+     "n": 12,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.8%",
+     "avg": "21.8%",
+     "pos": 21,
+     "n": 15,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "73.3%",
+     "pos": 86,
+     "n": 15,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 4.2,
   "salary": 7762746.0,
   "female_mgr": 12.5,
+  "male_leave": 83.3,
   "roe": 9.2,
   "equity_ratio": 43.8,
   "revenue": 4393663000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "To make creating simple and enjoyable－創造を易しく楽しくする－",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH55",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7762746.0,
@@ -51,6 +61,13 @@
    "top": 67,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 59,
+   "n": 407,
+   "top": 41,
+   "avg": 69.3
+  },
   "growth": {
    "value": 88.7,
    "pos": 73,
@@ -59,5 +76,23 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "88.7%",
+     "avg": "152%",
+     "pos": 73,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 16.3,
   "salary": 7037000.0,
   "female_mgr": 6.6,
+  "male_leave": 100.0,
   "roe": 5.7,
   "equity_ratio": 34.7,
   "revenue": 35552000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "開拓者精神",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "新製品・新技術の立ち上げによるお客様満足を通じた利益の最大化",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDU9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7037000.0,
@@ -51,6 +66,13 @@
    "top": 35,
    "avg": 5.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 22,
+   "top": 14,
+   "avg": 76.5
+  },
   "growth": {
    "value": 8.4,
    "pos": 17,
@@ -59,5 +81,10 @@
    "avg": 12.9
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

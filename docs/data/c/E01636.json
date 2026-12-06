@@ -16,6 +16,7 @@
   "tenure": 13.1,
   "salary": 7014610.0,
   "female_mgr": 3.4,
+  "male_leave": 96.8,
   "roe": 10.24,
   "equity_ratio": 50.0,
   "revenue": 92927000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "金銭の赤字は出しても信用の赤字は出すな",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "私たちはポンプを愛し、世界によりよい変化を生み出すために、進化し続けます。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Beyond 110",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営理念",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動指針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "EVOLUTION",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "私たちはポンプを愛し、世界によりよい変化を生みだすために、進化し続けます",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDRV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7014610.0,
@@ -50,6 +88,13 @@
    "n": 172,
    "top": 58,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 96.8,
+   "pos": 74,
+   "n": 179,
+   "top": 26,
+   "avg": 77.0
   },
   "growth": {
    "value": 77.9,

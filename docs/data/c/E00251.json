@@ -16,6 +16,7 @@
   "tenure": 15.4,
   "salary": 7048277.0,
   "female_mgr": 2.3,
+  "male_leave": 25.0,
   "roe": 15.82,
   "equity_ratio": 48.9,
   "revenue": 50855693000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "信頼と技術で社会に貢献し、社員と家族が誇りと満足感を持てる“働きたい”企業",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "すべてのことに誠実に よりよい仕事をしよう",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDA3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7048277.0,
@@ -51,6 +69,13 @@
    "top": 66,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 25.0,
+   "pos": 10,
+   "n": 127,
+   "top": 90,
+   "avg": 71.1
+  },
   "growth": {
    "value": 30.9,
    "pos": 55,
@@ -59,5 +84,43 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.4年",
+     "avg": "14.5年",
+     "pos": 47,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "705万円",
+     "avg": "4,968,104万円",
+     "pos": 32,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

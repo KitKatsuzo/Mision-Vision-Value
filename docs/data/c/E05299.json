@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 8494179.0,
   "female_mgr": 2.4,
+  "male_leave": 86.6,
   "roe": 8.0,
   "equity_ratio": 81.2,
   "revenue": 24854337000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "健全な水と環境を次世代に引き継ぐ",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "くらしの安全・健康・快適",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域と環境",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "水と環境のインフラ",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "水と環境のオペレーションカンパニー",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "成長し合える魅力的な職場をともにつくる",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XV5A",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8494179.0,
@@ -51,6 +98,13 @@
    "top": 96,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 86.6,
+   "pos": 62,
+   "n": 407,
+   "top": 38,
+   "avg": 69.3
+  },
   "growth": {
    "value": 28.7,
    "pos": 39,
@@ -59,5 +113,51 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15年",
+     "avg": "7.5年",
+     "pos": 94,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "849万円",
+     "avg": "3,885万円",
+     "pos": 90,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

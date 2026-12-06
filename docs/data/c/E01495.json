@@ -16,6 +16,7 @@
   "tenure": 19.8,
   "salary": 8326000.0,
   "female_mgr": 3.4,
+  "male_leave": 85.0,
   "roe": 7.0,
   "equity_ratio": 83.5,
   "revenue": 180642000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "半導体後工程チェーンにおけるＦＡブランドとして業界No.1へ",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKAW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8326000.0,
@@ -50,6 +58,13 @@
    "n": 172,
    "top": 58,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 85.0,
+   "pos": 52,
+   "n": 179,
+   "top": 48,
+   "avg": 77.0
   },
   "growth": {
    "value": 21.9,

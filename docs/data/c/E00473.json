@@ -16,6 +16,7 @@
   "tenure": 9.5,
   "salary": 5898000.0,
   "female_mgr": 10.7,
+  "male_leave": 75.0,
   "roe": 11.3,
   "equity_ratio": 52.9,
   "revenue": 61974000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "おいしさと楽しさ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE21",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5898000.0,
@@ -50,6 +58,13 @@
    "n": 115,
    "top": 48,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 31,
+   "n": 115,
+   "top": 69,
+   "avg": 81.6
   },
   "growth": {
    "value": 27.4,

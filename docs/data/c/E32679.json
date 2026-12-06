@@ -16,6 +16,7 @@
   "tenure": 13.4,
   "salary": 6399403.0,
   "female_mgr": 6.4,
+  "male_leave": 148.7,
   "roe": 9.6,
   "equity_ratio": 40.4,
   "revenue": 500393000000.0,
@@ -23,12 +24,61 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "わたしたちの夢",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "おこない",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "九州の元気を、世界へ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安全を最優先し、お客さま視点で考え、安心で快適な毎日と “わくわく”するときをつくる。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "健全な企業運営",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "環境と調和した事業展開",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "ＥＳＧ戦略委員会",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "わたしたちの夢を実現するためのＪＲ九州の人材戦略",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6HR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6399403.0,
@@ -51,6 +101,13 @@
    "top": 47,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 148.7,
+   "pos": 100,
+   "n": 58,
+   "top": 1,
+   "avg": 77.8
+  },
   "growth": {
    "value": 51.9,
    "pos": 82,
@@ -59,5 +116,22 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

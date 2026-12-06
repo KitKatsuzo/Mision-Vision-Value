@@ -16,6 +16,7 @@
   "tenure": 16.9,
   "salary": 5162000.0,
   "female_mgr": 14.5,
+  "male_leave": 100.0,
   "roe": -55.3,
   "equity_ratio": 968.15,
   "revenue": 69837000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "精密加工",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "精密加工の力で世界を動かす",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "精密の力で世界を動かす",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTLM",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5162000.0,
@@ -50,6 +68,13 @@
    "n": 172,
    "top": 6,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 179,
+   "top": 12,
+   "avg": 77.0
   },
   "growth": {
    "value": 2.8,

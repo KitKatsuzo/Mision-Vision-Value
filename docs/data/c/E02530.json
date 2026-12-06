@@ -16,6 +16,7 @@
   "tenure": 12.8,
   "salary": 7023000.0,
   "female_mgr": 2.5,
+  "male_leave": 53.3,
   "roe": 14.0,
   "equity_ratio": 42.8,
   "revenue": 363666000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "水産物をコアとし、お客様に価値ある商品とサービスを提供することにより、食文化の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "グループ行動規範",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGQH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7023000.0,
@@ -51,6 +66,13 @@
    "top": 82,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 53.3,
+   "pos": 32,
+   "n": 222,
+   "top": 68,
+   "avg": 69.6
+  },
   "growth": {
    "value": 21.8,
    "pos": 46,
@@ -59,5 +81,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

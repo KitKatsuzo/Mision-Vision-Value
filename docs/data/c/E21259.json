@@ -16,6 +16,7 @@
   "tenure": 9.4,
   "salary": 4232679.0,
   "female_mgr": 49.2,
+  "male_leave": 0.0,
   "roe": 14.6,
   "equity_ratio": 57.7,
   "revenue": 12877000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "独創的で遊び心のある商品・サービスを提供し、人々のライフスタイルを豊かにする",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z4IM",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4232679.0,
@@ -50,6 +58,13 @@
    "n": 236,
    "top": 1,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 222,
+   "top": 98,
+   "avg": 69.6
   },
   "growth": {
    "value": -25.6,

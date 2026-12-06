@@ -16,6 +16,7 @@
   "tenure": 12.6,
   "salary": 7137000.0,
   "female_mgr": 3.0,
+  "male_leave": 98.8,
   "roe": 9.5,
   "equity_ratio": 49.4,
   "revenue": 274852000000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Material Revolution®",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Vision（ビジョン）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Value Creation Process（価値創造プロセス）",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Our Philosophy",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Purpose（パーパス）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "JGP2028",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y7BQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7137000.0,
@@ -51,6 +86,13 @@
    "top": 64,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 98.8,
+   "pos": 76,
+   "n": 179,
+   "top": 24,
+   "avg": 77.0
+  },
   "growth": {
    "value": 28.6,
    "pos": 52,
@@ -59,5 +101,23 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.6%",
+     "avg": "29.9%",
+     "pos": 52,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 17.1,
   "salary": 8483519.0,
   "female_mgr": 7.7,
+  "male_leave": 99.4,
   "roe": 8.0,
   "equity_ratio": 50.5,
   "revenue": 3074505000000.0,
@@ -23,12 +24,50 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界の人びとの“いのち”と“くらし”に貢献します。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "健康で快適な生活",
+    "kind": "パーパス",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "環境との共生",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界の人びとの“いのち”と“くらし”に貢献",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "持続可能な社会への貢献",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "の浸透人財の確保",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGRD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8483519.0,
@@ -51,6 +90,13 @@
    "top": 41,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 99.4,
+   "pos": 72,
+   "n": 171,
+   "top": 28,
+   "avg": 78.6
+  },
   "growth": {
    "value": 24.9,
    "pos": 70,
@@ -59,5 +105,39 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.1年",
+     "avg": "15年",
+     "pos": 70,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "848万円",
+     "avg": "719万円",
+     "pos": 86,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

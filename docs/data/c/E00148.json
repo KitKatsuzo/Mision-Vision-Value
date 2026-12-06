@@ -16,6 +16,7 @@
   "tenure": 16.9,
   "salary": 8523190.0,
   "female_mgr": 1.0,
+  "male_leave": 93.5,
   "roe": 11.69,
   "equity_ratio": 51.47,
   "revenue": 169399000000.0,
@@ -27,12 +28,30 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "建設エンジニアリングによる価値創造を通して、従業員の自己実現と企業の持続的成長を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "誠実・進取・創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEMP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8523190.0,
@@ -55,6 +74,13 @@
    "top": 89,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 93.5,
+   "pos": 67,
+   "n": 127,
+   "top": 33,
+   "avg": 71.1
+  },
   "growth": {
    "value": 82.0,
    "pos": 96,
@@ -63,5 +89,31 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "82%",
+     "avg": "32.1%",
+     "pos": 96,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 11.5,
   "salary": 8675482.0,
   "female_mgr": 16.7,
+  "male_leave": 85.0,
   "roe": 2.0,
   "equity_ratio": 87.2,
   "revenue": 36645000000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "心と情報の通い合う、個性を活かす明るい社風の確立を推進する",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDGT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8675482.0,
@@ -51,6 +61,13 @@
    "top": 51,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 85.0,
+   "pos": 46,
+   "n": 40,
+   "top": 54,
+   "avg": 83.3
+  },
   "growth": {
    "value": 5.1,
    "pos": 32,
@@ -59,5 +76,35 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "16.7%",
+     "avg": "17.6%",
+     "pos": 49,
+     "n": 46,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "85%",
+     "avg": "83.3%",
+     "pos": 46,
+     "n": 40,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

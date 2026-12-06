@@ -16,6 +16,7 @@
   "tenure": 20.0,
   "salary": 9061743.0,
   "female_mgr": 10.0,
+  "male_leave": 93.3,
   "roe": 5.09,
   "equity_ratio": 2031.06,
   "revenue": 2608314000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "リコーグループサプライヤー・パートナー行動規範",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBFF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9061743.0,
@@ -50,6 +58,13 @@
    "n": 190,
    "top": 16,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 93.3,
+   "pos": 71,
+   "n": 187,
+   "top": 29,
+   "avg": 77.9
   },
   "growth": {
    "value": 48.3,

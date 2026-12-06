@@ -16,6 +16,7 @@
   "tenure": 5.8,
   "salary": 4698000.0,
   "female_mgr": 41.3,
+  "male_leave": 100.0,
   "roe": -4.8,
   "equity_ratio": 87.4,
   "revenue": 17246000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "美しくを、変えていく。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "日本発のグローバルブランド・カンパニー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "共に創る",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSSJ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4698000.0,
@@ -51,6 +71,13 @@
    "top": 1,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": -57.9,
    "pos": 2,
@@ -59,5 +86,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

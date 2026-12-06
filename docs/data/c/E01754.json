@@ -16,6 +16,7 @@
   "tenure": 16.6,
   "salary": 6913007.0,
   "female_mgr": 3.1,
+  "male_leave": 77.8,
   "roe": 15.4,
   "equity_ratio": 73.3,
   "revenue": 26491000000.0,
@@ -23,12 +24,42 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "暮らしを守る、電気を守る",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "人間尊重",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "わが社は電気に生きる－電気とともに発展する社会と共生し、人々の暮らしに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "サステナビリティ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ経営",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKAV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6913007.0,
@@ -51,6 +82,13 @@
    "top": 78,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 77.8,
+   "pos": 45,
+   "n": 187,
+   "top": 55,
+   "avg": 77.9
+  },
   "growth": {
    "value": 44.7,
    "pos": 82,
@@ -59,5 +97,14 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

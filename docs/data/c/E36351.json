@@ -16,6 +16,7 @@
   "tenure": 3.0,
   "salary": 6781936.0,
   "female_mgr": 19.0,
+  "male_leave": 36.4,
   "roe": 17.5,
   "equity_ratio": 34.2,
   "revenue": 10316614000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自分のストーリー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "自分のストーリーを生きていく世の中をつくる",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZIZM",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6781936.0,
@@ -50,6 +63,13 @@
    "n": 444,
    "top": 49,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 36.4,
+   "pos": 16,
+   "n": 407,
+   "top": 84,
+   "avg": 69.3
   },
   "growth": {
    "value": 168.9,

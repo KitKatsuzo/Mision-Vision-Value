@@ -16,6 +16,7 @@
   "tenure": 10.5,
   "salary": 6271842.0,
   "female_mgr": 20.6,
+  "male_leave": 100.0,
   "roe": 4.6,
   "equity_ratio": 18.4,
   "revenue": 302336775000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "チェーン全体において人権侵害が 起こらない管理の実施",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z48T",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6271842.0,
@@ -50,6 +58,13 @@
    "n": 236,
    "top": 11,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
   },
   "growth": {
    "value": 33.4,

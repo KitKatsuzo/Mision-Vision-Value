@@ -16,18 +16,64 @@
   "tenure": 6.4,
   "salary": 5860000.0,
   "female_mgr": 18.2,
+  "male_leave": 2.0,
   "equity_ratio": 49.2,
   "revenue": 3208384000.0,
   "growth": 46.1
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "マーケティングの再現性で世界を変える",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "日本を代表するマーケティングクラウドになる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "お客様の立場に立つ",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "個人と会社の成長",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "チームファースト",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "創造思考",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サイエンス",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XV3B",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5860000.0,
@@ -50,6 +96,13 @@
    "top": 36,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 2.0,
+   "pos": 4,
+   "n": 377,
+   "top": 96,
+   "avg": 78.7
+  },
   "growth": {
    "value": 46.1,
    "pos": 52,
@@ -58,5 +111,35 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46.1%",
+     "avg": "483%",
+     "pos": 52,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

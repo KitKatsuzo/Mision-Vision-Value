@@ -16,6 +16,7 @@
   "tenure": 19.8,
   "salary": 6708649.0,
   "female_mgr": 1.6,
+  "male_leave": 60.0,
   "roe": 14.6,
   "equity_ratio": 63.7,
   "revenue": 47727000000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "信頼と誠実を大切にし、ものづくりを通じて新たな価値の創造と豊かな社会の実現に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Rasa Vision 2033",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "企業価値の向上と持続的成長の追求",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "サステナブルな未来の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "RASA Vision2033",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD99",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6708649.0,
@@ -51,6 +86,13 @@
    "top": 95,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 18,
+   "n": 171,
+   "top": 82,
+   "avg": 78.6
+  },
   "growth": {
    "value": 34.8,
    "pos": 81,
@@ -59,5 +101,31 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.8%",
+     "avg": "30.5%",
+     "pos": 81,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

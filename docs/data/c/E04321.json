@@ -16,6 +16,7 @@
   "tenure": 19.7,
   "salary": 7936247.0,
   "female_mgr": 9.9,
+  "male_leave": 0.0,
   "roe": 5.1,
   "equity_ratio": 54.7,
   "revenue": 38079000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "行動の指針",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YELE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7936247.0,
@@ -50,6 +58,13 @@
    "n": 29,
    "top": 39,
    "avg": 9.3
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 26,
+   "top": 98,
+   "avg": 68.1
   },
   "growth": {
    "value": 5.4,

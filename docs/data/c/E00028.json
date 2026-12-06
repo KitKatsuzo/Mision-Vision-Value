@@ -16,6 +16,7 @@
   "tenure": 15.7,
   "salary": 8313000.0,
   "female_mgr": 3.7,
+  "male_leave": 82.9,
   "roe": 14.63,
   "equity_ratio": 57.34,
   "revenue": 745410000000.0,
@@ -27,12 +28,31 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "中期計画2027",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "循環のクオリティを追求する。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "成長し続ける組織",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGIN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8313000.0,
@@ -55,6 +75,13 @@
    "top": 63,
    "avg": 6.6
   },
+  "male_leave": {
+   "value": 82.9,
+   "pos": 50,
+   "n": 25,
+   "top": 50,
+   "avg": 77.7
+  },
   "growth": {
    "value": -10.4,
    "pos": 3,
@@ -63,5 +90,10 @@
    "avg": 53.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

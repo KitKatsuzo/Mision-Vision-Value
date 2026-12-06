@@ -16,6 +16,7 @@
   "tenure": 7.9,
   "salary": 5521000.0,
   "female_mgr": 10.7,
+  "male_leave": 100.0,
   "roe": 16.1,
   "equity_ratio": 31.2,
   "revenue": 17529922000.0,
@@ -28,12 +29,33 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "皆様のNo.1ビジネスパートナー セキュリティ＆ソリューション。 最先端の情報活用で企業成長を支援。",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "日本の会社を元気にする一番の力へ。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人財の採用～育成～定着",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y62C",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5521000.0,
@@ -56,6 +78,13 @@
    "top": 33,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 25.9,
    "pos": 55,
@@ -64,5 +93,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

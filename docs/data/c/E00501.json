@@ -16,6 +16,7 @@
   "tenure": 13.6,
   "salary": 5179604.0,
   "female_mgr": 5.2,
+  "male_leave": 58.8,
   "roe": 4.6,
   "equity_ratio": 49.4,
   "revenue": 27489000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "おいしさで・しあわせをつくる",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "適正利益の確保",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "組織づくり",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "“楽しい味”で世界にプラスを。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョンを軸にした新たなダイショーブランド",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGNU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5179604.0,
@@ -50,6 +83,13 @@
    "n": 115,
    "top": 85,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 58.8,
+   "pos": 18,
+   "n": 115,
+   "top": 82,
+   "avg": 81.6
   },
   "growth": {
    "value": 21.2,

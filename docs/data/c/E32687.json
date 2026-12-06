@@ -16,6 +16,7 @@
   "tenure": 6.86,
   "salary": 7144000.0,
   "female_mgr": 12.8,
+  "male_leave": 50.0,
   "roe": 17.4,
   "equity_ratio": 47.0,
   "revenue": 22146000000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "“ひとの未来”に貢献する事業を創造し続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "マーケティングで価値ある体験を提供し続ける",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Smile × Growth × Team",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "人的資本経営の推進",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z9LG",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7144000.0,
@@ -51,6 +77,13 @@
    "top": 66,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 25,
+   "n": 407,
+   "top": 75,
+   "avg": 69.3
+  },
   "growth": {
    "value": 58.9,
    "pos": 61,
@@ -59,5 +92,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "58.9%",
+     "avg": "152%",
+     "pos": 61,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

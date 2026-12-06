@@ -16,6 +16,7 @@
   "tenure": 5.4,
   "salary": 9519000.0,
   "female_mgr": 29.0,
+  "male_leave": 80.0,
   "roe": -6.9,
   "equity_ratio": 398.53,
   "revenue": 18521234000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "医療のあり方や患者さんの人生に変革をもたらす次世代医薬品の創出",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "グローバル製薬企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "革新的な次世代医薬品を世界中の患者さんに届ける",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "高い専門性・情熱・誠実",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRP4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9519000.0,
@@ -51,6 +80,13 @@
    "top": 7,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 38,
+   "n": 40,
+   "top": 62,
+   "avg": 83.3
+  },
   "growth": {
    "value": 96.6,
    "pos": 87,
@@ -59,5 +95,27 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "96.6%",
+     "avg": "86.9%",
+     "pos": 87,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

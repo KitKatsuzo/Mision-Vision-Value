@@ -16,6 +16,7 @@
   "tenure": 17.7,
   "salary": 7112000.0,
   "female_mgr": 5.8,
+  "male_leave": 67.1,
   "roe": 1.9,
   "equity_ratio": 42.5,
   "revenue": 4918172000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "PURPOSE",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "PROMISE",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "VALUES",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "走る歓び",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ひと中心",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "魂動デザイン",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "チェーン全体を見直し、最適な車体構造開発を短期間で実現いたしました。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDZ1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7112000.0,
@@ -50,6 +88,13 @@
    "n": 71,
    "top": 24,
    "avg": 4.5
+  },
+  "male_leave": {
+   "value": 67.1,
+   "pos": 30,
+   "n": 72,
+   "top": 70,
+   "avg": 73.4
   },
   "growth": {
    "value": 57.6,

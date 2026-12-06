@@ -16,6 +16,7 @@
   "tenure": 10.8,
   "salary": 6594000.0,
   "female_mgr": 10.9,
+  "male_leave": 80.0,
   "roe": 22.61,
   "equity_ratio": 32.51,
   "revenue": 26188000000.0,
@@ -27,12 +28,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "QUALITY FOR THE FUTURE 新たな価値へ、新たな未来へ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEH1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6594000.0,
@@ -55,6 +65,13 @@
    "top": 65,
    "avg": 20.6
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 26,
+   "n": 28,
+   "top": 74,
+   "avg": 89.8
+  },
   "growth": {
    "value": 20.7,
    "pos": 34,
@@ -63,5 +80,10 @@
    "avg": 73.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

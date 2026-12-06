@@ -16,6 +16,7 @@
   "tenure": 8.9,
   "salary": 6463003.0,
   "female_mgr": 8.1,
+  "male_leave": 50.0,
   "roe": 2.3,
   "equity_ratio": 57.0,
   "revenue": 7672954000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "開拓の精神で社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT5I",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6463003.0,
@@ -51,6 +61,13 @@
    "top": 11,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 13,
+   "n": 72,
+   "top": 87,
+   "avg": 73.4
+  },
   "growth": {
    "value": 114.1,
    "pos": 96,
@@ -59,5 +76,10 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

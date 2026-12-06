@@ -16,6 +16,7 @@
   "tenure": 12.9,
   "salary": 8473000.0,
   "female_mgr": 12.6,
+  "male_leave": 100.0,
   "roe": 8.6,
   "equity_ratio": 45.7,
   "revenue": 299472000000.0,
@@ -28,12 +29,24 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "グループ理念（PURPOSE、VISION、VALUES）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "グループ理念を経営の最上位概念として位置付けた上で、本",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEZT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8473000.0,
@@ -55,6 +68,13 @@
    "n": 29,
    "top": 29,
    "avg": 9.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 26,
+   "top": 18,
+   "avg": 68.1
   },
   "growth": {
    "value": -0.5,

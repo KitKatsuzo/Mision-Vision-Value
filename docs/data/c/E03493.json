@@ -16,6 +16,7 @@
   "tenure": 12.3,
   "salary": 4553307.0,
   "female_mgr": 22.5,
+  "male_leave": 100.0,
   "roe": 6.9,
   "equity_ratio": 53.4,
   "revenue": 44600000000.0,
@@ -23,12 +24,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様に満足頂ける毛髪文化を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "グローバル・ネットワークで、最高の品質と最良のサービスを提供する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界一のウィッグライフメーカーを目指す",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業基盤を強化し、新領域の事業に挑戦する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "持続可能な社会の実現",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続的な企業価値の向上",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCH9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4553307.0,
@@ -51,6 +93,13 @@
    "top": 9,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 83,
+   "top": 18,
+   "avg": 77.4
+  },
   "growth": {
    "value": 10.3,
    "pos": 37,
@@ -59,5 +108,31 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "10.3%",
+     "avg": "51.7%",
+     "pos": 37,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

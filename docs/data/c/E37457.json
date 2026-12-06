@@ -22,12 +22,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界を虜にする",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "世界に“楽しみ”を増やす",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "漫画全巻ドットコム",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YNOG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4262000.0,

@@ -22,12 +22,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "VISION2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "会社基盤の強化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "常に本質を究め、誠実性と公正性をもって真の社会的付加価値を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "次世代の医療を支える革新的な技術及びサービスを迅速かつ効率的に社会に提供し続ける",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XB0H",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5649259.0,
@@ -51,5 +79,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.6%",
+     "avg": "152%",
+     "pos": 29,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

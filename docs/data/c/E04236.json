@@ -16,6 +16,7 @@
   "tenure": 12.9,
   "salary": 16599254.0,
   "female_mgr": 10.4,
+  "male_leave": 69.8,
   "roe": 7.67,
   "equity_ratio": 48.21,
   "revenue": 1825098000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Safety",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "BLUE ACTION 2035",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI2T",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 16599254.0,
@@ -50,6 +63,13 @@
    "n": 8,
    "top": 29,
    "avg": 8.5
+  },
+  "male_leave": {
+   "value": 69.8,
+   "pos": 20,
+   "n": 6,
+   "top": 80,
+   "avg": 70.4
   },
   "growth": {
    "value": 43.8,

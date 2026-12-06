@@ -16,6 +16,7 @@
   "tenure": 3.4,
   "salary": 7247000.0,
   "female_mgr": 23.1,
+  "male_leave": 2.167,
   "roe": 24.2,
   "equity_ratio": 53.2,
   "revenue": 16288355000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "弁護士ドットコム",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "まだないやり方で、世界を前へ。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "プロフェッショナル・テックで、次の常識をつくる。",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFWI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7247000.0,
@@ -50,6 +68,13 @@
    "n": 444,
    "top": 38,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 2.167,
+   "pos": 8,
+   "n": 407,
+   "top": 92,
+   "avg": 69.3
   },
   "growth": {
    "value": 136.8,

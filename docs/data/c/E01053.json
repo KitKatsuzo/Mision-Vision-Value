@@ -16,6 +16,7 @@
   "tenure": 17.4,
   "salary": 6226702.0,
   "female_mgr": 4.0,
+  "male_leave": 54.5,
   "roe": 6.0,
   "equity_ratio": 72.3,
   "revenue": 31936485000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "フラットヤーン技術を大事にしながら 常に変革し続け 世のため人のために役立つ会社であろう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "いい製品",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XHSU",
   "end": "2025-10-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6226702.0,
@@ -51,6 +66,13 @@
    "top": 80,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 54.5,
+   "pos": 20,
+   "n": 83,
+   "top": 80,
+   "avg": 77.4
+  },
   "growth": {
    "value": 15.3,
    "pos": 47,
@@ -59,5 +81,23 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.3%",
+     "avg": "51.7%",
+     "pos": 47,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

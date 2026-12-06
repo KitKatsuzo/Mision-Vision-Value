@@ -16,6 +16,7 @@
   "tenure": 20.1,
   "salary": 8216296.0,
   "female_mgr": 17.0,
+  "male_leave": 50.0,
   "roe": 6.7,
   "equity_ratio": 33.9,
   "revenue": 3817354000000.0,
@@ -23,12 +24,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "流通価値の創造を通じて人々の健康と社会の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "ありたい姿",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "医療と健康、美",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "２０２７メディパル中期ビジョン Change the 卸 Forever～たゆまぬ変革を～",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "本中期ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人材戦略グランドデザイン",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI1C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8216296.0,
@@ -51,6 +93,13 @@
    "top": 17,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 27,
+   "n": 222,
+   "top": 73,
+   "avg": 69.6
+  },
   "growth": {
    "value": 16.0,
    "pos": 34,
@@ -59,5 +108,56 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16%",
+     "avg": "41.8%",
+     "pos": 34,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "20.1年",
+     "avg": "13.1年",
+     "pos": 96,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "822万円",
+     "avg": "718万円",
+     "pos": 79,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

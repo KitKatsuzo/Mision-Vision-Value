@@ -16,6 +16,7 @@
   "tenure": 13.8,
   "salary": 6479000.0,
   "female_mgr": 11.5,
+  "male_leave": 92.3,
   "roe": 7.2,
   "equity_ratio": 65.0,
   "revenue": 92354000000.0,
@@ -23,12 +24,48 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "心身（こころ・からだ・いのち）と環境",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "食を通じて世の中に貢献する。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "サラダ料理で世界一になる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "KENKO Vision 2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Global Food Solution Company",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人材投資",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDV4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6479000.0,
@@ -51,6 +88,13 @@
    "top": 40,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 52,
+   "n": 115,
+   "top": 48,
+   "avg": 81.6
+  },
   "growth": {
    "value": 22.1,
    "pos": 50,
@@ -59,5 +103,14 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

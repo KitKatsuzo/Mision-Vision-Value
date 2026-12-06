@@ -15,6 +15,7 @@
   "age": 40.0,
   "tenure": 8.0,
   "salary": 6037000.0,
+  "male_leave": 50.0,
   "female_mgr": 41.2,
   "roe": 3.9,
   "equity_ratio": 1201.11,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世の中の常識にとらわれない独創性と誠実さを通じて幸せで豊かな未来をつくります",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSVU",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6037000.0,
@@ -51,6 +62,13 @@
    "top": 12,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 25,
+   "n": 407,
+   "top": 75,
+   "avg": 69.3
+  },
   "growth": {
    "value": 112.3,
    "pos": 81,
@@ -59,5 +77,39 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8年",
+     "avg": "7.5年",
+     "pos": 61,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "604万円",
+     "avg": "3,885万円",
+     "pos": 54,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 9.0,
   "salary": 6698000.0,
   "female_mgr": 14.7,
+  "male_leave": 87.5,
   "roe": 16.6,
   "equity_ratio": 66.2,
   "revenue": 32459270000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "情報化の創造・提供による社会貢献",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "JＡＳＴ ＶＩＳＩＯＮ ２０３５",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "不易流行",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "四方良し",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI5H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6698000.0,
@@ -51,6 +77,13 @@
    "top": 49,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 87.5,
+   "pos": 53,
+   "n": 377,
+   "top": 47,
+   "avg": 78.7
+  },
   "growth": {
    "value": 51.7,
    "pos": 55,
@@ -59,5 +92,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51.7%",
+     "avg": "483%",
+     "pos": 55,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

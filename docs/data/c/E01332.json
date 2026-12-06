@@ -16,6 +16,7 @@
   "tenure": 18.4,
   "salary": 7494597.0,
   "female_mgr": 6.3,
+  "male_leave": 95.1,
   "roe": 19.12,
   "equity_ratio": 39.1,
   "revenue": 1307560000000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "古河電工グループ ビジョン2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "パーパス",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ビジョン",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Core Values",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "日本を明るくしたい",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "地球環境を守り",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全・安心・快適な生活を実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "マテリアリティ",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCF0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7494597.0,
@@ -51,6 +98,13 @@
    "top": 30,
    "avg": 6.6
   },
+  "male_leave": {
+   "value": 95.1,
+   "pos": 71,
+   "n": 25,
+   "top": 29,
+   "avg": 77.7
+  },
   "growth": {
    "value": 40.5,
    "pos": 65,
@@ -59,5 +113,14 @@
    "avg": 53.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

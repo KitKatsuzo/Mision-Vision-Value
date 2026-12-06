@@ -16,6 +16,7 @@
   "tenure": 12.3,
   "salary": 5747000.0,
   "female_mgr": 8.7,
+  "male_leave": 100.0,
   "roe": 16.8,
   "equity_ratio": 66.7,
   "revenue": 32572000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "食の半導体",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y9CI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5747000.0,
@@ -50,6 +58,13 @@
    "n": 115,
    "top": 63,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
   },
   "growth": {
    "value": 86.9,

@@ -16,6 +16,7 @@
   "tenure": 10.7,
   "salary": 6994130.0,
   "female_mgr": 3.8,
+  "male_leave": 37.5,
   "roe": 10.1,
   "equity_ratio": 30.3,
   "revenue": 138877139000.0,
@@ -23,12 +24,52 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "住まい創りや不動産価値創造事業を通じて地域社会の文化と歴史の創造に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "最大たるより最良たるべし",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "オンリーワン（なくてはならない）企業",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域の環境、風土に結びついて人間の心が和む物を創り出す",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "建物創りや事業活動を通じて、後世に影響を与えてゆく",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "地域に生かされ生きる",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z4HA",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6994130.0,
@@ -51,6 +92,13 @@
    "top": 92,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 37.5,
+   "pos": 22,
+   "n": 78,
+   "top": 78,
+   "avg": 68.1
+  },
   "growth": {
    "value": 24.7,
    "pos": 31,
@@ -59,5 +107,31 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "24.7%",
+     "avg": "115%",
+     "pos": 31,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

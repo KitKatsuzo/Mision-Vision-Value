@@ -22,12 +22,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "まちづくり",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "全てのチカラ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "社内環境整備に関する方針",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XMZE",
   "end": "2025-11-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7000000.0,
@@ -51,5 +70,10 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

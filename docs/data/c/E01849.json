@@ -16,6 +16,7 @@
   "tenure": 15.3,
   "salary": 7085000.0,
   "female_mgr": 1.3,
+  "male_leave": 83.9,
   "roe": 3.61,
   "equity_ratio": 87.59,
   "revenue": 62983000000.0,
@@ -27,12 +28,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自分の仕事に責任を持て 他人に迷惑をかけるな",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "コミュニケーションとセキュリティの技術で社会に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIVR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7085000.0,
@@ -55,6 +70,13 @@
    "top": 92,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 83.9,
+   "pos": 56,
+   "n": 187,
+   "top": 44,
+   "avg": 77.9
+  },
   "growth": {
    "value": 21.1,
    "pos": 51,
@@ -63,5 +85,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

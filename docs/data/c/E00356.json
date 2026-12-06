@@ -16,6 +16,7 @@
   "tenure": 18.28,
   "salary": 8154131.0,
   "female_mgr": 12.3,
+  "male_leave": 100.0,
   "roe": 3.5,
   "equity_ratio": 61.56,
   "revenue": 180102000000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "姿かたちを変えながら一生に寄り添い、幸せの時を広げる。",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "おいしい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "たのしい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "うれしい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ゼロエミッション",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCZI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8154131.0,
@@ -51,6 +81,13 @@
    "top": 36,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
+  },
   "growth": {
    "value": 21.8,
    "pos": 49,
@@ -59,5 +96,35 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.28年",
+     "avg": "14.4年",
+     "pos": 89,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "815万円",
+     "avg": "7,788万円",
+     "pos": 80,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 8.6,
   "salary": 9844903.0,
   "female_mgr": 28.6,
+  "male_leave": 100.0,
   "roe": 22.0,
   "equity_ratio": 57.3,
   "revenue": 137851000000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "楽しい社会の実現",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "あらゆる技術",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Beyond Imagination 2030",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "太陽バリュー",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "バリューリーダー・オフサイトセッション",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBLG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9844903.0,
@@ -51,6 +86,13 @@
    "top": 5,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
+  },
   "growth": {
    "value": 40.7,
    "pos": 86,
@@ -59,5 +101,10 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

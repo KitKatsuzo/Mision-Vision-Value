@@ -16,6 +16,7 @@
   "tenure": 15.7,
   "salary": 8384000.0,
   "female_mgr": 8.3,
+  "male_leave": 78.7,
   "roe": 8.0,
   "equity_ratio": 66.9,
   "revenue": 276267000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創造 貢献",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "驚きを身近にする力で、ひとりひとりに今日を超える歓びを。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ズを策定しました。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ1H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8384000.0,
@@ -51,6 +71,13 @@
    "top": 23,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 78.7,
+   "pos": 46,
+   "n": 187,
+   "top": 54,
+   "avg": 77.9
+  },
   "growth": {
    "value": 9.5,
    "pos": 36,
@@ -59,5 +86,23 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.5%",
+     "avg": "47.8%",
+     "pos": 36,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

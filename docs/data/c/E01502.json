@@ -16,6 +16,7 @@
   "tenure": 17.2,
   "salary": 9050000.0,
   "female_mgr": 9.9,
+  "male_leave": 106.3,
   "roe": 7.3,
   "equity_ratio": 2444.41,
   "revenue": 514976000000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "責任ある企業市民として地域、社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境資源を大切にし地球環境を守る",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUMY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9050000.0,
@@ -51,6 +68,13 @@
    "top": 11,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 106.3,
+   "pos": 99,
+   "n": 179,
+   "top": 1,
+   "avg": 77.0
+  },
   "growth": {
    "value": 30.0,
    "pos": 56,
@@ -59,5 +83,10 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

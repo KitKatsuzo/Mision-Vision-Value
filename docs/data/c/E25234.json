@@ -16,6 +16,7 @@
   "tenure": 18.7,
   "salary": 14964000.0,
   "female_mgr": 26.8,
+  "male_leave": 66.7,
   "roe": 3.7,
   "equity_ratio": 57.0,
   "revenue": 167085000000.0,
@@ -23,12 +24,63 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ファッションエンターテインメントの力で、世界の共感と社会的価値を生み出す。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、ファッションを通じて、人々の心を輝かせる価値を創造し、明日を生きていく歓びを、社会と共に分かち合います。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "取引先行動規範",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "環境・人権サプライチェーンデューデリジェンス",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Focus on Purpose!―パーパスに向かって一丸となろうー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "The ６ Values and Promises（６つの価値観と約束）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "学びと成長",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "お取引先様相談窓口",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5A2",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 14964000.0,
@@ -51,6 +103,13 @@
    "top": 14,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 21,
+   "n": 32,
+   "top": 79,
+   "avg": 78.6
+  },
   "growth": {
    "value": 19.0,
    "pos": 57,
@@ -59,5 +118,31 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19%",
+     "avg": "900.8%",
+     "pos": 57,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

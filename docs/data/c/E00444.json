@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 9036730.0,
   "female_mgr": 12.0,
+  "male_leave": 79.3,
   "roe": 7.9,
   "equity_ratio": 2097.1,
   "revenue": 294264000000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "もっと変わらなければいけないのではないか",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "よりよく進化した未来とはどういった状態か",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業文化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "～しよう",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ビジョン実現をドライブする２つの構想",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "農と食のウェルビーイング事業の展開",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "よりよく進化した未来",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "開かれた企業",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XQN0",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9036730.0,
@@ -51,6 +100,13 @@
    "top": 37,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 79.3,
+   "pos": 34,
+   "n": 115,
+   "top": 66,
+   "avg": 81.6
+  },
   "growth": {
    "value": 55.2,
    "pos": 87,
@@ -59,5 +115,39 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18年",
+     "avg": "14.4年",
+     "pos": 87,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "904万円",
+     "avg": "7,788万円",
+     "pos": 93,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

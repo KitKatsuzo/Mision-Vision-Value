@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05",
+ "built": "2026-12-06",
  "companies": 3777,
  "tracked": 0,
  "industries": [
@@ -138,6 +138,23 @@
  ],
  "years": 5,
  "model": "gemini-flash-latest",
- "words": 86,
- "gbiz": false
+ "words": 10711,
+ "gbiz": false,
+ "ai": {
+  "ok": 3,
+  "fail": 1,
+  "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"Y",
+  "errors": [
+   [
+    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"Y",
+    1
+   ]
+  ]
+ },
+ "mvv": {
+  "ai": 3,
+  "rule": 3248,
+  "none": 115,
+  "fail": 411
+ }
 }

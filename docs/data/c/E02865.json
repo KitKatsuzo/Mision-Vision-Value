@@ -16,6 +16,7 @@
   "tenure": 10.2,
   "salary": 7073059.0,
   "female_mgr": 10.0,
+  "male_leave": 16.7,
   "roe": 6.6,
   "equity_ratio": 55.4,
   "revenue": 92272175000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは、快適で人にやさしい空間づくりを創造する企業として、人財の育成を通じ、社会環境の健全化に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "VIC'S",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XAO8",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7073059.0,
@@ -51,6 +67,13 @@
    "top": 39,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 16.7,
+   "pos": 8,
+   "n": 222,
+   "top": 92,
+   "avg": 69.6
+  },
   "growth": {
    "value": 39.5,
    "pos": 71,
@@ -59,5 +82,27 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.5%",
+     "avg": "41.8%",
+     "pos": 71,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

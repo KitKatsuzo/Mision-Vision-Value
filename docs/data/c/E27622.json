@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 11708279.0,
   "female_mgr": 10.1,
+  "male_leave": 105.7,
   "roe": 7.0,
   "equity_ratio": 4258.74,
   "revenue": 1715438000000.0,
@@ -23,12 +24,56 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "わたしたちの目的 / Our Purpose",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "わたしたちの価値観 / Our Values",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "わたしたちのDNA / Who We Are",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "人間の生命（いのち）の輝き",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "温室効果ガス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "環境ビジョン2050",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "天然水の森",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "/ Our",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSOA",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11708279.0,
@@ -51,6 +96,13 @@
    "top": 53,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 105.7,
+   "pos": 96,
+   "n": 115,
+   "top": 4,
+   "avg": 81.6
+  },
   "growth": {
    "value": 35.2,
    "pos": 73,
@@ -59,5 +111,10 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

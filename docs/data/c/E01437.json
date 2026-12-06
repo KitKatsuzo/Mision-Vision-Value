@@ -16,6 +16,7 @@
   "tenure": 17.8,
   "salary": 5949869.0,
   "female_mgr": 5.5,
+  "male_leave": 100.0,
   "roe": 3.3,
   "equity_ratio": 81.6,
   "revenue": 20947572000.0,
@@ -23,12 +24,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "一人一人がプロフェッショナル",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "刃物の先",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "変化への対応スピードとやりきる力で持続的成長を実現",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "speed"
+    ]
+   },
+   {
+    "text": "行動規範",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "人事基本理念",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "１．法の遵守",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEZU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5949869.0,
@@ -51,6 +87,13 @@
    "top": 28,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 73,
+   "top": 16,
+   "avg": 66.2
+  },
   "growth": {
    "value": 6.5,
    "pos": 31,
@@ -59,5 +102,14 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

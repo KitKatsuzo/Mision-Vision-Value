@@ -16,6 +16,7 @@
   "tenure": 9.9,
   "salary": 8164000.0,
   "female_mgr": 5.9,
+  "male_leave": 83.3,
   "roe": -15.4,
   "equity_ratio": 1702.38,
   "revenue": 1066795000000.0,
@@ -23,12 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創業者精神を持って、空気、水、そして地球にかかわる事業の創造と発展に、英知を結集する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "地球の恵みを、社会の望みに。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球、社会との共生により循環型社会を実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YTII",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8164000.0,
@@ -51,6 +75,13 @@
    "top": 55,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 48,
+   "n": 171,
+   "top": 52,
+   "avg": 78.6
+  },
   "growth": {
    "value": 26.0,
    "pos": 70,
@@ -59,5 +90,27 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26%",
+     "avg": "30.5%",
+     "pos": 70,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 17.2,
   "salary": 4627000.0,
   "female_mgr": 3.8,
+  "male_leave": 100.0,
   "roe": 5.0,
   "equity_ratio": 60.9,
   "revenue": 56016467000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "優良商品の販売を通じて地域社会の生活文化の向上に寄与する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "普段の生活",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "事業戦略",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "営業戦略",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "人事・総務戦略",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "財務戦略",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y4A4",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4627000.0,
@@ -51,6 +86,13 @@
    "top": 85,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": -12.5,
    "pos": 11,
@@ -59,5 +101,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

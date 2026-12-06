@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 6568569.0,
   "female_mgr": 1.9,
+  "male_leave": 100.0,
   "roe": 6.5,
   "equity_ratio": 82.1,
   "revenue": 17307382000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ハラスメントの防止に関する規程",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "就業規則",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEDT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6568569.0,
@@ -50,6 +63,13 @@
    "n": 190,
    "top": 89,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
   },
   "growth": {
    "value": -0.4,

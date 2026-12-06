@@ -16,6 +16,7 @@
   "tenure": 9.3,
   "salary": 8727698.0,
   "female_mgr": 23.0,
+  "male_leave": 100.0,
   "roe": 6.4,
   "equity_ratio": 23.9,
   "revenue": 650368000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "KPPグループウェイ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ミッション",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "バリュー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Globalization",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Innovation",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Function",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ＧＩＦＴ ２０３０",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHDZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8727698.0,
@@ -50,6 +93,13 @@
    "n": 236,
    "top": 9,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
   },
   "growth": {
    "value": 15.4,

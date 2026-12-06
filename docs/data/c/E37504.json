@@ -23,12 +23,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "不動産投資を変え、社会を変える",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ＣＲＥＡＬ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ＣＲＥＡＬ ｃｏｎｃｉｅｒｇｅ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Grit・Imagination・Fairness・Team",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "人的資本の強化",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIOE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8554000000.0,
@@ -59,5 +88,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

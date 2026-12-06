@@ -16,17 +16,56 @@
   "tenure": 18.5,
   "salary": 7434677.0,
   "female_mgr": 12.5,
+  "male_leave": 0.0,
   "roe": 12.0,
   "equity_ratio": 48.9
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべてのお客さまに楽しい食事のひとときを心と技術でつくる",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "長崎ちゃんぽん",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "とんかつ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "飲食の専門店",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "全員参加で、成長へのアクセルを踏み込もう",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "2030リブランディング宣言の達成食育活動を通じて食文化の継承を推進食育教室の開催地球環境への配慮",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5IT",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7434677.0,
@@ -48,7 +87,27 @@
    "n": 289,
    "top": 50,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 5,
+   "n": 266,
+   "top": 95,
+   "avg": 65.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

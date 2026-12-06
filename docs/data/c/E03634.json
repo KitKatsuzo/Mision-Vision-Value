@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 5922000.0,
   "female_mgr": 5.9,
+  "male_leave": 120.0,
   "roe": 4.81,
   "equity_ratio": 6.1,
   "revenue": 30308000000.0,
@@ -27,12 +28,39 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "健全経営",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人間尊重",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域密着",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "豊かな人間力と創造的開発力で、未来をデザインする“ユニークバンク”",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y8FP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5922000.0,
@@ -55,6 +83,13 @@
    "top": 93,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 120.0,
+   "pos": 90,
+   "n": 82,
+   "top": 10,
+   "avg": 102.3
+  },
   "growth": {
    "value": 31.0,
    "pos": 18,
@@ -63,5 +98,27 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31%",
+     "avg": "60.4%",
+     "pos": 18,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

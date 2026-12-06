@@ -16,6 +16,7 @@
   "tenure": 8.71,
   "salary": 10204000.0,
   "female_mgr": 8.6,
+  "male_leave": 69.2,
   "roe": 9.3,
   "equity_ratio": 62.9,
   "revenue": 132703798000.0,
@@ -27,12 +28,44 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "SV2028",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "堅実と進取の精神、自由闊達な社風の下、柔軟かつ迅速に最適解を提供し、国際社会の永続的な発展と従業員の幸福を共創する",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "Quest for Next",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "収益基盤の強化",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "国際社会の永続的な発展",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XABQ",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10204000.0,
@@ -55,6 +88,13 @@
    "top": 46,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 69.2,
+   "pos": 45,
+   "n": 222,
+   "top": 55,
+   "avg": 69.6
+  },
   "growth": {
    "value": 49.0,
    "pos": 80,
@@ -63,5 +103,39 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.71年",
+     "avg": "13.1年",
+     "pos": 15,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,020万円",
+     "avg": "718万円",
+     "pos": 94,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

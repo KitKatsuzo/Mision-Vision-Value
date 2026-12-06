@@ -16,6 +16,7 @@
   "tenure": 14.0,
   "salary": 9744410.0,
   "female_mgr": 5.3,
+  "male_leave": 100.0,
   "roe": 12.9,
   "equity_ratio": 25.0,
   "revenue": 307572000000.0,
@@ -27,12 +28,49 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営姿勢",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "快適な暮らしをサポートする事業を通じてお客様の喜びを実現し、地域社会の豊かな発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "１.徹底したお客様視点の実践",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "２.グループ連結利益の最大化",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "３.活力ある企業風土の醸成",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "長期ビジョン“Vision2030”",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFL1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9744410.0,
@@ -55,6 +93,13 @@
    "top": 53,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 58,
+   "top": 18,
+   "avg": 77.8
+  },
   "growth": {
    "value": 41.9,
    "pos": 77,
@@ -63,5 +108,14 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

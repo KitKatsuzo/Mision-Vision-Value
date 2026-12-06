@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 2480.0,
   "female_mgr": 0.6,
+  "male_leave": 87.5,
   "roe": 12.9,
   "equity_ratio": 65.7,
   "revenue": 69326000000.0,
@@ -20,12 +21,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "教育/現場改善",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "職場環境づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHHI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 0.6,
@@ -33,6 +48,13 @@
    "n": 42,
    "top": 98,
    "avg": 12.7
+  },
+  "male_leave": {
+   "value": 87.5,
+   "pos": 50,
+   "n": 41,
+   "top": 50,
+   "avg": 84.2
   },
   "growth": {
    "value": 34.0,
@@ -42,5 +64,10 @@
    "avg": 237.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 14.8,
   "salary": 7853807.0,
   "female_mgr": 1.3,
+  "male_leave": 44.4,
   "roe": 7.9,
   "equity_ratio": 66.8,
   "revenue": 211814000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "飼は食を司る",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "特性ある仕事をして社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF88",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7853807.0,
@@ -51,6 +66,13 @@
    "top": 94,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 44.4,
+   "pos": 11,
+   "n": 115,
+   "top": 89,
+   "avg": 81.6
+  },
   "growth": {
    "value": 9.5,
    "pos": 19,
@@ -59,5 +81,10 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

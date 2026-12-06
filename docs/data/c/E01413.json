@@ -16,6 +16,7 @@
   "tenure": 15.5,
   "salary": 7518852.0,
   "female_mgr": 4.3,
+  "male_leave": 69.3,
   "roe": 10.84,
   "equity_ratio": 58.28,
   "revenue": 236282000000.0,
@@ -23,12 +24,62 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ＣＳＲ憲章",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "快適環境ソリューショングループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境負荷を軽減した企業経営",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境配慮技術・商品開発",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自主的な環境保全活動",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "気候変動",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Added）は当社独自の指標であり、投下資本に対する付加価値額を表している。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBKB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7518852.0,
@@ -51,6 +102,13 @@
    "top": 41,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 69.3,
+   "pos": 47,
+   "n": 73,
+   "top": 53,
+   "avg": 66.2
+  },
   "growth": {
    "value": 29.6,
    "pos": 75,
@@ -59,5 +117,10 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

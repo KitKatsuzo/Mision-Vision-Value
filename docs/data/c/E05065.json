@@ -15,6 +15,7 @@
   "age": 42.0,
   "tenure": 11.3,
   "salary": 5502000.0,
+  "male_leave": 0.0,
   "roe": 6.9,
   "equity_ratio": 64.6,
   "revenue": 11088486000.0,
@@ -26,12 +27,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "毎年の成長を誇りとする。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC8S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5502000.0,
@@ -47,6 +57,13 @@
    "top": 80,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 127,
+   "top": 98,
+   "avg": 71.1
+  },
   "growth": {
    "value": 19.2,
    "pos": 32,
@@ -55,5 +72,10 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

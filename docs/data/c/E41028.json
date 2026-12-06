@@ -16,6 +16,7 @@
   "tenure": 2.9,
   "salary": 7092837.0,
   "female_mgr": 16.0,
+  "male_leave": 75.0,
   "roe": 11.1,
   "equity_ratio": 51.8,
   "revenue": 9505732000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "決済から、きのうの不可能を可能にする。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "あしたの世界に、いくつもの自由を。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YL3J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7092837.0,
@@ -50,6 +63,13 @@
    "n": 425,
    "top": 42,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 35,
+   "n": 377,
+   "top": 65,
+   "avg": 78.7
   },
   "growth": {
    "value": 512.4,

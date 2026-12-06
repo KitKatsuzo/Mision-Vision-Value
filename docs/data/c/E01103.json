@@ -16,6 +16,7 @@
   "tenure": 17.3,
   "salary": 6497000.0,
   "female_mgr": 3.0,
+  "male_leave": 83.3,
   "roe": 5.3,
   "equity_ratio": 74.5,
   "revenue": 22107000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と地球にやさしいものづくり",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ロンシールグループ CSR基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ロンシールグループ 行動指針",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGGD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6497000.0,
@@ -50,6 +68,13 @@
    "n": 177,
    "top": 85,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 48,
+   "n": 171,
+   "top": 52,
+   "avg": 78.6
   },
   "growth": {
    "value": 21.9,

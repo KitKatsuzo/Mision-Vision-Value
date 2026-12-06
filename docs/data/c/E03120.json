@@ -16,17 +16,48 @@
   "tenure": 13.0,
   "salary": 4901289.0,
   "female_mgr": 22.3,
+  "male_leave": 34.1,
   "roe": 5.8,
   "equity_ratio": 65.2
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業とは人々の幸せのために存在すべきものであり、それでこそ社会から支持され、存続することができる",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "遅れた分野の流通近代化",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "コメリのねがい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "園芸・農業",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "行動基準",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJBF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4901289.0,
@@ -48,7 +79,48 @@
    "n": 289,
    "top": 23,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 34.1,
+   "pos": 22,
+   "n": 266,
+   "top": 78,
+   "avg": 65.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13年",
+     "avg": "11.3年",
+     "pos": 63,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "490万円",
+     "avg": "577万円",
+     "pos": 28,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

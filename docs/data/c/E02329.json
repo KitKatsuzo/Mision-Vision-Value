@@ -16,6 +16,7 @@
   "tenure": 18.4,
   "salary": 5318000.0,
   "female_mgr": 4.4,
+  "male_leave": 61.1,
   "roe": 11.8,
   "equity_ratio": 62.9,
   "revenue": 67691975000.0,
@@ -23,12 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "一芸を極めて世界に挑戦",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "安全・安心・信頼",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "伝統を力に、次の価値創造へ！",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLAN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5318000.0,
@@ -51,6 +75,13 @@
    "top": 76,
    "avg": 12.7
   },
+  "male_leave": {
+   "value": 61.1,
+   "pos": 8,
+   "n": 41,
+   "top": 92,
+   "avg": 84.2
+  },
   "growth": {
    "value": 23.2,
    "pos": 32,
@@ -59,5 +90,27 @@
    "avg": 237.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23.2%",
+     "avg": "237.8%",
+     "pos": 32,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

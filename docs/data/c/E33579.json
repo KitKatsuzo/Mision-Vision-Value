@@ -16,6 +16,7 @@
   "tenure": 6.6,
   "salary": 13218067.0,
   "female_mgr": 10.8,
+  "male_leave": 85.7,
   "roe": 34.8,
   "equity_ratio": 31.3,
   "revenue": 69262846000.0,
@@ -27,12 +28,60 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Mission",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Vision",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Value",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Culture",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "投資により未来価値を創出する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "不動産を通じて豊かな社会を実現する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "不動産×環境×DXにより、サステナブルな不動産開発・運用No.1",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "GLM1000",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU06",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13218067.0,
@@ -55,6 +104,13 @@
    "top": 58,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 57,
+   "n": 78,
+   "top": 43,
+   "avg": 68.1
+  },
   "growth": {
    "value": 125.8,
    "pos": 80,
@@ -63,5 +119,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

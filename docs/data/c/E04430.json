@@ -16,6 +16,7 @@
   "tenure": 15.6,
   "salary": 10562434.0,
   "female_mgr": 12.7,
+  "male_leave": 113.3,
   "roe": 10.4,
   "equity_ratio": 119.47,
   "revenue": 14409121000000.0,
@@ -28,12 +29,19 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "tsuzumi 2",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCP3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10562434.0,
@@ -55,6 +63,13 @@
    "n": 425,
    "top": 57,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 113.3,
+   "pos": 97,
+   "n": 377,
+   "top": 3,
+   "avg": 78.7
   },
   "growth": {
    "value": 18.5,

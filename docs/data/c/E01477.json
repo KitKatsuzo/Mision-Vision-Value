@@ -16,6 +16,7 @@
   "tenure": 13.6,
   "salary": 7000000.0,
   "female_mgr": 1.9,
+  "male_leave": 51.3,
   "roe": 12.7,
   "equity_ratio": 44.7,
   "revenue": 88066000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "たくましい創造性とすぐれた技術を磨きあげ、社会を豊かにする価値を提供し、人々との共生を願い、限りなく前進する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "たくましい創造性とすぐれた技術を磨きあげ、社会を豊かにする価値を提供し、人々との共生を願い、限りなく前進します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "社会インフラの一端を担う",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "POWER! FOR ALL beyond 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "豊かな自然環境を守る：クリーンなエネルギーへの転換",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCLQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7000000.0,
@@ -51,6 +89,13 @@
    "top": 84,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 51.3,
+   "pos": 14,
+   "n": 72,
+   "top": 86,
+   "avg": 73.4
+  },
   "growth": {
    "value": 52.9,
    "pos": 81,
@@ -59,5 +104,27 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "52.9%",
+     "avg": "42.2%",
+     "pos": 81,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

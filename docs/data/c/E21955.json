@@ -16,6 +16,7 @@
   "tenure": 16.3,
   "salary": 7978692.0,
   "female_mgr": 9.1,
+  "male_leave": 100.0,
   "roe": 9.2,
   "equity_ratio": 60.7,
   "revenue": 115025000000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安心で快適な生活環境の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "八方よし",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ビジネスと人権に関する指導原則",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF5H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7978692.0,
@@ -51,6 +72,13 @@
    "top": 10,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 73,
+   "top": 16,
+   "avg": 66.2
+  },
   "growth": {
    "value": 10.9,
    "pos": 40,
@@ -59,5 +87,27 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "10.9%",
+     "avg": "158.6%",
+     "pos": 40,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

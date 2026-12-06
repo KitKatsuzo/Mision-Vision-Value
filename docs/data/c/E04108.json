@@ -23,12 +23,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営姿勢",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "行動憲章",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "健康経営",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEN3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4986000.0,
@@ -59,5 +78,35 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.7年",
+     "avg": "15.3年",
+     "pos": 33,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "499万円",
+     "avg": "669万円",
+     "pos": 8,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

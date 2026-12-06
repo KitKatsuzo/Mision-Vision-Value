@@ -16,6 +16,7 @@
   "tenure": 14.7,
   "salary": 12571801.0,
   "female_mgr": 7.4,
+  "male_leave": 108.9,
   "roe": 10.1,
   "equity_ratio": 5240.64,
   "revenue": 2757350000000.0,
@@ -29,12 +30,66 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "豊かな未来",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "目指す姿",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "事業や人材を創造し続ける総合商社",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "グローバル・ニッチトップ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ドミナント",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "2つの価値（双日が得る価値と社会が得る価値）",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "サステナビリティ チャレンジ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "脱炭素社会実現への挑戦",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y9EI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 12571801.0,
@@ -57,6 +112,13 @@
    "top": 52,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 108.9,
+   "pos": 97,
+   "n": 222,
+   "top": 3,
+   "avg": 69.6
+  },
   "growth": {
    "value": 31.3,
    "pos": 62,
@@ -65,5 +127,31 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.3%",
+     "avg": "41.8%",
+     "pos": 62,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

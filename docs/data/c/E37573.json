@@ -16,6 +16,7 @@
   "tenure": 2.5,
   "salary": 5402000.0,
   "female_mgr": 13.5,
+  "male_leave": 71.4,
   "roe": 57.6,
   "equity_ratio": 73.87,
   "revenue": 55681000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "思いやりで、向き合う。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YSEA",
   "end": "2026-04-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5402000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 64,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 71.4,
+   "pos": 46,
+   "n": 407,
+   "top": 54,
+   "avg": 69.3
   },
   "growth": {
    "value": 293.1,

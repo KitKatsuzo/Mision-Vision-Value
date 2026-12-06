@@ -16,6 +16,7 @@
   "tenure": 3.7,
   "salary": 8927507.0,
   "female_mgr": 15.5,
+  "male_leave": 85.7,
   "roe": 26.9,
   "equity_ratio": 845.61,
   "revenue": 429574000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "変えよう、毎日の美味しさを。広めよう、世界に喜びを。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XBTY",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8927507.0,
@@ -50,6 +58,13 @@
    "n": 289,
    "top": 39,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 64,
+   "n": 266,
+   "top": 36,
+   "avg": 65.8
   },
   "growth": {
    "value": 78.4,

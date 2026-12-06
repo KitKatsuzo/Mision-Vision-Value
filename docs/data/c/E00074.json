@@ -16,6 +16,7 @@
   "tenure": 19.3,
   "salary": 10123347.0,
   "female_mgr": 2.4,
+  "male_leave": 50.3,
   "roe": 16.76,
   "equity_ratio": 61.4,
   "revenue": 742022000000.0,
@@ -23,12 +24,62 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人間第一",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "さらにかわる。より豊かな未来をつくる",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会を支える“100年企業”へ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会インフラの維持・構築",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "脱炭素社会への貢献",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "レジリエンス（防災+BCP）",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "災害などの緊急時に発揮される行動力",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ひといち力",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDOZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10123347.0,
@@ -51,6 +102,13 @@
    "top": 64,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 50.3,
+   "pos": 28,
+   "n": 127,
+   "top": 72,
+   "avg": 71.1
+  },
   "growth": {
    "value": 49.7,
    "pos": 82,
@@ -59,5 +117,10 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 12.8,
   "salary": 6002763.0,
   "female_mgr": 24.6,
+  "male_leave": 77.8,
   "roe": 6.1,
   "equity_ratio": 30.8,
   "revenue": 33942396000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "まだ みぬ、世界は、美しい",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "シードのマテリアリティ",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "の達成及び中長期的な企業価値の向上を実現するため、コーポレート",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGWB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6002763.0,
@@ -50,6 +68,13 @@
    "n": 42,
    "top": 12,
    "avg": 12.7
+  },
+  "male_leave": {
+   "value": 77.8,
+   "pos": 20,
+   "n": 41,
+   "top": 80,
+   "avg": 84.2
   },
   "growth": {
    "value": 17.7,

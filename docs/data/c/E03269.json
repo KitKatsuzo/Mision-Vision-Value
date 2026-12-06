@@ -16,6 +16,7 @@
   "tenure": 13.1,
   "salary": 5773000.0,
   "female_mgr": 4.2,
+  "male_leave": 100.0,
   "roe": 8.6,
   "equity_ratio": 60.1,
   "revenue": 39841892000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "時流変化を正しく認識し、絶えざる革新を行う企業経営に邁進致します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "時流にあった人材の育成と発掘",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "グループ事業の進化",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営基盤の強化",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGK3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5773000.0,
@@ -51,6 +78,13 @@
    "top": 83,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 11.2,
    "pos": 30,
@@ -59,5 +93,27 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.2%",
+     "avg": "56.5%",
+     "pos": 30,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

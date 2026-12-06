@@ -16,6 +16,7 @@
   "tenure": 7.9,
   "salary": 5280000.0,
   "female_mgr": 27.3,
+  "male_leave": 75.0,
   "roe": 11.5,
   "equity_ratio": 80.7,
   "revenue": 41140000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "常識にとらわれない発想",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "理想の人財像",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XA5Q",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5280000.0,
@@ -50,6 +63,13 @@
    "n": 177,
    "top": 6,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 34,
+   "n": 171,
+   "top": 66,
+   "avg": 78.6
   },
   "growth": {
    "value": 21.4,

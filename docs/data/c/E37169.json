@@ -22,12 +22,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "インターネットを通じて、心のつながりを提供する",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "目的でつながる",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "データでつながる",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "スピードでつながる",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "バリュー項目",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJVR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6441000.0,
@@ -51,5 +80,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

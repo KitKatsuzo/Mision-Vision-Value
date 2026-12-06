@@ -22,12 +22,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界中の欲しいに応える、世界中に想いも届ける",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "海外カスタマーとECサイトを気持ちよく繋ぐ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "挑戦した失敗と学びを称える",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYUS",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6042000.0,
@@ -51,5 +71,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "168.1%",
+     "avg": "483%",
+     "pos": 86,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

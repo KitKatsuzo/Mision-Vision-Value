@@ -22,12 +22,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安全第一",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "家庭第一",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "健康第一",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y0D4",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7588000.0,
@@ -51,5 +72,39 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.5年",
+     "avg": "14.5年",
+     "pos": 14,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "759万円",
+     "avg": "4,968,104万円",
+     "pos": 39,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

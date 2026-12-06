@@ -16,6 +16,7 @@
   "tenure": 13.6,
   "salary": 6415978.0,
   "female_mgr": 6.0,
+  "male_leave": 76.0,
   "roe": 5.1,
   "equity_ratio": 49.4,
   "revenue": 67733605000.0,
@@ -23,12 +24,69 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "大同に生きる経営",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "社会に必要とされ、社会に貢献する価値ある会社に育てよう。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "働くものにとって、その人生を託するに値する生きがいのある職場をつくろう。",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "われわれのあげた成果によって会社の存在意義と価値を高めよう。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "厚い蓄積によって安定した会社",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "適正な配分によって信頼される会社",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "合理的投資によって成長する会社",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "ハイテクと国際化",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
   "doc": "S100YYEO",
   "end": "2026-05-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6415978.0,
@@ -51,6 +109,13 @@
    "top": 67,
    "avg": 8.7
   },
+  "male_leave": {
+   "value": 76.0,
+   "pos": 12,
+   "n": 9,
+   "top": 88,
+   "avg": 90.8
+  },
   "growth": {
    "value": 11.6,
    "pos": 10,
@@ -59,5 +124,68 @@
    "avg": 24.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.6年",
+     "avg": "13.6年",
+     "pos": 40,
+     "n": 11,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "642万円",
+     "avg": "625万円",
+     "pos": 60,
+     "n": 11,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.6%",
+     "avg": "24.8%",
+     "pos": 10,
+     "n": 11,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

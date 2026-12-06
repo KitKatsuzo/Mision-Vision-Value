@@ -16,6 +16,7 @@
   "tenure": 14.6,
   "salary": 6804000.0,
   "female_mgr": 10.6,
+  "male_leave": 100.0,
   "roe": 8.9,
   "equity_ratio": 87.8,
   "revenue": 42540000000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "独創的アイデアを総合技術で価値ある製品に変え、より良い未来を支えます",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "信頼こそ全ての基本",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLHU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6804000.0,
@@ -51,6 +68,13 @@
    "top": 14,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": 29.3,
    "pos": 63,
@@ -59,5 +83,14 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

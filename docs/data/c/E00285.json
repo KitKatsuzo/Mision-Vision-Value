@@ -16,6 +16,7 @@
   "tenure": 9.9,
   "salary": 8976000.0,
   "female_mgr": 4.5,
+  "male_leave": 47.4,
   "roe": 8.0,
   "equity_ratio": 46.7,
   "revenue": 357675000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "髙松グループ2030vision",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "循環型・持続型社会インフラの創生に貢献するソリューションの提供",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "つながりで響きあい、オンリーワンの価値を生み出す",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDDS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8976000.0,
@@ -51,6 +71,13 @@
    "top": 35,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 47.4,
+   "pos": 24,
+   "n": 127,
+   "top": 76,
+   "avg": 71.1
+  },
   "growth": {
    "value": 35.5,
    "pos": 64,
@@ -59,5 +86,10 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

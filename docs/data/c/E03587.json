@@ -16,6 +16,7 @@
   "tenure": 19.1,
   "salary": 7385000.0,
   "female_mgr": 14.9,
+  "male_leave": 133.3,
   "roe": 4.23,
   "equity_ratio": 9.57,
   "revenue": 95363000000.0,
@@ -28,12 +29,52 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "堅実経営",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "信用の重視",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "永代取引によるお客さま感動満足の創造と豊かな地域社会の実現",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客さま感動満足（ＣＩＳ）の創造と豊かな地域社会の実現",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "食品・飲料",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAMP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7385000.0,
@@ -56,6 +97,13 @@
    "top": 60,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 133.3,
+   "pos": 98,
+   "n": 82,
+   "top": 2,
+   "avg": 102.3
+  },
   "growth": {
    "value": 40.4,
    "pos": 28,
@@ -64,5 +112,27 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.4%",
+     "avg": "60.4%",
+     "pos": 28,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

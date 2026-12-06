@@ -16,6 +16,7 @@
   "tenure": 12.5,
   "salary": 5492354.0,
   "female_mgr": 19.3,
+  "male_leave": 87.8,
   "roe": 8.8,
   "equity_ratio": 14.4,
   "revenue": 373106000000.0,
@@ -23,12 +24,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "マーケットの変化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "競合環境の激化",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "HIS Group Philosophy",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "Always be a challenger 常に挑戦者であり続けよう。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "挑戦心あふれ 世界をつなぎ 選ばれ続ける企業に Change＆Create",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XHDP",
   "end": "2025-10-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5492354.0,
@@ -51,6 +85,13 @@
    "top": 48,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 87.8,
+   "pos": 64,
+   "n": 407,
+   "top": 36,
+   "avg": 69.3
+  },
   "growth": {
    "value": 214.7,
    "pos": 92,
@@ -59,5 +100,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "214.7%",
+     "avg": "152%",
+     "pos": 92,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

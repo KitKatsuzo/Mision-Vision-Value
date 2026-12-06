@@ -22,12 +22,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "子どもの好奇心",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "― 子どもの好奇心が、はじける瞬間をつくりたい！―",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "を持った人材を活用し、社内の多様性を図ってまいります。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XYGD",
   "end": "2026-01-20"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6002892.0,
@@ -58,5 +78,27 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "86.7%",
+     "avg": "11.7%",
+     "pos": 100,
+     "n": 92,
+     "src": "有価証券報告書",
+     "at": "2026-01-20",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

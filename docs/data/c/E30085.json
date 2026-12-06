@@ -16,6 +16,7 @@
   "tenure": 6.3,
   "salary": 6575000.0,
   "female_mgr": 13.3,
+  "male_leave": 100.0,
   "roe": 6.0,
   "equity_ratio": 71.7,
   "revenue": 2584637000.0,
@@ -29,12 +30,27 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべての人々が安心してITを利用できる社会を創る",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "VISION2030",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD54",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6575000.0,
@@ -57,6 +73,13 @@
    "top": 54,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 25.0,
    "pos": 33,
@@ -65,5 +88,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

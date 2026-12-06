@@ -16,6 +16,7 @@
   "tenure": 4.8,
   "salary": 3954000.0,
   "female_mgr": 69.8,
+  "male_leave": 80.0,
   "roe": 0.5,
   "equity_ratio": 36.1,
   "revenue": 4453921000.0,
@@ -25,16 +26,32 @@
  "mvv": {
   "words": [
    {
-    "text": "働くの全てを。",
+    "text": "リモートワークを当たり前にする",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "創り変える。働くの全てを。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "自然体で合理的な世界",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "CASTER BIZ",
     "kind": "ミッション",
     "themes": []
    }
   ],
   "by": "rule",
+  "v": 2,
   "doc": "S100ZDCW",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 3954000.0,
@@ -56,6 +73,13 @@
    "n": 444,
    "top": 3,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 407,
+   "top": 44,
+   "avg": 69.3
   },
   "growth": {
    "value": 33.4,

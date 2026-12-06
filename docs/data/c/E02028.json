@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 5897000.0,
   "female_mgr": 5.9,
+  "male_leave": 80.0,
   "roe": 4.1,
   "equity_ratio": 60.2,
   "revenue": 8872739000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "高い企業倫理に基づき、人間性を尊重し、時代の変化に適切に対応しながら、共存共栄のもとに豊かな社会づくりに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKQN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5897000.0,
@@ -51,6 +61,13 @@
    "top": 42,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 48,
+   "n": 187,
+   "top": 52,
+   "avg": 77.9
+  },
   "growth": {
    "value": 15.2,
    "pos": 43,
@@ -59,5 +76,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

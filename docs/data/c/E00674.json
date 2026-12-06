@@ -16,6 +16,7 @@
   "tenure": 16.3,
   "salary": 7091442.0,
   "female_mgr": 8.8,
+  "male_leave": 139.1,
   "roe": 8.0,
   "equity_ratio": 73.9,
   "revenue": 103125000000.0,
@@ -27,12 +28,38 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "愛し愛され",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地球環境問題への取組みなど社会的責任を果たす",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営資本",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "人を大切にし、人を育てる",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU2H",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7091442.0,
@@ -55,6 +82,13 @@
    "top": 20,
    "avg": 5.7
   },
+  "male_leave": {
+   "value": 139.1,
+   "pos": 100,
+   "n": 22,
+   "top": 1,
+   "avg": 76.5
+  },
   "growth": {
    "value": 29.4,
    "pos": 96,
@@ -63,5 +97,14 @@
    "avg": 12.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

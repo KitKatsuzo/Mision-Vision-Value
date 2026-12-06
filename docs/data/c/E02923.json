@@ -16,6 +16,7 @@
   "tenure": 15.1,
   "salary": 5732000.0,
   "female_mgr": 26.9,
+  "male_leave": 100.0,
   "roe": 11.2,
   "equity_ratio": 60.3,
   "revenue": 16812398000.0,
@@ -27,12 +28,19 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは世界一の靴下総合企業を実現します",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y4Z8",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5732000.0,
@@ -54,6 +62,13 @@
    "n": 236,
    "top": 7,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
   },
   "growth": {
    "value": 22.9,

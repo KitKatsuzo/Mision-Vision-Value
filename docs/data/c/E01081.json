@@ -16,6 +16,7 @@
   "tenure": 12.9,
   "salary": 8308817.0,
   "female_mgr": 3.2,
+  "male_leave": 68.5,
   "roe": 15.6,
   "equity_ratio": 784.44,
   "revenue": 461843000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "装置産業型企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "技術立脚型企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "マテリアリティ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "働く人が、充実感を得られる場所に。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YINW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8308817.0,
@@ -50,6 +73,13 @@
    "n": 28,
    "top": 70,
    "avg": 6.6
+  },
+  "male_leave": {
+   "value": 68.5,
+   "pos": 21,
+   "n": 25,
+   "top": 79,
+   "avg": 77.7
   },
   "growth": {
    "value": 52.7,

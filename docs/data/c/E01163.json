@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 6998038.0,
   "female_mgr": 2.5,
+  "male_leave": 50.0,
   "roe": 9.43,
   "equity_ratio": 39.52,
   "revenue": 45700000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "CSR2033",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Vision2033",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ＣＳＲ2033",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK9E",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6998038.0,
@@ -50,6 +68,13 @@
    "n": 43,
    "top": 76,
    "avg": 5.4
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 14,
+   "n": 43,
+   "top": 86,
+   "avg": 74.6
   },
   "growth": {
    "value": 27.2,

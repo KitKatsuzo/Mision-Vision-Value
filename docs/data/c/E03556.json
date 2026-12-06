@@ -16,6 +16,7 @@
   "tenure": 14.4,
   "salary": 8370000.0,
   "female_mgr": 19.0,
+  "male_leave": 97.6,
   "roe": 7.83,
   "equity_ratio": 5.92,
   "revenue": 445037000000.0,
@@ -27,12 +28,56 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ステークホルダーの思いが叶う場所",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "一人ひとりの思いを、もっと実現できる地域社会にする",
+    "kind": "パーパス",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "地域に寄り添う エンゲージメントバンクグループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域エコシステム",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "パーパス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ちばぎんグループサステナビリティ方針",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDSE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8370000.0,
@@ -55,6 +100,13 @@
    "top": 45,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 97.6,
+   "pos": 12,
+   "n": 82,
+   "top": 88,
+   "avg": 102.3
+  },
   "growth": {
    "value": 88.5,
    "pos": 85,
@@ -63,5 +115,39 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "19%",
+     "avg": "17.1%",
+     "pos": 55,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "97.6%",
+     "avg": "102.3%",
+     "pos": 12,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

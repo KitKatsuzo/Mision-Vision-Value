@@ -16,6 +16,7 @@
   "tenure": 15.5,
   "salary": 6240495.0,
   "female_mgr": 11.1,
+  "male_leave": 100.0,
   "roe": 6.5,
   "equity_ratio": 65.2,
   "revenue": 626957000000.0,
@@ -27,12 +28,40 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域のライフラインとして価値ある商品・サービスを低価格で提供し、豊かな暮らしに貢献",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは何のために存在するのか",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "豊かな大地に輝く懸け橋（Bridge on the Rich Land for Your Life）",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域のライフラインとして価値ある商品・サービスを低価格で提供し、豊かな暮らしに貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y640",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6240495.0,
@@ -55,6 +84,13 @@
    "top": 56,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 8.6,
    "pos": 27,
@@ -63,5 +99,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

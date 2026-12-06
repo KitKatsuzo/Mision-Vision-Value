@@ -15,6 +15,7 @@
   "age": 42.6,
   "tenure": 16.0,
   "salary": 7556519.0,
+  "male_leave": 70.0,
   "roe": 8.1,
   "equity_ratio": 46.4,
   "revenue": 120282000000.0,
@@ -22,12 +23,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "誠意をもって顧客の信頼を得る仕事をする",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "何より優先すべきはコンプライアンス",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "働きがい",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHOM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7556519.0,
@@ -43,6 +65,13 @@
    "top": 24,
    "avg": 13.1
   },
+  "male_leave": {
+   "value": 70.0,
+   "pos": 46,
+   "n": 222,
+   "top": 54,
+   "avg": 69.6
+  },
   "growth": {
    "value": 26.9,
    "pos": 56,
@@ -51,5 +80,39 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16年",
+     "avg": "13.1年",
+     "pos": 76,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "756万円",
+     "avg": "718万円",
+     "pos": 69,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

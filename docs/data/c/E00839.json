@@ -16,6 +16,7 @@
   "tenure": 16.1,
   "salary": 5200000.0,
   "female_mgr": 4.5,
+  "male_leave": 0.0,
   "roe": 82.8,
   "equity_ratio": 42.3,
   "revenue": 82707775000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "異素材加工技術の統合を軸に、製造業発展の一翼を担う",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLN8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5200000.0,
@@ -50,6 +58,13 @@
    "n": 177,
    "top": 72,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 171,
+   "top": 99,
+   "avg": 78.6
   },
   "growth": {
    "value": 455.7,

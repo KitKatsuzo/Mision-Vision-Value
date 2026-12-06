@@ -16,6 +16,7 @@
   "tenure": 16.9,
   "salary": 7430926.0,
   "female_mgr": 3.7,
+  "male_leave": 29.6,
   "roe": 4.8,
   "equity_ratio": 56.7,
   "revenue": 315106000000.0,
@@ -23,12 +24,57 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "100年企業",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "鉄づくりを通じて社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界のインフラづくりや地球の環境保全に貢献する企業",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "すべてのステークホルダーに貢献する企業",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "資源循環型事業を通じて社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "連帯感・チームワーク",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "チェーンでの脱炭素の要求に追従できず販売機会の喪失カーボンコストエネルギーコストの高騰",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGQP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7430926.0,
@@ -51,6 +97,13 @@
    "top": 38,
    "avg": 3.9
   },
+  "male_leave": {
+   "value": 29.6,
+   "pos": 10,
+   "n": 31,
+   "top": 90,
+   "avg": 65.7
+  },
   "growth": {
    "value": 7.6,
    "pos": 57,
@@ -59,5 +112,14 @@
    "avg": 3.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

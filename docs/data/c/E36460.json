@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 1036.0,
   "female_mgr": 9.2,
+  "male_leave": 61.5,
   "roe": 12.4,
   "equity_ratio": 35.6,
   "revenue": 68131000000.0,
@@ -24,12 +25,22 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新たな価値を創造し、社会に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSJW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 9.2,
@@ -37,6 +48,13 @@
    "n": 425,
    "top": 74,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 61.5,
+   "pos": 22,
+   "n": 377,
+   "top": 78,
+   "avg": 78.7
   },
   "growth": {
    "value": 35.3,
@@ -46,5 +64,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "35.3%",
+     "avg": "483%",
+     "pos": 42,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

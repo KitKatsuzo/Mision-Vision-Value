@@ -16,6 +16,7 @@
   "tenure": 22.6,
   "salary": 6665128.0,
   "female_mgr": 8.3,
+  "male_leave": 93.0,
   "roe": 7.8,
   "equity_ratio": 31.3,
   "revenue": 264714000000.0,
@@ -27,12 +28,63 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ＮＡＮＫＡＩグループの経営規範",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ＮＡＮＫＡＩグループサステナビリティ方針",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "しあわせなくらし",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "地球環境保全",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続的な企業価値の向上",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "持続可能な社会の実現",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な人財と多様な専門性の向上",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "いきいきと健康に働ける環境づくり",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBA0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6665128.0,
@@ -55,6 +107,13 @@
    "top": 28,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 93.0,
+   "pos": 58,
+   "n": 58,
+   "top": 42,
+   "avg": 77.8
+  },
   "growth": {
    "value": 31.2,
    "pos": 62,
@@ -63,5 +122,68 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.3%",
+     "avg": "7.2%",
+     "pos": 72,
+     "n": 55,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "93%",
+     "avg": "77.8%",
+     "pos": 58,
+     "n": 58,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "22.6年",
+     "avg": "15.3年",
+     "pos": 97,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "667万円",
+     "avg": "669万円",
+     "pos": 55,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

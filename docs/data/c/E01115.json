@@ -16,6 +16,7 @@
   "tenure": 16.5,
   "salary": 5736000.0,
   "female_mgr": 9.1,
+  "male_leave": 44.4,
   "roe": 3.21,
   "equity_ratio": 51.6,
   "revenue": 7852091000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "AR-2030 VISION",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ステークホルダー・エンゲージメントを高める",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "個性を尊重し特徴ある企業に高めよう。豊かな人間関係、生活の向上を目指し社会に奉仕しよう。",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "環境にやさしいものづくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKQB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5736000.0,
@@ -51,6 +79,13 @@
    "top": 1,
    "avg": 4.9
   },
+  "male_leave": {
+   "value": 44.4,
+   "pos": 7,
+   "n": 15,
+   "top": 93,
+   "avg": 80.0
+  },
   "growth": {
    "value": 11.8,
    "pos": 27,
@@ -59,5 +94,39 @@
    "avg": 28.6
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.1%",
+     "avg": "4.9%",
+     "pos": 100,
+     "n": 15,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "44.4%",
+     "avg": "80%",
+     "pos": 7,
+     "n": 15,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

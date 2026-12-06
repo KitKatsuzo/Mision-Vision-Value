@@ -16,6 +16,7 @@
   "tenure": 4.2,
   "salary": 7614000.0,
   "female_mgr": 14.3,
+  "male_leave": 100.0,
   "roe": 25.7,
   "equity_ratio": 19.3,
   "revenue": 25699624000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "グリーンエネルギーがめぐる世界の実現",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "創り・使う、制御する、送る、繋ぐ",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3DI",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7614000.0,
@@ -50,6 +63,13 @@
    "n": 24,
    "top": 9,
    "avg": 7.0
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 65,
+   "n": 25,
+   "top": 35,
+   "avg": 91.6
   },
   "growth": {
    "value": 36.3,

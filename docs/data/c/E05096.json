@@ -16,6 +16,7 @@
   "tenure": 5.9,
   "salary": 4882000.0,
   "female_mgr": 29.2,
+  "male_leave": 21.4,
   "roe": 23.3,
   "equity_ratio": 40.8,
   "revenue": 61393938000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべてのステークホルダーへの価値提供",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "プロフェッショナルとともに事業を創造することにより、豊かな社会を創る",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "国連ビジネスと人権に関する指導原則",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "の理解と浸透度の高い組織の構築",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "を具現化するためのリーダーの育成と経営人材の創出",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6IG",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4882000.0,
@@ -51,6 +84,13 @@
    "top": 25,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 21.4,
+   "pos": 11,
+   "n": 407,
+   "top": 89,
+   "avg": 69.3
+  },
   "growth": {
    "value": 46.9,
    "pos": 54,
@@ -59,5 +99,31 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46.9%",
+     "avg": "152%",
+     "pos": 54,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

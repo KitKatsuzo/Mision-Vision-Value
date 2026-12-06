@@ -16,6 +16,7 @@
   "tenure": 2.6,
   "salary": 11661379.0,
   "female_mgr": 24.1,
+  "male_leave": 116.6,
   "roe": 8.62,
   "equity_ratio": 211.06,
   "revenue": 25214000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "つぎのアタリマエをつくる",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YM27",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11661379.0,
@@ -50,6 +58,13 @@
    "n": 425,
    "top": 23,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 116.6,
+   "pos": 97,
+   "n": 377,
+   "top": 3,
+   "avg": 78.7
   },
   "growth": {
    "value": 35.1,

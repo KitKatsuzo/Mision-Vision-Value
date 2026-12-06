@@ -16,6 +16,7 @@
   "tenure": 23.5,
   "salary": 12280000.0,
   "female_mgr": 2.4,
+  "male_leave": 98.2,
   "roe": 2.7,
   "equity_ratio": 4117.88,
   "revenue": 4539270000000.0,
@@ -29,47 +30,34 @@
  "mvv": {
   "words": [
    {
-    "text": "ＪＦＥグループは、常に世界最高の技術をもって社会に貢献します。",
+    "text": "ＪＦＥグループ企業行動指針",
     "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "持続的成長のための事業基盤",
+    "kind": "ビジョン",
     "themes": [
-     "society"
+     "grow"
     ]
    },
    {
-    "text": "挑戦。柔軟。誠実。",
-    "kind": "行動指針",
-    "themes": [
-     "challenge",
-     "sincere"
-    ]
+    "text": "ＪＦＥビジョン2035",
+    "kind": "ビジョン",
+    "themes": []
    },
    {
-    "text": "ねがう未来に、鉄で応える。",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "くらしの礎を 創る・担う・つなぐ – Just For the Earth",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "世界をつなぐ。鉄でつなぐ。",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
+    "text": "鉄鋼事業のＧＨＧ排出量削減",
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
-  "by": "ai",
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCUD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 12280000.0,
@@ -92,6 +80,13 @@
    "top": 53,
    "avg": 3.9
   },
+  "male_leave": {
+   "value": 98.2,
+   "pos": 93,
+   "n": 31,
+   "top": 7,
+   "avg": 65.7
+  },
   "growth": {
    "value": 4.0,
    "pos": 44,
@@ -101,29 +96,8 @@
   }
  },
  "check": {
-  "society": {
+  "grow": {
    "v": "none",
-   "facts": []
-  },
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "4%",
-     "avg": "3.8%",
-     "pos": 44,
-     "n": 36,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

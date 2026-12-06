@@ -16,6 +16,7 @@
   "tenure": 17.4,
   "salary": 6186000.0,
   "female_mgr": 3.7,
+  "male_leave": 83.3,
   "roe": 4.0,
   "equity_ratio": 37.6,
   "revenue": 136821000000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "環境と人にやさしい技術への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YL3Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6186000.0,
@@ -51,6 +61,13 @@
    "top": 72,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 54,
+   "n": 187,
+   "top": 46,
+   "avg": 77.9
+  },
   "growth": {
    "value": -2.5,
    "pos": 19,
@@ -59,5 +76,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

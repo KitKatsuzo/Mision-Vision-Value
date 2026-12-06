@@ -16,6 +16,7 @@
   "tenure": 12.9,
   "salary": 5697515.0,
   "female_mgr": 9.6,
+  "male_leave": 80.0,
   "roe": 11.5,
   "equity_ratio": 35.4,
   "revenue": 1041165000000.0,
@@ -23,12 +24,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "“お客様喜ばせ業”をつなぎ、期待を超える",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "個社の特長・強みを伸ばすグループ経営の実現",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "顧客基盤の拡充と経営基盤の強化",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人の力を会社成長の原動力とする",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "顧客基盤の拡充",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "を実感出来るか働きがいを感じる能力発揮度",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZI7X",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5697515.0,
@@ -51,6 +95,13 @@
    "top": 60,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 266,
+   "top": 44,
+   "avg": 65.8
+  },
   "growth": {
    "value": 31.4,
    "pos": 48,
@@ -59,5 +110,43 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.9年",
+     "avg": "11.3年",
+     "pos": 63,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "570万円",
+     "avg": "577万円",
+     "pos": 58,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

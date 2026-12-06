@@ -16,6 +16,7 @@
   "tenure": 3.76,
   "salary": 12208000.0,
   "female_mgr": 16.7,
+  "male_leave": 85.7,
   "roe": 13.0,
   "equity_ratio": 74.0,
   "revenue": 8691000000.0,
@@ -23,12 +24,42 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会を変える 事業を創る。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "挑戦者が一番会いたい人になる。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "構想し、戦略を立て、仲間を集め、挑戦する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "を体現できるプロフェッショナル人材の育成に取り組んでいます。",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD1A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 12208000.0,
@@ -51,6 +82,13 @@
    "top": 55,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 62,
+   "n": 407,
+   "top": 38,
+   "avg": 69.3
+  },
   "growth": {
    "value": -75.6,
    "pos": 1,
@@ -59,5 +97,31 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-75.6%",
+     "avg": "152%",
+     "pos": 1,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

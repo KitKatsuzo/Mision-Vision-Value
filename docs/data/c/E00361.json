@@ -22,12 +22,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "おなかにやさしい",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "おなかにやさしい会社",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ユーモアな食品を提供し、未来を創る会社",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "共創・創意・進歩",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "周到・果敢",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "誠意・公正",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "奉仕・献身",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJQ7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7097000.0,
@@ -51,5 +92,14 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

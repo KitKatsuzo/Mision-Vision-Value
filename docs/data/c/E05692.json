@@ -22,12 +22,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "JINUSHIビジネス（※）を通じて安全な不動産金融商品を創り出し、世界の人々の資産を守る一翼を担う。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "JINUSHIビジネスを通じて安全な不動産金融商品を創り出し、世界の人々の資産を守る一翼を担う。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XS0T",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 17500000.0,
@@ -51,5 +67,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

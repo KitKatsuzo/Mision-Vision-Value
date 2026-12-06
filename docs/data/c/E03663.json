@@ -16,6 +16,7 @@
   "tenure": 15.8,
   "salary": 6556000.0,
   "female_mgr": 14.5,
+  "male_leave": 100.0,
   "roe": 5.15,
   "equity_ratio": 4.67,
   "revenue": 68517000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "働きがいのある銀行",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "思いやり",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "相互扶助",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YENS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6556000.0,
@@ -51,6 +71,13 @@
    "top": 62,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 62.3,
    "pos": 60,
@@ -59,5 +86,35 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.8年",
+     "avg": "17.4年",
+     "pos": 28,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "656万円",
+     "avg": "784万円",
+     "pos": 25,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

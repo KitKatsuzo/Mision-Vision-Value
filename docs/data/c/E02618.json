@@ -16,6 +16,7 @@
   "tenure": 10.0,
   "salary": 6290064.0,
   "female_mgr": 2.6,
+  "male_leave": 89.5,
   "roe": 3.4,
   "equity_ratio": 69.1,
   "revenue": 93222000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "飛躍へ の基盤造り",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y60M",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6290064.0,
@@ -50,6 +58,13 @@
    "n": 236,
    "top": 81,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 89.5,
+   "pos": 62,
+   "n": 222,
+   "top": 38,
+   "avg": 69.6
   },
   "growth": {
    "value": 24.3,

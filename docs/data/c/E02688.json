@@ -16,6 +16,7 @@
   "tenure": 13.3,
   "salary": 6814000.0,
   "female_mgr": 8.7,
+  "male_leave": 72.0,
   "roe": 5.1,
   "equity_ratio": 22.6,
   "revenue": 660538000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ユーザー目線",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "三方よし",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地産地消",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "意欲：willingness",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "態度を選ぶ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "仕事を楽しむ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "注意を向ける",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "人を喜ばせる",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJLK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6814000.0,
@@ -50,6 +93,13 @@
    "n": 42,
    "top": 51,
    "avg": 12.7
+  },
+  "male_leave": {
+   "value": 72.0,
+   "pos": 12,
+   "n": 41,
+   "top": 88,
+   "avg": 84.2
   },
   "growth": {
    "value": 33.5,

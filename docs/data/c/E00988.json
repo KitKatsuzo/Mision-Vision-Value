@@ -16,6 +16,7 @@
   "tenure": 17.2,
   "salary": 10855077.0,
   "female_mgr": 7.6,
+  "male_leave": 84.4,
   "roe": 7.7,
   "equity_ratio": 63.4,
   "revenue": 3356969000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地球上の笑顔の回数を増やしていく。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "SVP2030",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "VISION2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Green Value Products",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIBH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10855077.0,
@@ -50,6 +73,13 @@
    "n": 177,
    "top": 43,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 84.4,
+   "pos": 49,
+   "n": 171,
+   "top": 51,
+   "avg": 78.6
   },
   "growth": {
    "value": 32.9,

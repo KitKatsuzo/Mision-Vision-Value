@@ -16,6 +16,7 @@
   "tenure": 15.6,
   "salary": 7611000.0,
   "female_mgr": 16.6,
+  "male_leave": 85.3,
   "roe": 9.4,
   "equity_ratio": 54.1,
   "revenue": 240490000000.0,
@@ -27,12 +28,37 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "顧客第一主義",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境、安全、安心、健康",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "食品トレーを通じて、お客様の快適な食生活を創造する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDYF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7611000.0,
@@ -55,6 +81,13 @@
    "top": 16,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 85.3,
+   "pos": 50,
+   "n": 171,
+   "top": 50,
+   "avg": 78.6
+  },
   "growth": {
    "value": 22.9,
    "pos": 63,
@@ -63,5 +96,60 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.6年",
+     "avg": "15年",
+     "pos": 43,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "761万円",
+     "avg": "719万円",
+     "pos": 64,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.9%",
+     "avg": "30.5%",
+     "pos": 63,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

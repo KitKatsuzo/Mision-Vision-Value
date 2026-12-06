@@ -16,6 +16,7 @@
   "tenure": 6.43,
   "salary": 8326000.0,
   "female_mgr": 22.2,
+  "male_leave": 75.0,
   "roe": 2.6,
   "equity_ratio": 1051.11,
   "revenue": 278715000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "食の感動で、この星を満たせ。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "本能が歓ぶ食の感動体験を探求し世界中をワクワクさせ続ける",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDW4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8326000.0,
@@ -50,6 +63,13 @@
    "n": 289,
    "top": 24,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 51,
+   "n": 266,
+   "top": 49,
+   "avg": 65.8
   },
   "growth": {
    "value": 81.7,

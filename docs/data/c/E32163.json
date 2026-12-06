@@ -15,6 +15,7 @@
   "age": 41.2,
   "tenure": 5.2,
   "salary": 6491033.0,
+  "male_leave": 0.0,
   "roe": 9.1,
   "equity_ratio": 34.3,
   "revenue": 18358123000.0,
@@ -27,12 +28,39 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新しい常識で、地球と人をグリーンにする。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "自分でつかうエネルギー",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "自分で創る",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "サステナグロース2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Green300",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YRWH",
   "end": "2026-04-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6491033.0,
@@ -47,6 +75,13 @@
    "n": 148,
    "top": 96,
    "avg": 14.5
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 127,
+   "top": 98,
+   "avg": 71.1
   },
   "growth": {
    "value": 155.4,

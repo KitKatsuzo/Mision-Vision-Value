@@ -16,6 +16,7 @@
   "tenure": 5.6,
   "salary": 6709000.0,
   "female_mgr": 46.7,
+  "male_leave": 0.0,
   "roe": 14.8,
   "equity_ratio": 78.3,
   "revenue": 16610070000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "良いもの面白いもの望まれるものを徹底的に追求していく",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YET5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6709000.0,
@@ -50,6 +58,13 @@
    "n": 425,
    "top": 3,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 377,
+   "top": 99,
+   "avg": 78.7
   },
   "growth": {
    "value": 82.7,

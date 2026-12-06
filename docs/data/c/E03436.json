@@ -16,6 +16,7 @@
   "tenure": 11.34,
   "salary": 5063073.0,
   "female_mgr": 19.0,
+  "male_leave": 100.0,
   "roe": 9.7,
   "equity_ratio": 79.2,
   "revenue": 13314546000.0,
@@ -27,12 +28,38 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "味覚とサービスを通して都会生活に安全で楽しい食の場を提供する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "あったら楽しい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "手の届く贅沢",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安全で楽しい食の場",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YSG1",
   "end": "2026-04-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5063073.0,
@@ -55,6 +82,13 @@
    "top": 33,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 61.5,
    "pos": 69,
@@ -63,5 +97,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

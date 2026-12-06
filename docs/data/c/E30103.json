@@ -16,6 +16,7 @@
   "tenure": 24.4,
   "salary": 13050000.0,
   "female_mgr": 12.9,
+  "male_leave": 98.2,
   "roe": 8.23,
   "equity_ratio": 5.08,
   "revenue": 443313000000.0,
@@ -28,12 +29,43 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "質の高い総合金融サービスの提供を通じ、地域とともに、ゆたかな未来を創り続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "地域とともにあゆむ価値創造グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "・文化の醸成［R/0］",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "の多様化≫環境変化のスピードが増しており、今後も目まぐるしい変化が予想されます。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAVM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13050000.0,
@@ -56,6 +88,13 @@
    "top": 66,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 98.2,
+   "pos": 18,
+   "n": 82,
+   "top": 82,
+   "avg": 102.3
+  },
   "growth": {
    "value": 65.4,
    "pos": 66,
@@ -64,5 +103,60 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "65.4%",
+     "avg": "60.4%",
+     "pos": 66,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "12.9%",
+     "avg": "17.1%",
+     "pos": 34,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "98.2%",
+     "avg": "102.3%",
+     "pos": 18,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 3.3,
   "salary": 10004876.0,
   "female_mgr": 23.6,
+  "male_leave": 100.0,
   "roe": 12.6,
   "equity_ratio": 5743.73,
   "revenue": 2468892000000.0,
@@ -23,12 +24,64 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地球環境",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "女性の健康",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "個別化医療や病気の克服を目指す治療法の開発",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ経営",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "(2)人財の育成と環境整備",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "ネットゼロ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "カーボンニュートラル",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "の実現に向け、イノベーションの源泉である人財力を強化 人財力を最大化させるための環境整備",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUA7",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10004876.0,
@@ -51,6 +104,13 @@
    "top": 18,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 77,
+   "n": 40,
+   "top": 23,
+   "avg": 83.3
+  },
   "growth": {
    "value": 64.8,
    "pos": 76,
@@ -59,5 +119,60 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.3年",
+     "avg": "9.8年",
+     "pos": 11,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,000万円",
+     "avg": "855万円",
+     "pos": 78,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "64.8%",
+     "avg": "86.9%",
+     "pos": 76,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 8.5,
   "salary": 8302000.0,
   "female_mgr": 13.8,
+  "male_leave": 48.5,
   "roe": 15.8,
   "equity_ratio": 35.5,
   "revenue": 1264053000000.0,
@@ -23,12 +24,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "食を通じて、人類社会の安定と発展に責任をおう",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界中の人々に安全でおいしい食を手軽な価格で提供する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "食を通じて、人類社会の安定と発展に責任をおい、世界から飢餓と貧困を撲滅する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ゼンショーグループ憲章",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ゼンショーグループ宣言",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "多様性、主体性、独創性を尊び、ひとりひとりがいきいきと働ける活力組織",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKA9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8302000.0,
@@ -51,6 +93,13 @@
    "top": 45,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 48.5,
+   "pos": 26,
+   "n": 266,
+   "top": 74,
+   "avg": 65.8
+  },
   "growth": {
    "value": 92.0,
    "pos": 83,
@@ -59,5 +108,47 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "13.8%",
+     "avg": "16.1%",
+     "pos": 55,
+     "n": 289,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "48.5%",
+     "avg": "65.8%",
+     "pos": 26,
+     "n": 266,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

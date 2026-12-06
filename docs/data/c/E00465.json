@@ -16,6 +16,7 @@
   "tenure": 16.1,
   "salary": 6102358.0,
   "female_mgr": 12.5,
+  "male_leave": 100.0,
   "roe": 0.9,
   "equity_ratio": 86.3,
   "revenue": 14988000000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人・食・味を豊に社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会と家族(自分)のために自分の力を発揮できる普通の会社",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHEX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6102358.0,
@@ -51,6 +68,13 @@
    "top": 33,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
+  },
   "growth": {
    "value": -0.1,
    "pos": 8,
@@ -59,5 +83,10 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

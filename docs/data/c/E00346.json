@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 8980584.0,
   "female_mgr": 20.0,
+  "male_leave": 110.0,
   "roe": 6.5,
   "equity_ratio": 61.1,
   "revenue": 865004000000.0,
@@ -27,12 +28,45 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "信を万事の本と為す",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "時代への適合",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "健康で豊かな生活づくりに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "健康と信頼をお届けする",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "日清製粉グループサステナビリティの考え方",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE6A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8980584.0,
@@ -55,6 +89,13 @@
    "top": 11,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 110.0,
+   "pos": 98,
+   "n": 115,
+   "top": 2,
+   "avg": 81.6
+  },
   "growth": {
    "value": 27.3,
    "pos": 60,
@@ -63,5 +104,43 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.2年",
+     "avg": "14.4年",
+     "pos": 50,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "898万円",
+     "avg": "7,788万円",
+     "pos": 92,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

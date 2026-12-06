@@ -16,6 +16,7 @@
   "tenure": 18.3,
   "salary": 6221418.0,
   "female_mgr": 7.2,
+  "male_leave": 48.1,
   "roe": 9.2,
   "equity_ratio": 56.8,
   "revenue": 597026000000.0,
@@ -29,12 +30,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ありがとうの心",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "武士の精神",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "初任研修",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y7EC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6221418.0,
@@ -56,6 +74,13 @@
    "n": 444,
    "top": 84,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 48.1,
+   "pos": 21,
+   "n": 407,
+   "top": 79,
+   "avg": 69.3
   },
   "growth": {
    "value": 22.1,

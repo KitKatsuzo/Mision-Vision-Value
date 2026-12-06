@@ -16,6 +16,7 @@
   "tenure": 17.9,
   "salary": 5912000.0,
   "female_mgr": 4.9,
+  "male_leave": 70.0,
   "roe": -4.4,
   "equity_ratio": 29.0,
   "revenue": 73202000000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "時代をリードする価値ある商品・サービスを提供し、美しく豊かなクルマ社会の実現に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "美しく豊かな地球環境と共生できるものづくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEJ6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5912000.0,
@@ -51,6 +68,13 @@
    "top": 34,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 70.0,
+   "pos": 32,
+   "n": 72,
+   "top": 68,
+   "avg": 73.4
+  },
   "growth": {
    "value": 5.9,
    "pos": 6,
@@ -59,5 +83,10 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

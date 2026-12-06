@@ -16,6 +16,7 @@
   "tenure": 16.1,
   "salary": 6510000.0,
   "female_mgr": 8.9,
+  "male_leave": 65.8,
   "roe": 4.7,
   "equity_ratio": 67.3,
   "revenue": 108040000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ローカライズ戦略",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "身近な暮らしを科学する",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "うれしい",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHXH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6510000.0,
@@ -50,6 +68,13 @@
    "n": 15,
    "top": 7,
    "avg": 4.9
+  },
+  "male_leave": {
+   "value": 65.8,
+   "pos": 29,
+   "n": 15,
+   "top": 71,
+   "avg": 80.0
   },
   "growth": {
    "value": 20.6,

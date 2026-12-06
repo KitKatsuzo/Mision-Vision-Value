@@ -16,6 +16,7 @@
   "tenure": 18.9,
   "salary": 9055526.0,
   "female_mgr": 15.4,
+  "male_leave": 100.0,
   "roe": 46.3,
   "equity_ratio": 736.16,
   "revenue": 453294000000.0,
@@ -27,12 +28,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人々の健康で豊かな生活のために、研究開発を基盤とした新たな価値の創造により、広く社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "もっと、ずっと、健やかに。最先端の技術と英知で、未来を切り拓く企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "（全役員",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH3M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9055526.0,
@@ -55,6 +78,13 @@
    "top": 62,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 77,
+   "n": 40,
+   "top": 23,
+   "avg": 83.3
+  },
   "growth": {
    "value": -19.1,
    "pos": 18,
@@ -63,5 +93,56 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-19.1%",
+     "avg": "86.9%",
+     "pos": 18,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.9年",
+     "avg": "9.8年",
+     "pos": 98,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "906万円",
+     "avg": "855万円",
+     "pos": 62,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -18,12 +18,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "デザイン、アート、テクノロジーの交点に立ち価値を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自社プロダクト開発",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "受託開発",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジネスの地産地消",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YN30",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "growth": {
    "value": 84.9,
@@ -33,5 +57,23 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "84.9%",
+     "avg": "483%",
+     "pos": 68,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

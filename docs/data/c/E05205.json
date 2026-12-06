@@ -14,6 +14,7 @@
   "employees": 420.0,
   "salary": 3677097.0,
   "female_mgr": 32.9,
+  "male_leave": 75.0,
   "roe": 12.5,
   "equity_ratio": 58.8,
   "revenue": 70911322000.0,
@@ -27,11 +28,12 @@
  },
  "mvv": {
   "words": [],
-  "by": "none",
+  "by": "fail",
+  "v": 2,
   "doc": "S100YFPN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 3677097.0,
@@ -46,6 +48,13 @@
    "n": 444,
    "top": 21,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 50,
+   "n": 407,
+   "top": 50,
+   "avg": 69.3
   },
   "growth": {
    "value": 51.7,

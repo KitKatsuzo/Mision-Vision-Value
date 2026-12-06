@@ -16,6 +16,7 @@
   "tenure": 11.0,
   "salary": 7565000.0,
   "female_mgr": 5.5,
+  "male_leave": 50.0,
   "roe": 13.0,
   "equity_ratio": 71.2,
   "revenue": 142374000000.0,
@@ -28,12 +29,27 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "都市住空間への挑戦と創造を通して、豊かな社会づくりに貢献していく。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ガーラマンションシリーズ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKKI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7565000.0,
@@ -56,6 +72,13 @@
    "top": 85,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 32,
+   "n": 78,
+   "top": 68,
+   "avg": 68.1
+  },
   "growth": {
    "value": 73.1,
    "pos": 68,
@@ -64,5 +87,27 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "73.1%",
+     "avg": "115%",
+     "pos": 68,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

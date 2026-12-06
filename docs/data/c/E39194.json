@@ -16,6 +16,7 @@
   "tenure": 4.4,
   "salary": 6506000.0,
   "female_mgr": 25.0,
+  "male_leave": 100.0,
   "roe": 21.0,
   "equity_ratio": 77.6,
   "revenue": 7496323000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様の飛躍的な労働生産性向上を目指す",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "オペレーションからの解放と創造的業務への後押し",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YL5B",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6506000.0,
@@ -51,6 +68,13 @@
    "top": 22,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 109.1,
    "pos": 76,
@@ -59,5 +83,27 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "109.1%",
+     "avg": "483%",
+     "pos": 76,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

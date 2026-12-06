@@ -16,6 +16,7 @@
   "tenure": 4.3,
   "salary": 5587000.0,
   "female_mgr": 39.0,
+  "male_leave": 75.0,
   "roe": 6.5,
   "equity_ratio": 26.4,
   "revenue": 17878317000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Eコマースで、日本の未来をリードする",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "いつも．TX（Total Transformation）",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ビーラン",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "社内原理原則",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI9F",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5587000.0,
@@ -51,6 +76,13 @@
    "top": 14,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 50,
+   "n": 407,
+   "top": 50,
+   "avg": 69.3
+  },
   "growth": {
    "value": 53.4,
    "pos": 58,
@@ -59,5 +91,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

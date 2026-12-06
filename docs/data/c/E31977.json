@@ -22,12 +22,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "日本発のAIガーディアンを目指す",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "日本発のAIガーディアン",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI0F",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7127000.0,

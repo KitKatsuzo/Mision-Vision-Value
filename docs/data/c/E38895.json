@@ -16,6 +16,7 @@
   "tenure": 2.3,
   "salary": 11079000.0,
   "female_mgr": 6.1,
+  "male_leave": 100.0,
   "roe": 18.45,
   "equity_ratio": 297.69,
   "revenue": 8421187000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "PRODUCE NEXT",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "顧客企業にとって上昇し続ける成果のスパイラルを生み出す",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "PRODUCE NEXT ～しあわせな未来を、共に拓く。～",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "TOP of MIND ～いつの時代も、いちばん必要とされる存在に。～",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "RISE above RISE ～絶えず進化を、絶えず成長を。～",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "ピュアコンサルティングタイムの最大化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "社員のケイパビリティの最大化",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6K8",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11079000.0,
@@ -51,6 +98,13 @@
    "top": 87,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 145.4,
    "pos": 88,
@@ -59,5 +113,51 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.3年",
+     "avg": "7.5年",
+     "pos": 5,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,108万円",
+     "avg": "3,885万円",
+     "pos": 96,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 6.8,
   "salary": 10060000.0,
   "female_mgr": 0.0,
+  "male_leave": 100.0,
   "roe": 22.9,
   "equity_ratio": 11.9,
   "revenue": 13218000000.0,
@@ -23,12 +24,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "金融サービスを通じて、社会・経済の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "金融サービスにおける革新者を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "健全な事業活動を通じて、関わる全ての人を大切にする",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Create the New Values ～ 新たな価値を創造し続ける～",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様から最も信頼される“FinTech”グループとなり、だれもが未来に投資できる社会を実現させる",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ダイバーシティ",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCGC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10060000.0,
@@ -51,6 +95,13 @@
    "top": 100,
    "avg": 13.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 23,
+   "top": 27,
+   "avg": 80.4
+  },
   "growth": {
    "value": 86.6,
    "pos": 72,
@@ -59,5 +110,60 @@
    "avg": 82.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "86.6%",
+     "avg": "82%",
+     "pos": 72,
+     "n": 33,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "0%",
+     "avg": "13.6%",
+     "pos": 0,
+     "n": 25,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "80.4%",
+     "pos": 73,
+     "n": 23,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

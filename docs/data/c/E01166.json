@@ -16,6 +16,7 @@
   "tenure": 22.3,
   "salary": 6679000.0,
   "female_mgr": 4.0,
+  "male_leave": 100.0,
   "roe": 2.8,
   "equity_ratio": 72.0,
   "revenue": 22312878000.0,
@@ -23,12 +24,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "志 KOKOROZASHI-Vision",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "実 MINORI-Profit",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "礎 ISHIZUE-Base",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "NOZAWA NEXT3",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "やすらぎと安心の創造",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "コンプライアンスマニュアル",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK4Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6679000.0,
@@ -51,6 +87,13 @@
    "top": 46,
    "avg": 5.4
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 43,
+   "top": 14,
+   "avg": 74.6
+  },
   "growth": {
    "value": 8.6,
    "pos": 20,
@@ -59,5 +102,27 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.6%",
+     "avg": "22.4%",
+     "pos": 20,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

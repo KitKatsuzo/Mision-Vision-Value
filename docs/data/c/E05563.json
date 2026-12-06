@@ -16,6 +16,7 @@
   "tenure": 7.6,
   "salary": 6700009.0,
   "female_mgr": 0.0,
+  "male_leave": 75.0,
   "roe": 18.7,
   "equity_ratio": 21.6,
   "revenue": 6574265000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業活動を効率化し便利にする",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ラクーンBtoBネットワーク",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YRIV",
   "end": "2026-04-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6700009.0,
@@ -50,6 +63,13 @@
    "n": 236,
    "top": 97,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 51,
+   "n": 222,
+   "top": 49,
+   "avg": 69.6
   },
   "growth": {
    "value": 37.3,

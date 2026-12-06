@@ -16,6 +16,7 @@
   "tenure": 12.6,
   "salary": 4474448.0,
   "female_mgr": 85.9,
+  "male_leave": 50.0,
   "roe": 3.8,
   "equity_ratio": 66.1,
   "revenue": 9267050000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "美を創造し、演出する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "美しさを共に奏でる",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIUO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4474448.0,
@@ -51,6 +68,13 @@
    "top": 1,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 11,
+   "n": 171,
+   "top": 89,
+   "avg": 78.6
+  },
   "growth": {
    "value": 1.2,
    "pos": 19,
@@ -59,5 +83,27 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1.2%",
+     "avg": "30.5%",
+     "pos": 19,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

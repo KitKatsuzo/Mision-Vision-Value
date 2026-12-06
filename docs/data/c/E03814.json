@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 223.0,
   "female_mgr": 10.4,
+  "male_leave": 72.4,
   "age": 46.8,
   "tenure": 19.8,
   "salary": 11132643.0,
@@ -29,12 +30,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "市場の持続的な発展を図り、豊かな社会の実現に貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員の成長",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "の浸透※１（",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YA84",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11132643.0,
@@ -57,6 +80,13 @@
    "top": 73,
    "avg": 20.6
   },
+  "male_leave": {
+   "value": 72.4,
+   "pos": 15,
+   "n": 28,
+   "top": 85,
+   "avg": 89.8
+  },
   "growth": {
    "value": 46.7,
    "pos": 63,
@@ -65,5 +95,43 @@
    "avg": 73.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.8年",
+     "avg": "10年",
+     "pos": 98,
+     "n": 41,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,113万円",
+     "avg": "789万円",
+     "pos": 95,
+     "n": 41,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 19.8,
   "salary": 7703580.0,
   "female_mgr": 2.5,
+  "male_leave": 100.0,
   "roe": 9.64,
   "equity_ratio": 4232.83,
   "revenue": 260836000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "独創的なアイデアと技術でお客様に喜ばれる製品・サービスを供給することで社会へ貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全と環境に配慮した企業活動を行う",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "VISION2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "常に自己研鑽に励み、改革・改善を行う",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "人の和を大切にし、明るい職場をつくる",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFKQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7703580.0,
@@ -51,6 +89,13 @@
    "top": 71,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 92,
+   "n": 72,
+   "top": 8,
+   "avg": 73.4
+  },
   "growth": {
    "value": 52.6,
    "pos": 79,
@@ -59,5 +104,22 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

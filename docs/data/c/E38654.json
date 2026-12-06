@@ -16,6 +16,7 @@
   "tenure": 4.5,
   "salary": 6294000.0,
   "female_mgr": 13.7,
+  "male_leave": 60.0,
   "roe": 31.4,
   "equity_ratio": 40.7,
   "revenue": 16095148000.0,
@@ -27,12 +28,48 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "先進性ある技術を通して、顧客の問題解決と社員の幸せを創造し、社会の未来発展に貢献する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "クラウド技術とデータ・AI活用によるビジネストランスフォーメーションデザイナーとして社会変革をリードする",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ＡＲＩグループ普遍的価値観",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "High Quality , High Performer の実現",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "社員の幸せの創造",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZJY3",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6294000.0,
@@ -55,6 +92,13 @@
    "top": 52,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 21,
+   "n": 377,
+   "top": 79,
+   "avg": 78.7
+  },
   "growth": {
    "value": 83.6,
    "pos": 68,
@@ -63,5 +107,56 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "83.6%",
+     "avg": "483%",
+     "pos": 68,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.5年",
+     "avg": "7.3年",
+     "pos": 33,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "629万円",
+     "avg": "1,585万円",
+     "pos": 41,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

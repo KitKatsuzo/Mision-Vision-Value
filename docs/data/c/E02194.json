@@ -16,6 +16,7 @@
   "tenure": 21.2,
   "salary": 6949000.0,
   "female_mgr": 3.9,
+  "male_leave": 88.5,
   "roe": -6.3,
   "equity_ratio": 45.4,
   "revenue": 321943000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "プレスを究めて、プレスを越える",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "卓越したプレス技術を通じて、環境に優しく、より安全な社会の実現",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "サステナビリティ経営の実現",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ユニプレスグループ サステナビリティ基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "UPSを基盤としたスマート化の推進",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "得意先品質最高評価の獲得",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "戦略的技術開発の充実・加速",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCON",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6949000.0,
@@ -51,6 +94,13 @@
    "top": 48,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 88.5,
+   "pos": 76,
+   "n": 72,
+   "top": 24,
+   "avg": 73.4
+  },
   "growth": {
    "value": 26.5,
    "pos": 34,
@@ -59,5 +109,14 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

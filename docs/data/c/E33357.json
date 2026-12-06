@@ -15,6 +15,7 @@
   "age": 31.0,
   "tenure": 4.9,
   "salary": 4372000.0,
+  "male_leave": 56.0,
   "roe": 23.5,
   "equity_ratio": 62.9,
   "revenue": 15015000000.0,
@@ -22,12 +23,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と企業の笑顔が見たい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "社会人学校",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XBSY",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4372000.0,
@@ -43,6 +58,13 @@
    "top": 67,
    "avg": 7.5
   },
+  "male_leave": {
+   "value": 56.0,
+   "pos": 31,
+   "n": 407,
+   "top": 69,
+   "avg": 69.3
+  },
   "growth": {
    "value": 59.4,
    "pos": 62,
@@ -51,5 +73,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 16.5,
   "salary": 7873788.0,
   "female_mgr": 10.3,
+  "male_leave": 44.4,
   "roe": 5.9,
   "equity_ratio": 39.2,
   "revenue": 213425000000.0,
@@ -23,12 +24,61 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "パーパス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ミッション",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "バリュー",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "誠実で透明な経営",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "健全な経営活動の実践",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "社会との調和",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "環境保全への貢献",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIN7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7873788.0,
@@ -51,6 +101,13 @@
    "top": 38,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 44.4,
+   "pos": 24,
+   "n": 222,
+   "top": 76,
+   "avg": 69.6
+  },
   "growth": {
    "value": 27.2,
    "pos": 57,
@@ -59,5 +116,18 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

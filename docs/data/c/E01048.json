@@ -16,6 +16,7 @@
   "tenure": 18.9,
   "salary": 7235000.0,
   "female_mgr": 3.3,
+  "male_leave": 122.2,
   "roe": 3.6,
   "equity_ratio": 49.5,
   "revenue": 82135000000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "個性を伸ばし 技術とサービスで みんなの夢を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "つなぐを化学する SPECIALITY CHEMICAL PARTNER",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ARAKAWA WAY ５つのKIZUNA",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "V-ACTION for sustainability",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "V-ACTION for the Future ～心と技を磨き いのちと社会に輝きを～",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "５つのKIZUNA",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "個性を伸ばし",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "（ARAKAWA",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF3H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7235000.0,
@@ -51,6 +100,13 @@
    "top": 83,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 122.2,
+   "pos": 100,
+   "n": 171,
+   "top": 1,
+   "avg": 78.6
+  },
   "growth": {
    "value": 2.0,
    "pos": 20,
@@ -59,5 +115,39 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.3%",
+     "avg": "9.9%",
+     "pos": 17,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "122.2%",
+     "avg": "78.6%",
+     "pos": 100,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

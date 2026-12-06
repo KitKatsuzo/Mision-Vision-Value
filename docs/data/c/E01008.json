@@ -16,6 +16,7 @@
   "tenure": 17.4,
   "salary": 6479323.0,
   "female_mgr": 2.2,
+  "male_leave": 100.0,
   "roe": 4.1,
   "equity_ratio": 69.6,
   "revenue": 78163000000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "複合技術による価値ある製品の創造とサービスを通じて社会の安全・安心・環境へ貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "積水樹脂グループビジョン2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "複合技術による価値ある製品の創造とサービスを通じて社会の安全・安心・環境に貢献する企業グループを目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "の実現に向け、自ら考え、行動し、挑戦し続ける人財の育成に取り組んでいきます。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIY2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6479323.0,
@@ -51,6 +83,13 @@
    "top": 91,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
+  },
   "growth": {
    "value": 18.6,
    "pos": 51,
@@ -59,5 +98,31 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.6%",
+     "avg": "30.5%",
+     "pos": 51,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

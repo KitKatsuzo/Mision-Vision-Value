@@ -16,6 +16,7 @@
   "tenure": 16.2,
   "salary": 7018578.0,
   "female_mgr": 4.9,
+  "male_leave": 75.0,
   "roe": 9.32,
   "equity_ratio": 69.4,
   "revenue": 148603000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "物流の分野に於て、お客様第一主義をモットーに、高品質なサービスの提供をします",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "熱と努力",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "テクノロジーと現場力で、お客様の未来を創造するロジスティクスパートナー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ロジスティクスパートナー",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "物流は、愛だ。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKCI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7018578.0,
@@ -51,6 +84,13 @@
    "top": 56,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 38,
+   "n": 58,
+   "top": 62,
+   "avg": 77.8
+  },
   "growth": {
    "value": 8.6,
    "pos": 12,
@@ -59,5 +99,31 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.6%",
+     "avg": "32.7%",
+     "pos": 12,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

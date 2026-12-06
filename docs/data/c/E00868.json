@@ -16,6 +16,7 @@
   "tenure": 15.8,
   "salary": 5482000.0,
   "female_mgr": 5.0,
+  "male_leave": 67.0,
   "roe": 6.03,
   "equity_ratio": 39.01,
   "revenue": 8946058000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "いいなと思われる、自慢できることがある会社になろう！",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIYR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5482000.0,
@@ -50,6 +58,13 @@
    "n": 177,
    "top": 66,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 67.0,
+   "pos": 24,
+   "n": 171,
+   "top": 76,
+   "avg": 78.6
   },
   "growth": {
    "value": -8.2,

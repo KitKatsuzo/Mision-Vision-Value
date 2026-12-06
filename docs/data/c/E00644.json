@@ -16,6 +16,7 @@
   "tenure": 24.18,
   "salary": 6799154.0,
   "female_mgr": 5.9,
+  "male_leave": 28.6,
   "roe": 2.0,
   "equity_ratio": 46.3,
   "revenue": 157455000000.0,
@@ -27,12 +28,48 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地球環境保全、循環型社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界市場でお客様の信頼に応える企業グループ",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に技術の先端を行く企業グループ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安全と健康を最優先に考える",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全衛生推進計画",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJLB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6799154.0,
@@ -55,6 +92,13 @@
    "top": 40,
    "avg": 5.7
   },
+  "male_leave": {
+   "value": 28.6,
+   "pos": 5,
+   "n": 22,
+   "top": 95,
+   "avg": 76.5
+  },
   "growth": {
    "value": -13.4,
    "pos": 4,
@@ -63,5 +107,43 @@
    "avg": 12.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "24.18年",
+     "avg": "17.6年",
+     "pos": 96,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "680万円",
+     "avg": "633万円",
+     "pos": 70,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

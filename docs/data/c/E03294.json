@@ -16,6 +16,7 @@
   "tenure": 6.8,
   "salary": 7241000.0,
   "female_mgr": 11.8,
+  "male_leave": 100.0,
   "roe": 5.9,
   "equity_ratio": 35.7,
   "revenue": 52427000000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "グループ関係会社管理規程",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "戦略会議",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "全ての人の健康と幸せを願い、豊かな“明日” を創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "常に相手の立場にたって考動する（考動＝常に考え、自ら行動する）",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF3L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7241000.0,
@@ -51,6 +79,13 @@
    "top": 52,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 65.3,
    "pos": 72,
@@ -59,5 +94,56 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "65.3%",
+     "avg": "56.5%",
+     "pos": 72,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6.8年",
+     "avg": "11.3年",
+     "pos": 21,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "724万円",
+     "avg": "577万円",
+     "pos": 85,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 13.0,
   "salary": 6501618.0,
   "female_mgr": 5.9,
+  "male_leave": 66.6,
   "roe": 24.5,
   "equity_ratio": 23.03,
   "revenue": 444820000000.0,
@@ -31,12 +32,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社員が主役の会社",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "を策定しました。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEPX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6501618.0,
@@ -59,6 +74,13 @@
    "top": 84,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 66.6,
+   "pos": 46,
+   "n": 78,
+   "top": 54,
+   "avg": 68.1
+  },
   "growth": {
    "value": 11.7,
    "pos": 21,
@@ -67,5 +89,35 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13年",
+     "avg": "7.1年",
+     "pos": 89,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "650万円",
+     "avg": "7,401万円",
+     "pos": 38,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

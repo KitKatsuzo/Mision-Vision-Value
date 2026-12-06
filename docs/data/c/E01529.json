@@ -16,6 +16,7 @@
   "tenure": 15.34,
   "salary": 7023000.0,
   "female_mgr": 2.4,
+  "male_leave": 100.0,
   "roe": 8.9,
   "equity_ratio": 68.9,
   "revenue": 7799533000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "KAJI 2030VISION",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ76",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7023000.0,
@@ -50,6 +58,13 @@
    "n": 172,
    "top": 74,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 179,
+   "top": 12,
+   "avg": 77.0
   },
   "growth": {
    "value": 70.4,

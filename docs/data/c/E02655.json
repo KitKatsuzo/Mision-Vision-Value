@@ -16,6 +16,7 @@
   "tenure": 12.0,
   "salary": 6999923.0,
   "female_mgr": 44.1,
+  "male_leave": 88.2,
   "roe": 41.6,
   "equity_ratio": 66.4,
   "revenue": 194088000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "みんななかよく",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "心を癒し、人と環境に寄りそう",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "生活に楽しみを増やす",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "One World，Connecting Smiles.",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YNR0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6999923.0,
@@ -51,6 +76,13 @@
    "top": 2,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 88.2,
+   "pos": 62,
+   "n": 222,
+   "top": 38,
+   "avg": 69.6
+  },
   "growth": {
    "value": 267.8,
    "pos": 98,
@@ -59,5 +91,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 7.7,
   "salary": 4922234.0,
   "female_mgr": 59.5,
+  "male_leave": 80.0,
   "roe": 3.9,
   "equity_ratio": 58.7,
   "revenue": 12159248000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自分にも地球にも心地良い、感性豊かなライフスタイルをすべての人に。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自分にも地球にも心地よい、感性豊かなライフスタイルをすべての人に。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "心地良い暮らし",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "絶えず変化し、ひとところに留まらない、お客様も社員もワクワクして幸せになれる会社",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y0VC",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4922234.0,
@@ -51,6 +81,13 @@
    "top": 2,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 266,
+   "top": 44,
+   "avg": 65.8
+  },
   "growth": {
    "value": 4.6,
    "pos": 22,
@@ -59,5 +96,43 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.7年",
+     "avg": "11.3年",
+     "pos": 30,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "492万円",
+     "avg": "577万円",
+     "pos": 29,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 15.6,
   "salary": 7006000.0,
   "female_mgr": 3.3,
+  "male_leave": 72.7,
   "roe": 14.7,
   "equity_ratio": 73.5,
   "revenue": 26532025000.0,
@@ -28,12 +29,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ソリューションプラットフォーマー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ベンチャースピリッツによって育まれた技術と経験をもって社会に貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE3S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7006000.0,
@@ -56,6 +71,13 @@
    "top": 95,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 72.7,
+   "pos": 32,
+   "n": 377,
+   "top": 68,
+   "avg": 78.7
+  },
   "growth": {
    "value": 21.7,
    "pos": 31,
@@ -64,5 +86,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 5.6,
   "salary": 5898000.0,
   "female_mgr": 9.6,
+  "male_leave": 80.0,
   "roe": 6.8,
   "equity_ratio": 47.1,
   "revenue": 13860556000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "革新創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界に誇れる独創的建物サービスで社会と感動を分かち合う",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "全ての建物に“キャンディル”",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "に基づいた形で、より蓋然性をもって持続的に成長",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XBZH",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5898000.0,
@@ -51,6 +80,13 @@
    "top": 9,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 127,
+   "top": 44,
+   "avg": 71.1
+  },
   "growth": {
    "value": 23.5,
    "pos": 40,
@@ -59,5 +95,31 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23.5%",
+     "avg": "32.1%",
+     "pos": 40,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

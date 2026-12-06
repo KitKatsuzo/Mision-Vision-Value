@@ -16,6 +16,7 @@
   "tenure": 15.9,
   "salary": 7853000.0,
   "female_mgr": 4.1,
+  "male_leave": 90.0,
   "roe": 12.1,
   "equity_ratio": 2238.5,
   "revenue": 1664387000000.0,
@@ -23,12 +24,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "より良き品を、より早く、より多く、より安く、より賢くつくることで持続可能かつ地球にやさしく豊かな社会の実現に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界を動かす、なくてはならない会社",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "五つの心得",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営の本質はサステナビリティ（持続可能性）",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能性",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YISS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7853000.0,
@@ -51,6 +85,13 @@
    "top": 67,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 68,
+   "n": 187,
+   "top": 32,
+   "avg": 77.9
+  },
   "growth": {
    "value": 48.1,
    "pos": 85,
@@ -59,5 +100,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

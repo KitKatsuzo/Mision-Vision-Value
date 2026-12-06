@@ -16,6 +16,7 @@
   "tenure": 16.2,
   "salary": 11319076.0,
   "female_mgr": 6.9,
+  "male_leave": 100.0,
   "roe": 4.3,
   "equity_ratio": 3861.43,
   "revenue": 1347125000000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "化学の力で社会を変える",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "プロフェッショナルとしての成果へのこだわり",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "機敏さと柔軟性",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "枠を超えるオープンマインド",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "再生可能エネルギーの使用拡大",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "の実践度スコア、及びResonac Pride 製品",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTT8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11319076.0,
@@ -51,6 +86,13 @@
    "top": 46,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
+  },
   "growth": {
    "value": -5.1,
    "pos": 10,
@@ -59,5 +101,10 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

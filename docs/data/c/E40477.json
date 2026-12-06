@@ -22,12 +22,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "バリアバリュー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ミライロＩＤ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ミライロ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "誰もが自らの色を描ける未来、自らの路を歩める未来をつくる",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XCAD",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4959940.0,
@@ -51,5 +76,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

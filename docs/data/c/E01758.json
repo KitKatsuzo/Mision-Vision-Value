@@ -16,6 +16,7 @@
   "tenure": 12.6,
   "salary": 6798740.0,
   "female_mgr": 4.6,
+  "male_leave": 66.7,
   "roe": 7.1,
   "equity_ratio": 78.3,
   "revenue": 72244000000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "三者の得",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "使う人、売る人、造る人",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Denyo2026",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "働きがい",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "に謳う人財育成に関する",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHXJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6798740.0,
@@ -51,6 +83,13 @@
    "top": 58,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 28,
+   "n": 187,
+   "top": 72,
+   "avg": 77.9
+  },
   "growth": {
    "value": 31.0,
    "pos": 66,
@@ -59,5 +98,39 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.6年",
+     "avg": "15.5年",
+     "pos": 19,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "680万円",
+     "avg": "743万円",
+     "pos": 40,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 8.0,
   "salary": 7505069.0,
   "female_mgr": 36.9,
+  "male_leave": 100.0,
   "roe": 10.4,
   "equity_ratio": 69.6,
   "revenue": 16282565000.0,
@@ -27,12 +28,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業を愛し、企業とともに歩み、企業繁栄に奉仕する",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "ＴＣＧ Future Vision 2030",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ07",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7505069.0,
@@ -55,6 +70,13 @@
    "top": 16,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 54.0,
    "pos": 59,
@@ -63,5 +85,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

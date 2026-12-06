@@ -15,6 +15,7 @@
   "age": 40.8,
   "tenure": 14.2,
   "salary": 6225000.0,
+  "male_leave": 60.0,
   "roe": 5.7,
   "equity_ratio": 68.2,
   "revenue": 98001000000.0,
@@ -22,12 +23,42 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と技術と環境の調和。無限の可能性に挑む。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "創業の精神を忘れずに、アセチレンバウム（アセチレンの樹）の夢を追い求めて、限りない可能性の炎を燃やし続ける",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安全・安心をすべての基本姿勢とする",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人と技術と環境の調和",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHRU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6225000.0,
@@ -43,6 +74,13 @@
    "top": 74,
    "avg": 15.0
   },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 18,
+   "n": 171,
+   "top": 82,
+   "avg": 78.6
+  },
   "growth": {
    "value": 19.4,
    "pos": 55,
@@ -51,5 +89,18 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

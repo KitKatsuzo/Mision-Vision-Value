@@ -22,12 +22,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "顧客満足・社員満足",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XHFP",
   "end": "2025-10-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5261000.0,
@@ -51,5 +61,39 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.2年",
+     "avg": "13.6年",
+     "pos": 32,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "526万円",
+     "avg": "6,879,948万円",
+     "pos": 32,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 19.0,
   "salary": 8697000.0,
   "female_mgr": 0.8,
+  "male_leave": 40.0,
   "roe": 6.3,
   "equity_ratio": 60.6,
   "revenue": 121327000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自らの意思と成長をもって、人々の生活を足元から支える",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "speed"
+    ]
+   },
+   {
+    "text": "TOA STYLEをさらに磨き、社会から選ばれ続けるオンリーワン企業へ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "TOA ROAD Sustainable Plan 2026",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFHW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8697000.0,
@@ -51,6 +74,13 @@
    "top": 93,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 40.0,
+   "pos": 17,
+   "n": 127,
+   "top": 83,
+   "avg": 71.1
+  },
   "growth": {
    "value": 8.2,
    "pos": 16,
@@ -59,5 +89,18 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

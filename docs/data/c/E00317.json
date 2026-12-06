@@ -16,6 +16,7 @@
   "tenure": 17.2,
   "salary": 10633244.0,
   "female_mgr": 4.5,
+  "male_leave": 101.6,
   "roe": 15.7,
   "equity_ratio": 50.6,
   "revenue": 439615000000.0,
@@ -23,12 +24,64 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安藤ハザマVISION2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジネスパートナー価値の創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様価値の創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "株主価値の創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "環境価値の創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "５つの価値創造に向けて～魅力的な企業であり続ける～",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "従業員価値の創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHJP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10633244.0,
@@ -51,6 +104,13 @@
    "top": 35,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 101.6,
+   "pos": 89,
+   "n": 127,
+   "top": 11,
+   "avg": 71.1
+  },
   "growth": {
    "value": 29.2,
    "pos": 52,
@@ -59,5 +119,60 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "29.2%",
+     "avg": "32.1%",
+     "pos": 52,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.2年",
+     "avg": "14.5年",
+     "pos": 70,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,063万円",
+     "avg": "4,968,104万円",
+     "pos": 89,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

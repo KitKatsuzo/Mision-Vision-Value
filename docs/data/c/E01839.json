@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 7523120.0,
   "female_mgr": 6.1,
+  "male_leave": 71.7,
   "roe": 20.7,
   "equity_ratio": 63.2,
   "revenue": 140616000000.0,
@@ -23,12 +24,59 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社員の幸福は会社の発展と共にある",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "未来に向かう",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "最良に挑む",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "独創を貫く",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "率直を好む",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "FURUNO GLOBAL VISION“NAVI NEXT 2030”",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人財・企業風土ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y3Q6",
   "end": "2026-02-28"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7523120.0,
@@ -51,6 +99,13 @@
    "top": 38,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 71.7,
+   "pos": 34,
+   "n": 187,
+   "top": 66,
+   "avg": 77.9
+  },
   "growth": {
    "value": 65.9,
    "pos": 93,
@@ -59,5 +114,43 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.2年",
+     "avg": "15.5年",
+     "pos": 40,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "752万円",
+     "avg": "743万円",
+     "pos": 61,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

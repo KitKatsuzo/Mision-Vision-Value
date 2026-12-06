@@ -16,6 +16,7 @@
   "tenure": 17.3,
   "salary": 8748060.0,
   "female_mgr": 7.2,
+  "male_leave": 82.9,
   "roe": 1.4,
   "equity_ratio": 82.8,
   "revenue": 76871000000.0,
@@ -27,12 +28,42 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "画期的新薬の迅速な創出・提供により健康寿命延伸に貢献し続ける企業",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "speed"
+    ]
+   },
+   {
+    "text": "研究開発",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "海外展開",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "経営基盤",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "３つのよろこび",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK2Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8748060.0,
@@ -55,6 +86,13 @@
    "top": 97,
    "avg": 17.6
   },
+  "male_leave": {
+   "value": 82.9,
+   "pos": 44,
+   "n": 40,
+   "top": 56,
+   "avg": 83.3
+  },
   "growth": {
    "value": 1.1,
    "pos": 27,
@@ -63,5 +101,39 @@
    "avg": 86.9
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.3年",
+     "avg": "9.8年",
+     "pos": 87,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "875万円",
+     "avg": "855万円",
+     "pos": 57,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

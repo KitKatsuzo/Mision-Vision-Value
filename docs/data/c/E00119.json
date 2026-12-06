@@ -16,6 +16,7 @@
   "tenure": 12.7,
   "salary": 10040943.0,
   "female_mgr": 1.1,
+  "male_leave": 90.9,
   "roe": 15.7,
   "equity_ratio": 60.8,
   "revenue": 37332000000.0,
@@ -23,12 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Chugai Ro Break Through(CBT)2022-2026",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "自ら変革し、カーボンニュートラル技術で未来をひらく！",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "熱技術を核として新しい価値を創造し、これを通じて社会に貢献するとともに企業の繁栄と社員の幸福を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBFQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10040943.0,
@@ -51,6 +75,13 @@
    "top": 87,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 90.9,
+   "pos": 66,
+   "n": 127,
+   "top": 34,
+   "avg": 71.1
+  },
   "growth": {
    "value": 41.9,
    "pos": 74,
@@ -59,5 +90,56 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41.9%",
+     "avg": "32.1%",
+     "pos": 74,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.7年",
+     "avg": "14.5年",
+     "pos": 26,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,004万円",
+     "avg": "4,968,104万円",
+     "pos": 83,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

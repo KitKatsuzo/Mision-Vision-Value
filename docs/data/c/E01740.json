@@ -16,6 +16,7 @@
   "tenure": 20.3,
   "salary": 8409855.0,
   "female_mgr": 4.2,
+  "male_leave": 94.1,
   "roe": 13.1,
   "equity_ratio": 56.9,
   "revenue": 1227595000000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "エネルギー・環境事業の推進",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ウェルビーイングの実現",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "ガバナンスの更なる徹底",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "環境ビジョン2050",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEEB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8409855.0,
@@ -51,6 +80,13 @@
    "top": 65,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 94.1,
+   "pos": 72,
+   "n": 187,
+   "top": 28,
+   "avg": 77.9
+  },
   "growth": {
    "value": 34.9,
    "pos": 71,
@@ -59,5 +95,39 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "20.3年",
+     "avg": "15.5年",
+     "pos": 90,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "841万円",
+     "avg": "743万円",
+     "pos": 79,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

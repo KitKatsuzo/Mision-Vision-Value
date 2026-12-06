@@ -16,6 +16,7 @@
   "tenure": 1.4,
   "salary": 10110000.0,
   "female_mgr": 14.9,
+  "male_leave": 85.7,
   "roe": 15.59,
   "equity_ratio": 62.06,
   "revenue": 22833889000.0,
@@ -27,12 +28,24 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "UPGRADE JAPAN",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "産業の価値源泉に深く入り込み、その潜在力をデータ・AI・テクノロジーで解き放つ。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z461",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10110000.0,
@@ -54,6 +67,13 @@
    "n": 425,
    "top": 47,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 50,
+   "n": 377,
+   "top": 50,
+   "avg": 78.7
   },
   "growth": {
    "value": 1515.6,

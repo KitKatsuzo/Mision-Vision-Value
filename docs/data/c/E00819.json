@@ -16,6 +16,7 @@
   "tenure": 22.0,
   "salary": 8170000.0,
   "female_mgr": 5.9,
+  "male_leave": 95.7,
   "roe": 8.8,
   "equity_ratio": 3957.19,
   "revenue": 319867000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "未来に夢を提供する会社",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "プラスチックの可能性を広げることで、持続可能な社会を実現する",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境・社会価値の創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE8L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8170000.0,
@@ -51,6 +76,13 @@
    "top": 55,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 95.7,
+   "pos": 68,
+   "n": 171,
+   "top": 32,
+   "avg": 78.6
+  },
   "growth": {
    "value": 21.6,
    "pos": 60,
@@ -59,5 +91,27 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.6%",
+     "avg": "30.5%",
+     "pos": 60,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

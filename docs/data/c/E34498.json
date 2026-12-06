@@ -16,6 +16,7 @@
   "tenure": 5.8,
   "salary": 7040000.0,
   "female_mgr": 22.0,
+  "male_leave": 80.0,
   "roe": 18.6,
   "equity_ratio": 58.8,
   "revenue": 3637843000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "夢が溢れる世界のために、人のあらゆる可能性を切り拓きます。- all the possibilities -",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "アジア人材育成No.1となる、 事業創造と人づくりで継続成長するグローバル企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "価値を創り出す意思",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT2J",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7040000.0,
@@ -51,6 +72,13 @@
    "top": 40,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 407,
+   "top": 44,
+   "avg": 69.3
+  },
   "growth": {
    "value": 51.8,
    "pos": 56,
@@ -59,5 +87,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51.8%",
+     "avg": "152%",
+     "pos": 56,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

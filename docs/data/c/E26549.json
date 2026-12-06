@@ -16,6 +16,7 @@
   "tenure": 4.9,
   "salary": 7224671.0,
   "female_mgr": 20.0,
+  "male_leave": 75.0,
   "roe": 8.7,
   "equity_ratio": 84.8,
   "revenue": 11210259000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "日本を代表する次世代のグローバルメーカーになる",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5VV",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7224671.0,
@@ -50,6 +58,13 @@
    "n": 177,
    "top": 11,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 34,
+   "n": 171,
+   "top": 66,
+   "avg": 78.6
   },
   "growth": {
    "value": 17.9,

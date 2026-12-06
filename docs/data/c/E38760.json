@@ -15,6 +15,7 @@
   "age": 36.3,
   "tenure": 2.0,
   "salary": 9673000.0,
+  "male_leave": 0.0,
   "roe": 10.9,
   "equity_ratio": 26.3,
   "revenue": 57532231000.0,
@@ -22,12 +23,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "AI・DX",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFV9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9673000.0,
@@ -42,6 +50,13 @@
    "n": 129,
    "top": 98,
    "avg": 7.1
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 78,
+   "top": 97,
+   "avg": 68.1
   },
   "growth": {
    "value": 34.8,

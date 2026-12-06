@@ -16,6 +16,7 @@
   "tenure": 11.1,
   "salary": 7682692.0,
   "female_mgr": 7.8,
+  "male_leave": 100.0,
   "roe": 5.4,
   "equity_ratio": 79.07,
   "revenue": 33639887000.0,
@@ -27,12 +28,22 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "防災事業を通じ、社会や事業の安心・安全を守る",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XQYR",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7682692.0,
@@ -55,6 +66,13 @@
    "top": 57,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 32,
+   "top": 18,
+   "avg": 78.6
+  },
   "growth": {
    "value": 2.0,
    "pos": 28,
@@ -63,5 +81,14 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

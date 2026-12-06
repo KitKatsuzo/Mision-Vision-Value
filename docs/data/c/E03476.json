@@ -16,6 +16,7 @@
   "tenure": 4.2,
   "salary": 7241000.0,
   "female_mgr": 24.2,
+  "male_leave": 67.9,
   "roe": 12.9,
   "equity_ratio": 36.3,
   "revenue": 290772000000.0,
@@ -23,12 +24,48 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "わたしたちは、すべての人の、クオリティ オブ ライフに向きあいます。いつでも、どこでも、あなたに。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "あなたの、いちばん近くにある安心",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "クオールグループ人権方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "クオールグループサプライチェーンＣＳＲ行動方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "クオールグループ環境方針",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "クオールグループ税務方針",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJYW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7241000.0,
@@ -51,6 +88,13 @@
    "top": 20,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 67.9,
+   "pos": 46,
+   "n": 266,
+   "top": 54,
+   "avg": 65.8
+  },
   "growth": {
    "value": 75.0,
    "pos": 77,
@@ -59,5 +103,14 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

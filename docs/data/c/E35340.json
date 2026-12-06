@@ -16,6 +16,7 @@
   "tenure": 5.0,
   "salary": 8593000.0,
   "female_mgr": 6.7,
+  "male_leave": 100.0,
   "roe": 16.9,
   "equity_ratio": 28.5,
   "revenue": 67531965000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "富の循環を創出し、誰もが心に火を灯せる社会をつくる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ワクを超えるしなやかな発創で、世界を色鮮やかに染め直す。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ADWGグループ人権方針",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "策定以降、人的資本投資に注力してまいりました。",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "の実現を目指してまいります。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XS5K",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8593000.0,
@@ -51,6 +81,13 @@
    "top": 75,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
+  },
   "growth": {
    "value": 170.5,
    "pos": 86,
@@ -59,5 +96,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

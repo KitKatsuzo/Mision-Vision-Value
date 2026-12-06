@@ -22,12 +22,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営信条",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "経営指針",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "進化と向上",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YETX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6986000.0,

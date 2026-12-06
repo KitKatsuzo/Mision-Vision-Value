@@ -16,6 +16,7 @@
   "tenure": 8.8,
   "salary": 6859000.0,
   "female_mgr": 12.5,
+  "male_leave": 2.0,
   "roe": 12.3,
   "equity_ratio": 883.37,
   "revenue": 146856000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "個と組織をポジティブに変革するチェンジエージェント・グループ",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Working（働く）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Interesting（遊ぶ）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Learning（学ぶ）",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFJF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6859000.0,
@@ -51,6 +78,13 @@
    "top": 67,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 2.0,
+   "pos": 8,
+   "n": 407,
+   "top": 92,
+   "avg": 69.3
+  },
   "growth": {
    "value": 12.0,
    "pos": 22,
@@ -59,5 +93,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12%",
+     "avg": "152%",
+     "pos": 22,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

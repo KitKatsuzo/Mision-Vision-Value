@@ -16,6 +16,7 @@
   "tenure": 26.5,
   "salary": 6856000.0,
   "female_mgr": 11.9,
+  "male_leave": 0.0,
   "roe": 4.11,
   "equity_ratio": 23.02,
   "revenue": 360358000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "大木の精神",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF0K",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6856000.0,
@@ -50,6 +58,13 @@
    "n": 236,
    "top": 30,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 222,
+   "top": 98,
+   "avg": 69.6
   },
   "growth": {
    "value": 29.5,

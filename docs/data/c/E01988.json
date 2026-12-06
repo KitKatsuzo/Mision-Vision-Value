@@ -16,6 +16,7 @@
   "tenure": 12.7,
   "salary": 4214016.0,
   "female_mgr": 6.0,
+  "male_leave": 66.7,
   "roe": 14.4,
   "equity_ratio": 84.4,
   "revenue": 27325000000.0,
@@ -27,12 +28,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "真価のある製品を社会に納め人類に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "センサで、人にやさしく、地球にやさしく",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTCV",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4214016.0,
@@ -55,6 +70,13 @@
    "top": 40,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 28,
+   "n": 187,
+   "top": 72,
+   "avg": 77.9
+  },
   "growth": {
    "value": 27.9,
    "pos": 62,
@@ -63,5 +85,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

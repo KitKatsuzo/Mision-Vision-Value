@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 6703302.0,
   "female_mgr": 9.9,
+  "male_leave": 105.3,
   "roe": 5.1,
   "equity_ratio": 71.0,
   "revenue": 50005000000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "おいしさ、たのしさ、あたらしさで食カテゴリーを創造する企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "業務プロセス改革",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Ebara Reboot 2026",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "構造変革",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "おいしさ、たのしさ、あたらしさ",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJNX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6703302.0,
@@ -51,6 +83,13 @@
    "top": 58,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 105.3,
+   "pos": 96,
+   "n": 115,
+   "top": 4,
+   "avg": 81.6
+  },
   "growth": {
    "value": 15.4,
    "pos": 34,
@@ -59,5 +98,23 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.4%",
+     "avg": "30.3%",
+     "pos": 34,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

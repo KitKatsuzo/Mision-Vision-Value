@@ -16,6 +16,7 @@
   "tenure": 13.7,
   "salary": 6600371.0,
   "female_mgr": 4.0,
+  "male_leave": 71.4,
   "roe": 8.7,
   "equity_ratio": 35.6,
   "revenue": 50502579000.0,
@@ -27,12 +28,60 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会になくてはならない存在",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人と地球がよろこぶ住まい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "お客様満足の向上",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "クリーン",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "顧客指向",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営指針（Mission）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業コンセプト（Value）",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGLY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6600371.0,
@@ -55,6 +104,13 @@
    "top": 45,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 71.4,
+   "pos": 45,
+   "n": 127,
+   "top": 55,
+   "avg": 71.1
+  },
   "growth": {
    "value": -1.2,
    "pos": 9,
@@ -63,5 +119,14 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 6808000.0,
   "female_mgr": 25.1,
+  "male_leave": 100.0,
   "roe": 4.75,
   "equity_ratio": 5.67,
   "revenue": 68872000000.0,
@@ -27,12 +28,34 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "親切なパートナーとしてみなさまの幸せをともにデザインし続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "いちばん近くで、いちばん先まで。千のしあわせを、興そう。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "幸せデザイン 絆プロジェクト 2028 ～ Path to Evolution ～",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDK0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6808000.0,
@@ -55,6 +78,13 @@
    "top": 15,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 34.4,
    "pos": 21,
@@ -63,5 +93,39 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15年",
+     "avg": "17.4年",
+     "pos": 17,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "681万円",
+     "avg": "784万円",
+     "pos": 33,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

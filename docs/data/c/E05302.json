@@ -16,6 +16,7 @@
   "tenure": 7.5,
   "salary": 5146000.0,
   "female_mgr": 0.0,
+  "male_leave": 100.0,
   "roe": 31.8,
   "equity_ratio": 40.7,
   "revenue": 2111204000.0,
@@ -27,12 +28,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "テクノロジーで社会をもっとスマートに。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKRB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5146000.0,
@@ -55,6 +65,13 @@
    "top": 99,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 279.5,
    "pos": 94,
@@ -63,5 +80,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

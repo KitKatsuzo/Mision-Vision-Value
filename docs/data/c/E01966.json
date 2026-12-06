@@ -15,6 +15,7 @@
   "age": 44.3,
   "tenure": 17.9,
   "salary": 8659154.0,
+  "male_leave": 70.0,
   "roe": 13.3,
   "equity_ratio": 61.0,
   "revenue": 43101000000.0,
@@ -23,11 +24,12 @@
  "flags": {},
  "mvv": {
   "words": [],
-  "by": "none",
+  "by": "fail",
+  "v": 2,
   "doc": "S100YD7O",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8659154.0,
@@ -42,6 +44,13 @@
    "n": 226,
    "top": 27,
    "avg": 15.5
+  },
+  "male_leave": {
+   "value": 70.0,
+   "pos": 33,
+   "n": 187,
+   "top": 67,
+   "avg": 77.9
   },
   "growth": {
    "value": 36.8,

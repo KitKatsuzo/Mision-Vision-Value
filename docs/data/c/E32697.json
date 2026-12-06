@@ -16,6 +16,7 @@
   "tenure": 7.0,
   "salary": 3615976.0,
   "female_mgr": 49.4,
+  "male_leave": 66.7,
   "roe": 2.42,
   "equity_ratio": 45.12,
   "revenue": 51499000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "BAROQUE発の文化を世界へ発信する",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "”に掲げ、Innovationを通じて、新しい社会の姿を提案します。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6V9",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 3615976.0,
@@ -51,6 +66,13 @@
    "top": 5,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 44,
+   "n": 266,
+   "top": 56,
+   "avg": 65.8
+  },
   "growth": {
    "value": -12.9,
    "pos": 10,
@@ -59,5 +81,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

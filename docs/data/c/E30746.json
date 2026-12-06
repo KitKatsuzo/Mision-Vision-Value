@@ -16,6 +16,7 @@
   "tenure": 12.6,
   "salary": 8848000.0,
   "female_mgr": 20.5,
+  "male_leave": 100.0,
   "roe": 10.66,
   "equity_ratio": 5.78,
   "revenue": 199262000000.0,
@@ -27,12 +28,47 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "首都圏における中小企業と個人のお客さまのための金融グループとして、総合金融サービスを通じて、地域社会の発展に貢献します。",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＴＯＫＹＯに、つくそう。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ＴＯＫＹＯ",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "きらぼしフィロソフィー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "グループ事業戦略",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "金融にも強い総合サービス業",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBHI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8848000.0,
@@ -55,6 +91,13 @@
    "top": 35,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 83.9,
    "pos": 82,
@@ -63,5 +106,14 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

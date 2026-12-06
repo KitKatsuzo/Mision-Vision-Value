@@ -16,6 +16,7 @@
   "tenure": 14.3,
   "salary": 5031000.0,
   "female_mgr": 4.0,
+  "male_leave": 87.5,
   "roe": 4.6,
   "equity_ratio": 51.5,
   "revenue": 44642000000.0,
@@ -23,12 +24,63 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様本位を基本とし、企業の永続成長と従業員の幸福とが一致する経営を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "朝日印刷グループの使命と目指す姿",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "使命:Mission",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "価値観:Core Value",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "５つの行動指針:Value",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "包むこころで 社会を豊かに 未来を明るく ～新たなパッケージングソリューション企業へ～",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人と事業の成長サイクル",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "企業の永続成長",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEXW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5031000.0,
@@ -51,6 +103,13 @@
    "top": 60,
    "avg": 5.7
   },
+  "male_leave": {
+   "value": 87.5,
+   "pos": 50,
+   "n": 22,
+   "top": 50,
+   "avg": 76.5
+  },
   "growth": {
    "value": 15.0,
    "pos": 61,
@@ -59,5 +118,43 @@
    "avg": 12.9
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.3年",
+     "avg": "17.6年",
+     "pos": 9,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "503万円",
+     "avg": "633万円",
+     "pos": 0,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

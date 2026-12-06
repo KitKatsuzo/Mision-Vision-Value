@@ -16,6 +16,7 @@
   "tenure": 22.0,
   "salary": 5857875.0,
   "female_mgr": 4.5,
+  "male_leave": 85.0,
   "roe": 52.4,
   "equity_ratio": 35.7,
   "revenue": 118563000000.0,
@@ -23,12 +24,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "暮らしと技術を結ぶことによって社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様から選ばれ続ける企業",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ユニチカグループ企業行動憲章",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "従業員の命を守る",
+    "kind": "ミッション",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "事業を継続する",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJHA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5857875.0,
@@ -51,6 +85,13 @@
    "top": 81,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 85.0,
+   "pos": 42,
+   "n": 32,
+   "top": 58,
+   "avg": 78.6
+  },
   "growth": {
    "value": 3.4,
    "pos": 35,
@@ -59,5 +100,43 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "22年",
+     "avg": "16.8年",
+     "pos": 87,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "586万円",
+     "avg": "614万円",
+     "pos": 48,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

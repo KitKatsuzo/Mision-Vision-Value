@@ -16,6 +16,7 @@
   "tenure": 16.6,
   "salary": 6811000.0,
   "female_mgr": 6.8,
+  "male_leave": 100.0,
   "roe": 5.67,
   "equity_ratio": 5.4,
   "revenue": 176576000000.0,
@@ -23,12 +24,48 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域に愛され、親しまれ、信頼される銀行",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Ａｌｗａｙｓ ～変わらぬ想いで、明日を変える～",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "地域と社員を幸せにするＯＫＢグループ",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "地域に愛され、親しまれ、信頼されるＯＫＢグループ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＯＫＢ ＳＤＧｓ宣言",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YELN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6811000.0,
@@ -51,6 +88,13 @@
    "top": 91,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 53.0,
    "pos": 46,
@@ -59,5 +103,43 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.6年",
+     "avg": "17.4年",
+     "pos": 47,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "681万円",
+     "avg": "784万円",
+     "pos": 35,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

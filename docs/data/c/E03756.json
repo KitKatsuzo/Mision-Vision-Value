@@ -16,6 +16,7 @@
   "tenure": 14.0,
   "salary": 11281863.0,
   "female_mgr": 10.7,
+  "male_leave": 100.0,
   "roe": 9.7,
   "equity_ratio": 16.5,
   "revenue": 95595000000.0,
@@ -28,12 +29,53 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客さまの人生",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまの人生に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "矜持（Uphold Integrity）",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "情熱（Ignite Passion）",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "共創（Forge Synergy）",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "（目指す姿）＞真心のこもったサービスでお客さま一人ひとりのニーズに応えつづけるベスト",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDTC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11281863.0,
@@ -56,6 +98,13 @@
    "top": 62,
    "avg": 13.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 23,
+   "top": 27,
+   "avg": 80.4
+  },
   "growth": {
    "value": 29.3,
    "pos": 47,
@@ -64,5 +113,43 @@
    "avg": 82.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "10.7%",
+     "avg": "13.6%",
+     "pos": 38,
+     "n": 25,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "80.4%",
+     "pos": 73,
+     "n": 23,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

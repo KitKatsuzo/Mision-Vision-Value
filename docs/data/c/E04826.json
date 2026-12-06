@@ -16,6 +16,7 @@
   "tenure": 10.7,
   "salary": 5510960.0,
   "female_mgr": 8.4,
+  "male_leave": 1.8,
   "roe": 7.2,
   "equity_ratio": 73.0,
   "revenue": 159664000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "パーパス・ミッション・ビジョン",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Vision2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "清潔と健康",
+    "kind": "ミッション",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "人と地球の清潔と健康",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE2Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5510960.0,
@@ -51,6 +78,13 @@
    "top": 81,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 1.8,
+   "pos": 7,
+   "n": 407,
+   "top": 93,
+   "avg": 69.3
+  },
   "growth": {
    "value": 29.3,
    "pos": 39,
@@ -59,5 +93,35 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.7年",
+     "avg": "7.5年",
+     "pos": 77,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "551万円",
+     "avg": "3,885万円",
+     "pos": 39,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

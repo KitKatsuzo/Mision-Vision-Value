@@ -16,6 +16,7 @@
   "tenure": 3.4,
   "salary": 8100000.0,
   "female_mgr": 14.2,
+  "male_leave": 80.2,
   "roe": 38.8,
   "equity_ratio": 36.4,
   "revenue": 53761000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "出会いからイノベーションを生み出す",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ビジネスインフラになる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "チェーンへの影響財務的影響",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YXFQ",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8100000.0,
@@ -51,6 +71,13 @@
    "top": 51,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 80.2,
+   "pos": 45,
+   "n": 377,
+   "top": 55,
+   "avg": 78.7
+  },
   "growth": {
    "value": 163.3,
    "pos": 86,
@@ -59,5 +86,23 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "163.3%",
+     "avg": "483%",
+     "pos": 86,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

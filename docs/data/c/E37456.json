@@ -22,12 +22,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "しあわせ",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ビジョン2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "セレフィロソフィ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "CEL未来戦略",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "アパート専門メーカー",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5GZ",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7914000.0,
@@ -51,5 +80,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

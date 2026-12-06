@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 7113275.0,
   "female_mgr": 19.3,
+  "male_leave": 90.2,
   "roe": 9.0,
   "equity_ratio": 1166.54,
   "revenue": 422092000000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "より良い習慣づくりで、人々の毎日に貢献する（ReDesign(リ デザイン)）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "次世代ヘルスケアのリーディングカンパニーへ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "収益力の強靭化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Ｖｉｓｉｏｎ２０３０ ２ｎｄ ＳＴＡＧＥ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "より良い習慣づくりで、人々の毎日に貢献する（ReDesign）",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU1E",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7113275.0,
@@ -50,6 +78,13 @@
    "n": 177,
    "top": 13,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 90.2,
+   "pos": 57,
+   "n": 171,
+   "top": 43,
+   "avg": 78.6
   },
   "growth": {
    "value": 15.3,

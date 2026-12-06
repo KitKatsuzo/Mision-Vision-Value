@@ -16,6 +16,7 @@
   "tenure": 15.3,
   "salary": 7534967.0,
   "female_mgr": 8.1,
+  "male_leave": 67.7,
   "roe": 8.3,
   "equity_ratio": 60.5,
   "revenue": 158535000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "つつむ心",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAZH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7534967.0,
@@ -50,6 +58,13 @@
    "n": 177,
    "top": 38,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 67.7,
+   "pos": 25,
+   "n": 171,
+   "top": 75,
+   "avg": 78.6
   },
   "growth": {
    "value": 24.0,

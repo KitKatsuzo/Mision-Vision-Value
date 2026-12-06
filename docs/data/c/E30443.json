@@ -16,6 +16,7 @@
   "tenure": 15.6,
   "salary": 7538000.0,
   "female_mgr": 4.0,
+  "male_leave": 66.7,
   "roe": 12.4,
   "equity_ratio": 40.1,
   "revenue": 230531000000.0,
@@ -27,12 +28,36 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人の成長なくして企業の成長はなし",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "同志の幸福",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "社会との共有価値の創造）の実現に取り組んでまいります。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCWN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7538000.0,
@@ -55,6 +80,13 @@
    "top": 69,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 33,
+   "n": 58,
+   "top": 67,
+   "avg": 77.8
+  },
   "growth": {
    "value": 73.3,
    "pos": 93,
@@ -63,5 +95,60 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.6年",
+     "avg": "15.3年",
+     "pos": 53,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "754万円",
+     "avg": "669万円",
+     "pos": 72,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "73.3%",
+     "avg": "32.7%",
+     "pos": 93,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

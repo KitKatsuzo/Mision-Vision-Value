@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 6548000.0,
   "female_mgr": 27.8,
+  "male_leave": 110.0,
   "roe": 17.1,
   "equity_ratio": 42.3,
   "revenue": 297065000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "まだ見ぬところへ、まだ見ぬ明日へ",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "まだ見ぬ新しい価値",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y9UU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6548000.0,
@@ -51,6 +66,13 @@
    "top": 28,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 110.0,
+   "pos": 99,
+   "n": 407,
+   "top": 1,
+   "avg": 69.3
+  },
   "growth": {
    "value": 112.3,
    "pos": 81,
@@ -59,5 +81,23 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "112.3%",
+     "avg": "152%",
+     "pos": 81,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

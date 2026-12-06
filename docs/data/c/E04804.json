@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 13190.0,
   "female_mgr": 6.3,
+  "male_leave": 82.0,
   "roe": 30.86,
   "equity_ratio": 54.3,
   "revenue": 137686000000.0,
@@ -20,12 +21,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と技術で次代を拓く",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "デジタル化",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "共生と繁栄",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "第４ 提出会社の状況 ４ コーポレート・ガバナンスの状況等 （１）コーポレート・ガバナンスの概要",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "プロの約束",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE6X",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 6.3,
@@ -33,6 +61,13 @@
    "n": 444,
    "top": 87,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 82.0,
+   "pos": 58,
+   "n": 407,
+   "top": 42,
+   "avg": 69.3
   },
   "growth": {
    "value": 28.5,

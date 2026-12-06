@@ -16,6 +16,7 @@
   "tenure": 16.1,
   "salary": 6888822.0,
   "female_mgr": 19.9,
+  "male_leave": 102.4,
   "roe": 9.7,
   "equity_ratio": 67.4,
   "revenue": 513417000000.0,
@@ -27,12 +28,43 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "おいしさ・やさしさ・ユニークさ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "キユーピーグループ 2030ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "～Change＆Challenge～ 成熟市場での経営効率化と成長領域への投資加速",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "事業への影響",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "環境・社会への影響",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XMJE",
   "end": "2025-11-30"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6888822.0,
@@ -55,6 +87,13 @@
    "top": 11,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 102.4,
+   "pos": 90,
+   "n": 115,
+   "top": 10,
+   "avg": 81.6
+  },
   "growth": {
    "value": 26.1,
    "pos": 58,
@@ -63,5 +102,14 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

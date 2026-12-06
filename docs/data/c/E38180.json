@@ -16,6 +16,7 @@
   "tenure": 2.9,
   "salary": 7346000.0,
   "female_mgr": 22.8,
+  "male_leave": 100.0,
   "roe": 12.6,
   "equity_ratio": 81.7,
   "revenue": 4653739000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ひとりひとりが輝く、ジョブマーケットを創る。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "OpenWork",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Action Style",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTDI",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7346000.0,
@@ -50,6 +68,13 @@
    "n": 425,
    "top": 26,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
   },
   "growth": {
    "value": 203.0,

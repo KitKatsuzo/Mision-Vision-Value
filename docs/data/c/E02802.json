@@ -16,6 +16,7 @@
   "tenure": 13.82,
   "salary": 9675485.0,
   "female_mgr": 11.0,
+  "male_leave": 69.2,
   "roe": 7.5,
   "equity_ratio": 41.6,
   "revenue": 181178000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "顧客の進化を加速させるイネーブラーとしてかけがえのない存在になる",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Think（考える力）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Drive（推進する力）",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI3S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9675485.0,
@@ -51,6 +71,13 @@
    "top": 32,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 69.2,
+   "pos": 45,
+   "n": 222,
+   "top": 55,
+   "avg": 69.6
+  },
   "growth": {
    "value": -5.4,
    "pos": 8,
@@ -59,5 +86,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

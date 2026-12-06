@@ -16,6 +16,7 @@
   "tenure": 8.6,
   "salary": 6088000.0,
   "female_mgr": 14.3,
+  "male_leave": 100.0,
   "roe": 7.7,
   "equity_ratio": 71.5,
   "revenue": 8881471000.0,
@@ -29,12 +30,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新たな価値を創造し、世の中の標準に進化させる取り組みを通じて社会に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "人生・仕事の結果＝考え方×熱意×能力",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3V1",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6088000.0,
@@ -57,6 +75,13 @@
    "top": 35,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
+  },
   "growth": {
    "value": 2.1,
    "pos": 16,
@@ -65,5 +90,31 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "2.1%",
+     "avg": "115%",
+     "pos": 16,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

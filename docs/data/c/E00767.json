@@ -16,6 +16,7 @@
   "tenure": 13.8,
   "salary": 8288000.0,
   "female_mgr": 2.3,
+  "male_leave": 100.0,
   "roe": 5.0,
   "equity_ratio": 59.0,
   "revenue": 1019917000000.0,
@@ -23,12 +24,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "化学の革新を通して、幸せを実現し、社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "東ソーグループサステナビリティ基本方針",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "地球とヒトの快適な暮らしのパートナー",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Vision2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "自律型人材",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "speed"
+    ]
+   },
+   {
+    "text": "働きがいがあり、多様性を尊重する、風通しの良い職場環境の醸成",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE5Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8288000.0,
@@ -51,6 +93,13 @@
    "top": 90,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
+  },
   "growth": {
    "value": 11.0,
    "pos": 37,
@@ -59,5 +108,89 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11%",
+     "avg": "30.5%",
+     "pos": 37,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.8年",
+     "avg": "15年",
+     "pos": 25,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "829万円",
+     "avg": "719万円",
+     "pos": 84,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.3%",
+     "avg": "9.9%",
+     "pos": 10,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "78.6%",
+     "pos": 84,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 10017000.0,
   "female_mgr": 5.8,
+  "male_leave": 78.7,
   "roe": 4.7,
   "equity_ratio": 3117.58,
   "revenue": 402889000000.0,
@@ -23,12 +24,57 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "“水”を究め、自然と人間が調和した豊かな環境を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "水の新たな価値",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "クリタグループのマテリアリティ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Value Pioneering Path",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "自然と人間が調和した豊かな環境",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "CSV）し、社会と産業を変えていきます。",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "2027（PSV-27計画）をスタートさせました。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBAT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10017000.0,
@@ -51,6 +97,13 @@
    "top": 28,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 78.7,
+   "pos": 43,
+   "n": 179,
+   "top": 57,
+   "avg": 77.0
+  },
   "growth": {
    "value": 39.8,
    "pos": 71,
@@ -59,5 +112,31 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.8%",
+     "avg": "29.9%",
+     "pos": 71,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

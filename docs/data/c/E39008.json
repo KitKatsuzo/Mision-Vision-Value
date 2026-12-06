@@ -22,12 +22,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ミッション",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "バリュー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "相談されたら断らない",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "安心して相談できるＭ＆Ａ会社であり続ける",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "日本で一番支持されるＭ＆Ａ会社を目指す",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XHDT",
   "end": "2025-10-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6960000.0,
@@ -51,5 +85,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

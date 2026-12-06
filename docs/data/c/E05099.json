@@ -16,6 +16,7 @@
   "tenure": 17.6,
   "salary": 10276291.0,
   "female_mgr": 12.6,
+  "male_leave": 63.5,
   "roe": 16.8,
   "equity_ratio": 54.1,
   "revenue": 1322791000000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様に寄り添い、AIとセキュリティでお客様と共に成長する",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ITでオフィスを元気にする",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU0X",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10276291.0,
@@ -51,6 +67,13 @@
    "top": 57,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 63.5,
+   "pos": 23,
+   "n": 377,
+   "top": 77,
+   "avg": 78.7
+  },
   "growth": {
    "value": 55.3,
    "pos": 57,
@@ -59,5 +82,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

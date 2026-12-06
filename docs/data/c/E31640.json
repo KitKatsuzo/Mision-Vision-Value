@@ -16,6 +16,7 @@
   "tenure": 7.5,
   "salary": 7469000.0,
   "female_mgr": 4.5,
+  "male_leave": 116.7,
   "roe": 12.1,
   "equity_ratio": 60.8,
   "revenue": 26835853000.0,
@@ -27,12 +28,47 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "我々は、お客様の満足を通じて全社員の幸せを追求し、そして社会の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "行動方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "環境変化や技術進化に対応して積極的に変化し、革新する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "人的資本投資の強化、人的資本経営の再構築",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "革新（Innovate)",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YECU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7469000.0,
@@ -55,6 +91,13 @@
    "top": 92,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 116.7,
+   "pos": 97,
+   "n": 377,
+   "top": 3,
+   "avg": 78.7
+  },
   "growth": {
    "value": 6.6,
    "pos": 18,
@@ -63,5 +106,56 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.5年",
+     "avg": "7.3年",
+     "pos": 61,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "747万円",
+     "avg": "1,585万円",
+     "pos": 74,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.6%",
+     "avg": "483%",
+     "pos": 18,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

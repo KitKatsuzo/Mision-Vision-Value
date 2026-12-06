@@ -16,6 +16,7 @@
   "tenure": 21.0,
   "salary": 4191128.0,
   "female_mgr": 2.0,
+  "male_leave": 100.0,
   "roe": 1.3,
   "equity_ratio": 85.9,
   "revenue": 15283000000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "快適な視力補正",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "オシャレの楽しさ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "自らが学ぶ",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "speed"
+    ]
+   },
+   {
+    "text": "リスク管理規程",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJUD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4191128.0,
@@ -51,6 +77,13 @@
    "top": 93,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 10.7,
    "pos": 29,
@@ -59,5 +92,14 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

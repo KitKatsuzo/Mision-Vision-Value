@@ -16,6 +16,7 @@
   "tenure": 12.5,
   "salary": 7832000.0,
   "female_mgr": 24.53,
+  "male_leave": 90.91,
   "roe": 17.5,
   "equity_ratio": 83.7,
   "revenue": 20947752000.0,
@@ -23,12 +24,63 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "仕事を楽しむ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "独創の技術",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "信頼の品質",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "万全のサービス",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "界面の創出と接合で世界一になる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "創造と変革",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "独創の技術で新たな価値を創造し、お客様とともに持続可能な社会の実現に挑戦する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "を有する人財が、自律自走",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRJV",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7832000.0,
@@ -51,6 +103,13 @@
    "top": 7,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 90.91,
+   "pos": 59,
+   "n": 171,
+   "top": 41,
+   "avg": 78.6
+  },
   "growth": {
    "value": 39.3,
    "pos": 83,
@@ -59,5 +118,35 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.3%",
+     "avg": "30.5%",
+     "pos": 83,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

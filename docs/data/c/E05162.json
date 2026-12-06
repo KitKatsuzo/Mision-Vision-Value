@@ -16,6 +16,7 @@
   "tenure": 12.6,
   "salary": 6540000.0,
   "female_mgr": 12.7,
+  "male_leave": 92.3,
   "roe": 16.8,
   "equity_ratio": 84.5,
   "revenue": 24479267000.0,
@@ -23,12 +24,52 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "船乗りの命を守りたい。地球の未来も守りたい。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "AI技術との融合による全社変革",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "創業以来培ってきた強みの有機的な結合によるグローバル成長モデル",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "いざというときに人の役に立ちたい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "気候変動の緩和",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "強靭な街づくり",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YXMM",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6540000.0,
@@ -51,6 +92,13 @@
    "top": 57,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 59,
+   "n": 377,
+   "top": 41,
+   "avg": 78.7
+  },
   "growth": {
    "value": 24.6,
    "pos": 32,
@@ -59,5 +107,35 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "24.6%",
+     "avg": "483%",
+     "pos": 32,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

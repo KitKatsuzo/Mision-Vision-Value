@@ -16,6 +16,7 @@
   "tenure": 10.4,
   "salary": 7060935.0,
   "female_mgr": 0.0,
+  "male_leave": 100.0,
   "roe": 2.6,
   "equity_ratio": 62.1,
   "revenue": 159036000000.0,
@@ -27,12 +28,31 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "感動提案で今を拓き、変化の先まで伴走する。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "関係法令・社会のルールを守り、高い倫理観を持ちます",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "叶えたい",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU07",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7060935.0,
@@ -55,6 +75,13 @@
    "top": 97,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 114.1,
    "pos": 95,
@@ -63,5 +90,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

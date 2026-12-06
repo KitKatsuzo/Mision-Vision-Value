@@ -16,6 +16,7 @@
   "tenure": 3.66,
   "salary": 6854000.0,
   "female_mgr": 41.0,
+  "male_leave": 100.0,
   "roe": 49.59,
   "equity_ratio": 65.42,
   "revenue": 5705099000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Workers First",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAIC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6854000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 13,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
   },
   "growth": {
    "value": 86.1,

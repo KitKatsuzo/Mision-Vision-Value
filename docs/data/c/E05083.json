@@ -16,6 +16,7 @@
   "tenure": 15.3,
   "salary": 5123091.0,
   "female_mgr": 16.5,
+  "male_leave": 100.0,
   "roe": 2.0,
   "equity_ratio": 32.8,
   "revenue": 6364178000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "買いたい",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "伝える・伝わる・笑顔になる",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "に照らし当社として、どのような事業、可能性があるのか、検討してまいります。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZELO",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5123091.0,
@@ -50,6 +68,13 @@
    "n": 444,
    "top": 56,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
   },
   "growth": {
    "value": 13.2,

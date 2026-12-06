@@ -16,6 +16,7 @@
   "tenure": 2.8,
   "salary": 7507000.0,
   "female_mgr": 18.5,
+  "male_leave": 83.3,
   "roe": 2.4,
   "equity_ratio": 26.1,
   "revenue": 50323355000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人に人らしい仕事を。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "とクリエイティブな思考を大切にし、社内ではなく社外に対してインパクトをもたらすこと。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XCVT",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7507000.0,
@@ -50,6 +63,13 @@
    "n": 444,
    "top": 50,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 59,
+   "n": 407,
+   "top": 41,
+   "avg": 69.3
   },
   "growth": {
    "value": 70.6,

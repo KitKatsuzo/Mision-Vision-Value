@@ -16,6 +16,7 @@
   "tenure": 7.26,
   "salary": 5012259.0,
   "female_mgr": 8.5,
+  "male_leave": 50.0,
   "roe": 7.49,
   "equity_ratio": 18.67,
   "revenue": 39093129000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "元気な街、心豊かな暮らし",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XC53",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5012259.0,
@@ -51,6 +61,13 @@
    "top": 68,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 32,
+   "n": 78,
+   "top": 68,
+   "avg": 68.1
+  },
   "growth": {
    "value": 23.2,
    "pos": 31,
@@ -59,5 +76,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

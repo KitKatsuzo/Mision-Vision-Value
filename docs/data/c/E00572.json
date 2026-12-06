@@ -16,6 +16,7 @@
   "tenure": 23.7,
   "salary": 6300000.0,
   "female_mgr": 1.5,
+  "male_leave": 63.6,
   "roe": 5.1,
   "equity_ratio": 75.0,
   "revenue": 14791000000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新領域への挑戦の3年",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE5G",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6300000.0,
@@ -51,6 +61,13 @@
    "top": 97,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 63.6,
+   "pos": 15,
+   "n": 32,
+   "top": 85,
+   "avg": 78.6
+  },
   "growth": {
    "value": 19.7,
    "pos": 59,
@@ -59,5 +76,23 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.7%",
+     "avg": "900.8%",
+     "pos": 59,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

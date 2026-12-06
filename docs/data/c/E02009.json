@@ -16,6 +16,7 @@
   "tenure": 11.4,
   "salary": 6999000.0,
   "female_mgr": 1.2,
+  "male_leave": 33.3,
   "roe": 3.6,
   "equity_ratio": 78.6,
   "revenue": 61961000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人の心を尊重し、豊かな価値を創り、社会貢献に努める",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会やお客様の期待を超える“つなげる”で、成長を続ける企業",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "コンプライアンス最優先",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z57M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6999000.0,
@@ -51,6 +74,13 @@
    "top": 93,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 4,
+   "n": 187,
+   "top": 96,
+   "avg": 77.9
+  },
   "growth": {
    "value": 41.3,
    "pos": 80,
@@ -59,5 +89,14 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

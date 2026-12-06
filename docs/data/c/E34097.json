@@ -16,6 +16,7 @@
   "tenure": 8.6,
   "salary": 5240000.0,
   "female_mgr": 18.2,
+  "male_leave": 100.0,
   "roe": 9.2,
   "equity_ratio": 19.2,
   "revenue": 14149571000.0,
@@ -27,12 +28,40 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "恵愛・感謝・真心の想いとともに あなたのそばにいつも",
+    "kind": "ミッション",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "\"\"お役に立つ\"\" \"\"ご信頼いただく\"\" \"\"常に力強く発展する\"\"",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "最高の満足と全幅の信頼",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Sustain100",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIEN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5240000.0,
@@ -55,6 +84,13 @@
    "top": 51,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 28.0,
    "pos": 38,
@@ -63,5 +99,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 19.8,
   "salary": 6112643.0,
   "female_mgr": 2.6,
+  "male_leave": 100.0,
   "roe": 3.09,
   "equity_ratio": 38.03,
   "revenue": 103419000000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは地球的視野にたち、人と技術を活かし豊かな社会づくりに貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "つくる まもる ひらく",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "VISION 2033",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "企業特性や組織能力を活かした事業展開を行い、すべてのステークホルダーから信頼され、安心して任せていただける企業となる",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLLZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6112643.0,
@@ -51,6 +79,13 @@
    "top": 68,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 92,
+   "n": 72,
+   "top": 8,
+   "avg": 73.4
+  },
   "growth": {
    "value": 28.0,
    "pos": 35,
@@ -59,5 +94,18 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

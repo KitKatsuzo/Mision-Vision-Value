@@ -16,6 +16,7 @@
   "tenure": 9.0,
   "salary": 6814000.0,
   "female_mgr": 13.3,
+  "male_leave": 66.7,
   "roe": -40.6,
   "equity_ratio": 76.9,
   "revenue": 6856276000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界と自分をワクワクさせろ",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU7P",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6814000.0,
@@ -50,6 +58,13 @@
    "n": 425,
    "top": 54,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 25,
+   "n": 377,
+   "top": 75,
+   "avg": 78.7
   },
   "growth": {
    "value": -71.3,

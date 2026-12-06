@@ -16,6 +16,7 @@
   "tenure": 13.9,
   "salary": 6900000.0,
   "female_mgr": 1.8,
+  "male_leave": 2.773,
   "roe": 12.24,
   "equity_ratio": 59.56,
   "revenue": 105856000000.0,
@@ -28,12 +29,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "常に時代に対応し、新たな価値を創造しつづける企業グループを目指す",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "藤井産業グループ行動指針ハンドブック",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJUL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6900000.0,
@@ -56,6 +71,13 @@
    "top": 89,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 2.773,
+   "pos": 6,
+   "n": 222,
+   "top": 94,
+   "avg": 69.6
+  },
   "growth": {
    "value": 41.3,
    "pos": 73,
@@ -64,5 +86,23 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41.3%",
+     "avg": "41.8%",
+     "pos": 73,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 2354.0,
   "female_mgr": 72.6,
+  "male_leave": 100.0,
   "roe": 20.5,
   "equity_ratio": 12.1,
   "revenue": 14633765000.0,
@@ -20,12 +21,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人口問題を解決する",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH7U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 72.6,
@@ -33,6 +41,13 @@
    "n": 444,
    "top": 2,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
   },
   "growth": {
    "value": 22.2,

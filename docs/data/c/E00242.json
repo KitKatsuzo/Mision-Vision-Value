@@ -16,6 +16,7 @@
   "tenure": 15.5,
   "salary": 6920350.0,
   "female_mgr": 2.9,
+  "male_leave": 65.0,
   "roe": 13.0,
   "equity_ratio": 59.3,
   "revenue": 52366140000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様・従業員・株主・業務関係者そして社会の、みんなに喜ばれる親切で的確な仕事をしよう",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "ものづくり",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHGU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6920350.0,
@@ -51,6 +67,13 @@
    "top": 55,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 65.0,
+   "pos": 35,
+   "n": 127,
+   "top": 65,
+   "avg": 71.1
+  },
   "growth": {
    "value": 23.1,
    "pos": 38,
@@ -59,5 +82,39 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.5年",
+     "avg": "14.5年",
+     "pos": 49,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "692万円",
+     "avg": "4,968,104万円",
+     "pos": 26,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

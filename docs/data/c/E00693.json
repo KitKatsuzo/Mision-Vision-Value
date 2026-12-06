@@ -16,6 +16,7 @@
   "tenure": 20.7,
   "salary": 8610246.0,
   "female_mgr": 12.3,
+  "male_leave": 106.8,
   "roe": 8.94,
   "equity_ratio": 58.53,
   "revenue": 1512571000000.0,
@@ -27,12 +28,65 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と社会をつなぎ、新しい価値を提供する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "経営の基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "脱炭素社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "循環型社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自然共生社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会と心豊かな暮らし",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Objectives）制度や各種研修",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "を生かした新市場",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF74",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8610246.0,
@@ -55,6 +109,13 @@
    "top": 33,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 106.8,
+   "pos": 99,
+   "n": 83,
+   "top": 1,
+   "avg": 77.4
+  },
   "growth": {
    "value": 12.5,
    "pos": 42,
@@ -63,5 +124,27 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.5%",
+     "avg": "51.7%",
+     "pos": 42,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

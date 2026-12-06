@@ -16,6 +16,7 @@
   "tenure": 16.2,
   "salary": 7227000.0,
   "female_mgr": 6.0,
+  "male_leave": 100.0,
   "roe": 10.6,
   "equity_ratio": 56.9,
   "revenue": 100900000000.0,
@@ -27,12 +28,43 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "見えないものを見える化し、社会に新たな価値を生み出す",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Global Energy Solution Leader",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ありたい姿",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "調和・秩序",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "との一貫性を示すべき",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGJ0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7227000.0,
@@ -55,6 +87,13 @@
    "top": 40,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": 32.4,
    "pos": 68,
@@ -63,5 +102,14 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

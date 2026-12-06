@@ -16,6 +16,7 @@
   "tenure": 18.7,
   "salary": 5531371.0,
   "female_mgr": 8.8,
+  "male_leave": 0.0,
   "roe": 27.2,
   "equity_ratio": 18.4,
   "revenue": 18653429000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人を創る、ともに創る",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6LI",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5531371.0,
@@ -51,6 +61,13 @@
    "top": 80,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 407,
+   "top": 97,
+   "avg": 69.3
+  },
   "growth": {
    "value": 7.7,
    "pos": 19,
@@ -59,5 +76,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

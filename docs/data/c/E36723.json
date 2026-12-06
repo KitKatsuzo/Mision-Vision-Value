@@ -16,6 +16,7 @@
   "tenure": 13.4,
   "salary": 11888000.0,
   "female_mgr": 13.3,
+  "male_leave": 0.0,
   "roe": 13.6,
   "equity_ratio": 2012.57,
   "revenue": 26246000000.0,
@@ -23,12 +24,64 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "どこまでも、インフラサービスの自由が広がる世界。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "インフラストラクチャー・ビジネスの既成概念に挑み、イノベーティブなアイデアで世界中に最適なサービスを提供する。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "目指す姿",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "社会・地域の安全安心とサステナビリティ",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境配慮社会の実現",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "価値創造人材と相互尊重",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "ガバナンス強化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "思考に基づく、価値創造プロセスの最適化",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCIP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11888000.0,
@@ -51,6 +104,13 @@
    "top": 65,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 3,
+   "n": 407,
+   "top": 97,
+   "avg": 69.3
+  },
   "growth": {
    "value": -96.2,
    "pos": 0,
@@ -59,5 +119,35 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-96.2%",
+     "avg": "152%",
+     "pos": 0,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

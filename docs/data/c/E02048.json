@@ -16,6 +16,7 @@
   "tenure": 15.73,
   "salary": 5084000.0,
   "female_mgr": 3.8,
+  "male_leave": 0.0,
   "roe": 0.8,
   "equity_ratio": 39.6,
   "revenue": 24697000000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "印刷技術と熱対策技術を強みにお客様の製品開発から深く関わり新しい価値を生み出す挑戦企業であり続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "収益力強化 新規分野への挑戦で更なる成長に向けた事業基盤の確立",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "人間尊重の精神で人材の育成に力を注ぎ明日を担う企業を創る",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHX8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5084000.0,
@@ -51,6 +77,13 @@
    "top": 70,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 187,
+   "top": 99,
+   "avg": 77.9
+  },
   "growth": {
    "value": 15.7,
    "pos": 43,
@@ -59,5 +92,31 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.7%",
+     "avg": "47.8%",
+     "pos": 43,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

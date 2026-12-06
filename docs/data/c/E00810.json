@@ -16,6 +16,7 @@
   "tenure": 14.3,
   "salary": 7141781.0,
   "female_mgr": 11.5,
+  "male_leave": 60.0,
   "roe": 8.1,
   "equity_ratio": 63.2,
   "revenue": 33192000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "TCG as one 2027(Taoka Chemical Group as one 2027)",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCNV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7141781.0,
@@ -50,6 +58,13 @@
    "n": 177,
    "top": 25,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 18,
+   "n": 171,
+   "top": 82,
+   "avg": 78.6
   },
   "growth": {
    "value": 2.5,

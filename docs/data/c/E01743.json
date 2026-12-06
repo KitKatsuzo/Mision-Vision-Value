@@ -16,6 +16,7 @@
   "tenure": 16.1,
   "salary": 7492000.0,
   "female_mgr": 2.8,
+  "male_leave": 90.2,
   "roe": 16.2,
   "equity_ratio": 62.3,
   "revenue": 128197000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "一歩先を行く技術",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "地球を大切にする心",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "思いやりのある行動",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI4V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7492000.0,
@@ -50,6 +68,13 @@
    "n": 190,
    "top": 82,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 90.2,
+   "pos": 68,
+   "n": 187,
+   "top": 32,
+   "avg": 77.9
   },
   "growth": {
    "value": 35.5,

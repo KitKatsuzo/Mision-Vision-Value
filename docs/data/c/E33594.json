@@ -16,6 +16,7 @@
   "tenure": 9.0,
   "salary": 7939477.0,
   "female_mgr": 0.0,
+  "male_leave": 75.0,
   "roe": 5.1,
   "equity_ratio": 66.6,
   "revenue": 33861286000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "薄膜技術の限界にチャレンジすることを通じ、高度情報化社会への貢献を実現する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "国際性ある経営陣・社員が知識創造型企業を目指す",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "オプトナノテクノロジーをコア技術とし、お客様にトータルソリューションを提供する",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTSL",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7939477.0,
@@ -51,6 +77,13 @@
    "top": 97,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 38,
+   "n": 179,
+   "top": 62,
+   "avg": 77.0
+  },
   "growth": {
    "value": 9.6,
    "pos": 28,
@@ -59,5 +92,60 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.6%",
+     "avg": "29.9%",
+     "pos": 28,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9年",
+     "avg": "15.5年",
+     "pos": 5,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "794万円",
+     "avg": "728万円",
+     "pos": 80,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

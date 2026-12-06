@@ -16,6 +16,7 @@
   "tenure": 4.25,
   "salary": 6891000.0,
   "female_mgr": 26.7,
+  "male_leave": 150.0,
   "roe": 7.8,
   "equity_ratio": 53.9,
   "revenue": 2132680000.0,
@@ -23,12 +24,59 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "アイデアとテクノロジーで人々を笑顔にする！",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "顧客志向",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "チャレンジ",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "スピード",
+    "kind": "ミッション",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "チームワーク",
+    "kind": "ミッション",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "尊重・信頼",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "プロフェッショナル",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRTM",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6891000.0,
@@ -51,6 +99,13 @@
    "top": 19,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 150.0,
+   "pos": 100,
+   "n": 377,
+   "top": 1,
+   "avg": 78.7
+  },
   "growth": {
    "value": 176.7,
    "pos": 87,
@@ -59,5 +114,35 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "176.7%",
+     "avg": "483%",
+     "pos": 87,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

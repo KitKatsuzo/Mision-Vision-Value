@@ -16,6 +16,7 @@
   "tenure": 9.8,
   "salary": 5528388.0,
   "female_mgr": 16.3,
+  "male_leave": 80.0,
   "roe": 8.3,
   "equity_ratio": 70.0,
   "revenue": 9993803000.0,
@@ -27,12 +28,42 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会の持続的な成長に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "ステークホルダーとともに社会の持続的な成長に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "新たな収益基盤を拡大する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Design for the future 人とデジタル技術でより良い社会を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGLS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5528388.0,
@@ -55,6 +86,13 @@
    "top": 41,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 44,
+   "n": 377,
+   "top": 56,
+   "avg": 78.7
+  },
   "growth": {
    "value": 19.8,
    "pos": 29,
@@ -63,5 +101,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

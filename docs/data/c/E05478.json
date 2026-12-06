@@ -16,6 +16,7 @@
   "tenure": 9.0,
   "salary": 4567000.0,
   "female_mgr": 57.1,
+  "male_leave": 54.5,
   "roe": 30.4,
   "equity_ratio": 9.9,
   "revenue": 18164000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "いつも春の陽だまりでありたい",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJJS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4567000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 5,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 54.5,
+   "pos": 30,
+   "n": 407,
+   "top": 70,
+   "avg": 69.3
   },
   "growth": {
    "value": 15.3,

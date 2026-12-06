@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 6641116.0,
   "female_mgr": 3.7,
+  "male_leave": 83.3,
   "roe": -2.6,
   "equity_ratio": 72.5,
   "revenue": 14306842000.0,
@@ -27,12 +28,65 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世代を超えて、感動と笑顔あふれる豊かな世界を創造する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "人とまちをつなぎ、空間に価値を創り出す",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ＶＩＳＩＯＮ2035",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "高い技術",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "不断の努力",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "豊かな未来",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "しなやかな発想と確かな技術で未来へつなげる新たな価値を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会を支える都市空間創造企業への進化",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI9L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6641116.0,
@@ -55,6 +109,13 @@
    "top": 47,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 83.3,
+   "pos": 60,
+   "n": 73,
+   "top": 40,
+   "avg": 66.2
+  },
   "growth": {
    "value": -8.7,
    "pos": 3,
@@ -63,5 +124,27 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-8.7%",
+     "avg": "158.6%",
+     "pos": 3,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

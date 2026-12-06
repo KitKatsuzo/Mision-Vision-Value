@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 7240601.0,
   "female_mgr": 0.0,
+  "male_leave": 57.1,
   "roe": 5.6,
   "equity_ratio": 75.9,
   "revenue": 44890000000.0,
@@ -23,12 +24,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "HISAKA MIND",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "サービス",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "気候変動への挑戦",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界に定着する日阪",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "豊かな人間性の追求",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "浸透と実行力強化",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJL5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7240601.0,
@@ -51,6 +93,13 @@
    "top": 97,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 57.1,
+   "pos": 15,
+   "n": 179,
+   "top": 85,
+   "avg": 77.0
+  },
   "growth": {
    "value": 49.2,
    "pos": 79,
@@ -59,5 +108,27 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "49.2%",
+     "avg": "29.9%",
+     "pos": 79,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

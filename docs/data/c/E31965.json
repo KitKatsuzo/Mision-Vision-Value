@@ -16,6 +16,7 @@
   "tenure": 3.9,
   "salary": 6630000.0,
   "female_mgr": 30.4,
+  "male_leave": 100.0,
   "roe": 30.0,
   "equity_ratio": 78.9,
   "revenue": 9546297000.0,
@@ -27,12 +28,61 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "行動者発の情報が、人の心を揺さぶる時代へ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "PR TIMES",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "Milestone2030",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Act now, Think big",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Open and Flat for breakthrough",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "を個人として大切に感じる人材が増えず、また認知も広まらずに関心を失う",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "が揃わず、重要な意思決定と実行を担える人材が枯渇する",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "を個人として大切に感じる人材が集まり、また社会に必要とされる認知が広まって当社",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6DH",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6630000.0,
@@ -55,6 +105,13 @@
    "top": 13,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 96.6,
    "pos": 73,
@@ -63,5 +120,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

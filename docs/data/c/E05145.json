@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 5771297.0,
   "female_mgr": 7.7,
+  "male_leave": 50.0,
   "roe": 4.9,
   "equity_ratio": 62.9,
   "revenue": 48865000000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "０歳から一生涯の健康づくりに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEYH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5771297.0,
@@ -51,6 +61,13 @@
    "top": 82,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 25,
+   "n": 407,
+   "top": 75,
+   "avg": 69.3
+  },
   "growth": {
    "value": 21.1,
    "pos": 32,
@@ -59,5 +76,35 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17年",
+     "avg": "7.5年",
+     "pos": 97,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "577万円",
+     "avg": "3,885万円",
+     "pos": 47,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

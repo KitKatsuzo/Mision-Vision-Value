@@ -16,6 +16,7 @@
   "tenure": 17.1,
   "salary": 8191696.0,
   "female_mgr": 9.0,
+  "male_leave": 80.3,
   "roe": 8.4,
   "equity_ratio": 28.2,
   "revenue": 3084679000000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "勇翔2034",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "究極の安全",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "OIMACHI TRACKS",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "すべての人の心豊かな生活の実現",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "融合と連携",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC7N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8191696.0,
@@ -51,6 +83,13 @@
    "top": 24,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 80.3,
+   "pos": 40,
+   "n": 58,
+   "top": 60,
+   "avg": 77.8
+  },
   "growth": {
    "value": 55.9,
    "pos": 87,
@@ -59,5 +98,14 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

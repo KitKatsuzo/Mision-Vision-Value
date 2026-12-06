@@ -16,6 +16,7 @@
   "tenure": 20.3,
   "salary": 5601015.0,
   "female_mgr": 9.5,
+  "male_leave": 111.1,
   "equity_ratio": 51.6,
   "revenue": 27842145000.0,
   "growth": 12.3
@@ -26,12 +27,48 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "夢を持ち一生懸命を楽しもう",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "総力で一歩先行くものづくり",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "感謝と誠意をかたちで社会へ",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自社としてガバナンスできる事業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "特定の領域でリーダーの地位を得られる事業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "100年超え企業として、次の100年も社会が必要とする製品・サービスを生み出し続ける企業集団",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XMRB",
   "end": "2025-11-30"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5601015.0,
@@ -54,6 +91,13 @@
    "top": 7,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 111.1,
+   "pos": 99,
+   "n": 73,
+   "top": 1,
+   "avg": 66.2
+  },
   "growth": {
    "value": 12.3,
    "pos": 44,
@@ -62,5 +106,10 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

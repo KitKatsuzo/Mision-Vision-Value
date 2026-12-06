@@ -26,12 +26,51 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "個人を豊かに、社会を元気に。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "システムではなく、人間。",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "All About",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "不安なく、賢く、自分らしく",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "人のチカラ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "All About Way",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "・性的指向",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFW5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5508768.0,
@@ -62,5 +101,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

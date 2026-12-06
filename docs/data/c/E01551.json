@@ -16,6 +16,7 @@
   "tenure": 14.7,
   "salary": 9179854.0,
   "female_mgr": 6.9,
+  "male_leave": 85.5,
   "roe": 18.4,
   "equity_ratio": 59.9,
   "revenue": 660724000000.0,
@@ -28,12 +29,44 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "日新（ひにあらた）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "モノを動かし、心を動かす。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "モノを動かす技術",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "グループ行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Driving Innovative Impact 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "連結売上高１兆円",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT4W",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9179854.0,
@@ -55,6 +88,13 @@
    "n": 172,
    "top": 21,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 85.5,
+   "pos": 53,
+   "n": 179,
+   "top": 47,
+   "avg": 77.0
   },
   "growth": {
    "value": 29.0,

@@ -16,6 +16,7 @@
   "tenure": 17.8,
   "salary": 6917000.0,
   "female_mgr": 19.5,
+  "male_leave": 90.5,
   "roe": 4.56,
   "equity_ratio": 4.6,
   "revenue": 63330000000.0,
@@ -32,12 +33,54 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域の皆さま",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さま",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "株主の皆さま",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "お客さまの価値を共に創造し、地域ポテンシャルを最大化する金融・産業参画型ハイブリッドカンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "やまぎんグループ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "地域とともに成長発展する",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE2M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6917000.0,
@@ -60,6 +103,13 @@
    "top": 40,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 90.5,
+   "pos": 5,
+   "n": 82,
+   "top": 95,
+   "avg": 102.3
+  },
   "growth": {
    "value": 43.8,
    "pos": 34,
@@ -68,5 +118,35 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "43.8%",
+     "avg": "60.4%",
+     "pos": 34,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 10.7,
   "salary": 4331636.0,
   "female_mgr": 34.5,
+  "male_leave": 80.0,
   "roe": 12.0,
   "equity_ratio": 58.3,
   "revenue": 304351000000.0,
@@ -27,12 +28,47 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "なくてはならぬ人となれ なくてはならぬ企業であれ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Play fashion!",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "事業による環境負荷を低減させ、ファッションの世界をサステナブルにします。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様も、従業員も、関わる誰もが毎日ワクワクできる環境をつくります。",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "地域社会と共生し、ともに新しい価値を創ります。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y5ZC",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4331636.0,
@@ -55,6 +91,13 @@
    "top": 11,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 266,
+   "top": 44,
+   "avg": 65.8
+  },
   "growth": {
    "value": 51.0,
    "pos": 66,
@@ -63,5 +106,56 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.7年",
+     "avg": "11.3年",
+     "pos": 48,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "433万円",
+     "avg": "577万円",
+     "pos": 15,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51%",
+     "avg": "56.5%",
+     "pos": 66,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

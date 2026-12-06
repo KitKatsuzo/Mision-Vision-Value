@@ -16,6 +16,7 @@
   "tenure": 17.5,
   "salary": 6511000.0,
   "female_mgr": 10.0,
+  "male_leave": 0.0,
   "roe": 1.58,
   "equity_ratio": 63.7,
   "revenue": 3661000000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界を花で笑顔にする",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "確実なパスワーク",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "企業理念",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "将来ビジョン",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLK4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6511000.0,
@@ -50,6 +73,13 @@
    "n": 236,
    "top": 39,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 222,
+   "top": 98,
+   "avg": 69.6
   },
   "growth": {
    "value": -6.7,

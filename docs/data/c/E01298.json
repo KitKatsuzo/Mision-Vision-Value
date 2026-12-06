@@ -22,12 +22,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "2030ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "既存事業の土台を盤石にしつつ、未来に向けた種まきをする期間",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "変化と新しい価値の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "エンジニアリングがつなぐ人とインフラ Engineering With You.",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "自社のありたい姿にとっての重要度",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG2M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7065483.0,
@@ -51,5 +82,27 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.2%",
+     "avg": "158.6%",
+     "pos": 26,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

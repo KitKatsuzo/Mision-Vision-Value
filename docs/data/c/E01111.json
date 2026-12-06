@@ -16,6 +16,7 @@
   "tenure": 17.8,
   "salary": 6803000.0,
   "female_mgr": 7.9,
+  "male_leave": 121.4,
   "roe": 8.5,
   "equity_ratio": 85.6,
   "revenue": 91834000000.0,
@@ -28,12 +29,39 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "NITTAは動かす、未来へ導く製品で。世の中を前へ、そして人々を幸せに。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "NITTAグループ行動憲章",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "に基づく主体的な行動を促し、組織の一体感と実行力を高めています。",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "と経営戦略",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGN5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6803000.0,
@@ -56,6 +84,13 @@
    "top": 14,
    "avg": 4.9
   },
+  "male_leave": {
+   "value": 121.4,
+   "pos": 100,
+   "n": 15,
+   "top": 1,
+   "avg": 80.0
+  },
   "growth": {
    "value": 9.7,
    "pos": 13,
@@ -64,5 +99,43 @@
    "avg": 28.6
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.8年",
+     "avg": "16.3年",
+     "pos": 93,
+     "n": 16,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "680万円",
+     "avg": "652万円",
+     "pos": 60,
+     "n": 16,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

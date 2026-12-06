@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 10292000.0,
   "female_mgr": 22.1,
+  "male_leave": 81.7,
   "roe": 8.6,
   "equity_ratio": 15.2,
   "revenue": 2215384000000.0,
@@ -23,12 +24,56 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営理念",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "経営ビジョン",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動指針",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ委員会",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人権および環境の尊重",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人権の尊重",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "労働における基本的原則および権利に関するILO宣言",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "子どもの権利とビジネス原則",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF4V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10292000.0,
@@ -51,6 +96,13 @@
    "top": 39,
    "avg": 20.6
   },
+  "male_leave": {
+   "value": 81.7,
+   "pos": 33,
+   "n": 28,
+   "top": 67,
+   "avg": 89.8
+  },
   "growth": {
    "value": 25.5,
    "pos": 49,
@@ -59,5 +111,10 @@
    "avg": 73.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 6090637.0,
   "female_mgr": 5.1,
+  "male_leave": 11.1,
   "roe": 6.7,
   "equity_ratio": 73.0,
   "revenue": 28956000000.0,
@@ -23,12 +24,69 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "国際化社会の中で、社員１人ひとりの自己の成長と企業の安定、発展をはかり、快適空間の創造を通じて社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "環境共創カンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "SANYO VISION 79",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "高付加価値化追求に向けた事業基盤強化とサステナブル経営推進による企業価値向上",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "快適空間の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "革新的な製品・事業の創出",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "働き甲斐のある職場",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "社員一人ひとりの自己の成長を図る",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFD2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6090637.0,
@@ -51,6 +109,13 @@
    "top": 30,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 11.1,
+   "pos": 12,
+   "n": 73,
+   "top": 88,
+   "avg": 66.2
+  },
   "growth": {
    "value": 18.0,
    "pos": 56,
@@ -59,5 +124,64 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18%",
+     "avg": "158.6%",
+     "pos": 56,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.7年",
+     "avg": "15.8年",
+     "pos": 53,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "609万円",
+     "avg": "642万円",
+     "pos": 41,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

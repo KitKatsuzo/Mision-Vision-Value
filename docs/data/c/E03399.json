@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 5434000.0,
   "female_mgr": 3.3,
+  "male_leave": 85.1,
   "roe": 6.76,
   "equity_ratio": 54.1,
   "revenue": 793746000000.0,
@@ -27,12 +28,41 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "効用の提供と完全販売によるお客様第一主義の実現",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "完全販売",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "おもてなしの心",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "当企業グループにとっての重要度",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ステークホルダーにとっての重要度",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDWB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5434000.0,
@@ -55,6 +85,13 @@
    "top": 88,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 85.1,
+   "pos": 62,
+   "n": 266,
+   "top": 38,
+   "avg": 65.8
+  },
   "growth": {
    "value": 11.2,
    "pos": 30,
@@ -63,5 +100,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

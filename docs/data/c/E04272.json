@@ -16,6 +16,7 @@
   "tenure": 14.9,
   "salary": 10112000.0,
   "female_mgr": 33.6,
+  "male_leave": 96.4,
   "roe": 12.2,
   "equity_ratio": 2586.99,
   "revenue": 2012515000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Soaring Together",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "気候関連財務情報開示タスクフォース（TCFD）",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFIO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10112000.0,
@@ -50,6 +63,13 @@
    "n": 5,
    "top": 1,
    "avg": 22.7
+  },
+  "male_leave": {
+   "value": 96.4,
+   "pos": 25,
+   "n": 5,
+   "top": 75,
+   "avg": 95.4
   },
   "growth": {
    "value": 194.8,

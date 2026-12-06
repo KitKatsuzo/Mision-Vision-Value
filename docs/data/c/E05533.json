@@ -16,6 +16,7 @@
   "tenure": 7.8,
   "salary": 5591000.0,
   "female_mgr": 14.0,
+  "male_leave": 76.9,
   "roe": 7.36,
   "equity_ratio": 76.54,
   "revenue": 7096657000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "プロシューマー・ハピネス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "新しい人々",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRYY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5591000.0,
@@ -50,6 +63,13 @@
    "n": 444,
    "top": 62,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 76.9,
+   "pos": 53,
+   "n": 407,
+   "top": 47,
+   "avg": 69.3
   },
   "growth": {
    "value": -73.4,

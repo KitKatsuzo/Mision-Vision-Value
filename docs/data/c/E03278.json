@@ -16,18 +16,35 @@
   "tenure": 11.0,
   "salary": 4594304.0,
   "female_mgr": 14.2,
+  "male_leave": 0.0,
   "equity_ratio": 24.5,
   "revenue": 4767664000.0,
   "growth": 81.4
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "心の診療所を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ダイバーシティ・マルシェ",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YML0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4594304.0,
@@ -50,6 +67,13 @@
    "top": 44,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 5,
+   "n": 266,
+   "top": 95,
+   "avg": 65.8
+  },
   "growth": {
    "value": 81.4,
    "pos": 78,
@@ -58,5 +82,52 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "81.4%",
+     "avg": "56.5%",
+     "pos": 78,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "14.2%",
+     "avg": "16.1%",
+     "pos": 56,
+     "n": 289,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "0%",
+     "avg": "65.8%",
+     "pos": 5,
+     "n": 266,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

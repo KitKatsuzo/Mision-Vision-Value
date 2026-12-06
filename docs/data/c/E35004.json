@@ -16,6 +16,7 @@
   "tenure": 4.7,
   "salary": 4991175.0,
   "female_mgr": 18.2,
+  "male_leave": 75.0,
   "roe": 17.4,
   "equity_ratio": 46.5,
   "revenue": 57823545000.0,
@@ -23,12 +24,56 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "LIVE-MIXED ENTERTAINMENT",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "BanG Dream!（バンドリ！）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "中期ビジョン2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "自社IPの活性化および新規IPの創出",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "カードゲーム世界一を目指す",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "海外進出を加速する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "もっと沢山体験してもらう",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "優秀な人材の採用・育成",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z4J4",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4991175.0,
@@ -51,6 +96,13 @@
    "top": 16,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 37,
+   "n": 83,
+   "top": 63,
+   "avg": 77.4
+  },
   "growth": {
    "value": 37.8,
    "pos": 77,
@@ -59,5 +111,10 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

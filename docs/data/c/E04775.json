@@ -16,6 +16,7 @@
   "tenure": 17.3,
   "salary": 6663653.0,
   "female_mgr": 30.2,
+  "male_leave": 97.0,
   "roe": 5.3,
   "equity_ratio": 8.8,
   "revenue": 247631000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "パーパス",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "バリュー",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "我々の想い",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "求める人材像",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCKH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6663653.0,
@@ -51,6 +76,13 @@
    "top": 26,
    "avg": 20.6
   },
+  "male_leave": {
+   "value": 97.0,
+   "pos": 59,
+   "n": 28,
+   "top": 41,
+   "avg": 89.8
+  },
   "growth": {
    "value": 7.8,
    "pos": 10,
@@ -59,5 +91,10 @@
    "avg": 73.6
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

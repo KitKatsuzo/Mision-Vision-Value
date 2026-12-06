@@ -16,6 +16,7 @@
   "tenure": 16.9,
   "salary": 8224000.0,
   "female_mgr": 1.47,
+  "male_leave": 95.5,
   "roe": 5.4,
   "equity_ratio": 75.8,
   "revenue": 268095000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Tokyo Steel EcoVision 2050",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "脱炭素社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "循環型社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "あるべき姿",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDWW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8224000.0,
@@ -51,6 +78,13 @@
    "top": 83,
    "avg": 3.9
   },
+  "male_leave": {
+   "value": 95.5,
+   "pos": 90,
+   "n": 31,
+   "top": 10,
+   "avg": 65.7
+  },
   "growth": {
    "value": -1.0,
    "pos": 23,
@@ -59,5 +93,10 @@
    "avg": 3.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

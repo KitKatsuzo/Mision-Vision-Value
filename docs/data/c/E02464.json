@@ -15,6 +15,7 @@
   "age": 42.0,
   "tenure": 15.0,
   "salary": 5752945.0,
+  "male_leave": 100.0,
   "roe": 2.9,
   "equity_ratio": 71.6,
   "revenue": 2711902000.0,
@@ -22,12 +23,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界の人々を笑顔にする “もの創り”",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y66O",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5752945.0,
@@ -42,6 +50,13 @@
    "n": 110,
    "top": 42,
    "avg": 13.6
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 83,
+   "top": 18,
+   "avg": 77.4
   },
   "growth": {
    "value": -18.6,

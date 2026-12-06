@@ -15,6 +15,7 @@
   "age": 39.7,
   "tenure": 15.7,
   "salary": 6465000.0,
+  "male_leave": 94.1,
   "female_mgr": 28.5,
   "roe": 1.8,
   "equity_ratio": 63.6,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "みんなの知恵で未来に渡そうきれいな地球",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDOG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6465000.0,
@@ -51,6 +61,13 @@
    "top": 6,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 94.1,
+   "pos": 66,
+   "n": 171,
+   "top": 34,
+   "avg": 78.6
+  },
   "growth": {
    "value": 18.5,
    "pos": 51,
@@ -59,5 +76,10 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

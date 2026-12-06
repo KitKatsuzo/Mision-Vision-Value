@@ -16,6 +16,7 @@
   "tenure": 2.6,
   "salary": 8311000.0,
   "female_mgr": 12.9,
+  "male_leave": 100.0,
   "roe": 5.7,
   "equity_ratio": 20.0,
   "revenue": 214369000000.0,
@@ -27,12 +28,64 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域社会のタカラであれ。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "攻守のバランスを重視した成長投資実行期",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "サステナブルな環境をデザインする力で、人と地球の未来を幸せにする。",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "あるべき姿",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "リスクと機会",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "存在意義 サステナブルな環境をデザインする力で、人と地球の未来を幸せにする。",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "価値観 情熱",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "に基づき策定した",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIRG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8311000.0,
@@ -55,6 +108,13 @@
    "top": 46,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
+  },
   "growth": {
    "value": 31.7,
    "pos": 39,
@@ -63,5 +123,43 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.6年",
+     "avg": "7.1年",
+     "pos": 9,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "831万円",
+     "avg": "7,401万円",
+     "pos": 73,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

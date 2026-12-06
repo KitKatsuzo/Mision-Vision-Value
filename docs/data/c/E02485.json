@@ -16,6 +16,7 @@
   "tenure": 8.8,
   "salary": 7567272000000.0,
   "female_mgr": 7.1,
+  "male_leave": 81.8,
   "roe": 22.5,
   "equity_ratio": 54.8,
   "revenue": 100139000000.0,
@@ -23,12 +24,59 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "科学技術の発展に寄与し、社会の繁栄に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人＝社員",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "独自技術で高付加価値を創出",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "不確実な時代を乗り越え未来を切り拓く",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "無限の可能性に先見力と創造力で対応",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "不確実な時代を乗り越えて未来を切り拓く",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "・無限の可能性に、先見力と想像力で対応",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z403",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7567272000000.0,
@@ -51,6 +99,13 @@
    "top": 60,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 81.8,
+   "pos": 54,
+   "n": 83,
+   "top": 46,
+   "avg": 77.4
+  },
   "growth": {
    "value": 121.0,
    "pos": 95,
@@ -59,5 +114,56 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.8年",
+     "avg": "13.6年",
+     "pos": 19,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "756,727,200万円",
+     "avg": "6,879,948万円",
+     "pos": 100,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "121%",
+     "avg": "51.7%",
+     "pos": 95,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

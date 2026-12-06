@@ -16,6 +16,7 @@
   "tenure": 9.1,
   "salary": 6636000.0,
   "female_mgr": 0.0,
+  "male_leave": 75.0,
   "roe": 9.4,
   "equity_ratio": 66.7,
   "revenue": 29123494000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ヨシコン",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "総合街づくり企業",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJO9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6636000.0,
@@ -50,6 +63,13 @@
    "n": 86,
    "top": 99,
    "avg": 14.5
+  },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 53,
+   "n": 78,
+   "top": 47,
+   "avg": 68.1
   },
   "growth": {
    "value": 45.1,

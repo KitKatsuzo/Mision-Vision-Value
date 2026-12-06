@@ -16,6 +16,7 @@
   "tenure": 17.6,
   "salary": 5389000.0,
   "female_mgr": 4.2,
+  "male_leave": 80.0,
   "roe": 7.1,
   "equity_ratio": 75.4,
   "revenue": 132817000000.0,
@@ -28,12 +29,42 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "必要必在",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "生活提案",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "人事ポリシー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "未来志向で変化に挑戦する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "（５か条）＞",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z1T7",
   "end": "2026-06-20"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5389000.0,
@@ -56,6 +87,13 @@
    "top": 83,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 266,
+   "top": 44,
+   "avg": 65.8
+  },
   "growth": {
    "value": 7.5,
    "pos": 24,
@@ -64,5 +102,27 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7.5%",
+     "avg": "56.5%",
+     "pos": 24,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-06-20",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 10005041.0,
   "female_mgr": 6.1,
+  "male_leave": 3.332,
   "roe": 28.39,
   "equity_ratio": 615.23,
   "revenue": 1643402000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人材こそが最大かつ唯一の財産である",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "中長期の方向性",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界中の人々の安心・安全、豊かな暮らしを根幹から支える",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自動化・省人化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "CO₂削減",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ＩＨＩグループ人権方針",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "カーボンニュートラル2050",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YENT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10005041.0,
@@ -51,6 +94,13 @@
    "top": 25,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 3.332,
+   "pos": 2,
+   "n": 179,
+   "top": 98,
+   "avg": 77.0
+  },
   "growth": {
    "value": 40.1,
    "pos": 72,
@@ -59,5 +109,18 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

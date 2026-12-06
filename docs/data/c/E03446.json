@@ -16,6 +16,7 @@
   "tenure": 7.4,
   "salary": 5100432.0,
   "female_mgr": 13.5,
+  "male_leave": 62.4,
   "roe": 11.8,
   "equity_ratio": 47.6,
   "revenue": 1099583000000.0,
@@ -23,12 +24,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "コスモス薬品の店があることで、その地域の日常の暮らしが豊かになることを目指します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "コスモス薬品の店があることで、その地域の暮らしが豊かになることを目指します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "豊かな暮らし",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "日常生活で必要なものがすぐに入手できる便利で快適な生活",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "まじめで一生懸命な人材",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYDI",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5100432.0,
@@ -51,6 +87,13 @@
    "top": 46,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 62.4,
+   "pos": 39,
+   "n": 266,
+   "top": 61,
+   "avg": 65.8
+  },
   "growth": {
    "value": 45.6,
    "pos": 63,
@@ -59,5 +102,14 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

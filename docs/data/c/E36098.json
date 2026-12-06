@@ -16,6 +16,7 @@
   "tenure": 11.6,
   "salary": 6223046.0,
   "female_mgr": 1.9,
+  "male_leave": 87.5,
   "roe": 7.6,
   "equity_ratio": 81.0,
   "revenue": 11114278000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "いい流れをつくる。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Create200",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "売り手よし・買い手よし・世間よし",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHR0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6223046.0,
@@ -50,6 +68,13 @@
    "n": 172,
    "top": 82,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 87.5,
+   "pos": 61,
+   "n": 179,
+   "top": 39,
+   "avg": 77.0
   },
   "growth": {
    "value": 31.4,

@@ -16,6 +16,7 @@
   "tenure": 4.6,
   "salary": 12401000.0,
   "female_mgr": 15.0,
+  "male_leave": 100.0,
   "roe": 27.74,
   "equity_ratio": 26.13,
   "revenue": 44633000000.0,
@@ -27,12 +28,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "不動産とテクノロジーの融合が未来のマーケットを切り開く",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUBZ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 12401000.0,
@@ -55,6 +65,13 @@
    "top": 31,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
+  },
   "growth": {
    "value": 149.1,
    "pos": 82,
@@ -63,5 +80,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 14.5,
   "salary": 6029004.0,
   "female_mgr": 0.0,
+  "male_leave": 106.9,
   "roe": 11.5,
   "equity_ratio": 57.1,
   "revenue": 85915000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "利益の創出と企業の社会的責任を両立する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "しあわせ栽培",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ホクトグループつながるミーティング",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKAZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6029004.0,
@@ -51,6 +71,13 @@
    "top": 100,
    "avg": 8.7
   },
+  "male_leave": {
+   "value": 106.9,
+   "pos": 88,
+   "n": 9,
+   "top": 12,
+   "avg": 90.8
+  },
   "growth": {
    "value": 21.1,
    "pos": 30,
@@ -59,5 +86,10 @@
    "avg": 24.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

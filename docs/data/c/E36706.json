@@ -16,6 +16,7 @@
   "tenure": 22.2,
   "salary": 8331000.0,
   "female_mgr": 4.1,
+  "male_leave": 62.5,
   "roe": 0.3,
   "equity_ratio": 3420.77,
   "revenue": 2574826000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "グローバル市場で存在感を持つロジスティクスカンパニー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業を通じた持続可能な社会への貢献の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTG8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8331000.0,
@@ -51,6 +66,13 @@
    "top": 67,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 62.5,
+   "pos": 29,
+   "n": 58,
+   "top": 71,
+   "avg": 77.8
+  },
   "growth": {
    "value": -1.7,
    "pos": 3,
@@ -59,5 +81,10 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

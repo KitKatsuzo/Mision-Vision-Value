@@ -16,6 +16,7 @@
   "tenure": 7.7,
   "salary": 6418159.0,
   "female_mgr": 16.9,
+  "male_leave": 65.3,
   "roe": 22.6,
   "equity_ratio": 36.4,
   "revenue": 172580000000.0,
@@ -28,12 +29,46 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "優れたテクノロジーを、親しみやすく",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "社会のデジタル変革をリードするNo.１クラウドインテグレーター",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまの期待を超える",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会の持続可能性",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自分らしく、ありのままでいられる",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XB8X",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6418159.0,
@@ -56,6 +91,13 @@
    "top": 38,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 65.3,
+   "pos": 23,
+   "n": 377,
+   "top": 77,
+   "avg": 78.7
+  },
   "growth": {
    "value": 130.2,
    "pos": 80,
@@ -64,5 +106,31 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "130.2%",
+     "avg": "483%",
+     "pos": 80,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

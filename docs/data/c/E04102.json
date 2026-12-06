@@ -16,6 +16,7 @@
   "tenure": 17.7,
   "salary": 8228945.0,
   "female_mgr": 10.0,
+  "male_leave": 92.3,
   "roe": 9.3,
   "equity_ratio": 23.6,
   "revenue": 1750307000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "いつも以上",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ありたい姿",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ＫＷＥグループ人権方針",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCLR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8228945.0,
@@ -50,6 +68,13 @@
    "n": 55,
    "top": 18,
    "avg": 7.2
+  },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 55,
+   "n": 58,
+   "top": 45,
+   "avg": 77.8
   },
   "growth": {
    "value": 153.1,

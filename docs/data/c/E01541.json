@@ -16,6 +16,7 @@
   "tenure": 16.6,
   "salary": 6712000.0,
   "female_mgr": 4.3,
+  "male_leave": 75.8,
   "roe": -14.1,
   "equity_ratio": 48.9,
   "revenue": 176178000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "技術の差別化",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "信頼のサポート",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "HEART",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ＨＥＡＲＴ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE4V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6712000.0,
@@ -51,6 +76,13 @@
    "top": 45,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 75.8,
+   "pos": 40,
+   "n": 179,
+   "top": 60,
+   "avg": 77.0
+  },
   "growth": {
    "value": 77.5,
    "pos": 93,
@@ -59,5 +91,10 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

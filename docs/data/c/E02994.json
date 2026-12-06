@@ -16,6 +16,7 @@
   "tenure": 8.3,
   "salary": 8608000.0,
   "female_mgr": 18.4,
+  "male_leave": 22.2,
   "roe": 15.6,
   "equity_ratio": 35.4,
   "revenue": 62219157000.0,
@@ -27,12 +28,31 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "日本の農業の発展",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "国民の健康増進",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "10年後のありたい姿",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJQR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8608000.0,
@@ -55,6 +75,13 @@
    "top": 14,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 22.2,
+   "pos": 10,
+   "n": 222,
+   "top": 90,
+   "avg": 69.6
+  },
   "growth": {
    "value": 56.4,
    "pos": 83,
@@ -63,5 +90,35 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.3年",
+     "avg": "13.1年",
+     "pos": 15,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "861万円",
+     "avg": "718万円",
+     "pos": 83,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

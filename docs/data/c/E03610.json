@@ -16,6 +16,7 @@
   "tenure": 14.4,
   "salary": 9069000.0,
   "female_mgr": 35.2,
+  "male_leave": 99.0,
   "roe": 9.18,
   "equity_ratio": 3.8,
   "revenue": 1357218000000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客さまの喜びがりそなの喜び",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "金融＋で、未来をプラスに。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "リテールNo. 1",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "実現したい未来社会",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDP3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9069000.0,
@@ -51,6 +80,13 @@
    "top": 1,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 99.0,
+   "pos": 20,
+   "n": 82,
+   "top": 80,
+   "avg": 102.3
+  },
   "growth": {
    "value": 60.7,
    "pos": 56,
@@ -59,5 +95,14 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

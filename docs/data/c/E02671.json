@@ -16,6 +16,7 @@
   "tenure": 15.3,
   "salary": 7300456.0,
   "female_mgr": 1.2,
+  "male_leave": 71.4,
   "roe": 11.5,
   "equity_ratio": 50.5,
   "revenue": 172366000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "価値観（",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "（信用、信念、信実）、行動基準",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCKF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7300456.0,
@@ -50,6 +63,13 @@
    "n": 236,
    "top": 91,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 71.4,
+   "pos": 48,
+   "n": 222,
+   "top": 52,
+   "avg": 69.6
   },
   "growth": {
    "value": 39.5,

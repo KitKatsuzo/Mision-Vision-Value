@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 8960000.0,
   "female_mgr": 4.4,
+  "male_leave": 97.0,
   "roe": 14.7,
   "equity_ratio": 56.9,
   "revenue": 5110171000000.0,
@@ -23,12 +24,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "住友電工グループ2030ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "事業を通じて公益に資する",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "的確・迅速・柔軟",
+    "kind": "ビジョン",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "3つの資本",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "3つの推進力",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "グリーンな地球と安心・快適な暮らし",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "公正な事業活動を通じて社会に貢献していく",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YL2M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8960000.0,
@@ -51,6 +95,13 @@
    "top": 59,
    "avg": 6.6
   },
+  "male_leave": {
+   "value": 97.0,
+   "pos": 75,
+   "n": 25,
+   "top": 25,
+   "avg": 77.7
+  },
   "growth": {
    "value": 51.7,
    "pos": 74,
@@ -59,5 +110,18 @@
    "avg": 53.4
   }
  },
- "check": {}
+ "check": {
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

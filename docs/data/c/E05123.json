@@ -16,6 +16,7 @@
   "tenure": 9.8,
   "salary": 6000000.0,
   "female_mgr": 6.3,
+  "male_leave": 88.2,
   "roe": 59.0,
   "equity_ratio": 26.6,
   "revenue": 78548000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべての人にインターネット",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRMD",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6000000.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 87,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 88.2,
+   "pos": 64,
+   "n": 407,
+   "top": 36,
+   "avg": 69.3
   },
   "growth": {
    "value": 127.5,

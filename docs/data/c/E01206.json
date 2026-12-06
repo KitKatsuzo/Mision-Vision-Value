@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 7597272.0,
   "female_mgr": 2.4,
+  "male_leave": 100.0,
   "roe": 7.58,
   "equity_ratio": 68.1,
   "revenue": 28858829000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人の満足を支える",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG98",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7597272.0,
@@ -50,6 +58,13 @@
    "n": 43,
    "top": 80,
    "avg": 5.4
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 43,
+   "top": 14,
+   "avg": 74.6
   },
   "growth": {
    "value": -6.5,

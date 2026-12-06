@@ -16,6 +16,7 @@
   "tenure": 14.3,
   "salary": 15959402.0,
   "female_mgr": 21.7,
+  "male_leave": 100.0,
   "equity_ratio": 1444.02,
   "revenue": 1435245000000.0,
   "growth": 32.2
@@ -26,12 +27,36 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人起点の改革",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "経営視点での重要性",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "人起点の重要性",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "人起点の変革",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XS0O",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 15959402.0,
@@ -54,6 +79,13 @@
    "top": 41,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 32.2,
    "pos": 42,
@@ -62,5 +94,23 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.2%",
+     "avg": "152%",
+     "pos": 42,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

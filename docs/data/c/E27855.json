@@ -16,6 +16,7 @@
   "tenure": 10.0,
   "salary": 7810000.0,
   "female_mgr": 15.7,
+  "male_leave": 75.0,
   "roe": 42.4,
   "equity_ratio": 49.3,
   "revenue": 24704390000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "七つの理念",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "信頼性向上",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＥＲＩブランドの確立",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYGU",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7810000.0,
@@ -51,6 +71,13 @@
    "top": 58,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 50,
+   "n": 407,
+   "top": 50,
+   "avg": 69.3
+  },
   "growth": {
    "value": 53.0,
    "pos": 57,
@@ -59,5 +86,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

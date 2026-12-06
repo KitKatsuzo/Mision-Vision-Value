@@ -16,6 +16,7 @@
   "tenure": 22.0,
   "salary": 9305000.0,
   "female_mgr": 22.1,
+  "male_leave": 105.6,
   "roe": 5.53,
   "equity_ratio": 3.74,
   "revenue": 167102000000.0,
@@ -29,12 +30,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "さあ、協創社会へ。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAOX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9305000.0,
@@ -57,6 +67,13 @@
    "top": 28,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 105.6,
+   "pos": 69,
+   "n": 82,
+   "top": 31,
+   "avg": 102.3
+  },
   "growth": {
    "value": 97.2,
    "pos": 89,
@@ -65,5 +82,10 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

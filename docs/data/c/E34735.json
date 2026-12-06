@@ -16,6 +16,7 @@
   "tenure": 5.83,
   "salary": 9098000.0,
   "female_mgr": 71.4,
+  "male_leave": 100.0,
   "roe": 7.8,
   "equity_ratio": 19.4,
   "revenue": 14168928000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "在宅ホスピスの研究と推進",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ホスピスの普及と推進",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "あなたの笑顔と尊厳をさいごまで支えます",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTMW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9098000.0,
@@ -50,6 +68,13 @@
    "n": 444,
    "top": 3,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
   },
   "growth": {
    "value": 135.4,

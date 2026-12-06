@@ -16,6 +16,7 @@
   "tenure": 13.8,
   "salary": 4420000.0,
   "female_mgr": 11.1,
+  "male_leave": 100.0,
   "roe": -29.2,
   "equity_ratio": 50.8,
   "revenue": 1636795000.0,
@@ -27,12 +28,43 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "先義後利",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Joint・Robot の HEPHAIST",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "価値の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社員共生",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "・ジャパンのチャイルド",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGSS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4420000.0,
@@ -55,6 +87,13 @@
    "top": 8,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 179,
+   "top": 12,
+   "avg": 77.0
+  },
   "growth": {
    "value": -40.3,
    "pos": 0,
@@ -63,5 +102,52 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-40.3%",
+     "avg": "29.9%",
+     "pos": 0,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.8年",
+     "avg": "15.5年",
+     "pos": 27,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "442万円",
+     "avg": "728万円",
+     "pos": 0,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

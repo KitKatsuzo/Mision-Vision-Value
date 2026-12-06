@@ -12,6 +12,7 @@
  },
  "metrics": {
   "employees": 1015.0,
+  "male_leave": 14.3,
   "roe": 6.7,
   "equity_ratio": 56.3,
   "revenue": 149438000000.0,
@@ -24,13 +25,30 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "努力するに値するプロの仕事と、努力して働くほど報われる働きがいのある職場を提供することで、社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIA1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
+  "male_leave": {
+   "value": 14.3,
+   "pos": 4,
+   "n": 25,
+   "top": 96,
+   "avg": 77.7
+  },
   "growth": {
    "value": 29.6,
    "pos": 42,
@@ -39,5 +57,14 @@
    "avg": 53.4
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

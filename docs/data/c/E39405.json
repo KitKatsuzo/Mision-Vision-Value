@@ -16,6 +16,7 @@
   "tenure": 4.4,
   "salary": 6404000.0,
   "female_mgr": 8.3,
+  "male_leave": 53.8,
   "roe": 17.4,
   "equity_ratio": 42.7,
   "revenue": 8019568000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "すべてを、なくしていく。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTWQ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6404000.0,
@@ -50,6 +58,13 @@
    "n": 425,
    "top": 79,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 53.8,
+   "pos": 17,
+   "n": 377,
+   "top": 83,
+   "avg": 78.7
   },
   "growth": {
    "value": 108.0,

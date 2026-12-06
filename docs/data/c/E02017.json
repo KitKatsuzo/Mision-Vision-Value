@@ -16,18 +16,73 @@
   "tenure": 23.1,
   "salary": 5438000.0,
   "female_mgr": 14.3,
+  "male_leave": 100.0,
   "equity_ratio": 66.1,
   "revenue": 8998865000.0,
   "growth": -30.1
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "感動と快適さを提供する商品の開発",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "相互信頼を通じた豊かな関係づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "VISION2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "お客様満足№１",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様満足№1",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "持続可能な幸せ",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様満足No.１を実現する感動メーカー",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "感動と快適さを提供する",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6EN",
   "end": "2026-02-28"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5438000.0,
@@ -50,6 +105,13 @@
    "top": 4,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": -30.1,
    "pos": 6,
@@ -58,5 +120,43 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "23.1年",
+     "avg": "15.5年",
+     "pos": 96,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "544万円",
+     "avg": "743万円",
+     "pos": 9,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

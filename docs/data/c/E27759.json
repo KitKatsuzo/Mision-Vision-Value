@@ -16,6 +16,7 @@
   "tenure": 4.9,
   "salary": 7651000.0,
   "female_mgr": 4.2,
+  "male_leave": 33.3,
   "roe": 6.3,
   "equity_ratio": 3694.73,
   "revenue": 1508864000000.0,
@@ -27,12 +28,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "より多くの人々が幸せに暮らせる住環境を創造し、豊かな社会作りに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "誰もがあたり前に家を買える社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YID4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7651000.0,
@@ -55,6 +73,13 @@
    "top": 89,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 16,
+   "n": 78,
+   "top": 84,
+   "avg": 68.1
+  },
   "growth": {
    "value": 8.8,
    "pos": 19,
@@ -63,5 +88,56 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.8%",
+     "avg": "115%",
+     "pos": 19,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.9年",
+     "avg": "7.1年",
+     "pos": 34,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "765万円",
+     "avg": "7,401万円",
+     "pos": 60,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

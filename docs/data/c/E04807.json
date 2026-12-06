@@ -16,6 +16,7 @@
   "tenure": 17.1,
   "salary": 9209326.0,
   "female_mgr": 6.1,
+  "male_leave": 71.7,
   "roe": 11.5,
   "equity_ratio": 83.6,
   "revenue": 83476000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自利利他（自利トハ利他ヲイフ）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "顧客への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自利利他",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100X9LY",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9209326.0,
@@ -51,6 +71,13 @@
    "top": 85,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 71.7,
+   "pos": 31,
+   "n": 377,
+   "top": 69,
+   "avg": 78.7
+  },
   "growth": {
    "value": 26.1,
    "pos": 34,
@@ -59,5 +86,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

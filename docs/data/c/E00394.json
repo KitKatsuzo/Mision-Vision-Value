@@ -16,6 +16,7 @@
   "tenure": 13.6,
   "salary": 13351606.0,
   "female_mgr": 28.9,
+  "male_leave": 77.8,
   "roe": 4.3,
   "equity_ratio": 2053.15,
   "revenue": 2894676000000.0,
@@ -27,12 +28,44 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Asahi Group Philosophy（ＡＧＰ）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Our Purpose（存在意義）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Our Vision（目指す姿）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "Our Values（価値観）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "コミュニティ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "アサヒグループは、純粋持株会社であるアサヒグループホールディングス株式会社のもと、日本",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YSGA",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13351606.0,
@@ -54,6 +87,13 @@
    "n": 115,
    "top": 3,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 77.8,
+   "pos": 33,
+   "n": 115,
+   "top": 67,
+   "avg": 81.6
   },
   "growth": {
    "value": 29.5,

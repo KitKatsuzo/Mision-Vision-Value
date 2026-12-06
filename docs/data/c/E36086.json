@@ -21,12 +21,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業価値の中に、未来を見つける。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "中小企業にテクノロジーを届けよう。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Big Advance（ビッグアドバンス）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Team is Great（一人ではできないことを成し遂げよう）",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKE7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6146000.0,
@@ -50,5 +74,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

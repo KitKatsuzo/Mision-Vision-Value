@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 6485796.0,
   "female_mgr": 4.5,
+  "male_leave": 63.6,
   "roe": 8.32,
   "equity_ratio": 61.02,
   "revenue": 117089000000.0,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安全・安心・快適なドライビング環境を創造する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTYP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6485796.0,
@@ -51,6 +62,13 @@
    "top": 60,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 63.6,
+   "pos": 23,
+   "n": 187,
+   "top": 77,
+   "avg": 77.9
+  },
   "growth": {
    "value": -6.7,
    "pos": 14,
@@ -59,5 +77,27 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-6.7%",
+     "avg": "47.8%",
+     "pos": 14,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

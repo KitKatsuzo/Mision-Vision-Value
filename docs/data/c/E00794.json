@@ -16,6 +16,7 @@
   "tenure": 13.8,
   "salary": 6408431.0,
   "female_mgr": 4.1,
+  "male_leave": 80.0,
   "roe": 7.74,
   "equity_ratio": 59.33,
   "revenue": 55570000000.0,
@@ -27,12 +28,49 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会に不可欠な製商品とサービスを途切れることなく届け、安心して暮らせる世界を支える。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "1.世界市場での顧客満足の実現と収益基盤の強化",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ビジョン",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動指針",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "グループ理念体系",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "声なき声に、応えるKOIKE。",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKGK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6408431.0,
@@ -55,6 +93,13 @@
    "top": 48,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 44,
+   "n": 179,
+   "top": 56,
+   "avg": 77.0
+  },
   "growth": {
    "value": 32.8,
    "pos": 62,
@@ -63,5 +108,14 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

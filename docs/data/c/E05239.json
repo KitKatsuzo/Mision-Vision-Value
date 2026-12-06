@@ -16,6 +16,7 @@
   "tenure": 14.3,
   "salary": 9505000.0,
   "female_mgr": 29.8,
+  "male_leave": 90.0,
   "roe": 5.07,
   "equity_ratio": 70.9,
   "revenue": 67099910000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "THE INTAGE GROUPWAY",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "分からない、知らない、意識していない",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Know today, Power tomorrow",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "顧客提供価値への誇り",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "［グループ",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z39P",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9505000.0,
@@ -51,6 +81,13 @@
    "top": 14,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 57,
+   "n": 377,
+   "top": 43,
+   "avg": 78.7
+  },
   "growth": {
    "value": 11.4,
    "pos": 22,
@@ -59,5 +96,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 11.7,
   "salary": 7673702.0,
   "female_mgr": 2.0,
+  "male_leave": 50.0,
   "roe": 7.21,
   "equity_ratio": 69.04,
   "revenue": 87512860000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "三拓の精神",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZIOE",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7673702.0,
@@ -50,6 +58,13 @@
    "n": 236,
    "top": 86,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 27,
+   "n": 222,
+   "top": 73,
+   "avg": 69.6
   },
   "growth": {
    "value": 23.1,

@@ -16,6 +16,7 @@
   "tenure": 19.6,
   "salary": 7561508.0,
   "female_mgr": 8.8,
+  "male_leave": 25.0,
   "roe": 9.3,
   "equity_ratio": 824.46,
   "revenue": 457794000000.0,
@@ -23,12 +24,67 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "価値ある豊かさの創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お値打ち",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "食の未来を創造し、豊かな生活と社会の発展に貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ひとりでも多くのお客様に安くておいしい料理を気持ちの良いサービスで快適な空間で味わっていただく",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "食の安全・安心",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "健康・栄養",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "お客様志向",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "プラスチック対策",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUBI",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7561508.0,
@@ -51,6 +107,13 @@
    "top": 63,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 25.0,
+   "pos": 17,
+   "n": 266,
+   "top": 83,
+   "avg": 65.8
+  },
   "growth": {
    "value": 73.0,
    "pos": 75,
@@ -59,5 +122,60 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "73%",
+     "avg": "56.5%",
+     "pos": 75,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.6年",
+     "avg": "11.3年",
+     "pos": 93,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "756万円",
+     "avg": "577万円",
+     "pos": 89,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 1.8,
   "salary": 6893000.0,
   "female_mgr": 10.4,
+  "male_leave": 72.3,
   "roe": 41.5,
   "equity_ratio": 75.3,
   "revenue": 26185000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "世界をデザインする",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "カッコいい会社を増やす",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "世の中にまだない新しい価値を提供する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "８RULES",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y1HV",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6893000.0,
@@ -51,6 +76,13 @@
    "top": 74,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 72.3,
+   "pos": 47,
+   "n": 407,
+   "top": 53,
+   "avg": 69.3
+  },
   "growth": {
    "value": 987.9,
    "pos": 98,
@@ -59,5 +91,23 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "987.9%",
+     "avg": "152%",
+     "pos": 98,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 19.1,
   "salary": 8359959.0,
   "female_mgr": 5.5,
+  "male_leave": 106.7,
   "roe": 12.3,
   "equity_ratio": 53.5,
   "revenue": 81700000000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "土木、地盤改良、ブロックの３事業が協調し、海に陸に、持続的な成長を目指します",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "サステナビリティに関する基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Ｍｉｓｓｉｏｎ （使 命）： 豊かで安全",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "を基盤としたＥＳＧ（環境",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDLY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8359959.0,
@@ -51,6 +80,13 @@
    "top": 21,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 106.7,
+   "pos": 94,
+   "n": 127,
+   "top": 6,
+   "avg": 71.1
+  },
   "growth": {
    "value": 22.3,
    "pos": 36,
@@ -59,5 +95,18 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 6.4,
   "salary": 6372000.0,
   "female_mgr": 17.4,
+  "male_leave": 33.3,
   "roe": 9.7,
   "equity_ratio": 31.3,
   "revenue": 33203953000.0,
@@ -23,12 +24,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "未来をつくろう / Discover Something New.",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "やればいいじゃん！ / Just go for it！",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "未来をつくろう Discover Something New.",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "やればいいじゃん！ Just go for it！",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "未来をつくろう",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "やればいいじゃん！",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Road of Growth",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z49G",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6372000.0,
@@ -51,6 +95,13 @@
    "top": 38,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 33.3,
+   "pos": 8,
+   "n": 377,
+   "top": 92,
+   "avg": 78.7
+  },
   "growth": {
    "value": 33.4,
    "pos": 40,
@@ -59,5 +110,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 12.0,
   "salary": 5214626.0,
   "female_mgr": 12.6,
+  "male_leave": 42.9,
   "roe": 2.3,
   "equity_ratio": 39.3,
   "revenue": 97979000000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "安全・安定",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "イノベーション",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "プラスチックエンジニアリングカンパニー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "環境問題をビジネスチャンスと捉える",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YZ2B",
   "end": "2026-05-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5214626.0,
@@ -51,6 +80,13 @@
    "top": 21,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 42.9,
+   "pos": 9,
+   "n": 171,
+   "top": 91,
+   "avg": 78.6
+  },
   "growth": {
    "value": 49.2,
    "pos": 92,
@@ -59,5 +95,31 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "49.2%",
+     "avg": "30.5%",
+     "pos": 92,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

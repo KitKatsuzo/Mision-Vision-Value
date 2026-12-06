@@ -16,6 +16,7 @@
   "tenure": 17.5,
   "salary": 8056691.0,
   "female_mgr": 2.0,
+  "male_leave": 87.0,
   "roe": 6.4,
   "equity_ratio": 80.6,
   "revenue": 68964000000.0,
@@ -23,12 +24,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "オイルレスベアリングの総合メーカーとして世界のリーダーとなり、技術で社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "技術で社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "OILES 2030 VISION",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナブルな社会の実現を、摩擦・摩耗・振動の技術＋Xで貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "に掲げる成長戦略を支えるため、事業戦略に応じた人材の高度化",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLBX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8056691.0,
@@ -51,6 +87,13 @@
    "top": 80,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 87.0,
+   "pos": 59,
+   "n": 179,
+   "top": 41,
+   "avg": 77.0
+  },
   "growth": {
    "value": 15.2,
    "pos": 38,
@@ -59,5 +102,14 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

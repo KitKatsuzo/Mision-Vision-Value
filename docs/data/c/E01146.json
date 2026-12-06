@@ -16,6 +16,7 @@
   "tenure": 17.3,
   "salary": 6897613.0,
   "female_mgr": 3.0,
+  "male_leave": 71.8,
   "roe": 26.6,
   "equity_ratio": 46.1,
   "revenue": 177738000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ガバナンス",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "私たちは大切にしたい",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFV6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6897613.0,
@@ -50,6 +63,13 @@
    "n": 43,
    "top": 74,
    "avg": 5.4
+  },
+  "male_leave": {
+   "value": 71.8,
+   "pos": 43,
+   "n": 43,
+   "top": 57,
+   "avg": 74.6
   },
   "growth": {
    "value": 60.4,

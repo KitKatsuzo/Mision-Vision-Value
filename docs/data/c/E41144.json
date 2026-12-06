@@ -16,6 +16,7 @@
   "tenure": 2.9,
   "salary": 6931000.0,
   "female_mgr": 18.2,
+  "male_leave": 150.0,
   "roe": 27.3,
   "equity_ratio": 67.7,
   "revenue": 7188192000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "わかりあう願いをつなごう",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "皆が同じ有名人を推す時代",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "小さな推し",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "好きでつながり、自分の物語が生まれる居場所",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "語りわかりあう会社",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUI4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6931000.0,
@@ -50,6 +78,13 @@
    "n": 425,
    "top": 36,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 150.0,
+   "pos": 100,
+   "n": 377,
+   "top": 1,
+   "avg": 78.7
   },
   "growth": {
    "value": 123.2,

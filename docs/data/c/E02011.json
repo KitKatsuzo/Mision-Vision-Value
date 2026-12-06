@@ -16,6 +16,7 @@
   "tenure": 10.9,
   "salary": 6270452.0,
   "female_mgr": 5.6,
+  "male_leave": 90.0,
   "roe": 3.4,
   "equity_ratio": 62.93,
   "revenue": 36838193000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業の発展を通じて社員の幸福と社会の繁栄につくす",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "責任あるサプライチェーン等における人権尊重のためのガイドライン",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ナ・デックスウェイ",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YSCT",
   "end": "2026-04-30"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6270452.0,
@@ -51,6 +72,13 @@
    "top": 61,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 63,
+   "n": 222,
+   "top": 37,
+   "avg": 69.6
+  },
   "growth": {
    "value": 6.5,
    "pos": 20,
@@ -59,5 +87,39 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.9年",
+     "avg": "13.1年",
+     "pos": 26,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "627万円",
+     "avg": "718万円",
+     "pos": 36,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

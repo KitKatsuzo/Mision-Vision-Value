@@ -16,6 +16,7 @@
   "tenure": 24.6,
   "salary": 8494208.0,
   "female_mgr": 6.6,
+  "male_leave": 64.2,
   "roe": 10.4,
   "equity_ratio": 73.1,
   "revenue": 679799000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "想いと技術をつなぎ、想像を超える未来を切り拓く",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "マテリアリティ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人と技術の力で明日を切り拓く事業創造企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "三自の精神",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XS8C",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8494208.0,
@@ -51,6 +78,13 @@
    "top": 57,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 64.2,
+   "pos": 40,
+   "n": 222,
+   "top": 60,
+   "avg": 69.6
+  },
   "growth": {
    "value": 23.1,
    "pos": 51,
@@ -59,5 +93,27 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23.1%",
+     "avg": "41.8%",
+     "pos": 51,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

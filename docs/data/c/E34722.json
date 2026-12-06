@@ -16,6 +16,7 @@
   "tenure": 6.8,
   "salary": 3084000.0,
   "female_mgr": 31.5,
+  "male_leave": 85.7,
   "roe": 14.5,
   "equity_ratio": 55.1,
   "revenue": 15346144000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "誠実かつ確実",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "教育のレベルは、会社のレベルである。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z9Q4",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 3084000.0,
@@ -51,6 +66,13 @@
    "top": 23,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 62,
+   "n": 407,
+   "top": 38,
+   "avg": 69.3
+  },
   "growth": {
    "value": 91.9,
    "pos": 74,
@@ -59,5 +81,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

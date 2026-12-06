@@ -16,18 +16,38 @@
   "tenure": 4.4,
   "salary": 6794307.0,
   "female_mgr": 12.5,
+  "male_leave": 100.0,
   "equity_ratio": 90.3,
   "revenue": 2003000000.0,
   "growth": -18.9
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "グローム役職員の行動準則",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ESGへの取り組み",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "グループの全職員が誇りを持って働ける職場環境を提供する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJMT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6794307.0,
@@ -50,6 +70,13 @@
    "top": 47,
    "avg": 14.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 68.1
+  },
   "growth": {
    "value": -18.9,
    "pos": 5,
@@ -58,5 +85,10 @@
    "avg": 115.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

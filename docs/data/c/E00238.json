@@ -16,6 +16,7 @@
   "tenure": 15.9,
   "salary": 7956439.0,
   "female_mgr": 4.4,
+  "male_leave": 88.9,
   "roe": 7.8,
   "equity_ratio": 36.9,
   "revenue": 32230000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "VISION2030",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG4M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7956439.0,
@@ -50,6 +58,13 @@
    "n": 129,
    "top": 37,
    "avg": 4.6
+  },
+  "male_leave": {
+   "value": 88.9,
+   "pos": 64,
+   "n": 127,
+   "top": 36,
+   "avg": 71.1
   },
   "growth": {
    "value": 18.1,

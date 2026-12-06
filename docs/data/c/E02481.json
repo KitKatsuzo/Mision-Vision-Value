@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 9838000.0,
   "female_mgr": 25.8,
+  "male_leave": 91.3,
   "roe": 17.0,
   "equity_ratio": 72.3,
   "revenue": 1348246000000.0,
@@ -28,12 +29,54 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "パーパス“Fun for All into the Future”",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Connect with Fans",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "360度、全方位のFansとつながる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "さらなる事業規模の拡大",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "夢・遊び・感動",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "バンダイナムコグループ取引先ガイドライン",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "同魂異才",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "②中長期",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBXE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9838000.0,
@@ -55,6 +98,13 @@
    "n": 92,
    "top": 8,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 91.3,
+   "pos": 62,
+   "n": 83,
+   "top": 38,
+   "avg": 77.4
   },
   "growth": {
    "value": 51.6,

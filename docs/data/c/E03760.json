@@ -16,6 +16,7 @@
   "tenure": 12.0,
   "salary": 7729000.0,
   "female_mgr": 3.0,
+  "male_leave": 78.2,
   "roe": 10.13,
   "equity_ratio": 57.98,
   "revenue": 21725000000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様本位の金融サービスで、確かな信頼を育み、ともに想いを実現する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "自主独立の精神",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "奉仕の心",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "全員参加の経営",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC95",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7729000.0,
@@ -51,6 +77,13 @@
    "top": 92,
    "avg": 13.6
   },
+  "male_leave": {
+   "value": 78.2,
+   "pos": 36,
+   "n": 23,
+   "top": 64,
+   "avg": 80.4
+  },
   "growth": {
    "value": 16.4,
    "pos": 22,
@@ -59,5 +92,14 @@
    "avg": 82.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

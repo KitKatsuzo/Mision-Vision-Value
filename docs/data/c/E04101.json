@@ -16,6 +16,7 @@
   "tenure": 23.3,
   "salary": 6614236.0,
   "female_mgr": 8.7,
+  "male_leave": 104.0,
   "roe": 4.8,
   "equity_ratio": 30.6,
   "revenue": 691583000000.0,
@@ -23,12 +24,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域価値の向上に努め、永く社会に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "成長機会",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "地域を活性化する事業＋社会を支える事業",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人的資本の充実",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "あなたらしく、そしてその先へ",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHOL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6614236.0,
@@ -51,6 +85,13 @@
    "top": 26,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 104.0,
+   "pos": 93,
+   "n": 58,
+   "top": 7,
+   "avg": 77.8
+  },
   "growth": {
    "value": 40.9,
    "pos": 75,
@@ -59,5 +100,14 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

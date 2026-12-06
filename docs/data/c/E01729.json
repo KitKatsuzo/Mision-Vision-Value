@@ -16,6 +16,7 @@
   "tenure": 13.7,
   "salary": 6616698.0,
   "female_mgr": 6.1,
+  "male_leave": 100.0,
   "roe": 8.0,
   "equity_ratio": 90.1,
   "revenue": 9494091000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "SOFT（技術）・HARD（機械）・HEART（心）を創ります。人と地球に優しい製品を開発し社会に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "SOFT(技術)・HARD(機械)・HEART(心)を創ります。人と地球に優しい製品を開発し、社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG7J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6616698.0,
@@ -51,6 +68,13 @@
    "top": 25,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 88,
+   "n": 179,
+   "top": 12,
+   "avg": 77.0
+  },
   "growth": {
    "value": -0.3,
    "pos": 15,
@@ -59,5 +83,10 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

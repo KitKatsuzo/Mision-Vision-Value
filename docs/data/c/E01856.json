@@ -16,18 +16,52 @@
   "tenure": 17.7,
   "salary": 5649941.0,
   "female_mgr": 6.6,
+  "male_leave": 107.7,
   "equity_ratio": 86.1,
   "revenue": 25046000000.0,
   "growth": -10.8
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "品質至上を核に社会の信頼に応える",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "核の概念図",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "顧客起点のニーズを捉えた製品とサービスで、スマートエネルギー社会になくてはならない存在になる",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "COSELMind",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "の浸透に取り組んでまいりました。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YUI9",
   "end": "2026-05-20"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5649941.0,
@@ -50,6 +84,13 @@
    "top": 34,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 107.7,
+   "pos": 98,
+   "n": 187,
+   "top": 2,
+   "avg": 77.9
+  },
   "growth": {
    "value": -10.8,
    "pos": 12,
@@ -58,5 +99,14 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 14.9,
   "salary": 8957000.0,
   "female_mgr": 15.9,
+  "male_leave": 100.0,
   "roe": 10.8,
   "equity_ratio": 76.2,
   "revenue": 31154957000.0,
@@ -27,12 +28,35 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会の公器としての使命を果たす",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会の公器",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "４つのコア人材（デジタル・テック人材、コンサルティング人材、プロフェッショナル実務人材、ソリューション営業人材）",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYNO",
   "end": "2026-05-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8957000.0,
@@ -55,6 +79,13 @@
    "top": 23,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 83,
+   "top": 18,
+   "avg": 77.4
+  },
   "growth": {
    "value": 23.1,
    "pos": 60,
@@ -63,5 +94,14 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

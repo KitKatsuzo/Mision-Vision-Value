@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 9486104.0,
   "female_mgr": 11.0,
+  "male_leave": 74.7,
   "roe": 11.77,
   "equity_ratio": 65.36,
   "revenue": 604829000000.0,
@@ -23,12 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "価値創造プロセス",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Growth for Sustainability 2028 (GS2028)",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "を起点としており、Yokogawa’s",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "経営の実現に向けた取り組みを進めています。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE3H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9486104.0,
@@ -51,6 +76,13 @@
    "top": 13,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 74.7,
+   "pos": 38,
+   "n": 187,
+   "top": 62,
+   "avg": 77.9
+  },
   "growth": {
    "value": 55.1,
    "pos": 91,
@@ -59,5 +91,23 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "55.1%",
+     "avg": "47.8%",
+     "pos": 91,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

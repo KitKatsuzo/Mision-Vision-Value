@@ -16,6 +16,7 @@
   "tenure": 12.2,
   "salary": 7525522.0,
   "female_mgr": 7.2,
+  "male_leave": 70.0,
   "roe": 11.0,
   "equity_ratio": 77.7,
   "revenue": 71845000000.0,
@@ -28,12 +29,46 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "環境を通じ社会に貢献する環境創造企業",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ＶＩＳＩＯＮ２０３０",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サーキュラーエコノミー情報流通プラットフォーム",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "地域循環モデル",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "未来をつくる 人をつくる",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y63V",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7525522.0,
@@ -56,6 +91,13 @@
    "top": 84,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 70.0,
+   "pos": 45,
+   "n": 407,
+   "top": 55,
+   "avg": 69.3
+  },
   "growth": {
    "value": 26.3,
    "pos": 37,
@@ -64,5 +106,27 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26.3%",
+     "avg": "152%",
+     "pos": 37,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

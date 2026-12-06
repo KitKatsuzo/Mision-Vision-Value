@@ -23,12 +23,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは、包装を通じて社会に奉仕します。優秀な製品・確実な納品・適正な価格",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "包装を通じて社会に奉仕します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "優秀な製品",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "確実な納品",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "適正な価格",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRPZ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5664000.0,
@@ -59,5 +90,10 @@
    "avg": 12.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

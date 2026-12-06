@@ -16,18 +16,41 @@
   "tenure": 4.3,
   "salary": 5962000.0,
   "female_mgr": 36.4,
+  "male_leave": 0.0,
   "equity_ratio": 12.8,
   "revenue": 22235985000.0,
   "growth": 87.2
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と社会を健康に美しく",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "リモート",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "実現のためには、お客様から支持される商品",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYK8",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5962000.0,
@@ -50,6 +73,13 @@
    "top": 7,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 1,
+   "n": 377,
+   "top": 99,
+   "avg": 78.7
+  },
   "growth": {
    "value": 87.2,
    "pos": 69,
@@ -58,5 +88,43 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.3年",
+     "avg": "7.3年",
+     "pos": 29,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "596万円",
+     "avg": "1,585万円",
+     "pos": 30,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

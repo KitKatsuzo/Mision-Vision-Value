@@ -16,6 +16,7 @@
   "tenure": 17.3,
   "salary": 5926186.0,
   "female_mgr": 3.2,
+  "male_leave": 89.3,
   "roe": 6.0,
   "equity_ratio": 34.2,
   "revenue": 126773000000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "かけがえのない時間（とき）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ゆたかなくらし",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Vision 2030 NEXT 神奈中～地域価値創造型企業にむけて～",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF1P",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5926186.0,
@@ -51,6 +72,13 @@
    "top": 81,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 89.3,
+   "pos": 51,
+   "n": 58,
+   "top": 49,
+   "avg": 77.8
+  },
   "growth": {
    "value": 29.7,
    "pos": 58,
@@ -59,5 +87,27 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "29.7%",
+     "avg": "32.7%",
+     "pos": 58,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

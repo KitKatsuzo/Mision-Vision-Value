@@ -16,6 +16,7 @@
   "tenure": 19.9,
   "salary": 5819000.0,
   "female_mgr": 0.0,
+  "male_leave": 66.7,
   "roe": 2.2,
   "equity_ratio": 74.7,
   "revenue": 43518000000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "最適な商品、最高のサービス",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "専門力会社 ＮａＩＴＯ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "最も重要な財産",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "次世代の経営体制の確立",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "組織としての価値創造力強化",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y4MW",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5819000.0,
@@ -51,6 +81,13 @@
    "top": 97,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 42,
+   "n": 222,
+   "top": 58,
+   "avg": 69.6
+  },
   "growth": {
    "value": -0.2,
    "pos": 13,
@@ -59,5 +96,23 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-0.2%",
+     "avg": "41.8%",
+     "pos": 13,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 15.9,
   "salary": 7075000.0,
   "female_mgr": 5.1,
+  "male_leave": 127.9,
   "roe": 4.67,
   "equity_ratio": 5.45,
   "revenue": 99429000000.0,
@@ -23,12 +24,42 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域社会の繁栄に貢献するため銀行業務を通じ最善をつくす",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域の持続可能性を高める価値創造カンパニー ～ステークホルダーとともに～",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "感動を、シェアしたい。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域の持続可能性を高める価値創造カンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDA0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7075000.0,
@@ -51,6 +82,13 @@
    "top": 95,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 127.9,
+   "pos": 96,
+   "n": 82,
+   "top": 4,
+   "avg": 102.3
+  },
   "growth": {
    "value": 79.1,
    "pos": 79,
@@ -59,5 +97,27 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "79.1%",
+     "avg": "60.4%",
+     "pos": 79,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

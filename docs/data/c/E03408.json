@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 6671741.0,
   "female_mgr": 12.0,
+  "male_leave": 100.0,
   "roe": 6.68,
   "equity_ratio": 42.0,
   "revenue": 251533000000.0,
@@ -23,12 +24,65 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私のまちにＳＡＬＡ、暮らしとともにＳＡＬＡ",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "暮らしのＳＡＬＡ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジネスのＳＡＬＡ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "美しく快適な人間空間づくりを通し、地域社会から信頼される企業グループとして、豊かな社会の実現をめざします。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さま起点",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "豊かな暮らし",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "“まち”のカーボンニュートラルの実現",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "私のまちにSALA、暮らしとともにSALA",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XL6L",
   "end": "2025-11-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6671741.0,
@@ -51,6 +105,13 @@
    "top": 51,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": 10.4,
    "pos": 29,
@@ -59,5 +120,18 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

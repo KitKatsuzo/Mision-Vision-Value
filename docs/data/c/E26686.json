@@ -16,6 +16,7 @@
   "tenure": 23.4,
   "salary": 6973000.0,
   "female_mgr": 0.0,
+  "male_leave": 120.0,
   "roe": 3.04,
   "equity_ratio": 3.52,
   "revenue": 44080000000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "宮城と山形をつなぎ、中小企業支援を通じて、地元中小企業や地域社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "宮城と山形をつなぎ、本業支援を通じて、地元中小企業や地域に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDEF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6973000.0,
@@ -51,6 +68,13 @@
    "top": 100,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 120.0,
+   "pos": 90,
+   "n": 82,
+   "top": 10,
+   "avg": 102.3
+  },
   "growth": {
    "value": 9.6,
    "pos": 0,
@@ -59,5 +83,10 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

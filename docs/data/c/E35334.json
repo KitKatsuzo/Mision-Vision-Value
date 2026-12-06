@@ -16,6 +16,7 @@
   "tenure": 10.4,
   "salary": 6341960.0,
   "female_mgr": 18.4,
+  "male_leave": 100.0,
   "roe": 25.48,
   "equity_ratio": 13.01,
   "revenue": 139837000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地域の人々の暮らしのどんな小さな願いも叶えたい",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "の浸透とインナーブランディングの推進→グループ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIAO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6341960.0,
@@ -51,6 +66,13 @@
    "top": 14,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 63.5,
    "pos": 86,
@@ -59,5 +81,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

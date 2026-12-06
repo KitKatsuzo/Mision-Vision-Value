@@ -16,6 +16,7 @@
   "tenure": 14.0,
   "salary": 7000000.0,
   "female_mgr": 10.8,
+  "male_leave": 85.7,
   "roe": 12.4,
   "equity_ratio": 53.3,
   "revenue": 17306000000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "As-One",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "はたらく",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "マネジメントサポート・カンパニーであり続ける",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "Professional",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Customer First",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "As One",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "を体現し、社会に価値を届けるための最も根幹にある基盤です。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "の共有といった人材戦略をグループ全体へ広げ、グループ一体となった人的資本経営の強化を図ってまいります。",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGVP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7000000.0,
@@ -51,6 +98,13 @@
    "top": 67,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 50,
+   "n": 377,
+   "top": 50,
+   "avg": 78.7
+  },
   "growth": {
    "value": 29.3,
    "pos": 36,
@@ -59,5 +113,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

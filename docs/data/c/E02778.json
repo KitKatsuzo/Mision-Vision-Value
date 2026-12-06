@@ -16,6 +16,7 @@
   "tenure": 10.1,
   "salary": 13195551.0,
   "female_mgr": 27.0,
+  "male_leave": 88.9,
   "roe": 34.3,
   "equity_ratio": 3057.72,
   "revenue": 7798650000000.0,
@@ -29,12 +30,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "AGI（Artificial General Intelligence：汎用人工知能）が全人類に利益をもたらすようにする",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ChatGPT",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "調整後純有利子負債÷保有株式価値で算出（注１）。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGH5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13195551.0,
@@ -56,6 +74,13 @@
    "n": 425,
    "top": 18,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 88.9,
+   "pos": 55,
+   "n": 377,
+   "top": 45,
+   "avg": 78.7
   },
   "growth": {
    "value": 25.3,

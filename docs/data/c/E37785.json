@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 9505000.0,
   "female_mgr": 10.2,
+  "male_leave": 124.4,
   "roe": 6.82,
   "equity_ratio": 5.45,
   "revenue": 249074000000.0,
@@ -32,12 +33,69 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "未来共創プラン",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "地域・お客さま・従業員と分かち合える豊かな未来を共創する",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "豊かな未来を創る取組み",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営の土台を創る取組み",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "未来共創プラン ステージⅠ",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "地域経済・社会の活性化",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "少子高齢化社会への対応",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ＤＸの推進",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YB0D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9505000.0,
@@ -60,6 +118,13 @@
    "top": 81,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 124.4,
+   "pos": 94,
+   "n": 82,
+   "top": 6,
+   "avg": 102.3
+  },
   "growth": {
    "value": 38.5,
    "pos": 24,
@@ -68,5 +133,43 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.7年",
+     "avg": "17.4年",
+     "pos": 50,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "950万円",
+     "avg": "784万円",
+     "pos": 80,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 18.2,
   "salary": 5491000.0,
   "female_mgr": 6.4,
+  "male_leave": 100.0,
   "roe": 3.6,
   "equity_ratio": 75.8,
   "revenue": 7636534000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "信用第一",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIYA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5491000.0,
@@ -50,6 +58,13 @@
    "n": 43,
    "top": 29,
    "avg": 5.4
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 43,
+   "top": 14,
+   "avg": 74.6
   },
   "growth": {
    "value": 18.1,

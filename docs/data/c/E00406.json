@@ -16,6 +16,7 @@
   "tenure": 17.7,
   "salary": 8549009.0,
   "female_mgr": 14.4,
+  "male_leave": 103.2,
   "roe": 7.5,
   "equity_ratio": 66.4,
   "revenue": 486425000000.0,
@@ -23,12 +24,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちは、生命科学の追究を基盤として、世界の人々の健康で楽しい生活づくりに貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "Yakult Group Global Vision 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "世界の人々の健康に貢献し続けるヘルスケアカンパニーへの進化",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "ヤクルトグループ環境ビジョン",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境ビジョン2050",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCBJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8549009.0,
@@ -51,6 +87,13 @@
    "top": 25,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 103.2,
+   "pos": 92,
+   "n": 115,
+   "top": 8,
+   "avg": 81.6
+  },
   "growth": {
    "value": 17.2,
    "pos": 39,
@@ -59,5 +102,39 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.7年",
+     "avg": "14.4年",
+     "pos": 82,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "855万円",
+     "avg": "7,788万円",
+     "pos": 89,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

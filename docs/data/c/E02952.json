@@ -16,6 +16,7 @@
   "tenure": 12.2,
   "salary": 6700000.0,
   "female_mgr": 22.3,
+  "male_leave": 100.0,
   "roe": 9.9,
   "equity_ratio": 33.8,
   "revenue": 76527292000.0,
@@ -23,12 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ともに考え、ともに働き、ともに栄えよう",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "世界の食の幸せに貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "安全安心かつサステナブルな農産物で、世界のステークホルダーの幸せに貢献する。",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "ネイチャーポジティブ",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEZP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6700000.0,
@@ -51,6 +81,13 @@
    "top": 10,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 63.8,
    "pos": 86,
@@ -59,5 +96,43 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.2年",
+     "avg": "13.1年",
+     "pos": 36,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "670万円",
+     "avg": "718万円",
+     "pos": 48,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

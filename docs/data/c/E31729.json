@@ -16,6 +16,7 @@
   "tenure": 8.0,
   "salary": 9815298.0,
   "female_mgr": 5.3,
+  "male_leave": 100.0,
   "roe": 14.4,
   "equity_ratio": 35.9,
   "revenue": 182816000000.0,
@@ -23,12 +24,61 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ミッション（未来に向けた使命）",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "バリュー（大切にする価値観）",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "みらいを育む",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "LACTO VISION 2032",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "未来成長に向けた基盤づくり",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "世界を食でつなぎ、人々を健康に、そして笑顔にする",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "フェアであれ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "パーパス（ありたい姿）",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XMUD",
   "end": "2025-11-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9815298.0,
@@ -51,6 +101,13 @@
    "top": 62,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 64.9,
    "pos": 87,
@@ -59,5 +116,43 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8年",
+     "avg": "13.1年",
+     "pos": 13,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "982万円",
+     "avg": "718万円",
+     "pos": 92,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

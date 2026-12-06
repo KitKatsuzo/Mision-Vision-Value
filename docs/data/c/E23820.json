@@ -16,6 +16,7 @@
   "tenure": 31.6,
   "salary": 9452000.0,
   "female_mgr": 17.1,
+  "male_leave": 93.3,
   "roe": 5.62,
   "equity_ratio": 5.64,
   "revenue": 104775000000.0,
@@ -27,12 +28,31 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客さま第一主義",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "やっぱり“トモニ”を選んでよかったと言われる広域金融グループ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "実現に向けたインセンティブの強化",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAZU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9452000.0,
@@ -55,6 +75,13 @@
    "top": 52,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 93.3,
+   "pos": 6,
+   "n": 82,
+   "top": 94,
+   "avg": 102.3
+  },
   "growth": {
    "value": 53.7,
    "pos": 49,
@@ -63,5 +90,10 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

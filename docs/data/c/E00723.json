@@ -26,12 +26,41 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "市場への適正対応",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "……、企業が高度の経営技法を駆使して豊かに成長し、経済社会の健全な発展に貢献する……",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "……、明朗な環境のもとに、経営社会活動を営めるように、全力をつくす、……",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "知識創造の経営",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XB7E",
   "end": "2025-09-30"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6578337.0,
@@ -55,5 +84,31 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "3.2%",
+     "avg": "483%",
+     "pos": 16,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

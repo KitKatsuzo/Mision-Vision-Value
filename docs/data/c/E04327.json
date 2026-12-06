@@ -16,6 +16,7 @@
   "tenure": 14.8,
   "salary": 7151000.0,
   "female_mgr": 16.1,
+  "male_leave": 100.0,
   "roe": 5.4,
   "equity_ratio": 60.2,
   "revenue": 38537000000.0,
@@ -23,12 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "奉仕こそ我が務め（Service is my Business）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安全・フェア・信頼・チャレンジ・ハーモニー",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＪＯＴグループ・ミッション",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "あらゆる活動を通じて、自然との調和に努め、環境負荷の低減を図り、継続的に環境保全活動を推進する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC3A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7151000.0,
@@ -51,6 +80,13 @@
    "top": 4,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 58,
+   "top": 18,
+   "avg": 77.8
+  },
   "growth": {
    "value": 12.5,
    "pos": 18,
@@ -59,5 +95,35 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.5%",
+     "avg": "32.7%",
+     "pos": 18,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

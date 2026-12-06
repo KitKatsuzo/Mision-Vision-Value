@@ -16,6 +16,7 @@
   "tenure": 12.6,
   "salary": 10360000.0,
   "female_mgr": 3.8,
+  "male_leave": 60.0,
   "roe": 12.4,
   "equity_ratio": 66.7,
   "revenue": 299293000000.0,
@@ -27,12 +28,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地球人の一員としてより良い社会の実現",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "商材と位置付け、戦略的にさらなる拡大を図ります。",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBIN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10360000.0,
@@ -55,6 +70,13 @@
    "top": 71,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 35,
+   "n": 222,
+   "top": 65,
+   "avg": 69.6
+  },
   "growth": {
    "value": 5.3,
    "pos": 19,
@@ -63,5 +85,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

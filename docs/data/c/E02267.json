@@ -16,6 +16,7 @@
   "tenure": 17.5,
   "salary": 6089000.0,
   "female_mgr": 1.4,
+  "male_leave": 92.3,
   "roe": 9.7,
   "equity_ratio": 74.8,
   "revenue": 59116000000.0,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "信頼・創造・奉仕",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF4W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6089000.0,
@@ -51,6 +62,13 @@
    "top": 95,
    "avg": 12.7
   },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 57,
+   "n": 41,
+   "top": 43,
+   "avg": 84.2
+  },
   "growth": {
    "value": 27.2,
    "pos": 41,
@@ -59,5 +77,27 @@
    "avg": 237.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27.2%",
+     "avg": "237.8%",
+     "pos": 41,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

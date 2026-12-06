@@ -16,6 +16,7 @@
   "tenure": 15.6,
   "salary": 8376000.0,
   "female_mgr": 5.3,
+  "male_leave": 89.5,
   "roe": 9.5,
   "equity_ratio": 2152.84,
   "revenue": 3479074000000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ＩＳＵＺＵ ＩＤ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "相互成長イノベーションリーダーとして、一人ひとりが挑戦",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFBQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8376000.0,
@@ -51,6 +67,13 @@
    "top": 31,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 89.5,
+   "pos": 79,
+   "n": 72,
+   "top": 21,
+   "avg": 73.4
+  },
   "growth": {
    "value": 38.4,
    "pos": 57,
@@ -59,5 +82,27 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.4%",
+     "avg": "42.2%",
+     "pos": 57,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 4.0,
   "salary": 14208790.0,
   "female_mgr": 21.2,
+  "male_leave": 94.8,
   "roe": 10.09,
   "equity_ratio": 5.9,
   "revenue": 4758486000000.0,
@@ -29,12 +30,37 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Reaching for Sustainable Growth",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "コンダクト",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "金融資本市場の力で、世界と共に挑戦し、豊かな社会を実現する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "野村グループ企業理念",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YC5C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 14208790.0,
@@ -57,6 +83,13 @@
    "top": 17,
    "avg": 13.6
   },
+  "male_leave": {
+   "value": 94.8,
+   "pos": 50,
+   "n": 23,
+   "top": 50,
+   "avg": 80.4
+  },
   "growth": {
    "value": 198.5,
    "pos": 94,
@@ -65,5 +98,27 @@
    "avg": 82.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "198.5%",
+     "avg": "82%",
+     "pos": 94,
+     "n": 33,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 6218252.0,
   "female_mgr": 1.4,
+  "male_leave": 80.0,
   "roe": 3.7,
   "equity_ratio": 50.3,
   "revenue": 72699000000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "個々の質を高め、お客様に喜ばれる価値を創造・提供します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Innovation for Access",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Smart Access Lifeを創造する ～暮らしのそばに、いつも・・・アルファ～",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "に掲げる",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGLQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6218252.0,
@@ -51,6 +79,13 @@
    "top": 81,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 73,
+   "top": 44,
+   "avg": 66.2
+  },
   "growth": {
    "value": 35.2,
    "pos": 80,
@@ -59,5 +94,27 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "35.2%",
+     "avg": "158.6%",
+     "pos": 80,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

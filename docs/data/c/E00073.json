@@ -16,6 +16,7 @@
   "tenure": 18.8,
   "salary": 8451000.0,
   "female_mgr": 2.4,
+  "male_leave": 86.7,
   "roe": 7.9,
   "equity_ratio": 76.9,
   "revenue": 227850000000.0,
@@ -27,12 +28,27 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "変革と成長",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YD98",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8451000.0,
@@ -55,6 +71,13 @@
    "top": 64,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 86.7,
+   "pos": 61,
+   "n": 127,
+   "top": 39,
+   "avg": 71.1
+  },
   "growth": {
    "value": 19.5,
    "pos": 33,
@@ -63,5 +86,27 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.5%",
+     "avg": "32.1%",
+     "pos": 33,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

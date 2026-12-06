@@ -16,6 +16,7 @@
   "tenure": 4.5,
   "salary": 4334000.0,
   "female_mgr": 12.0,
+  "male_leave": 88.8,
   "roe": -5.7,
   "equity_ratio": 22.1,
   "revenue": 26230401000.0,
@@ -23,12 +24,64 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "WinWinの関係が築ける商売を展開し、商売を心から楽しむ主体者集団で在り続ける",
+    "kind": "経営理念",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "持続可能な社会を実現する最適化商社",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会を実現するために、多角的な事業展開を通じて最適化商社を目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業理念",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "長期ビジョン",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "行動指針",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "挑戦する風土",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "部署間での協力",
+    "kind": "ミッション",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z46R",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4334000.0,
@@ -51,6 +104,13 @@
    "top": 68,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 88.8,
+   "pos": 64,
+   "n": 407,
+   "top": 36,
+   "avg": 69.3
+  },
   "growth": {
    "value": 118.8,
    "pos": 82,
@@ -59,5 +119,35 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "118.8%",
+     "avg": "152%",
+     "pos": 82,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

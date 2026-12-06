@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 4572000.0,
   "female_mgr": 9.2,
+  "male_leave": 50.0,
   "roe": 1.4,
   "equity_ratio": 38.3,
   "revenue": 19000408000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "いつも安心できるおいしさと信頼感で人と環境にやさしい企業",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "良質なパン・菓子を中心とした食関連事業",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "北海道の活性化に貢献する“真の北海道企業”への成長",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "おいしく、北海道らしく。",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHEK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4572000.0,
@@ -51,6 +79,13 @@
    "top": 59,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 15,
+   "n": 115,
+   "top": 85,
+   "avg": 81.6
+  },
   "growth": {
    "value": 10.7,
    "pos": 22,
@@ -59,5 +94,18 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

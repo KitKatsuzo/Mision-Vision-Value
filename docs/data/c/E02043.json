@@ -15,6 +15,7 @@
   "age": 39.7,
   "tenure": 12.6,
   "salary": 6417000.0,
+  "male_leave": 66.7,
   "roe": 14.98,
   "equity_ratio": 76.7,
   "revenue": 29366000000.0,
@@ -22,12 +23,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人類に幸福をもたらす技術の開発と製品化により社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "透明性のある企業活動",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHWG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6417000.0,
@@ -43,6 +59,13 @@
    "top": 81,
    "avg": 15.5
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 28,
+   "n": 187,
+   "top": 72,
+   "avg": 77.9
+  },
   "growth": {
    "value": 24.4,
    "pos": 55,
@@ -51,5 +74,39 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.6年",
+     "avg": "15.5年",
+     "pos": 19,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "642万円",
+     "avg": "743万円",
+     "pos": 29,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

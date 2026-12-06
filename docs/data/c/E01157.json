@@ -16,6 +16,7 @@
   "tenure": 16.08,
   "salary": 6895031.0,
   "female_mgr": 3.3,
+  "male_leave": 60.0,
   "roe": 7.13,
   "equity_ratio": 75.68,
   "revenue": 40239958000.0,
@@ -23,12 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会基盤の整備に参加し、豊かな人間環境づくりに貢献",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "豊かな人間環境づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "NHフィロソフィー",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YL8F",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6895031.0,
@@ -51,6 +73,13 @@
    "top": 69,
    "avg": 5.4
   },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 27,
+   "n": 43,
+   "top": 73,
+   "avg": 74.6
+  },
   "growth": {
    "value": 36.4,
    "pos": 84,
@@ -59,5 +88,10 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

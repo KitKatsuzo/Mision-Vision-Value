@@ -16,6 +16,7 @@
   "tenure": 16.5,
   "salary": 7909000.0,
   "female_mgr": 0.0,
+  "male_leave": 52.9,
   "roe": 7.0,
   "equity_ratio": 68.1,
   "revenue": 109862000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "トータルソリューション技術商社",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHGY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7909000.0,
@@ -50,6 +58,13 @@
    "n": 236,
    "top": 97,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 52.9,
+   "pos": 31,
+   "n": 222,
+   "top": 69,
+   "avg": 69.6
   },
   "growth": {
    "value": 34.6,

@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 6739000.0,
   "female_mgr": 7.4,
+  "male_leave": 100.0,
   "roe": 4.48,
   "equity_ratio": 5.08,
   "revenue": 86104000000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Value Creation Company 2034",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "地域総合金融グループ（Value Creation Company）",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "山梨中央銀行グループサステナビリティ方針",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "地域密着と健全経営",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "連結ＲＯＥ（当期純利益ベース）",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YAZE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6739000.0,
@@ -51,6 +83,13 @@
    "top": 90,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 40,
+   "n": 82,
+   "top": 60,
+   "avg": 102.3
+  },
   "growth": {
    "value": 85.9,
    "pos": 83,
@@ -59,5 +98,10 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

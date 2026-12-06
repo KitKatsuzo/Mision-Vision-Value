@@ -16,6 +16,7 @@
   "tenure": 18.66,
   "salary": 7531000.0,
   "female_mgr": 11.1,
+  "male_leave": 92.3,
   "roe": 8.5,
   "equity_ratio": 80.8,
   "revenue": 126391000000.0,
@@ -23,12 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人と創造力をつなぐ。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界中の書く、を支えながら、書く、以外の領域でも人と社会・文化の支えとなる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "変化に適応するグループ経営基盤の強化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "脱炭素社会シナリオ（産業革命以前に比べて平均気温が1.5℃～２℃上昇）",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "グローバル筆記具市場Ｎｏ．１",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "非筆記具事業を第２の柱として成長",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "環境・社会・従業員への価値提供",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU5I",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7531000.0,
@@ -51,6 +100,13 @@
    "top": 39,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 63,
+   "n": 83,
+   "top": 37,
+   "avg": 77.4
+  },
   "growth": {
    "value": 22.6,
    "pos": 58,
@@ -59,5 +115,60 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.6%",
+     "avg": "51.7%",
+     "pos": 58,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.66年",
+     "avg": "13.6年",
+     "pos": 86,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "753万円",
+     "avg": "6,879,948万円",
+     "pos": 82,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

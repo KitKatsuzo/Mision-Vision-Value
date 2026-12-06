@@ -16,6 +16,7 @@
   "tenure": 17.3,
   "salary": 7706494.0,
   "female_mgr": 8.0,
+  "male_leave": 95.0,
   "roe": 12.1,
   "equity_ratio": 46.6,
   "revenue": 554251000000.0,
@@ -23,12 +24,56 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "真摯な姿勢",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "つながる",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "切り拓く",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "しなやかに強く",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "日清オイリオグループ行動規範",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "戦略の指針",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "日清オイリオグループ ビジョン2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "おいしさ・美のある豊かな生活",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YB17",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7706494.0,
@@ -51,6 +96,13 @@
    "top": 67,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 95.0,
+   "pos": 54,
+   "n": 115,
+   "top": 46,
+   "avg": 81.6
+  },
   "growth": {
    "value": 28.1,
    "pos": 63,
@@ -59,5 +111,10 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

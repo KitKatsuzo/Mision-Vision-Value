@@ -15,6 +15,7 @@
   "age": 50.5,
   "tenure": 1.5,
   "female_mgr": 72.6,
+  "male_leave": 128.6,
   "roe": 3.5,
   "equity_ratio": 36.8,
   "revenue": 14517193000.0,
@@ -22,12 +23,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "家族の幸せ",
+    "kind": "パーパス",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "個人の幸せ",
+    "kind": "パーパス",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YL46",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "tenure": {
    "value": 1.5,
@@ -43,6 +60,13 @@
    "top": 2,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 128.6,
+   "pos": 99,
+   "n": 407,
+   "top": 1,
+   "avg": 69.3
+  },
   "growth": {
    "value": 36.2,
    "pos": 46,
@@ -51,5 +75,23 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "1.5年",
+     "avg": "7.5年",
+     "pos": 0,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

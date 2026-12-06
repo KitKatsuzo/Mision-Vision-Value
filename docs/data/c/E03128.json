@@ -16,6 +16,7 @@
   "tenure": 17.5,
   "salary": 5981000.0,
   "female_mgr": 6.1,
+  "male_leave": 91.7,
   "roe": 5.7,
   "equity_ratio": 58.9,
   "revenue": 759710000000.0,
@@ -23,12 +24,32 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "がんばらない経営",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "１.従業員 ２.お取引先 ３.お客様 ４.株主",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "本当の親切",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFQY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5981000.0,
@@ -51,6 +72,13 @@
    "top": 77,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 91.7,
+   "pos": 69,
+   "n": 266,
+   "top": 31,
+   "avg": 65.8
+  },
   "growth": {
    "value": 1.7,
    "pos": 20,
@@ -59,5 +87,39 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.5年",
+     "avg": "11.3年",
+     "pos": 83,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "598万円",
+     "avg": "577万円",
+     "pos": 65,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

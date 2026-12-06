@@ -16,6 +16,7 @@
   "tenure": 19.8,
   "salary": 6942133.0,
   "female_mgr": 4.1,
+  "male_leave": 50.0,
   "roe": 15.2,
   "equity_ratio": 141.32,
   "revenue": 15943000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Recording Tomorrow",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG7Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6942133.0,
@@ -50,6 +58,13 @@
    "n": 190,
    "top": 67,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 11,
+   "n": 187,
+   "top": 89,
+   "avg": 77.9
   },
   "growth": {
    "value": -0.4,

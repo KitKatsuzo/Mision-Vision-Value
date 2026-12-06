@@ -16,6 +16,7 @@
   "tenure": 13.6,
   "salary": 7440174.0,
   "female_mgr": 2.1,
+  "male_leave": 57.8,
   "roe": 14.7,
   "equity_ratio": 69.8,
   "revenue": 105855000000.0,
@@ -23,12 +24,50 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "GLOBAL VISION 2030",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "人と技術の力で世界中にLife Safetyを創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "チームワーク",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "火災から人命・財産を守る",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "個人の成長を促進する会社の仕組み再整備",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "HOCHIKI AWARD",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH50",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7440174.0,
@@ -51,6 +90,13 @@
    "top": 87,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 57.8,
+   "pos": 17,
+   "n": 187,
+   "top": 83,
+   "avg": 77.9
+  },
   "growth": {
    "value": 30.3,
    "pos": 64,
@@ -59,5 +105,31 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "30.3%",
+     "avg": "47.8%",
+     "pos": 64,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

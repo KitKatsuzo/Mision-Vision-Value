@@ -16,6 +16,7 @@
   "tenure": 31.5,
   "salary": 7529698.0,
   "female_mgr": 4.1,
+  "male_leave": 77.7,
   "roe": 7.91,
   "equity_ratio": 70.0,
   "revenue": 43578000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "FALCO VISION 2030",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIIX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7529698.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 94,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 77.7,
+   "pos": 54,
+   "n": 407,
+   "top": 46,
+   "avg": 69.3
   },
   "growth": {
    "value": -12.9,

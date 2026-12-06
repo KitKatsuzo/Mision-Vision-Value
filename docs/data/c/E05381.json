@@ -16,6 +16,7 @@
   "tenure": 9.5,
   "salary": 4907242.0,
   "female_mgr": 13.8,
+  "male_leave": 66.7,
   "roe": 12.5,
   "equity_ratio": 67.1,
   "revenue": 34929883000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "けあさぷVision2040",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "健康長寿社会への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "取引先・顧客",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "株主・投資家",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK97",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4907242.0,
@@ -51,6 +86,13 @@
    "top": 63,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 40,
+   "n": 407,
+   "top": 60,
+   "avg": 69.3
+  },
   "growth": {
    "value": 49.9,
    "pos": 56,
@@ -59,5 +101,43 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.5年",
+     "avg": "7.5年",
+     "pos": 71,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "491万円",
+     "avg": "3,885万円",
+     "pos": 21,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

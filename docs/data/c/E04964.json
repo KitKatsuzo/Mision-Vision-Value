@@ -16,6 +16,7 @@
   "tenure": 9.7,
   "salary": 4801000.0,
   "female_mgr": 6.9,
+  "male_leave": 100.0,
   "roe": 3.98,
   "equity_ratio": 27.5,
   "revenue": 45291000000.0,
@@ -29,12 +30,33 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "環境とエネルギーのトップ企業へ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "仕事が教育で教育が経営である",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人財育成",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKAR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4801000.0,
@@ -57,6 +79,13 @@
    "top": 85,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": -11.1,
    "pos": 10,
@@ -65,5 +94,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

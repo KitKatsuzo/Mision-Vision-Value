@@ -16,6 +16,7 @@
   "tenure": 15.4,
   "salary": 8754140.0,
   "female_mgr": 12.7,
+  "male_leave": 84.6,
   "roe": 6.61,
   "equity_ratio": 5704.03,
   "revenue": 864637000000.0,
@@ -23,12 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "わが社は、従業員が真の幸せと生き甲斐を求める場として存在する。",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "食べる喜び",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "おいしさの感動",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Vision2030",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安全・安心",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "おいしさ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "マテリアリティ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "健やかなからだづくりに貢献する",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEEQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8754140.0,
@@ -51,6 +98,13 @@
    "top": 32,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 84.6,
+   "pos": 39,
+   "n": 115,
+   "top": 61,
+   "avg": 81.6
+  },
   "growth": {
    "value": 11.5,
    "pos": 23,
@@ -59,5 +113,39 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.4年",
+     "avg": "14.4年",
+     "pos": 52,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "875万円",
+     "avg": "7,788万円",
+     "pos": 91,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

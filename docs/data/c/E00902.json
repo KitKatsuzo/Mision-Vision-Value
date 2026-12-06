@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 7568596.0,
   "female_mgr": 3.2,
+  "male_leave": 82.9,
   "roe": 6.1,
   "equity_ratio": 67.5,
   "revenue": 124294000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "自分の生活が好きな色彩によって包まれたいと思うのが私たちの念願",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "CSR・ESG基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "３つのコア技術",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "・人に興味を持とう",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人間は面白い。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "全ての経済原則、経営理論は、人の行動原理に基本がある。",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGML",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7568596.0,
@@ -50,6 +83,13 @@
    "n": 177,
    "top": 84,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 82.9,
+   "pos": 47,
+   "n": 171,
+   "top": 53,
+   "avg": 78.6
   },
   "growth": {
    "value": 1.9,

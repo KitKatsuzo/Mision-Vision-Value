@@ -16,6 +16,7 @@
   "tenure": 6.3,
   "salary": 4331371.0,
   "female_mgr": 4.5,
+  "male_leave": 50.0,
   "roe": -4.206,
   "equity_ratio": 2.5,
   "revenue": 10570000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "価値ある食文化の提案",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "とる うる つくる 全部、SANKO",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "全従業員の物心両面の幸福の追求",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3DU",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4331371.0,
@@ -51,6 +71,13 @@
    "top": 81,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 29,
+   "n": 266,
+   "top": 71,
+   "avg": 65.8
+  },
   "growth": {
    "value": 338.6,
    "pos": 98,
@@ -59,5 +86,35 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6.3年",
+     "avg": "11.3年",
+     "pos": 19,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "433万円",
+     "avg": "577万円",
+     "pos": 15,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

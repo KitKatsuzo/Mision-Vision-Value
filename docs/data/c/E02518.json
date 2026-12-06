@@ -16,6 +16,7 @@
   "tenure": 15.7,
   "salary": 7778000.0,
   "female_mgr": 4.9,
+  "male_leave": 69.2,
   "roe": 5.75,
   "equity_ratio": 61.19,
   "revenue": 212772000000.0,
@@ -23,12 +24,59 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "パーパス",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "バリューズ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "経営理念",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "RYODENグループ行動指針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "未来を共創するエクセレントカンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "人とテクノロジーをつなぐ力で“ワクワク”をカタチにする",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "・社会の変化に対応し、会社経営の安定と発展に努め、持続可能な社会の実現に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGNM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7778000.0,
@@ -51,6 +99,13 @@
    "top": 64,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 69.2,
+   "pos": 45,
+   "n": 222,
+   "top": 55,
+   "avg": 69.6
+  },
   "growth": {
    "value": -7.1,
    "pos": 7,
@@ -59,5 +114,14 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 16.7,
   "salary": 6914318.0,
   "female_mgr": 3.9,
+  "male_leave": 72.9,
   "roe": 6.2,
   "equity_ratio": 57.1,
   "revenue": 1019459000000.0,
@@ -27,12 +28,65 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "アルプスアルパインは人と地球に喜ばれる新たな価値を創造します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "価値の追究",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地球との調和",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "社会への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "個の尊重",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "公正な経営",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人の感性に寄り添うテクノロジーで未来をつくる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "感動・安全・環境",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YB8V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6914318.0,
@@ -55,6 +109,13 @@
    "top": 69,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 72.9,
+   "pos": 37,
+   "n": 187,
+   "top": 63,
+   "avg": 77.9
+  },
   "growth": {
    "value": 27.0,
    "pos": 60,
@@ -63,5 +124,35 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27%",
+     "avg": "47.8%",
+     "pos": 60,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

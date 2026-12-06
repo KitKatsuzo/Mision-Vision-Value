@@ -16,6 +16,7 @@
   "tenure": 19.1,
   "salary": 7200000.0,
   "female_mgr": 4.2,
+  "male_leave": 100.0,
   "roe": 6.0,
   "equity_ratio": 64.1,
   "revenue": 40182000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "土壌・水質汚染物質",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "外乱（騒音、光など）",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJUC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7200000.0,
@@ -50,6 +63,13 @@
    "n": 177,
    "top": 76,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
   },
   "growth": {
    "value": 7.8,

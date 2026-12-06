@@ -16,6 +16,7 @@
   "tenure": 17.0,
   "salary": 7518555.0,
   "female_mgr": 7.8,
+  "male_leave": 100.0,
   "roe": 8.2,
   "equity_ratio": 68.5,
   "revenue": 29510806000.0,
@@ -28,12 +29,31 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "目利き力",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ワンストップサービス",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "取引先との信頼関係",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFGR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7518555.0,
@@ -56,6 +76,13 @@
    "top": 49,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 42.0,
    "pos": 74,
@@ -64,5 +91,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

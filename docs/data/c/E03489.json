@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 4982.0,
   "female_mgr": 3.5,
+  "male_leave": 100.0,
   "roe": 6.2,
   "equity_ratio": 44.4,
   "revenue": 542317000000.0,
@@ -20,12 +21,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "奉仕・創造・団結",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Demand Chain Management for Customer",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "生活快適化総合企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ＤＣＭホ－ルディングス コンプライアンス方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ＤＣＭホールディングス 人権方針",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6MK",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 3.5,
@@ -33,6 +63,13 @@
    "n": 289,
    "top": 87,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
   },
   "growth": {
    "value": 21.9,
@@ -42,5 +79,23 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.9%",
+     "avg": "56.5%",
+     "pos": 40,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 21.9,
   "salary": 10569000.0,
   "female_mgr": 12.3,
+  "male_leave": 105.5,
   "roe": 6.16,
   "equity_ratio": 6.22,
   "revenue": 169093000000.0,
@@ -29,12 +30,58 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "グループ経営理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "私たちのめざす姿",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "私たちの価値観",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "私たちの行動基軸",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "16Vision-10",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "一歩先を行き、いつも地域の力になる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さま",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "１st stage",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YA7J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10569000.0,
@@ -57,6 +104,13 @@
    "top": 69,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 105.5,
+   "pos": 68,
+   "n": 82,
+   "top": 32,
+   "avg": 102.3
+  },
   "growth": {
    "value": 44.1,
    "pos": 37,
@@ -65,5 +119,14 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

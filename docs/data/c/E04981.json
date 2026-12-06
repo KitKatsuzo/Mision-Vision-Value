@@ -16,6 +16,7 @@
   "tenure": 8.1,
   "salary": 5688842.0,
   "female_mgr": 27.6,
+  "male_leave": 66.7,
   "roe": 6.7,
   "equity_ratio": 69.4,
   "revenue": 26037000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "創業の精神",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人の可能性をひらく",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "やればできる",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "隣に立つ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "自分にＹＥＳ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "あなたはどうしたい？",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "先住民族の権利に関する国際連合宣言",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100ZIPI",
   "end": "2026-08-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5688842.0,
@@ -50,6 +88,13 @@
    "n": 444,
    "top": 28,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 40,
+   "n": 407,
+   "top": 60,
+   "avg": 69.3
   },
   "growth": {
    "value": 32.3,

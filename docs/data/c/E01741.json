@@ -16,6 +16,7 @@
   "tenure": 17.6,
   "salary": 8599531.0,
   "female_mgr": 3.1,
+  "male_leave": 72.0,
   "roe": 7.7,
   "equity_ratio": 1864.31,
   "revenue": 542122000000.0,
@@ -28,12 +29,46 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "1．品質重視の考えに立ち、常に世界に誇る技術を開発、向上させる",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "2．経営効率の向上に努め、企業の存続と発展に必要な利益を確保する",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Dash 35",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "One YASKAWA",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "i3-Mechatronics",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y69H",
   "end": "2026-02-28"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8599531.0,
@@ -56,6 +91,13 @@
    "top": 78,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 72.0,
+   "pos": 35,
+   "n": 187,
+   "top": 65,
+   "avg": 77.9
+  },
   "growth": {
    "value": 13.2,
    "pos": 41,
@@ -64,5 +106,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

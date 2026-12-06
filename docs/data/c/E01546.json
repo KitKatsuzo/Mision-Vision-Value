@@ -16,6 +16,7 @@
   "tenure": 16.3,
   "salary": 8563040.0,
   "female_mgr": 4.55,
+  "male_leave": 75.0,
   "roe": 11.4,
   "equity_ratio": 61.0,
   "revenue": 27972000000.0,
@@ -23,12 +24,56 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "努力・調和・忍耐",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "価値ある技術・製品・サービスを提供することによって顧客の期待とニーズに応え、健全な企業活動を通じて社会の発展に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客第一、人間尊重、変革への挑戦、法の遵守 ～すべては、すべてのために～",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "木村化工機サステナビリティ基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "持続可能なものづくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球と未来を考える。一丸となって目指そう３・３・４！",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF9Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8563040.0,
@@ -51,6 +96,13 @@
    "top": 40,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 38,
+   "n": 179,
+   "top": 62,
+   "avg": 77.0
+  },
   "growth": {
    "value": 13.8,
    "pos": 35,
@@ -59,5 +111,35 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.8%",
+     "avg": "29.9%",
+     "pos": 35,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

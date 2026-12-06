@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 6366000.0,
   "female_mgr": 2.4,
+  "male_leave": 50.0,
   "roe": 5.1,
   "equity_ratio": 37.1,
   "revenue": 33864554000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ヤシマキザイは、鉄道・交通ビジネスに強い専門商社として、限りの無い成長を目指します",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ1S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6366000.0,
@@ -51,6 +61,13 @@
    "top": 83,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 27,
+   "n": 222,
+   "top": 73,
+   "avg": 69.6
+  },
   "growth": {
    "value": 19.7,
    "pos": 41,
@@ -59,5 +76,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

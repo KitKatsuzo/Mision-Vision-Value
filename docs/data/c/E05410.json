@@ -16,6 +16,7 @@
   "tenure": 13.0,
   "salary": 11683000.0,
   "female_mgr": 9.5,
+  "male_leave": 100.0,
   "roe": 4.3,
   "equity_ratio": 36.0,
   "revenue": 58457000000.0,
@@ -29,12 +30,38 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "生活者、企業、社会。それぞれの内なる想いを解き放ち、時代をひらく力にする Aspirations Unleashed",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "イノ ベーション理論",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "生活者発想",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "生活者、企業、社会。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHXU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11683000.0,
@@ -57,6 +84,13 @@
    "top": 77,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 77.5,
    "pos": 69,
@@ -65,5 +99,10 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 11.0,
   "salary": 8164956.0,
   "female_mgr": 3.8,
+  "male_leave": 100.0,
   "roe": 8.7,
   "equity_ratio": 27.6,
   "revenue": 899620000000.0,
@@ -27,12 +28,26 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "未来潮流を創る企業グループ",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Ｍｏｖｉｎｇ Ｇｌｏｂａｌ 物流を超える、世界を動かす、ビジネスを変える",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH4R",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8164956.0,
@@ -55,6 +70,13 @@
    "top": 74,
    "avg": 7.2
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 58,
+   "top": 18,
+   "avg": 77.8
+  },
   "growth": {
    "value": 44.4,
    "pos": 80,
@@ -63,5 +85,10 @@
    "avg": 32.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

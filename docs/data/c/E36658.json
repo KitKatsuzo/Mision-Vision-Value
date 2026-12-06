@@ -22,12 +22,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "豊かで価値あるビジネスを展開し、人々の暮らしぶりに貢献する",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Enjoy Order すべてのお客様にオーダーメイドを楽しんでいただく",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "行動理念４箇条",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "User Friendly お客様から見て魅力があり、価値ある商品・カウンセリング・サービスをご提供する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YTVJ",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4029000.0,
@@ -51,5 +77,10 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

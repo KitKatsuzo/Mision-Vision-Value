@@ -16,6 +16,7 @@
   "tenure": 11.2,
   "salary": 8482299.0,
   "female_mgr": 10.1,
+  "male_leave": 60.0,
   "roe": -38.8,
   "equity_ratio": 39.5,
   "revenue": 241236000000.0,
@@ -27,12 +28,59 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ブランドメッセージ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人と、社会と、共に喜び、共に栄える。その実現のためにDyDoグループは、ダイナミックにチャレンジを続ける。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "共存共栄",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "グループミッション2030",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "国内飲料事業のイノベーション",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "海外での事業展開の拡大",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "世界中の人々の楽しく健やかな暮らしをクリエイトするDyDoグループへ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ありたい姿",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XYDT",
   "end": "2026-01-20"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8482299.0,
@@ -55,6 +103,13 @@
    "top": 53,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 60.0,
+   "pos": 21,
+   "n": 115,
+   "top": 79,
+   "avg": 81.6
+  },
   "growth": {
    "value": 48.4,
    "pos": 83,
@@ -63,5 +118,27 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "48.4%",
+     "avg": "30.3%",
+     "pos": 83,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-01-20",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

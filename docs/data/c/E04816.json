@@ -16,6 +16,7 @@
   "tenure": 17.1,
   "salary": 7234218.0,
   "female_mgr": 10.2,
+  "male_leave": 95.7,
   "roe": 5.6,
   "equity_ratio": 71.8,
   "revenue": 76285000000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "OYO サステナビリティ ビジョン 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人と自然の調和を図るとともに、安全と安心を技術で支え、社業の発展を通じて社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTJV",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7234218.0,
@@ -51,6 +67,13 @@
    "top": 74,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 95.7,
+   "pos": 68,
+   "n": 407,
+   "top": 32,
+   "avg": 69.3
+  },
   "growth": {
    "value": 47.6,
    "pos": 54,
@@ -59,5 +82,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

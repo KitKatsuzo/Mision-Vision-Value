@@ -16,6 +16,7 @@
   "tenure": 13.6,
   "salary": 6008000.0,
   "female_mgr": 2.7,
+  "male_leave": 27.2,
   "roe": 8.8,
   "equity_ratio": 55.7,
   "revenue": 83949000000.0,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私達は未来を築く人材を育て、創意工夫と開拓の精神をもって企業活動を行うことにより、豊かな社会づくりに貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEX8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6008000.0,
@@ -51,6 +62,13 @@
    "top": 79,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 27.2,
+   "pos": 11,
+   "n": 222,
+   "top": 89,
+   "avg": 69.6
+  },
   "growth": {
    "value": 26.9,
    "pos": 56,
@@ -59,5 +77,14 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

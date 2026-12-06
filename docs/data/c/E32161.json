@@ -16,6 +16,7 @@
   "tenure": 6.6,
   "salary": 6228000.0,
   "female_mgr": 13.0,
+  "male_leave": 100.0,
   "roe": 20.3,
   "equity_ratio": 27.6,
   "revenue": 10226074000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちチエルは、子供たちの未来のために世界中の先生をICTで支えます",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YNS5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6228000.0,
@@ -51,6 +61,13 @@
    "top": 56,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 149.7,
    "pos": 84,
@@ -59,5 +76,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

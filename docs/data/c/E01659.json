@@ -16,6 +16,7 @@
   "tenure": 16.3,
   "salary": 6160290.0,
   "female_mgr": 0.0,
+  "male_leave": 47.6,
   "roe": 1.59,
   "equity_ratio": 93.0,
   "revenue": 46501000000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "会社は絶えずより良い製品を作り、これを広く普及することに努力し、以って社会文化の向上に寄与する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客満足第一",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRH4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6160290.0,
@@ -51,6 +68,13 @@
    "top": 94,
    "avg": 4.1
   },
+  "male_leave": {
+   "value": 47.6,
+   "pos": 24,
+   "n": 73,
+   "top": 76,
+   "avg": 66.2
+  },
   "growth": {
    "value": 3.7,
    "pos": 20,
@@ -59,5 +83,14 @@
    "avg": 158.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

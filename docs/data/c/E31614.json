@@ -16,6 +16,7 @@
   "tenure": 5.8,
   "salary": 5082849.0,
   "female_mgr": 12.2,
+  "male_leave": 36.3,
   "roe": 2.2,
   "equity_ratio": 34.7,
   "revenue": 15679974000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "MOONSHOT",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3WK",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5082849.0,
@@ -50,6 +58,13 @@
    "n": 129,
    "top": 5,
    "avg": 4.6
+  },
+  "male_leave": {
+   "value": 36.3,
+   "pos": 13,
+   "n": 127,
+   "top": 87,
+   "avg": 71.1
   },
   "growth": {
    "value": 13.9,

@@ -16,6 +16,7 @@
   "tenure": 17.6,
   "salary": 8299037.0,
   "female_mgr": 4.5,
+  "male_leave": 45.0,
   "roe": 11.4,
   "equity_ratio": 56.8,
   "revenue": 131377381000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "リケンテクノス ウェイ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "One Vision, New Stage 2027",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "の実践、 企業",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y9PN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8299037.0,
@@ -50,6 +73,13 @@
    "n": 177,
    "top": 72,
    "avg": 9.9
+  },
+  "male_leave": {
+   "value": 45.0,
+   "pos": 9,
+   "n": 171,
+   "top": 91,
+   "avg": 78.6
   },
   "growth": {
    "value": 19.5,

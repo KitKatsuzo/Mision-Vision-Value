@@ -16,6 +16,7 @@
   "tenure": 13.8,
   "salary": 6972819.0,
   "female_mgr": 12.3,
+  "male_leave": 100.0,
   "roe": 9.64,
   "equity_ratio": 60.21,
   "revenue": 129022000000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "食卓に、自然としあわせを。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地の恵み スパイス＆ハーブ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "エスビー食品行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Ｓ＆Ｂ人事ポリシー",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "への共感",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGTZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6972819.0,
@@ -50,6 +78,13 @@
    "n": 115,
    "top": 36,
    "avg": 11.7
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
   },
   "growth": {
    "value": 9.3,

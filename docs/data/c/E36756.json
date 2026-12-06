@@ -16,6 +16,7 @@
   "tenure": 2.7,
   "salary": 6957000.0,
   "female_mgr": 6.7,
+  "male_leave": 100.0,
   "roe": 11.25,
   "equity_ratio": 23.74,
   "revenue": 1085219000000.0,
@@ -23,12 +24,52 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "流通のトータルサポーター",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "パーパス（存在意義）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "長期ビジョン",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "目指すべき方向性・戦略（ミッション）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Progress（進化）",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ヤマエWay",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "サプライチェーンのあらゆる場面でビジネスを創造し、サステナブルな成長を目指す企業グループへ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE2O",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6957000.0,
@@ -51,6 +92,13 @@
    "top": 56,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 115.5,
    "pos": 95,
@@ -59,5 +107,27 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "115.5%",
+     "avg": "41.8%",
+     "pos": 95,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

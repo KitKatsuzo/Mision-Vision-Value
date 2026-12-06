@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 7748000.0,
   "female_mgr": 2.7,
+  "male_leave": 80.0,
   "roe": 4.3,
   "equity_ratio": 61.2,
   "revenue": 44099000000.0,
@@ -27,12 +28,32 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "独創的な技術を核に、新しい価値を創造し、活力とゆとりある社会の発展に貢献します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "つなげる技術の、その先へ。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "つなげる技術",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJLC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7748000.0,
@@ -55,6 +76,13 @@
    "top": 83,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 48,
+   "n": 187,
+   "top": 52,
+   "avg": 77.9
+  },
   "growth": {
    "value": 43.1,
    "pos": 81,
@@ -63,5 +91,27 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "43.1%",
+     "avg": "47.8%",
+     "pos": 81,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

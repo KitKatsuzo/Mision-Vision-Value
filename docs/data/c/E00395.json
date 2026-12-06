@@ -16,6 +16,7 @@
   "tenure": 13.6,
   "salary": 9985539.0,
   "female_mgr": 18.1,
+  "male_leave": 100.0,
   "roe": 12.0,
   "equity_ratio": 1588.59,
   "revenue": 2433363000000.0,
@@ -27,12 +28,49 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "酒類事業を営むキリングループとしての責任",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "KIRIN WAY",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "企業としての普遍的な責務",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "人と技術の力でイノベーションを起こし続けるCSV先進企業として世界をもっと元気にしている",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様の毎日に、おいしい健康を。",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "を体現する人財によって戦略の実行度を高めていきます。",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTVS",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9985539.0,
@@ -55,6 +93,13 @@
    "top": 16,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 73,
+   "n": 115,
+   "top": 27,
+   "avg": 81.6
+  },
   "growth": {
    "value": 33.6,
    "pos": 73,
@@ -63,5 +108,56 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "33.6%",
+     "avg": "30.3%",
+     "pos": 73,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.6年",
+     "avg": "14.4年",
+     "pos": 33,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "999万円",
+     "avg": "7,788万円",
+     "pos": 94,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

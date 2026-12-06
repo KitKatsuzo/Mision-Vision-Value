@@ -16,6 +16,7 @@
   "tenure": 7.5,
   "salary": 7335009.0,
   "female_mgr": 17.1,
+  "male_leave": 87.0,
   "roe": 19.8,
   "equity_ratio": 79.4,
   "revenue": 145419000000.0,
@@ -23,12 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ASAHIブランド",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "チャレンジ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "グローバルベスト",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "創造的ものづくり集団",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "グローバル人財基盤の強化",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3SS",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7335009.0,
@@ -51,6 +83,13 @@
    "top": 22,
    "avg": 12.7
   },
+  "male_leave": {
+   "value": 87.0,
+   "pos": 46,
+   "n": 41,
+   "top": 54,
+   "avg": 84.2
+  },
   "growth": {
    "value": 87.0,
    "pos": 94,
@@ -59,5 +98,23 @@
    "avg": 237.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "87%",
+     "avg": "237.8%",
+     "pos": 94,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

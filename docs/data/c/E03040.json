@@ -16,6 +16,7 @@
   "tenure": 15.5,
   "salary": 6888700.0,
   "female_mgr": 23.3,
+  "male_leave": 104.2,
   "roe": 11.6,
   "equity_ratio": 21.4,
   "revenue": 30236000000.0,
@@ -23,12 +24,62 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "インパクトと利益の二項対立を乗り越える",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "お客さまのお役に立つために進化し続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人の成長＝企業の成長",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "しあわせ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "共創経営",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "共創経営レポート2023",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "経営ビジョン＆戦略ストーリー2031",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "丸井グループビジョン2050",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEI3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6888700.0,
@@ -51,6 +102,13 @@
    "top": 22,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 104.2,
+   "pos": 97,
+   "n": 266,
+   "top": 3,
+   "avg": 65.8
+  },
   "growth": {
    "value": 65.1,
    "pos": 71,
@@ -59,5 +117,18 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 5.3,
   "salary": 8951000.0,
   "female_mgr": 11.1,
+  "male_leave": 100.0,
   "roe": 24.2,
   "equity_ratio": 70.3,
   "revenue": 99300000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "新しい可能性を、次々と。",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "価値あることを、正しくやろう",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "変わり続けるために、学び続ける",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z8ZJ",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8951000.0,
@@ -51,6 +71,13 @@
    "top": 66,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 125.9,
    "pos": 80,
@@ -59,5 +86,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

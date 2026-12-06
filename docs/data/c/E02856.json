@@ -16,6 +16,7 @@
   "tenure": 11.0,
   "salary": 7726000.0,
   "female_mgr": 4.3,
+  "male_leave": 45.8,
   "roe": 11.7,
   "equity_ratio": 60.4,
   "revenue": 55827347000.0,
@@ -27,12 +28,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ビジネスを通じた社会貢献の実行",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGQ4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7726000.0,
@@ -55,6 +65,13 @@
    "top": 67,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 45.8,
+   "pos": 24,
+   "n": 222,
+   "top": 76,
+   "avg": 69.6
+  },
   "growth": {
    "value": 39.7,
    "pos": 72,
@@ -63,5 +80,10 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

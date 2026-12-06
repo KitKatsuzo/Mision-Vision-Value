@@ -16,6 +16,7 @@
   "tenure": 14.1,
   "salary": 4716020.0,
   "female_mgr": 52.3,
+  "male_leave": 0.0,
   "roe": 6.1,
   "equity_ratio": 85.2,
   "revenue": 56182022000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Honeys",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YY3Q",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4716020.0,
@@ -50,6 +58,13 @@
    "n": 289,
    "top": 3,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 5,
+   "n": 266,
+   "top": 95,
+   "avg": 65.8
   },
   "growth": {
    "value": 17.8,

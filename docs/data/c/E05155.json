@@ -16,6 +16,7 @@
   "tenure": 11.5,
   "salary": 7247896.0,
   "female_mgr": 24.3,
+  "male_leave": 67.0,
   "roe": 12.0,
   "equity_ratio": 73.9,
   "revenue": 23658000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "医療と介護の連携によるシナジー創出",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUIK",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7247896.0,
@@ -50,6 +58,13 @@
    "n": 425,
    "top": 23,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 67.0,
+   "pos": 27,
+   "n": 377,
+   "top": 73,
+   "avg": 78.7
   },
   "growth": {
    "value": 63.9,

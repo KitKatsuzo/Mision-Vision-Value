@@ -16,6 +16,7 @@
   "tenure": 12.7,
   "salary": 7439383.0,
   "female_mgr": 6.5,
+  "male_leave": 78.6,
   "roe": 8.7,
   "equity_ratio": 957.57,
   "revenue": 32821396000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "情報コミュニケーション",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ドキュメンテーション",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界で類のない、専門性に特化したニッチトップ企業グループ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界で類のない、専門性に特化したニッチトップ企業グループへ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "PROsocial（社会性）社会と共生する視点をもつ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "実現のために追求し発揮すべき価値",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEYJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7439383.0,
@@ -51,6 +86,13 @@
    "top": 64,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 78.6,
+   "pos": 46,
+   "n": 83,
+   "top": 54,
+   "avg": 77.4
+  },
   "growth": {
    "value": 25.6,
    "pos": 62,
@@ -59,5 +101,10 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

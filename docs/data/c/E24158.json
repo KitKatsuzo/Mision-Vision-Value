@@ -16,18 +16,57 @@
   "tenure": 5.2,
   "salary": 6114728.0,
   "female_mgr": 31.8,
+  "male_leave": 100.0,
   "equity_ratio": 76.0,
   "revenue": 83678000.0,
   "growth": -48.2
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ミッション",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ビジョン",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "細胞シート工学",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "細胞の力で、世界に笑顔と希望を提供します",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "私たちは細胞シート工学を基盤に新たな医療の未来を創造します",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "技術革新と創造性を発揮し、質の高い優れた製品とサービスの提供を通じ、人々の健康と福祉に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUKD",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6114728.0,
@@ -50,6 +89,13 @@
    "top": 7,
    "avg": 12.7
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 41,
+   "top": 21,
+   "avg": 84.2
+  },
   "growth": {
    "value": -48.2,
    "pos": 0,
@@ -58,5 +104,56 @@
    "avg": 237.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-48.2%",
+     "avg": "237.8%",
+     "pos": 0,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.2年",
+     "avg": "12.7年",
+     "pos": 8,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "611万円",
+     "avg": "16,785万円",
+     "pos": 27,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

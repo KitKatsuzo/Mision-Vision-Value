@@ -16,6 +16,7 @@
   "tenure": 8.9,
   "salary": 6531504.0,
   "female_mgr": 10.7,
+  "male_leave": 59.1,
   "roe": 33.2,
   "equity_ratio": 77.2,
   "revenue": 20889513000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "企業＝人",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "知識集約型ビジネスモデル",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "を代表取締役社長が自ら伝えることに重きを置いています。",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z8PG",
   "end": "2026-07-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6531504.0,
@@ -51,6 +71,13 @@
    "top": 68,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 59.1,
+   "pos": 20,
+   "n": 377,
+   "top": 80,
+   "avg": 78.7
+  },
   "growth": {
    "value": 61.4,
    "pos": 60,
@@ -59,5 +86,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

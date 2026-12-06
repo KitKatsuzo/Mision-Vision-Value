@@ -16,6 +16,7 @@
   "tenure": 5.5,
   "salary": 7193389.0,
   "female_mgr": 20.9,
+  "male_leave": 83.0,
   "roe": 28.7,
   "equity_ratio": 63.4,
   "revenue": 333880000000.0,
@@ -23,12 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "資材調達ネットワークを変革する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XSYP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7193389.0,
@@ -51,6 +61,13 @@
    "top": 27,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 83.0,
+   "pos": 59,
+   "n": 266,
+   "top": 41,
+   "avg": 65.8
+  },
   "growth": {
    "value": 76.0,
    "pos": 77,
@@ -59,5 +76,23 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "76%",
+     "avg": "56.5%",
+     "pos": 77,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 14.9,
   "salary": 8410465.0,
   "female_mgr": 5.4,
+  "male_leave": 100.0,
   "roe": 15.9,
   "equity_ratio": 54.8,
   "revenue": 46737733000.0,
@@ -23,12 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "誇りの持てる会社を実現",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "未来を変えテック、イノテック ～Innovation Technology～",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "未来社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ5D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8410465.0,
@@ -51,6 +73,13 @@
    "top": 48,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 86,
+   "n": 187,
+   "top": 14,
+   "avg": 77.9
+  },
   "growth": {
    "value": 25.5,
    "pos": 57,
@@ -59,5 +88,10 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

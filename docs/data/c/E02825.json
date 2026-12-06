@@ -16,6 +16,7 @@
   "tenure": 14.3,
   "salary": 9002299.0,
   "female_mgr": 8.1,
+  "male_leave": 100.0,
   "roe": 8.2,
   "equity_ratio": 56.6,
   "revenue": 85934000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Business to Belief",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "終始一誠意",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "VISION",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "世界人権宣言",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "国際労働機関 (ILO) の中核的労働基準",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "国際ビジネスと人権に関する指導原則",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHKP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9002299.0,
@@ -50,6 +83,13 @@
    "n": 236,
    "top": 48,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
   },
   "growth": {
    "value": 10.8,

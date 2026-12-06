@@ -16,6 +16,7 @@
   "tenure": 9.0,
   "salary": 5138000.0,
   "female_mgr": 2.0,
+  "male_leave": 68.0,
   "roe": 5.7,
   "equity_ratio": 71.6,
   "revenue": 81374883000.0,
@@ -30,12 +31,40 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "持続可能な社会の実現",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "既存事業の深耕",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "周辺事業領域の探索と挑戦",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様の立場に立って考える",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y2X4",
   "end": "2026-02-20"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5138000.0,
@@ -58,6 +87,13 @@
    "top": 93,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 68.0,
+   "pos": 46,
+   "n": 266,
+   "top": 54,
+   "avg": 65.8
+  },
   "growth": {
    "value": 14.0,
    "pos": 34,
@@ -66,5 +102,31 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "14%",
+     "avg": "56.5%",
+     "pos": 34,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-02-20",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

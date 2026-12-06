@@ -16,6 +16,7 @@
   "tenure": 17.9,
   "salary": 6846655.0,
   "female_mgr": 0.3,
+  "male_leave": 68.8,
   "roe": 9.01,
   "equity_ratio": 68.7,
   "revenue": 135613000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "喜んで働く",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "カスタマー・ファースト",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "（志） : 生活に不可欠な業界の製造を支えるリーディングカンパニー",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z359",
   "end": "2026-06-30"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6846655.0,
@@ -50,6 +68,13 @@
    "n": 172,
    "top": 94,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 68.8,
+   "pos": 30,
+   "n": 179,
+   "top": 70,
+   "avg": 77.0
   },
   "growth": {
    "value": 40.9,

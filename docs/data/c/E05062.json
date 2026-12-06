@@ -16,6 +16,7 @@
   "tenure": 13.7,
   "salary": 13326000.0,
   "female_mgr": 11.7,
+  "male_leave": 90.9,
   "roe": 3.5,
   "equity_ratio": 755.4,
   "revenue": 814708000000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客様の信頼を得て、お客様とともに栄える",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "夢と可能性に満ち、豊かさを実感する、活力ある社会",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人々の英知がつながり、環境にやさしい持続可能な社会",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "V2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "企業ネットゼロ基準",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YBM8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 13326000.0,
@@ -51,6 +86,13 @@
    "top": 63,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 90.9,
+   "pos": 58,
+   "n": 377,
+   "top": 42,
+   "avg": 78.7
+  },
   "growth": {
    "value": 33.2,
    "pos": 40,
@@ -59,5 +101,18 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

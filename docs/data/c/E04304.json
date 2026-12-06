@@ -16,6 +16,7 @@
   "tenure": 15.9,
   "salary": 5706726.0,
   "female_mgr": 4.0,
+  "male_leave": 0.0,
   "roe": 4.4,
   "equity_ratio": 76.6,
   "revenue": 28029000000.0,
@@ -27,12 +28,19 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "を再定義しました。",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YF4M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5706726.0,
@@ -54,6 +62,13 @@
    "n": 29,
    "top": 68,
    "avg": 9.3
+  },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 26,
+   "top": 98,
+   "avg": 68.1
   },
   "growth": {
    "value": 17.1,

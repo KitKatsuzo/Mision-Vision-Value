@@ -16,6 +16,7 @@
   "tenure": 13.7,
   "salary": 4707248.0,
   "female_mgr": 15.6,
+  "male_leave": 90.0,
   "roe": 3.1,
   "equity_ratio": 40.6,
   "revenue": 57492655000.0,
@@ -23,12 +24,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ガバナンス",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "食品産業の分野において広く社会に貢献し、永続と繁栄のもとに企業を構成する人々の理想を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全で働きやすい職場づくり",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGFI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4707248.0,
@@ -51,6 +74,13 @@
    "top": 24,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 48,
+   "n": 115,
+   "top": 52,
+   "avg": 81.6
+  },
   "growth": {
    "value": 15.6,
    "pos": 35,
@@ -59,5 +89,43 @@
    "avg": 30.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.7年",
+     "avg": "14.4年",
+     "pos": 34,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "471万円",
+     "avg": "7,788万円",
+     "pos": 6,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

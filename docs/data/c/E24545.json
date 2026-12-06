@@ -16,6 +16,7 @@
   "tenure": 18.86,
   "salary": 14193622.0,
   "female_mgr": 18.6,
+  "male_leave": 100.0,
   "roe": 7.4,
   "equity_ratio": 68.9,
   "revenue": 164915000000.0,
@@ -27,12 +28,46 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "心を温かく、時に熱く。一人ひとりに深く届け、 ちょっといい明日へ。",
+    "kind": "パーパス",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "あたりまえ",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "おもしろい",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "テレ東ＶＩＳＩＯＮ2035",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "ＣａａＳ（Contents as a Service）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ＣａａＳ・ＩＰ推進会議",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCRR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 14193622.0,
@@ -55,6 +90,13 @@
    "top": 34,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 11.4,
    "pos": 22,
@@ -63,5 +105,35 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "18.6%",
+     "avg": "17.1%",
+     "pos": 66,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "78.7%",
+     "pos": 79,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

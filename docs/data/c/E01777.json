@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 11550986.0,
   "female_mgr": 20.5,
+  "male_leave": 84.0,
   "roe": 15.6,
   "equity_ratio": 1374.32,
   "revenue": 802132000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Creative Entertainment Vision",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "クリエイティビティとテクノロジーの力で、世界を感動で満たす",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "人に近づく",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "ソニーグループ人権方針",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ソニーサプライチェーン行動規範",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ソニーグループAI倫理ガイドライン",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE2C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11550986.0,
@@ -50,6 +83,13 @@
    "n": 190,
    "top": 2,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 84.0,
+   "pos": 58,
+   "n": 187,
+   "top": 42,
+   "avg": 77.9
   },
   "growth": {
    "value": 97.4,

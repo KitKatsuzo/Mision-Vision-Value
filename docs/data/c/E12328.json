@@ -16,6 +16,7 @@
   "tenure": 3.0,
   "salary": 7514000.0,
   "female_mgr": 16.2,
+  "male_leave": 67.0,
   "roe": 14.4,
   "equity_ratio": 31.5,
   "revenue": 24734767000.0,
@@ -23,12 +24,56 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "患者価値を最大化",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "変革を通じて医療・介護のあるべき姿を実現する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ヘルスケアの産業化",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "医療・介護のあるべき姿",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "オーナーシップを持つ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "本質を見極める",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "伝える・受け入れる",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "を前提として研修や評価",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XUVY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7514000.0,
@@ -51,6 +96,13 @@
    "top": 56,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 67.0,
+   "pos": 43,
+   "n": 407,
+   "top": 57,
+   "avg": 69.3
+  },
   "growth": {
    "value": 754.3,
    "pos": 98,
@@ -59,5 +111,23 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "754.3%",
+     "avg": "152%",
+     "pos": 98,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

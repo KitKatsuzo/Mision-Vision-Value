@@ -16,6 +16,7 @@
   "tenure": 17.1,
   "salary": 5923699.0,
   "female_mgr": 2.96,
+  "male_leave": 77.42,
   "roe": 4.7,
   "equity_ratio": 58.4,
   "revenue": 72287000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "2030ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "農工一体",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDTW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5923699.0,
@@ -50,6 +63,13 @@
    "n": 190,
    "top": 79,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 77.42,
+   "pos": 44,
+   "n": 187,
+   "top": 56,
+   "avg": 77.9
   },
   "growth": {
    "value": 11.3,

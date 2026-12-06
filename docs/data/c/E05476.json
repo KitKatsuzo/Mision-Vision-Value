@@ -16,6 +16,7 @@
   "tenure": 6.3,
   "salary": 10973370.0,
   "female_mgr": 15.3,
+  "male_leave": 75.0,
   "roe": 20.2,
   "equity_ratio": 1489.88,
   "revenue": 82499385000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会の進歩発展に貢献する事で、同志の心物両面の豊かさを追求する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "GMOイズム",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人種・国籍・性別・学歴・言葉・宗教、すべての差別を排除する。実力本位。",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100X9RU",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10973370.0,
@@ -51,6 +71,13 @@
    "top": 45,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 75.0,
+   "pos": 35,
+   "n": 377,
+   "top": 65,
+   "avg": 78.7
+  },
   "growth": {
    "value": 98.0,
    "pos": 74,
@@ -59,5 +86,10 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

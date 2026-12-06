@@ -16,6 +16,7 @@
   "tenure": 4.2,
   "salary": 5448000.0,
   "female_mgr": 22.8,
+  "male_leave": 25.0,
   "roe": -4.4,
   "equity_ratio": 33.0,
   "revenue": 1755413000.0,
@@ -27,12 +28,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "喜びをカタチにする",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "今までの常識",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "（グラッドキューブ",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XV2A",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5448000.0,
@@ -54,6 +72,13 @@
    "n": 444,
    "top": 39,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 25.0,
+   "pos": 12,
+   "n": 407,
+   "top": 88,
+   "avg": 69.3
   },
   "growth": {
    "value": 44.4,

@@ -16,6 +16,7 @@
   "tenure": 15.2,
   "salary": 7677901.0,
   "female_mgr": 16.3,
+  "male_leave": 100.0,
   "roe": 8.17,
   "equity_ratio": 36.07,
   "revenue": 188677000000.0,
@@ -27,12 +28,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "次代の生活品質を高める 事業の創造者として 人びとの幸せを実現する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "人的資本こそが企業価値を創造する源泉である",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGXI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7677901.0,
@@ -55,6 +73,13 @@
    "top": 18,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
+  },
   "growth": {
    "value": 68.7,
    "pos": 88,
@@ -63,5 +88,52 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "68.7%",
+     "avg": "41.8%",
+     "pos": 88,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.2年",
+     "avg": "13.1年",
+     "pos": 69,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "768万円",
+     "avg": "718万円",
+     "pos": 73,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

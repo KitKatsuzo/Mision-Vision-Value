@@ -16,6 +16,7 @@
   "tenure": 7.3,
   "salary": 5376894.0,
   "female_mgr": 17.9,
+  "male_leave": 50.0,
   "roe": 43.75,
   "equity_ratio": 35.51,
   "revenue": 53998000000.0,
@@ -23,12 +24,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "TRY! NEXT JOURNEY ～新たな旅に踏み出そう～",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "おもてなしと生活文化の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "健康で実りある旅",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "Greens Criteria",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "新たな価値創造の旅",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z3CG",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5376894.0,
@@ -51,6 +85,13 @@
    "top": 52,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 25,
+   "n": 407,
+   "top": 75,
+   "avg": 69.3
+  },
   "growth": {
    "value": 112.3,
    "pos": 81,
@@ -59,5 +100,52 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "112.3%",
+     "avg": "152%",
+     "pos": 81,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.3年",
+     "avg": "7.5年",
+     "pos": 57,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "538万円",
+     "avg": "3,885万円",
+     "pos": 34,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

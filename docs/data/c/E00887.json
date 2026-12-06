@@ -16,6 +16,7 @@
   "tenure": 16.6,
   "salary": 6084433.0,
   "female_mgr": 12.7,
+  "male_leave": 78.5,
   "roe": 6.93,
   "equity_ratio": 47.54,
   "revenue": 55705000000.0,
@@ -27,12 +28,32 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Activate Your Life",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "世界中のお客様から最も信頼されるイノベーションカンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "大家族主義",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTLN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6084433.0,
@@ -55,6 +76,13 @@
    "top": 20,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 78.5,
+   "pos": 40,
+   "n": 171,
+   "top": 60,
+   "avg": 78.6
+  },
   "growth": {
    "value": 14.9,
    "pos": 44,
@@ -63,5 +91,27 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "14.9%",
+     "avg": "30.5%",
+     "pos": 44,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

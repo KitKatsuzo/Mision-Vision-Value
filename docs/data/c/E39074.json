@@ -16,6 +16,7 @@
   "tenure": 6.2,
   "salary": 6102245.0,
   "female_mgr": 16.0,
+  "male_leave": 65.0,
   "roe": 21.9,
   "equity_ratio": 753.63,
   "revenue": 18640000000.0,
@@ -23,12 +24,31 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "将来のありたい姿",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "クラフツマンシップの伝統と革新を世界へ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "チェーンにおける全社的な取組みによる、廃棄品の削減",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y0I2",
   "end": "2026-01-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6102245.0,
@@ -51,6 +71,13 @@
    "top": 38,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 65.0,
+   "pos": 42,
+   "n": 266,
+   "top": 58,
+   "avg": 65.8
+  },
   "growth": {
    "value": 163.5,
    "pos": 94,
@@ -59,5 +86,23 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "163.5%",
+     "avg": "56.5%",
+     "pos": 94,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

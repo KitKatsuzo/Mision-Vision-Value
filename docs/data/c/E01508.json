@@ -15,6 +15,7 @@
   "age": 41.7,
   "tenure": 14.7,
   "salary": 5048997.0,
+  "male_leave": 71.4,
   "roe": 5.6,
   "equity_ratio": 70.3,
   "revenue": 5079148000.0,
@@ -22,12 +23,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "明るい社風",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様視点のものづくり",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "できることから積極的に取り組もう",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YZ4M",
   "end": "2026-05-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5048997.0,
@@ -43,6 +77,13 @@
    "top": 61,
    "avg": 15.5
   },
+  "male_leave": {
+   "value": 71.4,
+   "pos": 33,
+   "n": 179,
+   "top": 67,
+   "avg": 77.0
+  },
   "growth": {
    "value": 14.3,
    "pos": 37,
@@ -51,5 +92,14 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

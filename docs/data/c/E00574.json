@@ -16,6 +16,7 @@
   "tenure": 20.4,
   "salary": 6326000.0,
   "female_mgr": 8.1,
+  "male_leave": 88.9,
   "roe": -1.1,
   "equity_ratio": 36.2,
   "revenue": 107633000000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "SUMINOE GROUP WAY 2022～2024～2027",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "STEPⅡ（2025～2027）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "企業行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "企業行動基準",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "エコチャレンジ2027",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "SUMINOE",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YYVN",
   "end": "2026-05-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6326000.0,
@@ -51,6 +86,13 @@
    "top": 54,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 88.9,
+   "pos": 52,
+   "n": 32,
+   "top": 48,
+   "avg": 78.6
+  },
   "growth": {
    "value": 31.7,
    "pos": 72,
@@ -59,5 +101,23 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.7%",
+     "avg": "900.8%",
+     "pos": 72,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

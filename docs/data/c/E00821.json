@@ -16,6 +16,7 @@
   "tenure": 14.3,
   "salary": 7763347.0,
   "female_mgr": 5.7,
+  "male_leave": 88.5,
   "roe": 9.9,
   "equity_ratio": 68.9,
   "revenue": 411966000000.0,
@@ -23,12 +24,59 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "大地の永遠と人類の繁栄に貢献する",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "サステナビリティ基本方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "STAGE30",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "安心で快適な人々のくらし",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会の期待と社員の意欲に応える会社",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "まずやってみよう",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "磨き上げよう",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ゼオンを動かす５つの歯車",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJ12",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7763347.0,
@@ -51,6 +99,13 @@
    "top": 59,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 88.5,
+   "pos": 55,
+   "n": 171,
+   "top": 45,
+   "avg": 78.6
+  },
   "growth": {
    "value": 13.9,
    "pos": 43,
@@ -59,5 +114,43 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.3年",
+     "avg": "15年",
+     "pos": 28,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "776万円",
+     "avg": "719万円",
+     "pos": 69,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

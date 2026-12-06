@@ -15,6 +15,7 @@
   "age": 43.3,
   "tenure": 20.4,
   "salary": 5610000.0,
+  "male_leave": 92.3,
   "roe": 4.01,
   "equity_ratio": 93.48,
   "revenue": 9414000000.0,
@@ -22,12 +23,30 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人の力を活かし、地球の資源をより有用なるものとして提供し、人類社会の幸福に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な循環型社会を共創する総合素材カンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDBT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5610000.0,
@@ -43,6 +62,13 @@
    "top": 11,
    "avg": 17.3
   },
+  "male_leave": {
+   "value": 92.3,
+   "pos": 87,
+   "n": 31,
+   "top": 13,
+   "avg": 65.7
+  },
   "growth": {
    "value": -83.5,
    "pos": 0,
@@ -51,5 +77,43 @@
    "avg": 3.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "20.4年",
+     "avg": "17.3年",
+     "pos": 89,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "561万円",
+     "avg": "735万円",
+     "pos": 0,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 12.1,
   "salary": 6545000.0,
   "female_mgr": 1.4,
+  "male_leave": 66.7,
   "roe": 7.82,
   "equity_ratio": 80.93,
   "revenue": 14949076000.0,
@@ -27,12 +28,19 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "正正堂堂と遵法精神をもって業に臨む",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YFRW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6545000.0,
@@ -54,6 +62,13 @@
    "n": 444,
    "top": 98,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 40,
+   "n": 407,
+   "top": 60,
+   "avg": 69.3
   },
   "growth": {
    "value": 25.3,

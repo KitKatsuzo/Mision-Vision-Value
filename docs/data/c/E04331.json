@@ -16,6 +16,7 @@
   "tenure": 15.0,
   "salary": 8232781.0,
   "female_mgr": 10.3,
+  "male_leave": 86.7,
   "roe": 8.0,
   "equity_ratio": 54.7,
   "revenue": 611570000000.0,
@@ -23,12 +24,24 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人を愛し 国を愛し 勤めを愛す",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Obbli",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YH4U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8232781.0,
@@ -50,6 +63,13 @@
    "n": 236,
    "top": 38,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 86.7,
+   "pos": 61,
+   "n": 222,
+   "top": 39,
+   "avg": 69.6
   },
   "growth": {
    "value": 2.1,

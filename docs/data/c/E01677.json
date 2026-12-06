@@ -16,6 +16,7 @@
   "tenure": 10.8,
   "salary": 6243024.0,
   "female_mgr": 7.7,
+  "male_leave": 83.0,
   "roe": 5.6,
   "equity_ratio": 69.1,
   "revenue": 21170251000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Make the Impossible Possible",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ものづくりのグローバルメーカーとして新しい価値を創造し、ヘルスケア産業の発展と人々の健康・福祉に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y3PF",
   "end": "2026-02-20"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6243024.0,
@@ -51,6 +67,13 @@
    "top": 18,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 83.0,
+   "pos": 49,
+   "n": 179,
+   "top": 51,
+   "avg": 77.0
+  },
   "growth": {
    "value": -10.2,
    "pos": 9,
@@ -59,5 +82,52 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-10.2%",
+     "avg": "29.9%",
+     "pos": 9,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-02-20",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.8年",
+     "avg": "15.5年",
+     "pos": 9,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-02-20",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "624万円",
+     "avg": "728万円",
+     "pos": 29,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-02-20",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

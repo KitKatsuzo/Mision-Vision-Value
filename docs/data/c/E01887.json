@@ -16,6 +16,7 @@
   "tenure": 17.02,
   "salary": 7458078.0,
   "female_mgr": 1.5,
+  "male_leave": 65.2,
   "roe": 8.2,
   "equity_ratio": 50.2,
   "revenue": 113836000000.0,
@@ -23,12 +24,57 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "社会と共に、顧客と共に、従業員と共に、成長する企業",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "エネルギーの変換効率を極限まで追求することにより、人類と社会に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "脱炭素社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "循環型社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自然共生社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境ビジョン2050",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YHJ7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7458078.0,
@@ -51,6 +97,13 @@
    "top": 90,
    "avg": 6.5
   },
+  "male_leave": {
+   "value": 65.2,
+   "pos": 25,
+   "n": 187,
+   "top": 75,
+   "avg": 77.9
+  },
   "growth": {
    "value": 23.5,
    "pos": 54,
@@ -59,5 +112,43 @@
    "avg": 47.8
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.02年",
+     "avg": "15.5年",
+     "pos": 64,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "746万円",
+     "avg": "743万円",
+     "pos": 59,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

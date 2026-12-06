@@ -29,12 +29,49 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "VERTEX Purpose（ベルテクス・パーパス）",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "VERTEX POLICY（ベルテクス・ポリシー）",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "VERTEX Vision 2034",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "学び合える文化",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "すべての従業員の個性を尊重し、多様性を活かす",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "（ベルテクス",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YGZE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6987000.0,
@@ -58,5 +95,43 @@
    "avg": 22.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "1.9年",
+     "avg": "16.2年",
+     "pos": 0,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "699万円",
+     "avg": "680万円",
+     "pos": 58,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

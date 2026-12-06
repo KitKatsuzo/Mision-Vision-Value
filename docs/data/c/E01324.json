@@ -16,6 +16,7 @@
   "tenure": 8.0,
   "salary": 5140348.0,
   "female_mgr": 1.5,
+  "male_leave": 34.8,
   "roe": -2.3,
   "equity_ratio": 47.3,
   "revenue": 253115000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "クニづくり・マチづくり・モノづくりに貢献する",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YK40",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5140348.0,
@@ -50,6 +58,13 @@
    "n": 236,
    "top": 90,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 34.8,
+   "pos": 15,
+   "n": 222,
+   "top": 85,
+   "avg": 69.6
   },
   "growth": {
    "value": 13.6,

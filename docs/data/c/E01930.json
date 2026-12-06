@@ -16,6 +16,7 @@
   "tenure": 14.7,
   "salary": 7702000.0,
   "female_mgr": 4.2,
+  "male_leave": 66.7,
   "roe": 10.9,
   "equity_ratio": 67.8,
   "revenue": 39265000000.0,
@@ -23,12 +24,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Seibu Vision 2027",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ゆるぎなき信頼が明日を拓く",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YLBS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7702000.0,
@@ -51,6 +66,13 @@
    "top": 46,
    "avg": 5.3
   },
+  "male_leave": {
+   "value": 66.7,
+   "pos": 26,
+   "n": 179,
+   "top": 74,
+   "avg": 77.0
+  },
   "growth": {
    "value": 49.2,
    "pos": 79,
@@ -59,5 +81,10 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

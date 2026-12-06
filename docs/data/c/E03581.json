@@ -16,6 +16,7 @@
   "tenure": 14.41,
   "salary": 6048000.0,
   "female_mgr": 27.7,
+  "male_leave": 108.8,
   "roe": 9.04,
   "equity_ratio": 4.04,
   "revenue": 114870000000.0,
@@ -28,12 +29,43 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "お客さまとの価値共創と企業変革への挑戦を続け、人が未来を創造する地域金融グループとなる",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "地域社会の繁栄に貢献し、地域とともに歩む",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "行動憲章・役職員行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域社会の繁栄に貢献し、地域とともに歩む堅実経営に徹し、たくましく着実な発展をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE5S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6048000.0,
@@ -56,6 +88,13 @@
    "top": 5,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 108.8,
+   "pos": 75,
+   "n": 82,
+   "top": 25,
+   "avg": 102.3
+  },
   "growth": {
    "value": 40.8,
    "pos": 29,
@@ -64,5 +103,31 @@
    "avg": 60.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.8%",
+     "avg": "60.4%",
+     "pos": 29,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 12.3,
   "salary": 5754893.0,
   "female_mgr": 10.3,
+  "male_leave": 100.0,
   "roe": 1.9,
   "equity_ratio": 83.0,
   "revenue": 9777768000.0,
@@ -23,12 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人づくり、製品（物）づくりを通して広く社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人造り、製品作り、を通して広く社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "SUSTAINABLE GROWTH",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YM6C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5754893.0,
@@ -51,6 +73,13 @@
    "top": 7,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 92,
+   "n": 72,
+   "top": 8,
+   "avg": 73.4
+  },
   "growth": {
    "value": 6.2,
    "pos": 8,
@@ -59,5 +88,10 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

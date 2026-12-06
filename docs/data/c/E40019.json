@@ -16,6 +16,7 @@
   "tenure": 13.5,
   "salary": 8773415.0,
   "female_mgr": 4.4,
+  "male_leave": 95.2,
   "roe": 11.92,
   "equity_ratio": 59.78,
   "revenue": 24413727000.0,
@@ -23,12 +24,48 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "水のインパクトカンパニー",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "水の統合インフラマネジメントの担い手",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "価値軸・企業制度・企業文化",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "実行能力",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "潤いのある持続可能な社会の実現",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XTPW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8773415.0,
@@ -51,6 +88,13 @@
    "top": 93,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 95.2,
+   "pos": 68,
+   "n": 407,
+   "top": 32,
+   "avg": 69.3
+  },
   "growth": {
    "value": 15.7,
    "pos": 27,
@@ -59,5 +103,14 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

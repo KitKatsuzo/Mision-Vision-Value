@@ -16,6 +16,7 @@
   "tenure": 14.9,
   "salary": 6000000.0,
   "female_mgr": 15.0,
+  "male_leave": 100.0,
   "roe": 8.4,
   "equity_ratio": 35.9,
   "revenue": 62744000000.0,
@@ -29,12 +30,24 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "illsera（イルセラ）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Astena 2030“Diversify for Tomorrow.”",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XN2T",
   "end": "2025-11-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6000000.0,
@@ -56,6 +69,13 @@
    "n": 236,
    "top": 21,
    "avg": 10.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 82,
+   "n": 222,
+   "top": 18,
+   "avg": 69.6
   },
   "growth": {
    "value": -13.2,

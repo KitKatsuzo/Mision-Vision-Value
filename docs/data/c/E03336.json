@@ -16,18 +16,29 @@
   "tenure": 17.8,
   "salary": 4988000.0,
   "female_mgr": 4.6,
+  "male_leave": 0.0,
   "equity_ratio": 4.9,
   "revenue": 17333260000.0,
   "growth": -34.4
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "商業を通じて、地域社会に信頼される誠実な企業でありたい。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XI4H",
   "end": "2025-10-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4988000.0,
@@ -50,6 +61,13 @@
    "top": 81,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 5,
+   "n": 266,
+   "top": 95,
+   "avg": 65.8
+  },
   "growth": {
    "value": -34.4,
    "pos": 4,
@@ -58,5 +76,14 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

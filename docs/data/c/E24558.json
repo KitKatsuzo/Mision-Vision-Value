@@ -16,6 +16,7 @@
   "tenure": 17.8,
   "salary": 7726016.0,
   "female_mgr": 4.3,
+  "male_leave": 68.7,
   "roe": 8.6,
   "equity_ratio": 48.7,
   "revenue": 602377000000.0,
@@ -23,12 +24,46 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ワクワクするみらい",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "MIRAIT ONE Group Vision 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ＤＥＩ推進室",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "魅力的な企業グループ",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "（社会的",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "チェーン改革、スマート施工、BPO／RPA",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YG40",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7726016.0,
@@ -51,6 +86,13 @@
    "top": 39,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 68.7,
+   "pos": 40,
+   "n": 127,
+   "top": 60,
+   "avg": 71.1
+  },
   "growth": {
    "value": 28.1,
    "pos": 50,
@@ -59,5 +101,10 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

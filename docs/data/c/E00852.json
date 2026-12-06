@@ -16,6 +16,7 @@
   "tenure": 14.6,
   "salary": 8187000.0,
   "female_mgr": 6.3,
+  "male_leave": 90.9,
   "roe": 8.9,
   "equity_ratio": 78.54,
   "revenue": 33796000000.0,
@@ -23,12 +24,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "経営理念",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "パーパス",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "NFC VISION 2030",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "社員行動指針",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "倫理綱領",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "日本精化は社員の自己実現に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "一人ひとりが、仕事や自分の特徴を理解し、現在の仕事の中で活かしたり、新たに活かす機会をつくり出したりしているか",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCCG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8187000.0,
@@ -51,6 +95,13 @@
    "top": 50,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 90.9,
+   "pos": 59,
+   "n": 171,
+   "top": 41,
+   "avg": 78.6
+  },
   "growth": {
    "value": 1.0,
    "pos": 18,
@@ -59,5 +110,64 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.6年",
+     "avg": "15年",
+     "pos": 30,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "819万円",
+     "avg": "719万円",
+     "pos": 80,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.3%",
+     "avg": "9.9%",
+     "pos": 50,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "90.9%",
+     "avg": "78.6%",
+     "pos": 59,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

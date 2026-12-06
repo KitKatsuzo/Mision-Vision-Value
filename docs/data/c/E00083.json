@@ -16,6 +16,7 @@
   "tenure": 15.1,
   "salary": 10062259.0,
   "female_mgr": 4.6,
+  "male_leave": 102.8,
   "roe": 9.8,
   "equity_ratio": 44.7,
   "revenue": 307202000000.0,
@@ -23,12 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "堅実経営と誠実施工を信条に、社会から必要とされ続ける企業として、社業の発展を通じ広く社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "持続可能な共生社会の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人と地球に優しい環境の創造と保全",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y95Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 10062259.0,
@@ -51,6 +77,13 @@
    "top": 33,
    "avg": 4.6
   },
+  "male_leave": {
+   "value": 102.8,
+   "pos": 93,
+   "n": 127,
+   "top": 7,
+   "avg": 71.1
+  },
   "growth": {
    "value": 26.7,
    "pos": 48,
@@ -59,5 +92,31 @@
    "avg": 32.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26.7%",
+     "avg": "32.1%",
+     "pos": 48,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

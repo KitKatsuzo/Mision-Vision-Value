@@ -16,6 +16,7 @@
   "tenure": 14.3,
   "salary": 9739000.0,
   "female_mgr": 4.6,
+  "male_leave": 121.4,
   "roe": 8.7,
   "equity_ratio": 25.8,
   "revenue": 608142000000.0,
@@ -27,12 +28,35 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "誠実をモットーに、新しい価値の創造を通じて、豊かな社会づくりと、みんなの幸せをめざす",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "自ら変化に挑む 人の力で価値をつくり・むすび・ひらき ワクワクする未来を創造する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ミライカダイ",
+    "kind": "パーパス",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEV4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9739000.0,
@@ -55,6 +79,13 @@
    "top": 66,
    "avg": 10.3
   },
+  "male_leave": {
+   "value": 121.4,
+   "pos": 99,
+   "n": 222,
+   "top": 1,
+   "avg": 69.6
+  },
   "growth": {
    "value": 23.0,
    "pos": 50,
@@ -63,5 +94,56 @@
    "avg": 41.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23%",
+     "avg": "41.8%",
+     "pos": 50,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.3年",
+     "avg": "13.1年",
+     "pos": 57,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "974万円",
+     "avg": "718万円",
+     "pos": 91,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

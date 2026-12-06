@@ -16,6 +16,7 @@
   "tenure": 15.9,
   "salary": 12393648.0,
   "female_mgr": 6.9,
+  "male_leave": 116.7,
   "roe": 14.4,
   "equity_ratio": 40.0,
   "revenue": 2586258000000.0,
@@ -23,12 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "地球に優しい",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "良く、廉く、速い",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "企業理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "企業行動規範",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "大林組基本理念",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "Obayashi Sustainability Vision 2050",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "設計・施工",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "チェーンの特定",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YITC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 12393648.0,
@@ -50,6 +93,13 @@
    "n": 129,
    "top": 14,
    "avg": 4.6
+  },
+  "male_leave": {
+   "value": 116.7,
+   "pos": 97,
+   "n": 127,
+   "top": 3,
+   "avg": 71.1
   },
   "growth": {
    "value": 34.5,

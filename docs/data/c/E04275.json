@@ -16,6 +16,7 @@
   "tenure": 13.0,
   "salary": 7301389.0,
   "female_mgr": 8.7,
+  "male_leave": 61.9,
   "roe": 8.4,
   "equity_ratio": 55.4,
   "revenue": 41591491000.0,
@@ -23,12 +24,39 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "空間情報技術で社会をつなぎ、地球の未来を創造する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "事業ポートフォリオ経営の確立、多様な人財が集まる企業グループの形成",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "センシングロボットSIer",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "SDGs経営",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XAIS",
   "end": "2025-09-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7301389.0,
@@ -51,10 +79,68 @@
    "top": 100,
    "avg": 22.7
   },
+  "male_leave": {
+   "value": 61.9,
+   "pos": 0,
+   "n": 5,
+   "top": 100,
+   "avg": 95.4
+  },
   "growth": {
    "value": 27.9,
    "n": 4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27.9%",
+     "avg": null,
+     "pos": null,
+     "n": 4,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.7%",
+     "avg": "22.7%",
+     "pos": 0,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "61.9%",
+     "avg": "95.4%",
+     "pos": 0,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

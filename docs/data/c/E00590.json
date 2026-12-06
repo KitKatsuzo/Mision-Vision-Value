@@ -16,6 +16,7 @@
   "tenure": 18.0,
   "salary": 6204157.0,
   "female_mgr": 32.0,
+  "male_leave": 63.6,
   "roe": 6.5,
   "equity_ratio": 4239.69,
   "revenue": 171510000000.0,
@@ -31,12 +32,48 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ミッション",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "創業の精神",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "誰かの幸せを想おう",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "VISION 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "国内の収益性向上と事業領域拡大",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "海外事業の拡大と高収益構造への変革",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YKJC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6204157.0,
@@ -59,6 +96,13 @@
    "top": 11,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 63.6,
+   "pos": 15,
+   "n": 32,
+   "top": 85,
+   "avg": 78.6
+  },
   "growth": {
    "value": -0.3,
    "pos": 22,
@@ -67,5 +111,52 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18年",
+     "avg": "16.8年",
+     "pos": 58,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "620万円",
+     "avg": "614万円",
+     "pos": 59,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-0.3%",
+     "avg": "900.8%",
+     "pos": 22,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -13,6 +13,7 @@
  "metrics": {
   "employees": 1078.0,
   "female_mgr": 15.6,
+  "male_leave": 120.0,
   "roe": 5.2,
   "equity_ratio": 72.0,
   "revenue": 25756581000.0,
@@ -25,11 +26,12 @@
  },
  "mvv": {
   "words": [],
-  "by": "none",
+  "by": "fail",
+  "v": 2,
   "doc": "S100YHOV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "female_mgr": {
    "value": 15.6,
@@ -37,6 +39,13 @@
    "n": 425,
    "top": 44,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 120.0,
+   "pos": 98,
+   "n": 377,
+   "top": 2,
+   "avg": 78.7
   },
   "growth": {
    "value": 22.4,

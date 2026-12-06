@@ -16,6 +16,7 @@
   "tenure": 22.6,
   "salary": 11085553.0,
   "female_mgr": 14.2,
+  "male_leave": 96.4,
   "roe": 11.4,
   "equity_ratio": 60.4,
   "revenue": 497128000000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "ふれ合い",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YXNS",
   "end": "2026-05-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 11085553.0,
@@ -50,6 +58,13 @@
    "n": 289,
    "top": 44,
    "avg": 16.1
+  },
+  "male_leave": {
+   "value": 96.4,
+   "pos": 71,
+   "n": 266,
+   "top": 29,
+   "avg": 65.8
   },
   "growth": {
    "value": 41.7,

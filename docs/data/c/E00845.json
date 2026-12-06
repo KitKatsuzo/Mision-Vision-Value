@@ -16,6 +16,7 @@
   "tenure": 19.4,
   "salary": 7790000.0,
   "female_mgr": 6.6,
+  "male_leave": 100.0,
   "roe": 4.3,
   "equity_ratio": 41.0,
   "revenue": 113935000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "積水化成品グループ100年ビジョン",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人と地球を大切に、新たな価値を創造するニューケミカル・ソリューション・カンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Ｇｏｉｎｇ Ｂｅｙｏｎｄ ２０２７ ～ 変革と完遂 ～",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人事方針",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YI2M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7790000.0,
@@ -51,6 +78,13 @@
    "top": 48,
    "avg": 9.9
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 171,
+   "top": 16,
+   "avg": 78.6
+  },
   "growth": {
    "value": -3.1,
    "pos": 13,
@@ -59,5 +93,23 @@
    "avg": 30.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-3.1%",
+     "avg": "30.5%",
+     "pos": 13,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

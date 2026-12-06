@@ -15,6 +15,7 @@
   "age": 45.46,
   "tenure": 22.34,
   "salary": 5984096.0,
+  "male_leave": 85.7,
   "roe": 1.1,
   "equity_ratio": 75.2,
   "revenue": 33509000000.0,
@@ -22,12 +23,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "つながりを大切にワクワクする新たな価値をつくります",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "世の中になくてはならない企業",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "相互尊重",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "広い視野",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "チャレンジ",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "共につくる",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "Ever Onward 2026",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "創造の力",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIO7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5984096.0,
@@ -43,6 +92,13 @@
    "top": 1,
    "avg": 15.5
   },
+  "male_leave": {
+   "value": 85.7,
+   "pos": 54,
+   "n": 179,
+   "top": 46,
+   "avg": 77.0
+  },
   "growth": {
    "value": 8.1,
    "pos": 27,
@@ -51,5 +107,27 @@
    "avg": 29.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.1%",
+     "avg": "29.9%",
+     "pos": 27,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

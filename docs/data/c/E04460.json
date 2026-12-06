@@ -16,6 +16,7 @@
   "tenure": 9.4,
   "salary": 7200451.0,
   "female_mgr": 18.3,
+  "male_leave": 100.0,
   "roe": 13.5,
   "equity_ratio": 82.2,
   "revenue": 86348000000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "All for Family.",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "新たな価値でこの島の未来を豊かにする 地元に全力! 沖縄セルラー",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "創業の想いを忘れない",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "顧客生涯価値）を意識した取り組みや新たな",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y9T5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7200451.0,
@@ -51,6 +78,13 @@
    "top": 35,
    "avg": 17.1
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
+  },
   "growth": {
    "value": 17.6,
    "pos": 26,
@@ -59,5 +93,14 @@
    "avg": 483.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -16,6 +16,7 @@
   "tenure": 2.6,
   "salary": 4077000.0,
   "female_mgr": 15.6,
+  "male_leave": 50.0,
   "roe": 15.2,
   "equity_ratio": 46.5,
   "revenue": 48469321000.0,
@@ -26,70 +27,28 @@
   "words": [
    {
     "text": "旅に笑顔を。人生に彩りを。",
-    "kind": "ミッション",
-    "themes": [
-     "sincere"
-    ]
+    "kind": "ビジョン",
+    "themes": []
    },
    {
     "text": "旅を面白くする、ホスピタリティカンパニーへ",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
+    "kind": "バリュー",
+    "themes": []
    },
    {
     "text": "お客さまに、仲間に、あなたに笑顔を。",
-    "kind": "バリュー",
-    "themes": [
-     "care",
-     "sincere"
-    ]
-   },
-   {
-    "text": "その人の旅にそっと寄り添う",
     "kind": "行動指針",
     "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "自分がやる 相手を思いやる チームで成し遂げる",
-    "kind": "行動指針",
-    "themes": [
-     "care",
-     "team"
-    ]
-   },
-   {
-    "text": "まずは動こう 早く学ぼう",
-    "kind": "行動指針",
-    "themes": [
-     "grow",
-     "speed"
-    ]
-   },
-   {
-    "text": "地域に根付き 地域と共に",
-    "kind": "行動指針",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "ルールを守り 人を守る",
-    "kind": "行動指針",
-    "themes": [
-     "care",
      "sincere"
     ]
    }
   ],
-  "by": "ai",
+  "by": "rule",
+  "v": 2,
   "doc": "S100YITQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4077000.0,
@@ -112,6 +71,13 @@
    "top": 58,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 25,
+   "n": 407,
+   "top": 75,
+   "avg": 69.3
+  },
   "growth": {
    "value": 1205.7,
    "pos": 99,
@@ -123,68 +89,6 @@
  "check": {
   "sincere": {
    "v": "hard",
-   "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "1205.7%",
-     "avg": "152%",
-     "pos": 99,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "2.6年",
-     "avg": "7.5年",
-     "pos": 8,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "408万円",
-     "avg": "3,885万円",
-     "pos": 5,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
    "facts": []
   }
  }

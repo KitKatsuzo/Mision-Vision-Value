@@ -16,6 +16,7 @@
   "tenure": 18.5,
   "salary": 7200138.0,
   "female_mgr": 8.9,
+  "male_leave": 89.0,
   "roe": 6.4,
   "equity_ratio": 52.2,
   "revenue": 309111000000.0,
@@ -23,12 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "技術と信頼と挑戦で、健全で活力にみちた企業を築く。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XT40",
   "end": "2025-12-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7200138.0,
@@ -51,6 +62,13 @@
    "top": 15,
    "avg": 6.6
   },
+  "male_leave": {
+   "value": 89.0,
+   "pos": 62,
+   "n": 25,
+   "top": 38,
+   "avg": 77.7
+  },
   "growth": {
    "value": 56.1,
    "pos": 81,
@@ -59,5 +77,27 @@
    "avg": 53.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "56.1%",
+     "avg": "53.4%",
+     "pos": 81,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

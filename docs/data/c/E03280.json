@@ -16,6 +16,7 @@
   "tenure": 16.0,
   "salary": 6904384.0,
   "female_mgr": 36.4,
+  "male_leave": 80.0,
   "roe": 16.8,
   "equity_ratio": 44.0,
   "revenue": 2445260000000.0,
@@ -27,12 +28,42 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人的資本",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人権・環境に配慮したサプライチェーン・マネジメント",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "を徹底し、事業活動を通じて顧客や社会に貢献し",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "などが異なる多様な人材が集まっており、一人ひとりが異なる強みを持っています。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z42G",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6904384.0,
@@ -55,6 +86,13 @@
    "top": 9,
    "avg": 16.1
   },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 266,
+   "top": 44,
+   "avg": 65.8
+  },
   "growth": {
    "value": 33.5,
    "pos": 50,
@@ -63,5 +101,47 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "36.4%",
+     "avg": "16.1%",
+     "pos": 91,
+     "n": 289,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "80%",
+     "avg": "65.8%",
+     "pos": 56,
+     "n": 266,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

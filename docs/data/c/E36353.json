@@ -16,6 +16,7 @@
   "tenure": 3.0,
   "salary": 4442944.0,
   "female_mgr": 63.5,
+  "male_leave": 80.0,
   "roe": 6.0,
   "equity_ratio": 24.4,
   "revenue": 4886212000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "愛ある日々のお手伝い",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XU5X",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4442944.0,
@@ -50,6 +58,13 @@
    "n": 444,
    "top": 4,
    "avg": 22.6
+  },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 407,
+   "top": 44,
+   "avg": 69.3
   },
   "growth": {
    "value": 43.7,

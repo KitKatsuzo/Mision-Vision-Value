@@ -16,6 +16,7 @@
   "tenure": 17.95,
   "salary": 7406383.0,
   "female_mgr": 2.3,
+  "male_leave": 90.0,
   "roe": 6.2,
   "equity_ratio": 69.0,
   "revenue": 118611000000.0,
@@ -23,12 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "KOMORI 2030",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "感動企業の実現",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "を全うしてまいります。",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YCBI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7406383.0,
@@ -50,6 +68,13 @@
    "n": 172,
    "top": 77,
    "avg": 5.3
+  },
+  "male_leave": {
+   "value": 90.0,
+   "pos": 66,
+   "n": 179,
+   "top": 34,
+   "avg": 77.0
   },
   "growth": {
    "value": 35.4,

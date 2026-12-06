@@ -16,6 +16,7 @@
   "tenure": 20.7,
   "salary": 8441281.0,
   "female_mgr": 12.0,
+  "male_leave": 86.2,
   "roe": 6.1,
   "equity_ratio": 1085.64,
   "revenue": 1087738000000.0,
@@ -23,12 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Imaging to the People",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "経営理念",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "６つのバリュー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "有限な資源の有効利用",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Imaging to the people",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Corporate Plan 2026-2028",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YB93",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8441281.0,
@@ -50,6 +83,13 @@
    "n": 190,
    "top": 10,
    "avg": 6.5
+  },
+  "male_leave": {
+   "value": 86.2,
+   "pos": 60,
+   "n": 187,
+   "top": 40,
+   "avg": 77.9
   },
   "growth": {
    "value": 19.3,

@@ -16,6 +16,7 @@
   "tenure": 6.9,
   "salary": 6566976.0,
   "female_mgr": 12.6,
+  "male_leave": 100.0,
   "roe": 15.6,
   "equity_ratio": 32.4,
   "revenue": 7478296000.0,
@@ -23,12 +24,19 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "Make COLOR -毎日に感動を-",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XRSE",
   "end": "2025-12-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6566976.0,
@@ -50,6 +58,13 @@
    "n": 425,
    "top": 57,
    "avg": 17.1
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 377,
+   "top": 21,
+   "avg": 78.7
   },
   "growth": {
    "value": -29.3,

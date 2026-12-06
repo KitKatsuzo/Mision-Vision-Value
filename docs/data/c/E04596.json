@@ -16,6 +16,7 @@
   "tenure": 13.4,
   "salary": 5301000.0,
   "female_mgr": 18.18,
+  "male_leave": 100.0,
   "roe": 3.5,
   "equity_ratio": 61.2,
   "revenue": 4123430000.0,
@@ -23,12 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "トイ・ストーリー５",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "映画ちいかわ 人魚の島のひみつ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "感動の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "すべての源泉は人、従業員にある",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YJUB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 5301000.0,
@@ -51,6 +78,13 @@
    "top": 51,
    "avg": 22.6
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 83,
+   "n": 407,
+   "top": 17,
+   "avg": 69.3
+  },
   "growth": {
    "value": 49.5,
    "pos": 55,
@@ -59,5 +93,52 @@
    "avg": 152.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "49.5%",
+     "avg": "152%",
+     "pos": 55,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.4年",
+     "avg": "7.5年",
+     "pos": 89,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "530万円",
+     "avg": "3,885万円",
+     "pos": 32,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

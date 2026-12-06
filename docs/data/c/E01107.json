@@ -16,6 +16,7 @@
   "tenure": 16.5,
   "salary": 6247000.0,
   "female_mgr": 5.9,
+  "male_leave": 100.0,
   "roe": 7.0,
   "equity_ratio": 51.0,
   "revenue": 14540763000.0,
@@ -23,12 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "顧客に満足される製品（もの）作り",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "正確な仕事で品質保証",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIQ8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6247000.0,
@@ -51,6 +68,13 @@
    "top": 25,
    "avg": 4.9
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 75,
+   "n": 15,
+   "top": 25,
+   "avg": 80.0
+  },
   "growth": {
    "value": 63.9,
    "pos": 93,
@@ -59,5 +83,10 @@
    "avg": 28.6
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

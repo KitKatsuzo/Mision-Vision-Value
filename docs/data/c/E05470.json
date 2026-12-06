@@ -16,6 +16,7 @@
   "tenure": 7.6,
   "salary": 6333000.0,
   "female_mgr": 33.3,
+  "male_leave": 100.0,
   "roe": 6.3,
   "equity_ratio": 44.2,
   "revenue": 20737000000.0,
@@ -28,12 +29,24 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "エネルギーの黒子であろう",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人のための省エネ、人々のための再エネ",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Z45A",
   "end": "2026-06-30"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6333000.0,
@@ -55,6 +68,13 @@
    "n": 24,
    "top": 1,
    "avg": 7.0
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 65,
+   "n": 25,
+   "top": 35,
+   "avg": 91.6
   },
   "growth": {
    "value": 56.4,

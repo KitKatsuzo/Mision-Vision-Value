@@ -15,6 +15,7 @@
   "age": 47.5,
   "tenure": 21.9,
   "salary": 7323000.0,
+  "male_leave": 100.0,
   "roe": 8.0,
   "equity_ratio": 35.0,
   "revenue": 45706000000.0,
@@ -22,12 +23,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "銀座集中投資",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "未来に希望の火を灯す 幸せになれる場を創造する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100Y6A8",
   "end": "2026-02-28"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 7323000.0,
@@ -43,6 +59,13 @@
    "top": 4,
    "avg": 11.3
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 84,
+   "n": 266,
+   "top": 16,
+   "avg": 65.8
+  },
   "growth": {
    "value": -29.7,
    "pos": 5,
@@ -51,5 +74,52 @@
    "avg": 56.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-29.7%",
+     "avg": "56.5%",
+     "pos": 5,
+     "n": 314,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "21.9年",
+     "avg": "11.3年",
+     "pos": 96,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "732万円",
+     "avg": "577万円",
+     "pos": 86,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

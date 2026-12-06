@@ -16,6 +16,7 @@
   "tenure": 17.8,
   "salary": 6385000.0,
   "female_mgr": 4.5,
+  "male_leave": 78.6,
   "roe": 10.2,
   "equity_ratio": 65.5,
   "revenue": 143758000000.0,
@@ -23,12 +24,49 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "私たちクラボウグループは、新しい価値の創造を通じてより良い未来社会づくりに貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "クラボウグループ倫理綱領",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "Accelerate'27",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "イノベーションと高収益を生み出す強い企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "KURASENSE（クラセンス）",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "CO2排出量削減",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YIYE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6385000.0,
@@ -51,6 +89,13 @@
    "top": 81,
    "avg": 14.3
   },
+  "male_leave": {
+   "value": 78.6,
+   "pos": 35,
+   "n": 32,
+   "top": 65,
+   "avg": 78.6
+  },
   "growth": {
    "value": 8.7,
    "pos": 41,
@@ -59,5 +104,27 @@
    "avg": 900.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.7%",
+     "avg": "900.8%",
+     "pos": 41,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

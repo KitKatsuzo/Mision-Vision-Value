@@ -16,6 +16,7 @@
   "tenure": 9.5,
   "salary": 8276412.0,
   "female_mgr": 2.9,
+  "male_leave": 80.8,
   "roe": 13.5,
   "equity_ratio": 76.3,
   "revenue": 166839000000.0,
@@ -23,12 +24,42 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "環境・省エネルギー",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "計測で未来を測り、半導体で未来を創る",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "夢のある未来",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "チェーン分析原材料の調達から製造、販売、さらには顧客による製品の使用",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YEOP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 8276412.0,
@@ -51,6 +82,13 @@
    "top": 90,
    "avg": 12.7
   },
+  "male_leave": {
+   "value": 80.8,
+   "pos": 35,
+   "n": 41,
+   "top": 65,
+   "avg": 84.2
+  },
   "growth": {
    "value": 27.6,
    "pos": 43,
@@ -59,5 +97,14 @@
    "avg": 237.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

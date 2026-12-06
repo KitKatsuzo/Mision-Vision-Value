@@ -16,6 +16,7 @@
   "tenure": 14.2,
   "salary": 4731122.0,
   "female_mgr": 0.0,
+  "male_leave": 0.0,
   "roe": 5.5,
   "equity_ratio": 77.8,
   "revenue": 8100115000.0,
@@ -23,12 +24,27 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "常に創造と革新の力を養い、勇気と決断で任務を遂行し、反省を忘れず、信頼と調和に満ちた価値ある企業集団を築きあげよう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "誰もが身近に接する自然をいつ迄も守っていかなければならない",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100XH0G",
   "end": "2025-10-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 4731122.0,
@@ -51,6 +67,13 @@
    "top": 99,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 0.0,
+   "pos": 0,
+   "n": 72,
+   "top": 100,
+   "avg": 73.4
+  },
   "growth": {
    "value": 19.1,
    "pos": 26,
@@ -59,5 +82,27 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.1%",
+     "avg": "42.2%",
+     "pos": 26,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

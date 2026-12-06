@@ -16,6 +16,7 @@
   "tenure": 14.0,
   "salary": 6285000.0,
   "female_mgr": 7.9,
+  "male_leave": 95.4,
   "roe": 7.7,
   "equity_ratio": 68.8,
   "revenue": 252756000000.0,
@@ -23,12 +24,50 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "大切な３つの“Standard（スタンダード）”",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "ホーローと共に、光り輝く魅力ある企業へ",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "Living Standard（住生活水準）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Ethical Standard（倫理規範）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "チャレンジ人財",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "育成／成長人財",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YE7H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 6285000.0,
@@ -51,6 +90,13 @@
    "top": 57,
    "avg": 11.7
   },
+  "male_leave": {
+   "value": 95.4,
+   "pos": 66,
+   "n": 83,
+   "top": 34,
+   "avg": 77.4
+  },
   "growth": {
    "value": 19.5,
    "pos": 56,
@@ -59,5 +105,31 @@
    "avg": 51.7
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.5%",
+     "avg": "51.7%",
+     "pos": 56,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

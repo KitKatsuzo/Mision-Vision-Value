@@ -16,6 +16,7 @@
   "tenure": 21.0,
   "salary": 9326000.0,
   "female_mgr": 3.6,
+  "male_leave": 116.8,
   "roe": -3.5,
   "equity_ratio": 3035.91,
   "revenue": 21796610000000.0,
@@ -23,12 +24,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "none",
+  "words": [
+   {
+    "text": "人間尊重",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "わたしたちは、地球的視野に立ち、世界中の顧客の満足のために、質の高い商品を適正な価格で供給することに全力を尽くす",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "The Power of Dreams",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "商品・サービスの多様性・独自性",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "基本理念",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "運営方針",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Hondaフィロソフィー",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
   "doc": "S100YDD9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "bench": {
   "salary": {
    "value": 9326000.0,
@@ -51,6 +93,13 @@
    "top": 51,
    "avg": 4.5
   },
+  "male_leave": {
+   "value": 116.8,
+   "pos": 99,
+   "n": 72,
+   "top": 1,
+   "avg": 73.4
+  },
   "growth": {
    "value": 49.8,
    "pos": 77,
@@ -59,5 +108,39 @@
    "avg": 42.2
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.6%",
+     "avg": "4.5%",
+     "pos": 49,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "116.8%",
+     "avg": "73.4%",
+     "pos": 99,
+     "n": 72,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }
