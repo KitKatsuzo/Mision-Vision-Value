@@ -39,28 +39,11 @@
     ]
    },
    {
-    "text": "Try & Discover 2030",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "３つの基本方針",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "Try＆Discover（挑戦と発見）による価値の創造を通じて、人と社会に貢献するグループを目指します",
     "kind": "経営理念",
     "themes": [
      "challenge",
      "society"
-    ]
-   },
-   {
-    "text": "の多様化",
-    "kind": "バリュー",
-    "themes": [
-     "diverse"
     ]
    }
   ],
@@ -118,35 +101,6 @@
   "grow": {
    "v": "none",
    "facts": []
-  },
-  "diverse": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "11.8%",
-     "avg": "21.8%",
-     "pos": 21,
-     "n": 15,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "100%",
-     "avg": "73.3%",
-     "pos": 86,
-     "n": 15,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   }
  }
 }

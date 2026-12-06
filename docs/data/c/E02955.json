@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "メーカー",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "会社が培ってきたリソースを活かしたサステナブルな社会への貢献",
     "kind": "ビジョン",
     "themes": [
@@ -38,28 +33,9 @@
     ]
    },
    {
-    "text": "リーダーシップ",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "イノベーション",
-    "kind": "パーパス",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
     "text": "成果志向",
     "kind": "パーパス",
     "themes": []
-   },
-   {
-    "text": "チームビルディング",
-    "kind": "パーパス",
-    "themes": [
-     "team"
-    ]
    },
    {
     "text": "外部共感力",
@@ -121,27 +97,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "13.3%",
-     "avg": "41.8%",
-     "pos": 30,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   },
   "sincere": {

@@ -29,13 +29,6 @@
     "text": "感動のあるエアライン",
     "kind": "経営理念",
     "themes": []
-   },
-   {
-    "text": "１．安全運航に徹します。",
-    "kind": "行動指針",
-    "themes": [
-     "sincere"
-    ]
    }
   ],
   "by": "rule",
@@ -78,10 +71,5 @@
    "n": 4
   }
  },
- "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

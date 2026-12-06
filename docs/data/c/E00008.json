@@ -26,6 +26,14 @@
  "mvv": {
   "words": [
    {
+    "text": "きのこで健康を届けることを使命に市場と消費を拡大する",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
     "text": "利益の創出と企業の社会的責任を両立する",
     "kind": "ビジョン",
     "themes": [
@@ -34,16 +42,22 @@
    },
    {
     "text": "しあわせ栽培",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "ホクトグループつながるミーティング",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "だれもがより健やかに笑顔で毎日を送れるように、健康という「しあわせ」の胞子を飛ばし、「しあわせ」を栽培しつづける",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKAZ",
   "end": "2026-03-31"
@@ -87,6 +101,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []

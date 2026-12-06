@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "パーパス",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "私たちの信条(Our Credo)",
     "kind": "パーパス",
     "themes": []
@@ -43,29 +38,10 @@
     ]
    },
    {
-    "text": "品質方針",
-    "kind": "ビジョン",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "夢と未来",
     "kind": "ミッション",
     "themes": [
      "society"
-    ]
-   },
-   {
-    "text": "(a) 私たちは、製品",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "(a) 私たちは、お客様から信頼される企業を目指します。",
-    "kind": "ビジョン",
-    "themes": [
-     "sincere"
     ]
    }
   ],
@@ -115,10 +91,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

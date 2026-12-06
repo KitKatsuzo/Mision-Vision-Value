@@ -31,11 +31,6 @@
  "mvv": {
   "words": [
    {
-    "text": "N-FIT(Nichirei Future Innovative Tactics) 2035",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "SULS（サルス）",
     "kind": "行動指針",
     "themes": []
@@ -44,14 +39,6 @@
     "text": "持続可能な食の調達と循環型社会の実現",
     "kind": "行動指針",
     "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "》食からひろがる幸せを、ニチレイが未来へつなぐ 《",
-    "kind": "パーパス",
-    "themes": [
-     "care",
      "society"
     ]
    }
@@ -103,35 +90,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "17.8年",
-     "avg": "14.4年",
-     "pos": 84,
-     "n": 123,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "773万円",
-     "avg": "7,788万円",
-     "pos": 76,
-     "n": 123,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   }
  }
 }

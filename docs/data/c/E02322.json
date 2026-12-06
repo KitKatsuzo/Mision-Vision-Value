@@ -29,16 +29,8 @@
   ]
  },
  "mvv": {
-  "words": [
-   {
-    "text": "No.１/Only１を創造し続ける事業グループ",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100XS3C",
   "end": "2025-12-31"
@@ -81,23 +73,5 @@
    "avg": 237.8
   }
  },
- "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "118.8%",
-     "avg": "237.8%",
-     "pos": 96,
-     "n": 50,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    }
-   ]
-  }
- }
+ "check": {}
 }

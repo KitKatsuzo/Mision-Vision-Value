@@ -29,14 +29,6 @@
     "text": "なくてはならない企業",
     "kind": "ミッション",
     "themes": []
-   },
-   {
-    "text": "作業環境創造企業",
-    "kind": "ミッション",
-    "themes": [
-     "challenge",
-     "society"
-    ]
    }
   ],
   "by": "rule",
@@ -82,27 +74,5 @@
    "avg": 29.9
   }
  },
- "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "5.3%",
-     "avg": "29.9%",
-     "pos": 22,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

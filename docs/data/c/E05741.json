@@ -35,18 +35,6 @@
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "マネー・チェーン・マネジメント",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "1) 私たちは、創意工夫と相互の啓発を大切にし、誇りとやりがいを持てる環境を作ります。",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
    }
   ],
   "by": "rule",
@@ -81,10 +69,6 @@
  "check": {
   "sincere": {
    "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
    "facts": []
   }
  }

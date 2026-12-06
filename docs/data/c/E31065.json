@@ -33,13 +33,6 @@
     ]
    },
    {
-    "text": "スピード",
-    "kind": "バリュー",
-    "themes": [
-     "speed"
-    ]
-   },
-   {
     "text": "再生可能エネルギーをコアに電力新時代の先駆者になる",
     "kind": "ビジョン",
     "themes": []
@@ -101,10 +94,6 @@
    "v": "none",
    "facts": []
   },
-  "speed": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -121,6 +110,10 @@
      "good": -1
     }
    ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

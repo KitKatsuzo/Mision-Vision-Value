@@ -45,23 +45,11 @@
     "themes": []
    },
    {
-    "text": "チャレンジ",
-    "kind": "経営理念",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
     "text": "共につくる",
     "kind": "バリュー",
     "themes": [
      "team"
     ]
-   },
-   {
-    "text": "Ever Onward 2026",
-    "kind": "経営理念",
-    "themes": []
    },
    {
     "text": "創造の力",
@@ -108,6 +96,10 @@
   }
  },
  "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -124,10 +116,6 @@
      "good": -1
     }
    ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

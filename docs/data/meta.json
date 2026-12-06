@@ -138,10 +138,10 @@
  ],
  "years": 5,
  "model": "gemini-flash-latest",
- "words": 10711,
+ "words": 8779,
  "gbiz": false,
  "ai": {
-  "ok": 3,
+  "ok": 1,
   "fail": 1,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"Y",
   "errors": [
@@ -152,9 +152,9 @@
   ]
  },
  "mvv": {
-  "ai": 3,
-  "rule": 3248,
-  "none": 115,
-  "fail": 411
+  "ai": 4,
+  "none": 114,
+  "fail": 504,
+  "rule": 3155
  }
 }

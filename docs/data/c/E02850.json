@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "高速ファンづくり チャレンジ 2035 to be a good company",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
     "text": "人間性、個性を尊重し、信頼し合い、助け合う集団であり社会にとって有用な企業であり続けたい。",
     "kind": "経営理念",
     "themes": [
@@ -85,23 +78,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "35.3%",
-     "avg": "41.8%",
-     "pos": 66,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "diverse": {
    "v": "gap",
    "facts": [

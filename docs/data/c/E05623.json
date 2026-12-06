@@ -51,14 +51,6 @@
     "themes": []
    },
    {
-    "text": ">価値の創造 新しい価値を創造し、社会の発展に寄与します。",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
     "text": "相互信頼 互いを認め合い、共に発展を目指します。",
     "kind": "経営理念",
     "themes": [
@@ -129,23 +121,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-61.8%",
-     "avg": "152%",
-     "pos": 1,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    }
-   ]
   },
   "team": {
    "v": "hard",

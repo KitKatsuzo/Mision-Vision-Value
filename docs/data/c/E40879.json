@@ -25,13 +25,6 @@
  "mvv": {
   "words": [
    {
-    "text": "成長戦略",
-    "kind": "ビジョン",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
     "text": "人と社会と新しい価値をつなぎ、幸せをつくる",
     "kind": "ミッション",
     "themes": [
@@ -50,13 +43,6 @@
     "themes": [
      "grow",
      "care"
-    ]
-   },
-   {
-    "text": "人材戦略の３つの柱",
-    "kind": "ビジョン",
-    "themes": [
-     "grow"
     ]
    }
   ],
@@ -97,10 +83,6 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "none",
    "facts": []
@@ -133,6 +115,10 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

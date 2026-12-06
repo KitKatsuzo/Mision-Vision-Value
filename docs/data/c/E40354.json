@@ -31,13 +31,6 @@
     "themes": []
    },
    {
-    "text": "スピード",
-    "kind": "バリュー",
-    "themes": [
-     "speed"
-    ]
-   },
-   {
     "text": "Self-starter",
     "kind": "バリュー",
     "themes": []
@@ -50,11 +43,6 @@
    {
     "text": "本の要約サービスflier",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "バリュー",
-    "kind": "行動指針",
     "themes": []
    }
   ],
@@ -101,10 +89,5 @@
    "avg": 483.0
   }
  },
- "check": {
-  "speed": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

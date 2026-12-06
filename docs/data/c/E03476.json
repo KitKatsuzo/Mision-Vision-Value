@@ -36,28 +36,6 @@
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "クオールグループ人権方針",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "クオールグループサプライチェーンＣＳＲ行動方針",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "クオールグループ環境方針",
-    "kind": "行動指針",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "クオールグループ税務方針",
-    "kind": "行動指針",
-    "themes": []
    }
   ],
   "by": "rule",
@@ -106,10 +84,6 @@
  "check": {
   "sincere": {
    "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
    "facts": []
   }
  }

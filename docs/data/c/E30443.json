@@ -42,14 +42,6 @@
     "themes": [
      "care"
     ]
-   },
-   {
-    "text": "社会との共有価値の創造）の実現に取り組んでまいります。",
-    "kind": "バリュー",
-    "themes": [
-     "challenge",
-     "society"
-    ]
    }
   ],
   "by": "rule",
@@ -128,27 +120,6 @@
      "good": 1
     }
    ]
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "73.3%",
-     "avg": "32.7%",
-     "pos": 93,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

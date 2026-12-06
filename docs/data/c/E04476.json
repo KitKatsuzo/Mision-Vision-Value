@@ -24,16 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "社会価値創出企業",
-    "kind": "バリュー",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YJ9I",
   "end": "2026-03-31"
@@ -76,10 +68,5 @@
    "avg": 483.0
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

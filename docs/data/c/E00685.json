@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "環境と健康に挑戦 2030",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "care"
-    ]
-   },
-   {
     "text": "高機能セパレータ、高機能素材の安定供給を通じて、持続可能な社会の実現に貢献する",
     "kind": "ビジョン",
     "themes": [
@@ -100,22 +92,13 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "3%",
-     "avg": "12.9%",
-     "pos": 9,
-     "n": 24,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   },
   "care": {
    "v": "match",
@@ -145,14 +128,6 @@
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   },
   "sincere": {
    "v": "hard",

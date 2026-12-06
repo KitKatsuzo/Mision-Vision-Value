@@ -44,19 +44,7 @@
     "themes": []
    },
    {
-    "text": "サステナブル・ビジョン2030",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "つくりかえる・仕込む４年",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "2030中計",
     "kind": "ビジョン",
     "themes": []
    },
@@ -127,10 +115,6 @@
    "v": "hard",
    "facts": []
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -147,6 +131,10 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

@@ -31,20 +31,6 @@
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "人財育成方針",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "社内環境整備方針",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
    }
   ],
   "by": "rule",
@@ -93,14 +79,6 @@
  "check": {
   "sincere": {
    "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
    "facts": []
   }
  }

@@ -24,17 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "１.お客様を大切にします ２.人を大切にします ３.社会に貢献します ４.豊かな生活を目指します",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100XAMG",
   "end": "2025-09-30"
@@ -77,14 +68,5 @@
    "avg": 41.8
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

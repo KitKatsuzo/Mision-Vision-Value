@@ -29,14 +29,6 @@
  "mvv": {
   "words": [
    {
-    "text": "１．食文化の創造で、新たな顧客を開拓する １．変化に対応し、社会のニーズに応える １．人を育て、人を活かす企業風土を築く",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
-   },
-   {
     "text": "持続可能な社会の実現",
     "kind": "経営理念",
     "themes": [
@@ -95,28 +87,11 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "10.3%",
-     "avg": "56.5%",
-     "pos": 28,
-     "n": 314,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": -1
-    }
-   ]
-  },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

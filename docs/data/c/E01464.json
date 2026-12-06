@@ -24,40 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "安全衛生管理方針",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "品質方針",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "コンプライアンス方針",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "環境方針",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "１．私達は、諸法令",
-    "kind": "経営理念",
-    "themes": []
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YD8G",
   "end": "2026-03-31"
@@ -100,14 +68,5 @@
    "avg": 158.6
   }
  },
- "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

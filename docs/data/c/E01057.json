@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "生活文化創造企業",
-    "kind": "経営理念",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
     "text": "あたりまえ",
     "kind": "経営理念",
     "themes": []
@@ -81,23 +74,5 @@
    "avg": 30.5
   }
  },
- "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "9.8%",
-     "avg": "30.5%",
-     "pos": 33,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  }
- }
+ "check": {}
 }

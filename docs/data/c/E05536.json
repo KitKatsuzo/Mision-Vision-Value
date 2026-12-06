@@ -24,17 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "...planning the Future～人を活かし、未来を創造する～",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YZCT",
   "end": "2026-05-31"
@@ -77,27 +68,5 @@
    "avg": 152.0
   }
  },
- "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "16.8%",
-     "avg": "152%",
-     "pos": 27,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-05-31",
-     "good": -1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

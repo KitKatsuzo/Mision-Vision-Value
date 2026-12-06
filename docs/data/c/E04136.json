@@ -23,30 +23,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "安全基本方針",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "環境経営基本方針",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "人材育成基本方針",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YIV6",
   "end": "2026-03-31"
@@ -82,18 +60,5 @@
    "avg": 32.7
   }
  },
- "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

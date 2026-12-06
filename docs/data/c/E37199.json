@@ -34,14 +34,6 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "の追求を通じて、多様な人材が成長し活躍できる環境を構築するため、企業として新たな価値創造",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
    }
   ],
   "by": "rule",
@@ -75,27 +67,6 @@
  },
  "check": {
   "society": {
-   "v": "none",
-   "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "66.6%",
-     "avg": "483%",
-     "pos": 63,
-     "n": 605,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
-    }
-   ]
-  },
-  "grow": {
    "v": "none",
    "facts": []
   }

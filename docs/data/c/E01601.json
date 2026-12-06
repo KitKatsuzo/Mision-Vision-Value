@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "なめらかな社会※",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "安全、品質、法令遵守、コスト・キャッシュ、納期・開発",
     "kind": "経営理念",
     "themes": [
@@ -41,11 +34,6 @@
    },
    {
     "text": "創業者の精神",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "企業理念",
     "kind": "経営理念",
     "themes": []
    },
@@ -107,10 +95,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
@@ -131,6 +115,10 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

@@ -29,20 +29,6 @@
     "text": "愛と夢のある企業",
     "kind": "経営理念",
     "themes": []
-   },
-   {
-    "text": "１．高い技術力を磨き、社会に貢献する",
-    "kind": "行動指針",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "２．お客様に最高の満足を提供する",
-    "kind": "行動指針",
-    "themes": [
-     "sincere"
-    ]
    }
   ],
   "by": "rule",
@@ -88,14 +74,5 @@
    "avg": 483.0
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

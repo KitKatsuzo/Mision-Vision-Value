@@ -55,34 +55,6 @@
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "1．挑戦・変革",
-    "kind": "バリュー",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "2．自律・自立",
-    "kind": "バリュー",
-    "themes": [
-     "speed"
-    ]
-   },
-   {
-    "text": "3．共創・共感",
-    "kind": "バリュー",
-    "themes": [
-     "team"
-    ]
-   },
-   {
-    "text": "4．信頼・誠実",
-    "kind": "バリュー",
-    "themes": [
-     "sincere"
-    ]
    }
   ],
   "by": "rule",
@@ -130,31 +102,6 @@
  },
  "check": {
   "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "19.2%",
-     "avg": "56.5%",
-     "pos": 39,
-     "n": 314,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 0
-    }
-   ]
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
-  },
-  "team": {
    "v": "hard",
    "facts": []
   }

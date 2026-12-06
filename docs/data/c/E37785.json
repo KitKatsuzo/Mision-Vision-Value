@@ -35,14 +35,6 @@
  "mvv": {
   "words": [
    {
-    "text": "未来共創プラン",
-    "kind": "ビジョン",
-    "themes": [
-     "society",
-     "team"
-    ]
-   },
-   {
     "text": "地域・お客さま・従業員と分かち合える豊かな未来を共創する",
     "kind": "ビジョン",
     "themes": [
@@ -134,14 +126,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "care": {
    "v": "match",
    "facts": [
@@ -170,6 +154,14 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -30,14 +30,6 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "を有する従業員が共に認め合うことで、新たな価値と能力とを創造する企業風土の醸成に努めます。",
-    "kind": "バリュー",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
    }
   ],
   "by": "rule",
@@ -78,27 +70,6 @@
  },
  "check": {
   "society": {
-   "v": "none",
-   "facts": []
-  },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "7.4%",
-     "avg": "32.1%",
-     "pos": 15,
-     "n": 142,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
-  "grow": {
    "v": "none",
    "facts": []
   }

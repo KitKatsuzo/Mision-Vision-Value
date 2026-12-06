@@ -23,16 +23,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "に見合う人材の最適配分",
-    "kind": "ミッション",
-    "themes": [
-     "grow"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YJSY",
   "end": "2026-03-31"
@@ -68,10 +60,5 @@
    "avg": 51.7
   }
  },
- "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

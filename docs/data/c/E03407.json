@@ -28,16 +28,8 @@
   ]
  },
  "mvv": {
-  "words": [
-   {
-    "text": "を活用するための環境整備の促進",
-    "kind": "バリュー",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YBQC",
   "end": "2026-03-31"
@@ -80,10 +72,5 @@
    "avg": 41.8
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

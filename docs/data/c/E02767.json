@@ -34,13 +34,6 @@
     "text": "事業利益",
     "kind": "ビジョン",
     "themes": []
-   },
-   {
-    "text": "親会社利益成長率",
-    "kind": "ビジョン",
-    "themes": [
-     "grow"
-    ]
    }
   ],
   "by": "rule",
@@ -86,10 +79,5 @@
    "avg": 41.8
   }
  },
- "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

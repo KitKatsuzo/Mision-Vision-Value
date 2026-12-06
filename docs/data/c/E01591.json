@@ -24,16 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "を社会と共有しながら、法令",
-    "kind": "バリュー",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100XU3R",
   "end": "2025-12-31"
@@ -76,10 +68,5 @@
    "avg": 237.8
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

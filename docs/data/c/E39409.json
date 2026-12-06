@@ -38,37 +38,11 @@
     ]
    },
    {
-    "text": "チャレンジ",
-    "kind": "ミッション",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "スピード",
-    "kind": "ミッション",
-    "themes": [
-     "speed"
-    ]
-   },
-   {
-    "text": "チームワーク",
-    "kind": "ミッション",
-    "themes": [
-     "team"
-    ]
-   },
-   {
     "text": "尊重・信頼",
     "kind": "ミッション",
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "プロフェッショナル",
-    "kind": "行動指針",
-    "themes": []
    }
   ],
   "by": "rule",
@@ -116,31 +90,6 @@
  },
  "check": {
   "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "176.7%",
-     "avg": "483%",
-     "pos": 87,
-     "n": 605,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    }
-   ]
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
-  },
-  "team": {
    "v": "hard",
    "facts": []
   }

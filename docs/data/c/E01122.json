@@ -31,18 +31,6 @@
     "themes": []
    },
    {
-    "text": "チャレンジ",
-    "kind": "バリュー",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "私たちの価値観",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "One Team with Diversity",
     "kind": "バリュー",
     "themes": []
@@ -96,23 +84,5 @@
    "avg": 22.4
   }
  },
- "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "21.3%",
-     "avg": "22.4%",
-     "pos": 50,
-     "n": 51,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
-  }
- }
+ "check": {}
 }

@@ -46,20 +46,6 @@
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "環境ビジョン2050",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "環境計画2030",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
    }
   ],
   "by": "rule",
@@ -108,10 +94,6 @@
  "check": {
   "sincere": {
    "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
    "facts": []
   }
  }

@@ -26,23 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "パーパス",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "Ｅａｔ＆チャレンジ2030",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "サステナビリティ",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
     "text": "Ｅａｔ＋＆の幸せ",
     "kind": "ビジョン",
     "themes": [
@@ -101,23 +84,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "31%",
-     "avg": "30.3%",
-     "pos": 67,
-     "n": 125,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 1
-    }
-   ]
-  },
   "care": {
    "v": "gap",
    "facts": [

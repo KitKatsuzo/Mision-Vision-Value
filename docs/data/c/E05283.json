@@ -24,16 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "環境方針",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YFPF",
   "end": "2026-03-31"
@@ -76,10 +68,5 @@
    "avg": 483.0
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

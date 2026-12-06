@@ -29,14 +29,6 @@
     "text": "美しさを拓く。",
     "kind": "経営理念",
     "themes": []
-   },
-   {
-    "text": "の違いに対応し、地域の美容産業の発展に貢献します。",
-    "kind": "バリュー",
-    "themes": [
-     "diverse",
-     "society"
-    ]
    }
   ],
   "by": "rule",
@@ -82,39 +74,5 @@
    "avg": 30.5
   }
  },
- "check": {
-  "diverse": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "14.7%",
-     "avg": "9.9%",
-     "pos": 81,
-     "n": 177,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "58.8%",
-     "avg": "78.6%",
-     "pos": 16,
-     "n": 171,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

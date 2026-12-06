@@ -43,29 +43,9 @@
     "themes": []
    },
    {
-    "text": "環境基本方針",
-    "kind": "行動指針",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "2024事業計画",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
     "text": "ポートフォリオ経営の強化",
     "kind": "ミッション",
     "themes": []
-   },
-   {
-    "text": "三菱重工グループ安全・健康方針",
-    "kind": "行動指針",
-    "themes": [
-     "care",
-     "sincere"
-    ]
    }
   ],
   "by": "rule",
@@ -114,39 +94,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "18.5年",
-     "avg": "15.5年",
-     "pos": 80,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,072万円",
-     "avg": "728万円",
-     "pos": 99,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

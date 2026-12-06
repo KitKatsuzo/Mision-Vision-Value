@@ -24,17 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "顧客生涯価値）の最大化を図るとともに、広告にとどまらない収益機会の拡大を目指していきます。",
-    "kind": "バリュー",
-    "themes": [
-     "sincere",
-     "team"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YBXD",
   "end": "2026-03-31"
@@ -77,14 +68,5 @@
    "avg": 483.0
   }
  },
- "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

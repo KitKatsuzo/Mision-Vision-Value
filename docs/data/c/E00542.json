@@ -24,21 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "Big VISION 2030",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "環境に関する全社方針",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YDBM",
   "end": "2026-03-31"
@@ -81,10 +68,5 @@
    "avg": 22.4
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

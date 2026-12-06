@@ -34,14 +34,6 @@
     "text": "ゆたかなくらし",
     "kind": "経営理念",
     "themes": []
-   },
-   {
-    "text": "Vision 2030 NEXT 神奈中～地域価値創造型企業にむけて～",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge",
-     "society"
-    ]
    }
   ],
   "by": "rule",
@@ -87,27 +79,5 @@
    "avg": 32.7
   }
  },
- "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "29.7%",
-     "avg": "32.7%",
-     "pos": 58,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

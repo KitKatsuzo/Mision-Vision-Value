@@ -46,18 +46,6 @@
     "themes": []
    },
    {
-    "text": "サステナビリティ基本方針",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "ダイバーシティ方針",
-    "kind": "経営理念",
-    "themes": [
-     "diverse"
-    ]
-   },
-   {
     "text": "最適システムの提供",
     "kind": "経営理念",
     "themes": []
@@ -114,35 +102,6 @@
   }
  },
  "check": {
-  "diverse": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "1%",
-     "avg": "3.9%",
-     "pos": 10,
-     "n": 30,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "86.2%",
-     "avg": "65.7%",
-     "pos": 73,
-     "n": 31,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "care": {
    "v": "match",
    "facts": [

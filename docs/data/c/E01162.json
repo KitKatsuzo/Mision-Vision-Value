@@ -30,24 +30,10 @@
  "mvv": {
   "words": [
    {
-    "text": "Vision 2030：先端素材とソリューションで持続可能な社会の実現に貢献する",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "信頼の絆",
     "kind": "経営理念",
     "themes": [
      "sincere"
-    ]
-   },
-   {
-    "text": "スピード",
-    "kind": "行動指針",
-    "themes": [
-     "speed"
     ]
    },
    {
@@ -102,16 +88,12 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "speed": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

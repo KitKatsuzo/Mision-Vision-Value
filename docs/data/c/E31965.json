@@ -40,11 +40,6 @@
     "themes": []
    },
    {
-    "text": "Milestone2030",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
     "text": "Act now, Think big",
     "kind": "バリュー",
     "themes": []
@@ -53,28 +48,6 @@
     "text": "Open and Flat for breakthrough",
     "kind": "バリュー",
     "themes": []
-   },
-   {
-    "text": "を個人として大切に感じる人材が増えず、また認知も広まらずに関心を失う",
-    "kind": "ミッション",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "が揃わず、重要な意思決定と実行を担える人材が枯渇する",
-    "kind": "バリュー",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "を個人として大切に感じる人材が集まり、また社会に必要とされる認知が広まって当社",
-    "kind": "ミッション",
-    "themes": [
-     "grow",
-     "society"
-    ]
    }
   ],
   "by": "rule",
@@ -120,14 +93,5 @@
    "avg": 483.0
   }
  },
- "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }
