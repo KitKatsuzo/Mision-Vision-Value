@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "知は社会の礎である",
-    "kind": "バリュー",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "知の生成と流通に革新をもたらす企業集団となる",
     "kind": "ビジョン",
     "themes": [
@@ -59,42 +52,38 @@
    "pos": 67,
    "n": 312,
    "top": 33,
-   "avg": 5770638.0
+   "avg": 5458901.5
   },
   "tenure": {
    "value": 6.85,
    "pos": 22,
    "n": 312,
    "top": 78,
-   "avg": 11.3
+   "avg": 10.9
   },
   "female_mgr": {
    "value": 33.3,
    "pos": 88,
    "n": 289,
    "top": 12,
-   "avg": 16.1
+   "avg": 12.5
   },
   "male_leave": {
    "value": 85.7,
    "pos": 64,
    "n": 266,
    "top": 36,
-   "avg": 65.8
+   "avg": 75.0
   },
   "growth": {
    "value": 6.1,
    "pos": 23,
    "n": 314,
    "top": 77,
-   "avg": 56.5
+   "avg": 33.3
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -103,7 +92,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "6.1%",
-     "avg": "56.5%",
+     "avg": "33.3%",
      "pos": 23,
      "n": 314,
      "src": "有価証券報告書",
@@ -111,6 +100,10 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

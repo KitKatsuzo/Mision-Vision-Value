@@ -23,14 +23,6 @@
  "mvv": {
   "words": [
    {
-    "text": "Try ＆ Discover（挑戦と発見）による価値の創造を通じて、人と社会に貢献する",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
     "text": "“Try & Discover”を、ひとつの力に。ひとりの安心から、社会の成長へ。",
     "kind": "ビジョン",
     "themes": [
@@ -59,24 +51,32 @@
    "pos": 21,
    "n": 15,
    "top": 79,
-   "avg": 21.8
+   "avg": 20.5
   },
   "male_leave": {
    "value": 100.0,
    "pos": 86,
    "n": 15,
    "top": 14,
-   "avg": 73.3
+   "avg": 75.0
   },
   "growth": {
    "value": 28.1,
    "pos": 18,
    "n": 12,
    "top": 82,
-   "avg": 36.2
+   "avg": 50.2
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -85,7 +85,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "28.1%",
-     "avg": "36.2%",
+     "avg": "50.2%",
      "pos": 18,
      "n": 12,
      "src": "有価証券報告書",
@@ -93,14 +93,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

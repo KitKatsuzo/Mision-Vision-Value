@@ -39,11 +39,6 @@
     "text": "価値交換性の向上",
     "kind": "ミッション",
     "themes": []
-   },
-   {
-    "text": "高度なKiru",
-    "kind": "ミッション",
-    "themes": []
    }
   ],
   "by": "rule",
@@ -56,37 +51,37 @@
   "salary": {
    "value": 18795641.0,
    "pos": 100,
-   "n": 210,
+   "n": 209,
    "top": 1,
-   "avg": 7277265.8
+   "avg": 6912000.0
   },
   "tenure": {
    "value": 10.6,
    "pos": 9,
    "n": 210,
    "top": 91,
-   "avg": 15.5
+   "avg": 15.6
   },
   "female_mgr": {
    "value": 7.4,
    "pos": 81,
    "n": 172,
    "top": 19,
-   "avg": 5.3
+   "avg": 4.0
   },
   "male_leave": {
    "value": 97.6,
    "pos": 75,
    "n": 179,
    "top": 25,
-   "avg": 77.0
+   "avg": 83.3
   },
   "growth": {
    "value": 72.2,
    "pos": 90,
    "n": 210,
    "top": 10,
-   "avg": 29.9
+   "avg": 27.0
   }
  },
  "check": {}

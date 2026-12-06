@@ -48,40 +48,33 @@
  },
  "updated": "2026-12-06",
  "bench": {
-  "salary": {
-   "value": 5247000000.0,
-   "pos": 100,
-   "n": 550,
-   "top": 1,
-   "avg": 38850768.4
-  },
   "tenure": {
    "value": 7.1,
    "pos": 56,
    "n": 550,
    "top": 44,
-   "avg": 7.5
+   "avg": 6.5
   },
   "female_mgr": {
    "value": 20.0,
    "pos": 55,
    "n": 444,
    "top": 45,
-   "avg": 22.6
+   "avg": 18.6
   },
   "male_leave": {
    "value": 68.4,
    "pos": 44,
    "n": 407,
    "top": 56,
-   "avg": 69.3
+   "avg": 75.0
   },
   "growth": {
    "value": 12.1,
    "pos": 22,
    "n": 555,
    "top": 78,
-   "avg": 152.0
+   "avg": 42.4
   }
  },
  "check": {
@@ -90,31 +83,19 @@
    "facts": []
   },
   "care": {
-   "v": "match",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
      "val": "7.1年",
-     "avg": "7.5年",
+     "avg": "6.5年",
      "pos": 56,
      "n": 550,
      "src": "有価証券報告書",
      "at": "2026-05-31",
      "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "524,700万円",
-     "avg": "3,885万円",
-     "pos": 100,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2026-05-31",
-     "good": 1
     }
    ]
   },

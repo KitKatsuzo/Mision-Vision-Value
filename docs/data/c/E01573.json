@@ -42,14 +42,6 @@
     "text": "Value Pioneering Path",
     "kind": "ビジョン",
     "themes": []
-   },
-   {
-    "text": "自然と人間が調和した豊かな環境",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "team"
-    ]
    }
   ],
   "by": "rule",
@@ -61,38 +53,38 @@
  "bench": {
   "salary": {
    "value": 10017000.0,
-   "pos": 97,
-   "n": 210,
-   "top": 3,
-   "avg": 7277265.8
+   "pos": 98,
+   "n": 209,
+   "top": 2,
+   "avg": 6912000.0
   },
   "tenure": {
    "value": 16.0,
    "pos": 56,
    "n": 210,
    "top": 44,
-   "avg": 15.5
+   "avg": 15.6
   },
   "female_mgr": {
    "value": 5.8,
    "pos": 72,
    "n": 172,
    "top": 28,
-   "avg": 5.3
+   "avg": 4.0
   },
   "male_leave": {
    "value": 78.7,
    "pos": 43,
    "n": 179,
    "top": 57,
-   "avg": 77.0
+   "avg": 83.3
   },
   "growth": {
    "value": 39.8,
    "pos": 71,
    "n": 210,
    "top": 29,
-   "avg": 29.9
+   "avg": 27.0
   }
  },
  "check": {
@@ -104,7 +96,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "39.8%",
-     "avg": "29.9%",
+     "avg": "27%",
      "pos": 71,
      "n": 210,
      "src": "有価証券報告書",
@@ -115,10 +107,6 @@
   },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

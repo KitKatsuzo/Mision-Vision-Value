@@ -32,40 +32,33 @@
  },
  "updated": "2026-12-06",
  "bench": {
-  "salary": {
-   "value": 6672000000.0,
-   "pos": 100,
-   "n": 550,
-   "top": 1,
-   "avg": 38850768.4
-  },
   "tenure": {
    "value": 6.4,
    "pos": 49,
    "n": 550,
    "top": 51,
-   "avg": 7.5
+   "avg": 6.5
   },
   "female_mgr": {
    "value": 62.5,
    "pos": 96,
    "n": 444,
    "top": 4,
-   "avg": 22.6
+   "avg": 18.6
   },
   "male_leave": {
    "value": 66.7,
    "pos": 40,
    "n": 407,
    "top": 60,
-   "avg": 69.3
+   "avg": 75.0
   },
   "growth": {
    "value": 57.7,
    "pos": 60,
    "n": 555,
    "top": 40,
-   "avg": 152.0
+   "avg": 42.4
   }
  },
  "check": {}

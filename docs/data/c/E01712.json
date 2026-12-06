@@ -65,14 +65,6 @@
      "challenge",
      "society"
     ]
-   },
-   {
-    "text": "未来と調和するトータル",
-    "kind": "ビジョン",
-    "themes": [
-     "society",
-     "team"
-    ]
    }
   ],
   "by": "rule",
@@ -85,37 +77,37 @@
   "salary": {
    "value": 7192860.0,
    "pos": 63,
-   "n": 210,
+   "n": 209,
    "top": 37,
-   "avg": 7277265.8
+   "avg": 6912000.0
   },
   "tenure": {
    "value": 13.2,
    "pos": 22,
    "n": 210,
    "top": 78,
-   "avg": 15.5
+   "avg": 15.6
   },
   "female_mgr": {
    "value": 4.4,
    "pos": 57,
    "n": 172,
    "top": 43,
-   "avg": 5.3
+   "avg": 4.0
   },
   "male_leave": {
    "value": 88.2,
    "pos": 63,
    "n": 179,
    "top": 37,
-   "avg": 77.0
+   "avg": 83.3
   },
   "growth": {
    "value": 4.3,
    "pos": 20,
    "n": 210,
    "top": 80,
-   "avg": 29.9
+   "avg": 27.0
   }
  },
  "check": {
@@ -127,7 +119,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "4.3%",
-     "avg": "29.9%",
+     "avg": "27%",
      "pos": 20,
      "n": 210,
      "src": "有価証券報告書",

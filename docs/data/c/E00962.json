@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "輪と和を通じて、より大きく社会に貢献する",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "team"
-    ]
-   },
-   {
     "text": "株主、社員、地域、歴史・文化、環境",
     "kind": "経営理念",
     "themes": [
@@ -94,46 +86,38 @@
    "pos": 45,
    "n": 81,
    "top": 55,
-   "avg": 8547612.8
+   "avg": 8292000.0
   },
   "tenure": {
    "value": 18.2,
    "pos": 94,
    "n": 81,
    "top": 6,
-   "avg": 9.8
+   "avg": 9.6
   },
   "female_mgr": {
    "value": 7.1,
    "pos": 0,
    "n": 46,
    "top": 100,
-   "avg": 17.6
+   "avg": 16.8
   },
   "male_leave": {
    "value": 71.9,
    "pos": 21,
    "n": 40,
    "top": 79,
-   "avg": 83.3
+   "avg": 88.2
   },
   "growth": {
    "value": 49.0,
    "pos": 66,
    "n": 63,
    "top": 34,
-   "avg": 86.9
+   "avg": 25.1
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "care": {
    "v": "match",
    "facts": [
@@ -142,7 +126,7 @@
      "k": "平均勤続年数",
      "item": "tenure",
      "val": "18.2年",
-     "avg": "9.8年",
+     "avg": "9.6年",
      "pos": 94,
      "n": 81,
      "src": "有価証券報告書",
@@ -154,7 +138,7 @@
      "k": "平均年間給与",
      "item": "salary",
      "val": "798万円",
-     "avg": "855万円",
+     "avg": "829万円",
      "pos": 45,
      "n": 81,
      "src": "有価証券報告書",
@@ -162,6 +146,14 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   },
   "grow": {
    "v": "none",

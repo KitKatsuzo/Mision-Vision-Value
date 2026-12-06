@@ -26,23 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "みんなで良くなろう",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "誠実に事に当たろう",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "積極的にやろう",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
     "text": "私たちは事業活動を通じて人の心を豊かにするとともに、持続可能な社会の実現に貢献します。",
     "kind": "行動指針",
     "themes": [
@@ -80,50 +63,50 @@
  "bench": {
   "salary": {
    "value": 7436185.0,
-   "pos": 71,
-   "n": 210,
-   "top": 29,
-   "avg": 7277265.8
+   "pos": 72,
+   "n": 209,
+   "top": 28,
+   "avg": 6912000.0
   },
   "tenure": {
    "value": 17.2,
    "pos": 69,
    "n": 210,
    "top": 31,
-   "avg": 15.5
+   "avg": 15.6
   },
   "female_mgr": {
    "value": 5.3,
    "pos": 68,
    "n": 172,
    "top": 32,
-   "avg": 5.3
+   "avg": 4.0
   },
   "male_leave": {
    "value": 77.7,
    "pos": 41,
    "n": 179,
    "top": 59,
-   "avg": 77.0
+   "avg": 83.3
   },
   "growth": {
    "value": 30.8,
    "pos": 58,
    "n": 210,
    "top": 42,
-   "avg": 29.9
+   "avg": 27.0
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
   "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
    "v": "hard",
    "facts": []
   }

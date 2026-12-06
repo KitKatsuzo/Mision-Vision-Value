@@ -44,16 +44,6 @@
     "themes": []
    },
    {
-    "text": "LAND",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "Customer",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "Reliable",
     "kind": "ビジョン",
     "themes": []
@@ -77,37 +67,37 @@
   "salary": {
    "value": 7744000.0,
    "pos": 77,
-   "n": 210,
+   "n": 209,
    "top": 23,
-   "avg": 7277265.8
+   "avg": 6912000.0
   },
   "tenure": {
    "value": 15.2,
    "pos": 45,
    "n": 210,
    "top": 55,
-   "avg": 15.5
+   "avg": 15.6
   },
   "female_mgr": {
    "value": 3.0,
    "pos": 36,
    "n": 172,
    "top": 64,
-   "avg": 5.3
+   "avg": 4.0
   },
   "male_leave": {
    "value": 53.0,
    "pos": 13,
    "n": 179,
    "top": 87,
-   "avg": 77.0
+   "avg": 83.3
   },
   "growth": {
    "value": 37.1,
    "pos": 68,
    "n": 210,
    "top": 32,
-   "avg": 29.9
+   "avg": 27.0
   }
  },
  "check": {
@@ -127,7 +117,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "37.1%",
-     "avg": "29.9%",
+     "avg": "27%",
      "pos": 68,
      "n": 210,
      "src": "有価証券報告書",

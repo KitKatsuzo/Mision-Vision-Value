@@ -138,13 +138,17 @@
  ],
  "years": 5,
  "model": "gemini-flash-latest",
- "words": 8779,
+ "words": 8490,
  "gbiz": false,
  "ai": {
-  "ok": 1,
-  "fail": 1,
+  "ok": 2,
+  "fail": 15,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"Y",
   "errors": [
+   [
+    "The read operation timed out",
+    14
+   ],
    [
     "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"Y",
     1
@@ -152,9 +156,9 @@
   ]
  },
  "mvv": {
-  "ai": 4,
+  "ai": 5,
   "none": 114,
   "fail": 504,
-  "rule": 3155
+  "rule": 3154
  }
 }
