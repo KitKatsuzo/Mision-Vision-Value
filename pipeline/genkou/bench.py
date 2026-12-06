@@ -1,4 +1,5 @@
 """業界の中での位置：東証33業種（EDINETの提出者業種）ごとに、各項目の位置を出す。"""
+import statistics
 
 # (表示名, 良い方向, 単位)
 ITEMS = {
@@ -21,6 +22,18 @@ def growth(hist):
     return round((r[0] / r[old] - 1) * 100, 1)
 
 
+def clean(k, v):
+    """ありえない値を直す・除く。年収は千円単位のものを円に直し、200万円未満・3,000万円超は取り違えとして除く。"""
+    if not isinstance(v, (int, float)):
+        return None
+    if k == 'salary':
+        if 2000 <= v <= 30000:
+            v = v * 1000
+        if not 2_000_000 <= v <= 30_000_000:
+            return None
+    return v
+
+
 def compute(companies):
     """companies: [{'edinet','industry','metrics':{...}}] → {edinet: {item: {'value','pos','n','top'}}}"""
     by_ind = {}
@@ -29,9 +42,11 @@ def compute(companies):
     out = {c['edinet']: {} for c in companies}
     for ind, cs in by_ind.items():
         for k, (_, d, _) in ITEMS.items():
-            vals = [(c['edinet'], c['metrics'].get(k)) for c in cs if isinstance(c['metrics'].get(k), (int, float))]
+            vals = [(c['edinet'], clean(k, c['metrics'].get(k))) for c in cs]
+            vals = [(e, v) for e, v in vals if v is not None]
             n = len(vals)
-            avg = round(sum(v for _, v in vals) / n, 1) if n >= MIN_N else None
+            # 比べる基準は平均ではなく中央値（外れ値に引っぱられないように）。キー名は 'avg' のまま
+            avg = round(statistics.median(v for _, v in vals), 1) if n >= MIN_N else None
             for e, v in vals:
                 if n < MIN_N:
                     out[e][k] = {'value': v, 'n': n}

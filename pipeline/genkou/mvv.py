@@ -167,6 +167,17 @@ def ask_ai(cfg, company, blk):
     return ai.ask(cfg, prompt, max_tokens=1500).get('words') or []
 
 
+def dedupe(words):
+    """片方がもう片方に含まれる似た言葉は、長いほう（括弧の補足を除いて比べる）を残して1つにする。"""
+    core = [squash(re.sub(r'[（(][^）)]*[）)]', '', w['text'])) for w in words]
+    out = []
+    for i, w in enumerate(words):
+        if any(j != i and core[i] and core[i] in core[j] and (len(core[j]) > len(core[i]) or j < i) for j in range(len(words))):
+            continue
+        out.append(w)
+    return out
+
+
 def verify(words, full):
     """原文に一字一句ある言葉だけを残す。"""
     f, out, seen = squash(full), [], set()
@@ -179,7 +190,7 @@ def verify(words, full):
         kind = w.get('kind') if w.get('kind') in KINDS else 'その他'
         ths = [x for x in (w.get('themes') or []) if x in THEMES][:2] or themes_of(t)[:2]
         out.append({'text': t, 'kind': kind, 'themes': ths})
-    return out[:MAX]
+    return dedupe(out)[:MAX]
 
 
 VERSION = 2  # 抜き出し方を変えたら上げる（古い版の会社は読み直す）

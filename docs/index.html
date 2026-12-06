@@ -392,12 +392,12 @@ async function renderCo(e){
     <h2 id="s4">第4【業界の中での位置】</h2>
     <p>同業（${esc(r.industry)}の上場企業）の中での位置は次のとおりである。</p>
     <p class="unit">（${per(end)}）</p>
-    <div class="tw"><table class="t"><thead><tr><th>指標</th><th>当社</th><th>同業平均</th><th>同業内の位置</th><th style="min-width:140px">比較（赤線＝同業平均）</th></tr></thead><tbody>
+    <div class="tw"><table class="t"><thead><tr><th>指標</th><th>当社</th><th>同業の中央値</th><th>同業内の位置</th><th style="min-width:140px">比較（赤線＝同業の中央値）</th></tr></thead><tbody>
     ${Object.keys(ITEMS).filter(k=>(r.bench||{})[k]).map(k=>{const b=r.bench[k];const [n,dir]=ITEMS[k];const mx=Math.max(b.value,b.avg||0)*1.2||1;const cls=b.pos==null?'':b.pos>=60?'got':b.pos<=30?'bad':'';
       return `<tr><td class="k">${n}${dir==='down'?'<br><span style="font-size:11px">（低いほど良い）</span>':''}</td><td class="n ${cls}">${fmt(k,b.value)}</td><td class="n">${fmt(k,b.avg)}</td><td class="c">${b.pos==null?`比べる会社が少ない（${b.n}社）`:posTxt(b.pos)+`<br><span style="font-size:11px">${b.n}社中</span>`}</td>
-      <td>${b.avg!=null?`<div class="bar" role="img" aria-label="当社 ${fmt(k,b.value)}、同業平均 ${fmt(k,b.avg)}"><i style="width:${b.value/mx*100}%"></i><u style="left:${b.avg/mx*100}%"></u></div>`:''}</td></tr>`}).join('')||'<tr><td colspan="5">該当事項はありません。</td></tr>'}
+      <td>${b.avg!=null?`<div class="bar" role="img" aria-label="当社 ${fmt(k,b.value)}、同業の中央値 ${fmt(k,b.avg)}"><i style="width:${b.value/mx*100}%"></i><u style="left:${b.avg/mx*100}%"></u></div>`:''}</td></tr>`}).join('')||'<tr><td colspan="5">該当事項はありません。</td></tr>'}
     </tbody></table></div>
-    <div class="note"><div>（注）1．出典：有価証券報告書「従業員の状況」「経営指標等の推移」、残業時間と有給休暇の取得率は職場情報（gBizINFO）。</div><div>　　2．同業内の位置は、同じ業種の上場企業のうち、当社より良い会社の割合から出している。</div></div>
+    <div class="note"><div>（注）1．出典：有価証券報告書「従業員の状況」「経営指標等の推移」、残業時間と有給休暇の取得率は職場情報（gBizINFO）。</div><div>　　2．同業内の位置は、同じ業種の上場企業のうち、当社より良い会社の割合から出している。同業の中央値は、同じ業種の会社を並べたときの真ん中の値（平均は一部の極端な会社に引っぱられるため使っていない）。</div></div>
 
     <h2 id="s5">第5【面接と志望動機】</h2>
     <h3>1【面接で確かめること】</h3>
@@ -428,7 +428,7 @@ function caseDoc(r,t,n,mine,ws,ps){
   if(x.v==='none')return head+`<h4>(1) 確かめた事実</h4><p>このテーマを確かめる数字や約束を、有価証券報告書にも職場情報にも見つけられなかった。</p>`+judge('第5「面接と志望動機」を参照（提供を求める文面あり）');
   const g=x.facts.filter(f=>f.good>0).length,b=x.facts.filter(f=>f.good<0).length;
   return head+`<h4>(1) 確かめた事実</h4>
-    <div class="tw"><table class="t"><thead><tr><th>項目</th><th>当社</th><th>同業平均・判定</th><th>評価</th><th>出典・時点</th></tr></thead><tbody>
+    <div class="tw"><table class="t"><thead><tr><th>項目</th><th>当社</th><th>同業の中央値・判定</th><th>評価</th><th>出典・時点</th></tr></thead><tbody>
     ${x.facts.map(f=>f.kind==='promise'?`<tr><td>約束「${esc(f.k)}」</td><td class="c">―</td><td class="c ${PV[f.val][1]}">${PV[f.val][0]}</td><td class="c">${f.good>0?'良い':f.good<0?'悪い':'―'}</td><td>${esc(f.src)}<br>${per(f.at)}</td></tr>`
       :`<tr><td>${esc(f.k)}</td><td class="n hit">${esc(f.val)}</td><td class="c">${esc(f.avg||'―')}<br><span style="font-size:11px">${posTxt(f.pos)}</span></td><td class="c">${f.good>0?'良い':f.good<0?'悪い':'並み'}</td><td>${esc(f.src)}<br>${per(f.at)}</td></tr>`).join('')}
     </tbody></table></div>

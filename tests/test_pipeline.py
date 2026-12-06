@@ -253,6 +253,15 @@ def test_all():
         for t in ['どこにもないモノをつくる', 'もっと、面白く', '和衷協力', '論語と算盤', 'サステナグロースカンパニー（持続的成長企業）',
                   'Introduction LOOP 人と企業の成長が循環する社会へ', 'ユアテックはお客さまの心ゆたかな価値の創造に協力し、社会の発展に貢献します。']:
             assert mvv.is_word(t), t
+        # 似た言葉は1つにまとめる（括弧の補足を除いて、含まれるほうを落とす）
+        got = [w['text'] for w in mvv.dedupe([{'text': 'サステナグロースカンパニーをもっと。'}, {'text': 'サステナグロースカンパニー（持続的成長企業）'}, {'text': '挑戦'}, {'text': '挑戦'}])]
+        assert got == ['サステナグロースカンパニーをもっと。', '挑戦'], got
+        # 年収の取り違えを直す・除く。比べる基準は中央値
+        from genkou import bench
+        assert [bench.clean('salary', v) for v in [4950, 5247000000, 7390000, 1500000]] == [4950000, None, 7390000, None]
+        cs = [{'edinet': f'X{i}', 'industry': '業', 'metrics': {'salary': v}} for i, v in enumerate([5e6, 6e6, 7e6, 8e6, 9e6, 6.5e9])]
+        b = bench.compute(cs)
+        assert 'salary' not in b['X5'] and b['X0']['salary']['avg'] == 7000000 and b['X0']['salary']['n'] == 5, b
         # ビジョンはサステナビリティの部分からも探す
         assert 'グループビジョン' in mvv.block([{'label': '経営方針、経営環境及び対処すべき課題等', 'text': '業績は堅調でした。'},
                                                {'label': 'サステナビリティに関する考え方及び取組', 'text': '当社のグループビジョン「総合Xコンサルティンググループ」の実現'}])

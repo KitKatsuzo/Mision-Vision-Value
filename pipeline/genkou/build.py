@@ -180,7 +180,7 @@ def main(argv=None):
         r['bench'] = b
         mv = r.get('mvv') or {}
         if mv.get('words'):  # 理念ではない言葉を落とす（読み直さずに、今あるものにも当てる）
-            mv['words'] = [w for w in mv['words'] if mvv.is_word(w['text'])]
+            mv['words'] = mvv.dedupe([w for w in mv['words'] if mvv.is_word(w['text'])])
             if not mv['words'] and mv.get('by') in ('ai', 'rule'):
                 mv['by'] = 'fail'  # 次の回にAIで読み直す
         r['check'] = check.company(r)
