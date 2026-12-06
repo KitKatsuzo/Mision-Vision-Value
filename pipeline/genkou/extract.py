@@ -11,10 +11,16 @@ METRICS = {
     'age': (r'AverageAgeYears.*Employees', 'employee'),
     'employees': (r'^NumberOfEmployees$', 'employee'),
     'female_mgr': (r'RatioOfFemaleEmployeesInManagerialPositions', 'ratio'),
-    'male_leave': (r'RateOfMaleEmployeesTakingChildcareLeave', 'ratio'),
+    'male_leave': (r'(?=.*(Ratio|Rate|Percentage|Proportion))(?=.*Male)(?=.*Childcare)', 'ratio'),
     'wage_gap': (r'DifferenceInWagesBetweenMaleAndFemaleEmployeesAllWorkers', 'ratio'),
     'roe': (r'RateOfReturnOnEquity.*SummaryOfBusinessResults', 'summary'),
     'equity_ratio': (r'EquityToAssetRatio.*SummaryOfBusinessResults', 'summary'),
+}
+# 要素IDで見つからないときは、項目名でも探す
+NAMES = {
+    'male_leave': r'男性.*育児休業.*(率|割合)',
+    'female_mgr': r'管理職に占める女性',
+    'wage_gap': r'男女の賃金の差異.*全労働者',
 }
 REVENUE_ID = re.compile(r'SummaryOfBusinessResults')
 REVENUE_NAME = re.compile(r'^(売上高|営業収益|売上収益|経常収益|営業収入|収益合計)')
@@ -73,7 +79,7 @@ def extract(zip_bytes):
         y = _year(r['ctx'])
         nonc = 'NonConsolidated' in r['ctx']
         for key, (pat, kind) in METRICS.items():
-            if not re.search(pat, r['id']):
+            if not re.search(pat, r['id']) and not (key in NAMES and re.search(NAMES[key], r['name'])):
                 continue
             v = num(r['value'])
             if v is None or y is None:

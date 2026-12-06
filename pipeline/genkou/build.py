@@ -14,6 +14,7 @@
   ONLY               テスト用：EDINETコードをカンマ区切りで指定すると、その会社だけ
 """
 import argparse
+import collections
 import datetime as dt
 import json
 import os
@@ -51,6 +52,7 @@ def main(argv=None):
     if not key:
         raise SystemExit('EDINET_API_KEY が設定されていません')
     aicfg = ai.config()
+    ai.reset()
     gtoken = os.environ.get('GBIZ_TOKEN') or ''
     years = int(os.environ.get('YEARS') or 5)
     max_ai = int(os.environ.get('MAX_AI_COMPANIES') or 300)
@@ -92,8 +94,10 @@ def main(argv=None):
             continue
         le = ends[-1]
         doc_id, sub = docs[e][le]
-        want_ai = aicfg and (rec or {}).get('mvv', {}).get('by') == 'rule' and mvv_ai < max_ai
-        if rec and rec.get('latest', {}).get('doc') == doc_id and 'mvv' in rec and not want_ai:
+        old = (rec or {}).get('mvv') or {}
+        want_ai = aicfg and not ai.STATS['stopped'] and old.get('by') in ('rule', 'fail') and mvv_ai < max_ai
+        outdated = old.get('v') != mvv.VERSION  # 抜き出し方が変わった会社は読み直す
+        if rec and rec.get('latest', {}).get('doc') == doc_id and not outdated and not want_ai:
             rec.update({k: c[k] for k in ('name', 'kana', 'industry', 'sec', 'jcn')})
             recs[e] = rec
             continue
@@ -108,7 +112,7 @@ def main(argv=None):
             if rec:
                 recs[e] = rec
             continue
-        use_ai = aicfg if aicfg and mvv_ai < max_ai else None
+        use_ai = aicfg if aicfg and mvv_ai < max_ai and not ai.STATS['stopped'] else None
         mv = mvv.extract(x['texts'], c['name'], use_ai)
         mvv_ai += 1 if use_ai else 0
         mv.update({'doc': doc_id, 'end': le})
@@ -122,7 +126,7 @@ def main(argv=None):
                'flags': extract.flags(x['texts']), 'mvv': mv, 'updated': today.isoformat()}
         recs[e] = rec
         jsave(path, rec)
-    log('数値をそろえた会社', len(recs), '／理念をAIで読んだ会社', mvv_ai)
+    log('数値をそろえた会社', len(recs), '／理念をAIで読もうとした会社', mvv_ai, '／AI', ai.summary())
 
     # 4. 約束の追跡（AI）：まだの会社、または新しい報告書が出た会社から
     todo = []
@@ -136,7 +140,7 @@ def main(argv=None):
     todo.sort()
     done_ai = 0
     for _, e, ends, dkey in todo:
-        if not aicfg or done_ai >= max_ai or time.time() > deadline - 15 * 60:
+        if not aicfg or ai.STATS['stopped'] or done_ai >= max_ai or time.time() > deadline - 15 * 60:
             break
         rec = recs[e]
         try:
@@ -156,6 +160,7 @@ def main(argv=None):
             ps, vs = promises.judge(got, periods, series)
         except Exception as err:
             log('約束の追跡に失敗', e, err)
+            done_ai += 1  # 失敗も1回と数える（失敗が続いても時間を使い切らないように）
             continue
         rec['history'] = {
             'docs_key': dkey, 'periods': [{'end': p['end'], 'doc': p['doc']} for p in periods],
@@ -196,7 +201,8 @@ def main(argv=None):
     jsave(os.path.join(a.out, 'meta.json'), {
         'built': today.isoformat(), 'companies': len(rows), 'tracked': sum(1 for r in rows if r['kept'] is not None),
         'industries': sorted(inds.items(), key=lambda x: -x[1]), 'years': years, 'model': aicfg['model'] if aicfg else None, 'words': len(words),
-        'gbiz': bool(gtoken),
+        'gbiz': bool(gtoken), 'ai': ai.summary(),
+        'mvv': dict(collections.Counter(((r.get('mvv') or {}).get('by') or 'none') for r in recs.values())),
     })
     jsave(gkeys_path, sorted(gkeys))
     # 消えた会社（上場廃止など）のファイルは残す（過去の記録として）

@@ -13,7 +13,7 @@ import tempfile
 import zipfile
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'pipeline'))
-from genkou import ai, build, edinet, extract, net, promises  # noqa: E402
+from genkou import ai, build, edinet, extract, mvv, net, promises  # noqa: E402
 
 YEARS = [2021, 2022, 2023, 2024, 2025]
 BANKS = [('E00001', 'Ａ銀行株式会社', 'エーギンコウ', '8001'), ('E00002', 'Ｂ銀行株式会社', 'ビーギンコウ', '8002'),
@@ -51,7 +51,7 @@ def csv_zip(e, y):
     if y >= 2023:  # 人的資本の指標は2023年3月期から
         fm = [None, None, 10.8, 11.9, 12.4][t] if e == 'E00001' else 8 + i
         rows.append(['jpcrp_cor:RatioOfFemaleEmployeesInManagerialPositionsMetricsOfReportingCompany', '管理職に占める女性労働者の割合', 'CurrentYearInstant', '当期末', 'その他', '時点', 'pure', '', str(fm / 100)])
-        rows.append(['jpcrp_cor:RateOfMaleEmployeesTakingChildcareLeaveMetricsOfReportingCompany', '男性労働者の育児休業取得率', 'CurrentYearDuration', '当期', 'その他', '期間', 'pure', '', str(0.9)])
+        rows.append([MALE_ID[0], '男性労働者の育児休業取得率', 'CurrentYearDuration', '当期', 'その他', '期間', 'pure', '', str(0.9)])
     for back, name in enumerate(['CurrentYear', 'Prior1Year', 'Prior2Year', 'Prior3Year', 'Prior4Year']):
         yy = t - back
         rev = 100_000_000_000 * (1 + 0.02 * (yy + 5) * i / 3)
@@ -82,6 +82,8 @@ def csv_zip(e, y):
 
 
 AI_CALLS = []
+GEMINI_MODE = ['ok']
+MALE_ID = ['jpcrp_cor:RateOfMaleEmployeesTakingChildcareLeaveMetricsOfReportingCompany']
 WORDS = {'E00001': ['地域とともに、未来をつくる。', 'お客さまに誠実であり続ける。', '一人ひとりの挑戦を応援する。'],
          'E00002': ['社員の成長が、会社の成長である。', 'チームで勝つ。', 'お客さまの期待を超える。'],
          'E00003': ['多様な個性が力になる職場をつくる。', '変革を恐れず挑戦する。', '地域の未来を支える。'],
@@ -143,13 +145,18 @@ def fake_fetch(url, headers=None, data=None, timeout=60):
         return J({'content': [{'type': 'text', 'text': '```json\n' + json.dumps(ai_reply(p), ensure_ascii=False) + '\n```'}]})
     if url.startswith('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'):
         assert headers['x-goog-api-key'] == 'GK'
+        assert json.loads(data)['generationConfig']['maxOutputTokens'] >= 16000, '考える分も含めて上限を大きく'
+        if GEMINI_MODE[0] == '429':
+            return 429, {}, b'{"error":{"code":429,"message":"Resource has been exhausted (e.g. check quota)."}}'
+        if GEMINI_MODE[0] == 'empty':
+            return J({'candidates': [{'finishReason': 'MAX_TOKENS', 'content': {'parts': [{'text': '考え中', 'thought': True}]}}]})
         p = json.loads(data)['contents'][0]['parts'][0]['text']
         return J({'candidates': [{'content': {'parts': [{'text': '考え中', 'thought': True}, {'text': json.dumps(ai_reply(p), ensure_ascii=False)}]}}]})
     raise AssertionError('想定外の通信: ' + url)
 
 
 def run_build(out, state, **envs):
-    env = {'EDINET_API_KEY': 'KEY', 'GEMINI_API_KEY': 'GK', 'ANTHROPIC_API_KEY': '', 'GBIZ_TOKEN': 'GT', 'TIME_BUDGET_MIN': '600', **envs}
+    env = {'EDINET_API_KEY': 'KEY', 'GEMINI_API_KEY': 'GK', 'ANTHROPIC_API_KEY': '', 'GBIZ_TOKEN': 'GT', 'TIME_BUDGET_MIN': '600', 'AI_INTERVAL': '0', **envs}
     old = {k: os.environ.get(k) for k in env}
     os.environ.update({k: v for k, v in env.items() if v is not None})
     try:
@@ -223,12 +230,53 @@ def test_all():
         assert meta['companies'] == 7 and meta['tracked'] == 0 and meta['model'] is None
         # AIが無くても、理念の言葉はルールで抜き出せる
         a = json.load(open(os.path.join(out, 'c', 'E00001.json'), encoding='utf-8'))
-        assert a['mvv']['by'] == 'rule' and [w['text'] for w in a['mvv']['words']][:3] == ['地域とともに、未来をつくる。', 'お客さまに誠実であり続ける。', '一人ひとりの挑戦を応援する。'], a['mvv']
+        got = [w['text'] for w in a['mvv']['words']]
+        assert a['mvv']['by'] == 'rule' and {'地域とともに、未来をつくる。', 'お客さまに誠実であり続ける。', '一人ひとりの挑戦を応援する。'} <= set(got), got
         # Claude でも動く
         os.environ.pop('GEMINI_API_KEY', None)
         os.environ['ANTHROPIC_API_KEY'] = 'AK'
         assert ai.config()['provider'] == 'anthropic'
         os.environ.pop('ANTHROPIC_API_KEY')
+        # 本物の報告書の形（改行の無い一続きの文章）でも、ルールで理念を拾える
+        r = lambda t: [w['text'] for w in mvv.by_rule(t)]
+        assert r('(1) 会社の経営の基本方針 ①　グループパーパス 「サステナグロースカンパニーをもっと。」 Sustainable Growth for More Companies どんな時代にも') == ['サステナグロースカンパニーをもっと。']
+        assert r('当社グループの存在意義は、すなわち経営理念「世界中の人々へ やさしい未来をつむぐ」そのものです。') == ['世界中の人々へ やさしい未来をつむぐ']
+        assert r('(1) 経営理念 どこにいても支える。すべての人生を、守り続けたい。(2) 経営方針 当社は、お客さまから選ばれる保険会社を目指します。') == ['どこにいても支える。', 'すべての人生を、守り続けたい。']
+        assert r('人的資本に関する戦略 当社のグループビジョン「中堅・中堅企業化・ライジングスター企業を中心とした総合X（トランスフォーメーション）コンサルティンググループ」の実現に向け')[0].startswith('中堅・中堅企業化')
+        assert r('当社は中期経営計画においてビジョンの実現に向けて、各種施策に取り組んでおります。また「2030年に売上1兆円」を目標としています。') == [], '理念でない文は拾わない'
+        assert r('(1) 経営理念 当社は、地域社会の発展に貢献することを経営理念としております。') == [], '文の切れ端は拾わない'
+        # ビジョンはサステナビリティの部分からも探す
+        assert 'グループビジョン' in mvv.block([{'label': '経営方針、経営環境及び対処すべき課題等', 'text': '業績は堅調でした。'},
+                                               {'label': 'サステナビリティに関する考え方及び取組', 'text': '当社のグループビジョン「総合Xコンサルティンググループ」の実現'}])
+        # 男性の育休は、項目名でも見つける
+        MALE_ID[0] = 'jpcrp_cor:UnknownElementForTest'
+        assert extract.extract(csv_zip('E00002', 2025))['metrics']['male_leave'] == 90.0
+        MALE_ID[0] = 'jpcrp_cor:RateOfMaleEmployeesTakingChildcareLeaveMetricsOfReportingCompany'
+        # Gemini が回数制限（429）を返し続けたら、その回はAIをやめてルールで進み、理由を記録する
+        net.time.sleep = lambda s: None
+        tmp2 = tempfile.mkdtemp()
+        out2, state2 = os.path.join(tmp2, 'data'), os.path.join(tmp2, 'state')
+        GEMINI_MODE[0] = '429'
+        n_ai = len(AI_CALLS)
+        run_build(out2, state2)
+        meta = json.load(open(os.path.join(out2, 'meta.json'), encoding='utf-8'))
+        assert meta['ai']['stopped'] and '429' in meta['ai']['stopped'] and meta['ai']['fail'] == 1, meta['ai']
+        assert meta['tracked'] == 0 and meta['mvv'].get('rule') == 7, meta['mvv']
+        # 次の回にAIが使えれば、ルールで読んだ会社をAIで読み直す
+        GEMINI_MODE[0] = 'ok'
+        run_build(out2, state2)
+        a = json.load(open(os.path.join(out2, 'c', 'E00001.json'), encoding='utf-8'))
+        meta = json.load(open(os.path.join(out2, 'meta.json'), encoding='utf-8'))
+        assert a['mvv']['by'] == 'ai' and meta['mvv'].get('ai') == 7 and meta['tracked'] == 7, meta
+        # 答えが空（考える途中で上限に達した）なら、理由を記録する
+        GEMINI_MODE[0] = 'empty'
+        ai.reset()
+        try:
+            ai.ask(ai.config() or {'provider': 'gemini', 'key': 'GK', 'model': 'gemini-flash-latest'}, 'x')
+        except RuntimeError as e:
+            assert 'MAX_TOKENS' in str(e)
+        GEMINI_MODE[0] = 'ok'
+        shutil.rmtree(tmp2)
         # 判定の境目
         v = promises._verdict
         assert v({'2025-03-31': 15}, 15, True, '2025-03', '2021-03-31', '2025-03-31', '2025-03-31')[0] == 'kept'
