@@ -73,6 +73,31 @@ def _ok(s):
             and not re.match(r'(当社|当行|当グループ|弊社)', s) and not s.endswith(('を', 'は', 'の', 'が', 'に', 'と', '、', 'で')))
 
 
+# 理念ではないものを落とす
+HEAD_ONLY = re.compile(r'^(グループ|当社|当社グループ|私たちの|わたしたちの)?(経営理念|企業理念|基本理念|グループ理念|理念体系|理念|ビジョン|ミッション|バリュー|パーパス|'
+                       r'行動指針|行動規範|経営方針|経営基本方針|基本方針|経営の基本方針|サステナビリティ基本方針|ありたい姿|めざす姿|目指す姿|社是|社訓|価値観|'
+                       r'コアバリュー|スローガン|フィロソフィー|クレド|ウェイ|存在意義|使命|長期ビジョン|中長期ビジョン|グループビジョン|グループパーパス)$', re.I)
+PLAN = re.compile(r'(19|20|２０)[0-9０-９]{2}|Vision\s?20|VISION|方針|計画|規程|規則|規定|マテリアリティ|戦略|ESG|章典|ガイドライン|ポリシー|委員会|'
+                  r'プラン$|Plan$|plan$|PLAN|プロジェクト|中計|KPI|指標|激化|低下|減少|リスク|内部統制|財務報告|コーポレート・ガバナンス|ガバナンス')
+FRAG = re.compile(r'^[(（\[［【〔<＜《「『※・\-－–a-zA-Z0-9０-９]{0,3}[)）\]］】〕>＞》.．、:：]|^[)）\]］】〕]|※|^(及び|並びに|又は|または|ならびに|および|等|など)')
+KATAKANA_ONLY = re.compile(r'^[ァ-ヶー・\s　]+$')
+KANJI_ONLY = re.compile(r'^[一-龥々〆ヵヶ]+$')
+
+
+def is_word(t):
+    """理念の言葉として載せてよいか。見出しそのもの・計画や方針の名前・切れ端・ただの用語を落とす。"""
+    s = str(t).strip(' 　「」『』"“”')
+    if not s or HEAD_ONLY.match(s.rstrip('。')) or PLAN.search(s) or FRAG.search(s):
+        return False
+    if re.match(r'(に|の|を|は|が|で|へ|や|と)[一-龥ァ-ヶ]', s) or re.search(r'効率化|領域$', s):  # 文の途中から始まる切れ端・事業の説明
+        return False
+    if s.count('（') + s.count('(') != s.count('）') + s.count(')') or s.count('「') != s.count('」'):  # 括弧が閉じていない
+        return False
+    if KATAKANA_ONLY.match(s) or (KANJI_ONLY.match(s) and len(s) > 6):  # 「ロボティクス」「積極的人財投資」などの用語
+        return False
+    return True
+
+
 def by_rule(blk):
     """AIが無いとき・失敗したときの抜き出し。
     1) 見出しの近くの「」の中（例：「サステナグロースカンパニーをもっと。」をパーパスとして）
@@ -148,7 +173,7 @@ def verify(words, full):
     for w in words:
         t = str(w.get('text', '')).strip()[:60]
         q = squash(t)
-        if len(q) < 4 or q not in f or q in seen or PRONOUN.search(t) or re.search(r'とおり|以下の|おります|について', t):
+        if len(q) < 4 or q not in f or q in seen or PRONOUN.search(t) or re.search(r'とおり|以下の|おります|について', t) or not is_word(t):
             continue
         seen.add(q)
         kind = w.get('kind') if w.get('kind') in KINDS else 'その他'

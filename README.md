@@ -56,7 +56,7 @@ Actions タブ → **build-data** → **Run workflow** を押します。あと�
 
 | 変数 | 初期値 | 意味 |
 |---|---|---|
-| `MODEL` | `gemini-flash-latest` | 使うモデル。Gemini は名前がよく変わるので、最新版を指す名前を初期値にしている |
+| `MODEL` | `gemini-flash-latest` | 使うモデル。Gemini は名前がよく変わるので、最新版を指す名前を初期値にしている。無料枠で回数が足りないときは、軽いモデル（例：`gemini-flash-lite-latest`）にする |
 | `MAX_AI_COMPANIES` | `300` | 1回の実行でAIにかける会社の数（理念・約束それぞれ）。料金を抑えたいときは減らす |
 | `AI_INTERVAL` | `7` | AIを呼ぶ間隔（秒）。無料枠の回数制限に当たらないように間をあける。有料枠なら `1` などに縮めてよい |
 

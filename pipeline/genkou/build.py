@@ -176,10 +176,15 @@ def main(argv=None):
     rows, inds, words = [], {}, []
     for e, r in sorted(recs.items()):
         b = pos.get(e, {})
-        old = (r.get('bench'), r.get('check'))
+        old = json.dumps([r.get('bench'), r.get('check'), r.get('mvv')], sort_keys=True, ensure_ascii=False)
         r['bench'] = b
+        mv = r.get('mvv') or {}
+        if mv.get('words'):  # 理念ではない言葉を落とす（読み直さずに、今あるものにも当てる）
+            mv['words'] = [w for w in mv['words'] if mvv.is_word(w['text'])]
+            if not mv['words'] and mv.get('by') in ('ai', 'rule'):
+                mv['by'] = 'fail'  # 次の回にAIで読み直す
         r['check'] = check.company(r)
-        if old != (r['bench'], r['check']):
+        if old != json.dumps([r.get('bench'), r.get('check'), r.get('mvv')], sort_keys=True, ensure_ascii=False):
             jsave(os.path.join(cdir, e + '.json'), r)
         ws = (r.get('mvv') or {}).get('words') or []
         for i, w in enumerate(ws):
