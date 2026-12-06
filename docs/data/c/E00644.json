@@ -30,34 +30,44 @@
  "mvv": {
   "words": [
    {
-    "text": "地球環境保全、循環型社会に貢献する",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "世界市場でお客様の信頼に応える企業グループ",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
     "text": "常に技術の先端を行く企業グループ",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "地球環境保全、循環型社会に貢献する企業グループ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "安全と健康を最優先に考える",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "sincere"
+     "care"
+    ]
+   },
+   {
+    "text": "決めたルールを守り守らせ、全員参加で取り組む健康経営！",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJLB",
   "end": "2026-03-31"
@@ -109,6 +119,23 @@
    "v": "hard",
    "facts": []
   },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-13.4%",
+     "avg": "11.7%",
+     "pos": 4,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -137,6 +164,10 @@
      "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

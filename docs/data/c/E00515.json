@@ -26,12 +26,62 @@
  "mvv": {
   "words": [
    {
+    "text": "全ての事に感謝します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "全ての事に正直でいます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "全ての事にあきらめず挑戦します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "全ての事を大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "全ての事のルールを守ります。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
     "text": "よりいいものをより安く",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "全ての人の生きていくための糧となり、全ての人の健康と幸せに貢献すること",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "消費者にとって価値のある商品づくり、人づくり、店づくり",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XAAS",
   "end": "2025-09-30"
@@ -74,5 +124,64 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-2.7%",
+     "avg": "22.1%",
+     "pos": 6,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.8年",
+     "avg": "15.2年",
+     "pos": 14,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "464万円",
+     "avg": "645万円",
+     "pos": 4,
+     "n": 122,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

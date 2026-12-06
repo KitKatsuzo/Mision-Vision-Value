@@ -26,17 +26,65 @@
  "mvv": {
   "words": [
    {
-    "text": "わが社の企業理念＝ＳＤＧｓの目指す方向",
+    "text": "私たちは お客様の生活文化の向上とともに歩み より快適で健康な食生活を追求し 日々に新たに前進します。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "品質第一",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "参画経営",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "自主挑戦",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、「企業理念」、「経営理念」を旨とし、法令を遵守してものづくりを行います。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、お客様の声に耳を傾け、安全で満足していただける商品を提供します。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、全てのステークホルダーと充分なコミュニケーションを取り、 食品安全マネジメントシステムを継続して改善します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Soybeans for the Future",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI4Q",
   "end": "2026-03-31"
@@ -79,5 +127,64 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.7%",
+     "avg": "10.4%",
+     "pos": 37,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "90.9%",
+     "pos": 73,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-4.3%",
+     "avg": "22.1%",
+     "pos": 5,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

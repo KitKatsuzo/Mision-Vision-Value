@@ -28,10 +28,13 @@
    {
     "text": "働く人を応援する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3WJ",
   "end": "2026-06-30"
@@ -74,5 +77,14 @@
    "avg": 13.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

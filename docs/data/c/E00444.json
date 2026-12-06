@@ -26,46 +26,22 @@
  "mvv": {
   "words": [
    {
-    "text": "もっと変わらなければいけないのではないか",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "よりよく進化した未来とはどういった状態か",
-    "kind": "バリュー",
+    "text": "開かれた企業",
+    "kind": "経営理念",
     "themes": [
+     "diverse",
      "society"
     ]
    },
    {
-    "text": "企業文化",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "～しよう",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "ビジョン実現をドライブする２つの構想",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "農と食のウェルビーイング事業の展開",
-    "kind": "ビジョン",
+    "text": "自然を、おいしく、楽しく。ＫＡＧＯＭＥ",
+    "kind": "その他",
     "themes": [
-     "care"
+     "sincere"
     ]
-   },
-   {
-    "text": "開かれた企業",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XQN0",
   "end": "2025-12-31"
@@ -109,38 +85,42 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
+  "diverse": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "18年",
-     "avg": "15.2年",
-     "pos": 87,
-     "n": 123,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "12%",
+     "avg": "10.4%",
+     "pos": 63,
+     "n": 115,
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "904万円",
-     "avg": "645万円",
-     "pos": 93,
-     "n": 122,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "79.3%",
+     "avg": "90.9%",
+     "pos": 34,
+     "n": 115,
      "src": "有価証券報告書",
      "at": "2025-12-31",
-     "good": 1
+     "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

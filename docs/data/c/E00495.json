@@ -28,27 +28,34 @@
    {
     "text": "消費者的視点に立った経営",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "社会的存在価値ある企業",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "消費者的視点にたった経営",
-    "kind": "経営理念",
-    "themes": []
+    "text": "大森屋にできることから始める",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "大森屋からできることから始める",
-    "kind": "経営理念",
-    "themes": []
+    "text": "つくるひとが楽しい、食べるひとがうれしい",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBNR",
   "end": "2025-09-30"
@@ -92,9 +99,42 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.5年",
+     "avg": "15.2年",
+     "pos": 68,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "588万円",
+     "avg": "645万円",
+     "pos": 39,
+     "n": 122,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
   }
  }
 }

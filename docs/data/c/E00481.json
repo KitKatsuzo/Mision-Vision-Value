@@ -26,41 +26,29 @@
  "mvv": {
   "words": [
    {
-    "text": "フジッコの心",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "自然の恵みに感謝し 美味しさを革新しつづけ 全ての人々を元気で幸せにする 健康創造企業を目指します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
-    ]
-   },
-   {
-    "text": "社会のサステナビリティ",
-    "kind": "経営理念",
-    "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "５つの健康",
     "kind": "パーパス",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
-    "text": "地球健康",
-    "kind": "パーパス",
+    "text": "自然の恵みに感謝する心",
+    "kind": "経営理念",
     "themes": [
-     "care"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF97",
   "end": "2026-03-31"
@@ -104,54 +92,12 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "0.8%",
-     "avg": "22.1%",
-     "pos": 9,
-     "n": 125,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "18.3年",
-     "avg": "15.2年",
-     "pos": 90,
-     "n": 123,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "581万円",
-     "avg": "645万円",
-     "pos": 38,
-     "n": 122,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

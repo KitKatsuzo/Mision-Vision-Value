@@ -29,25 +29,23 @@
     "text": "人を挑戦に導き、人と自然の可能性をひろげる",
     "kind": "パーパス",
     "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "事業と環境の二つの側面におけるサステナビリティの両立",
-    "kind": "ビジョン",
-    "themes": [
+     "challenge",
      "society"
     ]
    },
    {
     "text": "Play（遊ぶ）",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "Imagine（想像する）",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
    },
    {
     "text": "Engage（挑戦する）",
@@ -57,14 +55,29 @@
     ]
    },
    {
-    "text": "スポーツと環境を第一に考え、仕事と遊びに境界を引かない暮らしを営む",
+    "text": "Create（生み出す）",
     "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Respect（敬意を示す）",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "スポーツと環境を第一に考え、仕事と遊びに境界を引かない暮らしを営む",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGJI",
   "end": "2026-03-31"
@@ -127,6 +140,39 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.4%",
+     "avg": "8.9%",
+     "pos": 57,
+     "n": 38,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "71.1%",
+     "avg": "87.6%",
+     "pos": 26,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

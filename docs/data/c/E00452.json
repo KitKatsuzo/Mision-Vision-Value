@@ -26,27 +26,29 @@
  "mvv": {
   "words": [
    {
+    "text": "美味求真",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "食卓に、自然としあわせを。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "地の恵み スパイス＆ハーブ",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "エスビー食品行動規範",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "への共感",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "スパイス＆ハーブの価値で食の世界を変える",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGTZ",
   "end": "2026-03-31"
@@ -89,5 +91,31 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.3%",
+     "avg": "22.1%",
+     "pos": 18,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -28,16 +28,18 @@
     "text": "感性技術で未来を拓く",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
     "text": "地球は着替えることができないから",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGQR",
   "end": "2026-03-31"
@@ -74,6 +76,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42.7%",
+     "avg": "13.6%",
+     "pos": 85,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

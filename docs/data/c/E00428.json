@@ -26,39 +26,58 @@
  "mvv": {
   "words": [
    {
+    "text": "企業価値の追求と、その最大化を通じた人々・社会・経済の発展への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会の一員としての責任ある行動の徹底",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "日清オイリオグループは、健康的で幸福な「美しい生活」（Well-being）を提案・創造いたします。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "多様な価値を創造し、“生きるエネルギー”をすべての人にお届けする企業グループになります。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "diverse"
+    ]
+   },
+   {
     "text": "真摯な姿勢",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "つながる",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "切り拓く",
     "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "しなやかに強く",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "日清オイリオグループ行動規範",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "おいしさ・美のある豊かな生活",
-    "kind": "バリュー",
     "themes": [
-     "society"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB17",
   "end": "2026-03-31"
@@ -105,6 +124,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8%",
+     "avg": "10.4%",
+     "pos": 33,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "95%",
+     "avg": "90.9%",
+     "pos": 54,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.1%",
+     "avg": "22.1%",
+     "pos": 63,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

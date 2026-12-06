@@ -26,48 +26,64 @@
  "mvv": {
   "words": [
    {
-    "text": "成長へ繋げる改革",
-    "kind": "ビジョン",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "未来へのチャレンジ",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
     "text": "豊かなライフスタイルの創造に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "食の可能性を切り拓き、豊かな未来を共創する。SUSTAINABLE FOOD COMPANY",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "team"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "５つの約束",
-    "kind": "ビジョン",
+    "text": "成長へ繋げる改革",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "未来へのチャレンジ",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "既存業態の利益率向上",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "のもと、株主",
-    "kind": "バリュー",
+    "text": "新たな市場領域への拡大",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "人財の活躍促進",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "仲間のチャレンジを推奨し、個人と会社が共に成長できる風土をつくる",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YSC6",
   "end": "2026-04-30"
@@ -111,8 +127,12 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {
@@ -132,13 +152,38 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "17.4%",
+     "avg": "10.4%",
+     "pos": 82,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "71.4%",
+     "avg": "90.9%",
+     "pos": 29,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": -1
+    }
+   ]
   }
  }
 }

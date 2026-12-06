@@ -28,11 +28,12 @@
     "text": "私たちは、包装を通じて社会に奉仕します。優秀な製品・確実な納品・適正な価格",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRPZ",
   "end": "2025-12-31"
@@ -71,6 +72,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -35,9 +35,16 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "人と地球環境を大切にする社会の実現に貢献していきます。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YR44",
   "end": "2026-04-30"
@@ -83,6 +90,10 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

@@ -26,17 +26,29 @@
  "mvv": {
   "words": [
    {
-    "text": "人・もの・心",
-    "kind": "バリュー",
-    "themes": []
+    "text": "愛され信頼される企業に",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "中越パルプ工業グループ企業行動憲章",
+    "text": "環境と社会に貢献する企業に",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "向上心あふれる働きがいのある会社に",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ03",
   "end": "2026-03-31"
@@ -79,5 +91,47 @@
    "avg": 11.7
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "24.7年",
+     "avg": "16.6年",
+     "pos": 100,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "649万円",
+     "avg": "613万円",
+     "pos": 65,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

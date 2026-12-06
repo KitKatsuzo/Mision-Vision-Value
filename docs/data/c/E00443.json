@@ -30,17 +30,43 @@
  "mvv": {
   "words": [
    {
-    "text": "生きる力",
+    "text": "売り手によし、買い手によし、世間によし、三方よし",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "おいしさを、生きるちからに。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自然環境の保全に積極的に取り組む",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "良き企業市民として積極的に社会貢献活動を行う",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "国際社会の一員として関係地域の発展に努める",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJI4",
   "end": "2026-03-31"
@@ -83,5 +109,14 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

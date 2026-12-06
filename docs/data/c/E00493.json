@@ -26,21 +26,12 @@
  "mvv": {
   "words": [
    {
-    "text": "心身（こころ・からだ・いのち）と環境",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "食を通じて世の中に貢献する。",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "サラダ料理で世界一になる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    },
    {
     "text": "Global Food Solution Company",
@@ -48,14 +39,28 @@
     "themes": []
    },
    {
-    "text": "人材投資",
-    "kind": "ビジョン",
+    "text": "食の「困った」を「ワクワク・ドキドキ」に変える",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "challenge"
+    ]
+   },
+   {
+    "text": "守るべきもの 心身（こころ・からだ・いのち）と環境",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "使 命 食を通じて世の中に貢献する。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDV4",
   "end": "2026-03-31"
@@ -99,11 +104,28 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.1%",
+     "avg": "22.1%",
+     "pos": 50,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   }

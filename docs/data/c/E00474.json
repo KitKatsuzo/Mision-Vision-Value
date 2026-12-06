@@ -26,21 +26,28 @@
  "mvv": {
   "words": [
    {
-    "text": "“We make people happy.”～アイスクリームを通じて、人々に幸せをお届けします。～",
+    "text": "We make people happy.",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "sincere"
+    ]
+   },
+   {
+    "text": "アイスクリームを通じて、人々に幸せをお届けします。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
     ]
    },
    {
     "text": "アイスクリームを通じて、人々を幸せにします。",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XQHI",
   "end": "2025-12-31"
@@ -84,34 +91,9 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "11年",
-     "avg": "15.2年",
-     "pos": 17,
-     "n": 123,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "868万円",
-     "avg": "645万円",
-     "pos": 91,
-     "n": 122,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

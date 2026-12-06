@@ -30,24 +30,47 @@
  "mvv": {
   "words": [
    {
-    "text": "おいしさ・やさしさ・ユニークさ",
+    "text": "おいしさ・やさしさ・ユニークさで世界の人々の食と健康に貢献することをめざします。",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Change＆Challenge",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "国内事業の構造改革",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "事業への影響",
-    "kind": "バリュー",
+    "text": "グローバル展開の加速",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "環境・社会への影響",
-    "kind": "バリュー",
+    "text": "健康寿命延伸への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "子どもの心と体の健康支援",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMJE",
   "end": "2025-11-30"
@@ -92,6 +115,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26.1%",
+     "avg": "22.1%",
+     "pos": 58,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

@@ -26,10 +26,17 @@
  "mvv": {
   "words": [
    {
+    "text": "森林経営モデル",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "自律協働社会",
     "kind": "ビジョン",
     "themes": [
-     "society",
+     "diverse",
      "team"
     ]
    },
@@ -39,21 +46,21 @@
     "themes": []
    },
    {
-    "text": "ワクワクする未来のワークとライフをヨコクする。",
+    "text": "好奇心を人生に",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
-    "text": "挑戦する風土",
-    "kind": "ビジョン",
+    "text": "ワクワクする未来のワークとライフをヨコクする。",
+    "kind": "パーパス",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUE1",
   "end": "2025-12-31"
@@ -97,14 +104,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -121,6 +120,39 @@
      "good": 0
     }
    ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "14.5%",
+     "avg": "9.6%",
+     "pos": 71,
+     "n": 92,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "81.1%",
+     "avg": "80.5%",
+     "pos": 51,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

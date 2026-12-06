@@ -26,32 +26,46 @@
  "mvv": {
   "words": [
    {
-    "text": "Vision120(ビジョンイチニーマル)",
+    "text": "Vision120",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "人本主義(人間中心主義)",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
+    ]
    },
    {
     "text": "Less is more.",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "心をみがこう",
     "kind": "経営理念",
     "themes": []
    },
    {
-    "text": "チェーン全体における温室効果ガス排出量の実質ゼロを目指します。",
-    "kind": "バリュー",
+    "text": "パッケージング・イノベーションを通じて環境課題を解決し、 地球環境とともに生きる社会を実現します。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "心をみがこう",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "生産性とは人間の心の持ちようである",
+    "kind": "経営理念",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI9N",
   "end": "2026-03-31"
@@ -94,5 +108,89 @@
    "avg": 11.7
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "35%",
+     "avg": "11.7%",
+     "pos": 100,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.8年",
+     "avg": "16.6年",
+     "pos": 52,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "818万円",
+     "avg": "613万円",
+     "pos": 96,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "7.1%",
+     "avg": "4.8%",
+     "pos": 70,
+     "n": 21,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "66.7%",
+     "avg": "87.5%",
+     "pos": 33,
+     "n": 22,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

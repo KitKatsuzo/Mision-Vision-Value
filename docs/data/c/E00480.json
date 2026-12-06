@@ -30,42 +30,62 @@
     "kind": "経営理念",
     "themes": [
      "challenge",
-     "team"
+     "society"
     ]
    },
    {
-    "text": "経営品質向上",
-    "kind": "ビジョン",
+    "text": "顧客、株主、従業員、社会への喜びを創造する企業になる",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に安全性を追求し、高品質な食品で安心と健康を顧客ならびに消費者の方へお届けする",
+    "kind": "ミッション",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "選ばれる企業",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "需要創造型食品メーカーへの挑戦",
+    "text": "あじかんＶ30 ver．2.0",
     "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "収益構造改革と経営品質の向上",
-    "kind": "ビジョン",
+    "text": "需要創造型食品メーカーへの挑戦",
+    "kind": "その他",
     "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナビリティ経営",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "共に咲く喜び",
+    "kind": "経営理念",
+    "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "あじかんV30 ver.2.0",
+    "text": "人と環境にやさしい企業",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGFU",
   "end": "2026-03-31"
@@ -126,8 +146,8 @@
     }
    ]
   },
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   },
   "sincere": {

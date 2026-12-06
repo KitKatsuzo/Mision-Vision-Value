@@ -26,17 +26,47 @@
  "mvv": {
   "words": [
    {
-    "text": "EARTH FOOD CREATOR",
+    "text": "食足世平",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "森林破壊",
-    "kind": "バリュー",
+    "text": "食創為世",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "美健賢食",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "食為聖職",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "EARTH FOOD CREATOR",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Global One Nissin",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEWB",
   "end": "2026-03-31"
@@ -79,5 +109,10 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

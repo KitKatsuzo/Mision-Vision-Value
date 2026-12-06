@@ -26,22 +26,30 @@
  "mvv": {
   "words": [
    {
-    "text": "持続可能な社会の実現",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "安心と信頼に満ちた社会の実現",
     "kind": "経営理念",
     "themes": [
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "持続可能な社会の実現と企業としての継続的な成長",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "脱炭素社会と循環型社会の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XR5L",
   "end": "2025-12-31"
@@ -91,6 +99,10 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

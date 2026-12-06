@@ -26,28 +26,60 @@
  "mvv": {
   "words": [
    {
-    "text": "日々の活動に精一杯の真心を込め、誠意を尽くすことにより、社会に貢献します。",
+    "text": "至誠通天",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "sincere"
     ]
    },
    {
-    "text": "・私たちは、お客様に喜ばれる美味しさを創ります",
+    "text": "日々の活動に精一杯の真心を込め、誠意を尽くすことにより、社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "丸大食品グループは美味しさと健康を追求し、安全、安心な食品を通してお客様の幸せな食生活に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、お客様に喜ばれる美味しさを創ります",
     "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "《お客様》安全",
+    "text": "私たちは、夢と働きがいのある企業を創ります",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "私たちは、時代の変化に対応し、新しい価値を創ります",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "安全・安心でよりよい商品づくりを追求します",
     "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD4W",
   "end": "2026-03-31"
@@ -91,11 +123,40 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.1%",
+     "avg": "22.1%",
+     "pos": 16,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
    "v": "hard",
    "facts": []
   }

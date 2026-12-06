@@ -28,10 +28,19 @@
    {
     "text": "包み、届け、ひらく。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人に、モノに、地球にやさしい企業",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT1X",
   "end": "2025-12-31"
@@ -74,5 +83,10 @@
    "avg": 11.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

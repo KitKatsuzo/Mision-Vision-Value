@@ -26,17 +26,22 @@
  "mvv": {
   "words": [
    {
-    "text": "SHINKA",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "「＋αで応えることで小さな感動を提供する」",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "＋αで応えることで小さな感動を提供する",
-    "kind": "経営理念",
-    "themes": []
+    "text": "従業員全員が明るく・元気に・いきいきと働ける職場づくりと人づくり",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEXP",
   "end": "2026-03-31"
@@ -79,5 +84,43 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "21.2年",
+     "avg": "14.2年",
+     "pos": 97,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "524万円",
+     "avg": "573万円",
+     "pos": 31,
+     "n": 109,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

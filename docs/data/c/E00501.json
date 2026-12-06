@@ -28,30 +28,20 @@
    {
     "text": "おいしさで・しあわせをつくる",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "適正利益の確保",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "組織づくり",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "“楽しい味”で世界にプラスを。",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "ビジョンを軸にした新たなダイショーブランド",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGNU",
   "end": "2026-03-31"
@@ -94,5 +84,14 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

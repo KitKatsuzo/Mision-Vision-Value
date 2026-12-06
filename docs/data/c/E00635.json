@@ -29,7 +29,15 @@
     "text": "経営ならびに製品の独自性と安定成長",
     "kind": "経営理念",
     "themes": [
-     "grow"
+     "society"
+    ]
+   },
+   {
+    "text": "独自の発想と経営で革新にチャレンジし、お客様の求める真の価値を創造することで、ステークホルダーおよび社会と調和のある安定",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
     ]
    },
    {
@@ -45,9 +53,16 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "あらゆる環境の保全と持続",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIWV",
   "end": "2026-03-31"
@@ -91,13 +106,26 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.8%",
+     "avg": "17.2%",
+     "pos": 72,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "sincere": {
    "v": "hard",

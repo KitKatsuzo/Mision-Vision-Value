@@ -31,21 +31,9 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "伝統の継承",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "新たな挑戦",
-    "kind": "経営理念",
-    "themes": [
-     "challenge"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIXB",
   "end": "2026-03-31"
@@ -92,23 +80,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-4.5%",
-     "avg": "13.6%",
-     "pos": 13,
-     "n": 47,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
   }
  }
 }

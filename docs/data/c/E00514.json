@@ -26,26 +26,56 @@
  "mvv": {
   "words": [
    {
-    "text": "おいしさ、たのしさ、あたらしさで食カテゴリーを創造する企業",
-    "kind": "ビジョン",
+    "text": "顧客満足を最優先",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "さらなる企業成長を目指す",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "冒険、反論、失敗の自由",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "業務プロセス改革",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "環境への取り組み",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "構造変革",
+    "text": "信頼される企業行動",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "おいしいものを、さらにおいしく。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "おいしさ、たのしさ、あたらしさで食カテゴリーを創造する企業",
     "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJNX",
   "end": "2026-03-31"
@@ -89,6 +119,14 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -105,6 +143,10 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

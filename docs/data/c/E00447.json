@@ -29,12 +29,36 @@
  "mvv": {
   "words": [
    {
-    "text": "ONE SEIHYO, BEYOND LIMITS",
+    "text": "企業活動を通じて社会に貢献し、親しまれ、信頼される会社を目指します。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "過去にとらわれることなく、常に前進する会社を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "創造的で活力のある会社を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "全社員が自身と会社の成長を実感でき、働きがいのある職場環境づくり",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y621",
   "end": "2026-02-28"
@@ -63,5 +87,60 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.2%",
+     "avg": "22.1%",
+     "pos": 46,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.3年",
+     "avg": "15.2年",
+     "pos": 10,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "454万円",
+     "avg": "645万円",
+     "pos": 2,
+     "n": 122,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

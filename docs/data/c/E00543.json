@@ -33,20 +33,27 @@
     "text": "人・社会・地球環境にとってより豊かで持続可能な未来の創造に貢献し続ける",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "個を尊ぶ、和を育む～労働環境の指針",
+    "text": "個を尊ぶ、和を育む",
     "kind": "ビジョン",
     "themes": [
-     "society",
+     "diverse",
      "team"
+    ]
+   },
+   {
+    "text": "多様性を受容し、個々の能力を最大限発揮できる環境づくり",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIS2",
   "end": "2026-03-31"
@@ -90,29 +97,45 @@
   }
  },
  "check": {
-  "challenge": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "27.9%",
-     "avg": "13.6%",
-     "pos": 70,
-     "n": 47,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "17.4%",
+     "avg": "8.9%",
+     "pos": 68,
+     "n": 38,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "87.6%",
+     "pos": 82,
+     "n": 32,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

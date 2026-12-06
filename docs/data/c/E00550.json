@@ -40,12 +40,14 @@
     ]
    },
    {
-    "text": "自己資本利益率（ROE）",
-    "kind": "経営理念",
-    "themes": []
+    "text": "進化と飛躍",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YMAI",
   "end": "2026-03-31"
@@ -92,6 +94,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.1%",
+     "avg": "13.6%",
+     "pos": 74,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

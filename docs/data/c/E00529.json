@@ -39,15 +39,22 @@
    },
    {
     "text": "多様性と尊重",
-    "kind": "行動指針",
+    "kind": "バリュー",
     "themes": [
      "diverse"
     ]
    },
    {
     "text": "感謝と熱意",
-    "kind": "行動指針",
+    "kind": "バリュー",
     "themes": []
+   },
+   {
+    "text": "誠実と公正",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "価値創造への挑戦",
@@ -57,19 +64,15 @@
     ]
    },
    {
-    "text": "安心と安全",
-    "kind": "バリュー",
+    "text": "個を高め、個をむすび、つながる力で、未来の価値をいろどる",
+    "kind": "経営理念",
     "themes": [
-     "sincere"
+     "grow",
+     "diverse"
     ]
-   },
-   {
-    "text": "ステークホルダーエンゲージメントの向上",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGNL",
   "end": "2026-03-31"
@@ -146,6 +149,10 @@
     }
    ]
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -163,8 +170,8 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

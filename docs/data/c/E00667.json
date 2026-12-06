@@ -35,27 +35,20 @@
    {
     "text": "良い品はお徳です",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "発想力と創造力で、”あなた”にずっと寄り添う",
-    "kind": "経営理念",
     "themes": [
-     "challenge"
+     "sincere"
     ]
    },
    {
-    "text": "内部通報手続",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "・目指す姿",
-    "kind": "ミッション",
-    "themes": []
+    "text": "発想力と創造力で、”あなた”にずっと寄り添う",
+    "kind": "パーパス",
+    "themes": [
+     "sincere",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4MZ",
   "end": "2026-02-28"
@@ -111,6 +104,10 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

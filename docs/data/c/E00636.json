@@ -26,12 +26,51 @@
  "mvv": {
   "words": [
    {
-    "text": "木の心地よさを住まいから様々な空間へ",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "主体的に価値創造に挑戦することにより個の成長を促し、さらなる社会貢献を実現できる企業となる。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "木の良さを活かして快適な空間創造に寄与する。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "木をムダなく使い持続可能な森林循環に貢献する。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "共生・誠実・しんか",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "SDGsとリンクしたCSV（共通価値の創造）の推進",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "コミュニケーションと挑戦を促す企業文化",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMYW",
   "end": "2025-11-30"
@@ -74,5 +113,39 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "0.2%",
+     "avg": "17.2%",
+     "pos": 24,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

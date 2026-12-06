@@ -26,6 +26,21 @@
  "mvv": {
   "words": [
    {
+    "text": "革新的価値の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "未来と世界への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "環境・社会との共生",
     "kind": "経営理念",
     "themes": [
@@ -33,17 +48,42 @@
     ]
    },
    {
+    "text": "森林を健全に育て、その森林資源を活かした製品を創造し、社会に届けることで、希望あふれる地球の未来の実現に向け、時代を動か",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "木を使うものは、木を植える義務がある",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "サステナビリティへの貢献",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "王子グループ・サプライチェーン・サステナビリティ行動指針",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "木材原料の調達指針",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ8J",
   "end": "2026-03-31"
@@ -87,6 +127,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26.6%",
+     "avg": "11.7%",
+     "pos": 91,
+     "n": 24,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

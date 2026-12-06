@@ -28,20 +28,56 @@
    {
     "text": "奉仕努力",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "おいしい笑顔をお届けします",
-    "kind": "経営理念",
-    "themes": []
+    "text": "シマダヤブランドを守り育てよう",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "おいしい笑顔をお届けする",
+    "text": "独自の技術で市場を創造しよう",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "組織を越えて話し合おう",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "お客様の満足を追求しよう",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "シマダヤグループに関わる全ての人々に麺食を通して『おいしい笑顔をお届けします』",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "有益な社会・環境をもたらす活動を実施し、持続可能な社会の実現に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCRS",
   "end": "2026-03-31"
@@ -84,5 +120,35 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.3%",
+     "avg": "22.1%",
+     "pos": 69,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

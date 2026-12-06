@@ -25,24 +25,53 @@
  "mvv": {
   "words": [
    {
+    "text": "真実と努力",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "行持報恩",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様へ最大の満足と安心を提供する",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地球環境との共生",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "伝えたい 届けたい WOOD IDEA",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Create New7 “投資を力に！成果を形に！”",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "真実と努力",
-    "kind": "経営理念",
-    "themes": []
+    "text": "顧客に最大の満足と安心",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "seven philosophy（社員手帳）",
@@ -52,7 +81,7 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEA0",
   "end": "2026-03-31"
@@ -96,6 +125,31 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-2.7%",
+     "avg": "17.2%",
+     "pos": 17,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "care": {
    "v": "match",
    "facts": [

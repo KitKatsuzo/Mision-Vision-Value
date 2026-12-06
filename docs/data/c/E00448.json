@@ -33,12 +33,29 @@
     ]
    },
    {
-    "text": "GCIグループのサステナビリティ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "結果に責任を持ち最後までやり遂げること",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自ら主体的に変化を起こすこと",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "広く興味を持ち、関心を持って学び続けること",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD30",
   "end": "2026-03-31"
@@ -83,6 +100,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.5%",
+     "avg": "18.2%",
+     "pos": 27,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

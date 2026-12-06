@@ -28,7 +28,52 @@
    {
     "text": "消費者本位",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "食文化の国際交流をすすめる",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球社会にとって存在意義のある企業をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "キッコーマンしょうゆをグローバル・スタンダードの調味料にする",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界中で新しいおいしさを創造し、より豊かで健康的な食生活に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "キッコーマンらしい活動を通じて、地球社会における存在意義をさらに高めていく",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Ｎｏ．１バリューの提供",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "新しい価値創造への挑戦",
@@ -38,7 +83,7 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE5V",
   "end": "2026-03-31"
@@ -82,6 +127,14 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [

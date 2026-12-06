@@ -27,23 +27,57 @@
   "words": [
    {
     "text": "旅に笑顔を。人生に彩りを。",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "旅を面白くする、ホスピタリティカンパニーへ",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "お客さまに、仲間に、あなたに笑顔を。",
-    "kind": "行動指針",
+    "kind": "ミッション",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "旅を面白くする、ホスピタリティカンパニーへ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客さまに、仲間に、あなたに笑顔を。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "自分がやる 相手を思いやる チームで成し遂げる",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "まずは動こう 早く学ぼう",
+    "kind": "行動指針",
+    "themes": [
+     "speed",
+     "grow"
+    ]
+   },
+   {
+    "text": "地域に根付き 地域と共に",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ルールを守り 人を守る",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YITQ",
   "end": "2026-03-31"
@@ -90,6 +124,68 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1205.7%",
+     "avg": "42.4%",
+     "pos": 99,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.6年",
+     "avg": "6.5年",
+     "pos": 8,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "408万円",
+     "avg": "588万円",
+     "pos": 5,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

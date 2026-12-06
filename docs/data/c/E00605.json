@@ -30,14 +30,40 @@
     ]
    },
    {
+    "text": "ファッションを通じて社会の生活文化向上に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "ファッションとデジタルで顧客接点の拡大",
     "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "PRIDE（時流に乗らず時流をつくる）",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "QUALITY（国境を越えていくラピーヌクオリティ）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "MIND（これからも一着一着に思いを込めて）",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y7LR",
   "end": "2026-02-28"
@@ -70,6 +96,27 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-57.2%",
+     "avg": "13.6%",
+     "pos": 0,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -33,14 +33,28 @@
     ]
    },
    {
+    "text": "価値経営",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "人と環境に優しい企業",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "Think Globally As a Roastery",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTDG",
   "end": "2025-12-31"
@@ -87,6 +101,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.5%",
+     "avg": "22.1%",
+     "pos": 12,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -26,12 +26,22 @@
  "mvv": {
   "words": [
    {
-    "text": "自己実現産業",
-    "kind": "経営理念",
-    "themes": []
+    "text": "世界中から必要とされ続ける商品・サービスを提供し続けること",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人類の健康に最も貢献する企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF9Y",
   "end": "2026-03-31"
@@ -74,5 +84,14 @@
    "avg": 33.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

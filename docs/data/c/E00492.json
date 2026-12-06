@@ -28,35 +28,56 @@
    {
     "text": "４Sモデル",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "お客様を中心として、株主、従業員、社会の４者に対する責任を高い次元でバランスよく果たし、４者の満足度を高めていく",
-    "kind": "経営理念",
+    "text": "JT Group Purpose",
+    "kind": "パーパス",
     "themes": [
-     "care",
      "society"
     ]
    },
    {
-    "text": "心の豊かさ",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "中長期に亘る持続的な利益成長に繋がる事業投資を最優先",
+    "text": "心の豊かさを、もっと。",
     "kind": "パーパス",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
-    "text": "変化への対応力",
+    "text": "Creating fulfilling moments.",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Creating a better future.",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "食事をうれしく、食卓をたのしく。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Fulfilling Moments, Enriching Life",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSSA",
   "end": "2025-12-31"
@@ -100,42 +121,30 @@
   }
  },
  "check": {
-  "care": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "14.7年",
-     "avg": "15.2年",
-     "pos": 43,
-     "n": 123,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,004万円",
-     "avg": "645万円",
-     "pos": 96,
-     "n": 122,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "49.2%",
+     "avg": "22.1%",
+     "pos": 85,
+     "n": 125,
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

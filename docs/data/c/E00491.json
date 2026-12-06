@@ -27,12 +27,14 @@
   "words": [
    {
     "text": "コーヒーを究めよう。",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "お客様を見つめよう。",
-    "kind": "バリュー",
+    "kind": "経営理念",
     "themes": [
      "sincere"
     ]
@@ -40,30 +42,33 @@
    {
     "text": "そして、心にゆたかさをもたらすコーヒー文化を築いていこう。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "商品企画",
-    "kind": "バリュー",
-    "themes": []
+    "text": "コーヒーに関して、信頼度№１の会社であること。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "コーヒー生産国",
-    "kind": "バリュー",
-    "themes": []
+    "text": "コーヒーの可能性を追求し、その価値を提供できる会社であること。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "原料調達",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "生産管理",
-    "kind": "バリュー",
-    "themes": []
+    "text": "お客様から最初に選ばれるコーヒー会社であること。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK1N",
   "end": "2026-03-31"
@@ -107,8 +112,29 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "67.1%",
+     "avg": "22.1%",
+     "pos": 90,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

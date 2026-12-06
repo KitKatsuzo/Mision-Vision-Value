@@ -45,9 +45,30 @@
     "themes": [
      "care"
     ]
+   },
+   {
+    "text": "夢を持って",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "夢を創り",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "夢を売ろう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZIVB",
   "end": "2026-08-31"
@@ -125,6 +146,23 @@
      "src": "有価証券報告書",
      "at": "2026-08-31",
      "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46%",
+     "avg": "13.6%",
+     "pos": 89,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
     }
    ]
   }

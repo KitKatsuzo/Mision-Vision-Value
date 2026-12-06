@@ -33,12 +33,14 @@
     ]
    },
    {
-    "text": "もの創り",
-    "kind": "ミッション",
-    "themes": []
+    "text": "シン・ブランド創り",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZIO4",
   "end": "2026-08-31"
@@ -82,6 +84,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "2.5%",
+     "avg": "13.6%",
+     "pos": 32,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

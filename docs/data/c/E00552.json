@@ -34,48 +34,52 @@
  "mvv": {
   "words": [
    {
-    "text": "やさしく、あったかい",
+    "text": "人と地球に「やさしく、あったかい」企業グループとして、わたしたちは情熱と誇りをもってチャレンジして行きます。",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "高機能商品",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "地域ＮＯ.１サービス",
-    "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "みらい生活創造企業",
+    "text": "未開の分野に目を向け、「高機能商品」「地域ＮＯ.１サービス」の開発と提供へ挑戦し、みらい生活創造企業を目指します。",
     "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "前年よりも成長",
-    "kind": "ビジョン",
+    "text": "お客様の声と研究開発から、独自性のある商品・サービスで市場を創造します。",
+    "kind": "その他",
     "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に未来を見つめ、グローバルな視点に立ち、世界に広がるお客様と社会の発展に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "多くの市場で勝ち抜くために、広く人財を求め、多様な「知」を結集して、事業を革新・発展させます。",
+    "kind": "その他",
+    "themes": [
+     "diverse",
      "grow"
     ]
    },
    {
-    "text": "ＣＦ（Create the Future）140ビジョン",
+    "text": "「Innovations Aiming at Sustainable Growth of Nikke」",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "Innovations Aiming at Sustainable Growth of Nikke",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XLV8",
   "end": "2025-11-30"
@@ -119,10 +123,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -137,6 +137,43 @@
      "src": "有価証券報告書",
      "at": "2025-11-30",
      "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9%",
+     "avg": "8.9%",
+     "pos": 51,
+     "n": 38,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "66.7%",
+     "avg": "87.6%",
+     "pos": 21,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": -1
     }
    ]
   },

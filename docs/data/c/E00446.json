@@ -31,19 +31,67 @@
  "mvv": {
   "words": [
    {
-    "text": "SULS（サルス）",
-    "kind": "行動指針",
-    "themes": []
+    "text": "食からひろがる幸せを、ニチレイが未来へつなぐ",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "持続可能な食の調達と循環型社会の実現",
-    "kind": "行動指針",
+    "text": "食と人と地球の架け橋になる、価値創造カンパニー",
+    "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "冷やす力を活かした食のバリューチェーンで、新たな価値を生み出し、 人と地球がともによろこぶ食の未来をつないでいきます。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "誠実に向き合う",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "質を追求する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "期待を超えて挑む",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "力を合わせ共創する",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "人を大切にする",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCCS",
   "end": "2026-03-31"
@@ -90,6 +138,89 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.8%",
+     "avg": "22.1%",
+     "pos": 42,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.8年",
+     "avg": "15.2年",
+     "pos": 84,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "773万円",
+     "avg": "645万円",
+     "pos": 77,
+     "n": 122,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "28.3%",
+     "avg": "10.4%",
+     "pos": 96,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "66.7%",
+     "avg": "90.9%",
+     "pos": 27,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

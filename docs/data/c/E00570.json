@@ -33,12 +33,33 @@
     ]
    },
    {
+    "text": "健康な生活づくり",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "浜から食卓までを網羅し、挑戦の歩みを未来へ",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "個の力を組織の力へ",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
     "text": "浜から食卓までを網羅し繋ぐ",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIWE",
   "end": "2026-03-31"
@@ -84,6 +105,27 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.1%",
+     "avg": "23%",
+     "pos": 45,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

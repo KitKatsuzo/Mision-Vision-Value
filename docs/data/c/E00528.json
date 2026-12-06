@@ -29,39 +29,41 @@
     "text": "私たちクラボウグループは、新しい価値の創造を通じてより良い未来社会づくりに貢献します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "クラボウグループ倫理綱領",
     "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "Accelerate'27",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "イノベーションと高収益を生み出す強い企業グループ",
-    "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "sincere"
     ]
    },
    {
-    "text": "KURASENSE（クラセンス）",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "安心・安全で快適な社会の実現",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "CO2排出量削減",
-    "kind": "ミッション",
-    "themes": []
+    "text": "地球環境への配慮と循環型社会への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な人材の活躍推進と人権尊重",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIYE",
   "end": "2026-03-31"
@@ -105,6 +107,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -122,9 +128,67 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.5%",
+     "avg": "8.9%",
+     "pos": 19,
+     "n": 38,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "78.6%",
+     "avg": "87.6%",
+     "pos": 35,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.8年",
+     "avg": "17.4年",
+     "pos": 54,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "638万円",
+     "avg": "594万円",
+     "pos": 65,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

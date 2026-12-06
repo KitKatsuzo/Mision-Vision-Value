@@ -29,28 +29,28 @@
     "text": "お客様により良い商品、サービスを提供することにより喜びと満足のある生活に貢献する",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
-   },
-   {
-    "text": "安全でおいしい商品",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "確実なサービス",
-    "kind": "経営理念",
-    "themes": []
    },
    {
     "text": "Smiles for All.すべては、笑顔のために。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "やる気と誠意",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDW0",
   "end": "2026-03-31"
@@ -94,9 +94,30 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "48.4%",
+     "avg": "22.1%",
+     "pos": 83,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

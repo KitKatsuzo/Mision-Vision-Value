@@ -31,9 +31,16 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "社会に役立つ製品を開発し、これを合理的な価格で提供していくこと",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YQZ2",
   "end": "2026-04-30"
@@ -79,6 +86,10 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

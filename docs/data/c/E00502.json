@@ -26,14 +26,29 @@
  "mvv": {
   "words": [
    {
+    "text": "利他の心",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "感謝と奉仕、創造と挑戦",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "コンプライアンス経営",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI3U",
   "end": "2026-03-31"
@@ -77,6 +92,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [

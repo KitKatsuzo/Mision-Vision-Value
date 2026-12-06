@@ -32,16 +32,26 @@
     "text": "共創資本主義の実現",
     "kind": "ミッション",
     "themes": [
-     "team"
+     "society"
     ]
    },
    {
     "text": "Unite the Values",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "価値共創 〜 つなぐ。一緒に創る",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHET",
   "end": "2026-03-31"
@@ -71,6 +81,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []

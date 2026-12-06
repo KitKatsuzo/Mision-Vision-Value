@@ -29,23 +29,19 @@
     "text": "肌と心がよろこぶ、今と未来へ。",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "肌心地から、感動を生み出す フィールウェアのアツギへ。",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "ATG賞（明るく・楽しく・元気にチャレンジしま賞）",
-    "kind": "パーパス",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKV3",
   "end": "2026-03-31"
@@ -91,6 +87,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {

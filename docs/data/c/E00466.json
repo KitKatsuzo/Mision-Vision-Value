@@ -26,17 +26,25 @@
  "mvv": {
   "words": [
    {
+    "text": "自然の恵みのおいしさで、食の幸せを世界に広げるブルドックグループ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "幸福感を味わえる商品の提供",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "自然の力とおいしさで、食の幸せと健康をサポートする企業を目指します",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
@@ -54,10 +62,27 @@
    {
     "text": "ひとりひとりに食のこだわりを届ける",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "おいしさを届ける",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全・安心を届ける",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGZB",
   "end": "2026-03-31"
@@ -101,34 +126,13 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "17.1年",
-     "avg": "15.2年",
-     "pos": 77,
-     "n": 123,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "570万円",
-     "avg": "645万円",
-     "pos": 31,
-     "n": 122,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "challenge": {
    "v": "gap",
@@ -144,6 +148,35 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "22%",
+     "avg": "10.4%",
+     "pos": 90,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "90.9%",
+     "pos": 73,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   }

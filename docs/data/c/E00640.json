@@ -26,37 +26,50 @@
  "mvv": {
   "words": [
    {
-    "text": "自己革新",
+    "text": "住空間を構成する内装部材及び周辺分野における顧客ニーズに対し、優れた技術と最高のサービスを提供することにより、社会に貢献",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自己革新",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "創意工夫",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "積極果敢",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "会社を愛し、商品を愛し、仕事に誇りを持つ",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "品質は顧客の信頼を生み、信頼は会社を育てる",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "grow",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLHV",
   "end": "2026-03-31"
@@ -100,6 +113,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -116,14 +137,6 @@
      "good": -1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

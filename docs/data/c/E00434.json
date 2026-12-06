@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "JOYL",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "Joy for Life® －食で未来によろこびを®－",
     "kind": "ビジョン",
     "themes": [
@@ -39,11 +34,21 @@
    },
    {
     "text": "おいしさデザイン®",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "壁を越え、共に挑み、期待を超える",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFUT",
   "end": "2026-03-31"
@@ -89,6 +94,27 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.4%",
+     "avg": "22.1%",
+     "pos": 26,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

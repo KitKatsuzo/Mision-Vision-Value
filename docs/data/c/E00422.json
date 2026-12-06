@@ -24,8 +24,56 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "グループ企業ビジョン",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人と自然が共生できる環境の創造",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続的発展が可能な社会づくりに貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会の発展への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な価値観を持つ人財の育成",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な人財の活躍を推進",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "個人の属性に関係なく、多様な人権を尊重する",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100X978",
   "end": "2025-09-20"
@@ -68,5 +116,43 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "12.4%",
+     "avg": "10.4%",
+     "pos": 66,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2025-09-20",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "62.5%",
+     "avg": "90.9%",
+     "pos": 22,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2025-09-20",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

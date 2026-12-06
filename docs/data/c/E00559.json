@@ -30,15 +30,21 @@
  "mvv": {
   "words": [
    {
+    "text": "先進的防災事業を確立し 安心安全な未来を創る",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "防災事業を通じ、社会や事業の安心・安全を守る",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XQYR",
   "end": "2025-12-31"
@@ -84,10 +90,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

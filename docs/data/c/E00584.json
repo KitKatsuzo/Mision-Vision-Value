@@ -28,16 +28,54 @@
     "text": "真心をこめて、暮らしに欠かせない文化と科学を提案することにより、豊かな社会づくりに貢献できる企業を目指します。",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＥＳＧ経営を推進し、新たな価値創出と持続可能な成長を追求する",
+    "kind": "その他",
+    "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "オーベクスグループ行動規範",
-    "kind": "経営理念",
+    "text": "To The Next Stage ～次のステージに向かって～",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "強固な収益基盤の構築",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "環境負荷低減活動の推進",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "成長を支える人財育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "誠実な心で社会と向き合い、環境にやさしいモノづくりを通じて、世界に向け新たな価値を創出する",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK22",
   "end": "2026-03-31"
@@ -75,6 +113,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.6%",
+     "avg": "13.6%",
+     "pos": 43,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

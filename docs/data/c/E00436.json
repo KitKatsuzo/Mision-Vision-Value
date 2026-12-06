@@ -34,43 +34,34 @@
    },
    {
     "text": "新しい価値の創造",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "開拓者精神",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "社会への貢献",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "My Purpose",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "（*2）と味の素グループ",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "による社会価値と経済価値の共創を推進し、それを支える",
-    "kind": "バリュー",
+    "text": "人を大切にする",
+    "kind": "行動指針",
     "themes": [
-     "society",
-     "team"
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y992",
   "end": "2026-03-31"
@@ -135,9 +126,34 @@
     }
    ]
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.9年",
+     "avg": "15.2年",
+     "pos": 93,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,061万円",
+     "avg": "645万円",
+     "pos": 98,
+     "n": 122,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

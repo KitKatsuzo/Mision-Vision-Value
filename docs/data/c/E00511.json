@@ -26,12 +26,22 @@
  "mvv": {
   "words": [
    {
-    "text": "食の半導体",
-    "kind": "パーパス",
-    "themes": []
+    "text": "わが社は、高い倫理観を保ち、浮利を追わず、質実剛健と先憂後楽の社風を確立して、社業の発展に努め、以って取引先、従業員並び",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Good Farms, Better Food（良質の食品は、健全な農家から）",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9CI",
   "end": "2026-03-31"
@@ -74,5 +84,14 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -28,42 +28,34 @@
    {
     "text": "順理則裕",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "なすべきことをする、なすべからざることはしない。順理を貫くことで、世の中をゆたかにし、自らも成長する。",
-    "kind": "経営理念",
     "themes": [
-     "grow",
-     "speed"
+     "society",
+     "grow"
     ]
    },
    {
-    "text": "ＴＯＹＯＢＯ ＰＶＶｓ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "安心してくらせる「ゆたか」な社会の実現と企業価値向上のスパイラルアップ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "つくりかえる・仕込む４年",
+    "text": "人と地球に求められるソリューションを創造し続けるグループ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "素材＋サイエンスで人と地球に求められるソリューションを創造し続ける",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "サステナブル・グロースの実現",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGRC",
   "end": "2026-03-31"
@@ -107,32 +99,11 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "speed": {
-   "v": "hard",
-   "facts": []
-  },
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "12.2%",
-     "avg": "18.2%",
-     "pos": 39,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

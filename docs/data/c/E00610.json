@@ -28,11 +28,12 @@
     "text": "すぐれた技術とまごころがつくり出す製品を通じて社会に奉仕する",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHMW",
   "end": "2026-03-31"
@@ -71,6 +72,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -25,21 +25,35 @@
  "mvv": {
   "words": [
    {
-    "text": "真（ほんとう）においしいものをつくる～身体にも心にも未来にも～",
-    "kind": "経営理念",
+    "text": "日本一、生産者と地域に貢献する食品会社になる",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "日本一、生産者と地域に貢献する食品会社になる",
-    "kind": "経営理念",
+    "text": "無添加調理",
+    "kind": "その他",
     "themes": [
-     "society"
+     "sincere"
+    ]
+   },
+   {
+    "text": "厳選素材",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "品質保証番号",
+    "kind": "その他",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YMHZ",
   "end": "2026-03-31"
@@ -85,6 +99,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }
