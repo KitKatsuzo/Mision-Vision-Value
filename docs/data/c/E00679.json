@@ -26,27 +26,46 @@
  "mvv": {
   "words": [
    {
-    "text": "Ｉｔ‘ｓ ｆｏｒ ＳＭＩＬＥ",
+    "text": "価値ある商品とサービスで社会を明るく笑顔に",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "健康かつ文化的で明るく元気な未来を「Ｉｔ‘ｓ ｆｏｒ ＳＭＩＬＥ」で描きます",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "生命関連産業のリーディングカンパニー",
     "kind": "ミッション",
     "themes": []
    },
    {
-    "text": "生命関連産業",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "思いを守る、明日へつなぐ",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "It’s for SMILE",
-    "kind": "ミッション",
-    "themes": []
+    "text": "祖業の特殊製本を礎に、文字と写真文化と人々の思いも未来につなぐビジネスを推進します",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKAO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "bench": {
   "salary": {
    "value": 5537405.0,
@@ -84,5 +103,14 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

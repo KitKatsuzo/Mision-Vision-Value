@@ -26,24 +26,49 @@
  "mvv": {
   "words": [
    {
+    "text": "市場と顧客に対し、常に第一級の商品とサービスを創造し、日本及び海外市場に広く提供することによって、人類の豊かな生活の実現",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "共生社会",
-    "kind": "ミッション",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "diverse"
+    ]
+   },
+   {
+    "text": "私たちの健康を守る・支える",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "地産地消",
-    "kind": "バリュー",
-    "themes": []
+    "text": "社会の健康を守る・支える",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球の健康を守る・支える",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSEU",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "bench": {
   "salary": {
    "value": 8754000.0,
@@ -85,6 +110,39 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "19.5%",
+     "avg": "6.3%",
+     "pos": 88,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "102.7%",
+     "avg": "85.3%",
+     "pos": 97,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

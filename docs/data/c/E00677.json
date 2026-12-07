@@ -29,15 +29,8 @@
     "text": "未来を包む - Inclusion for Future -",
     "kind": "パーパス",
     "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "全ての人々を孤独や孤立、排除や摩擦から援護し、健康で文化的な生活の実現につなげるよう、社会の構成員として包み支え合う",
-    "kind": "ビジョン",
-    "themes": [
-     "care",
-     "society"
+     "society",
+     "diverse"
     ]
    },
    {
@@ -46,14 +39,36 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "誠実：誠実な行動と透明なコミュニケーションで信頼を築きます。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "挑戦：困難に立ち向かい、未来を切り拓きます。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "協創：多様なパートナーと協力し、成果を分かち合います。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE9U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "bench": {
   "salary": {
    "value": 5868000.0,
@@ -96,34 +111,59 @@
    "v": "none",
    "facts": []
   },
-  "care": {
+  "diverse": {
    "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "14.9年",
-     "avg": "16.6年",
-     "pos": 20,
-     "n": 24,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.4%",
+     "avg": "4.8%",
+     "pos": 10,
+     "n": 21,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "587万円",
-     "avg": "613万円",
-     "pos": 35,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "12.5%",
+     "avg": "87.5%",
+     "pos": 0,
+     "n": 22,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.9%",
+     "avg": "11.7%",
+     "pos": 70,
      "n": 24,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 0
+     "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

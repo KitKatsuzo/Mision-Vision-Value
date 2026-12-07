@@ -26,29 +26,31 @@
  "mvv": {
   "words": [
    {
-    "text": "人材の確保と育成",
+    "text": "未来を拓く、新たな一歩",
     "kind": "ビジョン",
     "themes": [
-     "grow"
+     "challenge"
     ]
    },
    {
-    "text": "組織力の最大化",
+    "text": "100年企業を目指したサステナビリティ経営の実現と社会への貢献",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "機動的な採用活動",
-    "kind": "ミッション",
+    "text": "経営理念や行動指針",
+    "kind": "経営理念",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJFD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "bench": {
   "salary": {
    "value": 7472216.0,
@@ -87,7 +89,24 @@
   }
  },
  "check": {
-  "grow": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42.4%",
+     "avg": "27.6%",
+     "pos": 76,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
    "v": "none",
    "facts": []
   }
