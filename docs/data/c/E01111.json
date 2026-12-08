@@ -34,22 +34,31 @@
     "text": "NITTAは動かす、未来へ導く製品で。世の中を前へ、そして人々を幸せに。",
     "kind": "経営理念",
     "themes": [
-     "care",
      "society"
     ]
    },
    {
-    "text": "NITTAグループ行動憲章",
-    "kind": "経営理念",
-    "themes": []
+    "text": "ものづくりを核としたシフトイノベーター",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自ら考え、行動・挑戦し、仲間とともに未来を切り拓く人",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGN5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6803000.0,
@@ -88,36 +97,28 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "17.8年",
-     "avg": "16.1年",
-     "pos": 93,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.7%",
+     "avg": "26.1%",
+     "pos": 13,
      "n": 16,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "680万円",
-     "avg": "671万円",
-     "pos": 60,
-     "n": 16,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
+     "good": -1
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

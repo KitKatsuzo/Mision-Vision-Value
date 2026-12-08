@@ -24,13 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "持続的成長のための強固な事業基盤構築",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ダイバーシティ＆インクルージョン",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "幅広い視点から自ら深く考え動く人材",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YG75",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6471860.0,
@@ -68,5 +90,56 @@
    "avg": 26.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25.9%",
+     "avg": "26.1%",
+     "pos": 47,
+     "n": 16,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.2%",
+     "avg": "4.2%",
+     "pos": 50,
+     "n": 15,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "70.6%",
+     "avg": "78.6%",
+     "pos": 36,
+     "n": 15,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

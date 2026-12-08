@@ -34,29 +34,27 @@
    },
    {
     "text": "人と自然の豊かさを希求し成長する未来創造企業",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "challenge",
+     "society",
      "grow"
     ]
    },
    {
-    "text": "チェーン全体で、水利用、GHG排出、大気",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "チェーン上流の水利用、陸上",
-    "kind": "バリュー",
-    "themes": []
+    "text": "強い情熱で変革に挑む共創者集団",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIML",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8707047.0,
@@ -99,6 +97,10 @@
    "v": "none",
    "facts": []
   },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -116,8 +118,8 @@
     }
    ]
   },
-  "grow": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

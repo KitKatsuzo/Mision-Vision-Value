@@ -26,25 +26,24 @@
  "mvv": {
   "words": [
    {
-    "text": "新しい価値",
+    "text": "新しい価値の創造により、世界の人々の健康と豊かさに貢献します。",
     "kind": "経営理念",
     "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "社会的価値の創造",
-    "kind": "バリュー",
-    "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "経済的価値の創造",
+    "text": "Innovation（イノベーション）",
     "kind": "バリュー",
     "themes": [
      "challenge"
+    ]
+   },
+   {
+    "text": "Integrity（インテグリティ）",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
     ]
    },
    {
@@ -53,14 +52,29 @@
     "themes": [
      "team"
     ]
+   },
+   {
+    "text": "協和キリンは、イノベーションへの情熱と多様な個性が輝くチームの力で、日本発のグローバル・スペシャリティファーマとして病気",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "Patient Centricity（患者さん中心）",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XPTY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9866204.0,
@@ -99,6 +113,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -116,13 +134,42 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "team": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "17.1%",
+     "avg": "16.8%",
+     "pos": 54,
+     "n": 46,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "129.4%",
+     "avg": "88.2%",
+     "pos": 99,
+     "n": 40,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

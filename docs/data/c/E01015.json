@@ -28,15 +28,54 @@
    {
     "text": "生命と暮らしに寄り添い、地球との共生を実現する。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様目線による市場創造",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "熱意・創意・誠意",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   },
+   {
+    "text": "すぐやる・必ずやる・最後までやる",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "全員参画",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "人がすべて",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSLS",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7714374.0,
@@ -74,5 +113,72 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-12.1%",
+     "avg": "18.2%",
+     "pos": 7,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.6年",
+     "avg": "16年",
+     "pos": 24,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "771万円",
+     "avg": "716万円",
+     "pos": 68,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

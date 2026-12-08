@@ -26,39 +26,56 @@
  "mvv": {
   "words": [
    {
-    "text": "ずっといい",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "創造・挑戦・多様性",
-    "kind": "ミッション",
-    "themes": [
-     "challenge",
-     "diverse"
-    ]
-   },
-   {
-    "text": "“人生に物語を、社会に豊かさを。",
+    "text": "“人生に物語を、社会に豊かさを。”",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "・ 一人ひとりを想像する",
+    "text": "一人ひとりを想像する",
     "kind": "バリュー",
     "themes": [
-     "diverse"
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "共に歩み、共に創る",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
+    "text": "長く愛される品質を",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "枠を超え、創造的に",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "挑戦をやり遂げる",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFIT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5675000.0,
@@ -97,22 +114,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "9.7%",
-     "avg": "17.2%",
-     "pos": 36,
-     "n": 110,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "diverse": {
    "v": "match",
@@ -143,9 +147,30 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.7%",
+     "avg": "17.2%",
+     "pos": 36,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

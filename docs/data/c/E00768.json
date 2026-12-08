@@ -29,50 +29,54 @@
     "text": "化学を礎に、環境と調和した幸せな未来を顧客と共に創造する",
     "kind": "パーパス",
     "themes": [
-     "challenge",
-     "care"
-    ]
-   },
-   {
-    "text": "顧客起点のマーケティングから始める価値創造型企業",
-    "kind": "バリュー",
-    "themes": [
-     "challenge",
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "Vision",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "Values",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "サステナビリティ基本原則",
+    "text": "マーケティングと研究開発から始める価値創造型企業",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "トクヤマの理念体系",
-    "kind": "ミッション",
-    "themes": []
+    "text": "独自の強みを磨き、活かし、新領域に挑み続ける企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "Mission",
-    "kind": "経営理念",
-    "themes": []
+    "text": "社員と家族が健康で自分の仕事と会社に誇りを持てる企業",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "世界中の地域・社会の人々との繋がりを大切にする企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客起点のマーケティングから始める価値創造型企業",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDQ3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7940277.0,
@@ -111,6 +115,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -157,8 +169,8 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

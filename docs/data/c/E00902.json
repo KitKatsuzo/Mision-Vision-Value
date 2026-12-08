@@ -26,37 +26,63 @@
  "mvv": {
   "words": [
    {
-    "text": "自分の生活が好きな色彩によって包まれたいと思うのが私たちの念願",
+    "text": "人に興味を持とう",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
    },
    {
-    "text": "３つのコア技術",
+    "text": "新しいことに興味を持とう",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "・人に興味を持とう",
+    "text": "未来に興味を持とう",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "人間は面白い。",
+    "text": "仕事は必ず目標を立てこれを必達しよう",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "全ての経済原則、経営理論は、人の行動原理に基本がある。",
+    "text": "仕事を通じて社会に貢献し大日精化を最高の企業体としよう",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "もっと便利に、もっと安全に、もっと自由に彩りたい",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "彩りと特性を持った素材をさまざまな分野に提供し",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGML",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7568596.0,
@@ -94,5 +120,60 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.2%",
+     "avg": "6.3%",
+     "pos": 16,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "82.9%",
+     "avg": "85.3%",
+     "pos": 47,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1.9%",
+     "avg": "18.2%",
+     "pos": 20,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

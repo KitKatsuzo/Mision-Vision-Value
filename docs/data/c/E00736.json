@@ -27,32 +27,40 @@
    {
     "text": "感動プロデュース企業へ",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "野いちご",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "人が、心が、すべて。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "diverse",
+     "care"
+    ]
    },
    {
     "text": "個を活かしながら、全体の調和を重んじる",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
+     "diverse",
      "team"
+    ]
+   },
+   {
+    "text": "さがし－育て－活かす",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSPB",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6111246.0,
@@ -84,8 +92,62 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "47.8%",
+     "avg": "14.3%",
+     "pos": 98,
+     "n": 424,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.5年",
+     "avg": "6.3年",
+     "pos": 74,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "611万円",
+     "avg": "655万円",
+     "pos": 35,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

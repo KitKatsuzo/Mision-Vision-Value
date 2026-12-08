@@ -29,6 +29,7 @@
     "text": "包んで価値を、日々新たなこころで創造します。",
     "kind": "経営理念",
     "themes": [
+     "society",
      "challenge"
     ]
    },
@@ -40,41 +41,50 @@
     ]
    },
    {
-    "text": "ワクワクを創る会社～ワクワクなしに成長なし～",
+    "text": "ワクワクを創る会社",
     "kind": "ビジョン",
     "themes": [
-     "grow"
+     "grow",
+     "challenge"
     ]
    },
    {
-    "text": "人的資本の充実",
-    "kind": "バリュー",
-    "themes": []
+    "text": "ワクワクなしに成長なし",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    },
    {
-    "text": "DE&Iの尊重（多様な人的資本の成功）",
-    "kind": "バリュー",
+    "text": "創造を〈夢〉と呼ぶ。",
+    "kind": "行動指針",
     "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "創造へのチャレンジを〈勇気〉と呼ぶ。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "創造のぶつかりあいを〈信頼〉と呼ぶ。",
+    "kind": "行動指針",
+    "themes": [
+     "team",
      "diverse"
     ]
-   },
-   {
-    "text": "ありたい姿・長期ビジョン",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "長期ビジョンを実現するためのＫＰＩ",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHJH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8025000.0,
@@ -113,6 +123,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -130,12 +144,12 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
   },
   "diverse": {

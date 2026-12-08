@@ -27,21 +27,35 @@
   "words": [
    {
     "text": "SEKI BRAND PHILOSOPHY",
-    "kind": "パーパス",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "次代の歓びをつくる。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "課題を希望に変える。",
     "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "７つのバリュー",
+    "kind": "バリュー",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YA1Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 4648000.0,
@@ -79,5 +93,27 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.7%",
+     "avg": "17.2%",
+     "pos": 33,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

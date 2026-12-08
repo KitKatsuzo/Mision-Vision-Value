@@ -27,21 +27,34 @@
   "words": [
    {
     "text": "四者共栄",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "世の中の“キレイ”を支える会社",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会課題を最速で解決",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYMP",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8045294.0,
@@ -79,5 +92,31 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.4%",
+     "avg": "18.2%",
+     "pos": 82,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

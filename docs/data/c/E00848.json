@@ -28,20 +28,32 @@
    {
     "text": "わが社は内外のあらゆる技術を駆使して人の役に立ち人によろこばれるものを創る",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちはファインケミカルに機軸を置き叡智と技術を結集した真の『ものづくり』に挑戦します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "自然と共生し、地球にやさしい企業",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHPD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6793000.0,
@@ -79,5 +91,31 @@
    "avg": 25.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25%",
+     "avg": "25.1%",
+     "pos": 48,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

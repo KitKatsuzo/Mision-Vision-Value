@@ -26,34 +26,40 @@
  "mvv": {
   "words": [
    {
-    "text": "経営ビジョン",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "The DIC Way",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "進取の精神",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "多様性の結集",
-    "kind": "バリュー",
+    "text": "絶えざるイノベーションにより豊かな価値を創造し、顧客と社会の持続可能な発展に貢献する",
+    "kind": "経営理念",
     "themes": [
-     "diverse"
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "彩りと快適を提供し、人と地球の未来をより良いものに",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Color & Comfort",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "進取、誠実、勤勉、協働、共生",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XS2N",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7990933.0,
@@ -92,34 +98,30 @@
   }
  },
  "check": {
-  "diverse": {
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "8.6%",
-     "avg": "6.3%",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23%",
+     "avg": "18.2%",
      "pos": 64,
-     "n": 177,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "106.7%",
-     "avg": "85.3%",
-     "pos": 99,
-     "n": 171,
+     "n": 200,
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

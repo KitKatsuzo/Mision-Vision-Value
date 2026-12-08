@@ -37,16 +37,30 @@
     "text": "くらしを支える。みらいを育てる。",
     "kind": "ビジョン",
     "themes": [
-     "grow"
+     "society"
+    ]
+   },
+   {
+    "text": "安全・安心",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全・保安第一、カスタマーフォーカス",
+    "kind": "その他",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAZQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 10375000.0,
@@ -91,10 +105,6 @@
   },
   "sincere": {
    "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
    "facts": []
   }
  }

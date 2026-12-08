@@ -26,20 +26,54 @@
  "mvv": {
   "words": [
    {
+    "text": "事業ポートフォリオの深化",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "要素技術を通じて、新たな価値を創造し、お客様から選ばれるソリューションパートナー",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "お客様の価値向上と社会課題の解決に貢献し、事業を通じて、社会・環境価値を創出する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "土台作り＆基盤強化",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "誠実かつ粘り強い人材",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "イノベイティブかつチャレンジブルなリーダーシップ",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSNI",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6066344.0,
@@ -94,6 +128,10 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

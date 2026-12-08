@@ -28,19 +28,16 @@
    {
     "text": "仕事を楽しむ",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "信頼の品質",
-    "kind": "経営理念",
     "themes": [
-     "sincere"
+     "care"
     ]
    },
    {
-    "text": "万全のサービス",
+    "text": "わたしたちは『独創の技術』『信頼の品質』『万全のサービス』を信条に、自由に着想し、グローバルな事業活動を通して界面価値創",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "界面の創出と接合で世界一になる",
@@ -49,7 +46,7 @@
    },
    {
     "text": "創造と変革",
-    "kind": "ビジョン",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
@@ -61,14 +58,29 @@
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "社会の持続的な成長のため、地球環境問題に真摯に取り組む",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "エネルギー使用の削減とネットゼロに向けての取り組みを実施",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRJV",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7832000.0,
@@ -107,8 +119,37 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.5年",
+     "avg": "16年",
+     "pos": 22,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "783万円",
+     "avg": "716万円",
+     "pos": 71,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
    "facts": []
   },
   "challenge": {
@@ -128,8 +169,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

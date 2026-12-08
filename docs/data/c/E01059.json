@@ -25,32 +25,61 @@
  "mvv": {
   "words": [
    {
-    "text": "いい会社",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "美容業界（美容室経営）の近代化",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "会社に関わるすべての人々の幸せを求める",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "世の中の美容室を一軒でも多く近代経営に導く",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "世の中の女性を一人でも多く髪から美しくする",
     "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "女性は髪からもっと美しくなれる",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "旬報店システム",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "創業理念",
+    "text": "美を愛する心文化を愛する心平和を愛する心",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは創業理念を深く心に刻み、世のため、人のために事業を継続させます",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYQN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5705000.0,
@@ -81,5 +110,43 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.7年",
+     "avg": "16年",
+     "pos": 14,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "570万円",
+     "avg": "716万円",
+     "pos": 16,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

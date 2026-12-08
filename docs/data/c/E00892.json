@@ -30,17 +30,26 @@
  "mvv": {
   "words": [
    {
+    "text": "株主価値の最大化（MSV）",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "株主価値最大化（MSV）",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU2S",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 10445000.0,
@@ -78,5 +87,10 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

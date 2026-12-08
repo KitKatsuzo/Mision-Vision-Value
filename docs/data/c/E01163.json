@@ -24,13 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "挑戦と変革",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YK9E",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6998038.0,
@@ -68,5 +76,23 @@
    "avg": 21.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27.2%",
+     "avg": "21.3%",
+     "pos": 70,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -29,25 +29,39 @@
     "text": "ともに挑み ともに繋ぐ 常にお客様目線で上質な価値を創出する",
     "kind": "経営理念",
     "themes": [
-     "sincere",
-     "team"
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "共創×進化×化学の力で新たな価値を提供する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
     ]
    },
    {
     "text": "化学の力で未来を創り、技術と信頼で社会に貢献する",
     "kind": "パーパス",
     "themes": [
-     "society",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な成長を支える人材を育成し、社員とともに成長できる環境を作ります",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ15",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6920841.0,
@@ -86,17 +100,63 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.4%",
+     "avg": "18.2%",
+     "pos": 46,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.5年",
+     "avg": "16年",
+     "pos": 77,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "692万円",
+     "avg": "716万円",
+     "pos": 44,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

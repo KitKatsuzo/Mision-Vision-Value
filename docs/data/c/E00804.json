@@ -28,22 +28,24 @@
    {
     "text": "三つの開発",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "表面の機能を創造する",
-    "kind": "ミッション",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "表面の機能を創造する",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHRO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6522000.0,
@@ -98,6 +100,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

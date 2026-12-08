@@ -26,11 +26,33 @@
  "mvv": {
   "words": [
    {
-    "text": "価値共創によって人々を幸せにする会社 ～ Sustainable Value Together ～",
+    "text": "価値共創によって人々を幸せにする会社",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "team"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Sustainable Product：人々の豊かな生活を実現する新しい価値を創造し提供します",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Sustainable Process：全てのステークホルダーとともに地球環境と共生する循環型プロセスを構築します",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Sustainable People：多様な社員が全員、存在感と達成感を味わいながら成長する「人間中心の経営」を進めます",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
     ]
    },
    {
@@ -40,16 +62,18 @@
    },
    {
     "text": "ダイセルグループ倫理規範",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBO0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8655282.0,
@@ -88,6 +112,18 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -116,10 +152,6 @@
      "good": 1
     }
    ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

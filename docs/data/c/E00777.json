@@ -33,22 +33,56 @@
     "text": "技術力で価値を創造し、より豊かな社会の発展に貢献する。",
     "kind": "ミッション",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "私たちが大切にする価値観",
+    "text": "キラリと光る、価値ある企業グループ",
     "kind": "ビジョン",
     "themes": []
+   },
+   {
+    "text": "誠実であること Sincerity",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "奉仕すること Service",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "協力すること One-NCI",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "創造すること Innovation",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナブルな社会に貢献する、キラリと光る企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJLD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6389000.0,
@@ -87,6 +121,18 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -103,10 +149,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

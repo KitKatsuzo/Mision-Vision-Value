@@ -38,15 +38,8 @@
     "themes": []
    },
    {
-    "text": "パートナーとの共創による事業構築",
-    "kind": "バリュー",
-    "themes": [
-     "team"
-    ]
-   },
-   {
-    "text": "世界の人々のサステナブルな暮らし、さらにはその周りに広がる社会や地球のためにある",
-    "kind": "ビジョン",
+    "text": "きれいを こころに 未来に",
+    "kind": "その他",
     "themes": [
      "society"
     ]
@@ -54,25 +47,37 @@
    {
     "text": "正道を歩む",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "天祐は常に道を正して待つべし",
-    "kind": "バリュー",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "効果・効率性の追求",
+    "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "Kirei Lifestyle Plan（KLP）",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "人間性の尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT6G",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8654000.0,
@@ -115,8 +120,41 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "28.7%",
+     "avg": "6.3%",
+     "pos": 96,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "90.1%",
+     "avg": "85.3%",
+     "pos": 56,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

@@ -26,23 +26,23 @@
  "mvv": {
   "words": [
    {
-    "text": "品質第一、原価逓減、研究努力",
+    "text": "品質第一",
     "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "より良い製品を、より安価に、お客様に提供することが会社隆昌の基本",
+    "text": "原価逓減",
     "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "こたえる、化学。",
-    "kind": "ミッション",
     "themes": []
+   },
+   {
+    "text": "研究努力",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "産業を通じて、国家・社会に貢献する",
@@ -50,14 +50,22 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "こたえる、化学。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCSC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8054710.0,
@@ -99,6 +107,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.3%",
+     "avg": "18.2%",
+     "pos": 78,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "society": {
    "v": "none",

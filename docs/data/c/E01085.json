@@ -29,43 +29,54 @@
     "text": "心と技術をこめたモノづくりにより幸せと豊かさに貢献します",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "技術の先端に挑戦し、新しい価値を創り出す",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "独自の領域を切り拓き、事業の広がりを追求する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人を大切にし、人を磨き、人が活躍する場をつくる",
+    "kind": "その他",
+    "themes": [
+     "grow",
      "care"
     ]
    },
    {
-    "text": "未来への思いやり",
-    "kind": "経営理念",
+    "text": "社会に対する公正さと、環境との調和を大切にする",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "CSR経営ビジョン",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "CSR行動指針",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "外部要因",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "内部要因",
-    "kind": "経営理念",
-    "themes": []
+    "text": "未来への思いやり",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSMJ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6928000.0,
@@ -104,6 +115,35 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "84.1%",
+     "avg": "26.1%",
+     "pos": 100,
+     "n": 16,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -132,10 +172,6 @@
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

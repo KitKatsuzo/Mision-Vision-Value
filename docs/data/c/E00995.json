@@ -26,36 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "確かな品質と技術",
-    "kind": "バリュー",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "お客様目線のモノづくり",
-    "kind": "バリュー",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "SHINKA Plus ONE 2.0",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "東リの使命と価値観",
+    "text": "私たちは「信頼」を糧として新たな価値を創造し、世界の人々の心豊かな空間環境づくりに貢献します。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB1Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6393000.0,
@@ -94,6 +78,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

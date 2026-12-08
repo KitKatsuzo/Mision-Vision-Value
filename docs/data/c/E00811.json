@@ -26,7 +26,7 @@
  "mvv": {
   "words": [
    {
-    "text": "〜私たちはテクノロジーをもって人と社会に豊かさと快適さを提供します",
+    "text": "私たちはテクノロジーをもって人と社会に豊かさと快適さを提供します",
     "kind": "経営理念",
     "themes": [
      "society"
@@ -51,41 +51,46 @@
     "text": "組織の変革",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "TechnoAmenity ～私たちはテクノロジーをもって人と社会に豊かさと快適さを提供します",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "TechnoAmenity for the future",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "成長し続ける組織、多様な人財がいきいきと働く会社への変革",
-    "kind": "ビジョン",
-    "themes": [
      "challenge",
      "grow"
     ]
    },
    {
-    "text": "体系の浸透",
-    "kind": "経営理念",
-    "themes": []
+    "text": "成長し続ける組織、多様な人財がいきいきと働く会社への変革",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "多様な人財の個性、意欲、能力を活かす",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "自律的に考動し成長する人財を支援する",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "制度に沿って人財を公正に評価し報いる",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBP7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8590000.0,
@@ -147,6 +152,39 @@
   },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "7%",
+     "avg": "6.3%",
+     "pos": 55,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "98.1%",
+     "avg": "85.3%",
+     "pos": 71,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

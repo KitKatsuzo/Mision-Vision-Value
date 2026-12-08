@@ -29,38 +29,38 @@
     "text": "化学の革新を通して、幸せを実現し、社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
+     "society"
+    ]
+   },
+   {
+    "text": "地球とヒトがいつまでも幸せで快適に暮らせる社会",
+    "kind": "パーパス",
+    "themes": [
+     "society"
     ]
    },
    {
     "text": "地球とヒトの快適な暮らしのパートナー",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "自律型人材",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": [
-     "grow",
-     "speed"
-    ]
-   },
-   {
-    "text": "働きがいがあり、多様性を尊重する、風通しの良い職場環境の醸成",
-    "kind": "バリュー",
-    "themes": [
-     "care",
-     "diverse"
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE5Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8288000.0,
@@ -99,6 +99,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -116,71 +120,9 @@
     }
    ]
   },
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "13.8年",
-     "avg": "16年",
-     "pos": 25,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "829万円",
-     "avg": "716万円",
-     "pos": 84,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "grow": {
    "v": "none",
    "facts": []
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
-  },
-  "diverse": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "2.3%",
-     "avg": "6.3%",
-     "pos": 10,
-     "n": 177,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "100%",
-     "avg": "85.3%",
-     "pos": 84,
-     "n": 171,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   }
  }
 }

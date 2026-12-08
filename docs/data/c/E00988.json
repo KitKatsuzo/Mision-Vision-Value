@@ -28,20 +28,53 @@
    {
     "text": "地球上の笑顔の回数を増やしていく。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "Green Value Products",
-    "kind": "バリュー",
-    "themes": []
+    "text": "Green Value Climate Strategy",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "オープン、フェア、クリア",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "本質的な課題を設定し、役割年代にかかわらず取り組むこと",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自分が主体者となり、部門やグループを超えて周囲を巻き込み実行すること",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "どんな事業・機能領域においても変化は成長のチャンスと捉え、挑戦すること",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIBH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 10855077.0,
@@ -79,5 +112,64 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "7.6%",
+     "avg": "6.3%",
+     "pos": 57,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "84.4%",
+     "avg": "85.3%",
+     "pos": 49,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.9%",
+     "avg": "18.2%",
+     "pos": 79,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

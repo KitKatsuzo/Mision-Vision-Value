@@ -26,55 +26,70 @@
  "mvv": {
   "words": [
    {
-    "text": "人々の暮らしを快適にする情報文化の創造",
-    "kind": "パーパス",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
     "text": "ビジュアル・コミュニケーション・テクノロジーの創造",
-    "kind": "パーパス",
+    "kind": "経営理念",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "印刷インキ・機能性材料事業の拡大",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "新しい事業領域への挑戦",
-    "kind": "ビジョン",
+    "text": "人々の暮らしを快適にする情報文化の創造",
+    "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
     ]
-   },
-   {
-    "text": "第二期・フェーズ2",
-    "kind": "ビジョン",
-    "themes": []
    },
    {
     "text": "Create and Innovate, Care for the Earth, Color for Life",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "地球環境と地域社会を重視したＥＳＧ・サステナビリティの取り組み強化",
+    "text": "あなたと、つくる、価値ある、あした",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "challenge"
+    ]
+   },
+   {
+    "text": "多様な個性と能力を尊重し、チャレンジ精神ある人財が活躍できる組織風土の実現",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "多様な働き方の実現",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "教育研修の提供",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "キャリア形成と能力開発の支援",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSP9",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8258000.0,
@@ -131,6 +146,39 @@
    ]
   },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.3%",
+     "avg": "6.3%",
+     "pos": 25,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "80%",
+     "avg": "85.3%",
+     "pos": 44,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

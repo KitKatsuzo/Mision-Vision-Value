@@ -31,14 +31,56 @@
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "信用を重んじ確実を旨とする",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "技術を通じて国家社会に貢献し",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社業の繁栄によって従業員の豊かさを築く",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "グローバルニッチトップ企業として進化する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "FUSOの技術で未来を支える",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "新事業創造に向けて限りなく挑戦する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEIS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7577639.0,
@@ -87,6 +129,43 @@
      "val": "38%",
      "avg": "18.2%",
      "pos": 82,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12年",
+     "avg": "16年",
+     "pos": 20,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "758万円",
+     "avg": "716万円",
+     "pos": 62,
      "n": 200,
      "src": "有価証券報告書",
      "at": "2026-03-31",

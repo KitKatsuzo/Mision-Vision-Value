@@ -26,24 +26,36 @@
  "mvv": {
   "words": [
    {
-    "text": "Life is Rare",
+    "text": "最も困難とされる治療の課題に挑戦し、答えを創り出していきます",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "チームＪＣＲ",
-    "kind": "ビジョン",
+    "text": "すべての起点は、人である",
+    "kind": "バリュー",
     "themes": [
-     "team"
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "Life is Rare",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF19",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8192000.0,
@@ -82,9 +94,84 @@
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-21.1%",
+     "avg": "25.1%",
+     "pos": 16,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "16.9%",
+     "avg": "16.8%",
+     "pos": 51,
+     "n": 46,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "93.5%",
+     "avg": "88.2%",
+     "pos": 62,
+     "n": 40,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.5年",
+     "avg": "9.6年",
+     "pos": 49,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "819万円",
+     "avg": "829万円",
+     "pos": 49,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

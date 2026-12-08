@@ -26,6 +26,14 @@
  "mvv": {
   "words": [
    {
+    "text": "優れた医薬品を通じて、人々の健やかな生活に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "富士製薬工業の成長はわたしたちの成長に正比例する",
     "kind": "経営理念",
     "themes": [
@@ -40,32 +48,34 @@
     ]
    },
    {
-    "text": "優れた医薬品を通じて、人々の健やかな生活に貢献する",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "富士製薬工業の成長は、私たちの成長に正比例する",
-    "kind": "経営理念",
+    "text": "話しやすさ",
+    "kind": "行動指針",
     "themes": [
-     "grow"
+     "team"
     ]
    },
    {
-    "text": "会社の成長は、社員の成長に正比例する",
-    "kind": "経営理念",
+    "text": "助け合い",
+    "kind": "行動指針",
     "themes": [
-     "grow",
-     "care"
+     "team"
+    ]
+   },
+   {
+    "text": "新奇歓迎",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XAU2",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6941194.0,
@@ -104,40 +114,65 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "gap",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "11年",
-     "avg": "9.6年",
-     "pos": 58,
-     "n": 81,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "52%",
+     "avg": "25.1%",
+     "pos": 71,
+     "n": 63,
      "src": "有価証券報告書",
      "at": "2025-09-30",
-     "good": 0
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "18.9%",
+     "avg": "16.8%",
+     "pos": 67,
+     "n": 46,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "694万円",
-     "avg": "829万円",
-     "pos": 25,
-     "n": 81,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "104%",
+     "avg": "88.2%",
+     "pos": 92,
+     "n": 40,
      "src": "有価証券報告書",
      "at": "2025-09-30",
-     "good": -1
+     "good": 1
     }
    ]
   }

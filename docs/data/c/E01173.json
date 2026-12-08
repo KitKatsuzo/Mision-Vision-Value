@@ -26,19 +26,47 @@
  "mvv": {
   "words": [
    {
-    "text": "社員の幸福の増進",
+    "text": "流動する変化に挑み、無限の可能性を探求し、業界の最高峰をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "需要家の要望に応える製品を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員及び株主の幸福を増進する",
     "kind": "経営理念",
     "themes": [
      "care"
     ]
+   },
+   {
+    "text": "社会の福祉発展に寄与する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界から信頼され成長し続けるカーボンメーカーとして地球環境を大切にし社会の発展に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDCX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7766222.0,
@@ -77,6 +105,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.5%",
+     "avg": "21.3%",
+     "pos": 24,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -105,6 +154,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

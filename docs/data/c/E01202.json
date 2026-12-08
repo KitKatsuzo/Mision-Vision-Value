@@ -28,15 +28,58 @@
    {
     "text": "総合街づくり企業",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "わが社は無限の可能性を探求しわが社に関連ある人々に幸せと利益を提供し併せてその職業を通じ地域社会に貢献することにあり",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "わが社は常に業界のパイオニアたること。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "わが社は常に相手の身になって対処すること。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "わが社は人の和の集まりである。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "わが社は少数精鋭の集団である。",
+    "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "わが社は常に地域社会の一団である。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJO9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6636000.0,
@@ -74,5 +117,35 @@
    "avg": 47.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "45.1%",
+     "avg": "47%",
+     "pos": 49,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

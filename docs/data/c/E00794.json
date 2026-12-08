@@ -38,17 +38,49 @@
     ]
    },
    {
-    "text": "声なき声に、応えるKOIKE。",
+    "text": "一人ひとりが現場の声なき声に応え、現場から最も信頼される企業グループになる。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客の声を聞き、社会の声を聞き、仲間の声を聞こう。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "多様な文化を尊重し、多様な価値観を認め合おう。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "法令と社会のルールを守り、公正で誠実な仕事をしよう。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "声なき声に、応えるKOIKE。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKGK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6408431.0,
@@ -94,6 +126,39 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.1%",
+     "avg": "4%",
+     "pos": 52,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "80%",
+     "avg": "83.3%",
+     "pos": 44,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

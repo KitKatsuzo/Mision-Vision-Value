@@ -28,22 +28,31 @@
    {
     "text": "世界に誇れる地元をツクる",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Be the first Company to contact",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "期待を超える",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    },
    {
     "text": "誇りを磨く",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "共創を楽しむ",
@@ -53,22 +62,36 @@
     ]
    },
    {
-    "text": "どう考え、どう動くか",
-    "kind": "バリュー",
-    "themes": []
+    "text": "個を尊重し、強みを活かす",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    },
    {
-    "text": "（ＭＶＶ）を策定しました。",
-    "kind": "バリュー",
-    "themes": []
+    "text": "人間力を育み、成長を支える",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "個を高め、活かし合う",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGS4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7571218.0,
@@ -107,9 +130,96 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "3.3%",
+     "avg": "23%",
+     "pos": 18,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "15.6%",
+     "avg": "7.7%",
+     "pos": 80,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 82,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.9年",
+     "avg": "13.8年",
+     "pos": 20,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "757万円",
+     "avg": "680万円",
+     "pos": 70,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

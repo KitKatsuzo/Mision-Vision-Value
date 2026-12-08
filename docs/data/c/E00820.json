@@ -26,25 +26,14 @@
  "mvv": {
   "words": [
    {
-    "text": "3S精神",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "積水産業",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "企業活動を通じて社会的価値を創造する（Service）",
+    "text": "企業活動を通じて社会的価値を創造する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "積水を千仞の谿に決するスピードをもって市場を変革する（Speed）",
+    "text": "積水を千仞の谿に決するスピードをもって市場を変革する",
     "kind": "経営理念",
     "themes": [
      "challenge",
@@ -52,25 +41,57 @@
     ]
    },
    {
-    "text": "住・社会のインフラ創造",
+    "text": "際立つ技術と品質で社会からの信頼を獲得する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "積水化学グループは、際立つ技術と品質により、「住・社会のインフラ創造」と「ケミカルソリューション」のフロンティアを開拓し",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "積水化学グループ企業行動指針",
+    "text": "社会の発展に役立つ事業活動を行う。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "個人の能力を最大限に発揮し、活力ある組織をつくる。",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "お客様・取引先・株主・地域など広く社会から信頼される企業をめざす。",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "あらゆる企業活動において法およびその精神を遵守し、誠実に行動する。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBAY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9462708.0,
@@ -109,6 +130,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -126,13 +151,46 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "speed": {
    "v": "hard",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.7%",
+     "avg": "6.3%",
+     "pos": 41,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "93.3%",
+     "avg": "85.3%",
+     "pos": 65,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

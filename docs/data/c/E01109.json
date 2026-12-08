@@ -29,30 +29,62 @@
     "text": "世界の人々の健康と豊かな暮らしに貢献し、人々に喜ばれ、信頼される企業になる",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "豊かさの追求",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "世界№１・オンリーワン企業を目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "信用の確立",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "継続的な成長と発展",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "イノベーションへの挑戦",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "熱意、誠意、創意",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
     ]
    },
    {
     "text": "ＦＵＪＩＬＡＴＥＸ ＷＡＹ",
-    "kind": "行動指針",
+    "kind": "その他",
     "themes": []
-   },
-   {
-    "text": "世界の人々の健康と豊かな暮らしに貢献する",
-    "kind": "経営理念",
-    "themes": [
-     "care",
-     "society"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGMK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5594710.0,
@@ -91,28 +123,24 @@
   }
  },
  "check": {
-  "care": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
    "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "13.5年",
-     "avg": "16.1年",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-16.6%",
+     "avg": "26.1%",
      "pos": 0,
-     "n": 16,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "559万円",
-     "avg": "671万円",
-     "pos": 7,
      "n": 16,
      "src": "有価証券報告書",
      "at": "2026-03-31",
@@ -120,7 +148,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

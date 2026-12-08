@@ -32,7 +32,10 @@
    {
     "text": "化粧品で人々に夢と希望を与え、明るい世の中をつくりたい",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "英知と感性を融合し、独自の美しい価値と文化を創造する。",
@@ -43,28 +46,58 @@
    },
    {
     "text": "美しい知恵 人へ、地球へ。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Your Lifelong Beauty Partner",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "正しきことに従う心",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "人材育成理念",
-    "kind": "バリュー",
+    "text": "豊かな人間性と創造性を発揮できる社員とともに未来を拓きます。",
+    "kind": "経営理念",
     "themes": [
-     "grow"
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "一人ひとりの向上心と主体性を尊重し「自ら磨く」を基本とする。",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "自ら磨く人を積極的に支援する職場環境をつくる。",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSUW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7468001.0,
@@ -103,6 +136,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -123,6 +164,64 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "23.9%",
+     "avg": "6.3%",
+     "pos": 92,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.3%",
+     "pos": 84,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.8年",
+     "avg": "16年",
+     "pos": 23,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "747万円",
+     "avg": "716万円",
+     "pos": 58,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

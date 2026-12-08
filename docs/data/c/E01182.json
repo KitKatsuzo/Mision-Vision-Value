@@ -26,22 +26,39 @@
  "mvv": {
   "words": [
    {
-    "text": "人間として何が正しいのか",
+    "text": "全従業員の物心両面の幸福を追求すると同時に、人類、社会の進歩発展に貢献すること",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care",
+     "society"
+    ]
    },
    {
     "text": "京セラフィロソフィ",
-    "kind": "経営理念",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "アメーバ経営",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "社会との共生。世界との共生。自然との共生。共に生きる(LIVING TOGETHER)ことをすべての企業活動の基本に置き",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF47",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7397108.0,
@@ -79,5 +96,43 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16年",
+     "avg": "16.1年",
+     "pos": 49,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "740万円",
+     "avg": "710万円",
+     "pos": 57,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

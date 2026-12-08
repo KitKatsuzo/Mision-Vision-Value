@@ -29,19 +29,40 @@
  "mvv": {
   "words": [
    {
-    "text": "限りなく美しい地球を未来につなぐ",
+    "text": "我々は常に革新を起こし特徴ある価値の創造により世界に貢献する",
     "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "我々は常に世界的視野に立って事業を推進する",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "我々は常に世界のお客様の満足のため環境重視、品質至上、スピードある行動を実践する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "限りなく美しい地球を未来につなぐ",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV82",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6386000.0,
@@ -73,8 +94,29 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.3%",
+     "avg": "35.8%",
+     "pos": 27,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

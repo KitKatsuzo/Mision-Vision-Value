@@ -26,22 +26,68 @@
  "mvv": {
   "words": [
    {
-    "text": "ありたい風土",
+    "text": "人と社会に素晴らしい「快」を提供する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "人として何が正しいか",
-    "kind": "バリュー",
-    "themes": []
+    "text": "お客様を第一に考える風土",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "攻守両面の挑戦を、会社も個人も共に実行する風土",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "部門間や役職・世代による壁が無く、全社で連携が進む風土",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "一人ひとりが主体性と自律性を発揮する風土",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社内外から謙虚に学び、進化し続ける風土",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "人が育ち、育て合い、組織も育つ風土",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様志向を貫く",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSXS",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7554189.0,
@@ -79,5 +125,39 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.8%",
+     "avg": "18.2%",
+     "pos": 28,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -29,23 +29,55 @@
     "text": "安全・安定",
     "kind": "ビジョン",
     "themes": [
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "人材尊重",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
     ]
    },
    {
     "text": "環境問題をビジネスチャンスと捉える",
     "kind": "経営理念",
     "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "省エネルギー化及び電力使用量低減によりCO２の排出量を削減する。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "リサイクルを推進し、廃棄物の削減と資源の有効活用に貢献する。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "リサイクルプラスチックの利用に関する研究開発を推進する。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YZ2B",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5214626.0,
@@ -84,13 +116,63 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12年",
+     "avg": "16年",
+     "pos": 20,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "521万円",
+     "avg": "716万円",
+     "pos": 7,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "49.2%",
+     "avg": "18.2%",
+     "pos": 92,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

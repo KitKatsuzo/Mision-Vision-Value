@@ -29,13 +29,12 @@
     "text": "革新的な医薬品とサービスの提供を通じて新しい価値を創造し、世界の医療と人々の健康に貢献する",
     "kind": "ミッション",
     "themes": [
-     "challenge",
-     "care"
+     "society"
     ]
    },
    {
     "text": "患者中心の高度で持続可能な医療を実現する、ヘルスケア産業のトップイノベーター",
-    "kind": "パーパス",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
@@ -43,39 +42,25 @@
    {
     "text": "フロンティア精神",
     "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "真に価値あるソリューションだけが選ばれる",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "イノベーションの追求",
-    "kind": "ミッション",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "Value Delivery",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "成長基盤",
-    "kind": "バリュー",
+    "text": "デジタル技術によって中外製薬のビジネスを革新し、社会を変えるヘルスケアソリューションを提供するトップイノベーターになる",
+    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTBJ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 13507769.0,
@@ -114,6 +99,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -130,43 +119,6 @@
      "good": 0
     }
    ]
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15年",
-     "avg": "9.6年",
-     "pos": 76,
-     "n": 81,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,351万円",
-     "avg": "829万円",
-     "pos": 96,
-     "n": 81,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

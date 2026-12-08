@@ -24,10 +24,24 @@
  "mvv": {
   "words": [
    {
-    "text": "快適でより豊かな社会づくり",
+    "text": "快適でより豊かな社会づくりに貢献すること",
     "kind": "経営理念",
     "themes": [
      "society"
+    ]
+   },
+   {
+    "text": "すべての人を顧客と考え",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "創造と革新に挑戦し",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
     ]
    },
    {
@@ -38,12 +52,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGAU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7604000.0,
@@ -71,6 +85,27 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.7%",
+     "avg": "18.2%",
+     "pos": 58,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   },
   "speed": {
    "v": "hard",

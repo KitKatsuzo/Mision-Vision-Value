@@ -26,23 +26,31 @@
  "mvv": {
   "words": [
    {
+    "text": "一人ひとりの、生きるに、活きる。",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "diverse"
+    ]
+   },
+   {
     "text": "自然と健康を科学する",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
     "text": "漢方医学と西洋医学の融合により、世界で類のない最高の医療提供に貢献します",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "一人ひとりの、生きるに、活きる。",
-    "kind": "パーパス",
-    "themes": [
-     "diverse"
-    ]
+    "text": "順天の精神",
+    "kind": "その他",
+    "themes": []
    },
    {
     "text": "自然と生きる力を、未来へ。",
@@ -50,19 +58,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "実現に資する人的資本の充足と漢方薬的組織の開発推進による組織",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFC1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9114000.0,
@@ -101,34 +104,9 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15.5年",
-     "avg": "9.6年",
-     "pos": 79,
-     "n": 81,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "911万円",
-     "avg": "829万円",
-     "pos": 65,
-     "n": 81,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "diverse": {
    "v": "gap",
@@ -158,10 +136,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

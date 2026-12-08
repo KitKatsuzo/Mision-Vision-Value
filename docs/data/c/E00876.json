@@ -27,32 +27,58 @@
   "words": [
    {
     "text": "世のため人のため、他人（ひと）のやれないことをやる",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "独自の技術に新たな要素を取り込み、顧客、社会、地球に貢献し、持続的に成長するスペシャリティ化学企業",
     "kind": "ビジョン",
     "themes": [
-     "grow",
-     "society"
+     "society",
+     "grow"
     ]
    },
    {
-    "text": "＜私たちの信条＞の実現を目指し、社員一人ひとりが可能性を追い求めて挑戦する文化を推進します。",
-    "kind": "ミッション",
+    "text": "機会としてのサステナビリティ",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ネットワーキングから始めるイノベーション",
+    "kind": "その他",
     "themes": [
      "challenge",
-     "care"
+     "team"
+    ]
+   },
+   {
+    "text": "人と組織のトランスフォーメーション",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "クラレグループ行動規範",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSSZ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8089641.0,
@@ -91,10 +117,6 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
@@ -116,34 +138,46 @@
     }
    ]
   },
-  "care": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "17.8年",
-     "avg": "16年",
-     "pos": 80,
-     "n": 200,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "7.7%",
+     "avg": "6.3%",
+     "pos": 59,
+     "n": 177,
      "src": "有価証券報告書",
      "at": "2025-12-31",
-     "good": 1
+     "good": 0
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "809万円",
-     "avg": "716万円",
-     "pos": 77,
-     "n": 200,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "102.7%",
+     "avg": "85.3%",
+     "pos": 97,
+     "n": 171,
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

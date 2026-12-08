@@ -26,24 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "時代が必要とする企業",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "まずやってみる、未来のために。",
+    "text": "創造性に富んだ信頼される製品の提供を通じて科学技術と産業の発展に寄与し企業の成長と発展を期し、親しまれる経営で社会に貢献",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "Reliable Company",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "まずやってみる、未来のために。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9NY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5746000.0,
@@ -84,6 +94,31 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.7%",
+     "avg": "21.3%",
+     "pos": 34,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

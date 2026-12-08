@@ -27,48 +27,60 @@
   "words": [
    {
     "text": "先端・信頼の医薬で、世界の人々の健康に貢献する",
-    "kind": "パーパス",
+    "kind": "経営理念",
     "themes": [
-     "care",
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "企業価値の持続的向上",
-    "kind": "パーパス",
-    "themes": []
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "組織における価値観と行動",
+    "text": "変化する医療の最先端に立ち、科学の進歩を患者さんの『価値』に変える",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "高い倫理観",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "変革への挑戦",
-    "kind": "バリュー",
+    "text": "顧客志向",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "創造性発揮",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "変革的リーダーシップ",
-    "kind": "バリュー",
+    "text": "Employer of Choice：現在そして未来の社員に選ばれる会社",
+    "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "care"
     ]
-   },
-   {
-    "text": "結果志向",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBPK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 11315057.0,
@@ -107,6 +119,31 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "65%",
+     "avg": "25.1%",
+     "pos": 77,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -130,27 +167,6 @@
      "avg": "829万円",
      "pos": 91,
      "n": 81,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "65%",
-     "avg": "25.1%",
-     "pos": 77,
-     "n": 63,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1

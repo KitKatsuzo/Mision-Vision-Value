@@ -26,37 +26,58 @@
  "mvv": {
   "words": [
    {
-    "text": "EWAY Future & Beyond",
-    "kind": "行動指針",
-    "themes": []
+    "text": "患者様と生活者の皆様の喜怒哀楽を第一義に考え、そのベネフィット向上に貢献することを企業理念としています。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "患者様とそのご家族",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "グローバルHRイニシアチブ",
-    "kind": "パーパス",
-    "themes": []
+    "text": "ヒューマン・ヘルスケア（hhc）企業となることをめざしています。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "生ききるを支える",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "安定的な雇用の確保",
-    "kind": "経営理念",
-    "themes": []
+    "text": "社員一人ひとりのエナジーを解き放ち、組織のシナジーを生み出し、社会的インパクトの最大化に貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "We see difference, we see potential.",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "安定的な雇用の確保、人権および多様性の尊重、自己実現を支える成長機会の充実、働きやすい環境の整備",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB05",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 11233821.0,
@@ -94,5 +115,80 @@
    "avg": 25.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "14.3%",
+     "avg": "16.8%",
+     "pos": 30,
+     "n": 46,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "97.5%",
+     "avg": "88.2%",
+     "pos": 64,
+     "n": 40,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.5年",
+     "avg": "9.6年",
+     "pos": 95,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,123万円",
+     "avg": "829万円",
+     "pos": 90,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

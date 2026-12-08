@@ -22,13 +22,64 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "有益な化学品の研究開発、製造、販売によって社会に貢献し",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "事業の成長発展を通じて社員の生活向上を図り",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "利潤の適正な配分を以って株主の負託に応える",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "新製品開発の推進",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "市場拡大への挑戦",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "設備投資による環境負荷の低減",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営資源活用の最大化",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "システムの効率利用",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XLSD",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6780000.0,
@@ -52,5 +103,31 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11%",
+     "avg": "18.2%",
+     "pos": 37,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

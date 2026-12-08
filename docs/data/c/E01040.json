@@ -26,14 +26,7 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちは、美しさと健康とを創りだすことで生活・文化の向上に貢献します。",
-    "kind": "経営理念",
-    "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "豊かな心、知識、生活",
+    "text": "美しさと健康とを創りだすことで生活・文化の向上に貢献",
     "kind": "経営理念",
     "themes": [
      "society"
@@ -47,17 +40,41 @@
     ]
    },
    {
-    "text": "クリーン・ビューティーへの積極取組",
+    "text": "コロナからの復活・回復のモメンタムを持続し、更なる成長へ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "競争優位にある「強み」製品の強化と拡大",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "クリーン・ビューティーへの積極取組",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "高収益体質への転換",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y7HD",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5400000.0,
@@ -96,36 +113,28 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "9.9年",
-     "avg": "16年",
-     "pos": 12,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "91.3%",
+     "avg": "18.2%",
+     "pos": 97,
      "n": 200,
      "src": "有価証券報告書",
      "at": "2026-02-28",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "540万円",
-     "avg": "716万円",
-     "pos": 10,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": -1
+     "good": 1
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

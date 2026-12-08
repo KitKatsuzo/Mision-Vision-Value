@@ -28,7 +28,9 @@
    {
     "text": "事業は人なり",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "商いの基は品質にあり",
@@ -41,8 +43,7 @@
     "text": "革新なくして未来なし",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "challenge"
     ]
    },
    {
@@ -53,36 +54,39 @@
     ]
    },
    {
-    "text": "100年先も必要とされる会社",
-    "kind": "ビジョン",
+    "text": "Heart & Technology",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "持続的な成長に向けた飛躍",
+    "text": "100年先も必要とされる会社",
     "kind": "ビジョン",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
-    "text": "人間を尊重し、明るい経営を実現する",
-    "kind": "経営理念",
-    "themes": []
+    "text": "循環型社会の実現に貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "個性を尊重し、事業の場で活躍できる人をつくる",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
+     "grow",
      "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHIJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6931805.0,

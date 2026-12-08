@@ -29,46 +29,51 @@
     "text": "人と自然が調和する豊かな環境づくりに貢献する",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    },
    {
     "text": "人権と多様性の尊重",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
      "diverse"
     ]
    },
    {
     "text": "安全最優先",
-    "kind": "経営理念",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "コンプライアンスの徹底",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "コンプライアンスの徹底",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "サステナビリティへの貢献",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "やさしさ",
+    "text": "持続可能な環境配慮型社会の実現",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEO8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9816216.0,
@@ -111,10 +116,6 @@
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "diverse": {
    "v": "gap",
    "facts": [
@@ -141,6 +142,35 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19年",
+     "avg": "15.6年",
+     "pos": 88,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "982万円",
+     "avg": "812万円",
+     "pos": 82,
+     "n": 147,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   },

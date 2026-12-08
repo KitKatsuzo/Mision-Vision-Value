@@ -26,20 +26,71 @@
  "mvv": {
   "words": [
    {
-    "text": "健康いきいき職場づくりチーム",
+    "text": "調和と誠実の精神",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会のニーズに沿った新たな付加価値とより高い品質を日々創造、提供し",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様をはじめとする社会の信頼に応え",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社業の発展を期するとともに、バンドーグループの従業員たることに誇りを持ち",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "社会に貢献することを期する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Creating New Value for the Future",
     "kind": "ビジョン",
     "themes": [
-     "care",
-     "team"
+     "challenge"
+    ]
+   },
+   {
+    "text": "価値創造",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "バンドーグループ健康宣言",
+    "kind": "その他",
+    "themes": [
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEMC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7332412.0,
@@ -78,6 +129,35 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27.2%",
+     "avg": "26.1%",
+     "pos": 60,
+     "n": 16,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -106,10 +186,6 @@
      "good": 1
     }
    ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

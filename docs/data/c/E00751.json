@@ -27,7 +27,7 @@
   "words": [
    {
     "text": "化学の力で社会を変える",
-    "kind": "バリュー",
+    "kind": "パーパス",
     "themes": [
      "society"
     ]
@@ -40,25 +40,37 @@
    {
     "text": "機敏さと柔軟性",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "speed"
+    ]
    },
    {
     "text": "枠を超えるオープンマインド",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
    },
    {
-    "text": "再生可能エネルギーの使用拡大",
+    "text": "未来への先見性と高い倫理観",
     "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界トップクラスの機能性化学メーカー",
+    "kind": "ビジョン",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTT8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 11319076.0,
@@ -99,6 +111,60 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-5.1%",
+     "avg": "18.2%",
+     "pos": 10,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.9%",
+     "avg": "6.3%",
+     "pos": 54,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.3%",
+     "pos": 84,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

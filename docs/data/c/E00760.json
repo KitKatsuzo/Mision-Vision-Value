@@ -26,10 +26,9 @@
  "mvv": {
   "words": [
    {
-    "text": "信頼と誠実を大切にし、ものづくりを通じて新たな価値の創造と豊かな社会の実現に貢献する",
-    "kind": "経営理念",
+    "text": "産業を「モト」から支え、共に未来を築く",
+    "kind": "パーパス",
     "themes": [
-     "challenge",
      "society"
     ]
    },
@@ -37,7 +36,7 @@
     "text": "企業価値の向上と持続的成長の追求",
     "kind": "ビジョン",
     "themes": [
-     "grow"
+     "challenge"
     ]
    },
    {
@@ -46,14 +45,36 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "経営資源の最適化と収益力強化を推進し、企業価値向上への基盤強化を図る",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、信頼と誠実を大切にし、ものづくりを通じて、新たな価値の創造と豊かな社会の実現に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "一人ひとりが自分らしく働く",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD99",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6708649.0,
@@ -92,6 +113,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -109,13 +134,38 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "1.6%",
+     "avg": "6.3%",
+     "pos": 5,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "60%",
+     "avg": "85.3%",
+     "pos": 18,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

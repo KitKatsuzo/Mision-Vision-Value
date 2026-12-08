@@ -28,20 +28,31 @@
    {
     "text": "Global Innovator for Crop & Life 食とくらしのグローバルイノベーター",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "Global Innovator for Crop ＆ Life 食とくらしのグローバルイノベーター",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "世界中の人々の安全で安定的な食の確保とくらしを守る",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Growing Global for Sustainability（GGS）",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YATP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8030534.0,
@@ -79,5 +90,27 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.6%",
+     "avg": "18.2%",
+     "pos": 84,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

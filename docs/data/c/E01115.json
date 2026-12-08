@@ -28,7 +28,10 @@
    {
     "text": "ステークホルダー・エンゲージメントを高める",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "個性を尊重し特徴ある企業に高めよう。豊かな人間関係、生活の向上を目指し社会に奉仕しよう。",
@@ -40,18 +43,18 @@
    },
    {
     "text": "環境にやさしいものづくり",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKQB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5736000.0,
@@ -90,6 +93,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "diverse": {
    "v": "mixed",
    "facts": [
@@ -118,10 +129,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

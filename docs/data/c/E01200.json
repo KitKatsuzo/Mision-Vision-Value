@@ -34,30 +34,32 @@
    },
    {
     "text": "最高の品質を追究します",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "最高のサービスを提供します",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "創意と工夫で挑戦します",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFPM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5531000.0,

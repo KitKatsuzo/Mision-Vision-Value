@@ -33,6 +33,7 @@
     "text": "愛業至誠：良品と均質 奉仕と信用 協力と発展",
     "kind": "経営理念",
     "themes": [
+     "sincere",
      "team"
     ]
    },
@@ -45,17 +46,47 @@
     ]
    },
    {
-    "text": "販売した製品の使用",
-    "kind": "バリュー",
-    "themes": []
+    "text": "きれいで快適・健康な暮らしの実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会・地球環境への貢献",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "きれいと快適・健康",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "人とのつながり",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "限りある水資源を守り、未来へつなぐ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC72",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7812740.0,
@@ -94,6 +125,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []
@@ -102,9 +137,34 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.9年",
+     "avg": "16.7年",
+     "pos": 79,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "781万円",
+     "avg": "690万円",
+     "pos": 83,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

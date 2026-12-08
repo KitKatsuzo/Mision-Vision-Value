@@ -29,52 +29,47 @@
     "text": "地球環境との調和の中で、材料・物質の革新と創出を通して高品質の製品とサービスを顧客に提供し、もって広く社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "化学の力で社会課題を解決し、多様な価値の創造を通して持続的に成長し続ける企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "diverse"
     ]
    },
    {
     "text": "環境と調和した循環型社会",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    },
    {
-    "text": "®とRose",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "®とは、当社グループが目指す未来社会実現のため、提供する製品",
-    "kind": "バリュー",
+    "text": "健康・安心にくらせる快適社会",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "®製品、QOL向上貢献価値の高いものをRose",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "®/ Rose",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "®製品売上収益比率、GHG排出量削減率、重大事故件数、重大な法令",
-    "kind": "バリュー",
-    "themes": []
+    "text": "多様な価値を生み出す包摂社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGUI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8717118.0,
@@ -113,30 +108,42 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "3.5%",
-     "avg": "18.2%",
-     "pos": 22,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8%",
+     "avg": "6.3%",
+     "pos": 61,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "97.3%",
+     "avg": "85.3%",
+     "pos": 70,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

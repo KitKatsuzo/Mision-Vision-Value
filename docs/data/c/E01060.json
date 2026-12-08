@@ -26,20 +26,48 @@
    {
     "text": "化学の好奇心でエレクトロニクスに役立てる",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "人的資本経営の推進",
+    "text": "Team JPCでRedox技術を深化！進化！新化！",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "好奇心をもって挑戦する人材",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "当事者意識をもってやり遂げる人材",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "多様性を尊重し周囲と協働できる人材",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD8M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8579000.0,
@@ -63,5 +91,39 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-3.4%",
+     "avg": "18.2%",
+     "pos": 12,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

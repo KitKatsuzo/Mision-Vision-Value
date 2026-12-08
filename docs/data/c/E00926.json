@@ -34,18 +34,25 @@
    },
    {
     "text": "明るく、活力のある、和やかな",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "team"
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会に貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ5N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8124000.0,
@@ -88,7 +95,7 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

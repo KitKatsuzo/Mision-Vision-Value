@@ -26,42 +26,53 @@
  "mvv": {
   "words": [
    {
-    "text": "ひととの繋がりの中で新しい美を探求・創造・共有し、一人ひとりの人生を豊かにする",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge",
-     "diverse"
-    ]
-   },
-   {
-    "text": "The Shiseido Way",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "一瞬も 一生も 美しく",
+    "text": "美と健康を通じてお客さまのお役に立ち、社会へ貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "BEAUTY INNOVATIONS FOR A BETTER WORLD",
     "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "美の力でよりよい世界を。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ひととの繋がりの中で新しい美を探求・創造・共有し、一人ひとりの人生を豊かにする",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "一瞬も 一生も 美しく",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "地球環境の負荷軽減",
-    "kind": "バリュー",
+    "text": "万物資生",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSCU",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7080304.0,
@@ -100,22 +111,13 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-4%",
-     "avg": "18.2%",
-     "pos": 11,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "diverse": {
    "v": "match",
@@ -145,10 +147,6 @@
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

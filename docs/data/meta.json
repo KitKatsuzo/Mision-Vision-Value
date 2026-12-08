@@ -1,7 +1,7 @@
 {
- "built": "2026-12-07",
- "companies": 3776,
- "tracked": 175,
+ "built": "2026-12-08",
+ "companies": 3775,
+ "tracked": 333,
  "industries": [
   [
    "情報・通信業",
@@ -13,7 +13,7 @@
   ],
   [
    "小売業",
-   322
+   321
   ],
   [
    "卸売業",
@@ -138,27 +138,39 @@
  ],
  "years": 5,
  "model": "gemini-flash-lite-latest",
- "words": 9002,
+ "words": 9564,
  "gbiz": false,
  "ai": {
-  "ok": 11,
-  "fail": 2,
+  "ok": 458,
+  "fail": 8,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
   "errors": [
    [
-    "Invalid control character at: line 1 column 136 (char 135)",
+    "Extra data: line 26 column 4 (char 540)",
     1
    ],
    [
-    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
+    "Extra data: line 14 column 4 (char 291)",
+    1
+   ],
+   [
+    "Extra data: line 25 column 4 (char 587)",
+    1
+   ],
+   [
+    "Extra data: line 14 column 4 (char 264)",
+    1
+   ],
+   [
+    "Expecting property name enclosed in double quotes: line 99 column 7 (char 2336)",
     1
    ]
   ]
  },
  "mvv": {
-  "ai": 300,
+  "ai": 585,
   "none": 114,
-  "fail": 474,
-  "rule": 2888
+  "fail": 439,
+  "rule": 2637
  }
 }

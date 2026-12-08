@@ -29,25 +29,54 @@
     "text": "複合技術による価値ある製品の創造とサービスを通じて社会の安全・安心・環境へ貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "複合技術による価値ある製品の創造とサービスを通じて社会の安全・安心・環境に貢献する企業グループを目指します。",
-    "kind": "経営理念",
+    "text": "積水樹脂グループの経営理念・ビジョンの実現に向け、自ら考え、行動し、挑戦し続ける人財の育成に取り組んでいきます。",
+    "kind": "行動指針",
     "themes": [
      "challenge",
-     "society"
+     "grow"
+    ]
+   },
+   {
+    "text": "挑戦：好奇心を持ち、柔軟な発想で変革に挑戦し続ける人財",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "協働：共通の目標に向けて協働し、成果を最大化できる人財",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "感謝：感謝の気持ちを大切にし、公正・誠実に行動できる人財",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人も組織もイキイキと輝く、Well-being経営",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIY2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6479323.0,
@@ -86,6 +115,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -103,9 +140,71 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.4年",
+     "avg": "16年",
+     "pos": 75,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "648万円",
+     "avg": "716万円",
+     "pos": 34,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.2%",
+     "avg": "6.3%",
+     "pos": 9,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.3%",
+     "pos": 84,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

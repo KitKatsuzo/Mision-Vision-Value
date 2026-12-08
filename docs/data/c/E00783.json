@@ -33,32 +33,31 @@
     "text": "進取と共創。ガスで未来を拓く。The Gas Professionals",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "エレクトロニクス事業の拡大",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "Commercial, Operations, Resilience and Execution（CORE）",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "私たちは、革新的なガスソリューションにより社会に新たな価値を提供し、あらゆる産業の発展に貢献すると共に、人と社会と地球の",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "進取の気概（イノベーティブマインド）",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB9P",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 10641000.0,
@@ -97,12 +96,25 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42%",
+     "avg": "18.2%",
+     "pos": 87,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

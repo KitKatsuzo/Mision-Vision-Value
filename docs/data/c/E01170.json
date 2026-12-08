@@ -29,56 +29,65 @@
     "text": "オハラグループは、常に個性的な新しい価値を創造して、強い企業を構築し、オハラグループ全員の幸福と社会の繁栄に貢献します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "オプティクス技術への貢献",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "価値協創による新ビジネス創出",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "価値創造力・効率性・収益力向上",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "コア組織能力・コアプロセスの強化",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "grow"
     ]
    },
    {
-    "text": "生活・文化の向上",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "フロンティア開拓",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "地球環境の改善",
-    "kind": "ミッション",
+    "text": "社会課題・環境問題への取り組み",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "ひかる素材",
-    "kind": "経営理念",
-    "themes": []
+    "text": "オハラグループは、経営理念、コーポレート・メッセージのもと、より良い社会の実現に貢献する「ひかる素材」を創り、ステークホ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "（自ら挑戦し）ひかり、（周囲も）ひからせる人材",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHTP",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5958761.0,
@@ -117,6 +126,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -134,40 +151,7 @@
     }
    ]
   },
-  "care": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15.6年",
-     "avg": "16.7年",
-     "pos": 40,
-     "n": 49,
-     "src": "有価証券報告書",
-     "at": "2025-10-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "596万円",
-     "avg": "690万円",
-     "pos": 31,
-     "n": 49,
-     "src": "有価証券報告書",
-     "at": "2025-10-31",
-     "good": 0
-    }
-   ]
-  },
   "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "society": {
    "v": "none",
    "facts": []
   }

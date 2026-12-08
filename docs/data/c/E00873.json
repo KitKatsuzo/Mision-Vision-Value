@@ -26,32 +26,71 @@
  "mvv": {
   "words": [
    {
-    "text": "東レ理念",
+    "text": "企業は社会の公器であり、その事業を通じて社会に貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "企業行動指針",
+    "text": "わたしたちは新しい価値の創造を通じて社会に貢献します",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "企業文化",
-    "kind": "バリュー",
-    "themes": []
+    "text": "お客様のために新しい価値と高い品質の製品とサービスを",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "すべての人が健やかに心地よく暮らす世界",
+    "text": "社員のために働きがいと公正な機会を",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "株主のために誠実で信頼に応える経営を",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会のために社会の一員として責任を果たし相互信頼と連携を",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "人と地球が調和し 資源が循環し 自然が再生していく世界",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "すべての人が健やかに 心地よく暮らす世界",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFG9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8384000.0,
@@ -89,5 +128,93 @@
    "avg": 13.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16%",
+     "avg": "13.6%",
+     "pos": 54,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.4年",
+     "avg": "17.4年",
+     "pos": 52,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "838万円",
+     "avg": "594万円",
+     "pos": 96,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.9%",
+     "avg": "8.9%",
+     "pos": 35,
+     "n": 38,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "92.8%",
+     "avg": "87.6%",
+     "pos": 61,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -29,17 +29,25 @@
     "text": "ヘルスケアにおける新しい価値の創造を通じて、人々の健康と医療の未来に貢献する",
     "kind": "ミッション",
     "themes": [
-     "challenge",
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "人を想い、人が高める",
+    "kind": "その他",
+    "themes": [
+     "grow",
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB46",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8102000.0,
@@ -78,6 +86,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -94,6 +106,10 @@
      "good": -1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   },
   "care": {
    "v": "match",

@@ -27,16 +27,22 @@
   "words": [
    {
     "text": "クレハグループ企業理念",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "未来創造への挑戦",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "society"
+     "challenge"
     ]
+   },
+   {
+    "text": "Technology to Value(技術の進化を更なる価値へ)",
+    "kind": "その他",
+    "themes": []
    },
    {
     "text": "独自技術でスペシャリティを追求し、未来を拓く社会貢献企業",
@@ -44,14 +50,22 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "知恵・情熱・共創の心",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFHO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7418000.0,
@@ -90,6 +104,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -107,7 +125,11 @@
     }
    ]
   },
-  "society": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

@@ -26,6 +26,27 @@
  "mvv": {
   "words": [
    {
+    "text": "自由闊達",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "技術のたゆまざる研鑽",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "製品の高度化",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "社会への貢献",
     "kind": "経営理念",
     "themes": [
@@ -41,23 +62,27 @@
    },
    {
     "text": "皆が活き活きと誇りをもって働ける",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
    },
    {
-    "text": "ダイバーシティ・エクイティ&インクルージョン",
-    "kind": "バリュー",
+    "text": "皆がいきいきと誇りをもって働ける",
+    "kind": "その他",
     "themes": [
-     "diverse"
+     "care",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT0N",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9729000.0,
@@ -96,10 +121,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "diverse": {
    "v": "gap",
    "facts": [
@@ -128,6 +149,60 @@
      "good": -1
     }
    ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "69.2%",
+     "avg": "18.2%",
+     "pos": 95,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.7年",
+     "avg": "16年",
+     "pos": 62,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "973万円",
+     "avg": "716万円",
+     "pos": 96,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

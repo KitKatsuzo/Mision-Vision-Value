@@ -32,14 +32,29 @@
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "独自の強みを最大限に活かし、環境や社会に貢献することで、社会とともに成長し続けるグローバル企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "世界中のお客様に必要とされる企業",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIEL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8212859.0,
@@ -97,6 +112,14 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

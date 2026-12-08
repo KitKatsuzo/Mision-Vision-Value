@@ -29,27 +29,24 @@
     "text": "私たちは、人と地球環境を大切にし、革新的な技術で、豊かな社会の発展に貢献します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "care",
      "society"
     ]
    },
    {
-    "text": "共有すべき行動精神",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "イビテクノの進化",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC4B",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7663191.0,
@@ -88,6 +85,39 @@
   }
  },
  "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.9年",
+     "avg": "16.1年",
+     "pos": 61,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "766万円",
+     "avg": "710万円",
+     "pos": 65,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -104,10 +134,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

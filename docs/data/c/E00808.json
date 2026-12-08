@@ -26,35 +26,36 @@
  "mvv": {
   "words": [
    {
-    "text": "KAITEKI Vision 35",
+    "text": "革新的なソリューションで、人、社会、そして地球の心地よさが続いていくKAITEKIの実現をリードしていく",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "事業選別の３つの基準",
+    "text": "社会課題に最適なソリューションを提供し続け、素材の力で顧客を感動させる『グリーン・スペシャリティ企業』になる。",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "規律ある事業運営の３原則",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "私たちは、革新的なソリューションで、人、社会、そして地球の心地よさが続いていくKAITEKIの実現をリードしていきます。",
     "kind": "パーパス",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFSR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 11889000.0,
@@ -93,6 +94,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -110,8 +115,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -26,16 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "楽しい社会の実現",
+    "text": "楽しい社会を実現します。",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "あらゆる技術",
-    "kind": "経営理念",
-    "themes": []
+    "text": "我がグループは常に従業者が挑戦し成長できる機会を生み出し、自ら目標を立て、その実現に向けて高い志を持つ集団を目指します。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "スピード＆コミュニケーション",
+    "kind": "その他",
+    "themes": [
+     "speed",
+     "team"
+    ]
+   },
+   {
+    "text": "多様化する組織や社会に対応する自律型人材の育成・活用",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    },
    {
     "text": "太陽バリュー",
@@ -43,12 +62,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBLG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9844903.0,
@@ -90,6 +109,64 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.7%",
+     "avg": "18.2%",
+     "pos": 86,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "28.6%",
+     "avg": "6.3%",
+     "pos": 95,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.3%",
+     "pos": 84,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

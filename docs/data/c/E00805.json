@@ -27,23 +27,18 @@
   "words": [
    {
     "text": "人々が幸せになれる製品を生み出し、その結果として、より企業価値の高い企業を目指していきたい",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "care"
+     "society"
     ]
-   },
-   {
-    "text": "Beyond the Chemical ～化学を超えて 化学の向こうへ～",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDCE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7318000.0,
@@ -82,34 +77,9 @@
   }
  },
  "check": {
-  "care": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15.18年",
-     "avg": "16年",
-     "pos": 37,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "732万円",
-     "avg": "716万円",
-     "pos": 54,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

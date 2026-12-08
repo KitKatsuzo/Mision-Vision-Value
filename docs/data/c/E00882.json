@@ -26,9 +26,19 @@
  "mvv": {
   "words": [
    {
+    "text": "もの創りを通して広く社会の発展に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "Be the best SPICE!～心躍る極上のスパイスになる～",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "diverse",
+     "society"
+    ]
    },
    {
     "text": "もの創りを通して広く社会の発展に貢献する",
@@ -38,19 +48,20 @@
     ]
    },
    {
-    "text": "私たち新日本理化グループは、もの創りを通して広く社会の発展に貢献します。",
-    "kind": "経営理念",
+    "text": "保守的人材から挑戦型人材への変革 ～Change & Challenge！～",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGXD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7301000.0,
@@ -90,6 +101,56 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.5%",
+     "avg": "6.3%",
+     "pos": 68,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.3%",
+     "pos": 84,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-0.8%",
+     "avg": "18.2%",
+     "pos": 16,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

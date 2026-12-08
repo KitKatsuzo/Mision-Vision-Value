@@ -28,16 +28,60 @@
     "text": "ユニークな発想で新しい価値を創造する",
     "kind": "ミッション",
     "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "あらゆる表面のリノベーション＆イノベーションカンパニーへ",
+    "kind": "ビジョン",
+    "themes": [
      "challenge"
+    ]
+   },
+   {
+    "text": "環境対応重視の事業展開",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人的資本経営の実現",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "責任ある事業活動",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境対応を重視した「機能・技術」と「市場」を掛け合わせた事業拡大",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会の一員としての責務、社会と顧客からの信頼獲得",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XH69",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6556000.0,
@@ -85,6 +129,18 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

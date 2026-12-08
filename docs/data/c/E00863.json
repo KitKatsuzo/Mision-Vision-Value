@@ -31,14 +31,21 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "包装の機能を高め続けることで人類の豊かな生活に貢献することが使命である",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5LD",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 4986000.0,
@@ -79,6 +86,10 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

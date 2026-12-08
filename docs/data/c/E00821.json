@@ -28,50 +28,62 @@
    {
     "text": "大地の永遠と人類の繁栄に貢献する",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "STAGE30",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "安心で快適な人々のくらし",
-    "kind": "経営理念",
     "themes": [
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "社会の期待と社員の意欲に応える会社",
     "kind": "ビジョン",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "grow"
     ]
    },
    {
     "text": "まずやってみよう",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "つながろう",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "磨き上げよう",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "ゼオンを動かす５つの歯車",
-    "kind": "経営理念",
-    "themes": []
+    "text": "心からワクワクできる会社の実現",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "イノベーションでほかにない価値を提供",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ12",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7763347.0,
@@ -110,7 +122,36 @@
   }
  },
  "check": {
-  "sincere": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.9%",
+     "avg": "18.2%",
+     "pos": 43,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
    "v": "hard",
    "facts": []
   },
@@ -142,10 +183,6 @@
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

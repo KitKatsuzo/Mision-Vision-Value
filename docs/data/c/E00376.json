@@ -26,20 +26,57 @@
  "mvv": {
   "words": [
    {
-    "text": "Challenge for the future 未来を創造する挑戦",
+    "text": "カラダもココロも豊かで楽しい毎日に",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "わたしたちはおいしさ・たのしさ・健康を追求し、食品と化成品を通じて世界中の人々を笑顔にしていきます。",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様重視の経営",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "sincere"
+    ]
+   },
+   {
+    "text": "迅速、確実な仕事とたゆまぬ創意工夫に基づく独自性のある経営",
+    "kind": "経営理念",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "人間性を尊重し、能力、意欲を最大限に発揮する活力ある経営",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "Challenge for the future 未来を創造する挑戦",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHY5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6249000.0,
@@ -78,23 +115,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "37.7%",
-     "avg": "22.1%",
-     "pos": 74,
-     "n": 125,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "gap",
    "facts": [
@@ -115,6 +135,83 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "promise",
+     "k": "女性の管理職比率 2030年度目標10％",
+     "p": 1,
+     "val": "late",
+     "src": "有価証券報告書",
+     "at": "2024-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.8%",
+     "avg": "10.4%",
+     "pos": 13,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "90.9%",
+     "pos": 73,
+     "n": 115,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "promise",
+     "k": "女性の管理職比率 2030年度目標10％",
+     "p": 1,
+     "val": "late",
+     "src": "有価証券報告書",
+     "at": "2024-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.7%",
+     "avg": "22.1%",
+     "pos": 74,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   }

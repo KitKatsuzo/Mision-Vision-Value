@@ -25,23 +25,23 @@
  "mvv": {
   "words": [
    {
-    "text": "人にやさしい快適な生活環境づくりに貢献します。そして、独創性と活力ある人材で、小さな巨人をめざします。",
+    "text": "人にやさしい快適な生活環境づくりに貢献します。",
     "kind": "経営理念",
     "themes": [
-     "grow",
-     "society"
-    ]
-   },
-   {
-    "text": "お客様が満足する商品とは何か",
-    "kind": "経営理念",
-    "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "100期へ向けて新たな時代への挑戦 Challenge of a new era",
+    "text": "独創性と活力ある人材で、小さな巨人をめざします。",
     "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "100期へ向けて新たな時代への挑戦 Challenge of a new era",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
@@ -50,16 +50,17 @@
     "text": "人にやさしい快適な生活環境づくりに貢献する",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJHR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 4494000.0,
@@ -98,10 +99,6 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []

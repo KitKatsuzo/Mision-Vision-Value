@@ -26,10 +26,26 @@
  "mvv": {
   "words": [
    {
+    "text": "化学に立脚し、新たな価値を創造、提案する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "企業経営を通じて、地域に貢献し、環境共生型社会形成に寄与する",
     "kind": "経営理念",
     "themes": [
      "society"
+    ]
+   },
+   {
+    "text": "絶対品質、絶対スピード、絶対コスト",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "speed"
     ]
    },
    {
@@ -39,14 +55,22 @@
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "一人一人の成長と企業の成長が一体となることで、喜びを実感できるフクビグループを目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCP7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6264860.0,
@@ -85,10 +109,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -103,6 +123,51 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.9年",
+     "avg": "16年",
+     "pos": 93,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "626万円",
+     "avg": "716万円",
+     "pos": 29,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
     }
    ]
   }

@@ -26,40 +26,62 @@
  "mvv": {
   "words": [
    {
-    "text": "志 KOKOROZASHI-Vision",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "実 MINORI-Profit",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "礎 ISHIZUE-Base",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "NOZAWA NEXT3",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
     "text": "やすらぎと安心の創造",
     "kind": "ミッション",
     "themes": [
-     "challenge",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "地球環境の保全と快適な生活環境の創造を両立する",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "常にあたらしいことを",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人を大事に",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "志 KOKOROZASHI-Vision",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "実 MINORI-Profit",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "礎 ISHIZUE-Base",
+    "kind": "その他",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK4Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6679000.0,
@@ -98,6 +120,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -115,8 +141,37 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "22.3年",
+     "avg": "16.7年",
+     "pos": 96,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "668万円",
+     "avg": "690万円",
+     "pos": 40,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

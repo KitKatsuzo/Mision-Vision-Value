@@ -27,22 +27,25 @@
     "text": "高エネルギー物質利用で広く社会に貢献し 従業員の物心両面の充実を追求する",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "care"
     ]
    },
    {
     "text": "多くの人のお役に立てるモノ作り",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJCX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6060572.0,
@@ -67,6 +70,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -96,8 +103,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -26,6 +26,14 @@
  "mvv": {
   "words": [
    {
+    "text": "真に働く",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
     "text": "責任ある変革者",
     "kind": "ビジョン",
     "themes": [
@@ -33,35 +41,50 @@
     ]
    },
    {
-    "text": "GRIT",
+    "text": "変革をカタチに",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "GROWTH",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "全社員の働きがい・成長実感を極限まで高める",
-    "kind": "行動指針",
     "themes": [
-     "grow",
-     "care"
+     "challenge"
     ]
    },
    {
-    "text": "真に働く",
-    "kind": "経営理念",
-    "themes": []
+    "text": "GRIT：既存事業の深化",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "GROWTH：成長事業の創出",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "全ての社員を変革の主役に",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "もっと共創＆イノベーションを",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCS3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9952943.0,
@@ -100,27 +123,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "21.2%",
-     "avg": "9.7%",
-     "pos": 62,
-     "n": 9,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "care": {
    "v": "match",
    "facts": [
@@ -149,6 +151,35 @@
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.2%",
+     "avg": "9.7%",
+     "pos": 62,
+     "n": 9,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -28,22 +28,30 @@
     "text": "社会にとっての価値を生みだし、働く者の幸福を追求することが我々の使命である",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "care"
     ]
    },
    {
     "text": "ヒト・モノ・時間という限りある資源を無駄なく使わなければならない",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": []
+   },
+   {
+    "text": "社会の要求は常に変化するので我々も変化し、発展向上しなければならない",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDEW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 4922000.0,
@@ -75,6 +83,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -104,9 +116,22 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.8%",
+     "avg": "18.2%",
+     "pos": 32,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

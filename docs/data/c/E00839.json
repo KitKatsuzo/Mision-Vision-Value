@@ -26,17 +26,27 @@
  "mvv": {
   "words": [
    {
+    "text": "樹脂技術と金属技術の融合による唯一無二の競争優位を確立して成長を加速させることを目指す",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
     "text": "異素材加工技術の統合を軸に、製造業発展の一翼を担う",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLN8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5200000.0,
@@ -74,5 +84,31 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "455.7%",
+     "avg": "18.2%",
+     "pos": 99,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

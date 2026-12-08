@@ -26,24 +26,63 @@
  "mvv": {
   "words": [
    {
-    "text": "積水化成品グループ100年ビジョン",
+    "text": "働く者の幸せのために",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "われわれ積水化成品グループは、人間尊重と相互信頼を基本に全員経営を実践し、“新しい幸せ”を目指して常にイノベーションをし",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
    },
    {
     "text": "人と地球を大切に、新たな価値を創造するニューケミカル・ソリューション・カンパニー",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境価値・社会価値・経済価値を高め、持続的に発展する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境・安全・品質に配慮したモノづくり",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "コンプライアンスを重視した誠実な経営活動",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "全員経営の実践",
+    "kind": "行動指針",
+    "themes": [
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI2M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7790000.0,
@@ -82,6 +121,35 @@
   }
  },
  "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.4年",
+     "avg": "16年",
+     "pos": 91,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "779万円",
+     "avg": "716万円",
+     "pos": 70,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -98,6 +166,47 @@
      "good": -1
     }
    ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.6%",
+     "avg": "6.3%",
+     "pos": 52,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.3%",
+     "pos": 84,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

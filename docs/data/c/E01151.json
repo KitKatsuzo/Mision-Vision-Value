@@ -26,24 +26,31 @@
  "mvv": {
   "words": [
    {
-    "text": "断つ・保つ",
+    "text": "私たちは、『断つ・保つ』の技術で地球の明るい未来に貢献します。",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちの約束",
+    "kind": "行動指針",
     "themes": []
    },
    {
     "text": "働きやすい明るい会社",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG7B",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7599855.0,
@@ -82,6 +89,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "mixed",
    "facts": [

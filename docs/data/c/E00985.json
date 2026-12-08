@@ -26,32 +26,53 @@
  "mvv": {
   "words": [
    {
-    "text": "キョーリンは生命を慈しむ心を貫き、人々の健康に貢献する社会的使命を 遂行します。",
+    "text": "キョーリンは生命を慈しむ心を貫き、人々の健康に貢献する社会的使命を遂行します。",
     "kind": "経営理念",
     "themes": [
-     "care",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "医療ニーズに応える価値の高い新薬を継続的に提供する新医薬品事業を中核に据え、健康関連事業を複合的に展開し、人々の健康に幅",
+    "kind": "ビジョン",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "持続成長に向けた積極的な投資",
+    "text": "Vision 110",
     "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "持続成長に向けた積極的な投資",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "事業は人にあり",
+    "kind": "その他",
     "themes": [
      "grow"
     ]
    },
    {
-    "text": "Vision 110 －Stage2－",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "キョーリン製薬グループ健康宣言",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDHG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8563245.0,
@@ -90,6 +111,35 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.6%",
+     "avg": "25.1%",
+     "pos": 42,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -118,14 +168,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

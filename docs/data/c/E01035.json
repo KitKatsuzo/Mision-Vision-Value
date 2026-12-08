@@ -25,32 +25,61 @@
  "mvv": {
   "words": [
    {
-    "text": "行動指針（アイビーの誓い）",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "愛と美と豊かさの実践と追求",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "日本の肌はアイビーがつくる",
-    "kind": "行動指針",
+    "kind": "ビジョン",
     "themes": []
    },
    {
     "text": "アイビーの誓い",
     "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "アイビー化粧品は、美と美の限りなき追求をします。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "アイビー化粧品は、自信と誇りをもった製品をとどけます。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "アイビー化粧品は、心を豊かにし、幸福の輪を広げます。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "アイビー化粧品は、地域社会への奉仕と還元につくします。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "出会った誰もが成長できる会社",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHO9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5485950.0,
@@ -81,5 +110,35 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "28.6%",
+     "avg": "6.3%",
+     "pos": 95,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

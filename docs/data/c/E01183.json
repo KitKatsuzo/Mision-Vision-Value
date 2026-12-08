@@ -29,42 +29,60 @@
     "text": "創造的な企業活動を通じて世界の歯科医療に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "企業活動のあらゆる局面で、質を重視しつつ量的な成長・拡大をはかる",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
+     "society"
     ]
    },
    {
     "text": "あらゆる変化を先取りし、積極的に挑戦する",
     "kind": "行動指針",
     "themes": [
-     "challenge"
+     "challenge",
+     "speed"
     ]
    },
    {
     "text": "Vision10",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "世界の歯科ソリューションの未来を切り拓く、デジタル歯科と口腔ケアのリーディングカンパニー",
     "kind": "ビジョン",
     "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人々のQOL向上への貢献",
+    "kind": "その他",
+    "themes": [
      "society"
+    ]
+   },
+   {
+    "text": "地球環境に配慮した企業活動の推進",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "働きがいのある組織文化の醸成・人材づくり",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGMA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8113619.0,
@@ -103,6 +121,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -120,13 +142,42 @@
     }
    ]
   },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.24年",
+     "avg": "13.1年",
+     "pos": 73,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "811万円",
+     "avg": "690万円",
+     "pos": 75,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

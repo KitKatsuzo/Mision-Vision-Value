@@ -26,6 +26,13 @@
  "mvv": {
   "words": [
    {
+    "text": "顧客第一の精神に徹し",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "顧客に満足される製品（もの）作り",
     "kind": "経営理念",
     "themes": [
@@ -38,14 +45,21 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "広く社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIQ8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6247000.0,
@@ -86,6 +100,10 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

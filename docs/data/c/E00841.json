@@ -31,55 +31,51 @@
  "mvv": {
   "words": [
    {
-    "text": "Challenge 1000",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "独創力で、“一歩先行く提案”型企業へ",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "世界への足場づくりと世界展開の加速",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "多様性を認め、挑戦を後押しする風土の醸成",
     "kind": "ビジョン",
     "themes": [
      "challenge",
-     "diverse"
+     "society"
     ]
    },
    {
-    "text": "全員参加型",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "四方よし",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "積極経営",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "人と自然に、より良い巡りを",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "MEGLIO",
-    "kind": "ミッション",
-    "themes": []
+    "text": "使命感にあふれ、自ら考え挑戦する人財",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
-    "text": "長寿命化",
-    "kind": "ミッション",
-    "themes": []
+    "text": "いきいきと活躍できる職場環境づくり",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSPO",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8802203.0,
@@ -128,6 +124,47 @@
      "val": "30.6%",
      "avg": "18.2%",
      "pos": 76,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "22.6年",
+     "avg": "16年",
+     "pos": 98,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "880万円",
+     "avg": "716万円",
+     "pos": 92,
      "n": 200,
      "src": "有価証券報告書",
      "at": "2025-12-31",

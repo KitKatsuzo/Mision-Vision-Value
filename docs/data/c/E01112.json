@@ -29,34 +29,37 @@
     "text": "正道・和・独創・安全",
     "kind": "経営理念",
     "themes": [
-     "sincere",
-     "team"
+     "sincere"
+    ]
+   },
+   {
+    "text": "弾力発想。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    },
    {
     "text": "全員経営",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "しなやかでたくましい会社",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "ダイバーシティ（多様性）の推進",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "diverse"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIPC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6734000.0,
@@ -99,38 +102,26 @@
    "v": "hard",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "diverse": {
-   "v": "gap",
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "3.6%",
-     "avg": "4.2%",
-     "pos": 36,
-     "n": 15,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "44.5%",
+     "avg": "26.1%",
+     "pos": 80,
+     "n": 16,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "60%",
-     "avg": "78.6%",
-     "pos": 21,
-     "n": 15,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
+     "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

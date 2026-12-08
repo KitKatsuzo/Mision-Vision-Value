@@ -29,21 +29,54 @@
     "text": "フラットヤーン技術を大事にしながら 常に変革し続け 世のため人のために役立つ会社であろう",
     "kind": "経営理念",
     "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "技術を、磨く。",
+    "kind": "その他",
+    "themes": [
      "challenge"
     ]
    },
    {
-    "text": "いい製品",
-    "kind": "経営理念",
-    "themes": []
+    "text": "製品を、広げる。",
+    "kind": "その他",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "市場を、創る。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社員の成長と幸福を、伸ばす。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "ＬＩＮＫ ＴＨＥ ＬＥＡＰ ～ビジネスパートナーとつながる、社会とつながる、社員とつながる、そして未来とつながり飛躍する",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHSU",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6226702.0,
@@ -98,6 +131,51 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.4年",
+     "avg": "14.2年",
+     "pos": 80,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "623万円",
+     "avg": "573万円",
+     "pos": 60,
+     "n": 109,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

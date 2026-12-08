@@ -31,14 +31,45 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "界面でイノベーションを起こす“必要不可欠企業” へ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "界面制御技術と圧倒的なスピードで、顧客課題を解決する",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "化学のちからで化学の枠を越えたイノベーションを起こし、豊かな社会を共創する",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "多様な仲間とともに高い目標に挑み、持続的に価値と成長を創造する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC0P",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8220000.0,
@@ -80,6 +111,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-21.3%",
+     "avg": "18.2%",
+     "pos": 4,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.6%",
+     "avg": "6.3%",
+     "pos": 38,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "102.5%",
+     "avg": "85.3%",
+     "pos": 96,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

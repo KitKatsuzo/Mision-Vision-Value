@@ -28,29 +28,32 @@
     "text": "人と技術と環境の調和。無限の可能性に挑む。",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "創業の精神を忘れずに、アセチレンバウム（アセチレンの樹）の夢を追い求めて、限りない可能性の炎を燃やし続ける",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "安全・安心をすべての基本姿勢とする",
+    "text": "安全・安心をすべての基本姿勢",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "地域に密着した企業ブランド",
+    "kind": "経営理念",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHRU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6225000.0,
@@ -82,17 +85,55 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.4%",
+     "avg": "18.2%",
+     "pos": 55,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.2年",
+     "avg": "16年",
+     "pos": 26,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "622万円",
+     "avg": "716万円",
+     "pos": 28,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

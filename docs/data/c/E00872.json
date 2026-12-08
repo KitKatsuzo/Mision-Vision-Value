@@ -28,13 +28,16 @@
    {
     "text": "Pioneering solutions together for a healthy planet",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "すべての挑戦をリスペクトします",
     "kind": "バリュー",
     "themes": [
-     "challenge"
+     "challenge",
+     "diverse"
     ]
    },
    {
@@ -46,24 +49,27 @@
     ]
    },
    {
+    "text": "地球とあらゆる生命に寄り添い、守ります",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
     "text": "未来の社会を支える会社",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "My Action",
-    "kind": "パーパス",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCMK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8902000.0,
@@ -102,6 +108,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -118,10 +128,6 @@
      "good": -1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   },
   "diverse": {
    "v": "avg",
@@ -152,9 +158,38 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "22.5年",
+     "avg": "17.4年",
+     "pos": 90,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "890万円",
+     "avg": "594万円",
+     "pos": 98,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

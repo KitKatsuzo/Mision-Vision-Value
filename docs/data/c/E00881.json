@@ -31,14 +31,21 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "油脂の力を活かした“ものづくり”を通して、すべての人から信頼される企業であり続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSY8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7221680.0,
@@ -79,6 +86,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

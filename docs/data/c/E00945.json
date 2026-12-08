@@ -26,40 +26,56 @@
  "mvv": {
   "words": [
    {
+    "text": "病気と苦痛に対する人間の闘いのために",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "社会から必要とされる企業であり続けたい",
-    "kind": "パーパス",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
+    "text": "異なり×一体感",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
     "text": "脱炭素社会の実現",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
     "text": "水循環社会の実現",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
     "text": "資源循環社会の実現",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YA20",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 10935334.0,
@@ -100,6 +116,43 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.1%",
+     "avg": "16.8%",
+     "pos": 9,
+     "n": 46,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "88.8%",
+     "avg": "88.2%",
+     "pos": 51,
+     "n": 40,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

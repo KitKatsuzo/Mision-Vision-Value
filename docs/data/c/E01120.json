@@ -26,25 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちの行動規準",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "優れた製品・サービスによって社会に貢献し、人々のより良い暮らしを創造する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIZ2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6262290.0,
@@ -83,25 +78,12 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "20.1%",
-     "avg": "17.2%",
-     "pos": 57,
-     "n": 110,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

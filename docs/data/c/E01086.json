@@ -27,34 +27,18 @@
   "words": [
    {
     "text": "最高の品質で社会に貢献",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
-   },
-   {
-    "text": "創って売る",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "Bridgestone E8 Commitment",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "チェーン全体での温室効果ガスの排出、水資源の使用、大気",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRPR",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7713000.0,
@@ -95,10 +79,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

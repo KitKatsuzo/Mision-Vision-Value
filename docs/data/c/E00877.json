@@ -28,36 +28,31 @@
    {
     "text": "世界の人びとの“いのち”と“くらし”に貢献します。",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "健康で快適な生活",
-    "kind": "パーパス",
-    "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "環境との共生",
-    "kind": "パーパス",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "持続可能な社会への貢献",
-    "kind": "ミッション",
+    "text": "健康で快適な生活",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境との共生",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGRD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8483519.0,
@@ -96,35 +91,6 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "17.1年",
-     "avg": "16年",
-     "pos": 70,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "848万円",
-     "avg": "716万円",
-     "pos": 86,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

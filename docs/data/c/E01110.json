@@ -26,20 +26,23 @@
  "mvv": {
   "words": [
    {
-    "text": "Our Philosophy",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "TAKING YOU BEYOND",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "未来をひらくイノベーションで最高の安心とヨロコビをつくる。",
     "kind": "パーパス",
     "themes": [
-     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ゴムから生み出す“新たな体験価値”をすべての人に提供し続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "TAKING YOU BEYOND",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    },
@@ -52,12 +55,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT7A",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6678000.0,
@@ -96,23 +99,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "29%",
-     "avg": "26.1%",
-     "pos": 67,
-     "n": 16,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []
