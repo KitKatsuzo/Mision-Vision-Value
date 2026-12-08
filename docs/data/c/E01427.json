@@ -29,16 +29,17 @@
     "text": "常に新しい技術を生み出し、私達が心から誇れ、お得意が安心して販売でき、使用者にいつまでも愛される、よい商品をつくる",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "sincere",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDWR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6468473.0,
@@ -80,6 +81,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-4.8%",
+     "avg": "15.8%",
+     "pos": 9,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -24,13 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "方々に信頼のおける製品とサービスを提供すること",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "道路事業の発展に有益な技術を創造して行くこと",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "周辺分野の事業にも役立てて行くこと",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "道路建設機械における世界一流のグローバルニッチ企業",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YKE1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6188516.0,
@@ -68,5 +95,14 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

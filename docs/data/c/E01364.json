@@ -34,20 +34,24 @@
     ]
    },
    {
-    "text": "鋼の強靭さと人の優しさを融合させ、高品質で安心・安全な社会基盤作りに貢献する",
-    "kind": "経営理念",
+    "text": "変革とチャレンジ",
+    "kind": "その他",
     "themes": [
-     "society",
-     "sincere"
+     "challenge"
     ]
+   },
+   {
+    "text": "長い歴史の中で培われた技術と経験をもとに、",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJYC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6541204.0,
@@ -93,6 +97,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "59.7%",
+     "avg": "15.8%",
+     "pos": 90,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

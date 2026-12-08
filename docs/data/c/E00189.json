@@ -142,7 +142,7 @@
    "facts": []
   },
   "diverse": {
-   "v": "mixed",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
@@ -172,10 +172,10 @@
      "kind": "promise",
      "k": "男性主体業務への女性配員数の拡大- 目標：2021/3 比40%増",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -231,16 +231,16 @@
    ]
   },
   "grow": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "階層別研修開催回数（2022年度～2024年度）- 目標：40回（３ヶ年累計）",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   }
@@ -447,7 +447,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -465,7 +465,7 @@
      "女性活躍・育休"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -483,7 +483,7 @@
      "育成・スキル"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

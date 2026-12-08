@@ -29,7 +29,8 @@
     "text": "確かなモノづくりを通して、社会に貢献し、企業のたゆみない発展をめざす。",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -37,16 +38,52 @@
     "kind": "ビジョン",
     "themes": [
      "challenge",
-     "care"
+     "society"
+    ]
+   },
+   {
+    "text": "市場ニーズを的確に捉え、高品質で付加価値の高い製品を提供する。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "個の尊重と相互理解を深め、チャレンジ精神を大切にし、明るく活気ある会社づくりに努める。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "challenge"
+    ]
+   },
+   {
+    "text": "高い倫理観を持ち、誠実と公正に徹する。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "様々な社会課題の解決に取り組み、持続可能な社会の実現に貢献する。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域社会と共存する。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHGQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5657000.0,
@@ -89,6 +126,10 @@
    "v": "none",
    "facts": []
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -106,32 +147,32 @@
     }
    ]
   },
-  "care": {
-   "v": "mixed",
+  "diverse": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "19.8年",
-     "avg": "15.6年",
-     "pos": 92,
-     "n": 210,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.9%",
+     "avg": "4%",
+     "pos": 33,
+     "n": 172,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
+     "good": 0
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "566万円",
-     "avg": "691万円",
-     "pos": 17,
-     "n": 209,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "83.3%",
+     "pos": 88,
+     "n": 179,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": -1
+     "good": 1
     }
    ]
   }

@@ -26,6 +26,21 @@
  "mvv": {
   "words": [
    {
+    "text": "グローバル・メジャー・ブランド(GMB)",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "最も多くのお客様から信頼されることによって、最も多くの社会貢献をなしうる企業(ブランド)",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "豊かな社会と自然の循環にコミットする“命を支えるプラットフォーマー”",
     "kind": "ビジョン",
     "themes": [
@@ -35,15 +50,33 @@
    {
     "text": "For Earth, For Life",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な人財を獲得し、その個性を尊重しながら、人財の価値を最大限引き出す『対話』を重視した企業文化の構築",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "カーボンニュートラルでレジリエントな社会の実現への貢献",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XR0M",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8609216.0,
@@ -85,6 +118,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.1%",
+     "avg": "4%",
+     "pos": 68,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "92.3%",
+     "avg": "83.3%",
+     "pos": 69,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.4%",
+     "avg": "27%",
+     "pos": 69,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

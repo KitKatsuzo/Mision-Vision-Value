@@ -26,17 +26,46 @@
  "mvv": {
   "words": [
    {
+    "text": "MipoxWayとして定める使命、価値、志",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "安心して挑戦できるカルチャーを創ります",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "塗る・切る・磨くで世界を変える",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "自律自走",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "No Failure, No Success（失敗なしに成功なし）",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFK2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5662000.0,
@@ -74,5 +103,31 @@
    "avg": 21.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.4%",
+     "avg": "21.3%",
+     "pos": 40,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

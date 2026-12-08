@@ -29,26 +29,24 @@
     "text": "世にない新しいものを提案し、世に新しい風を吹き込み、豊かな社会作りに貢献する",
     "kind": "経営理念",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "LMガイド（Linear Motion Guide：直線運動案内）",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "ものづくりサービス業",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRWN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6481721.0,
@@ -87,6 +85,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-24.4%",
+     "avg": "27%",
+     "pos": 3,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

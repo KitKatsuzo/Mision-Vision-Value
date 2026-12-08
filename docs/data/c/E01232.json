@@ -26,39 +26,57 @@
  "mvv": {
   "words": [
    {
-    "text": "Material Revolution®",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "Vision（ビジョン）",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "Value Creation Process（価値創造プロセス）",
-    "kind": "ビジョン",
+    "text": "社会価値の創出と持続的な企業価値の向上を同時に実現してまいります。",
+    "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
-    "text": "Our Philosophy",
-    "kind": "経営理念",
-    "themes": []
+    "text": "品質を重視した信頼性の高い製品の提供と適切なコミュニケーションを通じて、お客様や社会が抱える課題を解決し、持続可能で豊か",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "Purpose（パーパス）",
-    "kind": "経営理念",
-    "themes": []
+    "text": "事業活動およびサプライチェーン全体で環境負荷の低減に取り組み、循環型社会の構築や気候変動の抑制に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "個々の能力を高め、多様性を尊重する働き方を実現するとともに、人権を重視し、健康・安全で風通しがよく、だれもが働きがいをも",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "公平・公正な取引を通じて、ともに社会価値を創造し、共存共栄のパートナーシップを構築します。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会課題を解決する産業機械と新素材の開発・実装を通じて全てのステークホルダーに貢献する。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y7BQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7137000.0,
@@ -97,20 +115,44 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "28.6%",
-     "avg": "27%",
-     "pos": 52,
-     "n": 210,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3%",
+     "avg": "4%",
+     "pos": 36,
+     "n": 172,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "98.8%",
+     "avg": "83.3%",
+     "pos": 76,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   }

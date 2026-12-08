@@ -24,13 +24,66 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "安全で住みよい豊かな社会へ貢献し、感謝され、愛される企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様と社会に寄り添い、心をこめた品質で、期待と信頼に応える",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "あらゆる企業活動を公正に律し、社会との調和を図る",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "つねに夢と向上心をもって挑み、成長し続ける",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "前例にとらわれず、新たな領域に果敢に取り組み、切り拓く",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "異なる価値観を尊重し合い、多様な個性の輝きを創りだす",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "環境課題、社会課題解決に継続的に取り組み、社会と共に未来を生みだす",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YE56",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8170179.0,
@@ -68,5 +121,64 @@
    "avg": 36.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.5%",
+     "avg": "36.6%",
+     "pos": 60,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.7%",
+     "avg": "3.7%",
+     "pos": 91,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "72.7%",
+     "avg": "76%",
+     "pos": 37,
+     "n": 72,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

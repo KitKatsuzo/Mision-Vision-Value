@@ -29,22 +29,17 @@
     "text": "優れた製品・サービスでお客さまの新たな価値を創造し、より豊かで持続可能な世界社会の発展に貢献すること。",
     "kind": "ミッション",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "お客さまに最も信頼され、お客さまと共に成長し、変わりゆく社会から必要とされ続ける会社になること。",
     "kind": "ビジョン",
     "themes": [
-     "grow",
-     "society"
+     "society",
+     "sincere"
     ]
-   },
-   {
-    "text": "自動認識ソリューション",
-    "kind": "ビジョン",
-    "themes": []
    },
    {
     "text": "あくなき創造",
@@ -54,24 +49,26 @@
     ]
    },
    {
-    "text": "自ら考え行動し（自立）、変化を起こせる（自律）人財（ジリツ人財）",
-    "kind": "経営理念",
+    "text": "小さな変化を 喜ぶ",
+    "kind": "行動指針",
     "themes": [
-     "speed"
+     "challenge"
     ]
    },
    {
-    "text": "現場力向上",
-    "kind": "経営理念",
-    "themes": []
+    "text": "工夫し挑戦する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE10",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7453498.0,
@@ -110,6 +107,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -126,18 +131,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

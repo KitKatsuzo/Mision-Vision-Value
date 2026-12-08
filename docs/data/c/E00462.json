@@ -131,16 +131,16 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "今後は具体的テーマに落とし込み、第八次中期計画では5,000トンのCO２排出量削減をめざしてまいります。",
      "p": 3,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2025-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -469,7 +469,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -487,7 +487,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -505,7 +505,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

@@ -92,30 +92,30 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "2030年度までに全商品のECOパッケージ化などにより、当社および国内連結子会社のプラスチック使用量を2017年度比30%削減することを目標に掲げております。",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "当社における2030年度の温室効果ガスの総排出量を40%削減（2017年度比）する目標を設定しております。",
      "p": 3,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
   "challenge": {
-   "v": "mixed",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
@@ -133,10 +133,10 @@
      "kind": "promise",
      "k": "2030年度には“あられ、おせんべいの製菓業”から“Better For Youの食品業”へと進化することを目指しております。",
      "p": 0,
-     "val": "gone",
+     "val": "pending",
      "src": "有価証券報告書",
      "at": "2023-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -348,7 +348,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    },
    {
@@ -387,7 +387,7 @@
       138052000000.0
      ]
     ],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    },
    {
@@ -405,7 +405,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -423,7 +423,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

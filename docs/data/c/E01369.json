@@ -26,27 +26,61 @@
  "mvv": {
   "words": [
    {
-    "text": "産業の“素晴らしい未来”と “豊かな生活”の実現",
+    "text": "お客様のニーズにお応えし続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境に配慮した経営を行います。",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
+    "text": "ステークホルダーの皆様とともに成長いたします。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "企業統治を推進し発展いたします。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
     "text": "信頼と新しい価値の獲得",
     "kind": "ミッション",
     "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "産業の“素晴らしい未来”と“豊かな生活”の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続的な挑戦と成長",
+    "kind": "バリュー",
+    "themes": [
      "challenge",
-     "sincere"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDSY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8742000.0,
@@ -85,7 +119,15 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   },
@@ -105,10 +147,6 @@
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

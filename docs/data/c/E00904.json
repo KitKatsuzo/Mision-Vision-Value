@@ -100,15 +100,19 @@
   },
   "growth": {
    "value": 20.6,
-   "pos": 57,
+   "pos": 58,
    "n": 200,
-   "top": 43,
-   "avg": 18.2
+   "top": 42,
+   "avg": 18.0
   }
  },
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {
@@ -119,18 +123,14 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "20.6%",
-     "avg": "18.2%",
-     "pos": 57,
+     "avg": "18%",
+     "pos": 58,
      "n": 200,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   },
   "grow": {
    "v": "none",

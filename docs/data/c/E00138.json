@@ -117,16 +117,16 @@
    "facts": []
   },
   "grow": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "経理部員は建設業経理士１級の取得を目指します。",
      "p": 4,
-     "val": "gone",
+     "val": "pending",
      "src": "有価証券報告書",
      "at": "2023-03-20",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -411,7 +411,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -484,7 +484,7 @@
      "育成・スキル"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    }
   ],

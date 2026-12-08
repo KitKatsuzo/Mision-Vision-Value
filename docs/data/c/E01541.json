@@ -26,34 +26,58 @@
  "mvv": {
   "words": [
    {
-    "text": "技術の差別化",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "信頼のサポート",
-    "kind": "ミッション",
+    "text": "HEART（信頼される技術を通じて、人間としての豊かさと成果を）",
+    "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "HEART",
-    "kind": "経営理念",
-    "themes": []
+    "text": "モノづくりの新たな価値を創造し、世界のお客様とともに成果と喜びを分かち合うこと",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "ＨＥＡＲＴ",
+    "text": "世界の仲間たちと感動の共創を実現すること",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "モノづくりの心を大切にして、社会に貢献したい",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員に人生の舞台として選ばれる会社",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "活人主義",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE4V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6712000.0,
@@ -92,8 +116,66 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "77.5%",
+     "avg": "27%",
+     "pos": 93,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.6年",
+     "avg": "15.6年",
+     "pos": 63,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "671万円",
+     "avg": "691万円",
+     "pos": 43,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

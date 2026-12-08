@@ -24,13 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "個人を尊重し、人と環境にやさしいものづくりを通じて快適な生活空間の創造に貢献するというサステナブル社会を見据えた経営理念",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "自ら考え行動する自律した人材を求める",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "個人の力を最大限に発揮できる組織を作る",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "意欲を高める公正な評価と処遇を目指す",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YHYU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6426000.0,
@@ -68,5 +99,76 @@
    "avg": 15.8
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "0%",
+     "avg": "3.6%",
+     "pos": 6,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "0%",
+     "avg": "75%",
+     "pos": 5,
+     "n": 73,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.2年",
+     "avg": "16.3年",
+     "pos": 63,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "643万円",
+     "avg": "630万円",
+     "pos": 59,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

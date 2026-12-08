@@ -29,46 +29,31 @@
     "text": "豊かな創造力と誇れる品質",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "信頼と満足",
-    "kind": "経営理念",
+    "text": "快適環境の創造",
+    "kind": "その他",
     "themes": [
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "CONDITIONING FUTURE",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "男性管理職のための働く女性の健康リテラシー 研修",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": [
-     "care"
+     "society",
+     "challenge"
     ]
-   },
-   {
-    "text": "65歳定年延長",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "チェーン施策での グループ力を活かした事業強化",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y1I3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6781000.0,
@@ -107,6 +92,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -121,43 +110,6 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "care": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15年",
-     "avg": "15.6年",
-     "pos": 41,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "678万円",
-     "avg": "691万円",
-     "pos": 44,
-     "n": 209,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
     }
    ]
   }

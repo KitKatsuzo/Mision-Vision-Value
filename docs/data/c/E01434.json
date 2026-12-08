@@ -26,17 +26,11 @@
  "mvv": {
   "words": [
    {
-    "text": "健康で快適な生活",
-    "kind": "バリュー",
+    "text": "常に使う人の身になって考えた誰にでも“もっと使いやすく、もっと心地いい”水まわり商品を通して、環境にやさしい、快適な水ま",
+    "kind": "経営理念",
     "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "環境との共生",
-    "kind": "バリュー",
-    "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -48,13 +42,26 @@
    },
    {
     "text": "事業は人なり",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "人間尊重",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "持続的な企業価値の向上と社会へ貢献できる人財の育成",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
    },
    {
     "text": "良品と均質",
@@ -62,12 +69,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH48",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5368000.0,
@@ -106,6 +113,51 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "1.1%",
+     "avg": "4%",
+     "pos": 8,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "40%",
+     "avg": "83.3%",
+     "pos": 10,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -134,14 +186,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

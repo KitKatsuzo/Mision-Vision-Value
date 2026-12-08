@@ -123,34 +123,34 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "Scope１、２を総量50％削減、Scope３を総量20％削減に引き上げました。",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-04-30",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2030年度水使用量原単位16％削減（2018年度比）を目標に",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-04-30",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2030年度までにペットボトルに使用するリサイクル材等（生物由来素材を含む）の割合100％を目標に掲げ",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-04-30",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -433,7 +433,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -451,7 +451,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -469,7 +469,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

@@ -39,22 +39,48 @@
     ]
    },
    {
-    "text": "相互の理解と尊重",
-    "kind": "バリュー",
-    "themes": []
+    "text": "アルミニウムを究めて環境負荷を減らし、軽やかな世界へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "ビジネスと人権に関する指導原則",
+    "text": "相互の理解と尊重",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠実さと未来志向",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "好奇心と挑戦心",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "100年後の軽やかな世界のために",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCV0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7781000.0,
@@ -96,6 +122,56 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.1%",
+     "avg": "4.8%",
+     "pos": 67,
+     "n": 28,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "84.2%",
+     "avg": "82.9%",
+     "pos": 54,
+     "n": 25,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "50.9%",
+     "avg": "35.8%",
+     "pos": 71,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

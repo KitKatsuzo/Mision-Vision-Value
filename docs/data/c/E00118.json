@@ -121,16 +121,16 @@
    "facts": []
   },
   "grow": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "全社員の保有率75％以上の達成（2023年度実績73.1％）を目指してまいります。",
      "p": 0,
-     "val": "gone",
+     "val": "pending",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -347,7 +347,7 @@
       71.2
      ]
     ],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": "2025-03-31"
    },
    {

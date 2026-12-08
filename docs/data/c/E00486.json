@@ -105,7 +105,7 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
@@ -120,10 +120,10 @@
      "kind": "promise",
      "k": "GHG 排出量を2030年度には4万tに抑えることを目標といたします。",
      "p": 6,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2025-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -360,7 +360,7 @@
       7.26
      ]
     ],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": "2026-03-31"
    },
    {
@@ -512,7 +512,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

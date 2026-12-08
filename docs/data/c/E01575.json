@@ -30,41 +30,27 @@
  "mvv": {
   "words": [
    {
-    "text": "JGC's Purpose and Values",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "Enhancing planetary health",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "JGC'ｓ Purpose and Values",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "挑戦の５年",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "人と地球の健やかな未来づくりに貢献していく",
     "kind": "パーパス",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "統合力で未来を切り拓きやり遂げるプロ集団",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEFQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9749814.0,
@@ -103,6 +89,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -120,8 +110,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

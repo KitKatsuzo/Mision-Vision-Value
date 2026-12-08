@@ -26,17 +26,33 @@
  "mvv": {
   "words": [
    {
-    "text": "Ahrestyで良かった！を実現する",
+    "text": "常に生きいきと活動し理論と実験と創意と工夫を尊重して品質のすぐれた製品と行き届いたサービスを提供しよう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "期待を超える",
     "kind": "ビジョン",
     "themes": []
+   },
+   {
+    "text": "Ahrestyで良かった！を実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIGS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6542118.0,
@@ -74,5 +90,60 @@
    "avg": 35.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "43.7%",
+     "avg": "35.8%",
+     "pos": 68,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19年",
+     "avg": "16.8年",
+     "pos": 85,
+     "n": 31,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "654万円",
+     "avg": "733万円",
+     "pos": 37,
+     "n": 31,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

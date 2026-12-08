@@ -24,13 +24,60 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Make a New Enshu for the World's manufacturing",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは３つの挑戦により、世界のモノづくりに貢献します",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "社員一人一人が新しいモノづくりに挑戦します",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "常により高いレベルの品質とコストに挑戦します",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "３事業のシナジー発揮に挑戦します",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "共生共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YKK8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5332000.0,
@@ -68,5 +115,35 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-19.6%",
+     "avg": "27%",
+     "pos": 6,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

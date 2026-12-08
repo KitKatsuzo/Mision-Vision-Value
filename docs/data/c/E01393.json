@@ -26,25 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "Global：新しい発想でグローバルに展開する",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "Change：社会や市場の変化を見据えて自ら変化する",
+    "text": "三つのコアを追求し、当社の企業活動を永続させることで、地球の未来、社会の発展、全てのステークホルダーの幸福実現に貢献する",
     "kind": "経営理念",
     "themes": [
      "society",
-     "speed"
+     "sincere"
+    ]
+   },
+   {
+    "text": "Global：新しい発想でグローバルに展開する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Change：社会や市場の変化を見据えて自ら変化する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Innovation：常にイノベーションを起こし、新しい価値や技術を発信する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFF6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5189761.0,
@@ -87,9 +103,26 @@
    "v": "none",
    "facts": []
   },
-  "speed": {
+  "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "36.6%",
+     "avg": "15.8%",
+     "pos": 83,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

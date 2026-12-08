@@ -30,10 +30,55 @@
  "mvv": {
   "words": [
    {
+    "text": "MOTION ＆ CONTROL™を通じ、円滑で安全な社会に貢献し、地球環境の保全をめざすとともに、グローバルな活動によ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界をリードする技術力によって、顧客に積極的提案を行う",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員一人ひとりの個性と可能性を尊重する",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "柔軟で活力のある企業風土で時代を先取りする",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "社員は地域に対する使命感をもとに行動する",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "グローバル経営をめざすという経営姿勢により社会に貢献する",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "トライボロジーソリューションで理想の動きを共に実現する",
     "kind": "ビジョン",
     "themes": [
-     "team"
+     "challenge"
     ]
    },
    {
@@ -45,12 +90,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFE3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7879335.0,
@@ -89,10 +134,6 @@
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
@@ -100,6 +141,89 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.6%",
+     "avg": "4%",
+     "pos": 29,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "95.8%",
+     "avg": "83.3%",
+     "pos": 73,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.4%",
+     "avg": "27%",
+     "pos": 22,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.6年",
+     "avg": "15.6年",
+     "pos": 63,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "788万円",
+     "avg": "691万円",
+     "pos": 79,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

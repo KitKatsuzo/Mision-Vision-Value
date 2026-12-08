@@ -24,13 +24,67 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "経営は創造である。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "習慣を打破し独創性豊かな技術開発で世界に貢献し",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "溌剌とした人材の結集で自己啓発を促進し、その能力を最高に発揮する。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "自身で自由な発想で行動し、斬新な発想で既成概念を打ち壊す溌溂とした社員が独創的な新製品、新技術、新生産技術を開発して、新",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "出来ないと思うより、まずやってみる。そのうえで改善、工夫、協力で実現させる。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "前を見つめ、一歩先のイノベーションを追求する。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "意識改革を断行し、初心に帰ってやり直すことで、今後の飛躍を果たす。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YHNC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5513000.0,
@@ -68,5 +122,39 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.2%",
+     "avg": "27%",
+     "pos": 38,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

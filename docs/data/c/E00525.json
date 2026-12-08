@@ -92,15 +92,15 @@
   },
   "growth": {
    "value": 12.2,
-   "pos": 39,
+   "pos": 40,
    "n": 200,
-   "top": 61,
-   "avg": 18.2
+   "top": 60,
+   "avg": 18.0
   }
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
@@ -124,19 +124,19 @@
      "kind": "promise",
      "k": "主力事業における原材料のグリーン化比率：60％（フィルム事業を想定）",
      "p": 3,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2050年度には、ネットゼロをめざし（Scope1,2）",
      "p": 4,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -412,7 +412,7 @@
      "新規事業"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -430,7 +430,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

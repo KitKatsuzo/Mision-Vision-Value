@@ -33,16 +33,12 @@
     ]
    },
    {
-    "text": "会社というものは社会の公器であらねばならない",
-    "kind": "経営理念",
+    "text": "情熱技術で、ミライをカタチに。",
+    "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
     ]
-   },
-   {
-    "text": "情熱技術で、ミライをカタチに。",
-    "kind": "ビジョン",
-    "themes": []
    },
    {
     "text": "社員の誇りと幸せ",
@@ -59,29 +55,38 @@
     ]
    },
    {
+    "text": "社会への貢献",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "適正利益の追求",
-    "kind": "バリュー",
+    "kind": "ビジョン",
     "themes": []
    },
    {
     "text": "誠実に、謙虚に、信念を貫く。",
-    "kind": "ビジョン",
+    "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "～果たすべき不変的な",
-    "kind": "ミッション",
-    "themes": []
+    "text": "創造と挑戦で、価値を見出す。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE8F",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6002242.0,
@@ -123,6 +128,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.4%",
+     "avg": "15.8%",
+     "pos": 85,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "society": {
    "v": "none",

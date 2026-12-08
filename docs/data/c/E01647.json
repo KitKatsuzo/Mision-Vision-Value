@@ -27,16 +27,48 @@
   "words": [
    {
     "text": "規模重視から利益志向へ",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちはコミュニケーション能力を高め、グループの連携を強化します。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "私たちはものづくり能力を高め、社会のニーズに応えます。",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは技と心を伝承し、次世代を担う人財を育成します。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "人と環境に優しい企業",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ6L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5527000.0,
@@ -74,5 +106,68 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7.1%",
+     "avg": "27%",
+     "pos": 25,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.6年",
+     "avg": "15.6年",
+     "pos": 82,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "553万円",
+     "avg": "691万円",
+     "pos": 12,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

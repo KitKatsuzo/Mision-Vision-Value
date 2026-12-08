@@ -26,48 +26,72 @@
  "mvv": {
   "words": [
    {
-    "text": "事業を通じて公益に資する",
+    "text": "顧客の要望に応え、最も優れた製品・サービスを提供します。",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "的確・迅速・柔軟",
-    "kind": "ビジョン",
-    "themes": [
-     "speed"
-    ]
-   },
-   {
-    "text": "3つの資本",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "3つの推進力",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "グリーンな地球と安心・快適な暮らし",
-    "kind": "ビジョン",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "公正な事業活動を通じて社会に貢献していく",
+    "text": "技術を創造し、変革を生み出し、絶えざる成長に努めます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "社会的責任を自覚し、よりよい社会、環境づくりに貢献します。",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "高い企業倫理を保持し、常に信頼される会社を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自己実現を可能にする、生き生きとした企業風土を育みます。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "グリーンな地球と安心・快適な暮らし－ その実現へ技術で挑戦し続けます －",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "トップテクノロジーを追求し、つなぐ・ささえる技術をイノベーションで進化させ、グループの総合力により、より良い社会の実現に",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "萬事入精",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL2M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8960000.0,
@@ -106,17 +130,63 @@
   }
  },
  "check": {
-  "speed": {
+  "sincere": {
    "v": "hard",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51.7%",
+     "avg": "35.8%",
+     "pos": 74,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.4%",
+     "avg": "4.8%",
+     "pos": 41,
+     "n": 28,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "97%",
+     "avg": "82.9%",
+     "pos": 75,
+     "n": 25,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

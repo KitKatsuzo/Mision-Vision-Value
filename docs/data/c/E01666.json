@@ -28,20 +28,53 @@
    {
     "text": "喜んで働く",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care"
+    ]
    },
    {
-    "text": "（志） : 生活に不可欠な業界の製造を支えるリーディングカンパニー",
+    "text": "ダントツ共進化で社会に役立つものをつくる",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "ダントツ製品でお客様の繁栄をサポート",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "生活に不可欠な業界の製造を支えるリーディングカンパニー",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "グローバル市場で持続的に成長",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "不易流行",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z359",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6846655.0,
@@ -79,5 +112,68 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.9年",
+     "avg": "15.6年",
+     "pos": 73,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "685万円",
+     "avg": "691万円",
+     "pos": 47,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.9%",
+     "avg": "27%",
+     "pos": 73,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

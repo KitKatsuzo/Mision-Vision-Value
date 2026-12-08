@@ -117,7 +117,7 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
@@ -132,10 +132,10 @@
      "kind": "promise",
      "k": "2030年度にCO2排出量(Scope1・2)を2021年度比で25%削減することを目標に設定しています。",
      "p": 9,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-06-30",
-     "good": -1
+     "good": 0
     }
    ]
   }
@@ -420,7 +420,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -438,7 +438,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -477,7 +477,7 @@
       89204000000.0
      ]
     ],
-    "verdict": "gone",
+    "verdict": "late",
     "result": "2026-06-30"
    },
    {
@@ -495,7 +495,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -552,7 +552,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -588,7 +588,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

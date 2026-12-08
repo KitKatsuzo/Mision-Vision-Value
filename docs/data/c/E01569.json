@@ -26,11 +26,18 @@
  "mvv": {
   "words": [
    {
-    "text": "社会の\"\"かなえたい\"\"を共創（エンジニアリング）する",
-    "kind": "ミッション",
+    "text": "社会の\"かなえたい\"を共創（エンジニアリング）する",
+    "kind": "パーパス",
     "themes": [
      "society",
-     "team"
+     "sincere"
+    ]
+   },
+   {
+    "text": "総合エンジニアリング企業として、英知を結集し研鑽された技術を駆使して、エネルギーと環境の調和、健やかで豊かな未来を目指し",
+    "kind": "ミッション",
+    "themes": [
+     "society"
     ]
    },
    {
@@ -57,22 +64,31 @@
    {
     "text": "人の尊重",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "公明正大な企業運営",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "すべては健康から始まる",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEDH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 10793000.0,
@@ -115,13 +131,38 @@
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.9%",
+     "avg": "3.4%",
+     "pos": 71,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "73.4%",
+     "avg": "75%",
+     "pos": 48,
+     "n": 127,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   },
   "care": {
    "v": "match",

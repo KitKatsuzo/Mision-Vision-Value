@@ -27,45 +27,52 @@
   "words": [
    {
     "text": "仕事のはじめに、人間ありき",
-    "kind": "パーパス",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
+    ]
    },
    {
-    "text": "Purpose",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "Mission",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "Vision",
-    "kind": "ビジョン",
+    "text": "JCM Spirit",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "幸せを世界に弘める",
-    "kind": "ビジョン",
+    "kind": "パーパス",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
-    "text": "豊かで持続性のある社会の実現",
+    "text": "豊かで持続性のある社会を実現し、グローバルに貢献する企業を目指します。",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "多様化するマネートランザクション（代金決済）分野において、お客様へ信頼を提供し続ける企業であり続ける。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "新たな事業領域においてもブランドカンパニーたる地位の確立を目指す。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHD7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7861000.0,
@@ -133,9 +140,59 @@
     }
    ]
   },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.7%",
+     "avg": "4%",
+     "pos": 46,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "83.3%",
+     "pos": 88,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "57.5%",
+     "avg": "27%",
+     "pos": 83,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

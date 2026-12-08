@@ -27,37 +27,49 @@
     "text": "顧客・市場から評価され得る経営品質の創造",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "sincere"
+     "sincere",
+     "society"
     ]
    },
    {
     "text": "グループの成長・発展を目指す一体運営の実践",
     "kind": "経営理念",
     "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "株主・社員・社会への調和のとれた成果の還元",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "Planting Seeds for Growth ～成長に向けた種をまこう～",
+    "kind": "その他",
+    "themes": [
+     "challenge",
      "grow"
     ]
    },
    {
     "text": "Harvesting thefuture ～成長を収穫し、未来を拓く～",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "grow",
-     "society"
+     "challenge",
+     "grow"
     ]
-   },
-   {
-    "text": "既存事業の強靭化",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGQT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5015000.0,
@@ -82,6 +94,51 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.1年",
+     "avg": "16.3年",
+     "pos": 7,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "502万円",
+     "avg": "630万円",
+     "pos": 5,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -98,18 +155,6 @@
      "good": 1
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

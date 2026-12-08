@@ -33,14 +33,14 @@
   "words": [
    {
     "text": "創る技術を社会に活かす",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
     "text": "人の英知で未来を拓く",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
@@ -53,27 +53,20 @@
     ]
    },
    {
-    "text": "活力に満ちた安全で働きやすい職場づくり",
-    "kind": "行動指針",
+    "text": "笑顔、健康、明るい職場",
+    "kind": "その他",
     "themes": [
      "care",
-     "sincere"
-    ]
-   },
-   {
-    "text": "笑顔、健康、明るい職場",
-    "kind": "経営理念",
-    "themes": [
-     "care"
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBNR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7415932.0,
@@ -162,7 +155,7 @@
     }
    ]
   },
-  "sincere": {
+  "team": {
    "v": "hard",
    "facts": []
   }

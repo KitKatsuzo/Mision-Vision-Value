@@ -91,16 +91,16 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "CO2排出量の削減（Scope1＋2）総量23％",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -374,7 +374,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -411,7 +411,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

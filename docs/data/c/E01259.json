@@ -30,17 +30,48 @@
  "mvv": {
   "words": [
    {
-    "text": ", Yamato SPIRITを制定いたしました。",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "鉄で未来を 未来の鉄を",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "国際社会の発展や豊かな地域社会の実現に貢献すること",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "コア事業である形鋼事業の強靭化",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "新たな鉄・インフラ・グリーン事業領域への進出",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "新たな挑戦を支える多様なプロフェッショナル人材が働きがいをもって活躍できる環境の整備",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGVD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 10129626.0,
@@ -78,5 +109,60 @@
    "avg": 5.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.9%",
+     "avg": "5.3%",
+     "pos": 54,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.9%",
+     "avg": "2.6%",
+     "pos": 86,
+     "n": 30,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "33.3%",
+     "avg": "71.4%",
+     "pos": 18,
+     "n": 31,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -26,22 +26,26 @@
  "mvv": {
   "words": [
    {
-    "text": "ものづくり",
+    "text": "より快適なくらしの創造をめざし、社会の発展に貢献すること",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "商品提供",
+    "text": "高品質で顧客満足度の高い製品とサービスを提供すること",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV0H",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5157000.0,
@@ -79,5 +83,14 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

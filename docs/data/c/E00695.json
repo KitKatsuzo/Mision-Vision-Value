@@ -103,16 +103,16 @@
    ]
   },
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "2050年のカーボンニュートラルの実現に向け、事業活動に伴うＧＨＧ排出量（Ｓｃｏｐｅ１＋２）について、2030年に2022年度を基準とし42％削減する目標を掲げております。",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   }
@@ -319,7 +319,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -337,7 +337,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -376,7 +376,7 @@
       6.2
      ]
     ],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": "2026-03-31"
    }
   ],

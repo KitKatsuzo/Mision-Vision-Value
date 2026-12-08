@@ -24,20 +24,35 @@
  "mvv": {
   "words": [
    {
+    "text": "信頼される企業活動の展開を経営理念としており",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
     "text": "人と技術を通じて、よりよい製品・サービス・品質の提供に取り組み、社会の発展に貢献すること。",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "ＰＥＧＡＳＵＳは、いつだって人のそばにある",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGO3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5632000.0,
@@ -62,13 +77,42 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.8年",
+     "avg": "15.6年",
+     "pos": 83,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "563万円",
+     "avg": "691万円",
+     "pos": 15,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

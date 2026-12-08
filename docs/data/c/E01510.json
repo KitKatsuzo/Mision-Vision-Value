@@ -26,24 +26,51 @@
  "mvv": {
   "words": [
    {
-    "text": "自動化技術×複合加工技術",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "高松機械は「社会に貢献」する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "社会に貢献する",
-    "kind": "経営理念",
+    "text": "社会課題を解決する製品、技術、サービスの提供を通じて、日本、そして世界のモノづくりを支える。",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "お客様や社会の課題を解決に導く、進化を続けるビジネスパートナー",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員が地域や社会、家族に誇れる会社",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "課題やニーズに徹底的に向き合い、チャレンジし続けます。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHHC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5075320.0,
@@ -85,6 +112,56 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.3年",
+     "avg": "15.6年",
+     "pos": 47,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "508万円",
+     "avg": "691万円",
+     "pos": 3,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-23.9%",
+     "avg": "27%",
+     "pos": 3,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

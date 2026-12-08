@@ -29,17 +29,66 @@
     "text": "あなたと共に夢・・・新たなライフシーン・・・を実現し、お客様に喜んでいただけるコロナ",
     "kind": "経営理念",
     "themes": [
-     "sincere",
-     "team"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "快適・健康で環境にやさしい心豊かな生活になくてはならないコロナでありたい",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "快適で心はずむ毎日",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境にやさしい暮らし",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "だれでもいつでも安心な社会",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "脱炭素社会への貢献",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "快適の進化",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人財活力の向上",
+    "kind": "その他",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF55",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5479000.0,
@@ -78,12 +127,33 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "team": {
-   "v": "hard",
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.5%",
+     "avg": "15.8%",
+     "pos": 34,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

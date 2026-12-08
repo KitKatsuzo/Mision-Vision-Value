@@ -24,8 +24,16 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "情報や想いを「伝える」という使命",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XSVY",
   "end": "2025-12-31"
@@ -68,7 +76,12 @@
    "avg": 11.7
   }
  },
- "check": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ },
  "history": {
   "docs_key": "S100NRUO,S100QGEM,S100T4ZM,S100VGWF,S100XSVY",
   "periods": [
@@ -284,7 +297,7 @@
       1.6
      ]
     ],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": "2025-12-31"
    },
    {

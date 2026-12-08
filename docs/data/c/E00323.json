@@ -92,7 +92,7 @@
  },
  "check": {
   "challenge": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
@@ -110,10 +110,10 @@
      "kind": "promise",
      "k": "外国従業員比率2026年５月末までに 3％以上",
      "p": 6,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-05-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -444,7 +444,7 @@
      "地域・社会"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -462,7 +462,7 @@
      "海外"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

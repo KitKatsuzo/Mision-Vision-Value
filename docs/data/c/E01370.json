@@ -31,24 +31,25 @@
    {
     "text": "夢を持ち一生懸命を楽しもう",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
     "text": "総力で一歩先行くものづくり",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "感謝と誠意をかたちで社会へ",
-    "kind": "行動指針",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
-    "text": "特定の領域でリーダーの地位を得られる事業",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "感謝と誠意をかたちで社会へ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "100年超え企業として、次の100年も社会が必要とする製品・サービスを生み出し続ける企業集団",
@@ -56,14 +57,35 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "網の目を通じて社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健康で安全かつ安心な社会の創造・維持に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "事業活動を通じて環境・社会課題解決に貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMRB",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5601015.0,
@@ -102,8 +124,33 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.3%",
+     "avg": "15.8%",
+     "pos": 44,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -26,19 +26,63 @@
  "mvv": {
   "words": [
    {
-    "text": "高付加価値アルミニウムを通じて変化する社会の発展に貢献する活力のある会社",
-    "kind": "ビジョン",
+    "text": "素材と加工の技術力で社会に貢献する",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "技術は究極を目指し",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "競争と協調を尊び",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "技術注力企業として社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、地球上の大切な資源であるアルミニウムを、私たちの技術、技能の向上を通じて、より役に立つ姿に変えることにより、社",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "高付加価値アルミニウムを通じて変化する社会の発展に貢献する活力のある会社",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "部品加工のリーディングカンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJGF",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5800000.0,
@@ -78,6 +122,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "138%",
+     "avg": "27%",
+     "pos": 100,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

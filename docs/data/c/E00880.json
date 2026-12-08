@@ -80,10 +80,14 @@
    "pos": 80,
    "n": 200,
    "top": 20,
-   "avg": 18.2
+   "avg": 18.0
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -92,7 +96,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "33.9%",
-     "avg": "18.2%",
+     "avg": "18%",
      "pos": 80,
      "n": 200,
      "src": "有価証券報告書",
@@ -100,10 +104,6 @@
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

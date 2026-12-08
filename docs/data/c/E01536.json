@@ -30,27 +30,7 @@
  "mvv": {
   "words": [
    {
-    "text": "経営ビジョン",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "CO2・気候変動",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "資源循環",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "GX事業",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "持続可能な発展に挑戦し、快適な社会を実現",
+    "text": "持続可能な発展に挑戦し、快適な社会を実現する",
     "kind": "ビジョン",
     "themes": [
      "challenge",
@@ -61,17 +41,16 @@
     "text": "モノづくりに根ざした確かな技術と徹底した品質管理に基づく高品質な製品・設備を提供し社会の発展に貢献する",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK3Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8593782.0,
@@ -129,10 +108,6 @@
   },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

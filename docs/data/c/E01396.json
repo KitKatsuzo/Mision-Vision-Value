@@ -26,19 +26,55 @@
  "mvv": {
   "words": [
    {
-    "text": "変革を遂げる",
+    "text": "ものつくりを通し、すみよい社会と人々の幸せに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "21世紀に勝ち残る企業基盤を確立する",
     "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "品質第一に徹し、魅力ある商品・技術の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "良い社風を築き、地域に信頼される企業を目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "明るく働きがいのある職場を築く",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "変革を遂げる",
+    "kind": "経営理念",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG56",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7170000.0,
@@ -77,6 +113,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -93,6 +133,43 @@
      "good": 0
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.3年",
+     "avg": "16.3年",
+     "pos": 83,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "717万円",
+     "avg": "630万円",
+     "pos": 83,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

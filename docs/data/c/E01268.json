@@ -26,27 +26,44 @@
  "mvv": {
   "words": [
    {
-    "text": "売り手よし",
-    "kind": "経営理念",
-    "themes": []
+    "text": "四方よし",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "買い手よし",
-    "kind": "経営理念",
-    "themes": []
+    "text": "将来にわたって社会へ貢献できる企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "世間よし",
-    "kind": "経営理念",
-    "themes": []
+    "text": "モノづくりから価値づくりへ",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "三方よし",
+    "text": "技術並びに経営の革新に努める",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "最適システムの提供",
+    "text": "英知を育て、衆知を集める",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "有効性に徹する",
     "kind": "経営理念",
     "themes": []
    },
@@ -54,16 +71,25 @@
     "text": "企業の発展を通じてわれらの福祉向上と人類の幸福に貢献しよう",
     "kind": "経営理念",
     "themes": [
+     "society",
      "care"
+    ]
+   },
+   {
+    "text": "『夢ある未来』を創造します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDW9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8419706.0,
@@ -102,6 +128,39 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.9%",
+     "avg": "5.3%",
+     "pos": 91,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [

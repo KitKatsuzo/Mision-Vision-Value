@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "流体の漏れを止める技術",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "“社会を支える”未来を創る",
     "kind": "パーパス",
     "themes": [
@@ -38,32 +33,55 @@
     ]
    },
    {
-    "text": "CLEAN（クリーン）",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "SAFETY（セーフティ）",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "FRONTIER（フロンティア）",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "改善改革",
+    "text": "Integrity（誠実）プロフェッショナルとして、高い倫理観を持ち誠実に行動する",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Innovation（革新）イノベーションにチャレンジし、より良い未来社会へ貢献していく",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "事業を通じた地球環境への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会に対する責任と貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社是・PILLAR CORE VALUESを正しく理解し、グローバル基準で物事を捉え、高いリーダーシップ・決断力・実行力",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な経験・知見をもつ人財が、その個性を発揮しながら活躍でき、かつ安心して健やかに働くことができる職場環境づくり",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD79",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7974084.0,
@@ -105,6 +123,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46.2%",
+     "avg": "27%",
+     "pos": 77,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.6%",
+     "avg": "4%",
+     "pos": 70,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "88.2%",
+     "avg": "83.3%",
+     "pos": 63,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -26,17 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "Changing Life with Coating Technology",
+    "text": "常にお客様を第一としベストソリューションを提供し続けるコーティング・乾燥技術のプロ集団を目指しています",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様との協働",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "Changing Life with Coating Technology",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球環境の保全が将来にわたり重要な課題であることを認識し、企業活動のあらゆる側面において社員一人一人が、環境汚染の予防、",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ0X",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8162275.0,
@@ -74,5 +98,18 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

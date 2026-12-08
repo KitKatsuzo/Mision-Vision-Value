@@ -26,25 +26,49 @@
  "mvv": {
   "words": [
    {
-    "text": "おいしい",
+    "text": "食の「おいしい」や「温かい」を世界の人々へ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "豊かで、多様な、食生活を楽しむことができる社会を実現する",
     "kind": "ミッション",
     "themes": [
-     "diverse",
+     "society",
+     "diverse"
+    ]
+   },
+   {
+    "text": "真のグローバル企業体制の構築",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "付加価値創造型企業への進化",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナブルな成長を実現する企業基盤の構築",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YN3J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6892794.0,
@@ -83,6 +107,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "diverse": {
    "v": "gap",
    "facts": [
@@ -112,9 +144,22 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.2%",
+     "avg": "27%",
+     "pos": 69,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

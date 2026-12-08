@@ -29,29 +29,38 @@
     "text": "モノづくりを通じて社会の発展と創造に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "製造業の品質向上と合理化に貢献",
     "kind": "ミッション",
     "themes": [
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "100年の技術で日本のモノづくりを支える～“PASSION & CHALLENGE”～",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Ｏｎｌｙ Ｏｎｅ企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGNV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5010000.0,
@@ -90,6 +99,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -106,14 +119,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

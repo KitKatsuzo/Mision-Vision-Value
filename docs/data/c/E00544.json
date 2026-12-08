@@ -133,16 +133,16 @@
    ]
   },
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "2030年に温室効果ガス排出量を50％削減（2014年比）し、2050年までにカーボンニュートラルを実現するという環境目標の達成に邁進すると同時に",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-12-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -370,7 +370,7 @@
       5.0
      ]
     ],
-    "verdict": "gone",
+    "verdict": "late",
     "result": "2025-12-31"
    },
    {
@@ -388,7 +388,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -406,7 +406,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    },
    {

@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "AIDA Growth 30",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "成形システムビルダとして発展し、人と社会に貢献する",
     "kind": "経営理念",
     "themes": [
@@ -38,17 +33,9 @@
     ]
    },
    {
-    "text": "健康経営宣言",
-    "kind": "経営理念",
-    "themes": [
-     "care"
-    ]
-   },
-   {
     "text": "成形が価値創造を生む社会へ",
     "kind": "パーパス",
     "themes": [
-     "challenge",
      "society"
     ]
    },
@@ -58,14 +45,50 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "プレス現場の課題解決、生産性・安全性の両立",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "品質にこだわりを",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "素材に新たな価値を吹き込む、成形によって価値を創造する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "働く楽しさ・歓びを日常生活の一部として感じ、社員が企業と共に成長できる環境を作る",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "人と環境に優しい製品づくりに取り組みます。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG50",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6379000.0,
@@ -108,6 +131,31 @@
    "v": "none",
    "facts": []
   },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25.9%",
+     "avg": "27%",
+     "pos": 49,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "avg",
    "facts": [
@@ -131,23 +179,6 @@
      "avg": "691万円",
      "pos": 31,
      "n": 209,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "25.9%",
-     "avg": "27%",
-     "pos": 49,
-     "n": 210,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0

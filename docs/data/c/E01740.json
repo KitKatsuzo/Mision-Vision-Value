@@ -26,26 +26,63 @@
  "mvv": {
   "words": [
    {
-    "text": "エネルギー・環境事業の推進",
-    "kind": "ビジョン",
+    "text": "地球社会の良き企業市民として、地域、顧客、パートナーとの信頼関係を深め、誠実にその使命を果たします。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "豊かさへの貢献",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "ウェルビーイングの実現",
-    "kind": "ビジョン",
+    "text": "創造への挑戦",
+    "kind": "経営理念",
     "themes": [
-     "care"
+     "challenge"
+    ]
+   },
+   {
+    "text": "自然との調和",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "エネルギー・環境技術の革新により、安全・安心で持続可能な社会の実現に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "グローバルで事業を拡大し、成長する企業を目指します。",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な人材の意欲を尊重し、チームで総合力を発揮します。",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEEB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8409855.0,
@@ -88,34 +125,63 @@
    "v": "none",
    "facts": []
   },
-  "care": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "20.3年",
-     "avg": "16.1年",
-     "pos": 90,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "841万円",
-     "avg": "710万円",
-     "pos": 79,
-     "n": 226,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.9%",
+     "avg": "20.4%",
+     "pos": 71,
+     "n": 229,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.2%",
+     "avg": "5.1%",
+     "pos": 35,
+     "n": 190,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "94.1%",
+     "avg": "81.8%",
+     "pos": 72,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

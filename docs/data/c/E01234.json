@@ -31,41 +31,57 @@
  "mvv": {
   "words": [
    {
-    "text": "環境に一番やさしい鉄屋",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "国際的視野に立ち、活力に溢れ、信頼される企業体質をもとに、魅力ある商品を提供することによって社会に貢献する",
+    "text": "研究と創造",
     "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
-    "text": "事業とモノづくり力の変革で収益力を向上させＥＳＧ経営を実践",
-    "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "従業員の幸せと会社の発展",
-    "kind": "ビジョン",
+    "text": "環境に一番やさしい鉄屋として社会に貢献してまいります",
+    "kind": "ミッション",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "厳しく温かく人が育つ風土を築き上げ、人を大切にする経営を実践",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
      "care"
+    ]
+   },
+   {
+    "text": "持続可能な地球環境への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "事業の変革で豊かな社会を創造",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "従業員の幸せと会社の発展",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLIN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8019000.0,
@@ -104,14 +120,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -128,6 +136,14 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   },
   "care": {
    "v": "match",

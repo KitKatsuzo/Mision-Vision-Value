@@ -26,19 +26,27 @@
  "mvv": {
   "words": [
    {
-    "text": "いただきますの未来をつくる",
+    "text": "切磋琢磨して、斬新なアイデアを提供できる企業人となり、良品廉価を持って顧客に奉仕し、万人の食生活をますます豊かにすること",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "いただきますの未来をつくる",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJT1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6271000.0,
@@ -79,6 +87,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

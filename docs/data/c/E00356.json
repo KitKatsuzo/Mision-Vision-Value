@@ -79,16 +79,16 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "今後、当社グループではＣＯ２排出量について「2031年３月期までに2016年３月期比で46％削減」し、さらに「2051年３月期までにカーボンニュートラル達成（スコープ１・２に",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -320,7 +320,7 @@
       3.5
      ]
     ],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": "2026-03-31"
    },
    {
@@ -338,7 +338,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

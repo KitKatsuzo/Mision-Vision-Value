@@ -40,24 +40,32 @@
     ]
    },
    {
-    "text": "来たらざるを頼むなかれ 我に備えあるを頼む",
-    "kind": "経営理念",
-    "themes": []
+    "text": "和と誠意と積極性",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    },
    {
-    "text": "人材集団の形成",
-    "kind": "経営理念",
+    "text": "創造の精神",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "challenge"
     ]
+   },
+   {
+    "text": "来たらざるを頼むなかれ 我に備えあるを頼む",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XB4O",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7394704.0,
@@ -100,8 +108,25 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.4%",
+     "avg": "27%",
+     "pos": 52,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

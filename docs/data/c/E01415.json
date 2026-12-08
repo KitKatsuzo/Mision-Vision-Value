@@ -26,17 +26,43 @@
  "mvv": {
   "words": [
    {
-    "text": "TOYO ADVANCE ５",
-    "kind": "経営理念",
-    "themes": []
+    "text": "私たちは「防ぐ」を合言葉に、すべてのユーザーへ安全・安心・快適・感動を提供し、持続可能な社会づくりに貢献します",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会から常に必要とされる企業となるために、企業品質を磨き続けます",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ニッチな発想力と果敢な実行力により、新たなマーケットの開拓を進めます",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "熱意と誇りを持って自ら動き、お客さまに信頼される企業人を育成します",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKHR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6604000.0,
@@ -74,5 +100,35 @@
    "avg": 15.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.7%",
+     "avg": "15.8%",
+     "pos": 36,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

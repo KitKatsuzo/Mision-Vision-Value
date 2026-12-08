@@ -26,39 +26,56 @@
  "mvv": {
   "words": [
    {
+    "text": "「『ものづくりサービス』の力で、社会に貢献する」",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "オークマは、総合一貫した“ものづくりサービス”を通して、世界中のお客様の価値創造に貢献することで、オークマと共に歩むすべ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "ともに創る ともに喜ぶ",
     "kind": "バリュー",
     "themes": [
+     "sincere",
      "team"
     ]
    },
    {
-    "text": "ものづくりサービス",
+    "text": "「世界の製造業における社会課題を解決する企業」",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客起点の価値創造",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "事業基盤の改革",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "コトづくり",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "チェーンの強化",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFQC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7023000.0,
@@ -97,9 +114,34 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "36.5%",
+     "avg": "27%",
+     "pos": 67,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

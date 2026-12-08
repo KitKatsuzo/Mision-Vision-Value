@@ -128,25 +128,25 @@
    "facts": []
   },
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "温室効果ガス排出量 77,760 t-ＣＯ2",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2025-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "食品廃棄物再生利用実施率 95％",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -157,7 +157,7 @@
      "kind": "promise",
      "k": "女性管理職比率 10.0％以上",
      "p": 2,
-     "val": "gone",
+     "val": "late",
      "src": "有価証券報告書",
      "at": "2024-03-31",
      "good": -1
@@ -166,10 +166,10 @@
      "kind": "promise",
      "k": "エンゲージメントスコア 70.0％",
      "p": 3,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2025-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -401,7 +401,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -419,7 +419,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -451,7 +451,7 @@
       6.1
      ]
     ],
-    "verdict": "gone",
+    "verdict": "late",
     "result": "2026-03-31"
    },
    {
@@ -470,7 +470,7 @@
      "育成・スキル"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

@@ -28,7 +28,6 @@
     "text": "人の力を活かし、地球の資源をより有用なるものとして提供し、人類社会の幸福に貢献する",
     "kind": "経営理念",
     "themes": [
-     "care",
      "society"
     ]
    },
@@ -36,17 +35,16 @@
     "text": "持続可能な循環型社会を共創する総合素材カンパニー",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDBT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5610000.0,
@@ -78,41 +76,8 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "20.4年",
-     "avg": "17.7年",
-     "pos": 89,
-     "n": 36,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "561万円",
-     "avg": "741万円",
-     "pos": 0,
-     "n": 36,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

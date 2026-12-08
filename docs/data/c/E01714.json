@@ -29,7 +29,6 @@
     "text": "豊かな人間環境の創造を目指して社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
@@ -41,24 +40,48 @@
     ]
    },
    {
-    "text": "職場の安全衛生",
-    "kind": "行動指針",
+    "text": "トータル環境ソリューションカンパニー",
+    "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "society"
     ]
    },
    {
-    "text": "各自の人権を尊重し、差別につながる行為はこれを一切行ってはならない",
-    "kind": "行動指針",
+    "text": "既存事業の強化",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "新領域の探索",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "経営基盤の充実",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "荏原実業 健康宣言",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "職場の安全衛生",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XPJL",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8110000.0,
@@ -97,30 +120,38 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "26.9%",
-     "avg": "27%",
-     "pos": 50,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.3年",
+     "avg": "15.6年",
+     "pos": 34,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "811万円",
+     "avg": "691万円",
+     "pos": 85,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

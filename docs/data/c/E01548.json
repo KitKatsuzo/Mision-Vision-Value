@@ -24,13 +24,61 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "社会の進歩発展に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "株主・取引先・社員など全てのステークホルダーの信頼と期待に応えること",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   },
+   {
+    "text": "顧客満足度の向上",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境エネルギー市場への拡販",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "コスト競争力の強化",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "より高い精度の製品を供給し続けること",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "最新の技術で最善の創造、最適な製品で最大の信頼",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YIRK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6992422.0,
@@ -68,5 +116,60 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.4年",
+     "avg": "15.6年",
+     "pos": 36,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "699万円",
+     "avg": "691万円",
+     "pos": 55,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-14.7%",
+     "avg": "27%",
+     "pos": 6,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -119,16 +119,16 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "2030年度までにＣＯ₂排出量の2017年度比30％以上削減、2050年度までのカーボンニュートラル達成を達成目標としております。",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -360,7 +360,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

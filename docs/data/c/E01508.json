@@ -25,6 +25,13 @@
  "mvv": {
   "words": [
    {
+    "text": "技術創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "社会貢献",
     "kind": "経営理念",
     "themes": [
@@ -34,34 +41,31 @@
    {
     "text": "明るい社風",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "地域社会",
-    "kind": "経営理念",
     "themes": [
-     "society"
+     "care"
     ]
    },
    {
     "text": "お客様視点のものづくり",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "できることから積極的に取り組もう",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YZ4M",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5048997.0,
@@ -93,9 +97,55 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "14.3%",
+     "avg": "27%",
+     "pos": 37,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.7年",
+     "avg": "15.6年",
+     "pos": 39,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "505万円",
+     "avg": "691万円",
+     "pos": 2,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    }
+   ]
   },
   "sincere": {
    "v": "hard",

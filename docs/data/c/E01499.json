@@ -28,23 +28,26 @@
    {
     "text": "モノづくりをもっと面白く",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "唯一無二",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": []
    },
    {
     "text": "永続的な成長",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
      "grow"
     ]
    },
    {
     "text": "働きがい",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
      "care"
     ]
@@ -64,17 +67,26 @@
     ]
    },
    {
-    "text": "もっと面白く大賞",
-    "kind": "経営理念",
-    "themes": []
+    "text": "Character(持ち味を活かす)",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "Speed(スピード)",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJMM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7019000.0,
@@ -113,6 +125,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13%",
+     "avg": "27%",
+     "pos": 34,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
@@ -146,24 +179,40 @@
     }
    ]
   },
-  "challenge": {
-   "v": "avg",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "13%",
-     "avg": "27%",
-     "pos": 34,
-     "n": 210,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.3%",
+     "avg": "4%",
+     "pos": 23,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "77.8%",
+     "avg": "83.3%",
+     "pos": 42,
+     "n": 179,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
     }
    ]
   },
-  "sincere": {
+  "speed": {
    "v": "hard",
    "facts": []
   }

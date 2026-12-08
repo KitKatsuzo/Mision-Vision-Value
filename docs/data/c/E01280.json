@@ -27,30 +27,57 @@
   "words": [
    {
     "text": "Micro & Fine Technology",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "サステナビリティ成長分野へ高機能・独自製品の開発・拡販と企業価値向上により持続的成長を図る",
-    "kind": "経営理念",
+    "kind": "ミッション",
     "themes": [
-     "grow"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "成長し続ける組織の構築",
+    "text": "私たちは、お客様にとって価値のある商品とサービスの提供を通じて社会の発展に貢献します。",
     "kind": "経営理念",
     "themes": [
-     "grow"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、情報を重視し、世界の変化に素早く適応するため、技術・知識・行動の革新に挑戦し続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "私たちは、利益ある発展と、創造性豊かでいきいきとした企業風土の確立を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "日本精線はステンレス鋼線の国内トップメーカーとして、環境への負荷の少ない生産・販売活動を追求し、従業員一人一人の行動を通",
+    "kind": "経営理念",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDZS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7628204.0,
@@ -89,6 +116,35 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "4%",
+     "avg": "5.3%",
+     "pos": 44,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []

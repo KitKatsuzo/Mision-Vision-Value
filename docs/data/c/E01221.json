@@ -26,30 +26,48 @@
  "mvv": {
   "words": [
    {
-    "text": "光の時代",
+    "text": "会社は社員一人ひとりのことを考え、社員は常に何事にもチャレンジしていく活気あふれる会社を理想とします。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   },
+   {
+    "text": "特殊ガラスと薄膜で「光の時代」をリードしお客様が感動する商品・サービスを提供し続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "常に地球と時代をみつめるダイナミックな経営を行い、社員一人ひとりの人生の充実と会社の発展を目指します。",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "diverse"
+     "care"
     ]
    },
    {
     "text": "始まりは、いつも私から。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Yes, I can.",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL4M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5789000.0,
@@ -88,6 +106,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-6.7%",
+     "avg": "32.2%",
+     "pos": 6,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "care": {
    "v": "mixed",
    "facts": [
@@ -117,34 +152,9 @@
     }
    ]
   },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "9.6%",
-     "avg": "8.8%",
-     "pos": 54,
-     "n": 42,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "100%",
-     "avg": "87.5%",
-     "pos": 79,
-     "n": 41,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

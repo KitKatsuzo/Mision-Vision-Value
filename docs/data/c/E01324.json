@@ -28,15 +28,43 @@
    {
     "text": "クニづくり・マチづくり・モノづくりに貢献する",
     "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "存在感のある企業",
+    "kind": "ビジョン",
     "themes": []
+   },
+   {
+    "text": "チーム力の強化",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "スペシャリストの育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "経営人材の育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK40",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5140348.0,
@@ -74,5 +102,18 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

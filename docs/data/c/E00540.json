@@ -130,7 +130,7 @@
    "facts": []
   },
   "challenge": {
-   "v": "mixed",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
@@ -148,19 +148,19 @@
      "kind": "promise",
      "k": "トヨタ以外の売上シェアを2025年には13％、2030年には20％を目指してまいります。",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2030年売上構成比コア事業95%,新事業５%を目指して活動を進めてまいります。",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -426,7 +426,7 @@
      "海外"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -445,7 +445,7 @@
      "新規事業"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

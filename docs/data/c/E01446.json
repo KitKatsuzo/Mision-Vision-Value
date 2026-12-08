@@ -26,25 +26,39 @@
    {
     "text": "人間性の尊重",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "品質の追求",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "夢のある職場",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "技術のオーネックス",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z50O",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5648998.0,
@@ -68,5 +82,51 @@
    "avg": 15.8
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.7年",
+     "avg": "16.3年",
+     "pos": 41,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "565万円",
+     "avg": "630万円",
+     "pos": 24,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -26,35 +26,50 @@
  "mvv": {
   "words": [
    {
-    "text": "一人一人がプロフェッショナル",
+    "text": "私たちは、一人一人がプロフェッショナルとして、刃物の先を見つめ、新しい価値を創造し、世界のものづくりに貢献します。",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "刃物の先",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "変化への対応スピードとやりきる力で持続的成長を実現",
-    "kind": "ビジョン",
     "themes": [
-     "grow",
-     "speed"
+     "society",
+     "challenge"
     ]
    },
    {
-    "text": "人事基本理念",
-    "kind": "パーパス",
-    "themes": []
+    "text": "私たちは、お客様の視点に立ち、信頼される技術とサービスを提供します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、わが社にしかできない、世界に通用する仕事に挑戦します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、共に働く仲間を尊重し、力を合せ、誇りを持てる会社を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "diverse"
+    ]
+   },
+   {
+    "text": "世界のものづくりに貢献するプロフェッショナル集団を目指して",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEZU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5949869.0,
@@ -93,12 +108,66 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "speed": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.5%",
+     "avg": "15.8%",
+     "pos": 31,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.5%",
+     "avg": "3.6%",
+     "pos": 72,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 84,
+     "n": 73,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

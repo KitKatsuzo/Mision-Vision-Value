@@ -120,16 +120,16 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "環境負荷軽減のために、CO2排出量の削減を進め、施工段階におけるCO2排出量を2030～40年度の早い段階で40％削減（2013年度比）を目指します。",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -349,7 +349,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

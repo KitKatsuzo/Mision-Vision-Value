@@ -151,25 +151,25 @@
    "facts": []
   },
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "「2023年のGHG50％削減達成（2020年対比）に向けた環境対策の推進」",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "「2030年のGHG50％削減達成（2020年対比）に向けた環境対策の推進」",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2025-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -424,7 +424,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -442,7 +442,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

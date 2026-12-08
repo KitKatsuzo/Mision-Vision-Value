@@ -29,33 +29,40 @@
     "text": "縫製技術で築き上げた実績を礎に、衣・社会のサステナブルを支える企業で在りつづける",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "Innovation for your Sustainable Future",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "心の通う技術とお客様第一主義で社会に役立つ製品・サービスを創造・提供し続ける",
+    "kind": "その他",
+    "themes": [
+     "sincere",
      "society"
     ]
    },
    {
-    "text": "８つの重",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "成長につながる機会の提供",
-    "kind": "バリュー",
+    "text": "社員のハッピーを経営の根幹に据える",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "care"
     ]
-   },
-   {
-    "text": "職責の拡大/仕事の成果への対応",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSJU",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5572000.0,
@@ -98,9 +105,55 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-12.4%",
+     "avg": "27%",
+     "pos": 7,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.4年",
+     "avg": "15.6年",
+     "pos": 78,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "557万円",
+     "avg": "691万円",
+     "pos": 13,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -26,6 +26,13 @@
  "mvv": {
   "words": [
    {
+    "text": "最高の信用",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "最高の技術",
     "kind": "経営理念",
     "themes": []
@@ -36,12 +43,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI0I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 4922653.0,
@@ -79,5 +86,10 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

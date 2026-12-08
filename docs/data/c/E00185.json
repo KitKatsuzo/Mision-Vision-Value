@@ -109,7 +109,7 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
@@ -124,19 +124,19 @@
      "kind": "promise",
      "k": "①スコープ1におけるCO2排出量削減率▲50％（基準年2022年）",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "②スコープ2におけるCO2排出量削減率▲50％（基準年2022年）",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -386,7 +386,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -404,7 +404,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -541,7 +541,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

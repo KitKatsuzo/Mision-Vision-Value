@@ -29,22 +29,64 @@
     "text": "創造・奉仕・協力",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "team"
+     "society"
     ]
    },
    {
-    "text": "Reaching new heights ～新たなステージへ～",
-    "kind": "経営理念",
+    "text": "世界にそして未来に誇れる企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "LE世界No.1",
+    "kind": "ビジョン",
     "themes": []
+   },
+   {
+    "text": "Reaching new heights ～新たなステージへ～",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "脱炭素化を加速",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "新たな領域への挑戦",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "強みを活かしたものづくり改革",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "変革を支える足場固め",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XQP3",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6949736.0,
@@ -83,6 +125,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -99,10 +145,6 @@
      "good": 1
     }
    ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

@@ -86,16 +86,16 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "新しいビジョン『“楽しい味”で 世界にプラスを。』に向かってファン（ＦＡＮ，ＦＵＮ）を大切にする会社づくりを目指してまいります。",
      "p": 0,
-     "val": "gone",
+     "val": "pending",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -306,7 +306,7 @@
      "地域・社会"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    }
   ],

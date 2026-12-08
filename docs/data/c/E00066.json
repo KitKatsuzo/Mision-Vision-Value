@@ -94,16 +94,16 @@
  },
  "check": {
   "grow": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "2025年度（目標）56.0",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2025-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -118,10 +118,10 @@
      "kind": "promise",
      "k": "2025年4月採用計画 53人",
      "p": 3,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -368,7 +368,7 @@
      "働き方・休み"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -405,7 +405,7 @@
      "働き方・休み"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -423,7 +423,7 @@
      "育成・スキル"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

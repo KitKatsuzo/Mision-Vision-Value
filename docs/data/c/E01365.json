@@ -27,20 +27,17 @@
    {
     "text": "奉仕の心",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "企業行動規範",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJYT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5382000.0,
@@ -71,5 +68,10 @@
    "avg": 15.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

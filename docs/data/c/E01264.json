@@ -30,29 +30,48 @@
  "mvv": {
   "words": [
    {
-    "text": "ＪＦＥグループ企業行動指針",
+    "text": "ＪＦＥグループは、常に世界最高の技術をもって社会に貢献します。",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "持続的成長のための事業基盤",
-    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
-    "text": "鉄鋼事業のＧＨＧ排出量削減",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "挑戦。柔軟。誠実。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ねがう未来に、鉄で応える。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "くらしの礎を 創る・担う・つなぐ",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界をつなぐ。鉄でつなぐ。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCUD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 12280000.0,
@@ -91,8 +110,29 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "4%",
+     "avg": "5.3%",
+     "pos": 44,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

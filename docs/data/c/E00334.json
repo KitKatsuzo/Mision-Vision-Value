@@ -124,16 +124,16 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "化石燃料由来ＣＯ２排出量の削減 ※2013年度を基準に46％以上削減（国内事業所）",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -148,10 +148,10 @@
      "kind": "promise",
      "k": "廃棄物リサイクル率2030年度に92％以上（国内事業所、2019年度84.1％)",
      "p": 3,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -166,10 +166,10 @@
      "kind": "promise",
      "k": "認証パーム油使用比率2030年度に100％切替（国内外拠点）",
      "p": 5,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -500,7 +500,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -536,7 +536,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -572,7 +572,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

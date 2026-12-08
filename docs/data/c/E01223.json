@@ -26,17 +26,43 @@
  "mvv": {
   "words": [
    {
-    "text": "どこにもないモノをつくる",
+    "text": "Ｃ（カーボン）の可能性を追求し世界に貢献すること",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "どこにもないモノをつくる",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "グローバル企業になる",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "世のため、社会のためになる",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "強い会社になる",
+    "kind": "行動指針",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTP9",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7249765.0,
@@ -74,5 +100,27 @@
    "avg": 21.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.4%",
+     "avg": "21.3%",
+     "pos": 56,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

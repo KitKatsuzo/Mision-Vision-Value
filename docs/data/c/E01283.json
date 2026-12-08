@@ -24,22 +24,43 @@
  "mvv": {
   "words": [
    {
-    "text": "グループ企業行動基準",
+    "text": "水道管路の変革を先進し、世界随一の水道インフラを持続させる",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "水が途切れない世界を実現する",
-    "kind": "パーパス",
-    "themes": []
+    "text": "技術と知識で、安心・安全なガスインフラに責任を果たす",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "管路分野のInnovative All in ワンストップ企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "水が途切れない世界を実現するために、誠実に挑戦し続ける人材の確保・育成とモチベーションの向上",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKL0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5923000.0,
@@ -63,5 +84,31 @@
    "avg": 5.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5%",
+     "avg": "5.3%",
+     "pos": 49,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

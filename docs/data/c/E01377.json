@@ -28,11 +28,42 @@
    {
     "text": "地球会社",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業は、社会の公器であることを常に自覚し、顧客に喜ばれる製品を供給する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員には、職場の適正配置と生活の向上を図る。",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "株主には、適正な安定配当を行うよう努める。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会的信頼を高めつつ、堅実な経営を行い、世界的企業に発展するよう努める。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "社員のウェルビーイングを追求し、社員・家族・お客様・地域・社会・地球の豊かな未来づくりに貢献する",
-    "kind": "経営理念",
+    "kind": "ミッション",
     "themes": [
      "care",
      "society"
@@ -40,16 +71,18 @@
    },
    {
     "text": "Beyond the Limit",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XM3S",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7015490.0,
@@ -88,6 +121,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -117,9 +158,22 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27.3%",
+     "avg": "27%",
+     "pos": 51,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    }
+   ]
   }
  }
 }

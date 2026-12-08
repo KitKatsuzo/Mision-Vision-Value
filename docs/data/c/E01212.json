@@ -29,17 +29,16 @@
     "text": "人と環境の最適な調和を提唱し、豊かな社会の発展に貢献します",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFLV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5955630.0,
@@ -80,10 +79,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

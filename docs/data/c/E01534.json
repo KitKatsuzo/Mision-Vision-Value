@@ -26,20 +26,45 @@
  "mvv": {
   "words": [
    {
-    "text": "ぜったい 成しとげる",
+    "text": "われわれは、「ぜったい 成しとげる」という強い意志を持ち、お客様の期待の一歩先を行く自働化機械とサービスを提供し続けます",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    },
    {
     "text": "企業は生活協同体である",
     "kind": "経営理念",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "持続可能な社会の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続的な企業価値向上",
+    "kind": "ビジョン",
     "themes": []
    },
    {
-    "text": "価値創造企業",
+    "text": "「価値創造企業」",
     "kind": "ビジョン",
     "themes": [
      "challenge"
+    ]
+   },
+   {
+    "text": "動くの「動」ではなく、働くの「働」となる人材",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
     ]
    },
    {
@@ -49,14 +74,21 @@
      "care",
      "sincere"
     ]
+   },
+   {
+    "text": "安全・安心・高品質な製品とサービスの提供を通じて、お客様の企業価値向上に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHZL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7104411.0,
@@ -112,6 +144,10 @@
     }
    ]
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -141,8 +177,16 @@
     }
    ]
   },
-  "sincere": {
+  "team": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

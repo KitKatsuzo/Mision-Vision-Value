@@ -27,17 +27,17 @@
     "text": "お客様に寄り添い、世界中で必要とされることで企業価値を発展させ、社員の幸福や社会への貢献",
     "kind": "ビジョン",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGTK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5055000.0,
@@ -62,37 +62,12 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "18.3年",
-     "avg": "15.6年",
-     "pos": 77,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "506万円",
-     "avg": "691万円",
-     "pos": 3,
-     "n": 209,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -31,22 +31,40 @@
     "themes": []
    },
    {
-    "text": "高度なKiru ・Kezuru ・Migaku 技術によって 遠い科学を身近な快適につなぐ",
+    "text": "高度なKiru・Kezuru・Migaku技術によって遠い科学を身近な快適につなぐ",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "価値交換性の向上",
-    "kind": "ミッション",
-    "themes": []
+    "text": "わたしたちの技術とサービスが国際的標準となり、世界各地で喜ばれるようになる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業活動すべてを一級のものとしわたしたちの存在が社会・ステークホルダーから歓迎されるようになる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Kiru・Kezuru・Migakuの探究ならばディスコ",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC6I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 18795641.0,
@@ -84,5 +102,14 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

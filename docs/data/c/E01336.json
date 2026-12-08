@@ -27,37 +27,67 @@
   "words": [
    {
     "text": "エネルギーとデジタルの未来を創るグローバル・ソリューションカンパニー",
-    "kind": "パーパス",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
+    "text": "Transformation for Growth",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "ご安全に！",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
     "text": "品質遵守",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "変革や挑戦をおそれないマインドセットへの転換",
-    "kind": "パーパス",
+    "text": "VQ（Value Quest）精神",
+    "kind": "経営理念",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "女性管理職候補のキャリア開発支援",
-    "kind": "バリュー",
+    "text": "共感」「共存」「共栄",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
+    "text": "サステナブルで豊かな未来社会を創ります。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ＳＷＣＣパーパス",
+    "kind": "パーパス",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE42",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7231000.0,
@@ -100,10 +130,6 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -120,6 +146,47 @@
      "good": 0
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.9年",
+     "avg": "16.8年",
+     "pos": 60,
+     "n": 31,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "723万円",
+     "avg": "733万円",
+     "pos": 47,
+     "n": 31,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

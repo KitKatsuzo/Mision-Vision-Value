@@ -31,16 +31,36 @@
     "text": "開拓の精神で顧客に奉仕する",
     "kind": "経営理念",
     "themes": [
+     "challenge",
      "sincere"
     ]
+   },
+   {
+    "text": "顧客第一主義",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "技術と品質でナンバーワンとなることを目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "活気ある職場づくりと企業体質の強化",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSNC",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6860000.0,
@@ -65,6 +85,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.5%",
+     "avg": "27%",
+     "pos": 65,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
   "sincere": {
    "v": "hard",
    "facts": []

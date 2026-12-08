@@ -91,12 +91,16 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {
@@ -115,10 +119,6 @@
      "good": -1
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  },
  "history": {
@@ -329,7 +329,7 @@
       7.7
      ]
     ],
-    "verdict": "gone",
+    "verdict": "late",
     "result": "2026-03-31"
    }
   ],

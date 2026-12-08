@@ -26,25 +26,69 @@
  "mvv": {
   "words": [
    {
-    "text": "Takakita Philosophy",
+    "text": "未来をつくるイノベーションで、地球からの恵みをすべての人に届ける",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "土に親しみ、土に生きる",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会の課題を独自の価値観による製品提案で解決する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "製品開発でグローバルニッチ市場のニーズに応える",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の「期待」を超える製品・サービスを提供する",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に現状否定に徹し、新たな視点で挑戦しよう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "常に一つ上の基準・視点に立って判断・行動しよう",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "変革スピードを加速し 確かな成長軌道へ Offensive120",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "challenge",
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFLC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5297072.0,
@@ -83,6 +127,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [

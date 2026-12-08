@@ -126,7 +126,7 @@
    "facts": []
   },
   "challenge": {
-   "v": "mixed",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
@@ -144,28 +144,28 @@
      "kind": "promise",
      "k": "当社では、2027年３月期までに国内外の運営プラットフォームを60店舗10,000室まで拡大することを目標としており、運営プラットフォームの拡大により、規模の経済の追及し収益性の向上を図ってまいります。",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "運営客室数15,000室",
      "p": 8,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2025-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "運営ホテル数100店舗",
      "p": 9,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2025-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -494,7 +494,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -512,7 +512,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -569,7 +569,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -587,7 +587,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -605,7 +605,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -623,7 +623,7 @@
      "新規事業"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -641,7 +641,7 @@
      "新規事業"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

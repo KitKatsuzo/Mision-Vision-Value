@@ -26,9 +26,48 @@
  "mvv": {
   "words": [
    {
-    "text": "ＣＳＲ憲章",
+    "text": "誠実・努力・奉仕",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人を大切にする会社",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "成長と共に",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "社会と共に",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球と共に",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "働く仲間と共に",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "team"
+    ]
    },
    {
     "text": "快適環境ソリューショングループ",
@@ -36,40 +75,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "環境負荷を軽減した企業経営",
-    "kind": "行動指針",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "環境配慮技術・商品開発",
-    "kind": "行動指針",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "自主的な環境保全活動",
-    "kind": "行動指針",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "気候変動",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBKB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7518852.0,
@@ -108,8 +121,78 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.5年",
+     "avg": "16.3年",
+     "pos": 39,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "752万円",
+     "avg": "630万円",
+     "pos": 90,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.3%",
+     "avg": "3.6%",
+     "pos": 59,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "69.3%",
+     "avg": "75%",
+     "pos": 47,
+     "n": 73,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

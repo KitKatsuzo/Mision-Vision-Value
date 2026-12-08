@@ -29,12 +29,13 @@
     "text": "想いをカタチにする力で 挑み 未来（あす）を 支えつづける",
     "kind": "パーパス",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
     "text": "三菱製鋼グループ企業行動指針",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": []
    },
    {
@@ -45,15 +46,41 @@
    {
     "text": "人を活かす経営",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "挑戦する個の育成",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "会社と社員の相互信頼が向上する組織づくり",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "組織のパフォーマンスを最大化させる文化の醸成",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCQQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7877000.0,
@@ -92,8 +119,62 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.6%",
+     "avg": "5.3%",
+     "pos": 51,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "20.2年",
+     "avg": "17.7年",
+     "pos": 86,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "788万円",
+     "avg": "741万円",
+     "pos": 74,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

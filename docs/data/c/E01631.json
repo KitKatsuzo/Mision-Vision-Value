@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様から真っ先に相談していただける会社",
-    "kind": "ミッション",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "社会に貢献する技術開発型企業",
     "kind": "経営理念",
     "themes": [
@@ -40,17 +33,26 @@
     ]
    },
    {
-    "text": "行動憲章",
-    "kind": "バリュー",
-    "themes": []
+    "text": "お客様から真っ先に相談していただける会社",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "経験に勝る育成は無し",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD87",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6865606.0,
@@ -89,11 +91,15 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

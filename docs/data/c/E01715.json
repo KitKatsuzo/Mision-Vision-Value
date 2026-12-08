@@ -33,7 +33,10 @@
    {
     "text": "世界に誇れる独自技術を製販一体となって構築し、最良の製品とサービスを提供し、人々の暮らしを豊かにする",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "信頼されるタカトリ",
@@ -44,23 +47,48 @@
    },
    {
     "text": "The Power of “Ｔ” Technology Trust Teamwork",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "社会的責任を認識し、ステークホルダーの信頼を確立すること",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "法令を遵守し、経営の透明性を高めること",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会人として良識と責任をもって行動すること",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "自分の意見は会社組織の上下関係にとらわれず、はっきり発言するとともに、何でも話し合える輪を作ろう",
     "kind": "経営理念",
     "themes": [
+     "diverse",
      "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBFK",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6751685.0,
@@ -102,12 +130,20 @@
     }
    ]
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
    "facts": []
   }
  }

@@ -138,7 +138,7 @@
    "facts": []
   },
   "care": {
-   "v": "mixed",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
@@ -168,10 +168,10 @@
      "kind": "promise",
      "k": "2025年度の全社ＫＰＩの一つとして「従業員エンゲージメントスコア80％以上」を掲げています。",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -205,16 +205,16 @@
    ]
   },
   "grow": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "2025年度の全社ＫＰＩの一つとして「従業員エンゲージメントスコア80％以上」を掲げています。",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -430,7 +430,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -449,7 +449,7 @@
      "働き方・休み"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

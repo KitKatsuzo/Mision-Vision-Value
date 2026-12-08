@@ -32,37 +32,72 @@
  "mvv": {
   "words": [
    {
-    "text": "未来をつつむ",
+    "text": "常に新しい価値を創造し、持続可能な社会の実現を希求して、人類の幸福に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "品格を重んじ、あらゆる事に日々公明正大に努めます。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "一人ひとりの力を最大限に発揮し、自己の成長と共に社会の繁栄に努めます。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "世界中の人に必要とされる斬新で革新的な技術と商品を提供するグループを目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "世界中のあらゆる人びとを安心・安全・豊かさでつつむ『くらしのプラットフォーム』",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "常に新しい価値を創造し、持続可能な社会の実現を希求して、人類の幸福に貢献します",
-    "kind": "経営理念",
+    "text": "多様性が受け入れられ、一人ひとりがより自分らしく生活できる社会の実現",
+    "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "care"
+     "diverse",
+     "society"
     ]
    },
    {
-    "text": "ある程度理解している",
+    "text": "地球環境に負荷を与えずに、人びとの幸せなくらしがずっと未来へ受け継がれる社会の実現",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "浸透度(注)",
+    "text": "未来をつつむ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGR9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7573087.0,
@@ -101,10 +136,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -122,29 +153,41 @@
     }
    ]
   },
-  "care": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16.9年",
-     "avg": "16.3年",
-     "pos": 59,
-     "n": 88,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.9%",
+     "avg": "3.6%",
+     "pos": 94,
+     "n": 71,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 0
+     "good": 1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "757万円",
-     "avg": "630万円",
-     "pos": 91,
-     "n": 88,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 84,
+     "n": 73,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1

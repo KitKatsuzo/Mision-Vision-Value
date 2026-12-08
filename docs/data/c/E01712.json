@@ -26,53 +26,57 @@
  "mvv": {
   "words": [
    {
-    "text": "モーションコントロール技術で社会の技術革新に貢献する",
-    "kind": "ミッション",
+    "text": "個人の尊重",
+    "kind": "経営理念",
     "themes": [
-     "challenge",
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "存在意義のある企業",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "共存共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会への貢献",
+    "kind": "経営理念",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "個人の尊重",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "共存共栄",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "社会への貢献",
-    "kind": "パーパス",
+    "text": "モーションコントロール技術で社会の技術革新に貢献する",
+    "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "未来と調和するトータル・モーション・コントロールのベストプロバイダー",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "team"
-    ]
-   },
-   {
-    "text": "環境の変化に適合した新技術・新技能への挑戦と創出",
-    "kind": "ミッション",
-    "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBHC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7192860.0,
@@ -111,6 +115,64 @@
   }
  },
  "check": {
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.4%",
+     "avg": "4%",
+     "pos": 57,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "88.2%",
+     "avg": "83.3%",
+     "pos": 63,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.2年",
+     "avg": "15.6年",
+     "pos": 22,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "719万円",
+     "avg": "691万円",
+     "pos": 63,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -132,7 +194,7 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

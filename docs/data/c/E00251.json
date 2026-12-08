@@ -124,7 +124,7 @@
    ]
   },
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
@@ -139,15 +139,15 @@
      "kind": "promise",
      "k": "自社が受注する設計業務のうち「ZEB・ZEH相当」が占める割合50％（2025年度）",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
   "care": {
-   "v": "mixed",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
@@ -177,10 +177,10 @@
      "kind": "promise",
      "k": "毎月１２日の『安全の日』を完全実行し、『墜落・転落災害ゼロ』を達成する。",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -396,7 +396,7 @@
      "働き方・休み"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -433,7 +433,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -464,7 +464,7 @@
       2.3
      ]
     ],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": "2026-03-31"
    },
    {

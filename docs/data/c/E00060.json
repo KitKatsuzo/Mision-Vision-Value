@@ -171,7 +171,7 @@
    ]
   },
   "challenge": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
@@ -189,10 +189,10 @@
      "kind": "promise",
      "k": "投資マネジメント事業における受託資産残高1,000億円の早期実現を目指してまいります。",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -523,7 +523,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

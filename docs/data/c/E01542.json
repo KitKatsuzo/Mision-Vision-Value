@@ -26,6 +26,13 @@
  "mvv": {
   "words": [
    {
+    "text": "Essential EBARA. Everywhere.",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "グローバルエクセレントカンパニーとして、持続可能な社会の実現に欠かせない企業になる",
     "kind": "ビジョン",
     "themes": [
@@ -33,34 +40,20 @@
     ]
    },
    {
-    "text": "削減貢献量／他",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "6億人に水を届ける",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "CO₂約１億トン相当の温室効果ガスを削減する",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "14Åへの挑戦",
-    "kind": "ビジョン",
+    "text": "競争し、挑戦する風土へ変革し、多様な社員が働きやすさを感じて活躍できる環境づくり",
+    "kind": "行動指針",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XS6E",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9801912.0,
@@ -119,6 +112,10 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

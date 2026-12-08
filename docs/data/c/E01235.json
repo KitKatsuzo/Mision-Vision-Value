@@ -26,17 +26,28 @@
  "mvv": {
   "words": [
    {
+    "text": "持てる資源を最大限に活かし製造実力の向上で、ゆるぎないコスト競争力の確立、新たな商品価値の創造 資源循環の担い手としての",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "Proactive×Challenge",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCUF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7780705.0,
@@ -74,5 +85,31 @@
    "avg": 5.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-6.1%",
+     "avg": "5.3%",
+     "pos": 17,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

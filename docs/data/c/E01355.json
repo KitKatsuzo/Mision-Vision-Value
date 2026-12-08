@@ -37,26 +37,45 @@
     "kind": "ビジョン",
     "themes": [
      "society",
-     "sincere"
+     "challenge"
     ]
    },
    {
-    "text": "直接操業",
-    "kind": "バリュー",
-    "themes": []
+    "text": "技術を未来へ「つなぐ」多様な人材の育成",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    },
    {
-    "text": "製品・サービス需要",
-    "kind": "バリュー",
-    "themes": []
+    "text": "モノづくりへのこだわり",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "鋼だけではなく、橋のすべてでＮｏ.１に 総合橋梁エンジニアリング事業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "営業～生産まで一貫したデジタル管理の追求 スマートマニュファクチャリング建築事業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH06",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8600418.0,
@@ -99,9 +118,55 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.1%",
+     "avg": "15.8%",
+     "pos": 24,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5%",
+     "avg": "3.6%",
+     "pos": 68,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 84,
+     "n": 73,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

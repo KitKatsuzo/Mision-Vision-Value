@@ -82,52 +82,52 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "2050年にScope1,2,3においてCO2排出量を“ゼロ”とし、カーボンニュートラルの実現を目指す",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2021-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2050年までに使用電力の100％再生可能エネルギー化を目標",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2021-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "豪州とニュージーランドにおいて、2025年までに事業全体に使用する電力を100％再生可能エネルギーにすることを目指しています。",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2021-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2030年までにPETボトルを100％環境配慮素材に切り替える",
      "p": 3,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2021-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2023年には全ての缶容器の商品での表記の完了を目指しています。",
      "p": 4,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2021-12-31",
-     "good": -1
+     "good": 0
     }
    ]
   }
@@ -326,7 +326,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -344,7 +344,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -363,7 +363,7 @@
      "海外"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -381,7 +381,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -399,7 +399,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -417,7 +417,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

@@ -26,17 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "FUSION",
+    "text": "人を基軸におく経営",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "フラット＆スピードの組織運営",
+    "kind": "その他",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "ダイバーシティ経営",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFQL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8964767.0,
@@ -74,5 +91,68 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.6年",
+     "avg": "15.6年",
+     "pos": 63,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "896万円",
+     "avg": "691万円",
+     "pos": 92,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.3%",
+     "avg": "4%",
+     "pos": 87,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "98.1%",
+     "avg": "83.3%",
+     "pos": 75,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

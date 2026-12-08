@@ -28,25 +28,40 @@
    {
     "text": "他社ではできない製品と他社の追随を許さない高い技術力",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "価値基準",
+    "text": "３Ｅ（エクセレント・エキサイティング・エクスパンド）カンパニー",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow",
+     "society"
+    ]
    },
    {
-    "text": "経営ビジョン",
-    "kind": "経営理念",
-    "themes": []
+    "text": "社員が輝き続ける会社づくり",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "持続可能な社会への貢献",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGVK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5491901.0,
@@ -84,5 +99,60 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-10.6%",
+     "avg": "27%",
+     "pos": 8,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.6年",
+     "avg": "15.6年",
+     "pos": 73,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "549万円",
+     "avg": "691万円",
+     "pos": 11,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

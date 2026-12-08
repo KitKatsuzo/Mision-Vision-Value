@@ -26,19 +26,19 @@
  "mvv": {
   "words": [
    {
-    "text": "男女が等しく活躍できる就労環境づくり",
-    "kind": "バリュー",
+    "text": "まず、想いにとどく",
+    "kind": "その他",
     "themes": [
-     "society"
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJC5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6457402.0,
@@ -77,8 +77,8 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

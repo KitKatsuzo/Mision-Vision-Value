@@ -28,7 +28,9 @@
    {
     "text": "世界に誇れるものづくりの技術",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "人材 企業は人なり",
@@ -36,21 +38,14 @@
     "themes": [
      "grow"
     ]
-   },
-   {
-    "text": "企業と人は一体、人材は価値を生み出す源泉",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMRN",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6828908.0,
@@ -89,6 +84,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []

@@ -28,17 +28,58 @@
     "text": "安全でより良き製品を作り、社会の繁栄と人々の幸福に貢献する",
     "kind": "経営理念",
     "themes": [
-     "care",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客の「困った」を価値に変える",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安心・安全の追求",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "コンプライアンスの推進",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "人権の尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "地域・社会への貢献",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境保全",
+    "kind": "行動指針",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUXN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5781772.0,
@@ -70,6 +111,31 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "20%",
+     "avg": "83.3%",
+     "pos": 3,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -98,10 +164,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

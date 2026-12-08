@@ -26,24 +26,47 @@
  "mvv": {
   "words": [
    {
-    "text": "高い技術、サービスで恒久的な存続を追求する",
+    "text": "人と社会に豊かさを提供する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "・顧客満足の追求",
+    "text": "高い技術、サービスで恒久的な存続を追求する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客満足の追求",
     "kind": "行動指針",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "継続的改善への試み",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "規律と活力ある職場",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XB87",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8020000.0,
@@ -82,7 +105,32 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.6%",
+     "avg": "27%",
+     "pos": 44,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

@@ -26,10 +26,9 @@
   "words": [
    {
     "text": "安全、安心、快適を提供することにより社会に貢献します",
-    "kind": "経営理念",
+    "kind": "ミッション",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
@@ -47,9 +46,12 @@
     ]
    },
    {
-    "text": "コンプライアンス行動規範",
-    "kind": "行動指針",
-    "themes": []
+    "text": "個人の創造力を結集してチームワークにより、企業価値を高めます",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "team"
+    ]
    },
    {
     "text": "お客さまの信頼の向上のために感謝と誠意をもって業務活動を行ないます",
@@ -57,14 +59,35 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "ルールを遵守し、自由闊達で風通しのよい、やりがいのある職場づくりを行ないます",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "常に自己啓発し、自ら高い目標に挑戦し、自らの役割と責任を認識し価値創造に貢献します",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "To be a Global Leader of Smart Entrance Solutions",
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFHH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 10575428.0,
@@ -102,6 +125,77 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "73.3%",
+     "avg": "75%",
+     "pos": 49,
+     "n": 73,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17年",
+     "avg": "16.3年",
+     "pos": 60,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,058万円",
+     "avg": "630万円",
+     "pos": 99,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.9%",
+     "avg": "15.8%",
+     "pos": 86,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

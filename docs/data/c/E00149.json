@@ -86,43 +86,43 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "2026年度には経常利益200億円を、そして、2040年度には経常利益400億円以上を創出する企業グループに変革してまいります。",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2023-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "ＣО₂排出量削減率（2026年度）スコープ１・２ ▲16.8％（2022年度対比）スコープ３ ▲10.0％（2022年度対比）",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "中期経営期間中（2023-2026)に合計5,000kW相当の設備供給の実現",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "市場・顧客に向けて空調関連設備の設置・更新等による15,000t-ＣО₂／年の省エネ提案・受注",
      "p": 3,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -335,7 +335,7 @@
      "新規事業"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -353,7 +353,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -372,7 +372,7 @@
      "新規事業"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -390,7 +390,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

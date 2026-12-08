@@ -26,6 +26,29 @@
  "mvv": {
   "words": [
    {
+    "text": "創造と創業の精神",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "会社を成長、発展させ、会社に関連する人々の豊かな未来づくりに寄与する",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまへの高い技術と優れた製商品の提供を通じて社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "従業員に生きがいを見出す場を提供する",
     "kind": "経営理念",
     "themes": [
@@ -33,27 +56,26 @@
     ]
    },
    {
-    "text": "Create The New Future ～新たな未来の創造～",
-    "kind": "経営理念",
+    "text": "For Sustainable Future（～持続可能な未来のために～）",
+    "kind": "その他",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "自分とは異なる多様な属性、経験を持った人を尊重し受容する雰囲気を醸成する",
-    "kind": "行動指針",
+    "text": "Create The New Future ～新たな未来の創造～",
+    "kind": "その他",
     "themes": [
-     "diverse"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHQ6",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9525000.0,
@@ -92,6 +114,35 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.5%",
+     "avg": "27%",
+     "pos": 61,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "mixed",
    "facts": [
@@ -115,56 +166,6 @@
      "avg": "691万円",
      "pos": 96,
      "n": 209,
-     "src": "有価証券報告書",
-     "at": "2025-10-31",
-     "good": 1
-    }
-   ]
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "31.5%",
-     "avg": "27%",
-     "pos": 61,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2025-10-31",
-     "good": 1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "diverse": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "1.8%",
-     "avg": "4%",
-     "pos": 15,
-     "n": 172,
-     "src": "有価証券報告書",
-     "at": "2025-10-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "100%",
-     "avg": "83.3%",
-     "pos": 88,
-     "n": 179,
      "src": "有価証券報告書",
      "at": "2025-10-31",
      "good": 1

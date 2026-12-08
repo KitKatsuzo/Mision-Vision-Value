@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "弾性（Elasticity）",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
     "text": "人と社会を技術でつなぎ、心弾む未来を実現する",
     "kind": "パーパス",
     "themes": [
@@ -38,24 +33,49 @@
     ]
    },
    {
-    "text": "エネルギー、大気への排出、廃棄物",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "安心して働ける活気ある職場づくり",
+    "text": "新しい価値の創造 －弾性を創造するパイオニアからその先へ－",
     "kind": "ビジョン",
     "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "パイオニアを志し、挑戦と変化を続ける",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "最良を目指し、熱意と信頼を以て協調する",
+    "kind": "バリュー",
+    "themes": [
+     "team",
      "sincere"
+    ]
+   },
+   {
+    "text": "創造性を尊び、自由にしなやかに発想する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "至誠・協力・奉仕",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDNF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6186246.0,
@@ -96,6 +116,27 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.5%",
+     "avg": "15.8%",
+     "pos": 45,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   },
   "sincere": {

@@ -106,34 +106,34 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "2030年までの2つのアウトカムとして「10億人の健康寿命の延伸」と「環境負荷の50％削減」を掲げています。",
      "p": 0,
-     "val": "gone",
+     "val": "pending",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2050年度までにカーボンニュートラルを実現することを2022年3月に宣言しました。",
      "p": 1,
-     "val": "gone",
+     "val": "pending",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2030年度までに温室効果ガス(GHG)の排出量を2018年度比で50％削減することを目標としています。",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -155,7 +155,7 @@
    ]
   },
   "care": {
-   "v": "mixed",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
@@ -185,10 +185,10 @@
      "kind": "promise",
      "k": "従業員エンゲージメントスコアについては80％（FY25）、85％（FY30）への向上を目指します。",
      "p": 5,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   }
@@ -396,7 +396,7 @@
      "地域・社会"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    },
    {
@@ -414,7 +414,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    },
    {
@@ -432,7 +432,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -450,7 +450,7 @@
      "育成・スキル"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -468,7 +468,7 @@
      "女性活躍・育休"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -486,7 +486,7 @@
      "働き方・休み"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    }
   ],

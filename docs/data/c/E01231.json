@@ -32,48 +32,49 @@
   "words": [
    {
     "text": "KOBELCOが実現したい未来",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "KOBELCOの使命・存在意義",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "KOBELCOの３つの約束",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "KOBELCOの６つの誓い",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "安全・安心で豊かな暮らしの中で、今と未来の人々が夢や希望を叶えられる世界。",
-    "kind": "経営理念",
+    "kind": "バリュー",
     "themes": [
-     "society",
      "sincere"
     ]
    },
    {
-    "text": "変革を通じたサステナビリティ経営の強化",
-    "kind": "経営理念",
+    "text": "KOBELCOの６つの誓い",
+    "kind": "行動指針",
     "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全・安心で豊かな暮らしの中で、今と未来の人々が夢や希望を叶えられる世界。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCDA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 8322000.0,

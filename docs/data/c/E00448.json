@@ -95,21 +95,21 @@
    "pos": 27,
    "n": 200,
    "top": 73,
-   "avg": 18.2
+   "avg": 18.0
   }
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "CO2排出量（Scope1・2/2013年度比）：30％削減（2030年度目標）",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -134,7 +134,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "6.5%",
-     "avg": "18.2%",
+     "avg": "18%",
      "pos": 27,
      "n": 200,
      "src": "有価証券報告書",
@@ -389,7 +389,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

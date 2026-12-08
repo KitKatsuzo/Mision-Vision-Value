@@ -24,36 +24,70 @@
  "mvv": {
   "words": [
    {
-    "text": "既存事業の土台を盤石にしつつ、未来に向けた種まきをする期間",
-    "kind": "ビジョン",
+    "text": "変化と新しい価値の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "顧客に満足される新しい機能の創造",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会、自然環境との調和",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "変化と新しい価値の創造",
+    "text": "社員の個性尊重 －意欲と能力の発揮による各人の豊かさの実現－",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "Making Changes, Creation of New Values for the Next Stage",
     "kind": "経営理念",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "エンジニアリングがつなぐ人とインフラ Engineering With You.",
+    "text": "エンジニアリングがつなぐ人とインフラ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "自社のありたい姿にとっての重要度",
-    "kind": "バリュー",
-    "themes": []
+    "text": "Engineering With You.",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "すべての人々にSustainableな発展を",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG2M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7065483.0,
@@ -78,10 +112,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -96,6 +126,47 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.1年",
+     "avg": "16.3年",
+     "pos": 24,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "707万円",
+     "avg": "630万円",
+     "pos": 80,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   }

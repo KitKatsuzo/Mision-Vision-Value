@@ -96,16 +96,16 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "自社製品（試薬）に関し、2025年度までに、SDS（セーフティー・データ・シート ※２）を多様な言語（日、英、中）で情報提供を行う。",
      "p": 2,
-     "val": "gone",
+     "val": "pending",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -427,7 +427,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -446,7 +446,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    },
    {
@@ -464,7 +464,7 @@
      "海外"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    },
    {

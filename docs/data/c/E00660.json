@@ -128,25 +128,25 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "事業戦略と連動させる形で、「2050年カーボンニュートラルの実現」を目指すことと、マイルストンとして「2030年化石由来のCO2排出量46%削減（2013年比)」を宣言し",
      "p": 1,
-     "val": "gone",
+     "val": "pending",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2030年化石由来のCO2排出量46%削減（2013年比)",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -476,7 +476,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    },
    {
@@ -494,7 +494,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -551,7 +551,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

@@ -29,15 +29,23 @@
     "text": "ものづくりと技術の革新で新たな価値を創り、人、社会、地球が共に栄える未来を切り拓く",
     "kind": "パーパス",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "品質と信頼性",
-    "kind": "パーパス",
+    "kind": "経営理念",
     "themes": [
      "sincere"
+    ]
+   },
+   {
+    "text": "安全で生産性の高いクリーンな現場を実現するソリューションパートナー",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
     ]
    },
    {
@@ -49,12 +57,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD25",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9024576.0,

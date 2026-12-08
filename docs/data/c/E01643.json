@@ -31,36 +31,51 @@
     "themes": []
    },
    {
+    "text": "社会課題を解決できる「省エネ」「省人化」を実現する良質な「機械」や「サービス」を安定して供給できるメーカーであること",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "気候変動への挑戦",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Challenge for Climate Change",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "世界に定着する日阪",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "豊かな人間性の追求",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "浸透と実行力強化",
+    "text": "豊かな人間性の追求",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJL5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7240601.0,
@@ -99,6 +114,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -116,9 +139,38 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "0%",
+     "avg": "4%",
+     "pos": 3,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "57.1%",
+     "avg": "83.3%",
+     "pos": 15,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

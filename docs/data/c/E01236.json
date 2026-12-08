@@ -26,19 +26,72 @@
  "mvv": {
   "words": [
    {
-    "text": "日本鋳造は、自ら培った技術により、より高い価値",
+    "text": "日本鋳造は、自ら培った技術により、より高い価値・サービスを社会に提供し、貢献していきます。",
     "kind": "経営理念",
     "themes": [
-     "speed"
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "社員全員がプライドを持って努力し続けていきます。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "うそをつかない",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "手を抜かない",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "まわりの人に配慮し思いやりの気持ちを持とう",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "お互い協力しあって仕事しよう",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "奉仕と感謝",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "一体感（One Team）",
+    "kind": "行動指針",
+    "themes": [
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGG5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 5850000.0,
@@ -77,7 +130,65 @@
   }
  },
  "check": {
-  "speed": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1.5%",
+     "avg": "5.3%",
+     "pos": 37,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.9年",
+     "avg": "17.7年",
+     "pos": 9,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "585万円",
+     "avg": "741万円",
+     "pos": 11,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

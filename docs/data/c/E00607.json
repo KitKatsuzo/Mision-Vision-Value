@@ -79,16 +79,16 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "物流倉庫への太陽光発電の導入や、ＬＥＤ照明への切り替えなどについては、2030年までには完了させる",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2023-06-30",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -299,7 +299,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

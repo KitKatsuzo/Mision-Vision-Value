@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "100年企業",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
     "text": "鉄づくりを通じて社会に貢献する",
     "kind": "経営理念",
     "themes": [
@@ -38,43 +33,46 @@
     ]
    },
    {
-    "text": "世界のインフラづくりや地球の環境保全に貢献する企業",
+    "text": "Spirit of Challenge",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
-    "text": "すべてのステークホルダーに貢献する企業",
-    "kind": "経営理念",
+    "text": "安全とコンプライアンスを徹底する経営風土の確立",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "進取と変革に挑戦する企業風土の醸成",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "メーカーの原点である現場重視の経営体制の構築",
+    "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "資源循環型事業を通じて社会に貢献する",
-    "kind": "経営理念",
+    "text": "未来への挑戦",
+    "kind": "その他",
     "themes": [
+     "challenge",
      "society"
     ]
-   },
-   {
-    "text": "連帯感・チームワーク",
-    "kind": "経営理念",
-    "themes": [
-     "team"
-    ]
-   },
-   {
-    "text": "チェーンでの脱炭素の要求に追従できず販売機会の喪失カーボンコストエネルギーコストの高騰",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGQP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7430926.0,
@@ -117,7 +115,24 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7.6%",
+     "avg": "5.3%",
+     "pos": 57,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
    "v": "hard",
    "facts": []
   }

@@ -94,34 +94,34 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "「RE100」の達成目標を2025年から2024年に前倒しした",
      "p": 0,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2021-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "「ＣＯ₂排出量ネットゼロ化」の達成目標を2050年から2030年に前倒しいたしました。",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2021-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2029年に高耐震建物比率100%、オフィス比率50%、重点エリア比率50%、2030年に再エネビル比率100%を目指し",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2022-12-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -328,7 +328,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -346,7 +346,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -365,7 +365,7 @@
      "収益・業績"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -383,7 +383,7 @@
      "新規事業"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {

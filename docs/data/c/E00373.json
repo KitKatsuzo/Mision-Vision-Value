@@ -108,34 +108,34 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "「Glicoグループ環境ビジョン2050」の達成を目指します。",
      "p": 1,
-     "val": "gone",
+     "val": "pending",
      "src": "有価証券報告書",
      "at": "2021-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2050年までに、再生可能エネルギーへの切り替えやコージェネレーションシステムによる効率化、冷凍機の更新等を通じ、温室効果ガス（CO2やフロンガス等）を100%削減することを目指します。",
      "p": 2,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "2050年までに、空冷式システムの採用や水処理技術の向上等を通じ、水の使用量原単位を20%削減及び水質汚染ゼロ化を目指します。",
      "p": 3,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -429,7 +429,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": ""
    },
    {
@@ -447,7 +447,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -465,7 +465,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -541,7 +541,7 @@
       1.8
      ]
     ],
-    "verdict": "gone",
+    "verdict": "late",
     "result": "2025-12-31"
    },
    {

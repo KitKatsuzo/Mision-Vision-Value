@@ -28,33 +28,60 @@
    {
     "text": "誠意をもって人と事に當ろう",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "人と環境の理想的な調和をめざして",
-    "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "sincere"
     ]
    },
    {
-    "text": "次の100 年を創る-All for the Future-",
-    "kind": "経営理念",
-    "themes": []
+    "text": "人と地球が笑顔あふれる世界を目指して",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "次の100年を創る －Ａｌｌ ｆｏｒｔｈｅ Ｆｕｔｕｒｅ－",
-    "kind": "経営理念",
-    "themes": []
+    "text": "安心できる社会の創造に貢献します",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安心安全な「食」を世界に届けることに貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "限りある「水資源」の保全に貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人と環境の理想的な調和をめざして",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "次の100年を創る-All for the Future-",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XAQD",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6119245.0,
@@ -93,13 +120,30 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "10%",
+     "avg": "27%",
+     "pos": 29,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -27,17 +27,24 @@
     "text": "すぐれた技術と独創性で質の高い商品を供給し、社会の進歩発展に貢献して、会社の成長と社員の幸福を追求する",
     "kind": "経営理念",
     "themes": [
-     "grow",
+     "society",
      "care"
+    ]
+   },
+   {
+    "text": "社会に必要とされる企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB9C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7778000.0,
@@ -62,7 +69,7 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },

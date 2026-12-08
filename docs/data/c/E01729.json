@@ -26,19 +26,17 @@
  "mvv": {
   "words": [
    {
-    "text": "SOFT（技術）・HARD（機械）・HEART（心）を創ります。人と地球に優しい製品を開発し社会に貢献します",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
+    "text": "ものづくり行動指針",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG7J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6616698.0,
@@ -76,10 +74,5 @@
    "avg": 27.0
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

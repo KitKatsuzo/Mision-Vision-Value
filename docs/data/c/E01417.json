@@ -26,19 +26,26 @@
  "mvv": {
   "words": [
    {
-    "text": "Creating a healthier way of living（リンナイは、健全で心地よい暮らし方を創造します）",
-    "kind": "経営理念",
+    "text": "Creating a healthier way of living",
+    "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "society"
+    ]
+   },
+   {
+    "text": "リンナイは、健全で心地よい暮らし方を創造します",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJCU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7410733.0,
@@ -77,22 +84,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "28.5%",
-     "avg": "15.8%",
-     "pos": 74,
-     "n": 88,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

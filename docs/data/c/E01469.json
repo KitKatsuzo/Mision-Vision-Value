@@ -26,33 +26,51 @@
  "mvv": {
   "words": [
    {
-    "text": "タクマ式汽罐（ボイラ）",
+    "text": "技術を大切に 人を大切に 地球を大切に",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "お客様や社会とともに持続可能な成長",
-    "kind": "ビジョン",
     "themes": [
-     "grow",
+     "care",
      "society"
     ]
    },
    {
-    "text": "お客様や社会とともに持続的な成長",
+    "text": "世の中が必要とするもの、世の中に価値があると認められるものを生み出すことで、社会に貢献し、企業としての価値を高め、長期的",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＥＳＧ経営の推進によりお客様や社会とともに持続的に成長し、再生可能エネルギーの活用と環境保全の分野を中心にリーディングカ",
     "kind": "ビジョン",
     "themes": [
-     "grow",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の良きパートナー",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "汽罐報国",
+    "kind": "経営理念",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB3J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 9171677.0,
@@ -91,12 +109,45 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.3年",
+     "avg": "15.6年",
+     "pos": 34,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "917万円",
+     "avg": "691万円",
+     "pos": 93,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

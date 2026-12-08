@@ -30,41 +30,62 @@
  "mvv": {
   "words": [
    {
-    "text": "先義後利",
-    "kind": "経営理念",
-    "themes": []
+    "text": "社会貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "Joint・Robot の HEPHAIST",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "社員共生",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "team"
+    ]
    },
    {
-    "text": "価値の創造",
-    "kind": "経営理念",
+    "text": "安定成長",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "社員共生",
-    "kind": "バリュー",
+    "text": "改善と進歩",
+    "kind": "経営理念",
     "themes": [
-     "care"
+     "challenge",
+     "grow"
     ]
    },
    {
-    "text": "・ジャパンのチャイルド",
+    "text": "不易流行",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自ら技術と人をつなぎ、世界のステージへ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Joint・Robot の HEPHAIST",
     "kind": "ビジョン",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGSS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 4420000.0,
@@ -103,22 +124,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-40.3%",
-     "avg": "27%",
-     "pos": 0,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "care": {
    "v": "gap",
@@ -148,6 +156,31 @@
      "good": -1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-40.3%",
+     "avg": "27%",
+     "pos": 0,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

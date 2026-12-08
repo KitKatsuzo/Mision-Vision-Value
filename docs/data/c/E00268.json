@@ -109,16 +109,16 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "GHG排出量削減目標を、2030年には2021年度比で42％削減（Scope１・２）を目標としています。",
      "p": 1,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-03-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
@@ -390,7 +390,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -447,7 +447,7 @@
       12.8
      ]
     ],
-    "verdict": "gone",
+    "verdict": "pending",
     "result": "2026-03-31"
    },
    {

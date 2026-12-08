@@ -27,40 +27,73 @@
   "words": [
    {
     "text": "技術をつなぎ、地球と働くすべての人を笑顔にする",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "Yes for All, by All! みんなのために、みんなでやろう",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "ジェイテクトグループ行動規範",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "モノづくりとモノづくり設備でモビリティ社会の未来を創るソリューションプロバイダー",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "環境活動としての3R(リデュース・リユース・リサイクル)",
-    "kind": "ビジョン",
+    "text": "Yes for All, by All! みんなのために、みんなでやろう",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "diverse"
+    ]
+   },
+   {
+    "text": "技術で創るソリューション",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "安全快適の提供",
+    "kind": "その他",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "人と現場を支えるモノづくり",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "自己実現できる人づくり",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "挑戦を楽しめる職場づくり",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEL3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 7732683.0,
@@ -100,6 +133,93 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.8%",
+     "avg": "27%",
+     "pos": 66,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.6%",
+     "avg": "4%",
+     "pos": 29,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "84.7%",
+     "avg": "83.3%",
+     "pos": 52,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.2年",
+     "avg": "15.6年",
+     "pos": 69,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "773万円",
+     "avg": "691万円",
+     "pos": 77,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

@@ -26,10 +26,33 @@
  "mvv": {
   "words": [
    {
+    "text": "公平であり公正を追求する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "働きがいのある職場環境をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
     "text": "創業100周年に向けて、持続的成長(サステナビリティ経営)をめざす",
     "kind": "ビジョン",
     "themes": [
-     "grow"
+     "challenge",
+     "society"
     ]
    },
    {
@@ -41,33 +64,25 @@
     "text": "お客さまに価値あるモノとサービスを提供し、お客さまと共に豊かな社会の創造とその持続的な発展に貢献",
     "kind": "ミッション",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "人材の育成と職場環境の改善",
+    "text": "コンプライアンスの徹底」「社会貢献と環境保全」「お客さまの満足向上」「業務プロセスの絶えざる改善」「人材の育成と職場環境",
     "kind": "行動指針",
     "themes": [
      "grow",
      "society"
     ]
-   },
-   {
-    "text": "働きがいのある職場環境",
-    "kind": "経営理念",
-    "themes": [
-     "care",
-     "society"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHL2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6005204.0,
@@ -106,26 +121,9 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "43%",
-     "avg": "27%",
-     "pos": 75,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   },
   "society": {
    "v": "none",
@@ -157,6 +155,27 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "43%",
+     "avg": "27%",
+     "pos": 75,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   }

@@ -31,37 +31,38 @@
   "words": [
    {
     "text": "世代を超えて、感動と笑顔あふれる豊かな世界を創造する",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "人とまちをつなぎ、空間に価値を創り出す",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "高い技術",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "不断の努力",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "豊かな未来",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
     "text": "しなやかな発想と確かな技術で未来へつなげる新たな価値を創造する",
-    "kind": "ビジョン",
+    "kind": "パーパス",
     "themes": [
      "challenge",
      "society"
@@ -71,17 +72,16 @@
     "text": "持続可能な社会を支える都市空間創造企業への進化",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI9L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "bench": {
   "salary": {
    "value": 6641116.0,

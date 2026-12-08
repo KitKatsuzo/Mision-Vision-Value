@@ -113,34 +113,34 @@
  },
  "check": {
   "society": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "promise",
      "k": "サステナブル素材※１の使用率（2030年までに）100%",
      "p": 3,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "さらなるPETボトルの軽量化（2004年比）（2030年までに）35%",
      "p": 4,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-12-31",
-     "good": -1
+     "good": 0
     },
     {
      "kind": "promise",
      "k": "販売量と同等の回収量（2030年までに）100%",
      "p": 5,
-     "val": "gone",
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2024-12-31",
-     "good": -1
+     "good": 0
     }
    ]
   },
@@ -344,7 +344,7 @@
      "株主還元"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -428,7 +428,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -446,7 +446,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
@@ -464,7 +464,7 @@
      "環境"
     ],
     "points": [],
-    "verdict": "gone",
+    "verdict": "nodata",
     "result": ""
    },
    {
