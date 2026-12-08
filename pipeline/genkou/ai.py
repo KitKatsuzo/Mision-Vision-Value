@@ -16,6 +16,7 @@ from . import net
 GEMINI = 'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
 STATS = {'ok': 0, 'fail': 0, 'errors': collections.Counter(), 'stopped': None}
 _last = [0.0]
+AI_TIMEOUT = 300  # AIは考える時間があるので、答えを長めに待つ（秒）
 
 
 class Stopped(RuntimeError):
@@ -42,7 +43,7 @@ def _json(text):
     a, b = text.find('{'), text.rfind('}')
     if a < 0 or b < a:
         raise RuntimeError('AIの答えにJSONが無い')
-    return json.loads(text[a:b + 1])
+    return json.loads(text[a:b + 1], strict=False)  # 文字列の中の改行などを許す
 
 
 def _pace(cfg):
@@ -58,7 +59,7 @@ def _call(cfg, prompt, max_tokens):
         r = net.post_json(GEMINI.format(model=cfg['model']),
                           {'contents': [{'role': 'user', 'parts': [{'text': prompt}]}],
                            'generationConfig': {'responseMimeType': 'application/json', 'maxOutputTokens': max(max_tokens, 16000)}},
-                          headers={'x-goog-api-key': cfg['key']}, tries=4, wait=8.0)
+                          headers={'x-goog-api-key': cfg['key']}, tries=4, wait=8.0, timeout=AI_TIMEOUT)
         c = (r.get('candidates') or [{}])[0]
         parts = (c.get('content') or {}).get('parts') or []
         text = ''.join(p.get('text', '') for p in parts if not p.get('thought'))
@@ -67,7 +68,7 @@ def _call(cfg, prompt, max_tokens):
         return _json(text)
     r = net.post_json('https://api.anthropic.com/v1/messages',
                       {'model': cfg['model'], 'max_tokens': max_tokens, 'messages': [{'role': 'user', 'content': prompt}]},
-                      headers={'x-api-key': cfg['key'], 'anthropic-version': '2023-06-01'})
+                      headers={'x-api-key': cfg['key'], 'anthropic-version': '2023-06-01'}, timeout=AI_TIMEOUT)
     return _json(''.join(c.get('text', '') for c in r.get('content', [])))
 
 

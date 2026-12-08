@@ -34,10 +34,17 @@ def get(url, headers=None, tries=4, wait=1.0):
     raise RuntimeError(f'GET {url.split("?")[0]} -> {last}')
 
 
-def post_json(url, payload, headers=None, tries=3, wait=2.0):
+def post_json(url, payload, headers=None, tries=3, wait=2.0, timeout=60):
+    """POST。429や5xx、時間切れは間をあけてやり直す。"""
     last = None
     for i in range(tries):
-        status, h, body = fetch(url, headers={'content-type': 'application/json', **(headers or {})}, data=json.dumps(payload).encode())
+        try:
+            status, h, body = fetch(url, headers={'content-type': 'application/json', **(headers or {})},
+                                    data=json.dumps(payload).encode(), timeout=timeout)
+        except (TimeoutError, OSError) as e:  # 答えを待つ間の時間切れ・接続切れ
+            last = ('timeout', str(e)[:100])
+            time.sleep(wait * (4 ** i))
+            continue
         if status == 200:
             return json.loads(body)
         last = (status, body[:300])

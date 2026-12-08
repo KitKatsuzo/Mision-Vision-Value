@@ -148,6 +148,10 @@ def fake_fetch(url, headers=None, data=None, timeout=60):
         assert json.loads(data)['generationConfig']['maxOutputTokens'] >= 16000, '考える分も含めて上限を大きく'
         if GEMINI_MODE[0] == '429':
             return 429, {}, b'{"error":{"code":429,"message":"Resource has been exhausted (e.g. check quota)."}}'
+        assert timeout >= 300, 'AIの答えは長めに待つ'
+        if GEMINI_MODE[0] == 'timeout':
+            GEMINI_MODE[0] = 'ok'  # 1回目だけ時間切れ、やり直しで成功
+            raise TimeoutError('The read operation timed out')
         if GEMINI_MODE[0] == 'empty':
             return J({'candidates': [{'finishReason': 'MAX_TOKENS', 'content': {'parts': [{'text': '考え中', 'thought': True}]}}]})
         p = json.loads(data)['contents'][0]['parts'][0]['text']
@@ -201,19 +205,22 @@ def test_all():
         assert ps['女性管理職']['verdict'] == 'late', ps['女性管理職']
         assert ps['デジタル人']['verdict'] == 'kept' and [v for _, v in ps['デジタル人']['points']] == [310, 520], '原文に無い実績（999）は捨てる'
         assert ps['ROE8%']['verdict'] == 'late', ps['ROE8%']
-        assert ps['地域の中小']['verdict'] == 'gone' and ps['地域の中小']['last'] == '2023-03-31'
+        assert ps['地域の中小']['verdict'] != 'gone' and ps['地域の中小']['last'] == '2023-03-31', '「記載が消えた」は使わない'
+        # 前の版で「記載が消えた」と判定された約束も、判定し直す
+        old = dict(ps['デジタル人'], verdict='gone')
+        assert promises.rejudge(old, '2025-03-31')['verdict'] == 'kept'
         assert ps['女性管理職']['first'] == '2021-03-31' and ps['女性管理職']['doc'] == 'S000012021'
         assert a['history']['values'][0]['verdict'] == 'word'
-        assert rows['E00001']['kept'] == [1, 4], rows['E00001']['kept']
+        assert rows['E00001']['kept'] == [1, 3], rows['E00001']['kept']
         # 理念の言葉：原文に無い言葉（世界一の銀行）は捨てる
         assert a['mvv']['by'] == 'ai' and [w['text'] for w in a['mvv']['words']] == ['地域とともに、未来をつくる。', 'お客さまに誠実であり続ける。', '一人ひとりの挑戦を応援する。'], a['mvv']
         words = json.load(open(os.path.join(out, 'words.json'), encoding='utf-8'))
         assert len(words) == 21 and words[0]['i'] == 'E00001-0' and words[0]['th'] == ['society'], words[:2]
-        # 言行の照合：地域の約束は記載が消えた → ズレ、誠実は面接で確認、女性管理職は同業で並み
+        # 言行の照合：地域の約束は期限前（記載が消えたかでは判定しない）、誠実は面接で確認
         ck = a['check']
-        assert ck['society']['v'] == 'gap' and ck['sincere']['v'] == 'hard', ck
+        assert ck['society']['v'] == 'avg' and ck['sincere']['v'] == 'hard', ck  # 地域の約束は期限の無い数値なし→期限前
         assert {f['item'] for f in ck['diverse']['facts'] if f['kind'] == 'metric'} == {'female_mgr', 'male_leave'}
-        assert a['bench']['salary']['avg'] is not None and rows['E00001']['ck']['society'] == 'gap'
+        assert a['bench']['salary']['avg'] is not None and rows['E00001']['ck']['society'] == 'avg'
         # 2回目：新しい報告書が無ければ、ダウンロードもAIも使わない
         n_ai = len(AI_CALLS)
         calls = []
@@ -285,6 +292,11 @@ def test_all():
         a = json.load(open(os.path.join(out2, 'c', 'E00001.json'), encoding='utf-8'))
         meta = json.load(open(os.path.join(out2, 'meta.json'), encoding='utf-8'))
         assert a['mvv']['by'] == 'ai' and meta['mvv'].get('ai') == 7 and meta['tracked'] == 7, meta
+        # 時間切れは、やり直して成功すれば失敗に数えない
+        GEMINI_MODE[0] = 'timeout'
+        ai.reset()
+        assert ai.ask({'provider': 'gemini', 'key': 'GK', 'model': 'gemini-flash-latest', 'interval': 0}, '理念に関係する部分 会社：Ａ銀行株式会社')['words']
+        assert ai.STATS['ok'] == 1 and ai.STATS['fail'] == 0
         # 答えが空（考える途中で上限に達した）なら、理由を記録する
         GEMINI_MODE[0] = 'empty'
         ai.reset()

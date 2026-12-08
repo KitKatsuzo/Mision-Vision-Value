@@ -19,7 +19,7 @@ EVIDENCE = {
 }
 SRC = {'overtime': '職場情報（gBizINFO）', 'paid_leave': '職場情報（gBizINFO）'}
 GOOD, BAD = 60, 30  # 同業内の位置（0〜100、高いほど良い）
-PROMISE_GOOD, PROMISE_BAD = {'kept'}, {'late', 'gone'}
+PROMISE_GOOD, PROMISE_BAD = {'kept'}, {'late'}
 
 
 def _fmt(k, v):

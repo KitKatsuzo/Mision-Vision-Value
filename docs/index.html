@@ -3,257 +3,204 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>言行チェッカー｜会社の理念と、実際の数字を並べて読む</title>
-<meta name="description" content="上場企業が有価証券報告書に書いた理念を、社名を伏せて選ぶ。選んだ会社が理念どおりに動いているかを、有価証券報告書と職場情報の数字で確かめる就活サイト。">
+<title>言行チェッカー｜会社が掲げた言葉は本当か</title>
+<meta name="description" content="上場企業が有価証券報告書に書いた理念を、社名を伏せて選ぶ。選んだ会社が理念どおりに動いているかを、有価証券報告書と職場情報の数字で照らし合わせる就活サイト。">
 <style>
-:root{--blue:#1b5aa6;--blue-d:#123f78;--link:#0b57b0;--org:#e45a10;--bg:#eef0f3;--line:#cfd4da;--txt:#222;--sub:#666;
-  --ok:#17803a;--ng:#c4231c;--gray:#6d6d6d;--warn:#a86400}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--txt);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;font-size:14px;line-height:1.6}
-a{color:var(--link)}
-button{font:inherit;cursor:pointer}
-.wrap{max-width:1000px;margin:0 auto;padding:0 12px}
-/* ヘッダー（就活サイト風） */
-.top{background:#fff;border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:16px;height:56px}
-.logo{font-weight:800;font-size:21px;color:var(--blue);text-decoration:none;letter-spacing:.02em;white-space:nowrap}
-.logo small{font-size:11px;color:#fff;background:var(--org);padding:1px 6px;margin-left:6px;vertical-align:3px;font-weight:700}
-.sbox{margin-left:auto;display:flex;max-width:340px;flex:1}
-.sbox input{flex:1;min-width:0;border:2px solid var(--blue);border-right:0;padding:6px 8px;font-size:14px;font-family:inherit}
-.sbox button{background:var(--blue);color:#fff;border:0;padding:0 14px;font-weight:700}
-.gnav{background:var(--blue)}
-.gnav .wrap{display:flex;overflow-x:auto}
-.gnav a{color:#fff;text-decoration:none;padding:10px 18px;font-weight:700;white-space:nowrap;border-right:1px solid rgba(255,255,255,.25)}
-.gnav a:first-child{border-left:1px solid rgba(255,255,255,.25)}
-.gnav a[aria-current]{background:#fff;color:var(--blue)}
-.demo{background:#fff8d6;border-bottom:1px solid #ead98a;font-size:12px;padding:5px 0;color:#6b5600}
-.crumb{font-size:12px;color:var(--sub);margin:12px 0}
-.crumb a{color:var(--link)}
-main{padding-bottom:40px}
-h1.pt{font-size:20px;margin:0 0 12px;padding-left:10px;border-left:5px solid var(--blue)}
-.box{background:#fff;border:1px solid var(--line);margin-bottom:16px}
-.box>h2{margin:0;font-size:15px;background:#f5f6f8;border-bottom:1px solid var(--line);padding:9px 14px}
-.box .in{padding:14px}
-.btn{display:inline-block;border:0;background:var(--org);color:#fff;font-weight:700;padding:12px 40px;font-size:16px;border-radius:4px;box-shadow:0 2px 0 #a63e06;text-decoration:none}
-.btn:disabled{background:#bbb;box-shadow:0 2px 0 #999;cursor:default}
-.btn2{display:inline-block;border:1px solid var(--blue);background:#fff;color:var(--blue);font-weight:700;padding:7px 18px;border-radius:4px;text-decoration:none;font-size:13px}
-.sub{color:var(--sub);font-size:12px}
-/* 条件で探す */
-.cond{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
-.cond label{display:flex;gap:8px;align-items:flex-start;padding:9px 12px;border-bottom:1px dashed #e0e3e7;cursor:pointer}
-.cond label:hover{background:#f4f8fd}
-.cond input{margin-top:4px;width:16px;height:16px;accent-color:var(--blue);flex:none}
-.cbar{display:flex;align-items:center;gap:16px;justify-content:center;flex-wrap:wrap;padding:16px;background:#f5f6f8;border-top:1px solid var(--line)}
-.cnt b{font-size:24px;color:var(--org);margin:0 2px}
-/* 検索結果 */
-.rhead{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:8px;margin-bottom:8px}
-.rhead .n b{font-size:22px;color:var(--org)}
-.mytags span{display:inline-block;border:1px solid var(--blue);color:var(--blue);background:#fff;padding:1px 8px;margin:2px 4px 2px 0;font-size:12px}
-.res{background:#fff;border:1px solid var(--line);margin-bottom:12px}
-.res .h{padding:12px 14px 8px;border-bottom:1px solid #e8eaed}
-.res .nm{font-size:18px;font-weight:800;color:var(--link);text-decoration:none}
-.res .nm:hover{text-decoration:underline}
-.res .meta{font-size:12px;color:var(--sub);margin-top:2px}
-.res .b{padding:10px 14px;display:grid;grid-template-columns:1fr 210px;gap:14px}
-.res .mvv{font-weight:700;font-size:15px}
-.res .mvv small{display:block;font-weight:400;font-size:12px;color:var(--sub)}
-.chk{margin-top:8px;border-top:1px solid #eee;padding-top:8px}
-.chk .row{display:flex;gap:8px;align-items:center;padding:2px 0;font-size:13px}
-.lb{display:inline-block;min-width:92px;text-align:center;font-size:12px;font-weight:700;padding:1px 6px;border:1px solid;color:var(--c);background:#fff}
-.lb.f{background:var(--c);color:#fff;border-color:var(--c)}
-.res .side{border-left:1px solid #eee;padding-left:14px;font-size:12px}
-.res .side .k{color:var(--sub)}
-.res .side .score{font-size:13px;margin:2px 0 10px}
-.res .side .score b{font-size:20px;color:var(--ok)}
-.empty{padding:30px;text-align:center}
-/* 企業ページ */
-.cohead{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);padding:14px 16px;margin-bottom:0}
-.cohead .ind{font-size:12px;color:var(--sub)}
-.cohead h1{margin:2px 0 4px;font-size:24px}
-.cohead .meta{font-size:12px;color:var(--sub)}
-.tabs{display:flex;background:#fff;border:1px solid var(--line);border-top:0;margin-bottom:16px;overflow-x:auto}
-.tabs button{border:0;background:none;padding:10px 16px;font-weight:700;color:var(--link);border-bottom:3px solid transparent;white-space:nowrap;font-size:13px}
-.tabs button:hover{border-bottom-color:var(--blue)}
-.sum{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:#fff;margin-bottom:16px}
-.sum div{padding:10px;text-align:center;border-right:1px solid var(--line)}
-.sum div:last-child{border-right:0}
-.sum b{display:block;font-size:22px;color:var(--c)}
-.sum span{font-size:12px}
-/* 有価証券報告書風の調書 */
-.doc{background:#fff;border:1px solid #b9bec5;padding:36px 44px;font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","MS PMincho",serif;font-size:14.5px;line-height:1.85;color:#111}
-.doc .cover{text-align:center;border-bottom:1px solid #111;padding-bottom:14px;margin-bottom:22px}
-.doc .cover .t{font-size:22px;letter-spacing:.3em;font-weight:700}
-.doc .cover table{margin:12px auto 0;border-collapse:collapse;font-size:13px;text-align:left}
-.doc .cover td{padding:1px 10px}
-.doc h2{font-size:17px;margin:30px 0 8px;font-weight:700}
-.doc h3{font-size:15px;margin:22px 0 6px;font-weight:700}
-.doc h4{font-size:14.5px;margin:14px 0 4px;font-weight:700}
-.doc p{margin:4px 0 8px;text-indent:1em}
-.doc p.ni{text-indent:0}
-.tw{overflow-x:auto;margin:6px 0 4px}
-.doc table.t{border-collapse:collapse;width:100%;font-size:13px;line-height:1.5}
-.doc table.t th,.doc table.t td{border:1px solid #111;padding:5px 7px;vertical-align:middle}
-.doc table.t th{font-weight:400;background:#fff;text-align:center}
-.doc table.t td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.doc table.t td.c{text-align:center;white-space:nowrap}
-.doc table.t td.k{white-space:nowrap}
-.doc .unit{text-align:right;font-size:12px;margin:0}
-.doc .note{font-size:12px;line-height:1.7;margin:4px 0 0;text-indent:0}
-.doc .note div{padding-left:3.2em;text-indent:-3.2em}
-.doc .quote{border:1px solid #111;padding:12px 16px;margin:8px 0;text-indent:0}
-.doc .quote b{font-size:17px}
-.doc .judge{display:flex;border:1px solid #111;margin:8px 0 4px;font-family:"Hiragino Kaku Gothic ProN","Meiryo",sans-serif}
-.doc .judge .v{background:var(--c);color:#fff;font-weight:700;padding:8px 14px;white-space:nowrap;display:flex;align-items:center}
-.doc .judge .r{padding:8px 12px;font-weight:700;font-size:14px}
-.doc .mine{font-family:"Hiragino Kaku Gothic ProN","Meiryo",sans-serif;font-size:11px;font-weight:700;color:var(--blue);border:1px solid var(--blue);padding:0 5px;margin-left:8px;vertical-align:2px}
-.doc .hit{font-weight:700}
-.doc .got{color:var(--ok);font-weight:700}.doc .bad{color:var(--ng);font-weight:700}.doc .mid{color:var(--warn);font-weight:700}
-.bar{position:relative;height:10px;background:#e6e6e6;min-width:120px}
-.bar i{position:absolute;left:0;top:0;bottom:0;background:#333}
-.bar u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ng)}
-.ask{border:1px dashed #111;padding:8px 12px;margin:6px 0;text-indent:0}
-.copy{font-family:"Hiragino Kaku Gothic ProN","Meiryo",sans-serif;font-size:12px;border:1px solid var(--blue);background:#fff;color:var(--blue);padding:3px 10px;border-radius:3px}
-.foot{font-size:12px;color:var(--sub);text-align:center;padding:20px 0}
-/* このサイトについて */
-table.plain{border-collapse:collapse;width:100%}
-table.plain th,table.plain td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-table.plain th{background:#f5f6f8;white-space:nowrap;width:9em}
-/* トップ */
-.entry{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
-.entry .box{margin:0;display:flex;flex-direction:column}
-.entry .in{flex:1;display:flex;flex-direction:column;gap:10px}
-.entry .lead{font-size:16px;font-weight:700;margin:0}
-.big{display:flex}
-.big input{flex:1;min-width:0;border:2px solid var(--blue);border-right:0;padding:10px;font-size:16px;font-family:inherit}
-.big button{background:var(--blue);color:#fff;border:0;padding:0 18px;font-weight:700;font-size:15px}
-.colist a{display:inline-block;margin:0 12px 4px 0;font-size:13px}
-.hero{background:#fff;border:1px solid var(--line);border-left:5px solid var(--org);padding:14px 16px;margin-bottom:16px}
-.hero b{font-size:18px}
-/* 理念から選ぶ */
-.words{display:grid;gap:10px}
-.word{background:#fff;border:1px solid var(--line);padding:14px 16px}
-.word.on{border:2px solid var(--blue);padding:13px 15px;background:#f6f9fe}
-.word .no{font-size:11px;color:var(--sub);letter-spacing:.05em}
-.word .tx{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;font-size:19px;font-weight:700;margin:2px 0 8px}
-.word .tg{border:1px solid var(--blue);background:#fff;color:var(--blue);font-weight:700;padding:6px 14px;border-radius:4px;font-size:13px}
-.word.on .tg{background:var(--blue);color:#fff}
-.word textarea{display:block;width:100%;margin-top:10px;border:1px solid #9aa4b0;padding:8px;font:inherit;font-size:15px;resize:vertical;min-height:44px}
-.word .need{color:var(--ng);font-size:12px;margin-top:4px}
-.dock{position:sticky;bottom:0;background:#fff;border-top:2px solid var(--blue);box-shadow:0 -2px 8px rgba(0,0,0,.08);margin-top:16px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;z-index:5}
-.dock .cnt b{font-size:22px;color:var(--org)}
-/* 社名を見る */
-.my{border-top:1px solid #eee;margin-top:8px;padding-top:6px}
-.my .w{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:700;font-size:15px}
-.my .ep{font-size:13px;color:#333;margin:2px 0 8px;padding-left:10px;border-left:3px solid #c9d3df}
-/* 調書：第1の言葉の表 */
-.doc .picked td{background:#f6f9fe}
-.doc .yours{font-family:"Hiragino Kaku Gothic ProN","Meiryo",sans-serif;font-size:11px;font-weight:700;color:#fff;background:var(--blue);padding:0 5px;margin-left:6px;white-space:nowrap}
-@media (max-width:700px){
-  .top .wrap{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:8px}
-  .sbox{max-width:none;flex-basis:100%}
-  .entry{grid-template-columns:1fr}
-  .res .b{grid-template-columns:1fr}
-  .res .side{border-left:0;border-top:1px solid #eee;padding:8px 0 0}
-  .sum{grid-template-columns:repeat(2,1fr)}
-  .sum div:nth-child(2){border-right:0}.sum div:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .doc{padding:20px 14px}
-  .word .tx{font-size:17px}
-}
-.filt{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
-.filt label{display:flex;gap:6px;align-items:center;font-size:13px;font-weight:700}
-.filt select,.filt input{font:inherit;font-weight:400;border:1px solid #9aa4b0;padding:5px 8px;background:#fff;max-width:100%}
-.filt input{width:16em}
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#121316);--paper:light-dark(#ffffff,#1b1d22);--ink:light-dark(#17161a,#ecebe6);--sub:light-dark(#5f5d63,#a3a2a8);--line:light-dark(#e2dfd7,#33363d);--shu:light-dark(#c8202a,#ff5b5f);--ai:light-dark(#1f3a93,#8fa8ff);--soft:light-dark(#f4f1ea,#23262c);--gov:light-dark(#0b7a4b,#4fd49a);--warn:light-dark(#a35a00,#ffb259)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Meiryo",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,16px)}
+header{background:var(--ink);color:var(--bg);padding:20px 0 0}
+header .top{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between}
+h1{font-size:clamp(26px,3.6vw,34px);line-height:1.15;margin:0;font-weight:900}
+h1 a{color:inherit;text-decoration:none}
+.tag{opacity:.78;font-size:14px;margin:0}
+nav{display:flex;gap:4px;margin-top:14px;overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav a{flex:none;color:inherit;text-decoration:none;padding:12px 16px;font-weight:700;font-size:15px;min-height:44px;display:inline-flex;align-items:center;gap:8px;border-radius:10px 10px 0 0;opacity:.75;white-space:nowrap}
+nav a b{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid currentColor;font-size:12px}
+nav a.done b{background:var(--gov);border-color:var(--gov);color:#fff}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink);opacity:1}
+main{padding:24px 0 96px}
+h2{font-size:22px;line-height:1.3;margin:0 0 4px}
+h3{font-size:18px;margin:0 0 8px;line-height:1.4}
+.lead{color:var(--sub);margin:0 0 16px;max-width:70ch;font-size:15px}
+.note{font-size:13px;color:var(--sub)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stack{display:grid;gap:12px}
+input[type=search],textarea,select{width:100%;font:inherit;font-size:16px;line-height:1.6;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+input[type=search]{min-height:48px}textarea{min-height:64px;resize:vertical}
+select{min-height:44px;padding:6px 10px;width:auto;max-width:100%}
+:focus-visible{outline:3px solid var(--ai);outline-offset:2px}
+button,.btn{font:inherit;font-weight:700;font-size:15px;line-height:1;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;gap:6px}
+.pri{background:var(--ink)!important;color:var(--bg)!important;border-color:var(--ink)!important}
+button.link{border:0;background:none;padding:0 4px;min-height:36px;color:var(--ai);text-decoration:underline;font-weight:500}
+button:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.banner{padding:8px 14px;border-radius:8px;background:var(--soft);font-size:14px;margin-bottom:16px}
+/* 1 理念から選ぶ */
+.filters{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:14px;font-size:14px}
+.filters label{display:flex;gap:6px;align-items:center;font-weight:700}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.w{background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:8px;align-content:start}
+.w.on{border-color:var(--ink);box-shadow:inset 4px 0 0 var(--shu)}
+.w .tgl{all:unset;cursor:pointer;display:grid;gap:4px;min-height:44px}
+.w .tgl:focus-visible{outline:3px solid var(--ai);outline-offset:2px;border-radius:6px}
+.w .tgl strong{font-size:17px;line-height:1.5}
+.w .tgl span{font-size:12px;color:var(--sub)}
+.w .need{font-size:12px;color:var(--shu)}
+.dock{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08);z-index:9}
+.dock .wrap{display:flex;gap:10px 14px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.dock b{font-size:20px}
+/* 社名 */
+.co{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:8px}
+.co .nm{font-size:18px;font-weight:900;color:inherit;text-decoration:none}
+.co .meta{font-size:13px;color:var(--sub)}
+.mine{border-left:3px solid var(--line);padding-left:10px;font-size:14px}
+.mine q{font-weight:700;quotes:"「" "」"}
+.mine .ep{color:var(--sub);font-size:13px}
+.badge{display:inline-flex;align-items:center;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap;line-height:1.5}
+.badge.f{color:#fff!important}
+.v-match{color:var(--gov)}.badge.f.v-match{background:var(--gov);border-color:var(--gov)}
+.v-gap{color:var(--shu)}.badge.f.v-gap{background:var(--shu);border-color:var(--shu)}
+.v-mixed{color:var(--warn)}.badge.f.v-mixed{background:var(--warn);border-color:var(--warn)}
+.v-avg,.v-none,.v-hard{color:var(--sub)}
+/* 2 照合票 */
+.adder{position:relative;margin-bottom:18px}
+.hits{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:5;background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:6px;display:grid;gap:2px;max-height:60vh;overflow:auto}
+.hit{all:unset;cursor:pointer;display:flex;gap:10px;justify-content:space-between;padding:10px;border-radius:8px}
+.hit:hover,.hit:focus-visible{background:var(--soft)}
+.hit small{color:var(--sub)}
+.cohead{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;justify-content:space-between;margin-bottom:4px}
+.sum{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 22px}
+.sum div{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center}
+.sum b{display:block;font-size:24px;line-height:1.2}
+.sum span{font-size:12px;color:var(--sub)}
+.sec{margin:26px 0 10px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sec h3{margin:0}
+.tcard{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:10px}
+.tcard.me{border-color:var(--ink);box-shadow:inset 4px 0 0 var(--shu)}
+.thead{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.thead .t{font-weight:900;font-size:17px}
+.said{font-size:14px}.said q{font-weight:700;quotes:"「" "」"}
+.facts{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.facts li{display:grid;grid-template-columns:22px 1fr;gap:4px;font-size:14px;line-height:1.55}
+.facts .mk{font-weight:900}
+.facts .src{display:block;font-size:12px;color:var(--sub)}
+.big{font-size:22px;font-weight:900}
+.pcard{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:6px}
+.pcard .pt{font-size:14px}
+.pcard .pt q{quotes:"「" "」"}
+.pcard .nums{font-size:14px}
+.spark{display:flex;align-items:flex-end;gap:3px;height:36px}
+.spark i{display:block;width:14px;background:var(--sub);border-radius:2px 2px 0 0;opacity:.55}
+.spark i.last{opacity:1;background:var(--ink)}
+.spark .goal{align-self:stretch;border-left:2px dashed var(--shu);margin-left:4px;padding-left:4px;font-size:11px;color:var(--shu);display:flex;align-items:flex-start}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(9em,13em) 1fr;gap:4px 12px;align-items:center;font-size:14px}
+.bar .tr{position:relative;height:10px;background:var(--soft);border-radius:5px}
+.bar .tr i{position:absolute;top:-3px;width:16px;height:16px;border-radius:50%;background:var(--ink);transform:translateX(-50%)}
+.bar .tr u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--shu);left:50%}
+.bar .lab{grid-column:2;font-size:12px;color:var(--sub);display:flex;justify-content:space-between}
+.ask{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:15px}
+details.more{margin-top:28px}
+details.more summary{cursor:pointer;font-weight:700;color:var(--ai);min-height:44px;display:flex;align-items:center}
+/* 有価証券報告書の形 */
+.doc{background:#fff;color:#111;border:1px solid #b9bec5;padding:32px 36px;font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;font-size:14.5px;line-height:1.85;margin-top:10px}
+.doc h4{font-size:16px;margin:24px 0 6px}
+.doc h5{font-size:14.5px;margin:16px 0 4px}
+.doc p{margin:4px 0 8px}
+.doc table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.5;margin:6px 0}
+.doc th,.doc td{border:1px solid #111;padding:5px 7px;vertical-align:middle;text-align:left}
+.doc th{font-weight:400;text-align:center}
+.doc td.n{text-align:right;white-space:nowrap}
+.tw{overflow-x:auto}
+/* 3 比較 */
+table.cmp{border-collapse:collapse;width:100%;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+.cmp th,.cmp td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp thead th{background:var(--soft);font-size:14px}
+.cmp th[scope=row]{font-size:13px;color:var(--sub);font-weight:700;white-space:nowrap}
+/* 使い方 */
+.steps{display:grid;gap:10px;counter-reset:s;padding:0;margin:0 0 18px;list-style:none}
+.steps li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 16px 12px 52px;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:900;font-size:13px}
+footer{border-top:1px solid var(--line);padding:16px 0 90px;font-size:12px;color:var(--sub)}
+@media (max-width:640px){.sum{grid-template-columns:repeat(2,1fr)}.bar{grid-template-columns:1fr}.bar .lab{grid-column:1}.doc{padding:20px 14px}}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap">
-  <a class="logo" href="#top">言行チェッカー</a>
-  <form class="sbox" id="sform" role="search"><input id="q" placeholder="企業名で探す" aria-label="企業名"><button>検索</button></form>
-</div></div>
-<nav class="gnav" aria-label="メニュー"><div class="wrap">
-  <a href="#top" data-v="top">トップ</a>
-  <a href="#pick" data-v="pick">理念から探す</a>
-  <a href="#list" data-v="list">企業一覧</a>
-  <a href="#co" data-v="co" id="navCo">企業の調書</a>
-  <a href="#about" data-v="about">このサイトについて</a>
-</div></nav>
-<div class="demo" id="demoBar" hidden><div class="wrap">まだ本番のデータが作られていないため、架空のデモデータ（Ａ銀行など）で表示しています。</div></div>
+<header><div class="wrap">
+  <div class="top"><h1><a href="#pick">言行チェッカー</a></h1><p class="tag">会社が掲げた言葉は本当か。有価証券報告書の数字で確かめる</p></div>
+  <nav aria-label="手順">
+    <a href="#pick" data-v="pick"><b>1</b>理念から選ぶ</a>
+    <a href="#co" data-v="co" id="navCo"><b>2</b>照合票</a>
+    <a href="#compare" data-v="compare"><b>3</b>比較</a>
+    <a href="#about" data-v="about"><b>?</b>使い方</a>
+  </nav>
+</div></header>
 
 <main><div class="wrap">
-  <section id="v-top" hidden>
-    <div class="crumb">トップ</div>
-    <div class="hero"><b>会社が掲げる理念と、実際の数字を並べて読む就活サイト</b><div class="sub" style="margin-top:4px" id="metaLine"></div></div>
-    <div class="entry">
-      <div class="box"><h2>志望企業が決まっている方</h2><div class="in">
-        <p class="lead">企業名で調書を見る</p>
-        <form class="big" id="bigform" role="search"><input id="q2" placeholder="企業名・よみがな・証券コード" aria-label="企業名"><button>検索</button></form>
-        <div class="sub">上場企業の有価証券報告書から作っています。</div>
-      </div></div>
-      <div class="box"><h2>まだ探している方</h2><div class="in">
-        <p class="lead">社名を伏せた理念から選ぶ</p>
-        <p style="margin:0">上場企業の理念の言葉を、社名を隠して並べています。「この言葉どおりに動いた出来事が、自分にもある」と思うものを選び、その出来事を一行で書いてください。社名は選び終わってから表示します。</p>
-        <div style="margin-top:auto"><a class="btn" href="#pick" style="font-size:15px;padding:10px 28px">理念から探す</a></div>
-      </div></div>
-    </div>
-  </section>
+  <div class="banner" id="demoBar" hidden>まだ本番のデータが作られていないため、架空のデモデータ（Ａ銀行など）で表示しています。</div>
 
   <section id="v-pick" hidden>
-    <div class="crumb"><a href="#top">トップ</a> ＞ 理念から探す</div>
-    <h1 class="pt">社名を伏せた理念から選ぶ</h1>
-    <p style="margin:0 0 10px">言葉どおりに動いた出来事が自分にもあるものだけ選び、その出来事を一行で書いてください。言葉はすべて各社の有価証券報告書の原文です。</p>
-    <div class="box"><div class="in filt">
-      <label>似た言葉のまとまり <select id="fTh"></select></label>
+    <h2>1. 社名を伏せた理念から選ぶ</h2>
+    <p class="lead">上場企業が有価証券報告書に書いた理念の言葉です。社名は伏せています。<b>この言葉どおりに動いた出来事が、自分にもある</b>と思うものを選び、その出来事を一行で書いてください。社名は選び終わってから表示します。</p>
+    <div class="filters">
+      <label>まとまり <select id="fTh"></select></label>
       <label>業種 <select id="fInd"><option value="">すべて</option></select></label>
-      <button class="btn2" id="reshuffle" type="button">別の言葉を見る</button>
-    </div></div>
-    <div class="words" id="words"></div>
-    <div class="dock">
-      <span class="cnt">選んだ言葉 <b id="pickN">0</b> 件</span>
-      <span class="sub" id="pickNote"></span>
-      <button class="btn" id="reveal" style="font-size:15px;padding:10px 28px">社名を見る</button>
+      <button type="button" id="reshuffle">別の言葉を見る</button>
     </div>
+    <div id="pickedBox"></div>
+    <div class="words" id="words"></div>
+    <p class="note" style="margin-top:14px">志望企業が決まっている人は、<a href="#co">2. 照合票</a>で企業名から探せます。</p>
   </section>
 
   <section id="v-match" hidden>
-    <div class="crumb"><a href="#top">トップ</a> ＞ <a href="#pick">理念から探す</a> ＞ 選んだ言葉の会社</div>
-    <div class="rhead"><div class="n">選んだ言葉の会社 <b id="matchN">0</b> 社</div><a class="btn2" href="#pick">言葉を選び直す</a></div>
-    <div id="match"></div>
+    <h2>選んだ言葉の会社</h2>
+    <p class="lead">あなたが選んだ言葉を掲げている会社です。言葉どおりに動いているかを、照合票で確かめてください。</p>
+    <div class="stack" id="match"></div>
+    <div class="row" style="margin-top:16px"><a class="btn" href="#pick">言葉を選び直す</a></div>
   </section>
 
-  <section id="v-list" hidden>
-    <div class="crumb"><a href="#top">トップ</a> ＞ 企業一覧</div>
-    <div class="box"><div class="in filt">
-      <label>企業名 <input id="lq" placeholder="企業名・よみがな・証券コード"></label>
-      <label>業種 <select id="lInd"><option value="">すべて</option></select></label>
-    </div></div>
-    <div class="rhead"><div class="n" id="listHead"></div></div>
-    <div id="list"></div>
-    <div style="text-align:center"><button class="btn2" id="more" hidden>さらに表示</button></div>
+  <section id="v-co" hidden>
+    <div class="adder">
+      <input type="search" id="q" placeholder="企業名・よみがな・証券コードで探す" aria-label="企業名" autocomplete="off">
+      <div class="hits" id="hits" hidden></div>
+    </div>
+    <div id="coBody"></div>
   </section>
 
-  <section id="v-co" hidden></section>
+  <section id="v-compare" hidden>
+    <h2>3. 比較</h2>
+    <p class="lead">照合票の「比較に入れる」で選んだ会社を、横に並べます（3社まで）。</p>
+    <div id="cmpBody"></div>
+  </section>
 
   <section id="v-about" hidden>
-    <div class="crumb"><a href="#top">トップ</a> ＞ このサイトについて</div>
-    <h1 class="pt">このサイトについて</h1>
-    <div class="box"><h2>しくみ</h2><div class="in">
-      <table class="plain">
-        <tr><th>1. 理念から選ぶ</th><td>社名を伏せた理念の言葉から、自分が実際にその言葉どおりに動いた出来事があるものを選びます。社名を伏せるのは、知名度や印象に左右されずに選ぶためです。出来事を一行書くのは、「どんな人か」ではなく行動の事実で選ぶためです。</td></tr>
-        <tr><th>2. 言行の照合</th><td>その会社が理念どおりに動いているかを、うそをつけない公表の数字で確かめます。判定はAIではなく、決まった基準でプログラムが出します（下の「判定の基準」）。</td></tr>
-        <tr><th>3. 使い道</th><td>あなたが書いた出来事、会社の言葉、確かめた事実を並べて、志望動機と面接で聞くことの材料にします。書いた出来事はこの端末の中だけに保存され、どこにも送られません。</td></tr>
-      </table>
-    </div></div>
-    <div class="box"><h2>使う情報・使わない情報</h2><div class="in">
-      <table class="plain">
-        <tr><th>理念の言葉</th><td>有価証券報告書「経営方針、経営環境及び対処すべき課題等」に書かれた理念。AIが候補を選び、原文に一字一句あるものだけを載せます（要約や言い換えはしません）。</td></tr>
-        <tr><th>確かめる事実</th><td>有価証券報告書（虚偽記載に罰則あり。EDINETから取得）／職場情報（gBizINFOから取得）</td></tr>
-        <tr><th>使わない</th><td>採用ページの説明、社員インタビュー、口コミ（会社や書き手が内容を選べるため）</td></tr>
-      </table>
-    </div></div>
-    <div class="box"><h2>判定の基準</h2><div class="in" id="kinds"></div></div>
+    <h2>使い方</h2>
+    <ol class="steps">
+      <li><b>理念から選ぶ</b><br>社名を伏せた理念の言葉から、自分がその言葉どおりに動いた出来事があるものを選び、一行で書きます。知名度に左右されずに、言葉だけで選べます。</li>
+      <li><b>社名を見る</b><br>選んだ言葉を掲げている会社が出ます。</li>
+      <li><b>照合票で確かめる</b><br>その会社が言葉どおりに動いているかを、有価証券報告書の数字や約束の達成で照らし合わせます。</li>
+      <li><b>面接と志望動機に使う</b><br>ズレがあれば面接で聞く質問、一致していれば志望動機の材料が出ます。</li>
+    </ol>
+    <div class="card stack">
+      <h3>判定の基準</h3>
+      <div id="kinds" class="stack"></div>
+      <p class="note">判定はAIではなく、決まった基準でプログラムが出します。数値は同じ業種の上場企業の中で上位40%以内を「良い」、下位30%以内を「悪い」、約束は「達成」を良い、「未達・遅れ」を悪いとしています（目標の記載が報告書から消えたかどうかでは判定しません）。</p>
+    </div>
+    <div class="card stack" style="margin-top:12px">
+      <h3>使う情報</h3>
+      <p style="margin:0"><b>会社の言葉</b>：有価証券報告書の「経営方針」「サステナビリティ」に書かれた理念。原文のまま載せます。<br><b>確かめる事実</b>：有価証券報告書（虚偽記載に罰則あり）、職場情報（gBizINFO）。<br><b>使わない情報</b>：採用ページの説明、社員インタビュー、口コミ。</p>
+      <p class="note" style="margin:0">理念の言葉と約束の文は、AIが候補を選び、報告書の原文に一字一句あるものだけを載せています。書いた出来事は、この端末の中だけに保存され、どこにも送られません。</p>
+    </div>
   </section>
 </div></main>
-<div class="foot">言行チェッカー｜出典：EDINET（金融庁）、gBizINFO（経済産業省）｜理念の抜き出しにAIを使っています</div>
+
+<div class="dock" id="dock" hidden><div class="wrap">
+  <span>選んだ言葉 <b id="pickN">0</b> 件　<span class="note" id="pickNote"></span></span>
+  <button class="pri" id="reveal">社名を見る</button>
+</div></div>
+<footer><div class="wrap" id="foot">出典：EDINET（金融庁）、gBizINFO（経済産業省）。理念の言葉と約束の抜き出しにAIを使っています。</div></footer>
 
 <script>
 {
@@ -264,19 +211,21 @@ const HARDQ={
  speed:['入社3年以内の方が、自分の提案で仕事を任された例を教えてください。それは何年目のときですか？','年次や仕事の中身が具体的に出る','「意欲があれば誰でも」で終わる']
 };
 const MISS={grow:['研修の有無と内容','自己啓発支援の有無と内容','メンター制度の有無'],society:['地域や社会への取り組みの実績（人数・件数など）'],challenge:['新しい事業や仕事への若手の登用の実績'],care:['新卒の3年以内の離職者数','月平均の所定外労働時間'],diverse:['女性管理職の割合','男性の育児休業取得率']};
-const V={match:['言行一致','--ok','良い事実があり、悪い事実がない'],gap:['ズレ','--ng','悪い事実があり、良い事実がない'],mixed:['一部ズレ','--warn','良い事実と悪い事実の両方がある'],avg:['同業並み','--gray','事実はあるが、同業と比べて良くも悪くもない'],none:['開示なし','--gray','確かめる事実が出ていない（応募者は提供を求められる）'],hard:['面接で確認','--gray','数字で確かめにくいので、面接で出来事を聞く']};
-const PV={kept:['達成','got'],late:['遅れ・未達','bad'],gone:['記載が消えた','bad'],pending:['期限前','mid'],nodata:['実績の開示なし','mid']};
+const V={match:['言行一致','良い事実があり、悪い事実がない'],gap:['ズレ','悪い事実があり、良い事実がない'],mixed:['一部ズレ','良い事実と悪い事実の両方がある'],avg:['同業並み','事実はあるが、同業と比べて良くも悪くもない'],none:['開示なし','確かめる事実が出ていない（応募者は提供を求められる）'],hard:['面接で確認','数字で確かめにくいので、面接で出来事を聞く']};
+const PV={kept:['達成','v-match'],late:['未達・遅れ','v-gap'],gone:['判定し直し中','v-avg'],pending:['期限前','v-avg'],nodata:['実績の開示なし','v-none']};
 const ITEMS={salary:['平均年間給与','up','円'],overtime:['月平均の残業時間','down','時間'],tenure:['平均勤続年数','up','年'],paid_leave:['有給休暇の取得率','up','%'],female_mgr:['女性管理職比率','up','%'],male_leave:['男性の育休取得率','up','%'],growth:['5年間の売上・営業収益の伸び','up','%']};
+const MONEY={'億円':1e8,'百万円':1e6,'千円':1e3,'円':1};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const lb=v=>`<span class="lb${['match','gap','mixed'].includes(v)?' f':''}" style="--c:var(${V[v][1]})">${V[v][0]}</span>`;
+const badge=(v,fill=true)=>`<span class="badge ${['match','gap','mixed'].includes(v)&&fill?'f ':''}v-${v}">${V[v][0]}</span>`;
 const per=e=>{const m=/^(\d{4})-(\d{2})/.exec(e||'');return m?`${m[1]}年${+m[2]}月期`:esc(e)};
 const fmt=(k,v)=>v==null?'―':k==='salary'?Math.round(v/1e4).toLocaleString()+'万円':(+v).toLocaleString()+ITEMS[k][2];
-const posTxt=p=>p==null?'―':p>=50?`上位${Math.max(1,100-p)}%`:`下位${Math.max(1,p)}%`;
+const posTxt=p=>p==null?'':p>=50?`上位${Math.max(1,100-p)}%`:`下位${Math.max(1,p)}%`;
+const cut=(s,n)=>s.length>n?s.slice(0,n)+'…':s;
 
-let BASE='data/',META={},LIST=[],BY={},WORDS=null,CACHE={},Q='',shown=40,seed=1;
-let S={picks:{},last:null};
-try{const d=JSON.parse(localStorage.getItem('genkou-picks')||'null');if(d&&d.picks)S=d}catch(e){}
+let BASE='data/',META={},LIST=[],BY={},WORDS=null,CACHE={},seed=1;
+let S={picks:{},last:null,cmp:[]};
+try{const d=JSON.parse(localStorage.getItem('genkou-picks')||'null');if(d&&d.picks)S={cmp:[],...d}}catch(e){}
 const save=()=>{try{localStorage.setItem('genkou-picks',JSON.stringify(S))}catch(e){}};
 async function getJSON(p){const r=await fetch(BASE+p);if(!r.ok)throw new Error(p);return r.json()}
 async function words(){if(!WORDS){try{WORDS=await getJSON('words.json')}catch(e){WORDS=[]}WORDS.forEach(w=>{w.co=BY[w.e]})}return WORDS}
@@ -284,179 +233,179 @@ async function rec(e){if(!CACHE[e])CACHE[e]=await getJSON('c/'+encodeURIComponen
 const picked=()=>Object.keys(S.picks);
 const readyN=()=>picked().filter(i=>S.picks[i].t.trim()).length;
 
-/* トップ */
-function renderTop(){$('metaLine').textContent=META.built?`上場企業 ${(META.companies||0).toLocaleString()}社・理念の言葉 ${(META.words||0).toLocaleString()}件（${META.built} 更新）。理念は会社の言葉、数字は有価証券報告書など、うそをつけない公表から。`:''}
-const search=v=>{Q=v.trim();$('lq').value=Q;shown=40;if(location.hash==='#list')renderList();else location.hash='list'};
-$('sform').addEventListener('submit',e=>{e.preventDefault();search($('q').value)});
-$('bigform').addEventListener('submit',e=>{e.preventDefault();search($('q2').value)});
-
-/* 理念から選ぶ */
+/* ── 1. 理念から選ぶ ── */
 const rnd=s=>()=>((s=Math.imul(s^s>>>15,1|s)+0x6D2B79F5|0,((s^s>>>7)>>>0)%1e6)/1e6);
+function wcard(w,no){const on=w.i in S.picks;const t=on?S.picks[w.i].t:'';
+  return `<div class="w${on?' on':''}" data-id="${esc(w.i)}">
+    <button class="tgl" aria-pressed="${on}"><strong>${esc(w.t)}</strong><span>${on?'✓ 出来事がある（もう一度押すと取り消し）':(no?'言葉 '+no+'・':'')+'社名は伏せています'}</span></button>
+    ${on?`<textarea rows="2" maxlength="120" placeholder="どんな出来事？一行で（例：ゼミで誰も手を挙げなかった企画の進行役を引き受けた）" aria-label="出来事">${esc(t)}</textarea>${t.trim()?'':'<div class="need">出来事を一行書いてください</div>'}`:''}</div>`}
 async function renderPick(){
   const ws=await words();
   if(!$('fTh').options.length){
     const n={};ws.forEach(w=>(w.th.length?w.th:['other']).forEach(t=>n[t]=(n[t]||0)+1));
-    $('fTh').innerHTML=`<option value="">すべて（${ws.length.toLocaleString()}件）</option>`+Object.keys(TH).filter(t=>n[t]).map(t=>`<option value="${t}">${TH[t]}に関する言葉（${n[t].toLocaleString()}件）</option>`).join('')+(n.other?`<option value="other">その他（${n.other.toLocaleString()}件）</option>`:'');
+    $('fTh').innerHTML=`<option value="">すべて（${ws.length.toLocaleString()}件）</option>`+Object.keys(TH).filter(t=>n[t]).map(t=>`<option value="${t}">${TH[t]}（${n[t].toLocaleString()}件）</option>`).join('')+(n.other?`<option value="other">その他（${n.other.toLocaleString()}件）</option>`:'');
   }
   const th=$('fTh').value,ind=$('fInd').value;
   let xs=ws.filter(w=>w.co&&(!th||(th==='other'?!w.th.length:w.th.includes(th)))&&(!ind||w.co.i===ind)&&!(w.i in S.picks));
-  const r=rnd(seed);xs=xs.map(w=>[r(),w]).sort((a,b)=>a[0]-b[0]).slice(0,15).map(x=>x[1]);
+  const r=rnd(seed);xs=xs.map(w=>[r(),w]).sort((a,b)=>a[0]-b[0]).slice(0,16).map(x=>x[1]);
   const mine=picked().map(i=>ws.find(w=>w.i===i)).filter(Boolean);
-  const card=(w,no)=>{const on=w.i in S.picks;const t=on?S.picks[w.i].t:'';return `<div class="word${on?' on':''}" data-id="${esc(w.i)}">
-    <div class="no">${on?'選んだ言葉':'言葉 '+no}（社名は伏せています）</div><div class="tx">${esc(w.t)}</div>
-    <button class="tg" aria-pressed="${on}">${on?'✓ 出来事がある（取り消す）':'この言葉どおりに動いた出来事がある'}</button>
-    ${on?`<textarea rows="2" maxlength="120" placeholder="どんな出来事？一行で（例：ゼミで誰も手を挙げなかった企画の進行役を引き受けた）" aria-label="出来事">${esc(t)}</textarea>${t.trim()?'':'<div class="need">出来事を一行書いてください</div>'}`:''}</div>`};
-  $('words').innerHTML=(mine.length?`<div class="sub">選んだ言葉</div>${mine.map(w=>card(w,'')).join('')}<div class="sub" style="margin-top:8px">ほかの言葉</div>`:'')
-    +(xs.length?xs.map((w,i)=>card(w,String(i+1).padStart(2,'0'))).join(''):'<div class="box empty">この条件の言葉はありません。</div>');
+  $('pickedBox').innerHTML=mine.length?`<h3>選んだ言葉</h3><div class="words" style="margin-bottom:22px">${mine.map(w=>wcard(w,'')).join('')}</div><h3>ほかの言葉</h3>`:'';
+  $('words').innerHTML=xs.length?xs.map((w,i)=>wcard(w,String(i+1).padStart(2,'0'))).join(''):'<div class="card">この条件の言葉はありません。</div>';
   dock();
 }
 function dock(){const p=picked().length,r=readyN();$('pickN').textContent=p;
-  $('pickNote').textContent=!p?'1つ以上選んでください':r<p?`出来事が未記入の言葉が ${p-r} 件あります`:'';$('reveal').disabled=!p||r<p}
-$('words').addEventListener('click',e=>{const b=e.target.closest('.tg');if(!b)return;const id=b.closest('.word').dataset.id;
-  if(id in S.picks)delete S.picks[id];else S.picks[id]={t:'',e:id.split('-')[0]};save();renderPick().then(()=>{const ta=document.querySelector(`.word[data-id="${CSS.escape(id)}"] textarea`);ta&&ta.focus()})});
-$('words').addEventListener('input',e=>{if(e.target.tagName!=='TEXTAREA')return;const box=e.target.closest('.word');S.picks[box.dataset.id].t=e.target.value;save();
-  const n=box.querySelector('.need');if(e.target.value.trim()){n&&n.remove()}else if(!n)box.insertAdjacentHTML('beforeend','<div class="need">出来事を一行書いてください</div>');dock()});
+  $('pickNote').textContent=!p?'1つ以上選んでください':r<p?`出来事が未記入：${p-r}件`:'';$('reveal').disabled=!p||r<p;
+  document.querySelector('nav a[data-v=pick]').classList.toggle('done',p>0&&r===p)}
+for(const box of ['words','pickedBox']){
+  $(box).addEventListener('click',e=>{const b=e.target.closest('.tgl');if(!b)return;const id=b.closest('.w').dataset.id;
+    if(id in S.picks)delete S.picks[id];else S.picks[id]={t:'',e:id.split('-')[0]};save();
+    renderPick().then(()=>{const ta=document.querySelector(`.w[data-id="${CSS.escape(id)}"] textarea`);ta&&ta.focus()})});
+  $(box).addEventListener('input',e=>{if(e.target.tagName!=='TEXTAREA')return;const w=e.target.closest('.w');S.picks[w.dataset.id].t=e.target.value;save();
+    const n=w.querySelector('.need');if(e.target.value.trim()){n&&n.remove()}else if(!n)w.insertAdjacentHTML('beforeend','<div class="need">出来事を一行書いてください</div>');dock()});
+}
 $('fTh').addEventListener('change',renderPick);$('fInd').addEventListener('change',renderPick);
 $('reshuffle').addEventListener('click',()=>{seed++;renderPick()});
 $('reveal').addEventListener('click',()=>{location.hash='match'});
 
-/* 社名を見る */
+/* ── 社名を見る ── */
 async function renderMatch(){
   const ws=await words();const by={};
   for(const i of picked()){const w=ws.find(x=>x.i===i);if(w&&S.picks[i].t.trim())(by[w.e]=by[w.e]||[]).push(w)}
   const xs=Object.entries(by).filter(([e])=>BY[e]).sort((a,b)=>b[1].length-a[1].length);
-  $('matchN').textContent=xs.length;
-  $('match').innerHTML=xs.length?xs.map(([e,ws])=>{const c=BY[e];const ths=[...new Set(ws.flatMap(w=>w.th))];
-    return `<div class="res"><div class="h"><a class="nm" href="#co-${e}">${esc(c.n)}</a><div class="meta">${esc(c.i)}｜証券コード ${esc(c.s)}</div></div>
-     <div class="b"><div><div class="sub">あなたが選んだ言葉と、あなたの出来事</div>
-       ${ws.map(w=>`<div class="my"><div class="w">「${esc(w.t)}」</div><div class="ep">${esc(S.picks[w.i].t)}</div></div>`).join('')}</div>
-     <div class="side"><div class="k">言葉どおりに動いているか</div><div style="margin:2px 0 10px">${ths.map(t=>c.ck&&c.ck[t]?`<div class="row" style="font-size:12px">${lb(c.ck[t])} ${TH[t]}</div>`:'').join('')||'―'}</div>
-       <a class="btn2" href="#co-${e}">調書を見る</a></div></div></div>`}).join('')
-    :'<div class="box empty">まだ言葉を選んでいません。<br><a href="#pick">理念から探す</a></div>';
+  $('match').innerHTML=xs.length?xs.map(([e,ws])=>{const c=BY[e];const ths=[...new Set(ws.flatMap(w=>w.th))].filter(t=>c.ck&&c.ck[t]);
+    return `<div class="co"><div class="row" style="justify-content:space-between"><a class="nm" href="#co-${e}">${esc(c.n)}</a><span class="meta">${esc(c.i)}・${esc(c.s)}</span></div>
+      ${ws.map(w=>`<div class="mine"><q>${esc(w.t)}</q><div class="ep">あなたの出来事：${esc(S.picks[w.i].t)}</div></div>`).join('')}
+      ${ths.length?`<div class="row" style="gap:6px">${ths.map(t=>`<span class="note">${TH[t]}</span>${badge(c.ck[t])}`).join(' ')}</div>`:''}
+      <div><a class="btn pri" href="#co-${e}">照合票を見る</a></div></div>`}).join('')
+    :'<div class="card">まだ言葉を選んでいません。<a href="#pick">1. 理念から選ぶ</a></div>';
 }
 
-/* 企業一覧 */
-function renderList(){
-  const q=Q.normalize('NFKC'),ind=$('lInd').value;
-  const xs=LIST.filter(c=>(!q||(c.n.normalize('NFKC')+c.k+c.s).includes(q))&&(!ind||c.i===ind));
-  $('listHead').innerHTML=(q?`「${esc(Q)}」の検索結果 `:'掲載企業 ')+`<b>${xs.length.toLocaleString()}</b> 社`;
-  $('list').innerHTML=xs.slice(0,shown).map(c=>{const ck=Object.entries(c.ck||{});return `<div class="res"><div class="h"><a class="nm" href="#co-${c.e}">${esc(c.n)}</a>
-      <div class="meta">${esc(c.i)}｜証券コード ${esc(c.s)}</div></div>
-      <div class="b"><div>${(c.w||[]).length?`<div class="mvv">「${esc(c.w[0])}」<small>${c.w.slice(1).map(esc).join('／')}</small></div>`:'<div class="sub">理念の言葉を見つけられませんでした</div>'}
-        ${ck.length?`<div class="chk">${ck.map(([t,v])=>`<div class="row">${lb(v)}<span>${TH[t]||t}</span></div>`).join('')}</div>`:''}</div>
-      <div class="side"><div class="k">約束の達成</div><div class="score">${c.kept?`<b>${c.kept[0]}</b> / ${c.kept[1]} 件`:'未作成'}</div>
-        <a class="btn2" href="#co-${c.e}">調書を見る</a></div></div></div>`}).join('')||'<div class="box empty">該当する企業がありませんでした。</div>';
-  $('more').hidden=xs.length<=shown;
-}
-$('lq').addEventListener('input',()=>{Q=$('lq').value;shown=40;renderList()});$('lInd').addEventListener('change',()=>{shown=40;renderList()});
-$('more').addEventListener('click',()=>{shown+=40;renderList()});
+/* ── 2. 照合票 ── */
+const qn=s=>String(s||'').normalize('NFKC').toLowerCase();
+$('q').addEventListener('input',()=>{const q=qn($('q').value.trim());const h=$('hits');
+  if(!q){h.hidden=true;return}
+  const xs=LIST.filter(c=>qn(c.n+c.k+c.s).includes(q)).slice(0,12);
+  h.innerHTML=xs.length?xs.map(c=>`<button class="hit" data-e="${c.e}"><span>${esc(c.n)}</span><small>${esc(c.i)}</small></button>`).join(''):'<div class="hit">見つかりませんでした</div>';h.hidden=false});
+$('hits').addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(!b)return;$('hits').hidden=true;$('q').value='';location.hash='co-'+b.dataset.e});
+document.addEventListener('click',e=>{if(!e.target.closest('.adder'))$('hits').hidden=true});
 
-/* 企業の調書（有価証券報告書の並び） */
+function moneyPt(p,v){ // 売上などは円で入っているので、約束の単位にそろえる
+  const m=MONEY[p.unit];return p.metric&&m&&Math.abs(v)>=m*10?v/m:v}
+const num=v=>(Math.round(v*10)/10).toLocaleString();
+function promiseCard(p){
+  const pts=(p.points||[]).map(([d,v])=>[d,moneyPt(p,v)]);const last=pts.filter(x=>x[1]!=null).slice(-1)[0];
+  const vals=pts.map(x=>x[1]).filter(v=>v!=null);const mx=Math.max(...vals,p.target||0)||1;
+  return `<div class="pcard"><div class="thead"><div class="pt"><q>${esc(cut(p.text,90))}</q></div><span class="badge ${PV[p.verdict][1]}">${PV[p.verdict][0]}</span></div>
+    <div class="nums">目標：<b>${p.target!=null?num(p.target)+esc(p.unit):'―'}</b>${p.deadline?`（${per(p.deadline)}まで）`:''}　→　${last?`実績：<b>${num(last[1])}${esc(p.unit)}</b>（${per(last[0])}）`:'実績の開示なし'}</div>
+    ${vals.length?`<div class="spark" aria-hidden="true">${pts.map(([d,v],i)=>v==null?'<i style="height:2px"></i>':`<i class="${i===pts.length-1?'last':''}" style="height:${Math.max(4,v/mx*100)}%" title="${per(d)} ${num(v)}"></i>`).join('')}${p.target!=null?`<span class="goal">目標</span>`:''}</div>`:''}
+    <div class="note">初出：${per(p.first)}の有価証券報告書</div></div>`}
+
+function themeCard(r,t,mine,ws){
+  const x=r.check[t];const said=ws.filter(w=>w.themes.includes(t)).map(w=>`<q>${esc(w.text)}</q>`).join('');
+  let body='';
+  if(x.v==='hard')body=`<p class="note" style="margin:0">このテーマは数字で確かめられる公表がありません。面接で出来事を聞いて確かめます（下の「面接で聞くこと」）。</p>`;
+  else if(x.v==='none')body=`<p class="note" style="margin:0">このテーマを確かめる数字や約束が、有価証券報告書にも職場情報にもありません。応募者は職場情報の提供を求められます（下の「面接で聞くこと」）。</p>`;
+  else body=`<ul class="facts">${x.facts.map(f=>{const mk=f.good>0?'<span class="mk v-match">○</span>':f.good<0?'<span class="mk v-gap">×</span>':'<span class="mk v-avg">－</span>';
+    return f.kind==='promise'?`<li>${mk}<span>約束「${esc(cut(f.k,60))}」は<b>${PV[f.val][0]}</b><span class="src">有価証券報告書 ${per(f.at)}</span></span></li>`
+      :`<li>${mk}<span>${esc(f.k)}：<b>${esc(f.val)}</b>（同業の中央値 ${esc(f.avg||'―')}${f.pos!=null?'・'+posTxt(f.pos):''}）<span class="src">${esc(f.src)} ${per(f.at)}</span></span></li>`}).join('')}</ul>`;
+  return `<div class="tcard${mine?' me':''}"><div class="thead"><span class="t">${esc(TH[t]||t)}</span>${badge(x.v)}</div>
+    <div class="said">掲げた言葉：${said}${mine?' <span class="badge v-gap">あなたが選んだ言葉</span>':''}</div>${body}</div>`}
+
 async function renderCo(e){
-  e=e||S.last||(LIST[0]||{}).e;const el=$('v-co');
-  let r;try{r=await rec(e)}catch(err){el.innerHTML='<div class="box empty">この会社のデータが見つかりませんでした。<a href="#list">企業一覧</a></div>';return}
-  $('navCo').href='#co-'+e;S.last=e;save();
+  e=e||S.last;const el=$('coBody');
+  if(!e){el.innerHTML=`<h2>2. 照合票</h2><p class="lead">企業名を入れて選ぶと、その会社が掲げた言葉と、それを確かめる事実を並べた照合票が出ます。</p><div class="card">まだ会社を選んでいません。上の欄で企業名を探すか、<a href="#pick">1. 理念から選ぶ</a>から始めてください。</div>`;return}
+  let r;try{r=await rec(e)}catch(err){el.innerHTML='<div class="card">この会社のデータが見つかりませんでした。</div>';return}
+  S.last=e;save();$('navCo').href='#co-'+e;
   const ws=(r.mvv||{}).words||[];const ck=r.check||{};const h=r.history||{};const ps=h.promises||[];
   const mine=ws.map((w,i)=>({...w,i:e+'-'+i})).filter(w=>S.picks[w.i]&&S.picks[w.i].t.trim());const mt=mine.flatMap(w=>w.themes);
-  const ts=Object.keys(ck).sort((a,b)=>mt.includes(b)-mt.includes(a));
+  const ts=Object.keys(ck).sort((a,b)=>mt.includes(b)-mt.includes(a)||['gap','mixed','match','avg','none','hard'].indexOf(ck[a].v)-['gap','mixed','match','avg','none','hard'].indexOf(ck[b].v));
   const cnt=k=>ts.filter(t=>ck[t].v===k).length;
   const hard=ts.filter(t=>ck[t].v==='hard'),none=ts.filter(t=>ck[t].v==='none'),bad=ts.filter(t=>['gap','mixed'].includes(ck[t].v));
-  const end=(r.latest||{}).end,periods=(h.periods||[]).map(p=>p.end);
-  const secs=[['s1','会社の言葉'],['s2','言行の照合'],['s3','約束の追跡'],['s4','業界の中での位置'],['s5','面接と志望動機']];
-  el.innerHTML=`<div class="crumb"><a href="#top">トップ</a> ＞ <a href="#list">企業一覧</a> ＞ ${esc(r.name)}</div>
-  <div class="cohead"><div class="ind">${esc(r.industry)}｜証券コード ${esc(r.sec)}</div><h1>${esc(r.name)}</h1>
-    <div class="meta">最新の有価証券報告書：${per(end)}（${esc((r.latest||{}).submitted)} 提出）　書類管理番号 ${esc((r.latest||{}).doc)}</div></div>
-  <div class="tabs">${secs.map(([i,n])=>`<button data-go="${i}">${n}</button>`).join('')}</div>
-  <div class="sum">${[['match','言行一致'],['gap','ズレ・一部ズレ'],['none','開示なし'],['hard','面接で確認']].map(([k,n])=>`<div style="--c:var(${V[k][1]})"><b>${k==='gap'?cnt('gap')+cnt('mixed'):cnt(k)}</b><span>${n}</span></div>`).join('')}</div>
-  <article class="doc">
-    <div class="cover"><div class="t">言行照合調書</div>
-      <table><tr><td>【会社名】</td><td>${esc(r.name)}</td></tr><tr><td>【業種】</td><td>${esc(r.industry)}（東証33業種）</td></tr>
-      <tr><td>【対象期間】</td><td>${periods.length?per(periods[0])+' から '+per(periods[periods.length-1])+' まで':per(end)}</td></tr><tr><td>【作成】</td><td>言行チェッカー（${esc(r.updated)}）</td></tr></table></div>
-    <h2>第一部【会社の言葉と照合結果】</h2>
-    <h2 id="s1">第1【会社の言葉】</h2>
-    <h3>1【経営理念】</h3>
-    ${ws.length?`<div class="tw"><table class="t"><thead><tr><th style="width:7em">区分</th><th>原文</th></tr></thead><tbody>
-    ${ws.map((w,i)=>{const p=S.picks[e+'-'+i];return `<tr class="${p?'picked':''}"><td class="c">${esc(w.kind)}</td><td><b>${esc(w.text)}</b>${p?`<span class="yours">あなたが選んだ言葉</span><div style="font-size:12.5px;margin-top:2px">あなたの出来事：${esc(p.t)}</div>`:''}</td></tr>`}).join('')}
-    </tbody></table></div>
-    <p class="note">（注）出典：有価証券報告書 ${per((r.mvv||{}).end)}「経営方針、経営環境及び対処すべき課題等」（書類管理番号 ${esc((r.mvv||{}).doc)}）。原文のまま引用しており、要約や言い換えはしていない。${(r.mvv||{}).by==='rule'?'AIを使わず、見出しの直後の文を機械的に抜き出している。':''}</p>`
-    :'<p>有価証券報告書の「経営方針」の中に、理念として掲げた言葉を見つけられなかった。</p>'}
+  const end=(r.latest||{}).end;const inCmp=S.cmp.includes(e);
+  const sumLine=ts.length?`掲げた言葉のテーマ ${ts.length}つのうち、言行一致 ${cnt('match')}、ズレ ${cnt('gap')+cnt('mixed')}、確かめられない ${cnt('none')+cnt('hard')}。`:'理念の言葉から、照らし合わせるテーマを見つけられませんでした。';
+  const asks=[...bad.map(t=>{const f=ck[t].facts.find(f=>f.good<0);const q=f.kind==='promise'?`有価証券報告書で「${cut(f.k,40)}」と掲げていましたが、${PV[f.val][0]}となっています。理由と、今後の取り組みを教えてください。`:`${f.k}が同業の中で${posTxt(f.pos)}ですが、どのように受け止め、何に取り組んでいますか。`;return [t,q,'理念と食い違う事実があります。理由を聞いて確かめます。']}),
+    ...hard.map(t=>[t,(HARDQ[t]||['このテーマで、最近の具体的な出来事を教えてください。'])[0],'数字で確かめにくいテーマです。出来事を聞いて確かめます。'+(HARDQ[t]?`安心できる答え：${HARDQ[t][1]}／注意が必要な答え：${HARDQ[t][2]}`:'')]),
+    ...none.map(t=>[t,`若者雇用促進法にもとづき、職場情報の提供をお願いします。特に「${(MISS[t]||['研修の有無と内容']).join('」「')}」を教えてください。`,'公表されていません。応募者が求めれば、会社は職場情報を提供する義務があります。'])];
+  el.innerHTML=`<div class="cohead"><h2>${esc(r.name)}</h2><span class="note">${esc(r.industry)}・証券コード ${esc(r.sec)}</span></div>
+  <p class="lead" style="margin:0">${esc(sumLine)}</p>
+  <div class="sum">${[['match','言行一致'],['gap','ズレ'],['none','開示なし'],['hard','面接で確認']].map(([k,n])=>`<div><b class="v-${k}">${k==='gap'?cnt('gap')+cnt('mixed'):cnt(k)}</b><span>${n}</span></div>`).join('')}</div>
+  <div class="row"><button id="cmpBtn">${inCmp?'✓ 比較に入っています':'比較に入れる'}</button></div>
 
-    <h2 id="s2">第2【言行の照合】</h2>
-    ${ts.length?`<p>言葉が掲げるテーマごとに、うそをつけない公表の事実と照らし合わせた。根拠を先に、判定をあとに記載する。</p>${ts.map((t,i)=>caseDoc(r,t,i+1,mt.includes(t),ws,ps)).join('')}`:'<p>該当事項はありません。</p>'}
+  <div class="sec"><h3>この会社が掲げた言葉</h3><span class="note">有価証券報告書 ${per((r.mvv||{}).end)}より原文のまま</span></div>
+  ${ws.length?`<div class="stack">${ws.map((w,i)=>{const p=S.picks[e+'-'+i];return `<div class="mine"><span class="note">${esc(w.kind)}</span><br><q>${esc(w.text)}</q>${p&&p.t.trim()?`<div class="ep">あなたの出来事：${esc(p.t)}</div>`:''}</div>`}).join('')}</div>`:'<p class="note">有価証券報告書の中に、理念として掲げた言葉を見つけられませんでした。</p>'}
 
-    <h2 id="s3">第3【約束の追跡】</h2>
-    ${ps.length?`<p>有価証券報告書に記載された数値目標と、各期の実績の推移は次のとおりである。約束の文と実績は、報告書の原文にあるものだけを載せている。</p>${ps.map((p,i)=>promDoc(p,i,periods)).join('')}
-    <div class="note"><div>（注）1．「記載が消えた」は、達成の報告や取り下げの説明がないまま、目標の記載がなくなったものをいう。</div><div>　　2．「遅れ・未達」は、期限を過ぎて目標に届いていないもの、または期限前でも目標までの道のりより遅れているものをいう。</div></div>`
-    :`<p>${h.built?'数値で約束した目標は見つからなかった。':'この会社の約束の追跡は、まだ作成していない。'}</p>`}
+  <div class="sec"><h3>言行の照合</h3><span class="note">言葉ごとに、それを確かめる事実を並べています</span></div>
+  ${ts.length?`<div class="stack">${ts.map(t=>themeCard(r,t,mt.includes(t),ws)).join('')}</div>`:'<p class="note">該当なし</p>'}
 
-    <h2 id="s4">第4【業界の中での位置】</h2>
-    <p>同業（${esc(r.industry)}の上場企業）の中での位置は次のとおりである。</p>
-    <p class="unit">（${per(end)}）</p>
-    <div class="tw"><table class="t"><thead><tr><th>指標</th><th>当社</th><th>同業の中央値</th><th>同業内の位置</th><th style="min-width:140px">比較（赤線＝同業の中央値）</th></tr></thead><tbody>
-    ${Object.keys(ITEMS).filter(k=>(r.bench||{})[k]).map(k=>{const b=r.bench[k];const [n,dir]=ITEMS[k];const mx=Math.max(b.value,b.avg||0)*1.2||1;const cls=b.pos==null?'':b.pos>=60?'got':b.pos<=30?'bad':'';
-      return `<tr><td class="k">${n}${dir==='down'?'<br><span style="font-size:11px">（低いほど良い）</span>':''}</td><td class="n ${cls}">${fmt(k,b.value)}</td><td class="n">${fmt(k,b.avg)}</td><td class="c">${b.pos==null?`比べる会社が少ない（${b.n}社）`:posTxt(b.pos)+`<br><span style="font-size:11px">${b.n}社中</span>`}</td>
-      <td>${b.avg!=null?`<div class="bar" role="img" aria-label="当社 ${fmt(k,b.value)}、同業の中央値 ${fmt(k,b.avg)}"><i style="width:${b.value/mx*100}%"></i><u style="left:${b.avg/mx*100}%"></u></div>`:''}</td></tr>`}).join('')||'<tr><td colspan="5">該当事項はありません。</td></tr>'}
-    </tbody></table></div>
-    <div class="note"><div>（注）1．出典：有価証券報告書「従業員の状況」「経営指標等の推移」、残業時間と有給休暇の取得率は職場情報（gBizINFO）。</div><div>　　2．同業内の位置は、同じ業種の上場企業のうち、当社より良い会社の割合から出している。同業の中央値は、同じ業種の会社を並べたときの真ん中の値（平均は一部の極端な会社に引っぱられるため使っていない）。</div></div>
+  <div class="sec"><h3>約束の追跡</h3><span class="note">有価証券報告書に書いた数値目標と、その後の実績</span></div>
+  ${ps.length?`<div class="stack">${ps.map(promiseCard).join('')}</div>`:`<p class="note">${h.built?'数値で約束した目標は見つかりませんでした。':'この会社の約束の追跡は、まだ作成していません（毎日少しずつ増えます）。'}</p>`}
 
-    <h2 id="s5">第5【面接と志望動機】</h2>
-    <h3>1【面接で確かめること】</h3>
-    ${hard.length||none.length||bad.length?'':'<p>該当事項はありません。</p>'}
-    ${[...hard.map(t=>{const [q,g,b]=HARDQ[t]||['このテーマで、最近の具体的な出来事を教えてください。','出来事が具体的に出る','言葉の繰り返しで終わる'];return [t,`<p>このテーマは、数字で確かめられる公表がない。面接や座談会で、出来事を聞いて確かめる。</p><div class="ask">「${esc(q)}」</div><p class="note">安心できる答え：${esc(g)}<br>注意が必要な答え：${esc(b)}</p><button class="copy" data-copy="${esc(q)}">質問をコピー</button>`]}),
-      ...bad.map(t=>{const f=ck[t].facts.find(f=>f.good<0);const q=f.kind==='promise'?`有価証券報告書で「${f.k.slice(0,40)}」と掲げていましたが、${PV[f.val][0]}となっています。理由と、今後の取り組みを教えてください。`:`${f.k}が同業の中で${posTxt(f.pos)}ですが、どのように受け止め、何に取り組んでいますか。`;
-        return [t,`<p>理念と食い違う事実がある。理由を聞いて確かめる。</p><div class="ask">「${esc(q)}」</div><button class="copy" data-copy="${esc(q)}">質問をコピー</button>`]}),
-      ...none.map(t=>{const req=`若者雇用促進法にもとづき、職場情報の提供をお願いします。特に「${(MISS[t]||['研修の有無と内容']).join('」「')}」を教えてください。`;
-        return [t,`<p>確かめる事実が公表されていない。若者雇用促進法では、応募者が求めれば会社は職場情報を提供する義務がある（3つの分類それぞれで1つ以上）。</p><div class="ask">${esc(req)}</div><button class="copy" data-copy="${esc(req)}">文面をコピー</button>`]})
-     ].map(([t,html],i)=>`<h4>(${i+1}) ${esc(TH[t]||t)}</h4>${html}`).join('')}
-    <h3>2【志望動機の材料】</h3>
-    ${mine.length?`<p>あなたが選んだ言葉、あなたの出来事、確かめた事実を並べる。志望動機は、この3つを自分の言葉でつないで書く。</p>
-    <div class="tw"><table class="t"><thead><tr><th>会社の言葉</th><th>あなたの出来事</th><th>確かめた事実</th></tr></thead><tbody>
-    ${mine.map(w=>{const f=w.themes.map(t=>ck[t]).filter(Boolean).flatMap(x=>x.facts).find(f=>f.good>0);const g=w.themes.map(t=>ck[t]).filter(Boolean).flatMap(x=>x.facts).find(f=>f.good<0);
-      const txt=f?(f.kind==='promise'?`約束「${f.k.slice(0,40)}」を達成（有価証券報告書）`:`${f.k} ${f.val}、同業の${posTxt(f.pos)}（${f.src}）`):g?`注意：${g.kind==='promise'?`約束「${g.k.slice(0,30)}」が${PV[g.val][0]}`:`${g.k}が同業の${posTxt(g.pos)}`}`:'数字では確かめられない（面接で確認）';
-      return `<tr><td>「${esc(w.text)}」</td><td>${esc(S.picks[w.i].t)}</td><td>${esc(txt)}</td></tr>`}).join('')}
-    </tbody></table></div>`:`<p>この会社の言葉はまだ選んでいない。<a href="#pick">理念から探す</a>で選ぶと、ここに材料が並ぶ。</p>`}
-  </article>`;
-  el.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>$(b.dataset.go).scrollIntoView({behavior:'smooth'})));
-  el.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='コピーしました'}catch(e){b.textContent='コピーできませんでした'}}));
+  <div class="sec"><h3>面接で聞くこと</h3></div>
+  ${asks.length?`<div class="stack">${asks.map(([t,q,why])=>`<div class="tcard"><div class="thead"><span class="t" style="font-size:15px">${esc(TH[t]||t)}</span>${badge(ck[t].v,false)}</div><div class="ask">${esc(q)}</div><div class="note">${esc(why)}</div><div><button class="copy" data-copy="${esc(q)}">コピー</button></div></div>`).join('')}</div>`:'<p class="note">ありません。</p>'}
+
+  <div class="sec"><h3>志望動機の材料</h3></div>
+  ${mine.length?`<div class="stack">${mine.map(w=>{const fs=w.themes.map(t=>ck[t]).filter(Boolean).flatMap(x=>x.facts);const f=fs.find(f=>f.good>0),g=fs.find(f=>f.good<0);
+      const txt=f?(f.kind==='promise'?`約束「${cut(f.k,40)}」を達成`:`${f.k} ${f.val}（同業の${posTxt(f.pos)}）`):g?`注意：${g.kind==='promise'?`約束「${cut(g.k,30)}」が${PV[g.val][0]}`:`${g.k}が同業の${posTxt(g.pos)}`}`:'数字では確かめられない（面接で確認）';
+      return `<div class="card stack" style="gap:4px"><div><span class="note">会社の言葉</span><br><b>「${esc(w.text)}」</b></div><div><span class="note">あなたの出来事</span><br>${esc(S.picks[w.i].t)}</div><div><span class="note">確かめた事実</span><br>${esc(txt)}</div></div>`}).join('')}<p class="note">この3つを、自分の言葉でつないで志望動機にします。</p></div>`
+    :`<p class="note">この会社の言葉はまだ選んでいません。<a href="#pick">1. 理念から選ぶ</a>で選ぶと、ここに材料が並びます。</p>`}
+
+  <div class="sec"><h3>同業の中での位置</h3><span class="note">${esc(r.industry)}の上場企業と比べた位置（赤線＝中央値）</span></div>
+  <div class="card bars">${Object.keys(ITEMS).filter(k=>(r.bench||{})[k]&&r.bench[k].pos!=null).map(k=>{const b=r.bench[k];const [n,dir]=ITEMS[k];
+    return `<div class="bar"><span>${n}：<b>${fmt(k,b.value)}</b>${dir==='down'?'<span class="note">（少ないほど良い）</span>':''}</span><span class="tr" role="img" aria-label="${n}は同業の${posTxt(b.pos)}"><u></u><i style="left:${b.pos}%"></i></span><span class="lab"><span>悪い</span><span>中央値 ${fmt(k,b.avg)}・${posTxt(b.pos)}（${b.n}社中）</span><span>良い</span></span></div>`}).join('')||'<p class="note" style="margin:0">比べられる数字がありません。</p>'}</div>
+
+  <details class="more" id="docBox"><summary>有価証券報告書の形で詳しく見る</summary><div id="docBody"></div></details>
+  <p class="note">最新の有価証券報告書：${per(end)}（${esc((r.latest||{}).submitted)} 提出、書類管理番号 ${esc((r.latest||{}).doc)}）。原本はEDINETで確かめられます。</p>`;
+  $('cmpBtn').addEventListener('click',()=>{if(S.cmp.includes(e))S.cmp=S.cmp.filter(x=>x!==e);else{S.cmp=[...S.cmp,e].slice(-3)}save();renderCo(e)});
+  el.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='コピーしました'}catch(err){b.textContent='コピーできませんでした'}}));
+  $('docBox').addEventListener('toggle',()=>{if($('docBox').open&&!$('docBody').innerHTML)$('docBody').innerHTML=docView(r,ws,ts,ps)},{once:false});
 }
-function caseDoc(r,t,n,mine,ws,ps){
-  const x=r.check[t];const [vn,vc]=V[x.v];
-  const head=`<h3>${n}【${esc(TH[t]||t)}】${mine?'<span class="mine">あなたが選んだ言葉</span>':''}</h3>
-    <p class="ni" style="font-size:13px">対応する言葉：${ws.filter(w=>w.themes.includes(t)).map(w=>'「'+esc(w.text)+'」').join('')}</p>`;
-  const judge=s=>`<h4>(2) 判定</h4><div class="judge" style="--c:var(${vc})"><span class="v">${vn}</span><span class="r">${esc(s)}</span></div>`;
-  if(x.v==='hard')return head+`<h4>(1) 確かめた事実</h4><p>うそをつけない公表に、このテーマを確かめられる数字はない。</p>`+judge('第5「面接と志望動機」を参照');
-  if(x.v==='none')return head+`<h4>(1) 確かめた事実</h4><p>このテーマを確かめる数字や約束を、有価証券報告書にも職場情報にも見つけられなかった。</p>`+judge('第5「面接と志望動機」を参照（提供を求める文面あり）');
-  const g=x.facts.filter(f=>f.good>0).length,b=x.facts.filter(f=>f.good<0).length;
-  return head+`<h4>(1) 確かめた事実</h4>
-    <div class="tw"><table class="t"><thead><tr><th>項目</th><th>当社</th><th>同業の中央値・判定</th><th>評価</th><th>出典・時点</th></tr></thead><tbody>
-    ${x.facts.map(f=>f.kind==='promise'?`<tr><td>約束「${esc(f.k)}」</td><td class="c">―</td><td class="c ${PV[f.val][1]}">${PV[f.val][0]}</td><td class="c">${f.good>0?'良い':f.good<0?'悪い':'―'}</td><td>${esc(f.src)}<br>${per(f.at)}</td></tr>`
-      :`<tr><td>${esc(f.k)}</td><td class="n hit">${esc(f.val)}</td><td class="c">${esc(f.avg||'―')}<br><span style="font-size:11px">${posTxt(f.pos)}</span></td><td class="c">${f.good>0?'良い':f.good<0?'悪い':'並み'}</td><td>${esc(f.src)}<br>${per(f.at)}</td></tr>`).join('')}
-    </tbody></table></div>
-    <p class="note">（注）数値は同業の上位40%以内を「良い」、下位30%以内を「悪い」とした。約束は「達成」を良い、「遅れ・未達」「記載が消えた」を悪いとした。</p>`+judge(`良い事実 ${g}件、悪い事実 ${b}件`);
+
+/* 有価証券報告書の形（折りたたみの中） */
+function docView(r,ws,ts,ps){
+  const ck=r.check||{};
+  return `<div class="doc"><p style="text-align:center;font-size:20px;letter-spacing:.3em;font-weight:700">言行照合調書</p>
+  <p style="text-align:center">【会社名】${esc(r.name)}　【業種】${esc(r.industry)}</p>
+  <h4>第1【会社の言葉】</h4>
+  <div class="tw"><table><thead><tr><th style="width:7em">区分</th><th>原文</th></tr></thead><tbody>${ws.map(w=>`<tr><td>${esc(w.kind)}</td><td>${esc(w.text)}</td></tr>`).join('')||'<tr><td colspan="2">該当事項はありません。</td></tr>'}</tbody></table></div>
+  <p>（注）出典：有価証券報告書 ${per((r.mvv||{}).end)}（書類管理番号 ${esc((r.mvv||{}).doc)}）。</p>
+  <h4>第2【言行の照合】</h4>
+  ${ts.map((t,i)=>{const x=ck[t];return `<h5>${i+1}【${esc(TH[t]||t)}】判定：${V[x.v][0]}</h5>${x.facts.length?`<div class="tw"><table><thead><tr><th>項目</th><th>当社</th><th>同業の中央値</th><th>位置</th><th>出典・時点</th></tr></thead><tbody>${x.facts.map(f=>f.kind==='promise'?`<tr><td>約束「${esc(f.k)}」</td><td colspan="3">${PV[f.val][0]}</td><td>${esc(f.src)} ${per(f.at)}</td></tr>`:`<tr><td>${esc(f.k)}</td><td class="n">${esc(f.val)}</td><td class="n">${esc(f.avg||'―')}</td><td class="n">${posTxt(f.pos)}</td><td>${esc(f.src)} ${per(f.at)}</td></tr>`).join('')}</tbody></table></div>`:'<p>確かめる事実はない。</p>'}`}).join('')||'<p>該当事項はありません。</p>'}
+  <h4>第3【約束の追跡】</h4>
+  ${ps.map((p,i)=>{const pts=(p.points||[]);return `<h5>${i+1}【${esc(p.text)}】</h5><p>初出：${per(p.first)}　期限：${p.deadline?per(p.deadline):'なし'}　目標：${p.target!=null?num(p.target)+esc(p.unit):'―'}　判定：${PV[p.verdict][0]}</p><div class="tw"><table><thead><tr>${pts.map(x=>`<th>${per(x[0])}</th>`).join('')}</tr></thead><tbody><tr>${pts.map(x=>`<td class="n">${x[1]==null?'―':num(moneyPt(p,x[1]))}</td>`).join('')}</tr></tbody></table></div>`}).join('')||'<p>該当事項はありません。</p>'}
+  <h4>第4【業界の中での位置】</h4>
+  <div class="tw"><table><thead><tr><th>指標</th><th>当社</th><th>同業の中央値</th><th>同業内の位置</th></tr></thead><tbody>${Object.keys(ITEMS).filter(k=>(r.bench||{})[k]).map(k=>{const b=r.bench[k];return `<tr><td>${ITEMS[k][0]}</td><td class="n">${fmt(k,b.value)}</td><td class="n">${fmt(k,b.avg)}</td><td class="n">${b.pos==null?`比べる会社が少ない（${b.n}社）`:posTxt(b.pos)+`（${b.n}社中）`}</td></tr>`}).join('')}</tbody></table></div>
+  <p>（注）出典：有価証券報告書、職場情報（gBizINFO）。同業の中央値は、同じ業種の会社を並べたときの真ん中の値。</p></div>`;
 }
-function promDoc(p,i,periods){
-  const pts=Object.fromEntries(p.points||[]);const cols=periods.length?periods:(p.points||[]).map(x=>x[0]);
-  return `<h3>${i+1}【${esc(p.text)}】</h3>
-  <p class="unit">初出：${per(p.first)}　期限：${p.deadline?per(p.deadline):'なし'}　目標：${p.target!=null?esc(p.target)+esc(p.unit):'―'}</p>
-  <div class="tw"><table class="t"><thead><tr><th>回次</th>${cols.map(c=>`<th>${per(c)}</th>`).join('')}<th>判定</th></tr></thead><tbody>
-  <tr><td class="k">実績</td>${cols.map(c=>`<td class="n${c===p.result?' hit':''}">${c in pts?(+pts[c]).toLocaleString():c>p.last?'記載なし':'―'}</td>`).join('')}<td class="c ${PV[p.verdict][1]}">${PV[p.verdict][0]}</td></tr>
+
+/* ── 3. 比較 ── */
+async function renderCompare(){
+  const el=$('cmpBody');
+  if(!S.cmp.length){el.innerHTML='<div class="card">まだ会社が入っていません。照合票の「比較に入れる」を押してください。</div>';return}
+  const rs=[];for(const e of S.cmp){try{rs.push([e,await rec(e)])}catch(err){}}
+  const ths=[...new Set(rs.flatMap(([,r])=>Object.keys(r.check||{})))];
+  el.innerHTML=`<div class="tw"><table class="cmp"><thead><tr><th></th>${rs.map(([e,r])=>`<th><a href="#co-${e}">${esc(r.name)}</a><br><button class="link" data-rm="${e}">外す</button></th>`).join('')}</tr></thead><tbody>
+    <tr><th scope="row">掲げた言葉</th>${rs.map(([,r])=>`<td>${((r.mvv||{}).words||[]).slice(0,3).map(w=>'「'+esc(w.text)+'」').join('<br>')||'―'}</td>`).join('')}</tr>
+    ${ths.map(t=>`<tr><th scope="row">${esc(TH[t]||t)}</th>${rs.map(([,r])=>`<td>${(r.check||{})[t]?badge(r.check[t].v):'<span class="note">掲げていない</span>'}</td>`).join('')}</tr>`).join('')}
+    <tr><th scope="row">約束の達成</th>${rs.map(([,r])=>{const ps=(r.history||{}).promises||[];const k=ps.filter(p=>p.verdict==='kept').length,b=ps.filter(p=>['late','gone'].includes(p.verdict)).length;return `<td>${ps.length?`達成 ${k}／未達 ${b}（全${ps.length}件）`:'<span class="note">未作成</span>'}</td>`}).join('')}</tr>
+    ${Object.keys(ITEMS).map(k=>`<tr><th scope="row">${ITEMS[k][0]}</th>${rs.map(([,r])=>{const b=(r.bench||{})[k];return `<td>${b?fmt(k,b.value)+(b.pos!=null?`<br><span class="note">同業の${posTxt(b.pos)}</span>`:''):'―'}</td>`}).join('')}</tr>`).join('')}
   </tbody></table></div>`;
+  el.querySelectorAll('[data-rm]').forEach(b=>b.addEventListener('click',()=>{S.cmp=S.cmp.filter(x=>x!==b.dataset.rm);save();renderCompare()}));
 }
 
-$('kinds').innerHTML=Object.values(V).map(([n,c,d])=>`<p style="margin:6px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="lb f" style="--c:var(${c})">${n}</span>${d}</p>`).join('')
-  +'<p class="sub" style="margin-top:10px">数値は同業の上位40%以内を「良い」、下位30%以内を「悪い」、約束は「達成」を良い、「遅れ・未達」「記載が消えた」を悪いとしています。</p>';
-const VIEWS=['top','pick','match','list','co','about'];
-function show(){const h=location.hash.slice(1);const v=h.startsWith('co')?'co':VIEWS.includes(h)?h:'top';
+$('kinds').innerHTML=Object.entries(V).map(([k,[n,d]])=>`<div class="row" style="gap:10px">${badge(k)}<span style="font-size:14px">${d}</span></div>`).join('');
+const VIEWS=['pick','match','co','compare','about'];
+function show(){const h=location.hash.slice(1);const v=h.startsWith('co')&&!h.startsWith('compare')?'co':VIEWS.includes(h)?h:'pick';
   for(const k of VIEWS)$('v-'+k).hidden=k!==v;
+  $('dock').hidden=v!=='pick';
   const nv=v==='match'?'pick':v;
-  document.querySelectorAll('.gnav a').forEach(a=>a.dataset.v===nv?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  ({top:renderTop,pick:renderPick,match:renderMatch,list:renderList,co:()=>renderCo(h.slice(3)),about:()=>{}})[v]();window.scrollTo(0,0)}
+  document.querySelectorAll('nav a').forEach(a=>a.dataset.v===nv?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  ({pick:renderPick,match:renderMatch,co:()=>renderCo(h.slice(3)),compare:renderCompare,about:()=>{}})[v]();window.scrollTo(0,0)}
 (async()=>{
   try{META=await getJSON('meta.json')}catch(e){BASE='demo/';$('demoBar').hidden=false;try{META=await getJSON('meta.json')}catch(e2){}}
   try{LIST=await getJSON('companies.json')}catch(e){LIST=[]}
   LIST.forEach(c=>BY[c.e]=c);
-  const inds=(META.industries||[]).map(x=>x[0]).filter(Boolean);
-  for(const id of ['fInd','lInd'])$(id).insertAdjacentHTML('beforeend',inds.map(i=>`<option>${esc(i)}</option>`).join(''));
+  $('fInd').insertAdjacentHTML('beforeend',(META.industries||[]).map(x=>x[0]).filter(Boolean).map(i=>`<option>${esc(i)}</option>`).join(''));
+  if(META.built)$('foot').insertAdjacentText('beforeend',`　データ更新：${META.built}（上場企業 ${(META.companies||0).toLocaleString()}社・理念の言葉 ${(META.words||0).toLocaleString()}件）`);
   window.addEventListener('hashchange',show);show();
 })();
 }

@@ -104,11 +104,10 @@ def judge(company_ai, periods, series):
 
 
 def _verdict(pts, target, up, deadline, first, last, latest):
-    """kept=守った / late=遅れ / gone=言わなくなった / pending=期限前 / nodata=実績の開示なし"""
+    """kept=守った / late=遅れ・未達 / pending=期限前 / nodata=実績の開示なし
+    （目標の記載が報告書から消えたかどうかでは判定しない。中期経営計画の入れ替わりなどで自然に消えるため）"""
     meets = lambda v: v >= target if up else v <= target
     if target is None or not pts:
-        if last < latest:
-            return 'gone', ''
         return ('nodata' if target is not None else 'pending'), ''
     items = sorted(pts.items())
     cur_e, cur_v = items[-1]
@@ -117,8 +116,6 @@ def _verdict(pts, target, up, deadline, first, last, latest):
         return ('kept' if meets(at[1]) else 'late'), at[0]
     if meets(cur_v):
         return 'kept', cur_e
-    if last < latest:
-        return 'gone', cur_e
     # 期限前：最初の値から期限まで一直線に進むとした場合の、今の位置と比べる
     base_e, base_v = items[0]
     if deadline and base_e < deadline and len(items) >= 2:
@@ -128,6 +125,13 @@ def _verdict(pts, target, up, deadline, first, last, latest):
         behind = cur_v < expect if up else cur_v > expect
         return ('late' if behind else 'pending'), cur_e
     return 'pending', cur_e
+
+
+def rejudge(p, latest):
+    """保存済みの約束を、今の判定のしかたで判定し直す（AIは呼ばない）。"""
+    v, res = _verdict(dict(p.get('points') or []), p.get('target'), p.get('up', True), p.get('deadline'),
+                      p.get('first'), p.get('last'), latest)
+    return {**p, 'verdict': v, 'result': res}
 
 
 def _months(a, b):

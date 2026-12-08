@@ -176,22 +176,26 @@ def main(argv=None):
     rows, inds, words = [], {}, []
     for e, r in sorted(recs.items()):
         b = pos.get(e, {})
-        old = json.dumps([r.get('bench'), r.get('check'), r.get('mvv')], sort_keys=True, ensure_ascii=False)
+        old = json.dumps([r.get('bench'), r.get('check'), r.get('mvv'), r.get('history')], sort_keys=True, ensure_ascii=False)
         r['bench'] = b
         mv = r.get('mvv') or {}
         if mv.get('words'):  # 理念ではない言葉を落とす（読み直さずに、今あるものにも当てる）
             mv['words'] = mvv.dedupe([w for w in mv['words'] if mvv.is_word(w['text'])])
             if not mv['words'] and mv.get('by') in ('ai', 'rule'):
                 mv['by'] = 'fail'  # 次の回にAIで読み直す
+        h0 = r.get('history') or {}
+        if h0.get('promises'):  # 約束の判定を、今の判定のしかたでやり直す（「記載が消えた」は使わない）
+            latest = max([p['end'] for p in h0.get('periods') or []] + [(r.get('latest') or {}).get('end', '')])
+            h0['promises'] = [promises.rejudge(p, latest) for p in h0['promises']]
         r['check'] = check.company(r)
-        if old != json.dumps([r.get('bench'), r.get('check'), r.get('mvv')], sort_keys=True, ensure_ascii=False):
+        if old != json.dumps([r.get('bench'), r.get('check'), r.get('mvv'), r.get('history')], sort_keys=True, ensure_ascii=False):
             jsave(os.path.join(cdir, e + '.json'), r)
         ws = (r.get('mvv') or {}).get('words') or []
         for i, w in enumerate(ws):
             words.append({'i': f'{e}-{i}', 'e': e, 't': w['text'], 'k': w['kind'], 'th': w['themes']})
         h = r.get('history') or {}
         ps = h.get('promises') or []
-        judged = [p for p in ps if p['verdict'] in ('kept', 'late', 'gone')]
+        judged = [p for p in ps if p['verdict'] in ('kept', 'late')]
         rows.append({
             'e': e, 'n': r['name'], 'k': r.get('kana', ''), 'i': r.get('industry', ''), 's': r.get('sec', ''),
             'm': {k: r['metrics'][k] for k in bench.ITEMS if k in r.get('metrics', {})},
