@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08",
+ "built": "2026-12-09",
  "companies": 3775,
  "tracked": 387,
  "industries": [
@@ -138,39 +138,23 @@
  ],
  "years": 5,
  "model": "gemini-flash-lite-latest",
- "words": 10195,
+ "words": 10204,
  "gbiz": false,
  "ai": {
-  "ok": 351,
-  "fail": 9,
+  "ok": 5,
+  "fail": 1,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
   "errors": [
    [
-    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (503, b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message",
-    4
-   ],
-   [
-    "AIの答えにJSONが無い",
-    1
-   ],
-   [
-    "Extra data: line 14 column 4 (char 293)",
-    1
-   ],
-   [
-    "Extra data: line 14 column 4 (char 259)",
-    1
-   ],
-   [
-    "Extra data: line 25 column 4 (char 468)",
+    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
     1
    ]
   ]
  },
  "mvv": {
-  "ai": 863,
+  "ai": 865,
   "none": 114,
-  "fail": 397,
+  "fail": 395,
   "rule": 2401
  }
 }

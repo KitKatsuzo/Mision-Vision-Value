@@ -21,13 +21,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "持続可能な社会の実現に貢献するとともに、企業価値の向上を目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人材の多様性を重要視し様々な経歴を持つキャリア人材の中途採用を積極的に行い、専門性、経験、価値観といった経験や知識のダイ",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YI7T",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "bench": {
   "salary": {
    "value": 4974000.0,
@@ -51,7 +67,39 @@
    "avg": 33.5
   }
  },
- "check": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "promise",
+     "k": "女性管理職比率を30％以上 前年比５％増（連結ベース）",
+     "p": 0,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2024-03-31",
+     "good": 0
+    },
+    {
+     "kind": "promise",
+     "k": "管理職に占める女性労働者の割合2027年３月までに30％",
+     "p": 1,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2025-03-31",
+     "good": 0
+    }
+   ]
+  }
+ },
  "history": {
   "docs_key": "S100OMO2,S100R9Y5,S100TY3E,S100W7IS,S100YI7T",
   "periods": [
