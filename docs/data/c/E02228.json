@@ -26,27 +26,64 @@
  "mvv": {
   "words": [
    {
-    "text": "情熱と革新を融合させ、人とクルマと地球のより良い未来をかたちづくる",
-    "kind": "ビジョン",
+    "text": "人間性尊重",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "技術革新",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "堅実経営",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "愛情と相互信頼をモットーに自己啓発に努めよう",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "先進技術を追求し良質廉価な製品を提供しよう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自主性をもち英知と機敏さで社会に貢献しよう",
+    "kind": "行動指針",
     "themes": [
      "challenge",
      "society"
     ]
    },
    {
-    "text": "・愛情と相互信頼をモットーに自己啓発に努めよう",
-    "kind": "行動指針",
+    "text": "情熱と革新を融合させ人とクルマと地球のより良い未来をかたちづくる",
+    "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIKX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7089134.0,
@@ -85,6 +122,64 @@
   }
  },
  "check": {
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2%",
+     "avg": "3.6%",
+     "pos": 31,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "75%",
+     "avg": "75%",
+     "pos": 50,
+     "n": 73,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16年",
+     "avg": "16.3年",
+     "pos": 44,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "709万円",
+     "avg": "630万円",
+     "pos": 82,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -102,12 +197,20 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

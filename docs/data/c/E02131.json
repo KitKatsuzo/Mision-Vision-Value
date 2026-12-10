@@ -33,17 +33,17 @@
     "text": "技術と誠意で社会に役立つ価値を創造し豊かな未来に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJMY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6856000.0,
@@ -82,25 +82,12 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "42.3%",
-     "avg": "36.6%",
-     "pos": 66,
-     "n": 78,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

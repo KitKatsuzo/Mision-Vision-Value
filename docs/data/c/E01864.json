@@ -23,13 +23,34 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "企業再生",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "再生エネルギーの普及",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "生まれたキャッシュの再投資",
+    "kind": "経営理念",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XHR9",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7417000.0,
@@ -60,5 +81,27 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-10.4%",
+     "avg": "20.4%",
+     "pos": 12,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

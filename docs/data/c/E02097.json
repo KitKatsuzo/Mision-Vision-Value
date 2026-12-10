@@ -25,10 +25,24 @@
  "mvv": {
   "words": [
    {
+    "text": "先端技術に常にチャレンジ",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "技術を通じて社会に貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "全社員に生涯教育の場を提供、仕事を通じて自己向上を図る",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "grow"
     ]
    },
    {
@@ -39,12 +53,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRF9",
   "end": "2025-12-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5157664.0,
@@ -76,6 +90,31 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-4.2%",
+     "avg": "20.4%",
+     "pos": 17,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2025-12-20",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "mixed",
    "facts": [

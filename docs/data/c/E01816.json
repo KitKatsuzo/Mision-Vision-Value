@@ -24,13 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "安全で信頼性の高い製品と質の高いサービスを提供し、より快適な社会の実現に寄与する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "新技術に挑戦するとともに、会社の発展と社員の幸福を追求する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "健全な企業活動を通じて、社会に貢献し環境との調和を図る。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YEMV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6833000.0,
@@ -68,5 +92,35 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.9%",
+     "avg": "20.4%",
+     "pos": 44,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

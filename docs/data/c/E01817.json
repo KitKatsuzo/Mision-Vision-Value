@@ -27,14 +27,45 @@
   "words": [
    {
     "text": "Creating for the Future",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "安心・安全",
-    "kind": "バリュー",
+    "text": "明日をつくろう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "誠実をもって仕事に励もう",
+    "kind": "経営理念",
     "themes": [
      "sincere"
+    ]
+   },
+   {
+    "text": "責任を自覚しお互いに協力しよう",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "良い製品をつくり社会の発展に尽くそう",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "モノ造りを通じて未来を開くイノベーションに挑戦し心豊かな社会の発展に貢献します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
     ]
    },
    {
@@ -50,29 +81,14 @@
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "共栄と調和",
-    "kind": "行動指針",
-    "themes": [
-     "team"
-    ]
-   },
-   {
-    "text": "モノ造りを通じて未来を開くイノベーションに挑戦し心豊かな社会の発展に貢献します。",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge",
-     "society"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJZD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5739384.0,

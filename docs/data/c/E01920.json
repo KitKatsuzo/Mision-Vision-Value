@@ -27,31 +27,55 @@
   "words": [
    {
     "text": "社会と共に生きる経営",
-    "kind": "バリュー",
+    "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまを大切にする経営",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
     ]
    },
    {
     "text": "堅実かつ積極的な経営",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "質実剛健の社風を大切にし、一人一人の能力を活かす経営",
-    "kind": "バリュー",
+    "kind": "経営理念",
     "themes": [
+     "diverse",
      "grow"
+    ]
+   },
+   {
+    "text": "Strong Company",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会課題の解決に貢献するSolution Company",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH4M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7525657.0,
@@ -94,9 +118,55 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.2%",
+     "avg": "27%",
+     "pos": 21,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2%",
+     "avg": "4%",
+     "pos": 20,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "72.8%",
+     "avg": "83.3%",
+     "pos": 35,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   },
   "grow": {
    "v": "none",

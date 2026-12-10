@@ -26,37 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "人間性尊重",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "NC10",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "多様な技術を駆使し、脱炭素化社会の実現に貢献する",
-    "kind": "ビジョン",
-    "themes": [
-     "diverse",
-     "society"
-    ]
-   },
-   {
-    "text": "NITTAN Challenge 10（NC10）",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "CHALLENGE・CREATION・SPEED（挑戦・創造・スピード)",
-    "kind": "パーパス",
-    "themes": [
-     "challenge",
-     "speed"
-    ]
-   },
-   {
     "text": "環境との共生のもと企業の発展を通じて社会に貢献する",
     "kind": "経営理念",
     "themes": [
@@ -64,26 +33,65 @@
     ]
    },
    {
+    "text": "品質優先に徹し、顧客の信頼に応える",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "人間性を尊重し、夢と活力のある職場を創造する",
     "kind": "経営理念",
     "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "多様な技術を駆使し、脱炭素化社会の実現に貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
      "challenge"
     ]
    },
    {
-    "text": "Ⅰアイテムの商品価値を高め、成長事業化する",
-    "kind": "ビジョン",
+    "text": "CHALLENGE・CREATION・SPEED（挑戦・創造・スピード)",
+    "kind": "その他",
     "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "グローバルな事業活動を通じて地球環境保護及び地域社会との共生を果たしていきます。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "教育に力を入れ、全社員がプロフェッショナルを目指す",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "挑戦と創造のできる人づくりに努める。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIJ0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6726921.0,
@@ -122,6 +130,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "diverse": {
    "v": "mixed",
    "facts": [
@@ -151,9 +167,34 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "20年",
+     "avg": "17.4年",
+     "pos": 86,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "673万円",
+     "avg": "686万円",
+     "pos": 45,
+     "n": 77,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   },
   "challenge": {
    "v": "avg",

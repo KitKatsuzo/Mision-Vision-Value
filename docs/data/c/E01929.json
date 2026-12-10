@@ -26,49 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "Revive",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "大きな変革をもって目指す姿を実現する",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
     "text": "人々の幸せと社会の発展を支える",
     "kind": "経営理念",
     "themes": [
-     "care",
      "society"
     ]
    },
    {
-    "text": "成果を上げやすい職場環境作り",
-    "kind": "ビジョン",
+    "text": "会社の繁栄と社員一人ひとりの人生の充実を一致させること",
+    "kind": "経営理念",
     "themes": [
-     "society"
+     "grow",
+     "care"
     ]
    },
    {
-    "text": "人事ビジョン",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "求める人財像・人財要件",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "新たな価値の創造と提供を通じて社会課題を解決する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKRT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7993595.0,
@@ -107,22 +93,13 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "20.4%",
-     "avg": "20.4%",
-     "pos": 50,
-     "n": 229,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   },
   "care": {
    "v": "match",
@@ -153,9 +130,22 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.4%",
+     "avg": "20.4%",
+     "pos": 50,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

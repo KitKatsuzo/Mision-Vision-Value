@@ -26,17 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "Value Chain Engineering",
+    "text": "Original Value Creation（オリジナルな「価値」の創造）",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Value Chain Engineering",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "バッファロー環境宣言",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGR6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6265000.0,
@@ -74,5 +92,27 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-18.6%",
+     "avg": "20.4%",
+     "pos": 9,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

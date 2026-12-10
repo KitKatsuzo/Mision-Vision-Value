@@ -26,25 +26,61 @@
  "mvv": {
   "words": [
    {
-    "text": "確かな技術と品質で 豊かな社会へ新たな価値を創造",
-    "kind": "ビジョン",
+    "text": "お客様第一の心で商品を創り",
+    "kind": "経営理念",
     "themes": [
-     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "知恵と技術で高品質を実現し",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人を大切にする明るい職場を築いて企業の繁栄と豊かな環境作りで社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
      "society"
     ]
    },
    {
-    "text": "人を大切にする明るい職場を築く",
-    "kind": "経営理念",
+    "text": "確かな技術と品質で 豊かな社会へ新たな価値を創造",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "今をもっと快適に",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "未来の子どもたちに安心と笑顔を",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自律的に学び、考え、果敢に挑戦する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9N3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7645998.0,
@@ -83,6 +119,43 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "21.7年",
+     "avg": "17.4年",
+     "pos": 97,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "765万円",
+     "avg": "686万円",
+     "pos": 78,
+     "n": 77,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -100,7 +173,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

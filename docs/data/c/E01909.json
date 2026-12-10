@@ -26,61 +26,40 @@
  "mvv": {
   "words": [
    {
-    "text": "Purpose",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "Brand Slogan",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "Values",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
     "text": "自動化技術の探求と共創を続け健やかな地球環境と豊かな未来を拓きます。",
     "kind": "パーパス",
     "themes": [
      "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "Creating Solutions Together",
+    "kind": "その他",
+    "themes": [
      "team"
     ]
    },
    {
-    "text": "C-SHIP",
-    "kind": "バリュー",
+    "text": "Technology & Solution",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "CKDグループ社員として持つべき価値観",
-    "kind": "バリュー",
+    "text": "自律ある共創型人材",
+    "kind": "その他",
     "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "より豊かな社会づくりに貢献する",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "社員、そして家族を幸せにする",
-    "kind": "ビジョン",
-    "themes": [
-     "care"
+     "grow",
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGB2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7314449.0,
@@ -123,38 +102,30 @@
    "v": "none",
    "facts": []
   },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11%",
+     "avg": "27%",
+     "pos": 32,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "team": {
    "v": "hard",
    "facts": []
   },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16.7年",
-     "avg": "15.6年",
-     "pos": 65,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "731万円",
-     "avg": "691万円",
-     "pos": 66,
-     "n": 209,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

@@ -26,22 +26,48 @@
  "mvv": {
   "words": [
    {
-    "text": "キッツ宣言",
+    "text": "ゆたかな地球環境と持続可能な未来を創造することが、社会に対して果たすべき使命である",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "Do it KITZ Way",
+    "text": "Do it True （誠実・真実）",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Do it Now （スピード・タイムリー）",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "Do it New （創造力・チャレンジ）",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "つくる未来 のこす未来 Create the Future / Preserve the Future",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XS6X",
   "end": "2025-12-31"
  },
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6534525.0,
@@ -79,5 +105,35 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "30.1%",
+     "avg": "27%",
+     "pos": 56,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

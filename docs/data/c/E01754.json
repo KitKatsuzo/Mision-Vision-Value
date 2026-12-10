@@ -28,33 +28,70 @@
    {
     "text": "暮らしを守る、電気を守る",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "人間尊重",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "diverse",
+     "care"
+    ]
    },
    {
     "text": "わが社は電気に生きる－電気とともに発展する社会と共生し、人々の暮らしに貢献する",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    },
    {
-    "text": "サステナビリティ経営",
+    "text": "環境と社会と人のために",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "社会やお客様から信頼されるプロフェッショナル人材",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "最高の品質とサービスを提供する高い技術力を身に付けた人材",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "時代の変化に対応する多様な価値観を持ち、絶えず創造と改善に努める人材",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "組織の一員としての役割を理解し、信頼と和をもって協働できる人材",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKAV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6913007.0,
@@ -96,6 +133,89 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.1%",
+     "avg": "5.1%",
+     "pos": 22,
+     "n": 190,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "77.8%",
+     "avg": "81.8%",
+     "pos": 45,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.6年",
+     "avg": "16.1年",
+     "pos": 57,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "691万円",
+     "avg": "710万円",
+     "pos": 44,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "44.7%",
+     "avg": "20.4%",
+     "pos": 82,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "team": {
    "v": "hard",

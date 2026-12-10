@@ -29,17 +29,17 @@
     "text": "我々は、常に誠意と熱意を持って、優れた技術と創造力を発揮し、豊かで快適な人間環境の実現に貢献します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI50",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6052000.0,
@@ -78,25 +78,12 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-5.7%",
-     "avg": "36.6%",
-     "pos": 3,
-     "n": 78,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -24,13 +24,33 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "社会に価値ある製品を",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Global Power Solution Partner",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "パワーエレクトロニクスと創造力で、社会を前進させる。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YFP9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5949245.0,
@@ -68,5 +88,10 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

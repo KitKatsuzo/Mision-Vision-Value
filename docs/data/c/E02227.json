@@ -25,24 +25,62 @@
  "mvv": {
   "words": [
    {
-    "text": "安永にしかできないこと グローバルニッチNo.1",
+    "text": "独創的な技術により価値ある製品を提供し、社会文化の豊かさに貢献すること",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "何か新しいことに挑戦しよう！",
-    "kind": "バリュー",
+    "text": "社会・株主・顧客・従業員など全てのステークホルダーにとって企業価値を創造し続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安永にしかできないこと グローバルニッチNo.1",
+    "kind": "経営理念",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "技術で世の中を驚かせてやろう！",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "何か新しいことに挑戦しよう！",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "個人の成長と組織の成長を両立する人的資本経営",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "地域社会への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFR1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6255434.0,
@@ -74,6 +112,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -90,6 +136,10 @@
      "good": -1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

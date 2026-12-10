@@ -26,27 +26,64 @@
  "mvv": {
   "words": [
    {
-    "text": "誠と和と意欲",
-    "kind": "経営理念",
-    "themes": [
-     "team"
-    ]
-   },
-   {
-    "text": "安全・安心なインフラを整備し、持続可能な社会の建設につながる産業の創造とイノベーションの促進に貢献する",
+    "text": "はかるを超える。限界を超える。共に持続可能な未来へ。",
     "kind": "ビジョン",
     "themes": [
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "克己心を持ち、「誠実」な取り組みにより人も組織も“日々是進化”を遂げる",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "内外に敵を作らず協力関係を育み、「和」の精神で難題を解決する",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "進取の気性に富み、ブレークスルーを生み出す「意欲」を持つ",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ステークホルダーと共に人と地球にやさしい未来をつくり続ける「志」を持つ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Advancing beyond",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは「誠と和と意欲」をもってグローバル社会の持続可能な未来づくりに貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH5E",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7838000.0,
@@ -85,10 +122,6 @@
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -108,6 +141,18 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

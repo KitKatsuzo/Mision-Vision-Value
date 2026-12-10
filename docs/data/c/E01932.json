@@ -26,17 +26,52 @@
  "mvv": {
   "words": [
    {
-    "text": "Recording Tomorrow",
+    "text": "創意と誠実を尊ぶ企業文化",
     "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "記録と再生",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "Recording Tomorrow",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人・社会・未来に貢献する企業となることを目指しています",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会を実現することを使命",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "創意と工夫を尊ぶ企業文化",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG7Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6942133.0,
@@ -74,5 +109,31 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-0.4%",
+     "avg": "20.4%",
+     "pos": 21,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

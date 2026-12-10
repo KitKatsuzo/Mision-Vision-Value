@@ -28,12 +28,16 @@
    {
     "text": "独自の製品を供給して文化の発展に貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Innovator in Electronics",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "ムラタのイノベーションで社会価値と経済価値の好循環を生み出し、豊かな社会の実現に貢献していく",
@@ -44,19 +48,39 @@
     ]
    },
    {
-    "text": "環境・社会へのインパクト",
-    "kind": "バリュー",
+    "text": "Global No.１部品メーカー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "先を読む力",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "ニーズをカタチにする力",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "価値を届ける力",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "脱炭素社会の実現",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHPY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8382000.0,

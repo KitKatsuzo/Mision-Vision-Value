@@ -31,14 +31,61 @@
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "まず実践ありき",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "技術を実践する",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "品質を実践する",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客に行動する",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会に行動する",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員に豊かさを",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "顧客第一主義に徹し最高の品質を提供する",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z35F",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6483893.0,
@@ -91,6 +138,47 @@
      "src": "有価証券報告書",
      "at": "2026-06-30",
      "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.73年",
+     "avg": "16.1年",
+     "pos": 72,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "648万円",
+     "avg": "710万円",
+     "pos": 31,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
     }
    ]
   }

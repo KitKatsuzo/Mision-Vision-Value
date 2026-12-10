@@ -29,21 +29,23 @@
     "text": "安心と快適をドライブする熱マネジメント技術のリーディングカンパニーへ",
     "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "society"
     ]
    },
    {
-    "text": "リーダーシップ教育",
-    "kind": "経営理念",
-    "themes": []
+    "text": "多様な価値観を尊重して受け入れ、違いを積極的に活かす",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUJB",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6916354.0,
@@ -82,9 +84,38 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8%",
+     "avg": "4%",
+     "pos": 83,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "75%",
+     "avg": "83.3%",
+     "pos": 38,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

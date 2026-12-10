@@ -29,22 +29,46 @@
     "text": "豊かな自然環境の保護・存続を使命とし、技術革新に努め、生産活動を通じて、広く社会に貢献する。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "独自の技術力をもって世の中に貢献する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "最先端の通信技術を追求し、お客さまを始めとする社会に必要とされる価値の創造を目指します。",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "事業活動を通じて、環境・社会課題の解決やＳＤＧｓ達成に貢献することを目指します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ステークホルダーと対話を通じた信頼関係を構築し、その要請や期待に応えることで、自らの活動を常に見直します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI6A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7252701.0,
@@ -83,6 +107,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -100,8 +128,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

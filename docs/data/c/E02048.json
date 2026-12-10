@@ -30,7 +30,7 @@
     "kind": "ビジョン",
     "themes": [
      "challenge",
-     "sincere"
+     "society"
     ]
    },
    {
@@ -49,12 +49,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHX8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5084000.0,
@@ -110,8 +110,8 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   },
   "grow": {

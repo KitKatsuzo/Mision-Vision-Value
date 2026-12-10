@@ -35,17 +35,48 @@
     "text": "システム（機器）のソリューションを提供し、顧客と共に発展する",
     "kind": "ミッション",
     "themes": [
-     "sincere",
-     "team"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会・環境・人にやさしい会社",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "当社の価値観（経営理念、経営原則）に沿った考えと行動ができる人材の育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "仕事に誇りとやり甲斐を持って働き、持てる能力を最大限に発揮し、自己成長できる人材の育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "自律的に学び、考え、創造性を発揮し、挑戦し続ける人材の育成",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDEK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8237000.0,
@@ -84,13 +115,63 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "team": {
-   "v": "hard",
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.9年",
+     "avg": "16.1年",
+     "pos": 13,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "824万円",
+     "avg": "710万円",
+     "pos": 76,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-51.9%",
+     "avg": "20.4%",
+     "pos": 3,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

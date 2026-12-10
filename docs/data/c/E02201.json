@@ -32,14 +32,47 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "コア技術・コア製品の強化",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "事業基盤の変革",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "新領域への挑戦",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "主体性・創造性・責任感・実行力を持った人材",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "持続可能な成長を通して社会に貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLAF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5845205.0,
@@ -84,6 +117,27 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7%",
+     "avg": "36.6%",
+     "pos": 10,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

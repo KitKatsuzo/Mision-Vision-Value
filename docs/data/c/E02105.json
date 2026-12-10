@@ -26,17 +26,26 @@
  "mvv": {
   "words": [
    {
+    "text": "持続可能な社会の実現と企業価値の向上",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "快適な日常",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCPI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 4941468.0,
@@ -74,5 +83,10 @@
    "avg": 36.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

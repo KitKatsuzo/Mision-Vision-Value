@@ -26,40 +26,65 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちは事業活動を通じて人の心を豊かにするとともに、持続可能な社会の実現に貢献します。",
-    "kind": "行動指針",
+    "text": "みんなで良くなろう",
+    "kind": "経営理念",
     "themes": [
      "society",
      "team"
     ]
    },
    {
-    "text": "私たちは未来の地球に役立つ安全・安心な製品づくりを極めていきます。",
-    "kind": "ビジョン",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
-    "text": "みんなで良くなろう 誠実に事に当たろう 積極的にやろう",
+    "text": "誠実に事に当たろう",
     "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "ポンプの学校",
+    "text": "積極的にやろう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "私たちは事業活動を通じて人の心を豊かにするとともに、持続可能な社会の実現に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは自ら考え、何事にも前向きに挑戦します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "未来の地球に役立つ安全・安心な製品づくりを極めていきます。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "圧倒的No.１への挑戦～世界の隅々に、唯一無二を、最速で",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL5Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7436185.0,
@@ -108,6 +133,31 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "30.8%",
+     "avg": "27%",
+     "pos": 58,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

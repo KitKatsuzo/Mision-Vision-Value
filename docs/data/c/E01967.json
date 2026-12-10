@@ -27,15 +27,25 @@
    {
     "text": "会社を永続させる",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人間性を尊重する職場づくり",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAHE",
   "end": "2026-03-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 21783259.0,
@@ -66,5 +76,69 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "54.8%",
+     "avg": "20.4%",
+     "pos": 90,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-20",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "84.7%",
+     "avg": "81.8%",
+     "pos": 59,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-03-20",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11.3年",
+     "avg": "16.1年",
+     "pos": 14,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-20",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "2,178万円",
+     "avg": "710万円",
+     "pos": 100,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-20",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

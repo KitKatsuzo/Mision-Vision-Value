@@ -26,24 +26,56 @@
  "mvv": {
   "words": [
    {
-    "text": "Ｔｈｅ Ｂｅｓｔ Ｓｕｒｖｉｖｏｒ",
+    "text": "技術を極め、顧客の高い満足と強い信頼を頂く商品を提供する。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "自分のためにチャレンジしよう。皆のために助け合おう",
+    "text": "地球環境を守り、企業責任を全うし、社業を通じて社会に貢献する。",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界を視野に高い目標に挑戦し、企業の発展と個人の成長を実現する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "Ｔｈｅ Ｂｅｓｔ Ｓｕｒｖｉｖｏｒ",
+    "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "自分のためにチャレンジしよう。皆のために助け合おう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "個人の成長＝会社の成長",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCH0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7034000.0,
@@ -82,6 +114,14 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -98,6 +138,14 @@
      "good": 0
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

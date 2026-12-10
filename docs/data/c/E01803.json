@@ -33,39 +33,59 @@
     "text": "防災事業のパイオニアとしての使命に徹し、社会の安全に貢献する",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
-    "text": "期待の先",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "社会的な重要性",
-    "kind": "バリュー",
+    "text": "研究開発からメンテナンスまでの一貫体制の下、災害から生命・財産を守るための最新・最適な防災システムを、日本全国そして世界",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "自社の強み",
-    "kind": "バリュー",
-    "themes": []
+    "text": "事業の深耕と探索",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "高い専門性を持ったキャリア採用者の積極採用",
-    "kind": "バリュー",
-    "themes": []
+    "text": "提案型人財の育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "火災被害ゼロの社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自律と挑戦を重んじた人財育成と多様性の確保",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "防災事業を通じて社会の安全に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHTN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6925273.0,
@@ -108,8 +128,25 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23.7%",
+     "avg": "20.4%",
+     "pos": 54,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

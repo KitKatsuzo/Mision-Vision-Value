@@ -26,31 +26,66 @@
  "mvv": {
   "words": [
    {
-    "text": "ローランドが実現したい未来",
+    "text": "創造の喜びを世界にひろめよう",
     "kind": "経営理念",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "組織文化",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "BIGGESTよりBESTになろう",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "従業員エンゲージメント",
+    "text": "共感を呼ぶ企業にしよう",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "次世代のユーザーと共に新たな音楽生活と音楽文化を創出し、音楽の未来を切り開く",
     "kind": "ビジョン",
     "themes": [
-     "care"
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "豊かな発想力とチャレンジ精神を備え、あるべき姿に向けて自律的に行動する人材",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "互いの個性を尊重し合うことで各人の能力を十分に発揮し、共創により相乗効果を生み出すことのできる組織",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "継続的なモニタリングにより人事施策を改善し、人と組織が成長し続ける仕組み",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XNYW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7203000.0,
@@ -89,38 +124,67 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "19年",
-     "avg": "14.2年",
-     "pos": 87,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26.1%",
+     "avg": "17.2%",
+     "pos": 64,
      "n": 110,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "720万円",
-     "avg": "573万円",
-     "pos": 76,
-     "n": 109,
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.5%",
+     "avg": "9.6%",
+     "pos": 45,
+     "n": 92,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "67%",
+     "avg": "80.5%",
+     "pos": 28,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

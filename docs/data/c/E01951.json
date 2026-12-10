@@ -26,17 +26,36 @@
  "mvv": {
   "words": [
    {
-    "text": "The IDEC Way",
+    "text": "人と機械の最適環境を創造し、世界中の人々の安全・安心・ウェルビーイングを実現すること。",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "Pioneer the new norm for a safer and sustainable world.",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "いつも、ずっと、みんなに新しい安心を",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEDS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6816000.0,
@@ -74,5 +93,56 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.2年",
+     "avg": "16.1年",
+     "pos": 31,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "682万円",
+     "avg": "710万円",
+     "pos": 40,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "3.1%",
+     "avg": "20.4%",
+     "pos": 28,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

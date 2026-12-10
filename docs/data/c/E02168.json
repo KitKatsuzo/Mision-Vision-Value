@@ -30,17 +30,46 @@
  "mvv": {
   "words": [
    {
+    "text": "感動創造企業",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "ART for Human Possibilities～人はもっと幸せになれる～",
     "kind": "ビジョン",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "企業活動を通じた国家社会への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客の期待を超える価値の創造",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "仕事をする自分に誇りが持てる企業風土の実現",
+    "kind": "経営理念",
     "themes": [
      "care"
     ]
    },
    {
-    "text": "コア事業の競争力を高め、人の可能性を拡げる新技術を獲得し、人の悦びと環境が共生する社会をヤマハ発動機らしい挑戦で実現する",
-    "kind": "ビジョン",
+    "text": "社会的責任のグローバルな遂行",
+    "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
@@ -53,37 +82,20 @@
     ]
    },
    {
-    "text": "顧客の期待を超える価値の創造",
-    "kind": "経営理念",
+    "text": "RESPECT.",
+    "kind": "行動指針",
     "themes": [
-     "challenge",
-     "sincere"
-    ]
-   },
-   {
-    "text": "仕事をする自分に誇りが持てる企業風土の実現",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "モビリティの楽しさ",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "感動創造企業",
-    "kind": "経営理念",
-    "themes": [
-     "challenge"
+     "diverse",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRTH",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8347789.0,
@@ -122,6 +134,18 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -168,17 +192,34 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.7%",
+     "avg": "3.7%",
+     "pos": 50,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "80.2%",
+     "avg": "76%",
+     "pos": 59,
+     "n": 72,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

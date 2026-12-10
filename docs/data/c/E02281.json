@@ -28,7 +28,9 @@
    {
     "text": "市民に愛され市民に貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "豊かな未来（とき）をつなぐ",
@@ -38,41 +40,34 @@
     ]
    },
    {
-    "text": "北米市場での更なる取組み強化",
+    "text": "Crafting a new tomorrow",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "ユーザー視点での価値の創出・向上を継続的に行える企業グループへ",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "業務プロセスの変革による高収益体質への転換",
-    "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "sincere"
     ]
    },
    {
-    "text": "製品・サービスの変革による新たなユーザー価値の創出",
+    "text": "社員一人一人が長期ビジョンの実現に貢献しシチズンで働くことへ誇りを感じていること",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "grow",
+     "care"
     ]
-   },
-   {
-    "text": "ロードマップに対する進捗",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGYK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7894999.0,
@@ -129,6 +124,43 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.4年",
+     "avg": "13.1年",
+     "pos": 82,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "789万円",
+     "avg": "690万円",
+     "pos": 67,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   }

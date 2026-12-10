@@ -26,20 +26,33 @@
  "mvv": {
   "words": [
    {
+    "text": "未知の可能性への挑戦",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "安全・安心・快適な環境創り",
     "kind": "ミッション",
     "themes": [
-     "society",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "豊かな地球を子孫に残す",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJBP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7487000.0,
@@ -78,12 +91,25 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "45.9%",
+     "avg": "20.4%",
+     "pos": 83,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

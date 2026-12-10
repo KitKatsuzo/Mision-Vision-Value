@@ -33,8 +33,22 @@
     "text": "和して合理主義に徹し、社業の発展を通じ、社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "society"
+    ]
+   },
+   {
+    "text": "確かな品質と技術力を磨き、社員の成長と挑戦を支え、社会に必要とされる価値を創造し続けます。",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "変化に適応し、モビリティを起点に技術と価値を進化させ、次世代産業を支えるグローバル企業となります。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
     ]
    },
    {
@@ -54,15 +68,17 @@
    {
     "text": "やり抜く組織",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLTN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6839000.0,
@@ -91,12 +107,8 @@
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
   },
   "challenge": {
@@ -115,6 +127,14 @@
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

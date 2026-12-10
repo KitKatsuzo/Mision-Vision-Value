@@ -26,22 +26,51 @@
  "mvv": {
   "words": [
    {
-    "text": "Ikegami Way",
-    "kind": "行動指針",
-    "themes": []
+    "text": "卓越した技術と匠の技で社会が求める新たな価値を創造し、持続可能な社会インフラ構築の一翼を担い、広く世の中に貢献し、社会か",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "UHL-X40",
-    "kind": "パーパス",
-    "themes": []
+    "text": "技術の向上、開発へのたゆまざる意欲と不屈の精神を支えとし、使って喜ばれる製品を作り出し、世の中に寄与してゆく。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "失敗を恐れず何事にもチャレンジする好奇心旺盛な人材",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "情熱を持って自分の仕事を最後までやり抜く責任感ある人材",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "環境の変化に応じて、柔軟な発想で行動し自分の役割を達成できる人材",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGW1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6661526.0,
@@ -79,5 +108,31 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.5%",
+     "avg": "20.4%",
+     "pos": 43,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

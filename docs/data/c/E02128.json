@@ -26,6 +26,13 @@
  "mvv": {
   "words": [
    {
+    "text": "技術をもって社会の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "人材こそが最大かつ唯一の財産である",
     "kind": "経営理念",
     "themes": [
@@ -33,35 +40,19 @@
     ]
    },
    {
-    "text": "中長期の方向性",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "世界中の人々の安心・安全、豊かな暮らしを根幹から支える",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
-   },
-   {
-    "text": "自動化・省人化",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "CO₂削減",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YENT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 10005041.0,
@@ -100,16 +91,12 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

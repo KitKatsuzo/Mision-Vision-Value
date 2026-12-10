@@ -30,44 +30,20 @@
  "mvv": {
   "words": [
    {
-    "text": "日本信号グループ理念",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "安全と信頼",
-    "kind": "ミッション",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "Realize-EV100",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "自らの成長に向けてチャレンジすること（ヒトづくり）",
     "kind": "経営理念",
     "themes": [
      "challenge",
      "grow"
     ]
-   },
-   {
-    "text": "交通インフラを支えるに相応しい人材",
-    "kind": "バリュー",
-    "themes": [
-     "grow"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAO1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8559521.0,
@@ -106,10 +82,6 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [

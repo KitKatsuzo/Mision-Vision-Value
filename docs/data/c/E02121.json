@@ -26,30 +26,47 @@
  "mvv": {
   "words": [
    {
+    "text": "社会貢献するという創業から受け継いだ精神",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "気候変動などの地球環境問題、人権の尊重、従業員の健康・労働環境や公正・適切な処遇、取引先との公正・適正な取引、自然災害等",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "わたしたちの働きで、社会のインフラを支え人々の暮らしの安全、便利な社会の実現に貢献する",
     "kind": "パーパス",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "100年継続企業 すべての点で常に業界のトップを目指します",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "できないをできる",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZA1D",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5200394.0,
@@ -92,9 +109,22 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "64.3%",
+     "avg": "15.8%",
+     "pos": 93,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -28,30 +28,24 @@
     "text": "人類社会に役立つ存在感あふれる、開かれた、独自性ある、自己実現の場である企業を目指す",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "危機を乗り越え、オリジンの未来を創ろう",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "気候変動など地球環境問題への配慮",
-    "kind": "経営理念",
-    "themes": [
-     "society"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJF6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6866000.0,
@@ -93,6 +87,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-16.9%",
+     "avg": "20.4%",
+     "pos": 10,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

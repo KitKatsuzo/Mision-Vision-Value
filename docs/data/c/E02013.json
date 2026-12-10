@@ -29,17 +29,43 @@
     "text": "社会が求めるより良きものを合理的に生産し、信頼される健全経営を展開して参画者総ての文化の高揚を計る。",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
+   },
+   {
+    "text": "進取の精神で挑戦と創造を積み重ね、常に新しいフィールドに事業活動を積極的に展開して行く",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Achieve high quality",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Sustainable development",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Technology First",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "International collaboration",
+    "kind": "経営理念",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD3Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5685872.0,
@@ -82,9 +108,22 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.1%",
+     "avg": "20.4%",
+     "pos": 32,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

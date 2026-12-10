@@ -26,51 +26,71 @@
  "mvv": {
   "words": [
    {
-    "text": "幸せを量産",
+    "text": "わたしたちは、幸せを量産する。",
     "kind": "ミッション",
     "themes": [
-     "care"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "可動性（モビリティ）を社会の可能性に変える。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "次の道を発明しよう",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "苦労する母親を少しでも楽にしたい",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "幸せの量産",
-    "kind": "ミッション",
     "themes": [
-     "care"
+     "challenge"
     ]
    },
    {
-    "text": "豊田綱領",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "もっといいクルマをつくろうよ",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "町いちばんの会社を目指そう",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自分以外の誰かのために行動しよう",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "百折不撓",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "モノづくりは人づくり",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y8NY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 10060464.0,
@@ -109,34 +129,38 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15.1年",
-     "avg": "17.4年",
-     "pos": 21,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "44.8%",
+     "avg": "36.6%",
+     "pos": 71,
      "n": 78,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,006万円",
-     "avg": "686万円",
-     "pos": 99,
-     "n": 77,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

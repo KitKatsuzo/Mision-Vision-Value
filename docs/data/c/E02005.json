@@ -29,14 +29,21 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "地域や属性の違いを建設的に受容し、「日本」の枠に束縛されない企業行動を実践する",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK63",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6830933.0,
@@ -62,6 +69,10 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
    "v": "none",
    "facts": []
   }

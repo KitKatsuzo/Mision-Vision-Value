@@ -29,33 +29,48 @@
     "text": "創造によって文化、産業に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
     "text": "変化を先んじて検知できる地位獲得",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    },
    {
     "text": "変化に迅速に対応できる仕組みの確立と運用",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "speed"
     ]
    },
    {
-    "text": "TDK Transformation",
+    "text": "独自の材料・プロセス・ソフトウェアを組み合わせた電子デバイスで、テクノロジーの進化と社会の変革を加速し、サステナブルな未",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "自己を変革し続け、世界のお客様と共に成長するNo.1パートナーになります",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD2Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 9211552.0,
@@ -94,6 +109,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -113,6 +132,10 @@
   },
   "speed": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

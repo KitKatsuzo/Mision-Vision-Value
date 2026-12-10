@@ -28,40 +28,66 @@
    {
     "text": "プレスを究めて、プレスを越える",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "卓越したプレス技術を通じて、環境に優しく、より安全な社会の実現",
     "kind": "経営理念",
     "themes": [
-     "society",
+     "society"
+    ]
+   },
+   {
+    "text": "公正で誠実な事業活動により、ステークホルダーとの信頼関係を構築",
+    "kind": "経営理念",
+    "themes": [
      "sincere"
+    ]
+   },
+   {
+    "text": "経済的価値と社会的価値の同時創出により、社会とユニプレスグループ、相互の持続的な発展を実現",
+    "kind": "経営理念",
+    "themes": [
+     "society"
     ]
    },
    {
     "text": "サステナビリティ経営の実現",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "UPSを基盤としたスマート化の推進",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "得意先品質最高評価の獲得",
-    "kind": "経営理念",
     "themes": [
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "モノづくりの心をひとつに",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "ユニプレスグループ健康宣言",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "良き企業市民",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCON",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6949000.0,
@@ -100,6 +126,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26.5%",
+     "avg": "36.6%",
+     "pos": 34,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
@@ -107,6 +150,39 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "21.2年",
+     "avg": "17.4年",
+     "pos": 92,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "695万円",
+     "avg": "686万円",
+     "pos": 54,
+     "n": 77,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

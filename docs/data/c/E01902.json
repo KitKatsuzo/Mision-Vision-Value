@@ -26,17 +26,62 @@
  "mvv": {
   "words": [
    {
+    "text": "当社グループとの間に「信頼」を築き上げていくことを企業ミッションとして",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "ROIC経営を軸に利益成長と効率向上を実現する",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "５つの主体（株主様、お客様・お取引先様、地域社会、社員・家族、地球）との信頼関係の構築を企業ミッションとしています。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "カーボンフリー製品の実現に挑戦する取り組みを通じて、５つの主体との信頼関係を構築する",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "農工一体",
-    "kind": "バリュー",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "伊那谷に太陽を",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Essential Parts of the World",
+    "kind": "ビジョン",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDTW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5923699.0,
@@ -74,5 +119,35 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.3%",
+     "avg": "20.4%",
+     "pos": 37,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

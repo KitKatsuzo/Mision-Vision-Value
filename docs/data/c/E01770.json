@@ -27,26 +27,25 @@
   "words": [
    {
     "text": "信頼度ナンバーワンKYOSAN",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "新しい価値を創造し、人々の安全・安心・快適な暮らしと社会の持続的発展に貢献します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH1N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 9286320.0,
@@ -85,27 +84,6 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "27.7%",
-     "avg": "20.4%",
-     "pos": 61,
-     "n": 229,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

@@ -29,26 +29,24 @@
     "text": "創造 貢献",
     "kind": "経営理念",
     "themes": [
+     "society",
      "challenge"
     ]
    },
    {
     "text": "驚きを身近にする力で、ひとりひとりに今日を超える歓びを。",
     "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "ズを策定しました。",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ1H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8384000.0,
@@ -87,6 +85,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [

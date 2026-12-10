@@ -26,37 +26,43 @@
  "mvv": {
   "words": [
    {
-    "text": "キャリア申告",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
     "text": "会社の永続的発展と顧客、株主、従業員、取引先、地域社会の幸福を追求する",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "安全衛生は、全ての活動において最優先",
+    "text": "人を大切にする企業",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "grow",
+     "care"
     ]
    },
    {
     "text": "公平の原則",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全衛生は、全ての活動において最優先",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y8UO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6785945.0,
@@ -95,6 +101,18 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -124,13 +142,34 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.2%",
+     "avg": "3.7%",
+     "pos": 59,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "70.7%",
+     "avg": "76%",
+     "pos": 35,
+     "n": 72,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

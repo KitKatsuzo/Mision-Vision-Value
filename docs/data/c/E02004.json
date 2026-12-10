@@ -29,22 +29,16 @@
     "text": "私たち菊水は自由で豊かな発想と行動力で“創発”し社会と共に進化します",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
-   },
-   {
-    "text": "パワーエレクトロニクス分野の評価及び測定ソリューション",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIEI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8672000.0,
@@ -85,10 +79,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

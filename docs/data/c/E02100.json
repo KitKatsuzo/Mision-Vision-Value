@@ -24,28 +24,34 @@
  "mvv": {
   "words": [
    {
-    "text": "お客さまの健康と安全を守る",
+    "text": "人と社会に安全と快適を",
     "kind": "経営理念",
     "themes": [
-     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまの健康と安全を守る",
+    "kind": "その他",
+    "themes": [
      "sincere"
     ]
    },
    {
     "text": "社会変革と多様性に応じた最適な答えを導き出す",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "diverse"
+     "diverse",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z42X",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5680000.0,
@@ -70,55 +76,13 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "9.1年",
-     "avg": "16.1年",
-     "pos": 9,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-06-30",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "568万円",
-     "avg": "710万円",
-     "pos": 12,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-06-30",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",
    "facts": []
-  },
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "11.4%",
-     "avg": "20.4%",
-     "pos": 38,
-     "n": 229,
-     "src": "有価証券報告書",
-     "at": "2026-06-30",
-     "good": 0
-    }
-   ]
   },
   "diverse": {
    "v": "none",

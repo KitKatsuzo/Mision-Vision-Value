@@ -26,11 +26,18 @@
  "mvv": {
   "words": [
    {
-    "text": "最先端テクノロジーに挑戦するお客様とイノベーションを共創する、グローバルリーダー*になる",
-    "kind": "ビジョン",
+    "text": "創造と開発",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "常に世界最高の技術に挑戦し、製品を通じて科学の進歩と社会の発展に貢献する",
+    "kind": "経営理念",
     "themes": [
      "challenge",
-     "sincere"
+     "society"
     ]
    },
    {
@@ -40,24 +47,14 @@
      "challenge",
      "sincere"
     ]
-   },
-   {
-    "text": "YOKOGUSHI 2.0",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "Evolving Growth 2.0 -A New Horizon-",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIDD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8575000.0,
@@ -112,6 +109,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

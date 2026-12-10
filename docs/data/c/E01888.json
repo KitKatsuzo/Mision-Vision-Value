@@ -29,32 +29,58 @@
     "text": "新しい発想でお客様の価値創造に貢献します。",
     "kind": "ミッション",
     "themes": [
-     "challenge",
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "環境・人類に貢献する事業ポートフォリオ変革",
-    "kind": "経営理念",
+    "text": "PlanetFlagsTM/HumanFlagsTM",
+    "kind": "その他",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "ニッチトップを生み出すイノベーションモデルの進化",
-    "kind": "経営理念",
+    "text": "三新活動",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "顧客密着",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "The Nitto Way",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "Nitto Person",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "誰もが活き活きとやりがいをもって活躍できる環境の構築",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCAR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8437000.0,
@@ -93,6 +119,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -110,13 +144,38 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "7.7%",
+     "avg": "6.3%",
+     "pos": 59,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "77.8%",
+     "avg": "85.3%",
+     "pos": 39,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

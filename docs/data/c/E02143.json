@@ -26,25 +26,36 @@
  "mvv": {
   "words": [
    {
-    "text": "ＩＳＵＺＵ ＩＤ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "地球の「運ぶ」を創造する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "相互成長イノベーションリーダーとして、一人ひとりが挑戦",
+    "text": "あなたと共に「運ぶ」の課題を解決する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "相互成長",
     "kind": "バリュー",
     "themes": [
-     "challenge",
-     "grow"
+     "grow",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFBQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8376000.0,
@@ -83,6 +94,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -100,9 +115,42 @@
     }
    ]
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.3%",
+     "avg": "3.7%",
+     "pos": 69,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "89.5%",
+     "avg": "76%",
+     "pos": 79,
+     "n": 72,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

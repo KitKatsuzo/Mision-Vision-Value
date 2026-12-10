@@ -32,27 +32,45 @@
     ]
    },
    {
+    "text": "Quality（高品質）",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Unique（ユニーク）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Innovative（革新）",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Creative（創造）",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "Kind to the Earth（地球に優しく）",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "Q・U・I・C・K",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "世界に通じる技術、営業、経営を目指したい",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZKC0",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6443273.0,
@@ -86,6 +104,27 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.5%",
+     "avg": "20.4%",
+     "pos": 40,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

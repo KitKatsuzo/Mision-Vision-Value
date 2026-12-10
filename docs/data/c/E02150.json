@@ -33,21 +33,39 @@
     "text": "人々の生活を豊かに。イノベーションをドライブし続ける。",
     "kind": "パーパス",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "性的指向・性自認",
-    "kind": "バリュー",
-    "themes": []
+    "text": "人・社会・自然にやさしいクルマづくりに努め、地域環境の保全と豊かな社会の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "働く人すべてが、その能力を十分に発揮できる会社となること",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "ダイバーシティ、エクイティ＆インクルージョン",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGCO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7538000.0,
@@ -102,6 +120,43 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.2%",
+     "avg": "3.7%",
+     "pos": 67,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "66.7%",
+     "avg": "76%",
+     "pos": 27,
+     "n": 72,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

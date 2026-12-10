@@ -34,32 +34,47 @@
    {
     "text": "人を中心としたオートメーション",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "人と社会の可能性を、技術で解き放つ。",
     "kind": "パーパス",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "人間の苦役からの解放",
-    "kind": "経営理念",
-    "themes": []
+    "text": "Engineering the Impossible",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "Engineering the Impossible",
-    "kind": "経営理念",
-    "themes": []
+    "text": "人間の苦役からの解放",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人々の安心、快適、達成感",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEE5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 9182109.0,
@@ -101,6 +116,27 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16.5%",
+     "avg": "20.4%",
+     "pos": 45,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

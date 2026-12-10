@@ -35,33 +35,56 @@
    },
    {
     "text": "安全と環境に配慮した企業活動を行う",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
      "society",
-     "sincere"
+     "care"
+    ]
+   },
+   {
+    "text": "独創性を生かして積極的に活動する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
     ]
    },
    {
     "text": "常に自己研鑽に励み、改革・改善を行う",
     "kind": "行動指針",
     "themes": [
+     "challenge",
      "grow"
+    ]
+   },
+   {
+    "text": "スピーディーかつタイムリーに行動する",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
     ]
    },
    {
     "text": "人の和を大切にし、明るい職場をつくる",
     "kind": "行動指針",
     "themes": [
-     "team"
+     "team",
+     "care"
+    ]
+   },
+   {
+    "text": "第二の創業 未来へ拓く、新たな価値創造へ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFKQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7703580.0,
@@ -108,8 +131,58 @@
    "v": "hard",
    "facts": []
   },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.8年",
+     "avg": "17.4年",
+     "pos": 84,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "770万円",
+     "avg": "686万円",
+     "pos": 79,
+     "n": 77,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "52.6%",
+     "avg": "36.6%",
+     "pos": 79,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   },
   "team": {

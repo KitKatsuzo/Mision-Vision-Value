@@ -27,15 +27,17 @@
    {
     "text": "グループ行動規準",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHRE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5582000.0,
@@ -66,5 +68,10 @@
    "avg": 15.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

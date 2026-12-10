@@ -31,27 +31,60 @@
  "mvv": {
   "words": [
    {
-    "text": "Dash 35",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "事業の遂行を通じて広く社会の発展、人類の福祉に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "One YASKAWA",
+    "text": "品質重視の考えに立ち、常に世界に誇る技術を開発、向上させる",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "経営効率の向上に努め、企業の存続と発展に必要な利益を確保する",
     "kind": "経営理念",
     "themes": []
    },
    {
-    "text": "i3-Mechatronics",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "市場志向の精神に従い、そのニーズにこたえるとともに、需要家への奉仕に徹する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "最先端のメカトロニクス技術によるイノベーション創出で、お客さまをはじめ社会への価値創造に貢献",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界中のステークホルダーとの対話と連携を通じ、公正かつ透明性の高い信頼ある経営の実現",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界共通の目標であるSDGsの達成を目指し、グローバルでの社会的課題の解決",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y69H",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8599531.0,
@@ -89,5 +122,31 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.2%",
+     "avg": "20.4%",
+     "pos": 41,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

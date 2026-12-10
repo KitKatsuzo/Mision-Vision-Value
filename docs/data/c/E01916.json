@@ -25,7 +25,7 @@
   "words": [
    {
     "text": "製品を通じて社会に貢献するとともにお客様の満足と信頼が得られる製品づくり",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
      "society",
      "sincere"
@@ -34,29 +34,31 @@
    {
     "text": "誠意、熱意、創意",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "努力一筋、全社一丸、品質一心",
-    "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "新しい価値創造への挑戦",
+    "text": "努力一筋、全社一丸、品質一心",
     "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "新しい価値創造への挑戦",
+    "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGCM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 3771000.0,
@@ -86,6 +88,10 @@
    "facts": []
   },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
    "v": "hard",
    "facts": []
   },

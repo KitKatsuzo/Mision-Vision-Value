@@ -28,27 +28,47 @@
    {
     "text": "企業は公器",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "個と組織の調和と永続",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "ありがとう創造企業に",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "エシカル（＝倫理的な、道徳上の）ソリューション カンパニー",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "エシカル ソリューションNo.1リーディングカンパニーへ",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "ありがとう創造企業",
-    "kind": "経営理念",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH7Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6729000.0,
@@ -87,6 +107,22 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [

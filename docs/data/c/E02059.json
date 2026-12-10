@@ -27,15 +27,51 @@
    {
     "text": "Life-long Ink",
     "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "創る（Creation）",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "学ぶ／教える（Learning/Teaching）",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "はたらく／楽しむ、その先へ（Work/Play & Beyond）",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "より人間らしく生きる（Well-being）",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "総合的な体験を届ける“道具屋”",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "Wacom Code of Ethics and Business Conduct",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHU2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 9852000.0,
@@ -66,5 +102,18 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

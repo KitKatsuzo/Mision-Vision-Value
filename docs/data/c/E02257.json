@@ -27,19 +27,60 @@
   "words": [
    {
     "text": "人と自然のふれあいの中で、新しい価値を創造し、健康とよろこびに貢献する。",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様に信頼され、満足していただけるサービスと製品を提供する。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業価値を高め、開かれた経営を約束する。",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "達成感と、よろこびを分かち合える、公正でいきいきとした職場づくりに努める。",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "care"
+    ]
+   },
+   {
+    "text": "社会の一員として環境を大切にし、共に繁栄することを目指す。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "和して厳しく",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "安全と健康はすべてに優先する",
+    "kind": "その他",
+    "themes": [
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XQSE",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8989000.0,
@@ -78,22 +119,17 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-14.7%",
-     "avg": "36.6%",
-     "pos": 0,
-     "n": 78,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   },
   "care": {
    "v": "mixed",

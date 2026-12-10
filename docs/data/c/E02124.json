@@ -26,16 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "Kanadevia Value",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "Forward 25",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "環境負荷をゼロにする",
     "kind": "ビジョン",
     "themes": [
@@ -46,21 +36,23 @@
     "text": "人々の幸福を最大化する",
     "kind": "ビジョン",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
-    "text": "資源の完全循環",
+    "text": "サステナブルで、安全・安心な社会の実現に貢献するソリューションパートナー",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGOR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8298285.0,
@@ -102,35 +94,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15.8年",
-     "avg": "15.6年",
-     "pos": 52,
-     "n": 210,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "830万円",
-     "avg": "691万円",
-     "pos": 86,
-     "n": 209,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   }
  }
 }

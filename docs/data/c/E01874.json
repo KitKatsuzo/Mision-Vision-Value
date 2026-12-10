@@ -31,6 +31,13 @@
   "words": [
    {
     "text": "独創的な技術を核に、新しい価値を創造し、活力とゆとりある社会の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "つなげる技術の、その先へ。",
     "kind": "ビジョン",
     "themes": [
      "challenge",
@@ -38,17 +45,42 @@
     ]
    },
    {
-    "text": "つなげる技術の、その先へ。",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "誠実に正しく、迅速に行動する。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "自ら考え行動する。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "変革を恐れず挑戦する。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "チームサクサとして活動する。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJLC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7748000.0,
@@ -87,6 +119,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -104,8 +140,16 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

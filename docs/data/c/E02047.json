@@ -26,14 +26,28 @@
  "mvv": {
   "words": [
    {
-    "text": "会社と社員の永遠の幸福",
+    "text": "世界一の技術集団として永遠の成長を目指す。",
     "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "地域に根ざした企業活動を通じ、経済社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健康宣言",
+    "kind": "その他",
     "themes": [
      "care"
     ]
    },
    {
-    "text": "健康宣言",
+    "text": "会社と社員の永遠の幸福",
     "kind": "経営理念",
     "themes": [
      "care"
@@ -42,20 +56,17 @@
    {
     "text": "人を大切にし、活躍の場を提供する",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "自己申告制度",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y0EE",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5357558.0,
@@ -94,6 +105,14 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "mixed",
    "facts": [

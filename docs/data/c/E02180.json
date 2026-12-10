@@ -27,7 +27,10 @@
    {
     "text": "For the Next Century with YAMADA PRIDE",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "堅実で公正な企業活動を通じて、お客様のニーズ、社員の喜び、株主の期待、産業と社会の発展に誠実に取り組む",
@@ -38,41 +41,41 @@
     ]
    },
    {
+    "text": "人財ビジョンを実現し、社員と会社の成長を支える",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
     "text": "お客様志向",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "行動憲章",
+    "text": "今までの固定概念を疑い、自らの殻を破り、変化を楽しみ、変革を成し遂げる",
     "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "ＣＳＲ情報",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "人財ビジョン",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "次世代を担う人財育成",
-    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様の潜在ニーズを探り、創意工夫を凝らし、お客様価値を創造し続ける",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJDP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7243594.0,
@@ -104,6 +107,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "33%",
+     "avg": "27%",
+     "pos": 63,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -133,16 +157,12 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   },
   "sincere": {
    "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
    "facts": []
   }
  }

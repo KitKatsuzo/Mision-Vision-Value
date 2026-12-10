@@ -26,30 +26,42 @@
  "mvv": {
   "words": [
    {
-    "text": "技術の進化",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "安全・安心で豊かな社会の実現に貢献",
-    "kind": "ビジョン",
+    "text": "お客様に喜ばれる商品を創造し、豊かな社会づくりに貢献する",
+    "kind": "経営理念",
     "themes": [
      "society",
      "sincere"
     ]
    },
    {
-    "text": "考動宣言",
-    "kind": "バリュー",
-    "themes": []
+    "text": "個性とチャレンジ精神を尊重し、若さと夢あふれた企業をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "社会の一員として、法と倫理を遵守し自然・地域と共生する企業をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全・安心で豊かな社会の実現に貢献",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9M2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7526286.0,
@@ -95,6 +107,52 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.3%",
+     "avg": "36.6%",
+     "pos": 44,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.1%",
+     "avg": "3.7%",
+     "pos": 21,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "96.5%",
+     "avg": "76%",
+     "pos": 83,
+     "n": 72,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

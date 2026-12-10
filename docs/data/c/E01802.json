@@ -26,36 +26,48 @@
  "mvv": {
   "words": [
    {
+    "text": "人々に安全を",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会に価値を",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業をとりまく人々に幸福を",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
     "text": "人と技術の力で世界中にLife Safetyを創造する",
     "kind": "ビジョン",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "情熱＆チャレンジ",
+    "kind": "行動指針",
+    "themes": [
      "challenge"
     ]
-   },
-   {
-    "text": "火災から人命・財産を守る",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "個人の成長を促進する会社の仕組み再整備",
-    "kind": "ビジョン",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "HOCHIKI AWARD",
-    "kind": "行動指針",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH50",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7440174.0,
@@ -94,6 +106,39 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.6年",
+     "avg": "16.1年",
+     "pos": 27,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "744万円",
+     "avg": "710万円",
+     "pos": 59,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -110,10 +155,6 @@
      "good": 1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

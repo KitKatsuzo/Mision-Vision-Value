@@ -22,13 +22,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "優秀な人材の確保・育成や、柔軟で多様な発想や価値観を持つ人材の活用による企業の活性化のためダイバーシティ経営を推進",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YKOS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8580000.0,
@@ -52,5 +61,14 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

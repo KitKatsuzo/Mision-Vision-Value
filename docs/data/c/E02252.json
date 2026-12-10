@@ -29,29 +29,38 @@
     "text": "新明和グループは、たゆまぬ技術革新で、安心な社会と快適な暮らしを支え続け、人々の幸せに貢献します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "グローバルな社会ニーズに応え、都市・輸送・環境インフラの高度化に貢献する価値共創カンパニーを目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人権尊重と社内環境整備",
+    "kind": "その他",
+    "themes": [
      "care"
     ]
    },
    {
-    "text": "意識醸成",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "人権尊重と社内環境整備",
-    "kind": "バリュー",
+    "text": "人材育成",
+    "kind": "その他",
     "themes": [
-     "society"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFNV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7819903.0,
@@ -90,22 +99,13 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "31.5%",
-     "avg": "36.6%",
-     "pos": 43,
-     "n": 78,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "care": {
    "v": "mixed",
@@ -136,7 +136,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

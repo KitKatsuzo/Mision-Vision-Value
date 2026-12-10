@@ -30,21 +30,61 @@
     "kind": "経営理念",
     "themes": [
      "challenge",
-     "diverse"
+     "sincere"
     ]
+   },
+   {
+    "text": "お客様の立場で行動する",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "全ての品質を向上する",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界的視野で行動する",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "市場は自ら創造する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "環境との調和を図る",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ＨＫＳフィロソフィー",
+    "kind": "行動指針",
+    "themes": []
    },
    {
     "text": "今までにない価値で、みんなを笑顔に。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJQ3",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6118000.0,
@@ -100,34 +140,13 @@
     }
    ]
   },
-  "diverse": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "0%",
-     "avg": "3.7%",
-     "pos": 1,
-     "n": 71,
-     "src": "有価証券報告書",
-     "at": "2026-08-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "33.3%",
-     "avg": "76%",
-     "pos": 8,
-     "n": 72,
-     "src": "有価証券報告書",
-     "at": "2026-08-31",
-     "good": -1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

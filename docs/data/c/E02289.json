@@ -26,6 +26,14 @@
  "mvv": {
   "words": [
    {
+    "text": "安全・健康",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
     "text": "環境・省エネルギー",
     "kind": "行動指針",
     "themes": [
@@ -33,33 +41,36 @@
     ]
    },
    {
-    "text": "計測で未来を測り、半導体で未来を創る",
+    "text": "計測で未来を測り、半導体で未来.を創る",
     "kind": "パーパス",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "夢のある未来",
-    "kind": "パーパス",
+    "text": "人財育成",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "grow"
     ]
    },
    {
-    "text": "チェーン分析原材料の調達から製造、販売、さらには顧客による製品の使用",
-    "kind": "バリュー",
-    "themes": [
-     "sincere"
-    ]
+    "text": "パーパス、ビジョンの浸透",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "パーパスの浸透",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEOP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8276412.0,
@@ -98,12 +109,45 @@
   }
  },
  "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.5年",
+     "avg": "13.1年",
+     "pos": 28,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "828万円",
+     "avg": "690万円",
+     "pos": 79,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

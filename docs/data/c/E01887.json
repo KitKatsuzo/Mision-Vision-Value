@@ -29,8 +29,8 @@
     "text": "社会と共に、顧客と共に、従業員と共に、成長する企業",
     "kind": "経営理念",
     "themes": [
-     "grow",
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -41,33 +41,54 @@
     ]
    },
    {
-    "text": "脱炭素社会",
+    "text": "革新的な技術によって地球環境に配慮した先進的なソリューションを生み出して持続可能な社会に貢献し、あらゆるステークホルダー",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "循環型社会",
-    "kind": "ビジョン",
+    "text": "環境配慮型製品による価値提供",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "自然共生社会",
-    "kind": "ビジョン",
+    "text": "事業活動と環境との調和",
+    "kind": "その他",
     "themes": [
      "society"
+    ]
+   },
+   {
+    "text": "多様で、働きがいのある職場づくり(ウェルビーイング)",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "持続的かつ公正・透明性が高い経営基盤の強化",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "個人の成長と組織の活性化",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHJ7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7458078.0,
@@ -106,9 +127,42 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "1.5%",
+     "avg": "5.1%",
+     "pos": 10,
+     "n": 190,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "65.2%",
+     "avg": "81.8%",
+     "pos": 25,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   },
   "care": {
    "v": "match",
@@ -139,8 +193,12 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

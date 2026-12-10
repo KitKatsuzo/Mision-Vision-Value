@@ -29,17 +29,43 @@
     "text": "安全・安心・快適なドライビング環境を創造する",
     "kind": "ミッション",
     "themes": [
-     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "ものづくりの会社として環境に配慮し",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "常に先進技術に挑戦し",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "最適のソリューションを提供することで",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "お客様と社会に喜ばれる企業を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTYP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6485796.0,
@@ -78,6 +104,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -95,8 +125,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

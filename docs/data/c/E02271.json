@@ -29,14 +29,22 @@
     "text": "信頼と創造",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "人と機械が共創する社会の中心企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    },
    {
     "text": "お客さまのニーズ、実現したいものに挑み続ける",
     "kind": "バリュー",
     "themes": [
+     "challenge",
      "sincere"
     ]
    },
@@ -44,37 +52,24 @@
     "text": "コスト、スピードに挑み続ける",
     "kind": "バリュー",
     "themes": [
+     "challenge",
      "speed"
     ]
    },
    {
     "text": "製品の精度や強靭性に挑み続ける",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "人と機械が共創する社会の中心企業",
-    "kind": "ビジョン",
-    "themes": [
-     "society",
-     "team"
-    ]
-   },
-   {
-    "text": "多様な人材と組織力の強化",
     "kind": "バリュー",
     "themes": [
-     "grow",
-     "diverse"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKBP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7989362.0,
@@ -113,6 +108,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -130,54 +133,9 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "speed": {
    "v": "hard",
    "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "8%",
-     "avg": "8.8%",
-     "pos": 41,
-     "n": 42,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "101%",
-     "avg": "87.5%",
-     "pos": 98,
-     "n": 41,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   }
  }
 }

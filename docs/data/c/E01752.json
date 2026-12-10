@@ -31,35 +31,27 @@
   "words": [
    {
     "text": "見えないものを見える化し、社会に新たな価値を生み出す",
-    "kind": "経営理念",
+    "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "Global Energy Solution Leader",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "調和・秩序",
-    "kind": "バリュー",
     "themes": [
-     "team"
+     "challenge",
+     "society"
     ]
-   },
-   {
-    "text": "との一貫性を示すべき",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGJ0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7227000.0,
@@ -102,9 +94,22 @@
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.4%",
+     "avg": "20.4%",
+     "pos": 68,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

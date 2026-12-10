@@ -33,31 +33,26 @@
     ]
    },
    {
-    "text": "人と地球の健康",
-    "kind": "経営理念",
+    "text": "コンプライアンスはすべてに優先する",
+    "kind": "行動指針",
     "themes": [
-     "care"
+     "sincere"
     ]
    },
    {
     "text": "Leadership & Diversity",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "・島津グループサステナビリティ憲章のもと、役員および従業員が共有",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "care"
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGJF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 9240736.0,
@@ -100,32 +95,36 @@
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "match",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "18.5年",
-     "avg": "13.1年",
-     "pos": 90,
-     "n": 50,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.7%",
+     "avg": "8.8%",
+     "pos": 29,
+     "n": 42,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
+     "good": -1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "924万円",
-     "avg": "690万円",
-     "pos": 83,
-     "n": 49,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "75%",
+     "avg": "87.5%",
+     "pos": 16,
+     "n": 41,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
+     "good": -1
     }
    ]
   }

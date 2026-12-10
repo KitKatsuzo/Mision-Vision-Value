@@ -26,24 +26,55 @@
  "mvv": {
   "words": [
    {
-    "text": "美しい地球を次世代へ、人と環境にやさしいモノづくりを目指して",
+    "text": "社会の信用を",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業の繁栄を",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "相互の幸福を",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "誠意と新しい技術の創造によって、価値ある商品、サービスをグローバルに提供し、顧客・株主・従業員をはじめ、全ての関わる人々",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "美しい地球を次世代へ、人と環境にやさしいモノづくりを目指して",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
     "text": "One Kasai",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YNJP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6616000.0,
@@ -84,6 +115,43 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.6年",
+     "avg": "17.4年",
+     "pos": 12,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "662万円",
+     "avg": "686万円",
+     "pos": 37,
+     "n": 77,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

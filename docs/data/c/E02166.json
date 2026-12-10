@@ -28,39 +28,49 @@
    {
     "text": "人間尊重",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "三つの喜び",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "買う喜び、売る喜び、創る喜び",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "わたしたちは、地球的視野に立ち、世界中の顧客の満足のために、質の高い商品を適正な価格で供給することに全力を尽くす",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
     "text": "The Power of Dreams",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "商品・サービスの多様性・独自性",
-    "kind": "バリュー",
+    "kind": "ビジョン",
     "themes": [
-     "diverse"
+     "challenge"
     ]
-   },
-   {
-    "text": "Hondaフィロソフィー",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDD9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 9326000.0,
@@ -99,10 +109,6 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "diverse": {
    "v": "match",
    "facts": [
@@ -126,6 +132,31 @@
      "avg": "76%",
      "pos": 99,
      "n": 72,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "49.8%",
+     "avg": "36.6%",
+     "pos": 77,
+     "n": 78,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1

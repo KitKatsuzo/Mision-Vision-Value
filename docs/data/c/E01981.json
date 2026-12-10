@@ -27,30 +27,46 @@
    {
     "text": "小さくともキラリと輝く存在感のある世界№1の企業へ",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "持続的経営",
+    "text": "世界的な視野に立ち",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "ＮＩＴＴＯＫＵ行動憲章",
-    "kind": "バリュー",
-    "themes": []
+    "text": "グローバルな視点をもって社会と環境、市場をみつめユーザーの期待を創造し",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "ＮＩＴＴＯＫＵコンプライアンスマニュアル",
-    "kind": "バリュー",
-    "themes": []
+    "text": "ユーザーの潜在的価値を顕在化させ最高の技術を提供する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "探索・深化の継続によって技術を磨き潜在的価値を具現化する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKQX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6576375.0,
@@ -81,5 +97,31 @@
    "avg": 27.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "50.8%",
+     "avg": "27%",
+     "pos": 81,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

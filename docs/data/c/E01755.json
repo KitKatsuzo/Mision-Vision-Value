@@ -26,41 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "企業は社会の公器",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "われわれの働きで われわれの生活を向上し よりよい社会をつくりましょう",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "事業を通じて社会価値を創出し、社会の発展に貢献し続けること",
+    "kind": "パーパス",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "経営のスタンス",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "ビジネスと人権に関する指導原則（UNGP）",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "GEMBA DX企業",
+    "text": "人が活きるオートメーションで、ソーシャルニーズを創造し続ける",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG81",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8882000.0,
@@ -102,6 +96,27 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "0.6%",
+     "avg": "20.4%",
+     "pos": 23,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

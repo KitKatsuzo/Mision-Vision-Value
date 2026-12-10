@@ -27,52 +27,68 @@
    {
     "text": "感動と快適さを提供する商品の開発",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "相互信頼を通じた豊かな関係づくり",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "快活な職場づくりへの参画と社会の発展への寄与",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自己の成長と豊かな生活の実現",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様満足№１のその先へ ～燕三条発のイノベーションで、世界中の人々に持続可能な幸せを提供するブランドになる～",
+    "kind": "ビジョン",
     "themes": [
      "society",
      "sincere"
     ]
    },
    {
-    "text": "お客様満足№１",
-    "kind": "ビジョン",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "お客様満足№1",
-    "kind": "ビジョン",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "持続可能な幸せ",
+    "text": "感動と快適さの提供により、人々の「持続可能な幸せ」を創造する",
     "kind": "パーパス",
     "themes": [
-     "care",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "燕三条地域特性を活かした付加価値創造により、地域経済成長を牽引する",
+    "kind": "パーパス",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "お客様満足No.１を実現する感動メーカー",
-    "kind": "ビジョン",
+    "text": "グローバル視点で活動し、国内外の社会課題を解決する",
+    "kind": "パーパス",
     "themes": [
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6EN",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5438000.0,
@@ -111,42 +127,17 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "23.1年",
-     "avg": "16.1年",
-     "pos": 96,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "544万円",
-     "avg": "710万円",
-     "pos": 9,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

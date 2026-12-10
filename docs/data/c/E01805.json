@@ -35,20 +35,31 @@
    {
     "text": "CREATIVE CONNECTIVITY －Challenge, Creativity, Solutions",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "良い部品は良いセットを作る",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "あらゆるニーズを実現する“ものづくり力”で、次の100年に貢献する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFRH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7065919.0,
@@ -89,6 +100,27 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-0.1%",
+     "avg": "20.4%",
+     "pos": 22,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

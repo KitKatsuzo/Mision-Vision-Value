@@ -25,13 +25,6 @@
  "mvv": {
   "words": [
    {
-    "text": "社会の繁栄に貢献する",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "顧客のニーズに応える",
     "kind": "経営理念",
     "themes": [
@@ -44,14 +37,28 @@
     "themes": [
      "care"
     ]
+   },
+   {
+    "text": "企業の安定成長をはかる",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "社会の繁栄に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU5A",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 4903465.0,
@@ -83,10 +90,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
@@ -119,6 +122,14 @@
      "good": -1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

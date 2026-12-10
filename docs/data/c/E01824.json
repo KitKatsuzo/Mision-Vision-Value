@@ -26,6 +26,13 @@
  "mvv": {
   "words": [
    {
+    "text": "おもしろ科学で より大きく より社会的に",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "従業員の幸福",
     "kind": "経営理念",
     "themes": [
@@ -36,16 +43,16 @@
     "text": "人と組織の未来をつくる",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHU5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6616000.0,
@@ -84,6 +91,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "avg",
    "facts": [
@@ -113,7 +124,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

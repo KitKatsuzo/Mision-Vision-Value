@@ -26,40 +26,63 @@
  "mvv": {
   "words": [
    {
-    "text": "Purpose（存在意義）",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "Principles（行動原則）",
+    "text": "Orchestrating a brighter world",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "Code of Values（行動基準）",
-    "kind": "バリュー",
-    "themes": []
+    "text": "常にゆるぎないインテグリティと人権の尊重",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "Code of Conduct（行動規範）",
-    "kind": "バリュー",
-    "themes": []
+    "text": "あくなきイノベーションの追求",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "Empower Humanity ～世界に革新と安心を届ける",
     "kind": "ビジョン",
     "themes": [
      "challenge",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "Innovation",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Well-being",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "Resilience",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBFV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 9939349.0,
@@ -98,6 +121,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -115,9 +146,34 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.3年",
+     "avg": "16.1年",
+     "pos": 66,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "994万円",
+     "avg": "710万円",
+     "pos": 93,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

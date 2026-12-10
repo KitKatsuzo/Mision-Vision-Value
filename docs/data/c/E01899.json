@@ -26,9 +26,26 @@
  "mvv": {
   "words": [
    {
-    "text": "∫IΣS（シムス）",
+    "text": "我々は人間性を尊重し、環境を大切にする無駄のない物づくりにより、お客様に満足を提供し、社業の発展を通して社会に貢献します",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安心安全で快適な社会の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な地球環境の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "挑戦する社風への変革",
@@ -38,46 +55,35 @@
     ]
    },
    {
-    "text": "安心・安全で快適な社会の実現",
-    "kind": "ミッション",
+    "text": "企業価値向上に向け 融合からシナジーへ",
+    "kind": "その他",
     "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
-    "text": "持続可能な地球環境の実現",
-    "kind": "ミッション",
-    "themes": [
-     "society"
+     "team"
     ]
    },
    {
     "text": "人間性の尊重",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "環境を大切にする無駄のない物づくり",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "care",
+     "diverse"
     ]
    },
    {
-    "text": "脱炭素社会実現への貢献",
-    "kind": "経営理念",
+    "text": "挑戦する意欲と行動を評価し、挑戦する社員を育成・サポートする会社",
+    "kind": "ビジョン",
     "themes": [
-     "society"
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKEP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6407907.0,
@@ -116,6 +122,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -133,12 +147,70 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.2年",
+     "avg": "16.1年",
+     "pos": 17,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "641万円",
+     "avg": "710万円",
+     "pos": 28,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.7%",
+     "avg": "5.1%",
+     "pos": 44,
+     "n": 190,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "28.6%",
+     "avg": "81.8%",
+     "pos": 3,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

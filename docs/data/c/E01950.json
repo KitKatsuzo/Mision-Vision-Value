@@ -28,35 +28,36 @@
    {
     "text": "先端技術を先端で支える",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "The Advantest Way",
-    "kind": "経営理念",
-    "themes": []
+    "text": "半導体バリューチェーンで最も信頼され、最も価値あるテスト・ソリューション・カンパニーへ",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "INTEGRITY",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "本質を究める",
     "kind": "行動指針",
     "themes": []
-   },
-   {
-    "text": "行動基準",
-    "kind": "行動指針",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKTA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 10977033.0,
@@ -94,5 +95,14 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

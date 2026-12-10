@@ -28,51 +28,46 @@
    {
     "text": "Go Far Beyond！ ～枠を壊し冒険へ出かけよう！～",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "テクノロジーでイノベーションを起こし、人と環境が “調和”した豊かな地球社会の実現",
-    "kind": "パーパス",
     "themes": [
-     "challenge",
-     "society"
+     "challenge"
     ]
    },
    {
-    "text": "地球と人が豊かに共存できる世界",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "イノベーション人財育成",
-    "kind": "ビジョン",
+    "text": "自らの限界を壊し、ワクワクする仕事をしよう！",
+    "kind": "その他",
     "themes": [
      "challenge",
      "grow"
     ]
    },
    {
-    "text": "デジタル人財育成",
-    "kind": "ビジョン",
+    "text": "組織・風土の壁を壊し、常に変革を起こそう！",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "challenge"
+    ]
+   },
+   {
+    "text": "常識・既成概念を壊し、世界をあっと驚かせよう！",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    },
    {
     "text": "人と環境が調和した豊かな地球社会の実現へ貢献",
     "kind": "パーパス",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGX6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7012793.0,
@@ -128,16 +123,12 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

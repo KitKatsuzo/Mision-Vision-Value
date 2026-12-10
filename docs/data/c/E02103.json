@@ -29,17 +29,39 @@
     "text": "お客様と株主の期待に応え、従業員に幸せを与え、社会に貢献する、常に世界一のシリコンウェーハメーカーを目指す",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
+   },
+   {
+    "text": "技術で世界一の会社",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "景気下降局面でも安定して収益をあげる会社",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "従業員が活き活きとした利益マインドの高い会社",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "海外市場に強い会社の実現",
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRR5",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6411907.0,
@@ -78,6 +100,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -106,10 +136,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

@@ -29,29 +29,48 @@
     "text": "人の心を尊重し、豊かな価値を創り、社会貢献に努める",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客価値を創造する100年企業",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、社会やお客様の期待を超える“つなげる”を実現します",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "社会やお客様の期待を超える“つなげる”で、成長を続ける企業",
-    "kind": "パーパス",
+    "kind": "ビジョン",
     "themes": [
      "grow",
      "society"
     ]
    },
    {
-    "text": "コンプライアンス最優先",
-    "kind": "経営理念",
-    "themes": []
+    "text": "社会、環境、品質を重視し、社員とステークホルダーが“わくわく”する企業",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z57M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6999000.0,
@@ -94,9 +113,42 @@
    "v": "none",
    "facts": []
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11.4年",
+     "avg": "16.1年",
+     "pos": 15,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "700万円",
+     "avg": "710万円",
+     "pos": 48,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

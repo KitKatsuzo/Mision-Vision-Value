@@ -27,41 +27,70 @@
   "words": [
    {
     "text": "物と心が共に豊かな理想の社会",
-    "kind": "ミッション",
+    "kind": "パーパス",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    },
    {
     "text": "物心一如の繁栄",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "サステナビリティ経営",
-    "kind": "ミッション",
-    "themes": []
+    "text": "地球環境問題の解決への貢献",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会とくらしのウェルビーイング",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "責任あるAIの最大活用",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "多様な人材・組織のポテンシャルの最大発揮",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    },
    {
     "text": "Panasonic GREEN IMPACT",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "企業は社会の公器である",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YETA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 9880585.0,
@@ -104,7 +133,61 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.9%",
+     "avg": "20.4%",
+     "pos": 36,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "14.2%",
+     "avg": "5.1%",
+     "pos": 96,
+     "n": 190,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "84%",
+     "avg": "81.8%",
+     "pos": 58,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
    "v": "hard",
    "facts": []
   }

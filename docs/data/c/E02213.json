@@ -26,24 +26,24 @@
  "mvv": {
   "words": [
    {
+    "text": "モビリティの可能性を追求し、活力ある社会をつくります",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "MMC WAY",
     "kind": "行動指針",
     "themes": []
-   },
-   {
-    "text": "人材育成・組織管理",
-    "kind": "行動指針",
-    "themes": [
-     "grow"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCMC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7895000.0,
@@ -82,7 +82,7 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   }

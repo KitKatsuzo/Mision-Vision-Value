@@ -25,32 +25,56 @@
  "mvv": {
   "words": [
    {
-    "text": "Vision",
-    "kind": "バリュー",
-    "themes": []
+    "text": "洗練された製品・サービスの創造を通じ、世の中の革新に貢献しよう",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "Values",
-    "kind": "バリュー",
-    "themes": []
+    "text": "先端テクノロジー企業として、グローバルに活躍することを目指そう",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "Mission：洗練された製品",
-    "kind": "経営理念",
-    "themes": []
+    "text": "顧客の満足を第一としよう",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "チェーンの維持",
+    "text": "プロフェッショナルとして挑戦することを楽しもう",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "多様性を尊重し、仲間と、より大きな事を為そう",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "スピードを上げよう",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC4Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 10480000.0,
@@ -81,5 +105,56 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.4%",
+     "avg": "20.4%",
+     "pos": 76,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "81.8%",
+     "pos": 86,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

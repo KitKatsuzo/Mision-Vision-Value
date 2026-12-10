@@ -29,21 +29,25 @@
     "text": "心が動く、未来を創る -Next Solution, Next Smile.-",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "Next35",
-    "kind": "パーパス",
-    "themes": []
+    "text": "改革を実現し、常に『進化』し続ける集団の形成",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH4P",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5243607.0,
@@ -83,6 +87,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "47.6%",
+     "avg": "36.6%",
+     "pos": 75,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

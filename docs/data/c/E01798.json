@@ -34,41 +34,61 @@
     ]
    },
    {
-    "text": "誠実な人間性",
+    "text": "地球環境保全と豊かで人にやさしい社会環境の実現に貢献します",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "電気化学センサ技術を用いて環境に貢献する企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "すべてのステークホルダーとの共存共栄を図ります",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "六方よし",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実な人間性",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "豊かな創造性",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
-     "challenge",
-     "society"
+     "grow"
     ]
    },
    {
     "text": "旺盛なチャレンジ精神",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
-   },
-   {
-    "text": "地球環境保全",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFF9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6231082.0,
@@ -129,6 +149,10 @@
    "facts": []
   },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

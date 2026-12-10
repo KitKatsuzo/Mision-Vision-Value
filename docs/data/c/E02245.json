@@ -29,29 +29,33 @@
     "text": "個々の質を高め、お客様に喜ばれる価値を創造・提供します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "sincere"
+     "grow",
+     "society"
     ]
    },
    {
     "text": "Innovation for Access",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "Smart Access Lifeを創造する ～暮らしのそばに、いつも・・・アルファ～",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGLQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6218252.0,
@@ -90,6 +94,14 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [

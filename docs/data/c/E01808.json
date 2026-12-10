@@ -29,16 +29,25 @@
     "text": "人と技術で、いい会社をつくり、いい社会につなげる。",
     "kind": "パーパス",
     "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "進化永続企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI9J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 8157992.0,
@@ -80,6 +89,27 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.8%",
+     "avg": "20.4%",
+     "pos": 71,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

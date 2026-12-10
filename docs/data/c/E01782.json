@@ -26,29 +26,67 @@
  "mvv": {
   "words": [
    {
-    "text": "さぁ、NOBLEと実現しよう Together, we make good sense.",
+    "text": "電子部品の製造とサービスを通じて世界のお客様に満足して頂ける仕事をいつも提供し続けることにより、豊かな社会の実現に貢献す",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "さぁ、NOBLEと実現しよう Together, we make good sense.",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "抵抗器のNOBLEから新生NOBLEへの深化と進化",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "豊かな社会の実現への貢献",
+    "text": "Change",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Challenge",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Communicate",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "創造力と挑戦する精神",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Human Oriented Technology",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDZX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6188000.0,
@@ -89,6 +127,31 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "14.2%",
+     "avg": "20.4%",
+     "pos": 42,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

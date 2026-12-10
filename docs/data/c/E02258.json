@@ -26,16 +26,10 @@
  "mvv": {
   "words": [
    {
-    "text": "ソリューション製造業としての地位を確立",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "常に技術と品質の向上に努め創造と革新に挑戦する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "sincere"
+     "challenge"
     ]
    },
    {
@@ -47,20 +41,49 @@
     ]
    },
    {
+    "text": "自然と調和し国際社会と共生する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "お客様を大切にし株主・取引先との相互繁栄をはかり従業員の福祉向上を目指す",
     "kind": "経営理念",
     "themes": [
      "care",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "人と暮らしの幸せのために技術ができること、技術者ができること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "モノづくりへのこだわりで世の中の課題をカタチに変える",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ソリューション製造業としての地位を確立",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y8QF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5813000.0,

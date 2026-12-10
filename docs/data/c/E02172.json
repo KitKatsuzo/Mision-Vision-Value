@@ -34,24 +34,39 @@
    },
    {
     "text": "つくる まもる ひらく",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "企業特性や組織能力を活かした事業展開を行い、すべてのステークホルダーから信頼され、安心して任せていただける企業となる",
     "kind": "ビジョン",
     "themes": [
-     "grow",
      "sincere"
+    ]
+   },
+   {
+    "text": "競争力の強化",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "企業特性を活かせる成長分野への挑戦",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLLZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6112643.0,
@@ -94,9 +109,22 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28%",
+     "avg": "36.6%",
+     "pos": 35,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   },
   "sincere": {
    "v": "hard",

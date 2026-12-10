@@ -29,17 +29,46 @@
     "text": "信頼・創造・奉仕",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
      "sincere"
     ]
+   },
+   {
+    "text": "人と地球にやさしい明日をつくる",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "はかる技術とつなぐ技術でサステナブルな社会づくりに貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "市場、事業領域の拡大",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "基盤事業の競争力強化",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "企業価値の向上",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF4W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6089000.0,
@@ -78,22 +107,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "27.2%",
-     "avg": "32.2%",
-     "pos": 41,
-     "n": 50,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

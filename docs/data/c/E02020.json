@@ -25,52 +25,61 @@
   "words": [
    {
     "text": "基本の徹底",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "変化への挑戦",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "ものづくり",
+    "text": "価値創造で未来の安全と安心をカタチに",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の期待を超える「ものづくり」のベストパートナー",
     "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Fenwal WAY",
+    "kind": "バリュー",
     "themes": []
    },
    {
     "text": "品質と信頼",
-    "kind": "行動指針",
+    "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "探求と挑戦",
-    "kind": "行動指針",
+    "kind": "バリュー",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "挨拶と感謝",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "Fenwal",
     "kind": "バリュー",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU9W",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6042747.0,
@@ -111,6 +120,10 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

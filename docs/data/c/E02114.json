@@ -30,17 +30,42 @@
  "mvv": {
   "words": [
    {
-    "text": "開発型企業",
+    "text": "独自技術を保有し、自社ブランド製品を世界に供給する「開発型企業」を目指します。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "顧客に満足いただける製品を素早く提供する小回りの利いた会社を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "市場に常に「新しさと違い」を提供するイノベーターを目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "各人が持っている個性・能力を力一杯発揮できる企業風土を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCRC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7661204.0,
@@ -78,5 +103,64 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.7%",
+     "avg": "20.4%",
+     "pos": 79,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.8%",
+     "avg": "5.1%",
+     "pos": 46,
+     "n": 190,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "88%",
+     "avg": "81.8%",
+     "pos": 64,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

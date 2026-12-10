@@ -26,52 +26,59 @@
  "mvv": {
   "words": [
    {
+    "text": "会社存立の原点は社会の役に立つことである",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営は創造である",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "社員の幸福は会社の発展と共にある",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "team"
+     "care"
     ]
    },
    {
     "text": "未来に向かう",
     "kind": "行動指針",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
     "text": "最良に挑む",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "独創を貫く",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "率直を好む",
     "kind": "行動指針",
     "themes": []
-   },
-   {
-    "text": "事業ビジョン",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "人財・企業風土ビジョン",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y3Q6",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7523120.0,
@@ -110,6 +117,27 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "65.9%",
+     "avg": "20.4%",
+     "pos": 93,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -138,14 +166,6 @@
      "good": 1
     }
    ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

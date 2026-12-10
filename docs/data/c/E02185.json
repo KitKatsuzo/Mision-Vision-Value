@@ -25,34 +25,50 @@
  "mvv": {
   "words": [
    {
-    "text": "ワクワクする会社になろう！",
+    "text": "常に新たな価値を生みだしお客様の感動を創造します。",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "人間性尊重",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "感動と感謝",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "持続的成長",
-    "kind": "行動指針",
     "themes": [
-     "grow"
+     "sincere"
     ]
+   },
+   {
+    "text": "革新的なものづくりを通じて社会の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ダントツものづくりのグローバル企業",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "新規事業を創出し大変革に対応できる企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "地域貢献活動を通じ地域に愛される企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ワクワクする会社になろう！",
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLLM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6147000.0,
@@ -84,9 +100,30 @@
   }
  },
  "check": {
-  "grow": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "29.4%",
+     "avg": "5.3%",
+     "pos": 97,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

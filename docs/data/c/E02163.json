@@ -26,47 +26,64 @@
  "mvv": {
   "words": [
    {
-    "text": "PURPOSE",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "PROMISE",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "VALUES",
+    "text": "前向きに今日を生きる人の輪を広げる",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "走る歓び",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "いきいきとする体験をお届けする",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人の頭、身体、心を活性化する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "コミュニティと共に",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "team"
+    ]
    },
    {
     "text": "ひと中心",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
    },
    {
-    "text": "魂動デザイン",
+    "text": "飽くなき挑戦",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "チェーン全体を見直し、最適な車体構造開発を短期間で実現いたしました。",
+    "text": "おもてなしの心",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDZ1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7112000.0,
@@ -104,5 +121,64 @@
    "avg": 36.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.8%",
+     "avg": "3.7%",
+     "pos": 76,
+     "n": 71,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "67.1%",
+     "avg": "76%",
+     "pos": 30,
+     "n": 72,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "57.6%",
+     "avg": "36.6%",
+     "pos": 84,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

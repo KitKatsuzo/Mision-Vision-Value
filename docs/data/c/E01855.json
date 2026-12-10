@@ -26,6 +26,29 @@
  "mvv": {
   "words": [
    {
+    "text": "優れた技術と誠意をもって社会に貢献しよう",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "創造力と行動力を発揮し社業を発展させよう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "心のふれあいを大切に働きがいのある職場をつくろう",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
     "text": "技術を磨き、未来を創る",
     "kind": "パーパス",
     "themes": [
@@ -33,19 +56,19 @@
     ]
    },
    {
-    "text": "社会インフラ建設への永続的貢献",
-    "kind": "パーパス",
+    "text": "人を大切にする企業",
+    "kind": "その他",
     "themes": [
-     "society"
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH4H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6651711.0,
@@ -86,6 +109,60 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.5%",
+     "avg": "27.6%",
+     "pos": 35,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "21.7年",
+     "avg": "15.6年",
+     "pos": 99,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "665万円",
+     "avg": "812万円",
+     "pos": 23,
+     "n": 147,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

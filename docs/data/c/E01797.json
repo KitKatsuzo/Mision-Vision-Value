@@ -32,7 +32,7 @@
   "words": [
    {
     "text": "未来社会に音で貢献する",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
@@ -41,21 +41,21 @@
     "text": "音に関わる製品やソリューションを通して世界中に豊かで快適な空間・楽しさ・喜び・安心安全を提供する",
     "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "society"
     ]
    },
    {
-    "text": "強い意志",
-    "kind": "ビジョン",
+    "text": "世界一の『音響』ソリューションパートナー",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJIM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7438263.0,
@@ -96,10 +96,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

@@ -26,27 +26,58 @@
  "mvv": {
   "words": [
    {
-    "text": "Make CX Amazing ～未知の顧客体験を世界に～",
-    "kind": "ビジョン",
+    "text": "三者が共に利益と満足を得るビジネスを構築してまいります。",
+    "kind": "その他",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "イノベーションによる新しい価値づくりを通じ、これからも一貫して持続的な成長を果たしてまいります",
+    "text": "既存の枠にとらわれない自由な発想で社会に新たな価値を提供してまいります。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Make CX Amazing ～未知の顧客体験を世界に～",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "イノベーションによる新しい価値づくりを通じ、これからも一貫して持続的な成長を果たしてまいります。",
     "kind": "経営理念",
     "themes": [
      "challenge",
-     "grow"
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会の実現とグループの成長を目指します。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "イノベーションを経営理念に新しい価値を創造し続ける。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGWC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 9375000.0,
@@ -85,6 +116,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

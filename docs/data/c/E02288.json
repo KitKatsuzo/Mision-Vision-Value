@@ -29,23 +29,41 @@
     "text": "人と技術をつなぎ、未来をひらく",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "思考展開",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
     ]
    },
    {
     "text": "Be a Solution Creator －共に歩む人たちと、世界が求める存在に－",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "team"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ソリューションクリエーターとして一人ひとりの成長と競争力の強化によりさらなるプレゼンス向上",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK9N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 10802000.0,
@@ -88,7 +106,28 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "47.1%",
+     "avg": "20.4%",
+     "pos": 84,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
    "v": "hard",
    "facts": []
   }

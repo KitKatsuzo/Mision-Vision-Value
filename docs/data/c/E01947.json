@@ -30,7 +30,7 @@
     "kind": "経営理念",
     "themes": [
      "society",
-     "team"
+     "sincere"
     ]
    },
    {
@@ -45,41 +45,42 @@
     "text": "独自のアナログコア技術で、社員・顧客・社会にとってのMaximum Excellenceを創造する",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "Within, the Future",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "（技術価値）、Customer",
+    "text": "Technological Value (技術価値)",
     "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "（顧客価値）、Social",
+    "text": "Customer Value (顧客価値)",
     "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "（社会価値）の３点とします。",
+    "text": "Social Value (社会価値)",
     "kind": "バリュー",
     "themes": [
+     "challenge",
      "society"
     ]
+   },
+   {
+    "text": "Within, the Future",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJH7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7696374.0,
@@ -122,7 +123,7 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   },
@@ -142,39 +143,6 @@
      "good": -1
     }
    ]
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "18.82年",
-     "avg": "16.1年",
-     "pos": 80,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "770万円",
-     "avg": "710万円",
-     "pos": 65,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

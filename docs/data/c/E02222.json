@@ -26,32 +26,43 @@
  "mvv": {
   "words": [
    {
-    "text": "尊重 信頼 挑戦",
+    "text": "世界に貢献する企業に向かって『尊重 信頼 挑戦』そこから生まれる夢の実現",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "sincere"
-    ]
-   },
-   {
-    "text": "Be a Value Creator(価値創造者になる)",
-    "kind": "経営理念",
-    "themes": [
+     "society",
      "challenge"
     ]
    },
    {
-    "text": "Exceed expectations(期待を超える)",
-    "kind": "経営理念",
-    "themes": []
+    "text": "Be a Value Creator",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Exceed expectations",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "世界に貢献する企業になる",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFUA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7325206.0,
@@ -90,6 +101,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -108,6 +123,10 @@
    ]
   },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
    "v": "hard",
    "facts": []
   }

@@ -24,13 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Ｐｕｒｐｏｓｅ",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Ｖｉｓｉｏｎ",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "Ｖａｌｕｅ",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "ＯＫＩ Ｓｐｉｒｉｔ",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YFGL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 7802144.0,
@@ -68,5 +91,10 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -25,20 +25,41 @@
  "mvv": {
   "words": [
    {
+    "text": "会社をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自然と調和した資源の活用と再生を考え、美しい地球の環境保全に努める",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "先端技術の開発に努め、お客様、市場との率直な対話を通じて、付加価値の創造と共有を図り、社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "広く人材を求め、登用の多様性を図る",
     "kind": "経営理念",
     "themes": [
-     "grow",
      "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKJL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5529324.0,
@@ -70,7 +91,11 @@
   }
  },
  "check": {
-  "grow": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
   },

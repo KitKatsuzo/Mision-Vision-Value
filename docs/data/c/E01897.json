@@ -30,34 +30,56 @@
  "mvv": {
   "words": [
    {
+    "text": "優れた製品を社会に提供し、社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "時代のニーズを先取りし、失敗を恐れぬチャレンジ精神の溢れた前向きの企業たることを期す",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "絶えず生産性の向上に務め、常に適正な利益を確保する。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "一社一家、グループ一家の和の精神をもって発展成長し、社員の生活向上に務める。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "team"
     ]
    },
    {
     "text": "未来の当たり前をつくる企業（Pioneering the future）",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "一社一家、グループ一家の和の精神をもって発展成長し、社員の生活向上に務める。",
-    "kind": "経営理念",
+    "text": "収益創出体制の確立による成長の実現",
+    "kind": "その他",
     "themes": [
-     "grow",
-     "care"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH6S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6492000.0,
@@ -96,6 +118,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -113,12 +143,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
+  "speed": {
+   "v": "hard",
    "facts": []
   },
   "care": {
@@ -149,6 +175,14 @@
      "good": 0
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

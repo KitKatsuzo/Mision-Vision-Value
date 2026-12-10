@@ -23,47 +23,47 @@
  "mvv": {
   "words": [
    {
-    "text": "常に、源流に立って考え、意欲して創造し、価値を創り、新しい時へ、自ら変革し対応しよう",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "speed"
-    ]
-   },
-   {
     "text": "革新的技術を用いた最適価値の電子デバイスを世界に発信し、人々のくらしと生活環境の向上に貢献する",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "顧客の満足と信頼の獲得",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "独創的発想による価値の創造",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "サプライチェーンマネジメントの強化",
-    "kind": "行動指針",
-    "themes": []
+    "text": "構造改革による収益力とキャッシュ創造力の強化",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "持続可能な経営基盤の確立・強化",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ84",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 5695269.0,
@@ -88,6 +88,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -104,18 +112,6 @@
      "good": -1
     }
    ]
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

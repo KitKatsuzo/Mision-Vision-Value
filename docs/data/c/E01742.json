@@ -30,17 +30,71 @@
  "mvv": {
   "words": [
    {
-    "text": "生産活動における取組み",
-    "kind": "バリュー",
-    "themes": []
+    "text": "倫理を重んじ社会・顧客に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "進取創造の気風を養い未来に挑戦する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "品質第一に徹し信用を高める",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客に対しタイムリーかつスピーディーに応える",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "何事にも先見性と創造性をもってチャレンジする",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "常に自己啓発に励みスキルの向上に努める",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "広い視野をもって互いに影響し合い成長する",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "よき社会人・企業人として自覚と誇りをもって行動する",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYOS",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "bench": {
   "salary": {
    "value": 6924050.0,
@@ -78,5 +132,43 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.2%",
+     "avg": "20.4%",
+     "pos": 71,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }
