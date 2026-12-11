@@ -24,13 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "事業は人なり、人は和なりを原点として事業を通じ会社の繁栄、社員の福祉、株主の利益、取引先との共存共栄の維持向上を図りつつ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "事業を通じ社会に奉仕貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YCFQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7414000.0,
@@ -68,5 +84,14 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -27,16 +27,46 @@
     "text": "明光和親",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "society",
+     "sincere"
     ]
+   },
+   {
+    "text": "事を処するに公正明朗、全社員が和を旨としてお互いに協調し、真に暖かみのある事業体をつくると共に、事業を通じて広く社会に貢",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "事業ポートフォリオ変革とM&Aや事業投資による非連続な成長の実現",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "価値を創り出す人材への投資と挑戦を支える組織力の強化",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "株価を意識した資本政策の徹底",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF48",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9355000.0,
@@ -61,8 +91,33 @@
   }
  },
  "check": {
-  "team": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.3%",
+     "avg": "23%",
+     "pos": 33,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

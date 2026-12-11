@@ -26,22 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "人を愛し、敬う",
+    "text": "経営理念「『愛』『敬』の精神に基づき、人を尊重し、社会の発展に貢献する」を掲げ、信頼を礎とする人間尊重の経営を続けてきま",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "サステナビリティ行動指針",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "稲畑産業コンプライアンス宣言",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB2W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 10058000.0,
@@ -79,5 +91,14 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

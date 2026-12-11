@@ -28,13 +28,69 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "開拓者精神",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "綜合商社の目的達成",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "働きがいのある職場達成",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "私達は会社の仕事を通じて社会に貢献しよう",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "法令を遵守し、社会良識を持って行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "時代の流れに対応し、企業価値向上を図ります。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様の信頼や期待に応える商品・サービスを提供します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "働きがいのある職場を整備し、社員の活力を引き出します。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ7S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9229000.0,
@@ -72,5 +128,64 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.3%",
+     "avg": "23%",
+     "pos": 30,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.3年",
+     "avg": "13.8年",
+     "pos": 79,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "923万円",
+     "avg": "680万円",
+     "pos": 88,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

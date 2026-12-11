@@ -26,20 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "社員の多様な個性をいかしたお客さま中心の経営",
+    "text": "ヒトと地球（ホシ）に潤いと彩りを",
     "kind": "ミッション",
     "themes": [
-     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "社員の多様な個性をいかしたお客さま中心の経営",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
      "diverse"
+    ]
+   },
+   {
+    "text": "人々の生活に潤いと彩りをご提供すること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6J6",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6572000.0,
@@ -78,34 +92,13 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "19.3年",
-     "avg": "17.4年",
-     "pos": 67,
-     "n": 47,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "657万円",
-     "avg": "594万円",
-     "pos": 80,
-     "n": 47,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "diverse": {
    "v": "match",

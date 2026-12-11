@@ -23,13 +23,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "環境に配慮し社会的責任を果たす",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客の視点から新たな価値を創出し続ける",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ベンチャースピリットにあふれる企業を目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YI56",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5556100.0,
@@ -60,5 +82,31 @@
    "avg": 18.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27.2%",
+     "avg": "18%",
+     "pos": 73,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

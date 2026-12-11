@@ -26,45 +26,48 @@
  "mvv": {
   "words": [
    {
+    "text": "順法精神と独創技術を持ち将来利益を確保する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "患者のためになり、医師の役に立つ製品の提供を通して世界の人々の幸福に貢献する",
     "kind": "ミッション",
     "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "環境への責任",
-    "kind": "行動指針",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "果たすべき社会的",
-    "kind": "ミッション",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "ありたい姿世界一の品質を世界のすみずみへ",
-    "kind": "ビジョン",
-    "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "大切にしていく",
+    "text": "世界一の品質を世界のすみずみへ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "科学する心で熱心に粘り強く",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "創造・進化へのたゆまぬ挑戦",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJ79",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7989621.0,
@@ -103,29 +106,17 @@
   }
  },
  "check": {
-  "care": {
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "14.1年",
-     "avg": "13.1年",
-     "pos": 59,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "61.7%",
+     "avg": "32.2%",
+     "pos": 86,
      "n": 50,
-     "src": "有価証券報告書",
-     "at": "2026-08-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "799万円",
-     "avg": "690万円",
-     "pos": 71,
-     "n": 49,
      "src": "有価証券報告書",
      "at": "2026-08-31",
      "good": 1

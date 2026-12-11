@@ -26,29 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "ASAHIブランド",
+    "text": "全てのお客様の「夢」を実現するとともに、広く社会に貢献すること",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "創造的ものづくり集団",
-    "kind": "バリュー",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "グローバル人財基盤の強化",
+    "text": "健康寿命の延伸に貢献することを使命とし、低侵襲治療において、臨床課題を総合的に解決できるグローバルニッチトップ企業",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "創造的ものづくり集団",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3SS",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7335009.0,
@@ -87,6 +92,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [

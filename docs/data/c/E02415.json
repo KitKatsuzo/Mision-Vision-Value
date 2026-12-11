@@ -42,20 +42,46 @@
    {
     "text": "創意開発",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "明るい風通しのよい職場づくり",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "team",
+     "care"
+    ]
+   },
+   {
+    "text": "事業活動を通じた地球環境・社会への貢献",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "公正な事業活動の実施",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人権尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH8A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7222000.0,
@@ -101,6 +127,85 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.8%",
+     "avg": "21.3%",
+     "pos": 26,
+     "n": 51,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.6年",
+     "avg": "16.7年",
+     "pos": 65,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "722万円",
+     "avg": "690万円",
+     "pos": 65,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "1.6%",
+     "avg": "3.9%",
+     "pos": 12,
+     "n": 43,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "57.1%",
+     "avg": "75%",
+     "pos": 24,
+     "n": 43,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

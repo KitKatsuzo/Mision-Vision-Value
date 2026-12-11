@@ -31,45 +31,54 @@
   "words": [
    {
     "text": "計測技術で社会に貢献",
-    "kind": "ビジョン",
+    "kind": "パーパス",
     "themes": [
      "society"
     ]
    },
    {
     "text": "テクニカル商社への転身",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様に信頼される企業",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠実で高い倫理観をもった企業",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "みんなが幸せになれる企業",
     "kind": "バリュー",
     "themes": [
-     "care"
+     "care",
+     "team"
     ]
    },
    {
-    "text": "成果主義をより鮮明にする",
+    "text": "地球を大切にする企業",
     "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "男女・国内外平等を実践する",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "モチベーションが上がる仕組みとする",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDG7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7570000.0,
@@ -112,6 +121,27 @@
    "v": "none",
    "facts": []
   },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "45%",
+     "avg": "23%",
+     "pos": 77,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -140,6 +170,10 @@
      "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

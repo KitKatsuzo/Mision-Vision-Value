@@ -24,17 +24,34 @@
  "mvv": {
   "words": [
    {
+    "text": "人と技術と信頼と",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
     "text": "ニーズとシーズの橋になる",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "未来を拓く、ソリューションパートナーへの変革",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YESK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8687000.0,
@@ -58,5 +75,60 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18年",
+     "avg": "13.8年",
+     "pos": 92,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "869万円",
+     "avg": "680万円",
+     "pos": 84,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "62.5%",
+     "avg": "23%",
+     "pos": 85,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -26,22 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "三谷産業グループ企業倫理憲章",
+    "text": "社会の持続可能な発展や豊かさに貢献すること",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員一人ひとりの成長・活躍・挑戦を支援します。",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    },
    {
     "text": "利潤の公正・公平な分配",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAL6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7673710.0,
@@ -79,5 +91,31 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.2%",
+     "avg": "23%",
+     "pos": 71,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

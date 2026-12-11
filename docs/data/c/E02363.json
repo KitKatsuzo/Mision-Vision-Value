@@ -26,25 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "KAWAI Philosophy",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "Mission（日々果たすべき使命）",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": []
    },
    {
     "text": "Vision（目指す未来）",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
     "text": "Values（提供する価値）",
-    "kind": "ビジョン",
+    "kind": "バリュー",
     "themes": []
    },
    {
@@ -55,28 +50,39 @@
    {
     "text": "人生を、響かせる。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "100年後もつづく、音楽文化を。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "従業員エンゲージメント向上で100年ブランドにふさわしい強靭な会社への成長を図る",
     "kind": "ビジョン",
     "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "従業員一人ひとりが能力を発揮することがカワイグループとしての成長につながる",
+    "kind": "経営理念",
+    "themes": [
      "grow",
-     "care"
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG4C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6022047.0,
@@ -123,32 +129,32 @@
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "match",
+  "diverse": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "19.2年",
-     "avg": "14.2年",
-     "pos": 89,
-     "n": 110,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "602万円",
-     "avg": "573万円",
-     "pos": 56,
-     "n": 109,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "7.3%",
+     "avg": "9.6%",
+     "pos": 41,
+     "n": 92,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "58%",
+     "avg": "80.5%",
+     "pos": 22,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
     }
    ]
   }

@@ -22,13 +22,47 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "道義を重んじる",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "共存同栄を旨とする",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
+    "text": "自立し協力する",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "美しい生活がいい。",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "Amenity ＆ Beauty Company",
+    "kind": "その他",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YDV3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5754000.0,
@@ -52,5 +86,22 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -33,22 +33,53 @@
     ]
    },
    {
-    "text": "コンバーティング技術",
-    "kind": "ビジョン",
+    "text": "人間性の尊重",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "合理性の追求",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "コア技術",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "願望(ゆめ)を現実(かたち)に",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "フジコピアン トランスフォーメーション８０",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "フューチャークリエーション８０",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ルーティン業務に埋没することなく、一人ひとりが経営パートナーへ成長していく",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUTV",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5002000.0,
@@ -93,6 +124,85 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.1年",
+     "avg": "14.2年",
+     "pos": 74,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "500万円",
+     "avg": "573万円",
+     "pos": 23,
+     "n": 109,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.8%",
+     "avg": "9.6%",
+     "pos": 51,
+     "n": 92,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "50%",
+     "avg": "80.5%",
+     "pos": 12,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-1.4%",
+     "avg": "17.2%",
+     "pos": 21,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

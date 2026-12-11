@@ -31,14 +31,21 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "Start of the next 100 years～変化へチャレンジ",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBJ3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6567093.0,
@@ -80,6 +87,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.7%",
+     "avg": "23%",
+     "pos": 28,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

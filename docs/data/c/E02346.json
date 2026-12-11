@@ -29,8 +29,7 @@
     "text": "創造と調和",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "team"
+     "society"
     ]
    },
    {
@@ -39,39 +38,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "企業価値向上",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "株主価値向上",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "取引先との良好な関係構築",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "人権尊重",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "株主・投資家とのかかわり",
-    "kind": "行動指針",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XB6O",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7538000.0,
@@ -110,27 +84,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "42.8%",
-     "avg": "20.4%",
-     "pos": 81,
-     "n": 229,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
-    }
-   ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []

@@ -31,27 +31,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "美味しさ",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "安心・安全、健康、環境",
-    "kind": "経営理念",
-    "themes": [
-     "care",
-     "society"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y0S6",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6803772.0,
@@ -93,35 +80,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16.4年",
-     "avg": "13.8年",
-     "pos": 80,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-01-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "680万円",
-     "avg": "680万円",
-     "pos": 50,
-     "n": 297,
-     "src": "有価証券報告書",
-     "at": "2026-01-31",
-     "good": 0
-    }
-   ]
   }
  }
 }

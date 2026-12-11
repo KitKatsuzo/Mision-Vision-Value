@@ -26,31 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "環境・エネルギーに強い機械総合商社",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "信頼と貢献",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "チェーン全体でのビジネス捕捉力を強化",
-    "kind": "バリュー",
-    "themes": []
+    "text": "環境・エネルギーに強い機械総合商社",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "サステナブル行動指針",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEID",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9586150.0,
@@ -96,6 +100,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.1%",
+     "avg": "23%",
+     "pos": 29,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

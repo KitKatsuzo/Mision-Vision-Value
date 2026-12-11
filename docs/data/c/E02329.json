@@ -29,30 +29,40 @@
     "text": "一芸を極めて世界に挑戦",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "安全・安心・信頼",
-    "kind": "ミッション",
+    "kind": "その他",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
     "text": "伝統を力に、次の価値創造へ！",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "人間尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLAN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5318000.0,
@@ -108,9 +118,71 @@
     }
    ]
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.4%",
+     "avg": "8.8%",
+     "pos": 24,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "61.1%",
+     "avg": "87.5%",
+     "pos": 8,
+     "n": 41,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.4年",
+     "avg": "13.1年",
+     "pos": 88,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "532万円",
+     "avg": "690万円",
+     "pos": 8,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

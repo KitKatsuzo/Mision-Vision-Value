@@ -86,9 +86,9 @@
   },
   "male_leave": {
    "value": 75.0,
-   "pos": 31,
+   "pos": 30,
    "n": 115,
-   "top": 69,
+   "top": 70,
    "avg": 90.9
   },
   "growth": {
@@ -118,7 +118,7 @@
    ]
   },
   "diverse": {
-   "v": "avg",
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
@@ -138,11 +138,11 @@
      "item": "male_leave",
      "val": "75%",
      "avg": "90.9%",
-     "pos": 31,
+     "pos": 30,
      "n": 115,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 0
+     "good": -1
     }
    ]
   },

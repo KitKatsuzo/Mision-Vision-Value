@@ -26,17 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "飛躍へ の基盤造り",
-    "kind": "経営理念",
-    "themes": []
+    "text": "顧客と社会の課題解決に応える",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "飛躍への基盤造り",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "客さまと社会の課題解決に応える",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y60M",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6290064.0,
@@ -74,5 +92,31 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "24.3%",
+     "avg": "23%",
+     "pos": 52,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

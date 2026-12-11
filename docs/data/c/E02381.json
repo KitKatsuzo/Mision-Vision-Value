@@ -24,13 +24,75 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "良い製品を責任をもって供給する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "全従業員の生活の向上と人材の養成に努める",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "社会に奉仕し、文化に貢献する堅実な前進を期する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "いきいきと楽しく力を合わせ、皆揃って成長していく集団を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "マックスは事業の成長を通じて、持続可能な社会の実現に貢献します。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人を尊重し、多様な人の能力を引き出し、人を活かします。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "継続的に人と技術に投資し、新しいモノ・コトを創造します。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "人にやさしく環境に配慮した製品・サービスを世界中の人々に届けます。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YHEY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 10002000.0,
@@ -58,15 +120,107 @@
    "pos": 57,
    "n": 179,
    "top": 43,
-   "avg": 83.3
+   "avg": 83.2
   },
   "growth": {
    "value": 34.7,
    "pos": 65,
    "n": 210,
    "top": 35,
-   "avg": 27.0
+   "avg": 27.2
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.5年",
+     "avg": "15.6年",
+     "pos": 62,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,000万円",
+     "avg": "691万円",
+     "pos": 97,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "1.6%",
+     "avg": "4%",
+     "pos": 12,
+     "n": 172,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "86.4%",
+     "avg": "83.2%",
+     "pos": 57,
+     "n": 179,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.7%",
+     "avg": "27.2%",
+     "pos": 65,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

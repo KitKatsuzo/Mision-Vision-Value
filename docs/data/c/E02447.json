@@ -29,28 +29,55 @@
     "text": "人づくり、製品（物）づくりを通して広く社会に貢献する",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "社会から頼られる企業を目指します",
+    "kind": "その他",
+    "themes": [
      "society"
+    ]
+   },
+   {
+    "text": "社会から求められる製品やサービスを提供します",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会から愛される人材の育成に努めます",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "grow"
     ]
    },
    {
     "text": "人造り、製品作り、を通して広く社会に貢献する。",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "grow"
     ]
    },
    {
     "text": "SUSTAINABLE GROWTH",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YM6C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5754893.0,
@@ -92,6 +119,27 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.2%",
+     "avg": "36.6%",
+     "pos": 8,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

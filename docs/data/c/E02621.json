@@ -26,6 +26,21 @@
  "mvv": {
   "words": [
    {
+    "text": "人間尊重の基本理念",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "変革を恐れず、挑戦し続ける企業文化",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "私達は、お客様に信頼される企業を目指します。",
     "kind": "経営理念",
     "themes": [
@@ -33,29 +48,34 @@
     ]
    },
    {
+    "text": "私達は、社員に夢を与える企業を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "私達は、社会に貢献できる企業を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "私達は、株主に期待される企業を目指します。",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "企業価値の向上",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "グループ人財育成の推進",
-    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6MY",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 4875000.0,
@@ -94,11 +114,90 @@
   }
  },
  "check": {
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "0%",
+     "avg": "7.7%",
+     "pos": 3,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 82,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "83.5%",
+     "avg": "23%",
+     "pos": 91,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.3年",
+     "avg": "13.8年",
+     "pos": 10,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "488万円",
+     "avg": "680万円",
+     "pos": 7,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
   "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

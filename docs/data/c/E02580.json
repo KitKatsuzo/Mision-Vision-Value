@@ -27,7 +27,7 @@
   "words": [
    {
     "text": "技術と創意で一歩先の未来へ導く",
-    "kind": "パーパス",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
@@ -35,36 +35,32 @@
    {
     "text": "Creating New Value for Society",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "持続的なイノベーション創出の機会",
-    "kind": "バリュー",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
-    "text": "イノベーションの原点",
-    "kind": "バリュー",
+    "text": "自ら考え、行動する自律した人材",
+    "kind": "その他",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    },
    {
     "text": "挑戦を後押しし、失敗を許容する文化",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFEF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8262000.0,
@@ -123,6 +119,10 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

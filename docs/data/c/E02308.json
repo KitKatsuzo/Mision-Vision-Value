@@ -29,17 +29,45 @@
     "text": "光を究め、感動と安心を創造し、心豊かな社会の実現に貢献します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "人々に感動を、心を豊かに",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安心・安全な社会づくりに",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全な暮らしと健康を",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "働きがいのある会社",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUB4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8280121.0,
@@ -78,26 +106,42 @@
   }
  },
  "check": {
-  "challenge": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "47.8%",
-     "avg": "32.2%",
-     "pos": 78,
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.73年",
+     "avg": "13.1年",
+     "pos": 80,
      "n": 50,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "828万円",
+     "avg": "690万円",
+     "pos": 81,
+     "n": 49,
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

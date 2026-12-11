@@ -27,6 +27,21 @@
     "text": "お得意先の成長と繁栄を通して私達も発展します",
     "kind": "経営理念",
     "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "物的流通を通して社会に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "良識と強い信念を持つ社会人を育成すること",
+    "kind": "経営理念",
+    "themes": [
      "grow"
     ]
    },
@@ -38,19 +53,42 @@
     ]
    },
    {
-    "text": "求める人材像",
-    "kind": "経営理念",
+    "text": "忘己利他",
+    "kind": "その他",
     "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "サステナブル流通の実現",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な人材の活躍と共生",
+    "kind": "その他",
+    "themes": [
+     "diverse",
      "grow"
+    ]
+   },
+   {
+    "text": "労働環境整備と従業員の健康増進",
+    "kind": "その他",
+    "themes": [
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK4R",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5485152.0,
@@ -75,6 +113,14 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
@@ -107,6 +153,10 @@
      "good": -1
     }
    ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
   }
  }
 }

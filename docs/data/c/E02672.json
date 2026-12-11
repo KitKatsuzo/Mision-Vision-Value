@@ -29,21 +29,70 @@
     "text": "“はかる”技術で未来を創る",
     "kind": "経営理念",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "先進モビリティ",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "はかる技術のリーディングカンパニーとして、豊かな社会、人と地球に優しい環境創りに貢献するテクノロジーインターフェース",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "最先端の計測ソリューションを世界の産業界に提供し、技術革新を支援・促進する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "計測システム・製品・サービスを創造し続けることで企業価値を向上させ、ステークホルダーと社員に繁栄をもたらす",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "技術革新への貢献",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "環境保全の推進",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な経営基盤の確立",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多彩な人財の育成と活躍",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100X93C",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9134137.0,
@@ -82,9 +131,88 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.5%",
+     "avg": "23%",
+     "pos": 69,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.9年",
+     "avg": "13.8年",
+     "pos": 42,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "913万円",
+     "avg": "680万円",
+     "pos": 86,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.3%",
+     "avg": "7.7%",
+     "pos": 53,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 82,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

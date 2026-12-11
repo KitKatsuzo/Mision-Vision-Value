@@ -26,30 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "異色ある価値",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "新しい価値の創造を通じて、会社の繁栄と社員の幸福増進の一致を計り、社会の恩恵に報いることを使命とする",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
+     "care",
+     "society"
     ]
-   },
-   {
-    "text": "１+１=３",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFGN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5702857.0,
@@ -88,23 +78,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "30.7%",
-     "avg": "23%",
-     "pos": 60,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "care": {
    "v": "gap",
    "facts": [
@@ -133,6 +106,10 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

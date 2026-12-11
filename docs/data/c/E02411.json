@@ -29,19 +29,23 @@
     "text": "技術と信頼",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "はかる・みつける・ととのえる",
-    "kind": "経営理念",
-    "themes": []
+    "text": "人と生産現場に寄り添い課題を『はかる・みつける・ととのえる』",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "人権の尊重・人材の育成",
     "kind": "行動指針",
     "themes": [
-     "grow"
+     "grow",
+     "diverse"
     ]
    },
    {
@@ -52,12 +56,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFWS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7115000.0,
@@ -96,17 +100,63 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "35.8%",
+     "avg": "20.4%",
+     "pos": 74,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.7%",
+     "avg": "5.1%",
+     "pos": 44,
+     "n": 190,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "66.7%",
+     "avg": "81.8%",
+     "pos": 28,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -26,53 +26,56 @@
  "mvv": {
   "words": [
    {
-    "text": "社会が求める真の価値",
-    "kind": "バリュー",
+    "text": "For Social Value",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "強い仲間意識",
+    "text": "新しいあたりまえ",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "フォーバルパーソンとしての基盤づくり",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "主体性の発揮",
-    "kind": "行動指針",
     "themes": [
-     "speed"
+     "challenge"
     ]
    },
    {
-    "text": "適正で合理的な行動",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "誠実・公正な行動",
+    "text": "明・元・素（めい・げん・そ）",
     "kind": "行動指針",
     "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "実力主義",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "強い仲間意識",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "お客様や社会にとって本当に価値あるものを創出する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
      "sincere"
     ]
-   },
-   {
-    "text": "真の理念経営",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEZW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6177892.0,
@@ -115,7 +118,28 @@
    "v": "none",
    "facts": []
   },
-  "speed": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.8%",
+     "avg": "23%",
+     "pos": 70,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
    "v": "hard",
    "facts": []
   },

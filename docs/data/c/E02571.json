@@ -22,13 +22,67 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "国民の健康的な食生活への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全安心な水産物を、卸売市場の流通網を通して消費者にお届けし、日本の豊かな食生活に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "株主、取引先、従業員、消費者、並びに地域社会に貢献する企業を目指す。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "ＣＳＲを重視し、ステークホルダーの信頼を得ることにより、安定した持続的な企業基盤を構築する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "法令を遵守する",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人権を尊重する",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "品質管理を徹底する",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YISR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6093935.0,
@@ -52,5 +106,47 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.2年",
+     "avg": "13.8年",
+     "pos": 87,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "609万円",
+     "avg": "680万円",
+     "pos": 32,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

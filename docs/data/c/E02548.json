@@ -33,27 +33,31 @@
     "text": "堅実と進取の精神、自由闊達な社風の下、柔軟かつ迅速に最適解を提供し、国際社会の永続的な発展と従業員の幸福を共創する",
     "kind": "ミッション",
     "themes": [
-     "care",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "世の中の課題解決に貢献し、人と地球の笑顔をつくる",
+    "kind": "ビジョン",
+    "themes": [
      "society"
     ]
    },
    {
     "text": "Quest for Next",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "収益基盤の強化",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XABQ",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 10204000.0,
@@ -92,38 +96,30 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "8.71年",
-     "avg": "13.8年",
-     "pos": 15,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "49%",
+     "avg": "23%",
+     "pos": 80,
      "n": 296,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,020万円",
-     "avg": "680万円",
-     "pos": 94,
-     "n": 297,
      "src": "有価証券報告書",
      "at": "2025-09-30",
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

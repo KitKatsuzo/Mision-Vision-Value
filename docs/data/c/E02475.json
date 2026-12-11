@@ -33,27 +33,54 @@
     "text": "Captivate the World 感動体験を創造し続ける～社会をもっと元気に、カラフルに。～",
     "kind": "パーパス",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "Be a Game Changer",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "WELCOME TO THE NEXT LEVEL!",
-    "kind": "経営理念",
-    "themes": []
+    "text": "サステナビリティもカラフルに",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人（感動体験を創る人が育つグループへ）",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "製品/サービス（安心・安全かつ革新的な製品／サービスの提供）",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "依存症（依存症や障害を防ぐ）",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD3K",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8844458.0,
@@ -81,17 +108,25 @@
    "pos": 10,
    "n": 179,
    "top": 90,
-   "avg": 83.3
+   "avg": 83.2
   },
   "growth": {
    "value": 51.9,
    "pos": 81,
    "n": 210,
    "top": 19,
-   "avg": 27.0
+   "avg": 27.2
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -100,7 +135,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "51.9%",
-     "avg": "27%",
+     "avg": "27.2%",
      "pos": 81,
      "n": 210,
      "src": "有価証券報告書",
@@ -109,7 +144,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

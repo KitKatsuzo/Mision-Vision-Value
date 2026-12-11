@@ -29,25 +29,47 @@
     "text": "東テクグループはこころ豊かな快適環境を創造します。",
     "kind": "パーパス",
     "themes": [
-     "challenge",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "価値の高いサービスでお客様の満足度を高める",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地球にやさしい環境づくりで社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
      "society"
     ]
    },
    {
+    "text": "出会いを大切にしこころ豊かな企業体質を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
     "text": "自ら考え、自発的に行動し、新しい価値を生み出せる人財",
-    "kind": "パーパス",
+    "kind": "行動指針",
     "themes": [
      "challenge",
-     "speed"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGTS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9184178.0,
@@ -86,6 +108,43 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11年",
+     "avg": "13.8年",
+     "pos": 27,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "918万円",
+     "avg": "680万円",
+     "pos": 87,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -103,12 +162,8 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
    "facts": []
   }
  }

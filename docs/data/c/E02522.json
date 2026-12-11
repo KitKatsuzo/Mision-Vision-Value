@@ -30,28 +30,36 @@
  "mvv": {
   "words": [
    {
-    "text": "誠実をモットーに、新しい価値の創造を通じて、豊かな社会づくりと、みんなの幸せをめざす",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "care"
-    ]
-   },
-   {
     "text": "自ら変化に挑む 人の力で価値をつくり・むすび・ひらき ワクワクする未来を創造する",
     "kind": "パーパス",
     "themes": [
      "challenge",
-     "society"
+     "grow"
+    ]
+   },
+   {
+    "text": "私たちは、誠実をモットーに、新しい価値の創造を通じて、豊かな社会づくりと、みんなの幸せをめざすことを企業理念に掲げていま",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自ら変化に挑む多様な人材の育成",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEV4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9739000.0,
@@ -107,37 +115,16 @@
     }
    ]
   },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "14.3年",
-     "avg": "13.8年",
-     "pos": 57,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "974万円",
-     "avg": "680万円",
-     "pos": 91,
-     "n": 297,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "grow": {
+   "v": "none",
+   "facts": []
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

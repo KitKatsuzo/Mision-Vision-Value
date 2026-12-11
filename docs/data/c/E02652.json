@@ -29,31 +29,40 @@
     "text": "最先端の技術と確かなサービスで、夢のある社会の発展に貢献します",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "半導体の技術革新に貢献する夢と活力のある会社",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
-    "text": "デジタル化と地球環境保全に向けた脱炭素化を支える半導体の技術革新に貢献",
-    "kind": "バリュー",
+    "text": "企業の成長は人、社員は価値創出の源泉",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "society"
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "やる気重視経営",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEOO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 13804159.0,
@@ -96,20 +105,40 @@
    "v": "none",
    "facts": []
   },
-  "challenge": {
-   "v": "avg",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "21.9%",
-     "avg": "20.4%",
-     "pos": 52,
-     "n": 229,
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.7年",
+     "avg": "16.1年",
+     "pos": 35,
+     "n": 226,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,380万円",
+     "avg": "710万円",
+     "pos": 99,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   }

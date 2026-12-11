@@ -26,17 +26,19 @@
  "mvv": {
   "words": [
    {
-    "text": "スマイル研修",
-    "kind": "経営理念",
-    "themes": []
+    "text": "持続的に成果を上げ、向上心を持って自ら考え行動できる人財",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGG9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7662000.0,
@@ -74,5 +76,10 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

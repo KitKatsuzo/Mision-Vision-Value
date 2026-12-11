@@ -26,34 +26,69 @@
  "mvv": {
   "words": [
    {
-    "text": "Mission G-second",
-    "kind": "ミッション",
-    "themes": []
+    "text": "我らの信条",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界中で認められ、求められる「モノづくりソリューショングループ」を目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "モノづくりソリューショングループの完成形、そして創造と革新の新境地へ",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "我らの信条",
-    "kind": "経営理念",
-    "themes": []
+    "text": "働きがいと働きやすさの両立による人財力最大化",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
    },
    {
-    "text": "CO２削減",
-    "kind": "ミッション",
-    "themes": []
+    "text": "お客さまとの共有",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境共生",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地方創生",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人財育成",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XVV3",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5774314.0,
@@ -92,6 +127,14 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -106,6 +149,39 @@
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.8年",
+     "avg": "16.3年",
+     "pos": 89,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "577万円",
+     "avg": "630万円",
+     "pos": 28,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
     }
    ]
   }

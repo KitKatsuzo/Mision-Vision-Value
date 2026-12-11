@@ -28,28 +28,17 @@
     "text": "誠意をもって顧客の信頼を得る仕事をする",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
-    ]
-   },
-   {
-    "text": "何より優先すべきはコンプライアンス",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "働きがい",
-    "kind": "ビジョン",
-    "themes": [
-     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHOM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7556519.0,
@@ -81,38 +70,13 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16年",
-     "avg": "13.8年",
-     "pos": 76,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "756万円",
-     "avg": "680万円",
-     "pos": 69,
-     "n": 297,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   }
  }
 }

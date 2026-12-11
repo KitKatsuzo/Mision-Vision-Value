@@ -28,40 +28,39 @@
    {
     "text": "世の中に必要な人間となれ、世の中に必要なものこそ栄える",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "住みよい地球がイワタニの願いです",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "持続的成長を推進する経営基盤の強化",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
-    "text": "イワタニ企業倫理綱領",
-    "kind": "行動指針",
-    "themes": []
+    "text": "『住みよい地球』の実現に貢献し続ける企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "個性や自立性を活かしたチームワークで、自由な発想と豊かな創造性を発揮できる人材育成に努める",
-    "kind": "行動指針",
+    "text": "自律的に成長し続ける多様な個が、活きる組織",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "grow"
+     "grow",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBEM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 10206000.0,
@@ -100,21 +99,37 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "challenge": {
+  "diverse": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "31.6%",
-     "avg": "23%",
-     "pos": 62,
-     "n": 296,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "7.7%",
+     "avg": "7.7%",
+     "pos": 50,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 82,
+     "n": 222,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1

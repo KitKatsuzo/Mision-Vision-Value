@@ -26,29 +26,42 @@
  "mvv": {
   "words": [
    {
-    "text": "資源循環",
-    "kind": "行動指針",
-    "themes": []
+    "text": "生販両層にとって最も価値ある存在",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "脱炭素分科会",
-    "kind": "行動指針",
-    "themes": []
+    "text": "豊かな食生活を提供して人々の幸せを実現すること",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "多様な人財の活躍分科会",
+    "text": "多様な人財の活躍",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "役職・性別関係なく意見を言い合える職場",
     "kind": "行動指針",
     "themes": [
-     "diverse"
+     "diverse",
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XA3X",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7480021.0,
@@ -87,6 +100,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "diverse": {
    "v": "mixed",
    "facts": [
@@ -115,6 +132,14 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

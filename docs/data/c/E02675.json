@@ -26,44 +26,55 @@
  "mvv": {
   "words": [
    {
-    "text": "モスの心",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "食を通じて、世界中の人を幸せにすること。",
     "kind": "ミッション",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "おいしさ、安全、健康",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
-     "care",
      "sincere"
     ]
    },
    {
     "text": "真心と笑顔のサービス",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "どうせ仕事をするなら、感謝される仕事をしよう。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "アントレプレナーシップ＆イノベーション",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "モスフードサービス健康宣言",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE7I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6881086.0,
@@ -102,6 +113,31 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31%",
+     "avg": "23%",
+     "pos": 61,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "care": {
    "v": "avg",
    "facts": [
@@ -128,27 +164,6 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "31%",
-     "avg": "23%",
-     "pos": 61,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
     }
    ]
   }

@@ -26,22 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "ヘルスケアのリーディングカンパニー",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "医食の研究で貢献",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ヘルスケアのリーディングカンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実、挑戦意欲",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9MI",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5800000.0,
@@ -79,5 +91,31 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5%",
+     "avg": "22.1%",
+     "pos": 10,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

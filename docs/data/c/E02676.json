@@ -26,31 +26,39 @@
  "mvv": {
   "words": [
    {
-    "text": "持続可能な社会の実現",
+    "text": "すべてはお客様のために",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "sincere"
     ]
    },
    {
-    "text": "持続的なグループの成長",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "我が国業界No.１企業を目指すグローバル競争に勝ち残る企業を目指す",
+    "text": "我が国業界No.１企業を目指す",
     "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "グローバル競争に勝ち残る企業を目指す",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "3G（スリージー）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "加賀イズム",
+    "kind": "行動指針",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YNQJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8196000.0,
@@ -89,12 +97,8 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

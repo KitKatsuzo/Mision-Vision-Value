@@ -32,22 +32,35 @@
  "mvv": {
   "words": [
    {
-    "text": "三方よし（売り手よし、買い手よし、世間よし）",
+    "text": "三方よし",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "ひとりの商人、無数の使命",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "The Brand-new Deal ～利は川下にあり～",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YA6H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 19911534.0,
@@ -85,5 +98,35 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.6%",
+     "avg": "23%",
+     "pos": 44,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -30,29 +30,56 @@
  "mvv": {
   "words": [
    {
-    "text": "NAGASEにしかできない独自のモデル＝ユニークネス",
-    "kind": "バリュー",
-    "themes": []
+    "text": "社会の構成員たることを自覚し、誠実に正道を歩む活動により、社会が求める製品とサービスを提供し、会社の発展を通じて、社員の",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "誠実正道",
-    "kind": "経営理念",
+    "text": "マテリアルを通じて、お客様と社会の課題を解決し、「ひと」と「地球」のウェルビーイングに貢献するNAGASE",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "NAGASEグループと社会の持続的な成長のため、企業活動を通じて社会・環境課題の解決に貢献し続ける",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実な事業活動",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "自社グループ",
-    "kind": "バリュー",
-    "themes": []
+    "text": "社会との良好な関係",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境への配慮",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBTV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 11901000.0,
@@ -91,6 +118,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

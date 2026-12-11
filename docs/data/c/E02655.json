@@ -28,32 +28,62 @@
    {
     "text": "みんななかよく",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "心を癒し、人と環境に寄りそう",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "生活に楽しみを増やす",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "生活に楽しみを増やす",
+    "text": "人と人とをつなげる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "人々の自己表現を後押しする",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "エンタメの力で社会課題を解決する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "One World，Connecting Smiles.",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YNR0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6999923.0,
@@ -95,6 +125,68 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12年",
+     "avg": "13.8年",
+     "pos": 33,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "700万円",
+     "avg": "680万円",
+     "pos": 57,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "44.1%",
+     "avg": "7.7%",
+     "pos": 98,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "88.2%",
+     "avg": "75%",
+     "pos": 62,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -30,32 +30,41 @@
  "mvv": {
   "words": [
    {
-    "text": "サステナブルな低炭素社会への貢献",
+    "text": "誠実（Sincerity）に生き情熱（Passion）を持って仕事をし親切（Kindness）な対応ができる企業人の集団",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "モビリティビジネスのグローバル商社",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "多様な人材が活躍するグローバル企業の実現",
-    "kind": "ビジョン",
+    "text": "サステナブルな低炭素社会への貢献",
+    "kind": "その他",
     "themes": [
-     "grow",
-     "diverse"
+     "society"
     ]
    },
    {
-    "text": "モビリティビジネスのグローバル商社",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "多様な人材が活躍するグローバル企業の実現",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCR6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7192000.0,
@@ -94,11 +103,11 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
@@ -130,6 +139,10 @@
      "good": 0
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

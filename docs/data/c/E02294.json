@@ -26,25 +26,49 @@
  "mvv": {
   "words": [
    {
-    "text": "多様な人財が能力を発揮できる職場づくり",
-    "kind": "ビジョン",
+    "text": "たゆみない創造と革新を続け、豊かで楽しい安全な社会づくりに貢献する",
+    "kind": "経営理念",
     "themes": [
-     "grow",
-     "diverse"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "女性の活躍",
+    "text": "人々に喜ばれる製品・サービスを創造する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界の国々における取引を通じ関係者の繁栄を図る",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "活力ある企業風土を築く",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "リズムDEIビジョン",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFZJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5107000.0,
@@ -83,8 +107,37 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.9%",
+     "avg": "32.2%",
+     "pos": 20,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   },
   "diverse": {

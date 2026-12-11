@@ -26,9 +26,11 @@
  "mvv": {
   "words": [
    {
-    "text": "KPPグループウェイ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "循環型社会の実現に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Globalization",
@@ -38,20 +40,36 @@
    {
     "text": "Innovation",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "Function",
     "kind": "ビジョン",
     "themes": []
+   },
+   {
+    "text": "Trust",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自律的に成長する人材の育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHDZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8727698.0,
@@ -89,5 +107,35 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.4%",
+     "avg": "23%",
+     "pos": 33,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

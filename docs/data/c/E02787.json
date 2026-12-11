@@ -29,12 +29,13 @@
     "text": "新たな商品開発スキーム×ブランディング発信×成長投資による持続的成長基盤の構築",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "grow"
     ]
    },
    {
     "text": "変革基盤の確立と次の成長ステージへの始動",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "challenge",
      "grow"
@@ -44,17 +45,17 @@
     "text": "限りなき発展を目指し、社員と株主、取引先との共存共栄をはかり豊かな生活を創造し、そして社会に貢献する。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJCQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5026612.0,
@@ -93,10 +94,6 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -113,6 +110,14 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "care": {
    "v": "mixed",

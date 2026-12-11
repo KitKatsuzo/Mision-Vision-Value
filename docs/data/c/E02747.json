@@ -34,21 +34,17 @@
     "text": "常に時代に対応し、新たな価値を創造しつづける企業グループを目指す",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
-   },
-   {
-    "text": "藤井産業グループ行動指針ハンドブック",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJUL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6900000.0,
@@ -103,6 +99,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

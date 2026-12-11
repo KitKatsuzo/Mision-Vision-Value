@@ -26,22 +26,53 @@
  "mvv": {
   "words": [
    {
-    "text": "第３の創業期",
-    "kind": "パーパス",
+    "text": "Change makes Challenge環境の変化を成長のチャンスと捉え、積極的に挑戦し続ける",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "Challenge makes Changeその挑戦が、スズケングループの未来を切り拓く",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Connect ～つなぐ～",
+    "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "事業機会の拡大",
-    "kind": "バリュー",
-    "themes": []
+    "text": "Agile ～小さく早く動く～",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "Collaborate ～ともに考え・創る～",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "すべての人々の健康で豊かな生活に貢献し続けることを使命としており",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFRU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7448830.0,
@@ -79,5 +110,35 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.1%",
+     "avg": "23%",
+     "pos": 27,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

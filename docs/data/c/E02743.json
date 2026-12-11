@@ -29,26 +29,49 @@
     "text": "快適な生活空間を創造し、提案する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様に感動していただける空間の提供",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "インテリアという視点から空間をトータルにご提案",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "お客様の資産の付加価値を向上するご提案",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様に豊かな生活を提案し、持続的な成長を実現する会社",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "sincere"
     ]
    },
    {
     "text": "まだ誰も気づいていない空間の魅力で、人の心を彩り続ける。",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "アップ提案の促進技術◎脱炭素材料、再生材料の技術進展 ◎リサイクル技術の進展",
-    "kind": "バリュー",
+    "kind": "パーパス",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUAQ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5686575.0,
@@ -87,22 +110,17 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "2.4%",
-     "avg": "23%",
-     "pos": 16,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

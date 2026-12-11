@@ -26,38 +26,68 @@
  "mvv": {
   "words": [
    {
-    "text": "社会との約束",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "人とテクノロジーのより良い関係を支え、サステナブルな社会の実現を加速させる",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "創業の精神 誰もやらないから、挑戦する価値がある",
+    "text": "誰もやらないから、挑戦する価値がある",
     "kind": "経営理念",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "（私たちが提供する価値） はかる",
+    "text": "未知を拓き、未来を創る",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "人とテクノロジーのより良い関係を支え サステナブルな社会の実現を加速させる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "はかる・わかる・つながる",
     "kind": "バリュー",
     "themes": []
+   },
+   {
+    "text": "自分の言葉で語り、意志を持ち、挑戦を楽しむ",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "対話を大切に、仲間を尊重し、最善を追求する",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "社会を意識した、価値づくりにこだわる",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実に・前向きに、明日への一歩を積み重ねる",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XR77",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6685000.0,
@@ -96,10 +126,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -116,6 +142,22 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

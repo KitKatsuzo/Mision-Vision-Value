@@ -26,6 +26,18 @@
  "mvv": {
   "words": [
    {
+    "text": "社会への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業の永続",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
     "text": "社員の幸せ",
     "kind": "経営理念",
     "themes": [
@@ -36,7 +48,6 @@
     "text": "人と環境に優しい住まい方の創造と提案で社会貢献します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
@@ -46,14 +57,29 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "安心で快適な暮らしへの貢献",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "全社員がいきいきと働き、事業を通して社会に貢献すること",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ86",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 4849000.0,
@@ -92,6 +118,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -121,29 +151,12 @@
     }
    ]
   },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "8.2%",
-     "avg": "23%",
-     "pos": 24,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

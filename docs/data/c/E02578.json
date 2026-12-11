@@ -29,16 +29,56 @@
     "text": "協力一致、堅実運営、積極活動",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人をつなぎ、技術をつなぎ、世界を豊かに",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "時代の一歩先を行くモノづくりパートナーを目指し、当社のエンジニアリング機能を核として継続的な価値の提供によりグローバルに",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社内外の関係者と協調し、ステークホルダーからの期待や社会的責任と当社目標を一致させながら、 やりがいに溢れ、個人が尊重さ",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "環境の変化に対応できる、しなやかさと強さを兼ね備えた人材の育成と組織形成",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "高度専門性",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGOV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9720000.0,
@@ -77,9 +117,63 @@
   }
  },
  "check": {
-  "team": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "48%",
+     "avg": "23%",
+     "pos": 79,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.7%",
+     "avg": "7.7%",
+     "pos": 21,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "93.5%",
+     "avg": "75%",
+     "pos": 66,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

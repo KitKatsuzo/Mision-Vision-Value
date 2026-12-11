@@ -43,29 +43,29 @@
     "themes": []
    },
    {
-    "text": "７万人の大旅団",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "志をつなぐ",
+    "text": "Humanity",
     "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "潜在能力を開放する",
+    "text": "Gembality",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Beyond",
     "kind": "バリュー",
     "themes": [
-     "grow"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD8J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 14213845.0,
@@ -108,9 +108,22 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "44%",
+     "avg": "23%",
+     "pos": 75,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

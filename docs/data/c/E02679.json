@@ -28,32 +28,64 @@
    {
     "text": "大切な想いの、すぐそばに。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "一人ひとりの想いが調和した社会を実現します。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "diverse"
+    ]
    },
    {
     "text": "人を想う気持ちに寄り添い、“生きる”をもっと、美しく。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "適所適材・役割の明確化",
+    "text": "自分らしく凛と美しく生きられる世の中へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "本質へのこだわり",
     "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "成長支援",
+    "text": "文化を創り上げた誇り",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "すべてに真摯な姿勢",
     "kind": "バリュー",
     "themes": [
-     "grow"
+     "sincere"
+    ]
+   },
+   {
+    "text": "新しいことへの挑戦",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV8N",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5549866.0,
@@ -92,9 +124,59 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "39.6%",
+     "avg": "8.9%",
+     "pos": 95,
+     "n": 38,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "80%",
+     "avg": "87.6%",
+     "pos": 39,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "36.3%",
+     "avg": "13.6%",
+     "pos": 78,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

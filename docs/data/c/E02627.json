@@ -25,14 +25,20 @@
   "words": [
    {
     "text": "私たちの使命は、伝統を探り、新しきを創造し、心豊かな社会の発展に貢献する",
-    "kind": "経営理念",
+    "kind": "ミッション",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "変革と挑戦",
+    "text": "お客様を起点とする",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "変革・挑戦",
     "kind": "バリュー",
     "themes": [
      "challenge"
@@ -46,19 +52,28 @@
     ]
    },
    {
+    "text": "一人ひとりがリーダー",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
     "text": "共創共栄",
     "kind": "バリュー",
     "themes": [
-     "team"
+     "team",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YM8W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 4308174.0,
@@ -83,6 +98,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -100,11 +123,11 @@
     }
    ]
   },
-  "society": {
+  "diverse": {
    "v": "none",
    "facts": []
   },
-  "diverse": {
+  "grow": {
    "v": "none",
    "facts": []
   },

@@ -26,37 +26,69 @@
  "mvv": {
   "words": [
    {
-    "text": "RYODENグループ行動指針",
-    "kind": "経営理念",
-    "themes": []
+    "text": "人とテクノロジーをつなぐ力で“ワクワク”をカタチにする",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "未来を共創するエクセレントカンパニー",
     "kind": "ビジョン",
     "themes": [
-     "society",
+     "society"
+    ]
+   },
+   {
+    "text": "人とのつながりを力に",
+    "kind": "バリュー",
+    "themes": [
      "team"
     ]
    },
    {
-    "text": "人とテクノロジーをつなぐ力で“ワクワク”をカタチにする",
-    "kind": "パーパス",
-    "themes": []
+    "text": "強みを知り、強みを磨く",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
    },
    {
-    "text": "・社会の変化に対応し、会社経営の安定と発展に努め、持続可能な社会の実現に貢献する",
+    "text": "常に挑戦し、失敗から学ぶ",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "フェアに、そして誠実に",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "法令・ルールを遵守する",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員の人格と個性を尊重し、専門性及び改革心と創造力の高い人財を育成する",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "grow",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGNM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7778000.0,
@@ -102,6 +134,60 @@
   "team": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-7.1%",
+     "avg": "23%",
+     "pos": 7,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.9%",
+     "avg": "7.7%",
+     "pos": 36,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "69.2%",
+     "avg": "75%",
+     "pos": 45,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

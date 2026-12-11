@@ -28,28 +28,25 @@
    {
     "text": "人と人との良いつながり",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "私たちは 独自の知恵と技術で 持続可能な地球 そして 安心・安全で豊かな社会を創るために 貢献してまいります",
     "kind": "経営理念",
     "themes": [
      "society",
-     "sincere"
+     "challenge"
     ]
-   },
-   {
-    "text": "ソーシャルインフラ事業",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z2XO",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7146064.0,
@@ -88,13 +85,30 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "93.5%",
+     "avg": "17.2%",
+     "pos": 91,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

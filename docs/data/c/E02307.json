@@ -27,53 +27,62 @@
   "words": [
    {
     "text": "THE ESPEC MIND",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "経済的価値",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "社会的価値",
+    "text": "グローバルに最も頼られる存在へ",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "信託型従業員持株インセンティブ・プラン（E-Ship®）",
+    "text": "環境試験の世界的トップランナー",
     "kind": "ビジョン",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
-    "text": "企業は公器",
-    "kind": "経営理念",
-    "themes": []
+    "text": "プログレッシブでイノベーティブなグループ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "サステナビリティ経営",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "環境創造技術",
+    "text": "いかなる変化をも乗り越える事業対応力を持つ",
     "kind": "ビジョン",
     "themes": [
      "challenge",
-     "society"
+     "speed"
+    ]
+   },
+   {
+    "text": "イノベーティブが活動のスタンダードになっている文化",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "プロフェッショナリズムにあふれている文化",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG4Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7928000.0,
@@ -116,34 +125,9 @@
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "14.4年",
-     "avg": "16.1年",
-     "pos": 33,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "793万円",
-     "avg": "710万円",
-     "pos": 71,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "challenge": {
    "v": "match",
@@ -161,6 +145,14 @@
      "good": 1
     }
    ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

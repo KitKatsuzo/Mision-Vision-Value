@@ -26,17 +26,43 @@
  "mvv": {
   "words": [
    {
-    "text": "流通のプロ",
+    "text": "私たちは、時代と市場の変化に迅速に対応し、『流通のプロ』として顧客の多様なニーズに応え、広く社会に貢献します",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "speed"
+    ]
+   },
+   {
+    "text": "すべての『ほしい』をつなげてく。ユーザーの為に、ユーザーと共に。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "GRIP & GRIT（つかんでやり抜く力）",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "信用・誠実・創意・和協・奉仕",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YED6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9976000.0,
@@ -74,5 +100,39 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23%",
+     "avg": "23%",
+     "pos": 50,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

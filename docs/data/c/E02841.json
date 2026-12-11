@@ -24,13 +24,38 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "環境の変化に的確に対応しながら顧客満足度向上を目指し、『地域密着型生活関連総合商社』として人々の暮らしや地域社会の発展に",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の豊かな暮らしと従業員の働きがいを創出し幸せな社会を実現",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "暮らしを豊かに、そして便利に",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YDT8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5261522.0,
@@ -68,5 +93,43 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.5年",
+     "avg": "13.8年",
+     "pos": 59,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "526万円",
+     "avg": "680万円",
+     "pos": 14,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

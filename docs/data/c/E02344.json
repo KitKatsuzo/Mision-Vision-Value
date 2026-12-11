@@ -23,24 +23,65 @@
  "mvv": {
   "words": [
    {
-    "text": "教育/現場改善",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "職場環境づくり",
+    "text": "わたしたちは、長年培ってきた「はかる」技術を社会に提供することを通じて、科学技術の発展、産業の高度化、人々の健康な生活に",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "社会課題解決と経済の両輪を実現できる経営の高度化",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域・ステークホルダーとの連携強化により未来を豊かにするサステナビリティ企業への挑戦",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "多様性・持続性のある人的資本経営の強化",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "強固な企業基盤構築により顧客・企業価値の最大化",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "変化に柔軟に対応できる人材",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "自ら考え行動できる人材",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHHI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "female_mgr": {
    "value": 0.6,
@@ -67,6 +108,60 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34%",
+     "avg": "32.2%",
+     "pos": 53,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "0.6%",
+     "avg": "8.8%",
+     "pos": 2,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "87.5%",
+     "avg": "87.5%",
+     "pos": 50,
+     "n": 41,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

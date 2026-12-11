@@ -26,32 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "豊かで持続可能な社会",
-    "kind": "バリュー",
+    "text": "信用維持を第一に新しい価値の創造を通じて社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会と化学のコーディネーター",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
     "text": "Go forward STAGE3",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "信用維持を第一に新しい価値の創造を通じて社会に貢献する",
-    "kind": "経営理念",
+    "text": "企業と社会の持続的発展",
+    "kind": "その他",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFPG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7406895.0,
@@ -92,6 +101,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {

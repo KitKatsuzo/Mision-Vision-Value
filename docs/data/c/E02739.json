@@ -30,20 +30,19 @@
  "mvv": {
   "words": [
    {
-    "text": "のもとで自らの役割を再定義し、グループとしての総合力を最大限に発揮し、持続的な成長",
-    "kind": "行動指針",
+    "text": "企業理念・行動指針を策定し、持続的な成長を目指す",
+    "kind": "経営理念",
     "themes": [
-     "grow",
-     "speed"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YII7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5296000.0,
@@ -82,12 +81,8 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
    "facts": []
   }
  }

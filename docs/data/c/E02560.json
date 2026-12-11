@@ -29,8 +29,8 @@
     "text": "ともに、未来を切拓く",
     "kind": "パーパス",
     "themes": [
-     "society",
-     "team"
+     "challenge",
+     "society"
     ]
    },
    {
@@ -43,20 +43,39 @@
    {
     "text": "人づくりの経営",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    },
    {
-    "text": "DE&I",
+    "text": "挑戦し、考動する人財の育成",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "挑戦・考動主義",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人を活かし 自業員を育成する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBDH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8022209.0,
@@ -95,12 +114,29 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8%",
+     "avg": "23%",
+     "pos": 23,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

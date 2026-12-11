@@ -38,12 +38,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE6B",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 12392000.0,
@@ -62,15 +62,15 @@
   "female_mgr": {
    "value": 50.0,
    "pos": 99,
-   "n": 424,
+   "n": 425,
    "top": 1,
    "avg": 14.3
   },
   "male_leave": {
    "value": 84.2,
-   "pos": 49,
-   "n": 376,
-   "top": 51,
+   "pos": 48,
+   "n": 377,
+   "top": 52,
    "avg": 85.7
   },
   "growth": {

@@ -29,7 +29,8 @@
     "text": "至誠と創造",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "sincere"
     ]
    },
    {
@@ -37,16 +38,23 @@
     "kind": "ビジョン",
     "themes": [
      "challenge",
-     "grow"
+     "society"
+    ]
+   },
+   {
+    "text": "社会的課題の解決",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBFC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7243084.0,
@@ -102,7 +110,11 @@
     }
    ]
   },
-  "grow": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

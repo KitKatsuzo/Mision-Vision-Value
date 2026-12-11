@@ -29,17 +29,38 @@
     "text": "信頼と安心を通じ豊かなカーライフの創造",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "多様なメーカーの新車・中古車を取り扱う「トータルディーラー」の企業像",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "一人一人の人格や個性を尊重する",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "各人の意欲・能力が十分に発揮でき、ゆとりと豊かさを実現できる職場環境を作ることを企業行動規範として定めており",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIY6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5201000.0,
@@ -78,24 +99,44 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "29%",
-     "avg": "33.5%",
-     "pos": 45,
-     "n": 313,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2%",
+     "avg": "12.5%",
+     "pos": 7,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "61.9%",
+     "avg": "75%",
+     "pos": 39,
+     "n": 265,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

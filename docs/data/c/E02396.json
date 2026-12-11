@@ -29,30 +29,52 @@
     "text": "人を育てる",
     "kind": "経営理念",
     "themes": [
-     "grow"
+     "grow",
+     "society"
     ]
    },
    {
     "text": "技術を育てる",
     "kind": "経営理念",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
     "text": "クリーン、ヘルス、セーフティの分野で新市場を育てる",
     "kind": "経営理念",
     "themes": [
-     "grow"
+     "society"
+    ]
+   },
+   {
+    "text": "世の中にない",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "真に役立つ",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "技術立社",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTH9",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7576626.0,
@@ -93,6 +115,31 @@
  "check": {
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16.2%",
+     "avg": "17.2%",
+     "pos": 48,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

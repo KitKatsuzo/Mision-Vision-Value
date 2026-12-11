@@ -26,25 +26,26 @@
  "mvv": {
   "words": [
    {
-    "text": "人も活き活き、地球も生き生き",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "明日の『働く』を、デザインする。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "多様な人材",
-    "kind": "バリュー",
+    "text": "人も活き活き、地球も生き生き",
+    "kind": "ビジョン",
     "themes": [
-     "grow",
-     "diverse"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRIU",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7573436.0,
@@ -83,38 +84,9 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
-  },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "14.3%",
-     "avg": "9.6%",
-     "pos": 70,
-     "n": 92,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "76.1%",
-     "avg": "80.5%",
-     "pos": 43,
-     "n": 83,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
   }
  }
 }

@@ -26,34 +26,73 @@
  "mvv": {
   "words": [
    {
-    "text": "・わたしたちが社会に果たすべきことすべての人たちとともに、人と環境にやさしい社会づくりに貢献します",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "team"
-    ]
-   },
-   {
-    "text": "先見性と洞察力でテクノロジーの持つ可能性を引き出し、持続可能な社会を創出します先見性",
-    "kind": "パーパス",
+    "text": "わたしたちは、デジタルコモンズを誰もが幸せに暮らせる社会づくりを推進するしくみに育てていきます",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "チェーン全体で取り組む、安心",
-    "kind": "バリュー",
+    "text": "先見性と洞察力でテクノロジーの持つ可能性を引き出し、持続可能な社会を創出します",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "Foresight in sight",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会的価値の創出により顧客の持続的成長を支える",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "高品質・高技術の追求",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "個人の尊重とチームワークの重視",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "社会・お客様・株主・社員にとり魅力ある会社",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "先見性・洞察力 × テクノロジー × ビジネスエコシステム ＝ 社会的価値創出",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFCP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8846208.0,
@@ -72,14 +111,14 @@
   "female_mgr": {
    "value": 13.7,
    "pos": 48,
-   "n": 424,
+   "n": 425,
    "top": 52,
    "avg": 14.3
   },
   "male_leave": {
    "value": 68.1,
    "pos": 27,
-   "n": 376,
+   "n": 377,
    "top": 73,
    "avg": 85.7
   },
@@ -96,13 +135,88 @@
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "36.6%",
+     "avg": "45%",
+     "pos": 43,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "13.7%",
+     "avg": "14.3%",
+     "pos": 48,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "68.1%",
+     "avg": "85.7%",
+     "pos": 27,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "20.4年",
+     "avg": "6.3年",
+     "pos": 99,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "885万円",
+     "avg": "655万円",
+     "pos": 90,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -26,17 +26,47 @@
  "mvv": {
   "words": [
    {
-    "text": "健全な身体に健全な精神があれかし－ \"\"Anima Sana In Corpore Sano\"\"",
+    "text": "健全な身体に健全な精神があれかし",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Anima Sana In Corpore Sano",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Create Quality Lifestyle through Intelligent Sport Technolog",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "スポーツでつちかった知的技術により、質の高いライフスタイルを創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健やかな地球環境の実現を使命とし、気候変動への対応を最重要課題として位置付けています",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XOKI",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 10798440.0,
@@ -74,5 +104,10 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

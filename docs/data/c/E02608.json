@@ -26,20 +26,65 @@
  "mvv": {
   "words": [
    {
+    "text": "全ては健康を願う人々のために",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
     "text": "わたしたちは社会・顧客と共生し、独創的なサービスの提供を通じて新しい価値を共創し、世界の人々の医療と健康に貢献します。",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員は会社の財産、すなわち「人財」である",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "性別・国籍・障がい・年齢・価値観等を問わない幅広い登用",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "社員一人ひとりの成長と組織強化を促す制度改革",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "挑戦を恐れない自律型人財への転換",
+    "kind": "行動指針",
+    "themes": [
      "challenge",
-     "care"
+     "grow"
+    ]
+   },
+   {
+    "text": "関連法規の遵守",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHSN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6786796.0,
@@ -78,22 +123,13 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "22.7%",
-     "avg": "23%",
-     "pos": 49,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "care": {
    "v": "match",
@@ -118,6 +154,56 @@
      "avg": "680万円",
      "pos": 50,
      "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "18.2%",
+     "avg": "7.7%",
+     "pos": 86,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 82,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.7%",
+     "avg": "23%",
+     "pos": 49,
+     "n": 296,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0

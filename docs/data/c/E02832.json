@@ -29,8 +29,8 @@
     "text": "食を通じて地域の皆様の健康で豊かな生活に貢献します",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -39,14 +39,21 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "私のお店と言ってもらえるアルビスファンを増やす",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD39",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5194000.0,
@@ -85,35 +92,6 @@
   }
  },
  "check": {
-  "care": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "10.4年",
-     "avg": "10.9年",
-     "pos": 47,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "519万円",
-     "avg": "546万円",
-     "pos": 39,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

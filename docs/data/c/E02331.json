@@ -26,51 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "超高齢化",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "健康寿命の延伸",
-    "kind": "ビジョン",
+    "text": "革新的「削るテクノロジー」による「美しい進歩」の創造",
+    "kind": "ミッション",
     "themes": [
-     "care"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "Our Core",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "削るテクノロジー",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "美しい進歩",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "最優良グローバル医療機器メーカー",
+    "text": "ダントツの「最優良グローバル医療機器メーカー」になること",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "安全性は生産性や効率性に優先する",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU9P",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5682289.0,
@@ -109,6 +92,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "81%",
+     "avg": "32.2%",
+     "pos": 92,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -137,10 +141,6 @@
      "good": -1
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

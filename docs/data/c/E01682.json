@@ -6,21 +6,21 @@
  "sec": "6284",
  "jcn": "7100001008315",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XB87",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZMZX",
+  "submitted": "2026-12-11"
  },
  "metrics": {
-  "employees": 216.0,
-  "age": 42.9,
-  "tenure": 14.3,
-  "salary": 8020000.0,
-  "female_mgr": 3.9,
-  "male_leave": 100.0,
-  "roe": 13.9,
-  "equity_ratio": 75.1,
-  "revenue": 43654000000.0,
-  "growth": 21.6
+  "employees": 215.0,
+  "age": 42.5,
+  "tenure": 14.1,
+  "salary": 7930000.0,
+  "female_mgr": 3.8,
+  "male_leave": 0.0,
+  "roe": 16.0,
+  "equity_ratio": 74.6,
+  "revenue": 50126000000.0,
+  "growth": 65.6
  },
  "flags": {},
  "mvv": {
@@ -36,7 +36,8 @@
     "text": "高い技術、サービスで恒久的な存続を追求する",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -63,45 +64,45 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XB87",
-  "end": "2025-09-30"
+  "doc": "S100ZMZX",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
-   "value": 8020000.0,
-   "pos": 83,
+   "value": 7930000.0,
+   "pos": 81,
    "n": 209,
-   "top": 17,
+   "top": 19,
    "avg": 6912000.0
   },
   "tenure": {
-   "value": 14.3,
-   "pos": 34,
+   "value": 14.1,
+   "pos": 31,
    "n": 210,
-   "top": 66,
+   "top": 69,
    "avg": 15.6
   },
   "female_mgr": {
-   "value": 3.9,
-   "pos": 49,
+   "value": 3.8,
+   "pos": 48,
    "n": 172,
-   "top": 51,
+   "top": 52,
    "avg": 4.0
   },
   "male_leave": {
-   "value": 100.0,
-   "pos": 88,
+   "value": 0.0,
+   "pos": 1,
    "n": 179,
-   "top": 12,
-   "avg": 83.3
+   "top": 99,
+   "avg": 83.2
   },
   "growth": {
-   "value": 21.6,
-   "pos": 44,
+   "value": 65.6,
+   "pos": 88,
    "n": 210,
-   "top": 56,
-   "avg": 27.0
+   "top": 12,
+   "avg": 27.2
   }
  },
  "check": {
@@ -114,19 +115,19 @@
    "facts": []
   },
   "challenge": {
-   "v": "avg",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "21.6%",
-     "avg": "27%",
-     "pos": 44,
+     "val": "65.6%",
+     "avg": "27.2%",
+     "pos": 88,
      "n": 210,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
+     "at": "2026-09-30",
+     "good": 1
     }
    ]
   },

@@ -24,13 +24,59 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "医療とは何か、看護とは何か、介護とは何かを奥深く理解することを原動力とし、より優れた製品を世に送り出す喜びを共感すること",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "いのちの力になりたい。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人を信じること",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "原理原則を探求し、ぶれないこと",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "永続する成長ビジネスモデルをつくりあげること",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "周囲への感謝を忘れないこと",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100ZIG2",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7104849.0,
@@ -68,5 +114,97 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "16.2年",
+     "avg": "13.8年",
+     "pos": 78,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "710万円",
+     "avg": "680万円",
+     "pos": 59,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "0%",
+     "avg": "7.7%",
+     "pos": 3,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 82,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-3%",
+     "avg": "23%",
+     "pos": 10,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

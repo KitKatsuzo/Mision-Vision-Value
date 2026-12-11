@@ -26,21 +26,11 @@
  "mvv": {
   "words": [
    {
-    "text": "チャレンジ精神",
-    "kind": "経営理念",
+    "text": "”アイデア”を”カタチ”にする会社",
+    "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
-   },
-   {
-    "text": "My Purpose",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "”アイデア”を”カタチ”にする会社",
-    "kind": "ビジョン",
-    "themes": []
    },
    {
     "text": "世界のMobility社会をリードする”Great”Company",
@@ -53,29 +43,31 @@
     "text": "小さな気づきと技術をつなぎ、心地よい生活と持続可能な社会を創造する",
     "kind": "パーパス",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "グローバル展開力",
-    "kind": "パーパス",
-    "themes": []
+    "text": "チャレンジ、イノベーション、コミュニケーション、コラボレーション",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    },
    {
-    "text": "人材育成",
-    "kind": "経営理念",
+    "text": "チャレンジ精神と創造性をニフコスピリットの支柱として成長し続けてきました",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGQB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7463337.0,
@@ -135,8 +127,8 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

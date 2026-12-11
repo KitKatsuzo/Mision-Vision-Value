@@ -29,11 +29,12 @@
     "text": "Ｉ3☆55 お客様の期待を超える組織体へ",
     "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "sincere",
+     "challenge"
     ]
    },
    {
-    "text": "お客様の未来を共に創るパートナーへ",
+    "text": "ペットを通じて人に安らぎを与え、豊かでゆとりのある生活環境作りをサポートすることにより社会貢献する",
     "kind": "経営理念",
     "themes": [
      "society",
@@ -41,17 +42,42 @@
     ]
    },
    {
+    "text": "世界一のペットカテゴリー企画会社を目指して",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "挑戦、さらなる成長へ",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様の未来を共に創るパートナーへ",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
     "text": "人とペットの真の共生",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y67Z",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5585005.0,
@@ -94,8 +120,33 @@
    "v": "hard",
    "facts": []
   },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.1%",
+     "avg": "23%",
+     "pos": 32,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -31,47 +31,72 @@
  "mvv": {
   "words": [
    {
-    "text": "パーパス“Fun for All into the Future”",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "Fun for All into the Future",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "Connect with Fans",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "360度、全方位のFansとつながる",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "いいものつくる",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "さらなる事業規模の拡大",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "もっとひろげる",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "夢・遊び・感動",
-    "kind": "パーパス",
-    "themes": []
+    "text": "そだてつづける",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "みがきふかめる",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "同魂異才",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    },
    {
-    "text": "②中長期",
-    "kind": "パーパス",
-    "themes": []
+    "text": "Connect with 360",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBXE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9838000.0,
@@ -109,5 +134,68 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51.6%",
+     "avg": "17.2%",
+     "pos": 83,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "25.8%",
+     "avg": "9.6%",
+     "pos": 92,
+     "n": 92,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "91.3%",
+     "avg": "80.5%",
+     "pos": 62,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

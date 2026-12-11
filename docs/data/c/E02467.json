@@ -24,13 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Enjoy Being Professional",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "常に「楽しい」を創造し続ける人",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YGG0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6252418.0,
@@ -48,15 +64,15 @@
   },
   "female_mgr": {
    "value": 10.9,
-   "pos": 33,
-   "n": 424,
-   "top": 67,
+   "pos": 34,
+   "n": 425,
+   "top": 66,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 376,
+   "n": 377,
    "top": 21,
    "avg": 85.7
   },
@@ -68,5 +84,27 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "47.6%",
+     "avg": "45%",
+     "pos": 53,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

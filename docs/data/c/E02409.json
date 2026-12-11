@@ -27,28 +27,26 @@
   "words": [
    {
     "text": "今までにない、いろどり豊かなシーンを広げる。",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
     "text": "モノづくりとサービスのプロフェッショナル",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "知のめぐり",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YA6U",
   "end": "2026-03-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6000415.0,
@@ -87,7 +85,28 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.8%",
+     "avg": "15.8%",
+     "pos": 59,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-20",
+     "good": 0
+    }
+   ]
+  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

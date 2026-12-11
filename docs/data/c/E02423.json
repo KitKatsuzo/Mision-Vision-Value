@@ -26,17 +26,19 @@
  "mvv": {
   "words": [
    {
-    "text": "つつむ心",
+    "text": "私たちは、次の世代に誇れる未来をつくり続けます。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAZH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7534967.0,
@@ -74,5 +76,10 @@
    "avg": 18.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

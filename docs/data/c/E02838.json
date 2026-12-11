@@ -26,25 +26,33 @@
  "mvv": {
   "words": [
    {
-    "text": "私たち一人ひとりのはたらきで 心豊かな暮らしをつくり出し 喜びあえる未来にしよう",
-    "kind": "経営理念",
+    "text": "もの造りサポーティングカンパニー",
+    "kind": "その他",
     "themes": [
-     "diverse",
      "society"
     ]
    },
    {
-    "text": "スズデンＣＳＲ要綱",
-    "kind": "行動指針",
-    "themes": []
+    "text": "私たち一人ひとりのはたらきで 心豊かな暮らしをつくり出し 喜びあえる未来にしよう",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客第一",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG54",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6582000.0,
@@ -83,37 +91,12 @@
   }
  },
  "check": {
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "7%",
-     "avg": "7.7%",
-     "pos": 46,
-     "n": 236,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "100%",
-     "avg": "75%",
-     "pos": 82,
-     "n": 222,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

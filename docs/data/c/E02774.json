@@ -28,22 +28,25 @@
     "text": "お客様とのきずなを深め、常に新領域にはばたき、幅広い知見で業界をきわめ、価値創造企業として社会に貢献する。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "グローバルな商社力",
+    "text": "市場や社会の変化および未来を見据え、価値創造や課題解決に向けた変革・挑戦を導くパートナーとして、お客様と共に歩み続け、新",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMNZ",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6720000.0,
@@ -82,6 +85,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -98,10 +109,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

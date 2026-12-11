@@ -36,26 +36,30 @@
     "text": "自主自律",
     "kind": "行動指針",
     "themes": [
-     "speed"
+     "grow"
     ]
    },
    {
     "text": "川上海渡",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "創意工夫",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKF2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5150700.0,
@@ -98,9 +102,26 @@
    "v": "none",
    "facts": []
   },
-  "speed": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-4%",
+     "avg": "20.4%",
+     "pos": 18,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

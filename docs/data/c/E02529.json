@@ -26,22 +26,28 @@
  "mvv": {
   "words": [
    {
-    "text": "DEAR",
+    "text": "多彩・多才な人材を活かし、育て、報いる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    },
    {
-    "text": "アップを図っています。",
-    "kind": "バリュー",
-    "themes": []
+    "text": "多彩・多才な人材がつながりながらやりがいと誇りをもって、社会や産業の課題解決に挑む会社",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB25",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 21125472.0,
@@ -79,5 +85,39 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "13.1%",
+     "avg": "7.7%",
+     "pos": 73,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "52.6%",
+     "avg": "75%",
+     "pos": 31,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -26,25 +26,27 @@
  "mvv": {
   "words": [
    {
-    "text": "社員一人ひとりの幸せ",
+    "text": "社員一人ひとりの幸せと企業理念の実現を両立させる",
     "kind": "経営理念",
     "themes": [
      "care",
-     "diverse"
+     "sincere"
     ]
    },
    {
     "text": "世の中にないものをつくる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5GM",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 10391228.0,
@@ -72,14 +74,14 @@
    "pos": 100,
    "n": 179,
    "top": 1,
-   "avg": 83.3
+   "avg": 83.2
   },
   "growth": {
    "value": 92.2,
    "pos": 95,
    "n": 210,
    "top": 5,
-   "avg": 27.0
+   "avg": 27.2
   }
  },
  "check": {
@@ -112,29 +114,21 @@
     }
    ]
   },
-  "diverse": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "16.1%",
-     "avg": "4%",
-     "pos": 96,
-     "n": 172,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "125%",
-     "avg": "83.3%",
-     "pos": 100,
-     "n": 179,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "92.2%",
+     "avg": "27.2%",
+     "pos": 95,
+     "n": 210,
      "src": "有価証券報告書",
      "at": "2026-02-28",
      "good": 1

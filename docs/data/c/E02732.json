@@ -36,34 +36,39 @@
     "text": "快適で豊かな住環境の創造",
     "kind": "経営理念",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Further Growth 24",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "Value Proposition 27",
+    "kind": "ビジョン",
+    "themes": [
      "challenge",
      "society"
     ]
    },
    {
-    "text": "価値提案によるパートナーとの結びつき強化",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "持続可能な経営基盤構築",
-    "kind": "バリュー",
+    "text": "自立・協働・共創型人材",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "grow",
+     "team"
     ]
-   },
-   {
-    "text": "人的資本経営の実践",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ4A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6812349.0,
@@ -102,6 +107,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -119,8 +132,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -27,23 +27,25 @@
    {
     "text": "人が好き、車が好き",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care",
+     "sincere"
+    ]
    },
    {
     "text": "ヒューマンカーライフの創造を通じ社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCAP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 4291000.0,
@@ -75,22 +77,38 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
+  "care": {
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "8.5%",
-     "avg": "23%",
-     "pos": 24,
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.08年",
+     "avg": "13.8年",
+     "pos": 67,
      "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "429万円",
+     "avg": "680万円",
+     "pos": 3,
+     "n": 297,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "society": {
    "v": "none",

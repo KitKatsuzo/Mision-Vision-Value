@@ -31,26 +31,48 @@
   "words": [
    {
     "text": "成長と進化",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
+     "challenge",
      "grow"
+    ]
+   },
+   {
+    "text": "社会課題の解決",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    },
    {
     "text": "樹とともに、人と暮らしをつなぎ、はぐくみ、彩りある未来をつくります",
     "kind": "パーパス",
     "themes": [
-     "society",
-     "team"
+     "society"
+    ]
+   },
+   {
+    "text": "行動倫理規範",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＡＬＬバリューチェーン・カーボンニュートラルへの挑戦",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI3N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6661745.0,
@@ -89,6 +111,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.9%",
+     "avg": "23%",
+     "pos": 29,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []
@@ -97,7 +136,7 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

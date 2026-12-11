@@ -23,13 +23,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "平和グループは、総合レジャーを通じて「豊かな未来」をつくります",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な地球環境への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ステークホルダーと共に成長し豊かな未来を創造する",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YM5Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6597192.0,
@@ -47,18 +70,27 @@
   },
   "male_leave": {
    "value": 71.4,
-   "pos": 33,
+   "pos": 34,
    "n": 179,
-   "top": 67,
-   "avg": 83.3
+   "top": 66,
+   "avg": 83.2
   },
   "growth": {
    "value": 112.3,
    "pos": 97,
    "n": 210,
    "top": 3,
-   "avg": 27.0
+   "avg": 27.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

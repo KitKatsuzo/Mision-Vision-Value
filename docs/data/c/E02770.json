@@ -26,32 +26,65 @@
  "mvv": {
   "words": [
    {
-    "text": "時間価値",
-    "kind": "バリュー",
-    "themes": []
+    "text": "Best Place To Grow",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
-    "text": "組織構築",
-    "kind": "バリュー",
-    "themes": []
+    "text": "成長連鎖経営",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
-    "text": "サプライチェーン強靱化",
-    "kind": "バリュー",
-    "themes": []
+    "text": "挑戦に溢れ、世界で最も成長できる会社",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
-    "text": "s To Growの考え方を基に各種制度",
+    "text": "Right Ways To Grow",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Keep Challenging",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Think/See right",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Discipline",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB3N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9138707.0,
@@ -89,5 +122,31 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.5%",
+     "avg": "23%",
+     "pos": 44,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

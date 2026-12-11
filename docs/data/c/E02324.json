@@ -26,24 +26,64 @@
  "mvv": {
   "words": [
    {
-    "text": "挑戦する心",
-    "kind": "ミッション",
+    "text": "アクモスグループは、社会の進歩・発展に貢献するため、仕事を通して心の豊かさと技術の向上を追求し、お客様に感動していただけ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "Challenging Mind 社是「挑戦する心」をもって、事業の拡大と高付加価値化を実現し、新たな顧客を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "プロフェッショナルとして責任を最後まで全うします",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまや仲間と協力して強いチームを作ります",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "正しいと思うことを愚直なまでに誠実にやり続けます",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "創意工夫して新しいサービスを生み出します",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "認め合い、高め合う",
-    "kind": "経営理念",
-    "themes": []
+    "text": "常に向上心を持って成長し続けます",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3H2",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5225000.0,
@@ -61,15 +101,15 @@
   },
   "female_mgr": {
    "value": 6.7,
-   "pos": 16,
-   "n": 424,
-   "top": 84,
+   "pos": 17,
+   "n": 425,
+   "top": 83,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 376,
+   "n": 377,
    "top": 21,
    "avg": 85.7
   },
@@ -82,6 +122,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -98,6 +146,14 @@
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

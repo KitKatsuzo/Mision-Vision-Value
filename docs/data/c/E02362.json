@@ -27,37 +27,34 @@
   "words": [
    {
     "text": "世界中の人々のこころ豊かなくらし",
-    "kind": "ビジョン",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "顧客体験",
+    "text": "感動を・ともに・創る",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "challenge",
+     "team"
     ]
    },
    {
-    "text": "ヤマハクオリティー（品質指針）",
-    "kind": "行動指針",
+    "text": "Make Waves",
+    "kind": "その他",
     "themes": [
-     "sincere"
+     "challenge",
+     "diverse"
     ]
-   },
-   {
-    "text": "ヤマハウェイ （行動指針）",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJE7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7947497.0,
@@ -100,9 +97,55 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "14%",
+     "avg": "17.2%",
+     "pos": 46,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "10%",
+     "avg": "9.6%",
+     "pos": 52,
+     "n": 92,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "90.1%",
+     "avg": "80.5%",
+     "pos": 60,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

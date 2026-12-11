@@ -31,17 +31,20 @@
  "mvv": {
   "words": [
    {
-    "text": "つなげる",
+    "text": "誠実な行動とチャレンジ精神で、多様な「つなげる」にこだわり、新たな価値を創造することで、関わる全ての人々に安心と笑顔を提",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC07",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7959000.0,
@@ -79,5 +82,27 @@
    "avg": 18.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.1%",
+     "avg": "18%",
+     "pos": 57,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

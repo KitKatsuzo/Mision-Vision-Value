@@ -33,24 +33,64 @@
     "text": "次代の生活品質を高める 事業の創造者として 人びとの幸せを実現する",
     "kind": "パーパス",
     "themes": [
-     "challenge",
-     "care"
+     "society"
     ]
    },
    {
-    "text": "人的資本こそが企業価値を創造する源泉である",
+    "text": "社員とともに",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "株主とともに",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "取引先とともに",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "市場とともに",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "地球環境のために",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "会社組織のために",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "健康宣言",
+    "kind": "その他",
+    "themes": [
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGXI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7677901.0,
@@ -89,22 +129,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "68.7%",
-     "avg": "23%",
-     "pos": 88,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "care": {
    "v": "match",
@@ -134,6 +161,14 @@
      "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

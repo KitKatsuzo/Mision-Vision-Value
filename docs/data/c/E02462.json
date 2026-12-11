@@ -28,16 +28,17 @@
     "text": "安心をお届けする不二精機グループ",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUJ9",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5573327.0,
@@ -65,10 +66,14 @@
    "pos": 40,
    "n": 210,
    "top": 60,
-   "avg": 27.0
+   "avg": 27.2
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

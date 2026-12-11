@@ -27,16 +27,43 @@
     "text": "挑戦する個人・企業を応援し、すべてのステークホルダーと感動体験を共有し、より良い世界を創造する",
     "kind": "経営理念",
     "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Stride with Challengers",
+    "kind": "その他",
+    "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "豊かな居住空間の実現",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域創生・地域活性化",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "アジアの投資家・スタートアップとの連携",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDYC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5418000.0,
@@ -77,6 +104,10 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

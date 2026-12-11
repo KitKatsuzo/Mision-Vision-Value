@@ -33,19 +33,48 @@
     ]
    },
    {
-    "text": "新たな価値提供への挑戦を続け、彩りのある企業へ～Be Challenging, Be Colorful～",
+    "text": "新たな価値提供への挑戦を続け、彩りのある企業へ",
     "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "Be Challenging, Be Colorful",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客さまの価値（業績）を高める経営パートナー",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "五方良し経営",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "価値創造人財の育成",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIXP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7565324.0,
@@ -104,6 +133,14 @@
      "good": 0
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

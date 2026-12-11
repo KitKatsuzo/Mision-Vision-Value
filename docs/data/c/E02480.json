@@ -28,15 +28,17 @@
    {
     "text": "感動する作品や楽しめる作品を創り続ける",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYRV",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 12803185.0,
@@ -55,14 +57,14 @@
   "female_mgr": {
    "value": 33.3,
    "pos": 90,
-   "n": 424,
+   "n": 425,
    "top": 10,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 376,
+   "n": 377,
    "top": 21,
    "avg": 85.7
   },
@@ -74,5 +76,10 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

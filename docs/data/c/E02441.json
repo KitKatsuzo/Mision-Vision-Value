@@ -27,23 +27,25 @@
   "words": [
    {
     "text": "英知と活力を集結して事業の発展を目指し、法令順守のもと我々が誇れる会社を目指す。",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "合成樹脂の可能性を切り拓き、新しい未来を創出しよう",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJVJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5898000.0,
@@ -85,6 +87,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.2%",
+     "avg": "18%",
+     "pos": 38,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

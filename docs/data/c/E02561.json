@@ -25,11 +25,39 @@
  "mvv": {
   "words": [
    {
+    "text": "一．社業を通じて社会に貢献せん",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "二．和をもって最善をつくさん",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "三．善意と良識を身上として日々を全うせん",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "地域社会と地域産業の持続的成長に信頼のサプライチェーンで貢献する",
     "kind": "パーパス",
     "themes": [
-     "grow",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "常にお客様から第一に求められる企業に",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
     ]
    },
    {
@@ -38,14 +66,22 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "多様性を尊重した能力発揮の場を提供し、自ら考え主体的にやり抜く人財を求め育て報いる",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAX9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7636000.0,
@@ -77,17 +113,38 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
   },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "83.3%",
+     "avg": "75%",
+     "pos": 59,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

@@ -29,17 +29,23 @@
     "text": "社会とくらしのパートナー～エネルギーと共に・車と共に・家庭と共に～",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "society"
+    ]
+   },
+   {
+    "text": "エネルギーとサービスをお届けすることを使命とし、人々の豊かなくらしと持続可能な社会の発展に貢献",
+    "kind": "ミッション",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC4K",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 10009720.0,
@@ -80,10 +86,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

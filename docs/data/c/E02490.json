@@ -29,16 +29,16 @@
     "text": "科学技術を通じて最先端テクノロジーの発展に貢献し、人々にゆとり創造を実現する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XYYG",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8377000.0,
@@ -77,22 +77,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "106.3%",
-     "avg": "18%",
-     "pos": 98,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-01-31",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

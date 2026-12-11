@@ -26,31 +26,54 @@
  "mvv": {
   "words": [
    {
-    "text": "誇りの持てる会社を実現",
-    "kind": "ビジョン",
+    "text": "不可欠な存在",
+    "kind": "経営理念",
     "themes": []
+   },
+   {
+    "text": "問題を解決",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "誇りの持てる会社を実現",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
    },
    {
     "text": "未来を変えテック、イノテック ～Innovation Technology～",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "未来社会に貢献する",
-    "kind": "経営理念",
+    "text": "最先端技術と人を繋ぎ、豊かで快適な未来社会に貢献する",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "顧客に寄り添い、ともに課題を解決する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ5D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8410465.0,
@@ -89,8 +112,62 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.9年",
+     "avg": "16.1年",
+     "pos": 36,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "841万円",
+     "avg": "710万円",
+     "pos": 79,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25.5%",
+     "avg": "20.4%",
+     "pos": 57,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

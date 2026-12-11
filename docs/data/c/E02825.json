@@ -28,35 +28,25 @@
    {
     "text": "Business to Belief",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "終始一誠意",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "世界人権宣言",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "国際労働機関 (ILO) の中核的労働基準",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "国際ビジネスと人権に関する指導原則",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHKP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9002299.0,
@@ -94,5 +84,31 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "10.8%",
+     "avg": "23%",
+     "pos": 26,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

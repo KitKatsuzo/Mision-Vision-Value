@@ -26,27 +26,27 @@
  "mvv": {
   "words": [
    {
-    "text": "感性開発企業",
+    "text": "最高のコンテンツで世界中の人々を夢中にさせる企業",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "CAPCOM-SHIP",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "最高のコンテンツで世界中の人々を夢中にさせる企業",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCGO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9852000.0,
@@ -65,15 +65,15 @@
   "female_mgr": {
    "value": 11.8,
    "pos": 38,
-   "n": 424,
+   "n": 425,
    "top": 62,
    "avg": 14.3
   },
   "male_leave": {
    "value": 79.7,
-   "pos": 43,
-   "n": 376,
-   "top": 57,
+   "pos": 42,
+   "n": 377,
+   "top": 58,
    "avg": 85.7
   },
   "growth": {
@@ -84,5 +84,18 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

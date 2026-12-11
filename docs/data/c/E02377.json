@@ -26,6 +26,20 @@
  "mvv": {
   "words": [
    {
+    "text": "独自分野に果敢に挑戦する開拓精神",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "失敗を恐れず独自分野に挑戦する経営と努力の結果、失敗してもそれを許容する風土",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "技術と品質",
     "kind": "バリュー",
     "themes": [
@@ -36,17 +50,24 @@
     "text": "スピードと革新性",
     "kind": "バリュー",
     "themes": [
-     "challenge",
-     "speed"
+     "speed",
+     "challenge"
+    ]
+   },
+   {
+    "text": "マミヤ・オーピーグループの思考および行動の全ては、独自の生産・ICT技術を基盤とするディテールにこだわったモノづくり・コ",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ8W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6665060.0,
@@ -74,21 +95,17 @@
    "pos": 26,
    "n": 179,
    "top": 74,
-   "avg": 83.3
+   "avg": 83.2
   },
   "growth": {
    "value": 62.3,
-   "pos": 88,
+   "pos": 87,
    "n": 210,
-   "top": 12,
-   "avg": 27.0
+   "top": 13,
+   "avg": 27.2
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -97,14 +114,18 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "62.3%",
-     "avg": "27%",
-     "pos": 88,
+     "avg": "27.2%",
+     "pos": 87,
      "n": 210,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "speed": {
    "v": "hard",

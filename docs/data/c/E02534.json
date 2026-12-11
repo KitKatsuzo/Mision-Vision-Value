@@ -28,6 +28,29 @@
  "mvv": {
   "words": [
    {
+    "text": "人の企業である",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "挑戦の企業である",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "共存共栄の企業である",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
     "text": "社会的責任の企業である",
     "kind": "経営理念",
     "themes": [
@@ -35,29 +58,19 @@
     ]
    },
    {
-    "text": "積極的な成長投資",
-    "kind": "ビジョン",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "共生NEXT100",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "人の企業である",
+    "text": "生活文化提案企業として、人々の生活の質の向上に寄与し、豊かな夢のある社会の実現に貢献してまいります",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBCW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6750000.0,
@@ -82,11 +95,61 @@
   }
  },
  "check": {
-  "society": {
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11.8年",
+     "avg": "13.8年",
+     "pos": 32,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "675万円",
+     "avg": "680万円",
+     "pos": 49,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
    "v": "none",
    "facts": []
   },
-  "grow": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41.8%",
+     "avg": "23%",
+     "pos": 74,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

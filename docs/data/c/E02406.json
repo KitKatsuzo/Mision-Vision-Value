@@ -26,54 +26,36 @@
  "mvv": {
   "words": [
    {
-    "text": "新たな暮らし価値",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "家族の笑顔を創ります",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "人と暮らしの未来を拓く",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
-   },
-   {
-    "text": "ファン化促進",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "専業力強化",
-    "kind": "ビジョン",
-    "themes": []
    },
    {
     "text": "クリナップグループ全社員の笑顔に満ちた毎日を創る",
     "kind": "ミッション",
     "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "個々の違いをチームの力にし、多様な一人ひとりが輝く",
-    "kind": "ミッション",
-    "themes": [
-     "diverse",
-     "team"
+     "care",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHN2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 5572064.0,
@@ -116,6 +98,27 @@
    "v": "none",
    "facts": []
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.7%",
+     "avg": "17.2%",
+     "pos": 54,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -144,39 +147,6 @@
      "good": 0
     }
    ]
-  },
-  "diverse": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "3.6%",
-     "avg": "9.6%",
-     "pos": 19,
-     "n": 92,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "80.5%",
-     "avg": "80.5%",
-     "pos": 50,
-     "n": 83,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

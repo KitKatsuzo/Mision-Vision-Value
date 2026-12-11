@@ -32,27 +32,27 @@
  "mvv": {
   "words": [
    {
-    "text": "AGI（Artificial General Intelligence：汎用人工知能）が全人類に利益をもたらすようにする",
-    "kind": "ミッション",
-    "themes": []
+    "text": "情報革命で人々を幸せに",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "ChatGPT",
+    "text": "人類の進化のためにASIを実現することを使命に掲げ",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "調整後純有利子負債÷保有株式価値で算出（注１）。",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGH5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 13195551.0,
@@ -71,14 +71,14 @@
   "female_mgr": {
    "value": 27.0,
    "pos": 82,
-   "n": 424,
+   "n": 425,
    "top": 18,
    "avg": 14.3
   },
   "male_leave": {
    "value": 88.9,
    "pos": 54,
-   "n": 376,
+   "n": 377,
    "top": 46,
    "avg": 85.7
   },
@@ -90,5 +90,31 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25.3%",
+     "avg": "45%",
+     "pos": 33,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

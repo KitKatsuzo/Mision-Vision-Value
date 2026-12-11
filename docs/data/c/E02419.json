@@ -26,22 +26,33 @@
  "mvv": {
   "words": [
    {
-    "text": "創意工夫",
+    "text": "健全なレジャーの発展と心豊かな社会づくりに貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "独創的な商品",
+    "text": "パチンコ・パチスロ業界のリーディングカンパニーとしての使命を果たす",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "創意工夫",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI30",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 9319000.0,
@@ -69,15 +80,37 @@
    "pos": 8,
    "n": 179,
    "top": 92,
-   "avg": 83.3
+   "avg": 83.2
   },
   "growth": {
    "value": 111.2,
    "pos": 97,
    "n": 210,
    "top": 3,
-   "avg": 27.0
+   "avg": 27.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "111.2%",
+     "avg": "27.2%",
+     "pos": 97,
+     "n": 210,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

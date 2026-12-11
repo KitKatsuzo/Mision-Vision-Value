@@ -27,25 +27,58 @@
     "text": "人と環境にやさしい空間創造",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "多様な人材の活躍に関するワーキンググループ",
+    "text": "持続可能な社会の実現に貢献する企業であり続ける",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人が生活し働くあらゆる空間を快適で機能的かつ効率的な環境に創造することによる顧客満足度の向上",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "エンゲージメント向上に繋がる労働環境の実現",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "企業の公器としての社会的責任",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会の実現（ＳＤＧｓ実現に向けたＥＳＧやカーボンニュートラルへの対応等）に対し優先的に対処すべき取り組み課題に",
     "kind": "ミッション",
     "themes": [
-     "grow",
-     "diverse"
+     "society"
+    ]
+   },
+   {
+    "text": "くろがね工作所健康経営宣言",
+    "kind": "その他",
+    "themes": [
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XN3N",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 4881000.0,
@@ -70,34 +103,42 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-24.3%",
-     "avg": "17.2%",
-     "pos": 6,
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "20.3年",
+     "avg": "14.2年",
+     "pos": 94,
      "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "488万円",
+     "avg": "573万円",
+     "pos": 17,
+     "n": 109,
      "src": "有価証券報告書",
      "at": "2025-11-30",
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "diverse": {
-   "v": "none",
-   "facts": []
   }
  }
 }

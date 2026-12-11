@@ -26,29 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "Value Up from Creativity",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "既存間仕切事業の成長",
-    "kind": "ビジョン",
+    "text": "我が社の基本理念",
+    "kind": "経営理念",
     "themes": [
-     "grow"
+     "society",
+     "sincere"
     ]
-   },
-   {
-    "text": "新規製品の創出",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAOG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 6662000.0,
@@ -87,8 +78,12 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

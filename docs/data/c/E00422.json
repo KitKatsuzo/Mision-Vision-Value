@@ -6,113 +6,73 @@
  "sec": "2551",
  "jcn": "9180301001869",
  "latest": {
-  "end": "2025-09-20",
-  "doc": "S100X978",
-  "submitted": "2025-12-10"
+  "end": "2026-09-20",
+  "doc": "S100ZLO1",
+  "submitted": "2026-12-11"
  },
  "metrics": {
-  "employees": 330.0,
+  "employees": 340.0,
   "age": 42.0,
-  "tenure": 17.4,
-  "salary": 6641467.0,
-  "female_mgr": 12.4,
-  "male_leave": 62.5,
-  "roe": 10.6,
-  "equity_ratio": 26.0,
-  "revenue": 32872887000.0,
-  "growth": 9.2
+  "tenure": 16.6,
+  "salary": 6647903.0,
+  "female_mgr": 11.9,
+  "male_leave": 90.0,
+  "roe": 8.7,
+  "equity_ratio": 26.9,
+  "revenue": 33178445000.0,
+  "growth": 8.1
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "グループ企業ビジョン",
+    "text": "Go to a Perfect World（GoPW）",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "人と自然が共生できる環境の創造",
-    "kind": "経営理念",
     "themes": [
      "society"
-    ]
-   },
-   {
-    "text": "持続的発展が可能な社会づくりに貢献します",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "持続可能な社会の発展への貢献",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "多様な価値観を持つ人財の育成",
-    "kind": "その他",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "多様な人財の活躍を推進",
-    "kind": "その他",
-    "themes": [
-     "diverse"
-    ]
-   },
-   {
-    "text": "個人の属性に関係なく、多様な人権を尊重する",
-    "kind": "行動指針",
-    "themes": [
-     "diverse"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100X978",
-  "end": "2025-09-20"
+  "doc": "S100ZLO1",
+  "end": "2026-09-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
-   "value": 6641467.0,
+   "value": 6647903.0,
    "pos": 55,
    "n": 122,
    "top": 45,
    "avg": 6445854.5
   },
   "tenure": {
-   "value": 17.4,
-   "pos": 80,
+   "value": 16.6,
+   "pos": 70,
    "n": 123,
-   "top": 20,
+   "top": 30,
    "avg": 15.2
   },
   "female_mgr": {
-   "value": 12.4,
-   "pos": 66,
+   "value": 11.9,
+   "pos": 62,
    "n": 115,
-   "top": 34,
+   "top": 38,
    "avg": 10.4
   },
   "male_leave": {
-   "value": 62.5,
-   "pos": 22,
+   "value": 90.0,
+   "pos": 48,
    "n": 115,
-   "top": 78,
+   "top": 52,
    "avg": 90.9
   },
   "growth": {
-   "value": 9.2,
-   "pos": 17,
+   "value": 8.1,
+   "pos": 15,
    "n": 125,
-   "top": 83,
+   "top": 85,
    "avg": 22.1
   }
  },
@@ -120,57 +80,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "diverse": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "12.4%",
-     "avg": "10.4%",
-     "pos": 66,
-     "n": 115,
-     "src": "有価証券報告書",
-     "at": "2025-09-20",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "62.5%",
-     "avg": "90.9%",
-     "pos": 22,
-     "n": 115,
-     "src": "有価証券報告書",
-     "at": "2025-09-20",
-     "good": -1
-    },
-    {
-     "kind": "promise",
-     "k": "管理職に占める女性労働者の比率 2030年度までに15％",
-     "p": 1,
-     "val": "pending",
-     "src": "有価証券報告書",
-     "at": "2024-09-20",
-     "good": 0
-    },
-    {
-     "kind": "promise",
-     "k": "労働者の男女の賃金の差異 2030年度までに75％",
-     "p": 2,
-     "val": "nodata",
-     "src": "有価証券報告書",
-     "at": "2024-09-20",
-     "good": 0
-    }
-   ]
   }
  },
  "history": {

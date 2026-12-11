@@ -30,6 +30,13 @@
  "mvv": {
   "words": [
    {
+    "text": "現場主義",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "顧客第一主義",
     "kind": "経営理念",
     "themes": [
@@ -40,25 +47,33 @@
     "text": "環境、安全、安心、健康",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "食品トレー容器を通じて、お客様の快適な食生活を創造する企業グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "食品トレーを通じて、お客様の快適な食生活を創造する",
     "kind": "ミッション",
     "themes": [
-     "challenge",
+     "society",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDYF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7611000.0,
@@ -101,6 +116,10 @@
    "v": "hard",
    "facts": []
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -122,27 +141,6 @@
      "item": "salary",
      "val": "761万円",
      "avg": "716万円",
-     "pos": 64,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "22.9%",
-     "avg": "18%",
      "pos": 64,
      "n": 200,
      "src": "有価証券報告書",

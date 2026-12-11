@@ -30,21 +30,28 @@
  "mvv": {
   "words": [
    {
-    "text": "喜ばれる企業",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "人材重視",
     "kind": "経営理念",
     "themes": [
-     "grow"
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "喜ばれる企業",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "人こそ企業の決め手",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
    },
    {
     "text": "Innovative quality company -新たな価値を創造し続ける-",
@@ -52,21 +59,14 @@
     "themes": [
      "challenge"
     ]
-   },
-   {
-    "text": "Innovative quality company ―新たな価値を創造し続ける―",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCXB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 7796981.0,
@@ -107,6 +107,43 @@
  "check": {
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.6年",
+     "avg": "17.4年",
+     "pos": 56,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "780万円",
+     "avg": "686万円",
+     "pos": 83,
+     "n": 77,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {

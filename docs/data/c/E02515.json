@@ -29,37 +29,23 @@
     "text": "人間の創造性発揮のための環境づくりを通して豊かな社会の実現に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "情報の価値化と知の協創をデザインする",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "働き方変革",
-    "kind": "経営理念",
     "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "学び方変革",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "grow"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z6XO",
   "end": "2026-07-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "bench": {
   "salary": {
    "value": 8016008.0,
@@ -98,28 +84,7 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "91.9%",
-     "avg": "23%",
-     "pos": 94,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-07-20",
-     "good": 1
-    }
-   ]
-  },
   "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
    "v": "none",
    "facts": []
   }
