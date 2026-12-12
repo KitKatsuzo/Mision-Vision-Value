@@ -28,41 +28,25 @@
    {
     "text": "いつも、人から。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere",
+     "diverse"
+    ]
    },
    {
-    "text": "誰一人取り残さない",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "環境に優しいより豊かな生活・文化",
-    "kind": "バリュー",
+    "text": "グループＥＳＧ経営",
+    "kind": "その他",
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "お客様視点に立った経営",
-    "kind": "バリュー",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "人と企業の双方の成長",
-    "kind": "バリュー",
-    "themes": [
-     "grow"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4X5",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7920000.0,
@@ -101,15 +85,40 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "grow": {
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "34.8%",
+     "avg": "12.5%",
+     "pos": 90,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "2.292%",
+     "avg": "75%",
+     "pos": 11,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

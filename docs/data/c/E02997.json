@@ -33,22 +33,49 @@
     ]
    },
    {
-    "text": "Vision110",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "安全安心で快適な「環境」と「信頼」をお届けする",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "110年目の新創業",
+    "text": "Vision110",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "供給責任",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "両利きの経営",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自律と変革",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD0K",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5409000.0,
@@ -89,6 +116,35 @@
  "check": {
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.4%",
+     "avg": "23%",
+     "pos": 38,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

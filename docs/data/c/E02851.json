@@ -26,17 +26,57 @@
  "mvv": {
   "words": [
    {
-    "text": "トータルソリューション技術商社",
+    "text": "人と人、技術と技術を信頼で結び、輝く未来を創造する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業倫理の遵守と社会への貢献",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "信頼：最良のサービスを提供し、お客様との高い信頼関係を築こう！",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "技術：お客様に役立つ新技術の吸収と革新に努めよう！",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "総合力：個々の強みを結集し、トータルサービスを創造しよう！",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "！Ｌｉｎｋ",
+    "kind": "パーパス",
+    "themes": [
+     "diverse",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHGY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7909000.0,
@@ -74,5 +114,64 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.6%",
+     "avg": "23%",
+     "pos": 65,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "0%",
+     "avg": "7.7%",
+     "pos": 3,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "52.9%",
+     "avg": "75%",
+     "pos": 31,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

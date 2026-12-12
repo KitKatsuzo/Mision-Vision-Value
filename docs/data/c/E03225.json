@@ -28,20 +28,38 @@
    {
     "text": "感動クリエーションカンパニー",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "感動接客",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "感動商品",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "感動売場",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ0B",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6877000.0,
@@ -79,5 +97,10 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

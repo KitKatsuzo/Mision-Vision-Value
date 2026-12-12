@@ -30,24 +30,33 @@
  "mvv": {
   "words": [
    {
+    "text": "快適な食空間、心温まる接客、そして美味しい料理は人々を『幸せ』にします。",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "お客様から褒められる店を創ろう！",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "プロの技と、プロの味と、プロの誇りを。次のステージは、挑戦の先にある。",
-    "kind": "経営理念",
+    "text": "自奮自発の精神",
+    "kind": "行動指針",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    },
    {
-    "text": "快適な食空間、心温まる接客、そして美味しい料理は人々を幸せにします",
-    "kind": "ミッション",
+    "text": "プロの技と、プロの味と、プロの誇りを。次のステージは、挑戦の先にある。",
+    "kind": "その他",
     "themes": [
-     "care"
+     "challenge"
     ]
    },
    {
@@ -60,29 +69,24 @@
    {
     "text": "全てのステークホルダーとの共栄",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "採用の多様化",
-    "kind": "バリュー",
     "themes": [
-     "diverse"
+     "society"
     ]
    },
    {
-    "text": "公平な登用・環境整備",
-    "kind": "バリュー",
+    "text": "地球環境の保全",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHJQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6620000.0,
@@ -121,6 +125,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
@@ -142,67 +150,9 @@
     }
    ]
   },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "11.3年",
-     "avg": "10.9年",
-     "pos": 54,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "662万円",
-     "avg": "546万円",
-     "pos": 77,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
-  },
-  "diverse": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "2.6%",
-     "avg": "12.5%",
-     "pos": 9,
-     "n": 288,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "14.3%",
-     "avg": "75%",
-     "pos": 14,
-     "n": 265,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
   }
  }
 }

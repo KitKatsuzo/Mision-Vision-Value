@@ -28,43 +28,67 @@
    {
     "text": "独り歩きのできる商品を提供すべき",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    },
    {
     "text": "より良い金物を自ら考え、自ら普及させて行く",
     "kind": "経営理念",
     "themes": [
-     "speed"
+     "challenge",
+     "sincere"
     ]
    },
    {
     "text": "創意・誠実・進取",
     "kind": "経営理念",
     "themes": [
+     "challenge",
      "sincere"
     ]
    },
    {
-    "text": "バリアフリー・快適性・安全性・利便性・汎用性",
-    "kind": "バリュー",
-    "themes": [
-     "sincere"
-    ]
+    "text": "企業行動規範",
+    "kind": "行動指針",
+    "themes": []
    },
    {
-    "text": "自然環境への配慮",
-    "kind": "バリュー",
+    "text": "人や社会、自然や地球にやさしい、環境に配慮した企業を目指します。",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "エコロジーとエコノミーを同化（環境と経済の両立）させた商品の設計・開発・製造管理・販売に取り組みます。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "省資源・省エネルギー、グリーン調達、廃棄物の発生抑制などを通して、環境保全及び汚染の予防を推進します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境マネジメントシステムを構築して、継続的に改善します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z38M",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6906000.0,
@@ -103,9 +127,22 @@
   }
  },
  "check": {
-  "speed": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "5.2%",
+     "avg": "15.8%",
+     "pos": 26,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
   },
   "sincere": {
    "v": "hard",

@@ -26,24 +26,40 @@
  "mvv": {
   "words": [
    {
+    "text": "信用本位",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "感謝報恩",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "よろこびのあきない",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "心の平和と生きる力",
-    "kind": "経営理念",
+    "kind": "ミッション",
     "themes": [
-     "team"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDVL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5389000.0,
@@ -82,8 +98,12 @@
   }
  },
  "check": {
-  "team": {
+  "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

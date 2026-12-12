@@ -26,20 +26,47 @@
    {
     "text": "声のする方に、進化する。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    },
    {
-    "text": "可処分所得",
+    "text": "共存共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "Dream（めざす姿）お客様の声を経営に活かします。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Purpose（存在意義）機能と価格に新基準を実現し、生活者の「可処分所得」を増やします。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Belief（価値観、行動指針）ローコスト経営、データ経営、標準化を柱に100年の競争優位を築き、全てのステークホルダー",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGNI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 8046000.0,
@@ -70,5 +97,22 @@
    "avg": 75.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

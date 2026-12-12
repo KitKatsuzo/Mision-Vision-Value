@@ -30,34 +30,60 @@
  "mvv": {
   "words": [
    {
+    "text": "暮らしの豊かさを世界の人々に提供する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "売上高３兆円",
     "kind": "ビジョン",
     "themes": []
    },
    {
     "text": "製造物流IT小売業",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "speed"
+    ]
    },
    {
     "text": "サーキュラー（循環）ビジネスの推進",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "持続可能な調達",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "持続可能な調達",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "気候変動への対応",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お、ねだん以上。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIMF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7456000.0,
@@ -98,6 +124,14 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -29,22 +29,48 @@
     "text": "社員が誇りと喜びを感じ、地域とお客さまの生活に貢献し続ける",
     "kind": "経営理念",
     "themes": [
-     "care",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域のお客さまに誰よりも寄り添う",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域と共に成長する仕組みを構築する",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "地域の人々の暮らしの拠り所となる",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "からの乖離",
-    "kind": "経営理念",
-    "themes": []
+    "text": "革新・挑戦・スピード",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y671",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5642000.0,
@@ -83,37 +109,37 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16.9年",
-     "avg": "10.9年",
-     "pos": 81,
-     "n": 312,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-15.9%",
+     "avg": "33.5%",
+     "pos": 8,
+     "n": 313,
      "src": "有価証券報告書",
      "at": "2026-02-28",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "564万円",
-     "avg": "546万円",
-     "pos": 57,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 0
+     "good": -1
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

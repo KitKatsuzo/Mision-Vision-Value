@@ -24,13 +24,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "おかげさまの心",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域社会に貢献することを使命とし、皆様とともに成長してゆくこと",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJEV",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5083000.0,
@@ -68,5 +84,18 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

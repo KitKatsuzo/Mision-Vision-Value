@@ -29,21 +29,24 @@
     "text": "お客様の普段の食生活のお役に立つ",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "sincere",
+     "society"
     ]
    },
    {
-    "text": "人が生きていくために欠かせない食の提供",
-    "kind": "経営理念",
-    "themes": []
+    "text": "普段の食生活を通じて、地域を笑顔に",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XC2D",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5444820.0,
@@ -84,6 +87,10 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

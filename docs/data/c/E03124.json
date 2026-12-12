@@ -29,44 +29,39 @@
     "text": "持続的な成長をもとに、生活者への小売・サービスを通じてさらなる社会への貢献を目指す",
     "kind": "経営理念",
     "themes": [
-     "grow",
      "society"
     ]
    },
    {
-    "text": "働く人のために働こう",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "働くひとのために働こう",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "sincere"
+    ]
    },
    {
-    "text": "使命と行動原則",
+    "text": "人を最大の経営資本と定め、育成・評価・処遇を通じて個々の成長やチャレンジ意欲を促し、高い競争力を実現するとともに従業員の",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    },
    {
-    "text": "人的資本経営の推進",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "機動的な人材ポートフォリオの構築",
-    "kind": "経営理念",
+    "text": "自ら考え判断し、成",
+    "kind": "行動指針",
     "themes": [
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ44",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5091000.0,
@@ -105,13 +100,63 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.2年",
+     "avg": "10.9年",
+     "pos": 72,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "509万円",
+     "avg": "546万円",
+     "pos": 35,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.9%",
+     "avg": "33.5%",
+     "pos": 34,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

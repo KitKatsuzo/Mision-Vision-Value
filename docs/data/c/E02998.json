@@ -24,27 +24,26 @@
  "mvv": {
   "words": [
    {
-    "text": "資本コストや株価を意識した経営",
+    "text": "どこかにいる、だれかの未来のために",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "商品・資本・人財",
+    "text": "ヒトをつなぐ、モノをつなぐ、技術をつなぐ",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "本文説明文",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCV6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 9533000.0,
@@ -68,5 +67,27 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.6%",
+     "avg": "23%",
+     "pos": 73,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

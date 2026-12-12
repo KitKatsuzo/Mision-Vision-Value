@@ -26,22 +26,40 @@
  "mvv": {
   "words": [
    {
-    "text": "清く、正しく、美しく、事業を行うこと。",
+    "text": "社会から信頼される企業であること。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "100年続く企業",
+    "text": "清く、正しく、美しく、事業を行うこと。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会に貢献することを基本理念",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人々の豊かな暮らしづくりをサポート",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6S7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5965718.0,
@@ -79,5 +97,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

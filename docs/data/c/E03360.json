@@ -22,13 +22,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客様に夢と喜びを提供する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業の社会的責務",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YE9G",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 3840436.0,
@@ -52,5 +67,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -32,42 +32,51 @@
  "mvv": {
   "words": [
    {
-    "text": "豊かな未来",
+    "text": "双日グループは、誠実な心で世界を結び、新たな価値と豊かな未来を創造します。",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "New way, New value",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    },
    {
     "text": "事業や人材を創造し続ける総合商社",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "challenge",
+     "society",
      "grow"
     ]
    },
    {
-    "text": "2つの価値（双日が得る価値と社会が得る価値）",
-    "kind": "経営理念",
+    "text": "脱炭素社会実現への挑戦",
+    "kind": "その他",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
-    "text": "脱炭素社会実現への挑戦",
-    "kind": "ビジョン",
+    "text": "サプライチェーンを含む人権尊重",
+    "kind": "その他",
     "themes": [
-     "challenge",
+     "diverse",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9EI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 12571801.0,
@@ -110,6 +119,10 @@
    "v": "none",
    "facts": []
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -130,6 +143,35 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "7.4%",
+     "avg": "7.7%",
+     "pos": 48,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "108.9%",
+     "avg": "75%",
+     "pos": 97,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

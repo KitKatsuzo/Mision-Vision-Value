@@ -24,17 +24,42 @@
  "mvv": {
   "words": [
    {
-    "text": "見えない価値",
+    "text": "人・技術・組織の相互作用から革新を生み出し『見えない価値』に光をあてる",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "『自社の優位性』と『多様なテクノロジー』を掛け合わせ、グローバルに『変化を実装』する企業へ",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "Ｉｎｔｅｒａｃｔｉｏｎ Ｖａｌｕｅ（共創価値）",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "見えないものを見せて、できないことをできるようにすること",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYJX",
   "end": "2026-05-31"
  },
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7279599.0,
@@ -58,5 +83,35 @@
    "avg": 32.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-19.9%",
+     "avg": "32.2%",
+     "pos": 4,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

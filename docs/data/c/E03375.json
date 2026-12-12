@@ -26,17 +26,33 @@
  "mvv": {
   "words": [
    {
+    "text": "世界の人々に日本の食文化のすばらしさを伝え、幸せに貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安心・おいしい・安価”そして“楽しい”食事を提供し続ける",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "見えないところこそ大切にする",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHP5",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5213450.0,
@@ -74,5 +90,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

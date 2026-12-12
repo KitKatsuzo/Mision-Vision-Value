@@ -26,17 +26,42 @@
  "mvv": {
   "words": [
    {
+    "text": "食を通して幸せになっていただく、食を通して笑顔を作り出す",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "最も大切なものは「人」である",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
     "text": "不易流行",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "時代の変化に柔軟に対応しながら、常に進化を続けてまいります",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGJS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4139311.0,
@@ -74,5 +99,64 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.3年",
+     "avg": "10.9年",
+     "pos": 46,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "414万円",
+     "avg": "546万円",
+     "pos": 10,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.5%",
+     "avg": "33.5%",
+     "pos": 49,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

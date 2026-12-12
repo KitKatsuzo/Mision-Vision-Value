@@ -26,19 +26,34 @@
  "mvv": {
   "words": [
    {
+    "text": "よろこびの食文化の創造",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "お客様の感動が私たちの喜びとし、日本一質の高い外食企業を目指す",
     "kind": "経営理念",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "～伝統を未来につなぐために～",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGX7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5572773.0,
@@ -77,9 +92,30 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "48.4%",
+     "avg": "33.5%",
+     "pos": 64,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

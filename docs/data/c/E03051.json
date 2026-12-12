@@ -24,13 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "地域社会に対する貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業の持続的成長を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人的資源の尊重",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "One Team",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YEGP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7027848.0,
@@ -68,5 +98,47 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.2%",
+     "avg": "12.5%",
+     "pos": 11,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "70.2%",
+     "avg": "75%",
+     "pos": 48,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

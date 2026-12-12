@@ -28,32 +28,39 @@
    {
     "text": "Growing Together",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow",
+     "society"
+    ]
    },
    {
     "text": "自動車の流通革命",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "持続可能な社会の実現に貢献",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "生産→廃棄",
-    "kind": "パーパス",
-    "themes": []
+    "text": "IDOMの存在価値",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y64O",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5635000.0,
@@ -92,9 +99,30 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.5%",
+     "avg": "23%",
+     "pos": 48,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
   }
  }
 }

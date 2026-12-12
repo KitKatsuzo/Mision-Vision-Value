@@ -26,39 +26,46 @@
  "mvv": {
   "words": [
    {
-    "text": "最適な商品、最高のサービス",
+    "text": "私たちは、国内外の事業パートナーに『最適な商品、最高のサービス』を提供し、製造業の技術革新を通して産業全体の発展に寄与し",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "専門力会社 ＮａＩＴＯ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "創：気づきから創造へ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "最も重要な財産",
-    "kind": "経営理念",
-    "themes": []
+    "text": "繋：事業パートナーを繋ぐ",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
    },
    {
-    "text": "次世代の経営体制の確立",
+    "text": "結：結果を出す",
     "kind": "ビジョン",
     "themes": []
    },
    {
-    "text": "組織としての価値創造力強化",
+    "text": "広：ビジネスを広げる",
     "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4MW",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5819000.0,
@@ -97,6 +104,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -113,6 +128,10 @@
      "good": -1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

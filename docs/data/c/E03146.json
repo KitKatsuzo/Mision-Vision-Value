@@ -33,17 +33,26 @@
     ]
    },
    {
-    "text": "普段の生活",
-    "kind": "経営理念",
-    "themes": []
+    "text": "常に新鮮な感動",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "素敵な生活提案",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4A4",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4627000.0,
@@ -84,6 +93,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

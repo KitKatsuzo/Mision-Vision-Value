@@ -26,19 +26,32 @@
  "mvv": {
   "words": [
    {
-    "text": "企業の存在理由は社会貢献にある",
+    "text": "良い商品、良いサービスをお客様に提供することを通じて、社会に貢献する",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "すべての関係者と共存共栄を図り、企業価値を高める",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "企業の存在理由は社会貢献にある",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRKS",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6160000.0,
@@ -79,6 +92,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

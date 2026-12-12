@@ -35,16 +35,41 @@
    },
    {
     "text": "あたらしい、を、素材から。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人こそが白銅グループの財産＝人財である",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "安全で健康的な職場環境",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "多様な個性と能力を尊重し、自己実現できる組織風土の実現",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI9D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7775748.0,
@@ -90,6 +115,85 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.9%",
+     "avg": "23%",
+     "pos": 49,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.7年",
+     "avg": "13.8年",
+     "pos": 74,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "778万円",
+     "avg": "680万円",
+     "pos": 75,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.4%",
+     "avg": "7.7%",
+     "pos": 69,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "89.7%",
+     "avg": "75%",
+     "pos": 63,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

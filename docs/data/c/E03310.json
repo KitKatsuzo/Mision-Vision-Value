@@ -27,23 +27,33 @@
   "words": [
    {
     "text": "魚によって、世界の人々を健康で幸せにする",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "魚食文化を守り、日本の水産業の発展に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "良い魚を鮮度良く、より安い価格で提供する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGEC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6293850.0,
@@ -82,34 +92,13 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "14.2年",
-     "avg": "10.9年",
-     "pos": 72,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "629万円",
-     "avg": "546万円",
-     "pos": 73,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

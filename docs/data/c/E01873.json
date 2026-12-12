@@ -26,22 +26,33 @@
  "mvv": {
   "words": [
    {
-    "text": "Epson 25 Renewed",
+    "text": "産業の生産性と信頼性を高め、持続可能な成長を実現すること",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "省・小・精の技術",
+    "text": "学び・働き・暮らしに新たな価値を創出し可能性を広げていくこと",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人と地球がともに前に進み続けられるよう、社会価値と企業価値を同時に高めていくこと",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ6A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 8087000.0,
@@ -79,5 +90,10 @@
    "avg": 20.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

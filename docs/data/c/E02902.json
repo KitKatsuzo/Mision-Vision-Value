@@ -24,24 +24,60 @@
  "mvv": {
   "words": [
    {
+    "text": "働く社員の人間的価値づくり",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
     "text": "総合力を発揮できる組織づくり",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "株主様が納得できる付加価値づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "先行投資ができる財政価値づくり",
     "kind": "経営理念",
     "themes": []
    },
    {
-    "text": "働く社員の人間的価値づくり",
+    "text": "顧客が満足できる経済価値づくり",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "sincere"
+    ]
+   },
+   {
+    "text": "生活に役立つ価値づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会が認める会社の存在価値づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDHJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5346684.0,
@@ -66,6 +102,10 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -94,6 +134,18 @@
      "good": -1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

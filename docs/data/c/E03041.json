@@ -28,7 +28,10 @@
    {
     "text": "サービス先端企業",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "顧客満足主義の実践",
@@ -40,39 +43,39 @@
    {
     "text": "取引先との相互利益の尊重",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "創造的革新の社風創り",
-    "kind": "バリュー",
+    "kind": "経営理念",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "GLOBAL NEO FINANCE COMPANY～金融をコアとしたグローバルな総合生活サービスグループ～",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "ビジネスを創り拡大させる“夢中力人材”",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
-    "text": "エンゲージメントを高めて組織パフォーマンスを最大化",
-    "kind": "ミッション",
-    "themes": []
+    "text": "ビジネスを創り拡大させる“夢中力人材”",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCDE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6668835.0,
@@ -111,6 +114,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

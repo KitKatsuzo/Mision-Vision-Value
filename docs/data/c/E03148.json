@@ -26,30 +26,40 @@
  "mvv": {
   "words": [
    {
-    "text": "快適な視力補正",
-    "kind": "ミッション",
-    "themes": []
+    "text": "共存・共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "オシャレの楽しさ",
-    "kind": "ミッション",
-    "themes": []
+    "text": "お客さまの暮らしを、より快適に、より豊かにする企業となることを目指し、安心の技術、納得の商品、気持ちに寄り添うサービスを",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "自らが学ぶ",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": [
-     "grow",
-     "speed"
+     "grow"
     ]
+   },
+   {
+    "text": "愛眼行動指針",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJUD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4191128.0,
@@ -88,12 +98,16 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "speed": {
+  "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

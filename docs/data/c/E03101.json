@@ -34,33 +34,32 @@
    },
    {
     "text": "持続可能な社会の実現",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "グループの成長",
-    "kind": "経営理念",
+    "text": "お客様の生活を彩る様々な物語を創造していくこと",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "sincere"
     ]
    },
    {
-    "text": "お客様の生活を彩る様々な物語を創造していく",
-    "kind": "経営理念",
+    "text": "お客様の日常に幸せをもたらす存在であること",
+    "kind": "その他",
     "themes": [
-     "challenge",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUR2",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7592000.0,
@@ -102,27 +101,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-15.6%",
-     "avg": "33.5%",
-     "pos": 8,
-     "n": 313,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
   },
   "sincere": {
    "v": "hard",

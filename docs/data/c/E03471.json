@@ -26,29 +26,47 @@
  "mvv": {
   "words": [
    {
+    "text": "Magnify Life‐まだ見ぬ、ひかりを",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "Progressive",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "Inspiring",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Honest",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "アイウエアを通して、未来の景色を変えていく。",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJWA",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 11167265.0,
@@ -87,6 +105,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "66.2%",
+     "avg": "33.5%",
+     "pos": 72,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []

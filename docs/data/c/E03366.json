@@ -26,29 +26,47 @@
  "mvv": {
   "words": [
    {
-    "text": "店舗ポートフォリオ・デジタル",
-    "kind": "バリュー",
-    "themes": []
+    "text": "おいしさと笑顔を地域の皆さまに",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "安心でおいしいお食事を － Food Quality ＆ Sourcing",
-    "kind": "パーパス",
+    "text": "日本で最も愛されるレストランブランド",
+    "kind": "ビジョン",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "サプライチェーン人権プログラム(SCHR)",
-    "kind": "行動指針",
+    "text": "Our Values",
+    "kind": "バリュー",
     "themes": []
+   },
+   {
+    "text": "Up to You",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "サプライヤー行動規範",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XS22",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 12935000.0,
@@ -87,9 +105,34 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.1%",
+     "avg": "33.5%",
+     "pos": 47,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

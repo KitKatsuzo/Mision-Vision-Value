@@ -24,13 +24,16 @@
     "text": "生活のなかで彩りを感じて頂く、新しいサービスを発見し、創造し、提供する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
-    "text": "よりよき明日の実現",
+    "text": "人と社会に感動を、誠実なる挑戦を",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "ファーストエイド２４",
@@ -38,12 +41,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y68C",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 3723000.0,
@@ -61,6 +64,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "none",
    "facts": []

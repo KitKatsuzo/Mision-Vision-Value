@@ -26,20 +26,62 @@
  "mvv": {
   "words": [
    {
+    "text": "世界に喜びと健康を",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "すべてのお客様に感動して頂き、社員も感動できる最高の舞台を提供する",
     "kind": "ミッション",
     "themes": [
      "care",
      "sincere"
     ]
+   },
+   {
+    "text": "個の尊重",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "仕事に楽しさと誇りを",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "本物志向",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "革新性と創造性",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "健康増進",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTRA",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6889086.0,
@@ -78,6 +120,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "mixed",
    "facts": [
@@ -107,9 +157,55 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "19.1%",
+     "avg": "12.5%",
+     "pos": 68,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 84,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42.7%",
+     "avg": "33.5%",
+     "pos": 60,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

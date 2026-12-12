@@ -26,53 +26,55 @@
  "mvv": {
   "words": [
    {
-    "text": "北海道に根ざした総合ヘルスケア企業グループとして健康を願う人々を支えつづけます",
-    "kind": "経営理念",
-    "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "第二の創業",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "地域包括ヘルスケア企業",
+    "text": "心を見つめる毎日",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "diverse"
     ]
    },
    {
-    "text": "株式会社ＴＳＵＭＵＧＵ ＨＯＬＤＩＮＧＳ",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "北海道に生きてよかった",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "地域に合ったヘルスケアインフラを整える",
-    "kind": "ミッション",
+    "text": "志高く、責任ある行動で仕事に向き合う、熱い心",
+    "kind": "バリュー",
     "themes": [
-     "society"
+     "sincere"
     ]
    },
    {
-    "text": "人的資本経営",
-    "kind": "行動指針",
-    "themes": []
+    "text": "相手の心を見て、人と接することのできる、強い心",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "仲間を見つめ、まっすぐに取り組む、誠実な心",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "sincere"
+    ]
+   },
+   {
+    "text": "素直さと謙虚さからなる、真摯な心",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "変化を受け入れ、未来へ挑戦する、勇敢な心",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJPG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5460658.0,
@@ -111,38 +113,59 @@
   }
  },
  "check": {
-  "care": {
+  "diverse": {
    "v": "mixed",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16.6年",
-     "avg": "13.8年",
-     "pos": 82,
-     "n": 296,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "39.1%",
+     "avg": "7.7%",
+     "pos": 97,
+     "n": 236,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "546万円",
-     "avg": "680万円",
-     "pos": 19,
-     "n": 297,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "40%",
+     "avg": "75%",
+     "pos": 18,
+     "n": 222,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.3%",
+     "avg": "23%",
+     "pos": 47,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

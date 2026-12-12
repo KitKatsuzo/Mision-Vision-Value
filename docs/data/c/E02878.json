@@ -29,14 +29,50 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "誠実・真摯・高潔な姿勢で、電子部品を通じて人と技術をつなぎ、安定供給と新たな価値創造により産業と社会の発展に貢献する。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "わくわくする挑戦を重ね、感謝と繁栄が循環する未来を創る。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "素直な心",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "奉仕の心",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "約束を守る",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "持続可能な未来への挑戦",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJKR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5066831.0,
@@ -64,6 +100,27 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-18.6%",
+     "avg": "23%",
+     "pos": 4,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

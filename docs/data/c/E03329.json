@@ -26,19 +26,39 @@
  "mvv": {
   "words": [
    {
+    "text": "経営を通じ人々に感動を与え続け、地域・社会に必要とされる存在となること",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "会社にかかわるすべての人々と幸福感を共有すること",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
     "text": "わくわくで未来をつくる",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "challenge"
     ]
+   },
+   {
+    "text": "食のエンターテイメント企業",
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y73F",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6044000.0,
@@ -80,6 +100,56 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.1年",
+     "avg": "10.9年",
+     "pos": 60,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "604万円",
+     "avg": "546万円",
+     "pos": 68,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "45.5%",
+     "avg": "33.5%",
+     "pos": 63,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
   }
  }
 }

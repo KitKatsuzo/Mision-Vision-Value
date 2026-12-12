@@ -26,27 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "より楽しく",
+    "text": "家電を通じて 笑顔あふれる 明るく暖かいみらいをつくる くらし応援企業であること",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "コンプライアンス研修",
-    "kind": "行動指針",
-    "themes": []
+    "text": "お客様のくらしを『より快適に』『より便利に』『より楽しく』します。くらし応援コジマ",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "ハラスメント研修",
-    "kind": "行動指針",
-    "themes": []
+    "text": "健康経営宣言",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZH4D",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5497000.0,
@@ -84,5 +92,43 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.1年",
+     "avg": "10.9年",
+     "pos": 82,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "550万円",
+     "avg": "546万円",
+     "pos": 52,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

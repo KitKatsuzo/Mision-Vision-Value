@@ -27,16 +27,19 @@
   "words": [
    {
     "text": "ONE TAKANO ＆ Growth",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YITM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6415858.0,
@@ -74,5 +77,14 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

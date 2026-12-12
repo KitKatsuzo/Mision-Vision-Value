@@ -33,38 +33,47 @@
  "mvv": {
   "words": [
    {
-    "text": "持続可能な社会の実現",
+    "text": "私たちは、自転車を通じて世界の人々に貢献できる企業を目指します。",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "既存事業の深耕",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "持続可能な社会の実現",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "周辺事業領域の探索と挑戦",
-    "kind": "ビジョン",
+    "text": "当社の持続的な成長",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "新成長への挑戦",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "お客様の立場に立って考える",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y2X4",
   "end": "2026-02-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5138000.0,
@@ -104,6 +113,10 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   },

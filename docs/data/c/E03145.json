@@ -33,12 +33,13 @@
     "text": "仕事を通じて人生を楽しみ、社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "人が育てば企業が育つ",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "grow"
     ]
@@ -51,12 +52,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGWW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5719224.0,
@@ -97,6 +98,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "grow": {

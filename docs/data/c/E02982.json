@@ -25,24 +25,27 @@
  "mvv": {
   "words": [
    {
-    "text": "つくる喜びと食べる幸せを世界にめぐらせる",
+    "text": "たくさんのつくりたいをかなえる",
     "kind": "ビジョン",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "たくさんのつくりたいをかなえる",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "つくる喜びと食べる幸せを世界にめぐらせる",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBJQ",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5875320.0,
@@ -74,34 +77,13 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "10.7年",
-     "avg": "13.8年",
-     "pos": 25,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "588万円",
-     "avg": "680万円",
-     "pos": 29,
-     "n": 297,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

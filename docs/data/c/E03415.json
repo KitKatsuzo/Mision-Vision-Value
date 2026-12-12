@@ -29,14 +29,61 @@
     "text": "パレモ信条",
     "kind": "経営理念",
     "themes": []
+   },
+   {
+    "text": "私達はお客様の声を大切にします",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私達は明るく楽しく前向きに主体性ある職場をつくります",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "私達は魅力あふれるブランドを提案します",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "私達は自らの努力で高い目標に果敢に挑戦します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私達は仲間と感動を通して輝かしい明日を創造します",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "夢のある、感動できる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "～Doing it～",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y39Y",
   "end": "2026-02-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6080000.0,
@@ -74,5 +121,68 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "24.8年",
+     "avg": "10.9年",
+     "pos": 99,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-20",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "608万円",
+     "avg": "546万円",
+     "pos": 68,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-20",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-21.4%",
+     "avg": "33.5%",
+     "pos": 7,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-20",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

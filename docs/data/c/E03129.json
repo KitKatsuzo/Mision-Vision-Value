@@ -24,13 +24,45 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客様第一主義",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Xebio Philosophy",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "希望に満ちた明るい未来",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "スポーツの持続的発展に寄与し、地域社会への貢献を行い、身近にスポーツがある健康的で充実した豊かな世界を創造すること",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ゼビオグループの目指す姿",
+    "kind": "ビジョン",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YJT6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 8682000.0,
@@ -68,5 +100,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

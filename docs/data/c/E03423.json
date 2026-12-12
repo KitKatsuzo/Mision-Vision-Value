@@ -27,23 +27,40 @@
   "words": [
    {
     "text": "豊かさの追求",
-    "kind": "パーパス",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "自分を変え、会社を変え、社会を変える",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自己革新",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "食を通じて人々の暮らしを豊かに変えて",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYHK",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4962485.0,
@@ -83,6 +100,27 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42.4%",
+     "avg": "33.5%",
+     "pos": 60,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

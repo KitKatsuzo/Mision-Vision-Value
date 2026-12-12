@@ -29,24 +29,31 @@
     "text": "全ての人の健康と幸せを願い、豊かな“明日” を創造",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "常に相手の立場にたって考動する（考動＝常に考え、自ら行動する）",
-    "kind": "バリュー",
+    "text": "常に相手の立場にたって考動する",
+    "kind": "行動指針",
     "themes": [
-     "speed"
+     "sincere"
+    ]
+   },
+   {
+    "text": "いつも革新に努め、チャレンジ精神を持って前向きに考動する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF3L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7241000.0,
@@ -85,6 +92,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -101,39 +116,6 @@
      "good": 1
     }
    ]
-  },
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "6.8年",
-     "avg": "10.9年",
-     "pos": 21,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "724万円",
-     "avg": "546万円",
-     "pos": 85,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

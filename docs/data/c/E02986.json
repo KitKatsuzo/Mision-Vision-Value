@@ -29,21 +29,24 @@
     "text": "あらたな価値の創造",
     "kind": "パーパス",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "資本コストを意識した経営",
-    "kind": "バリュー",
-    "themes": []
+    "text": "Naigai Frontier Gate",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH0J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5456351.0,
@@ -98,6 +101,10 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

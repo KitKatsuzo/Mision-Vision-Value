@@ -33,34 +33,38 @@
     ]
    },
    {
-    "text": "ビジョン（目指すべき未来像）",
-    "kind": "バリュー",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "バリューズ（大切な価値観）",
+    "text": "“ええもん” を世界に届け続ける",
     "kind": "ビジョン",
     "themes": []
    },
    {
-    "text": "“ええもん” を世界に届け続ける",
+    "text": "Fair Play（フェア・プレー）",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "利益の利より道理の理",
+    "text": "Friendship （フレンドシップ）",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "Fighting Spirit （ファイティング・スピリット）",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFWX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7488000.0,
@@ -102,6 +106,31 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "50%",
+     "avg": "17.2%",
+     "pos": 82,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

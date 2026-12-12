@@ -28,30 +28,26 @@
    {
     "text": "食の力で、想いをつなぐ。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "食を通じて 人と人がつながり 心満たされる世界。",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "適財適所",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "キャリア形成支援",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG7R",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5775345.0,
@@ -89,5 +85,14 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

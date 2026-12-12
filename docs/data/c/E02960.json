@@ -24,17 +24,70 @@
  "mvv": {
   "words": [
    {
-    "text": "総合リサイクル企業",
-    "kind": "バリュー",
-    "themes": []
+    "text": "社会貢献を果たし、成長し続ける",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様には良質な価値あるサービスを",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "株主様には適正な利益還元を",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お取引先様には公正なパートナーシップを",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員には最適な環境と公平な評価を提供する",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "快適で安全な社会のために",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "美しい地球環境に向けて",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ステークホルダーの期待に応えるために",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y0MX",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4298000.0,
@@ -58,5 +111,47 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "1.1年",
+     "avg": "13.8年",
+     "pos": 0,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "430万円",
+     "avg": "680万円",
+     "pos": 3,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -26,36 +26,70 @@
  "mvv": {
   "words": [
    {
-    "text": "おいしさ",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "お客さま第一",
+    "text": "私たちは、「おいしさ」と「便利さ」で、笑顔あふれる社会を実現します。",
     "kind": "ミッション",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "自身を成長させる好機",
-    "kind": "経営理念",
+    "text": "従業員が誇りを持てる会社",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "いきいきと働き続けられる職場",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "人が成長している会社",
+    "kind": "その他",
     "themes": [
      "grow"
     ]
    },
    {
-    "text": "経営への転換ａ．",
-    "kind": "パーパス",
+    "text": "生産性の高い組織",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "安全・安心でおいしい商品、便利なサービスの提供",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "サプライチェーン全体での環境配慮",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "一人ひとりが笑顔でやりがいを持てる職場環境",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4UH",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6108000.0,
@@ -94,13 +128,75 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14年",
+     "avg": "10.9年",
+     "pos": 70,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "611万円",
+     "avg": "546万円",
+     "pos": 69,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.2%",
+     "avg": "12.5%",
+     "pos": 45,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "70%",
+     "avg": "75%",
+     "pos": 47,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
   }
  }
 }

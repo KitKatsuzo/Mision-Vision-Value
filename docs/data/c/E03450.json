@@ -26,9 +26,40 @@
  "mvv": {
   "words": [
    {
-    "text": "グループ経営資源の最適化によるポートフォリオ経営",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "ＳＨⅠＰ",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "Ｓｉｎｃｅｒｅ（誠実な心）",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Ｈｕｍａｎｉｔｙ（「情」の心）",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "Ｉｎｎｏｖａｔｉｏｎ（革新者の気概）",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ＰａｒｔｎｅｒＳＨＩＰ（パートナーシップ精神）",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "生命を守る人の環境づくり",
@@ -38,20 +69,26 @@
     ]
    },
    {
-    "text": "安心・安全の医療環境",
-    "kind": "ミッション",
+    "text": "生き生きと働きやすい職場",
+    "kind": "その他",
     "themes": [
-     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "誠実な企業活動",
+    "kind": "その他",
+    "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJZ3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 8538000.0,
@@ -90,12 +127,62 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.3年",
+     "avg": "13.8年",
+     "pos": 22,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "854万円",
+     "avg": "680万円",
+     "pos": 83,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.6%",
+     "avg": "23%",
+     "pos": 72,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

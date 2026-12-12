@@ -28,12 +28,18 @@
    {
     "text": "価値ある食文化の提案",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "とる うる つくる 全部、SANKO",
+    "text": "ともに働く仲間の幸福を最大限に追求し",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care",
+     "team"
+    ]
    },
    {
     "text": "全従業員の物心両面の幸福の追求",
@@ -41,14 +47,19 @@
     "themes": [
      "care"
     ]
+   },
+   {
+    "text": "とる うる つくる 全部、SANKO",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3DU",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4331371.0,
@@ -87,6 +98,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -115,6 +134,10 @@
      "good": -1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

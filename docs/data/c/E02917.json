@@ -28,7 +28,9 @@
    {
     "text": "食文化への貢献",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "お客様第一主義の徹底",
@@ -40,22 +42,53 @@
    {
     "text": "積極経営",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "活力のある企業風土の育成",
     "kind": "経営理念",
     "themes": [
-     "grow"
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "豊かな食文化、生活文化の向上に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "常にお客様第一主義に徹し、お客様に満足して戴くこと",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "積極的な経営、限りなく挑戦する経営を基本とし企業経営を行います。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "笑いと活力ある企業集団を創造してまいります。",
+    "kind": "その他",
+    "themes": [
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIEY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5252310.0,
@@ -94,12 +127,37 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.7%",
+     "avg": "23%",
+     "pos": 28,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

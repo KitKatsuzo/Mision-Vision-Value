@@ -31,24 +31,27 @@
  "mvv": {
   "words": [
    {
-    "text": "目利き力",
-    "kind": "パーパス",
-    "themes": []
+    "text": "安全・安心・快適",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "取引先との信頼関係",
-    "kind": "パーパス",
+    "text": "1st choice されるソリューションプロバイダーになって、お客様と共に未来を描き、安心・安全な社会を実現する",
+    "kind": "ビジョン",
     "themes": [
+     "society",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFGR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7518555.0,
@@ -87,6 +90,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

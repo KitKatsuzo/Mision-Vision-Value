@@ -29,23 +29,17 @@
     "text": "お客様の生活に豊かさと余裕を提供しよう",
     "kind": "経営理念",
     "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "お客様の生活に豊かさと余裕を提供する",
-    "kind": "経営理念",
-    "themes": [
+     "society",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5EY",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7439918.0,
@@ -84,6 +78,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

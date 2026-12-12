@@ -34,21 +34,24 @@
     "kind": "経営理念",
     "themes": [
      "challenge",
-     "care"
+     "society"
     ]
    },
    {
     "text": "子供から大人まで夢のあるキャラクター商品を人々の生活の中に提供したい",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6QH",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6494350.0,
@@ -104,34 +107,13 @@
     }
    ]
   },
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "10.4年",
-     "avg": "13.8年",
-     "pos": 23,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "649万円",
-     "avg": "680万円",
-     "pos": 41,
-     "n": 297,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -40,6 +40,13 @@
     ]
    },
    {
+    "text": "Beautiful Life Innovator（新生活提案企業）への深化",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "私たちは、ファッションを通じてお客さまとともによりよい未来を創り、サステナブルな事業活動を行います",
     "kind": "ビジョン",
     "themes": [
@@ -48,12 +55,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4RA",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5112000.0,
@@ -95,6 +102,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.6%",
+     "avg": "33.5%",
+     "pos": 32,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
   },
   "society": {
    "v": "none",

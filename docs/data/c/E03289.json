@@ -29,28 +29,49 @@
     "text": "健康づくり、幸福づくり、人づくり",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "grow",
+     "society"
     ]
    },
    {
     "text": "より愛され、より親しまれる企業を目指して",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "社員の人づくり",
-    "kind": "経営理念",
+    "text": "明るい未来創造のために、人と社会に寄り添い温かいふれあい業を進化させます。",
+    "kind": "その他",
     "themes": [
-     "care"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "新事業や既存事業の変革によって、健康・安心・安全な暮らしを目指します。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまに喜ばれる商品や情報・サービスの開発による新しい価値創造を行います。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJGX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5265877.0,
@@ -89,32 +110,32 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "14.2年",
-     "avg": "9.6年",
-     "pos": 72,
-     "n": 81,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.6%",
+     "avg": "25.1%",
+     "pos": 45,
+     "n": 63,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "527万円",
-     "avg": "829万円",
-     "pos": 5,
-     "n": 81,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   }

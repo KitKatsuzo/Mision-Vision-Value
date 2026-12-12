@@ -30,29 +30,61 @@
  "mvv": {
   "words": [
    {
-    "text": "日本の農業の発展",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "国民の健康増進",
-    "kind": "バリュー",
+    "text": "Purpose",
+    "kind": "パーパス",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
-    "text": "10年後のありたい姿",
+    "text": "Mission",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Vision",
     "kind": "ビジョン",
     "themes": []
+   },
+   {
+    "text": "Value",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Credo",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "野菜の総合加工メーカーとしてのポジションを確立",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "持続可能な農業の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "個人の幸福と会社の繁栄の両立を実現",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJQR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 8608000.0,
@@ -91,6 +123,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "mixed",
    "facts": [
@@ -119,6 +155,10 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

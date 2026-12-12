@@ -27,57 +27,34 @@
   "words": [
    {
     "text": "人と社会の未来を笑顔でつなぐ",
-    "kind": "ビジョン",
+    "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に相手の立場にたって行動する",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "care"
     ]
    },
    {
     "text": "家電とICTの力で生活インフラのHubになる",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "常に相手の立場に立って考え行動する",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "持続可能で誰ひとり取り残さない社会",
-    "kind": "経営理念",
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "高齢社会のレジリエンス強化支援",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "Joshinグループ行動宣言",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "ビジネスモデル整理表",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "常に相手の立場にたって行動する",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHVK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6193000.0,
@@ -119,6 +96,39 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19年",
+     "avg": "10.9年",
+     "pos": 91,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "619万円",
+     "avg": "546万円",
+     "pos": 71,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

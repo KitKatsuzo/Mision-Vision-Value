@@ -28,13 +28,17 @@
    {
     "text": "インパクトと利益の二項対立を乗り越える",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "お客さまのお役に立つために進化し続ける",
-    "kind": "ビジョン",
+    "kind": "経営理念",
     "themes": [
-     "sincere"
+     "sincere",
+     "challenge"
     ]
    },
    {
@@ -45,24 +49,43 @@
     ]
    },
    {
-    "text": "しあわせ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "すべての人が『しあわせ』を感じられるインクルーシブな社会を共に創る",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "diverse"
+    ]
    },
    {
-    "text": "共創経営",
-    "kind": "ビジョン",
+    "text": "将来世代の未来を共に創る",
+    "kind": "その他",
     "themes": [
-     "team"
+     "society"
+    ]
+   },
+   {
+    "text": "一人ひとりの『しあわせ』を共に創る",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "共創のエコシステムをつくる",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEI3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6888700.0,
@@ -101,6 +124,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "65.1%",
+     "avg": "33.5%",
+     "pos": 71,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
@@ -108,6 +152,35 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "23.3%",
+     "avg": "12.5%",
+     "pos": 78,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "104.2%",
+     "avg": "75%",
+     "pos": 97,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "team": {
    "v": "hard",

@@ -26,29 +26,47 @@
  "mvv": {
   "words": [
    {
-    "text": "現場重視",
+    "text": "お客さまと従業員の『圧倒的な安心とワクワク』を実現する",
     "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   },
+   {
+    "text": "現場重視",
+    "kind": "経営理念",
     "themes": []
    },
    {
     "text": "従業員満足",
-    "kind": "ビジョン",
+    "kind": "経営理念",
     "themes": [
      "care"
     ]
    },
    {
     "text": "シナジー創出",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "豊かなくらしづくりを提案し、地域社会の発展に貢献し、人々を大切にする",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4CU",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5151000.0,
@@ -87,6 +105,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -115,6 +137,14 @@
      "good": 0
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

@@ -26,17 +26,24 @@
  "mvv": {
   "words": [
    {
-    "text": "Honeys",
+    "text": "高感度・高品質・リーズナブルプライス",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "あらゆる方々が、いつでも、どこでも 「Honeys」にふれることができる",
     "kind": "ビジョン",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YY3Q",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4716020.0,
@@ -74,5 +81,10 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

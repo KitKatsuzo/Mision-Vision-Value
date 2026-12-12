@@ -28,16 +28,24 @@
     "text": "美しい味を、未来へ。",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "食の可能性を広げ、心ゆさぶる『時』を提供する",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL5S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5472000.0,
@@ -71,6 +79,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

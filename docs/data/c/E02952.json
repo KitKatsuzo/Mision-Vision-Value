@@ -29,31 +29,63 @@
     "text": "ともに考え、ともに働き、ともに栄えよう",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "世界の食の幸せに貢献する",
     "kind": "ミッション",
     "themes": [
-     "care"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "永く続く会社となること",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    },
    {
     "text": "安全安心かつサステナブルな農産物で、世界のステークホルダーの幸せに貢献する。",
     "kind": "ミッション",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "変革と実践",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "一緒に、夢中に！",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "自分ごとで考え、ともに変化を楽しみ、成長する人財",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEZP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6700000.0,
@@ -92,40 +124,36 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "63.8%",
+     "avg": "23%",
+     "pos": 86,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "team": {
    "v": "hard",
    "facts": []
   },
-  "care": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "12.2年",
-     "avg": "13.8年",
-     "pos": 36,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "670万円",
-     "avg": "680万円",
-     "pos": 48,
-     "n": 297,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

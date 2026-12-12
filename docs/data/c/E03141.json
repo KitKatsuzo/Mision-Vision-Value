@@ -26,27 +26,32 @@
     "text": "関わる人々の幸せに貢献できる会社を創造しよう",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "地方都市、中山間地、離島のなくてはならないインフラになろう",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "みんないきいき、ジュンテンドー",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6C2",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4916000.0,
@@ -78,36 +83,44 @@
   }
  },
  "check": {
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "mixed",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "19.5年",
-     "avg": "10.9年",
-     "pos": 92,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "492万円",
-     "avg": "546万円",
-     "pos": 29,
-     "n": 312,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.1%",
+     "avg": "12.5%",
+     "pos": 20,
+     "n": 288,
      "src": "有価証券報告書",
      "at": "2026-02-28",
      "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "80%",
+     "avg": "75%",
+     "pos": 56,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
     }
    ]
   }

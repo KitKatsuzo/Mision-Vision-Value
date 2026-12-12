@@ -32,17 +32,68 @@
     "text": "新たな価値を創造し、世界のお客様に信頼される会社を実現する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "真に市場から必要とされ、お客様にとって無くてはならないサプライヤーになる",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "グローバル企業としてさらなる発展をめざす",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ファクトリー＆ファブレス機能を強化し卓越した強みを創造する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "企業の成長を通し、社員の幸福と社会貢献を実現する",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "もっといい車を作ろうとしている人に もっといい部品をお届けします",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "車づくりに欠かせない会社を目指して",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "多様な価値観や才能、経験を持つ人材が安心して能力を発揮できる職場環境を構築する",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHS4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6466000.0,
@@ -74,6 +125,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -91,9 +150,38 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15年",
+     "avg": "13.8年",
+     "pos": 65,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "647万円",
+     "avg": "680万円",
+     "pos": 40,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

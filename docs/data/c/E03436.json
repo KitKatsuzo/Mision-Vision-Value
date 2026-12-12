@@ -33,26 +33,46 @@
     "text": "味覚とサービスを通して都会生活に安全で楽しい食の場を提供する",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "sincere",
+     "society"
     ]
    },
    {
     "text": "あったら楽しい",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "手の届く贅沢",
-    "kind": "経営理念",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "東京圏ベストロケーション",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "女性ターゲット",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "ライトフード・自社生産",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YSG1",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5063073.0,
@@ -93,6 +113,10 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

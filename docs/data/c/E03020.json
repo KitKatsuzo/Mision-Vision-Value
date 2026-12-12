@@ -26,22 +26,19 @@
  "mvv": {
   "words": [
    {
-    "text": "うれしい",
+    "text": "地域住民への生活モデルの提供を通して、地域社会になくてはならない存在であり続けること",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "おいしい",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDD0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 10012000.0,
@@ -79,5 +76,10 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

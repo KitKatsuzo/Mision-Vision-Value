@@ -32,17 +32,19 @@
  "mvv": {
   "words": [
    {
-    "text": "illsera（イルセラ）",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "産業のサステナビリティ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XN2T",
   "end": "2025-11-30"
  },
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6000000.0,
@@ -80,5 +82,10 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

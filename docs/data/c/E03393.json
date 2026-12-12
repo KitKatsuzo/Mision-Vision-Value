@@ -26,17 +26,28 @@
  "mvv": {
   "words": [
    {
-    "text": "家族の絆",
+    "text": "社員のヒューマンな生涯設計の達成とその基盤である企業の安定と発展を図り、視聴覚文化関連事業を通じて「暮らしの豊かさ」に貢",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "サッカー型経営の確立",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6JW",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4451000.0,
@@ -74,5 +85,22 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

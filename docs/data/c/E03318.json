@@ -28,27 +28,47 @@
    {
     "text": "私たちは、美味しい料理を真心込めて提供します。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "私たちは、夢に向かって挑戦し、進化し続けます。",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    },
    {
     "text": "私たちは、常に感謝の心を持ち、人間形成に努めます。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様においしい料理を、低価格で提供し、ハッピーな一日（ハイデイ）を過ごしていただきたく",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "会社の発展、従業員の幸せと社会への貢献を実現する",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y64B",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5497000.0,
@@ -87,6 +107,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -103,6 +127,43 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8年",
+     "avg": "10.9年",
+     "pos": 33,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "550万円",
+     "avg": "546万円",
+     "pos": 52,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

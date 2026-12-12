@@ -36,37 +36,47 @@
    {
     "text": "Change the office mirai",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "オフィスの未来を変える",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "環境貢献",
-    "kind": "ミッション",
+    "text": "社内職場環境の整備",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "care"
     ]
    },
    {
-    "text": "人材育成・ダイバーシティ",
-    "kind": "ミッション",
+    "text": "人財の育成",
+    "kind": "行動指針",
     "themes": [
-     "grow",
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な人材の確保",
+    "kind": "行動指針",
+    "themes": [
      "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZBQZ",
   "end": "2026-08-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4798246.0,
@@ -112,6 +122,52 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.4%",
+     "avg": "23%",
+     "pos": 36,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-08-20",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.3年",
+     "avg": "13.8年",
+     "pos": 37,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-08-20",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "480万円",
+     "avg": "680万円",
+     "pos": 6,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-08-20",
+     "good": -1
+    }
+   ]
   },
   "grow": {
    "v": "none",

@@ -29,16 +29,17 @@
     "text": "健康とおいしさ（健康民主主義、おいしさ民主主義）",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5AV",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4950000.0,
@@ -77,34 +78,13 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "17.7年",
-     "avg": "10.9年",
-     "pos": 84,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "495万円",
-     "avg": "546万円",
-     "pos": 30,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

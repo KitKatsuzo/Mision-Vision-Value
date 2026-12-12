@@ -28,25 +28,24 @@
    {
     "text": "世界を花で笑顔にする",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "確実なパスワーク",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "将来ビジョン",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLK4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6511000.0,
@@ -84,5 +83,14 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

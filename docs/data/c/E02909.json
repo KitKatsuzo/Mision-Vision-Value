@@ -26,9 +26,12 @@
  "mvv": {
   "words": [
    {
-    "text": "寄り添うチカラ",
+    "text": "『寄り添うチカラ』で人々の感動と笑顔を生み出す",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "地方創生による社会貢献を通してすべての人や企業にサプライズを提供し、持続可能な未来の発展に貢献します",
@@ -36,14 +39,29 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "事業を通じて人々の豊かな時間を創出",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "既存事業を力強く発展させ、新規事業で飛躍的に成長する",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAUM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7322414.0,
@@ -83,6 +101,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "35.7%",
+     "avg": "45%",
+     "pos": 42,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

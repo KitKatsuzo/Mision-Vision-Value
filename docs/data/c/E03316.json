@@ -26,10 +26,10 @@
  "mvv": {
   "words": [
    {
-    "text": "５つの価値創造",
+    "text": "日本の生活文化のスタンダードを創造することで社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
@@ -49,15 +49,37 @@
    {
     "text": "取引先様価値",
     "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会価値",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "株主様価値",
+    "kind": "経営理念",
     "themes": []
+   },
+   {
+    "text": "美しい会社ユナイテッドアローズ、真善美を追求し続けることでサステナブルな社会の実現に貢献し、お客様に愛され続ける高付加価",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEY5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5020000.0,
@@ -96,22 +118,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "39%",
-     "avg": "33.5%",
-     "pos": 56,
-     "n": 313,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

@@ -28,23 +28,25 @@
     "text": "しあわせ社会学の確立と実践",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "ともにしあわせになるしあわせ",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "team"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6XM",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6645514.0,
@@ -80,7 +82,7 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

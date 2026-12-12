@@ -26,19 +26,26 @@
  "mvv": {
   "words": [
    {
+    "text": "お客様とのつながりを通じた地域の笑顔への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "社員心得",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBFS",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5915000.0,
@@ -77,6 +84,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [

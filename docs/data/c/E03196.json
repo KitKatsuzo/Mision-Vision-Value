@@ -25,17 +25,20 @@
  "mvv": {
   "words": [
    {
-    "text": "お値打ち",
-    "kind": "ミッション",
-    "themes": []
+    "text": "私達は、チェーンレストラン事業を通じ、顧客・株主・従業員・取引先・社会の精神的・物質的幸福を調和させ、その安定的増進を実",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z1WR",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6122000.0,
@@ -66,5 +69,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

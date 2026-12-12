@@ -33,30 +33,32 @@
     "text": "ステークホルダー（顧客、取引先、社員、地域社会、株主）の皆様に、誠実かつ継続的に価値を提供し、持続可能な経営を追求する",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "ＥＳＧ経営の基本的な考え方",
-    "kind": "経営理念",
-    "themes": []
+    "text": "ダイバーシティを重視し、多様な意見や価値観、働き方を認め合う",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
    },
    {
     "text": "メンバーが心身ともに健康で、貢献意欲を持つことのできる環境を整備する",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
      "care",
-     "society"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3WT",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5792370.0,
@@ -95,6 +97,43 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "13.6%",
+     "avg": "7.7%",
+     "pos": 76,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "60%",
+     "avg": "75%",
+     "pos": 35,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -124,7 +163,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

@@ -27,22 +27,60 @@
    {
     "text": "Creator for the NEXT",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "技術立社として、グローバル市場で成長し、売上高1,000億円を超える企業",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "電機・電子を通じて広く社会へ豊かな暮らしを提供する企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員にとって、働き甲斐があり、誇りに思える企業",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "一致団結の強さと同時に、自律能動的に動く組織文化を持つ企業",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "社員の自己実現を尊重し完全燃焼を期す",
     "kind": "経営理念",
     "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "健康経営宣言",
+    "kind": "その他",
+    "themes": [
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUE0",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 8580000.0,
@@ -74,6 +112,31 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42.6%",
+     "avg": "23%",
+     "pos": 74,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -102,6 +165,10 @@
      "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

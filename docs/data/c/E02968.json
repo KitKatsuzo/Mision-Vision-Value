@@ -35,13 +35,17 @@
    {
     "text": "人間尊重",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "diverse",
+     "care"
+    ]
    },
    {
     "text": "一流へのチャレンジ",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    },
    {
@@ -57,19 +61,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "をもとにした、文化",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYVJ",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6085631.0,
@@ -112,6 +111,64 @@
    "v": "hard",
    "facts": []
   },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "0%",
+     "avg": "7.7%",
+     "pos": 3,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 82,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.4年",
+     "avg": "13.8年",
+     "pos": 38,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "609万円",
+     "avg": "680万円",
+     "pos": 31,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    }
+   ]
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -128,6 +185,10 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   },
   "society": {
    "v": "none",

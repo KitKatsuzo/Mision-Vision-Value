@@ -30,19 +30,63 @@
  "mvv": {
   "words": [
    {
-    "text": "判断の基準はお客様",
+    "text": "我々は毎日の生活に必要な品を廉価で販売し、より豊かな文化生活の実現に寄与することを目的とする。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "高潔な企業風土をめざします。",
     "kind": "行動指針",
     "themes": [
-     "sincere"
+     "challenge"
+    ]
+   },
+   {
+    "text": "安全を最優先します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   },
+   {
+    "text": "自己育成に努めます。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "人間性を尊重します。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "チームワークを大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "Ｅｎｊｏｙ！ Ａｘｉａｌ Ｓｅｓｓｉｏｎ♪",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBP0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 8494000.0,
@@ -81,7 +125,94 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.9%",
+     "avg": "33.5%",
+     "pos": 40,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.6年",
+     "avg": "10.9年",
+     "pos": 7,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "849万円",
+     "avg": "546万円",
+     "pos": 95,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9%",
+     "avg": "12.5%",
+     "pos": 37,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "95.8%",
+     "avg": "75%",
+     "pos": 70,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

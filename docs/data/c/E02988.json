@@ -28,15 +28,33 @@
    {
     "text": "常識を壊し、新たな価値と感動を生む。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "FIVE DRIVEs",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "夢・信念・行動・勇気・誠実",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XLTO",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4217000.0,
@@ -74,5 +92,27 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "45.2%",
+     "avg": "23%",
+     "pos": 77,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

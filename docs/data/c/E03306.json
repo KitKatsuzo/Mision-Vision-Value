@@ -28,19 +28,20 @@
     "text": "私たちは、飲食の楽しさを通じて、お客様に感動・満足を提供してまいります",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
     "text": "お客様のわざわざに感激申し上げ、わざわざを以ってお応えする、一生懸命の中から、陽気な弾みを創る",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "私たちはお客様を主語に考え行動します",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
@@ -49,6 +50,7 @@
     "text": "食の楽しさを通じて、お客様に感動・満足を提供する",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
@@ -63,7 +65,6 @@
     "text": "お客様の幸せ",
     "kind": "行動指針",
     "themes": [
-     "care",
      "sincere"
     ]
    },
@@ -71,24 +72,23 @@
     "text": "お取引先様の幸せ",
     "kind": "行動指針",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
     "text": "地域の皆様の幸せ",
     "kind": "行動指針",
     "themes": [
-     "care",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z46T",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 3870000.0,

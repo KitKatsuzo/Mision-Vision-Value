@@ -28,16 +28,44 @@
     "text": "ライフサイエンス（生命科学）の力で次代の価値を共創する",
     "kind": "ビジョン",
     "themes": [
-     "team"
+     "society"
+    ]
+   },
+   {
+    "text": "研究成果の創出を加速させ、社会課題の解決に貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "信頼できる情報・知見を、世界の研究者と社会へ届ける",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "挑戦と共創を通じて、やりがいと生きがいを実現する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "生命科学の進歩に資する",
+    "kind": "パーパス",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRR0",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6651310.0,
@@ -69,9 +97,26 @@
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16.6%",
+     "avg": "23%",
+     "pos": 35,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

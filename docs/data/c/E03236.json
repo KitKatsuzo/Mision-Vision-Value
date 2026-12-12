@@ -33,7 +33,8 @@
     "text": "お客様の喜びが私たちの喜びです",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "sincere",
+     "society"
     ]
    },
    {
@@ -41,16 +42,38 @@
     "kind": "ビジョン",
     "themes": [
      "grow",
-     "care"
+     "society"
+    ]
+   },
+   {
+    "text": "地球環境への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "食の安全・安心の提供",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "働く仲間の成長と多様性の尊重",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDD5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4691656.0,
@@ -93,33 +116,37 @@
    "v": "hard",
    "facts": []
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "mixed",
+  "diverse": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "14.5年",
-     "avg": "10.9年",
-     "pos": 73,
-     "n": 312,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.6%",
+     "avg": "12.5%",
+     "pos": 35,
+     "n": 288,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
+     "good": 0
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "469万円",
-     "avg": "546万円",
-     "pos": 23,
-     "n": 312,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "2.8%",
+     "avg": "75%",
+     "pos": 12,
+     "n": 265,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1

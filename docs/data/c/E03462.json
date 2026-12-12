@@ -31,13 +31,6 @@
  "mvv": {
   "words": [
    {
-    "text": "信頼される、誠実な企業でありたい。",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "信頼と誠実",
     "kind": "経営理念",
     "themes": [
@@ -45,24 +38,26 @@
     ]
    },
    {
-    "text": "グループ理念研修",
+    "text": "変化への対応",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "お客様の立場に立つ",
-    "kind": "バリュー",
+    "text": "信頼される、誠実な企業でありたい。",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4VB",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 8550415.0,
@@ -104,6 +99,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.2%",
+     "avg": "33.5%",
+     "pos": 39,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
   }
  }
 }

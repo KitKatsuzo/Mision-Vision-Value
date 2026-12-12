@@ -29,23 +29,31 @@
     "text": "信用・奉仕・地域社会に貢献",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人を大切にする会社",
+    "kind": "その他",
+    "themes": [
+     "care"
     ]
    },
    {
     "text": "人材の育成",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XC1F",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4538040.0,
@@ -87,6 +95,39 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.6年",
+     "avg": "10.9年",
+     "pos": 93,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "454万円",
+     "avg": "546万円",
+     "pos": 20,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
   },
   "grow": {
    "v": "none",

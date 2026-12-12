@@ -30,31 +30,41 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちは何のために存在するのか",
-    "kind": "パーパス",
-    "themes": []
+    "text": "地域のライフラインとして価値ある商品・サービスを低価格で提供し、豊かな暮らしに貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "豊かな大地に輝く懸け橋（Bridge on the Rich Land for Your Life）",
-    "kind": "パーパス",
+    "text": "豊かな大地に輝く懸け橋",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "地域のライフラインとして価値ある商品・サービスを低価格で提供し、豊かな暮らしに貢献します",
-    "kind": "経営理念",
+    "text": "人間力の向上",
+    "kind": "その他",
     "themes": [
-     "society"
+     "grow"
+    ]
+   },
+   {
+    "text": "常識力の向上",
+    "kind": "その他",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y640",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6240495.0,
@@ -94,6 +104,14 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

@@ -29,25 +29,39 @@
     "text": "ヤマザワグループは、お客様に安心と豊かさを提供し、地域の健康元気を応援するとともに、従業員一人一人が輝く企業を目指します",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "地域に愛される、健康元気な100年企業を目指す",
     "kind": "ビジョン",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "従業員一人一人が輝く企業を目指す",
+    "kind": "経営理念",
+    "themes": [
      "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "地域社会に無くてはならない存在を目指しています",
+    "kind": "経営理念",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6JY",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5305620.0,
@@ -86,6 +100,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -115,7 +137,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

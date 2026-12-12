@@ -25,22 +25,39 @@
  "mvv": {
   "words": [
    {
-    "text": "人財育成",
+    "text": "食を通して『驚き』と『感動』を",
     "kind": "経営理念",
     "themes": [
-     "grow"
+     "sincere"
     ]
    },
    {
-    "text": "働きやすさ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "お客様への四つの誓い",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "多様性の推進",
+    "text": "良いものを安く、早く、清潔に、最高の雰囲気で",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自ら挑み続けた本物",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "顧客満足は従業員満足から",
     "kind": "経営理念",
     "themes": [
-     "diverse"
+     "sincere",
+     "care"
     ]
    },
    {
@@ -51,12 +68,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIGD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6158000.0,
@@ -95,38 +112,59 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
-  "diverse": {
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "9.4%",
-     "avg": "12.5%",
-     "pos": 39,
-     "n": 288,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "100%",
-     "avg": "75%",
-     "pos": 84,
-     "n": 265,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "150.7%",
+     "avg": "33.5%",
+     "pos": 92,
+     "n": 313,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.5年",
+     "avg": "10.9年",
+     "pos": 67,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "616万円",
+     "avg": "546万円",
+     "pos": 70,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

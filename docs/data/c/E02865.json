@@ -29,22 +29,38 @@
     "text": "私たちは、快適で人にやさしい空間づくりを創造する企業として、人財の育成を通じ、社会環境の健全化に貢献します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "grow"
+     "grow",
+     "society"
     ]
    },
    {
-    "text": "VIC'S",
-    "kind": "バリュー",
-    "themes": []
+    "text": "全ての人々から愛される企業",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業市民としての自覚を持ち、社会から信頼される企業",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "価値創造企業",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XAO8",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7073059.0,
@@ -83,6 +99,18 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -99,10 +127,6 @@
      "good": 1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

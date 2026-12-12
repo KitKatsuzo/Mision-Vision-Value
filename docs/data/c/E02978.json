@@ -26,16 +26,16 @@
     "text": "快適さ（Quality of Living）は自らチョイスする時代へよりよい選択肢を提供できる企業となる",
     "kind": "経営理念",
     "themes": [
-     "speed"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTWY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 16000000.0,
@@ -60,8 +60,8 @@
   }
  },
  "check": {
-  "speed": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

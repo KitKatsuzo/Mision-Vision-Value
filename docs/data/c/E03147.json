@@ -26,17 +26,50 @@
  "mvv": {
   "words": [
    {
-    "text": "銀座ルノアール",
-    "kind": "バリュー",
-    "themes": []
+    "text": "くつろぎと憩いの場をより多くのお客様に提供する事",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ホスピタリティサービスの充実",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会貢献、人材教育、適正利潤の追求の３つの経営理念",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "１杯のコーヒーを通して、お客様にくつろぎとやすらぎを感じていただける ホスピタリティサービスを提供することで社会貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "仕事を通して企業人、社会人としての人間的成長教育をする。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJPB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5421073.0,
@@ -74,5 +107,18 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

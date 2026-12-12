@@ -23,27 +23,41 @@
  "mvv": {
   "words": [
    {
-    "text": "グループの原点",
-    "kind": "ミッション",
-    "themes": []
+    "text": "リレーユースを『思想』から『文化』にする。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "MISSION",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "モノは人から人へ伝承（リレー）され、有効に活用(ユース)されてこそ、その使命を全うする",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "VALUE",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "公正なサステナビリティの追求",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "独自の技術力で価値を再生する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHJR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "female_mgr": {
    "value": 10.4,
@@ -67,5 +81,31 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "211.6%",
+     "avg": "33.5%",
+     "pos": 97,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

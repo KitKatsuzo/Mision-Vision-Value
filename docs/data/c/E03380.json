@@ -26,31 +26,54 @@
  "mvv": {
   "words": [
    {
-    "text": "大戸屋POINT＋",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "人々の心と体の健康を促進し、フードサービス業を通じ人類の生成発展に貢献する。",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "従業員とその家族の心と体の健康の促進",
-    "kind": "経営理念",
+    "text": "地球環境への貢献",
+    "kind": "その他",
     "themes": [
-     "care"
+     "society"
     ]
+   },
+   {
+    "text": "食の安全・安心の提供",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "働く仲間の成長と多様性の尊重",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "地域・社会への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営基盤の強化",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF7Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6912000.0,
@@ -89,29 +112,41 @@
   }
  },
  "check": {
-  "care": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "11.9年",
-     "avg": "10.9年",
-     "pos": 59,
-     "n": 312,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "17.8%",
+     "avg": "12.5%",
+     "pos": 65,
+     "n": 288,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 0
+     "good": 1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "691万円",
-     "avg": "546万円",
-     "pos": 81,
-     "n": 312,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "125%",
+     "avg": "75%",
+     "pos": 99,
+     "n": 265,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1

@@ -28,22 +28,56 @@
    {
     "text": "利は人の喜びの陰にあり",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "当社にかかわるすべての人々を大切にし、そしてそのすべての人々により大切にされる企業でありたい",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "100年続く店づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な食の業態に携わり、永続企業・ブランドを築き、すべての人に笑顔や感動、幸せな時間をプロデュースする",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "未来に向かって前に進む",
     "kind": "行動指針",
     "themes": [
-     "society"
+     "challenge"
+    ]
+   },
+   {
+    "text": "おもてなしで人を豊かに",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL71",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4984188.0,
@@ -85,6 +119,56 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.6年",
+     "avg": "10.9年",
+     "pos": 36,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "498万円",
+     "avg": "546万円",
+     "pos": 31,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.3%",
+     "avg": "33.5%",
+     "pos": 56,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

@@ -26,32 +26,40 @@
  "mvv": {
   "words": [
    {
-    "text": "SCOPE２",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "SCOPE３",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "SIIX Pioneers",
+    "text": "世界のリソースの有効活用を追求し、社会システムの活性化と人類の進歩に貢献すること",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "チェーン寸断による製品",
-    "kind": "バリュー",
-    "themes": []
+    "text": "清く、正しく、正確に",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ビジネスでの脱炭素社会への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ダイバーシティ経営の推進",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUJ0",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7364000.0,
@@ -89,5 +97,43 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "21.8%",
+     "avg": "7.7%",
+     "pos": 90,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 82,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

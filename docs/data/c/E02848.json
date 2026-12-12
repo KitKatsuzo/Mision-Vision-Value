@@ -22,13 +22,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Think in the field",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "BRAND",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "GLOBAL",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "人々の余暇時間を豊かにすることを使命としています。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Do small things",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XMV5",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5161000.0,
@@ -52,5 +80,10 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

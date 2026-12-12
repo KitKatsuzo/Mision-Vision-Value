@@ -1,7 +1,7 @@
 {
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "companies": 3775,
- "tracked": 604,
+ "tracked": 736,
  "industries": [
   [
    "情報・通信業",
@@ -138,11 +138,11 @@
  ],
  "years": 5,
  "model": "gemini-flash-lite-latest",
- "words": 11203,
+ "words": 11612,
  "gbiz": false,
  "ai": {
-  "ok": 403,
-  "fail": 12,
+  "ok": 429,
+  "fail": 18,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
   "errors": [
    [
@@ -150,27 +150,27 @@
     2
    ],
    [
-    "Expecting property name enclosed in double quotes: line 1 column 494 (char 493)",
+    "Expecting property name enclosed in double quotes: line 6 column 7 (char 69)",
     1
    ],
    [
-    "Extra data: line 1 column 13 (char 12)",
+    "Extra data: line 21 column 4 (char 422)",
     1
    ],
    [
-    "Extra data: line 21 column 4 (char 424)",
+    "Extra data: line 14 column 4 (char 256)",
     1
    ],
    [
-    "Extra data: line 14 column 4 (char 264)",
+    "Extra data: line 15 column 1 (char 328)",
     1
    ]
   ]
  },
  "mvv": {
-  "ai": 1405,
+  "ai": 1665,
   "none": 114,
-  "fail": 340,
-  "rule": 1916
+  "fail": 312,
+  "rule": 1684
  }
 }

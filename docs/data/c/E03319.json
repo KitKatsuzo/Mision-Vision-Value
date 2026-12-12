@@ -26,7 +26,7 @@
  "mvv": {
   "words": [
    {
-    "text": "リユースで地域と世界をつなぐ",
+    "text": "リユースで地域と世界をつなぐ 〜360度リユース〜",
     "kind": "ビジョン",
     "themes": [
      "society"
@@ -34,7 +34,7 @@
    },
    {
     "text": "リユースを通じて社会貢献を果たす",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "society"
     ]
@@ -42,22 +42,26 @@
    {
     "text": "満足を創る",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere",
+     "society"
+    ]
    },
    {
-    "text": "経営の観点から、企業価値向上と社会的価値創出の両立を図ってまいります。",
-    "kind": "バリュー",
+    "text": "一人ひとりの自律的な成長へのチャレンジが、テイツーの原動力",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y7L3",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4770000.0,
@@ -97,6 +101,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "57.3%",
+     "avg": "33.5%",
+     "pos": 67,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

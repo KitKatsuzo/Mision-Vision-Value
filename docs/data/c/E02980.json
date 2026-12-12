@@ -28,25 +28,50 @@
    {
     "text": "我々は信用を第一とし、情報の具現化によって、相互の利益を追求する",
     "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "「住む」より「楽しむ」",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "余計なものはつくらない",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "家を便利にしすぎない",
+    "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "人間も、自然の一部",
-    "kind": "バリュー",
-    "themes": []
+    "text": "自然との調和を心がける",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    },
    {
-    "text": "BALANCISM in BUSINESS（バランシズム・イン・ビジネス）",
-    "kind": "バリュー",
-    "themes": []
+    "text": "BALANCISM in BUSINESS",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDAM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7981000.0,
@@ -84,5 +109,18 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -33,29 +33,33 @@
     "text": "Better Life with Community（地域社会の人々に、より充実した生活を）",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "ベルク行動基準",
-    "kind": "行動指針",
-    "themes": []
+    "text": "様々な課題を解決し、新しい価値を創り出す人間力のある人材",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    },
    {
-    "text": "安全かつ衛生的な職場環境を維持し、従業員の健康を重視した快適な職場環境に努めます",
-    "kind": "行動指針",
+    "text": "働いている従業員も健康で幸せになろう",
+    "kind": "その他",
     "themes": [
      "care",
-     "society"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4X3",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5570000.0,
@@ -97,6 +101,31 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.2%",
+     "avg": "33.5%",
+     "pos": 57,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
   },
   "care": {
    "v": "avg",

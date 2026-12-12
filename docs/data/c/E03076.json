@@ -28,13 +28,15 @@
    {
     "text": "企業の永続と繁栄",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "個人の幸福と人格の向上",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "grow"
     ]
    },
    {
@@ -46,33 +48,39 @@
    },
    {
     "text": "サービス精神に徹する",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "機を尊ぶ",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
    },
    {
     "text": "自己啓発",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "困難に挑戦する",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJPU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 6192000.0,
@@ -111,37 +119,20 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "14.9年",
-     "avg": "13.8年",
-     "pos": 63,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "619万円",
-     "avg": "680万円",
-     "pos": 35,
-     "n": 297,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {

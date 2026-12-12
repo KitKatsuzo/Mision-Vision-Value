@@ -29,6 +29,7 @@
     "text": "誠心誠意 お客様のお役に立つ愛される企業",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
@@ -36,32 +37,51 @@
     "text": "ともに歩み、ともに見つめ、ワクワクする未来へ",
     "kind": "パーパス",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    },
    {
-    "text": "自立型人財の育成",
-    "kind": "経営理念",
+    "text": "ココロ躍る未来を創造するICTデザインパートナー",
+    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
-    "text": "・お客様 お客様とともに未来を見据えお客様の企業価値向上に貢献します。",
+    "text": "伸び伸び挑戦しよう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "誠実にやりきろう",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様とともに未来を見据えお客様の企業価値向上に貢献します。",
     "kind": "ミッション",
     "themes": [
-     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "当社の社員であることに誇りを持ち、働き甲斐をもってイキイキと働ける企業を目指します。",
+    "kind": "ミッション",
+    "themes": [
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XAQS",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7449000.0,
@@ -100,21 +120,59 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26%",
+     "avg": "23%",
+     "pos": 55,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "20.7年",
+     "avg": "13.8年",
+     "pos": 97,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "745万円",
+     "avg": "680万円",
+     "pos": 66,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

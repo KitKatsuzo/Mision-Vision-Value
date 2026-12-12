@@ -28,12 +28,25 @@
    {
     "text": "For the People ～すべては人々のために～",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Your Smile, Our Value",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "うまい、やすい、はやい",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "speed"
+    ]
    },
    {
     "text": "客数増加",
@@ -44,16 +57,24 @@
     "text": "人材重視",
     "kind": "バリュー",
     "themes": [
+     "care",
      "grow"
+    ]
+   },
+   {
+    "text": "挑戦と革新",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5NR",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7255000.0,
@@ -92,9 +113,67 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.4年",
+     "avg": "10.9年",
+     "pos": 87,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "726万円",
+     "avg": "546万円",
+     "pos": 85,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46.9%",
+     "avg": "33.5%",
+     "pos": 64,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
   }
  }
 }

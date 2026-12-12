@@ -26,31 +26,12 @@
  "mvv": {
   "words": [
    {
-    "text": "オープンで公正な",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "独創的で革新的な",
+    "text": "全員経営理念",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "sincere"
     ]
-   },
-   {
-    "text": "人間愛がある",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "AIの活用",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "愛ある指摘と携わり",
-    "kind": "経営理念",
-    "themes": []
    },
    {
     "text": "社会に貢献する経営",
@@ -58,14 +39,49 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "オープンで公正な経営",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "独創的で革新的な経営",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人間愛がある経営",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "向上心がある",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "デジタル一番星",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAOT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5573000.0,
@@ -121,7 +137,44 @@
     }
    ]
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9年",
+     "avg": "10.9年",
+     "pos": 39,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "557万円",
+     "avg": "546万円",
+     "pos": 56,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

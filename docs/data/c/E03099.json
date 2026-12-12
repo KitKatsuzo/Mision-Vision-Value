@@ -31,34 +31,20 @@
     ]
    },
    {
-    "text": "長崎ちゃんぽん",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "とんかつ",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "飲食の専門店",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "全員参加で、成長へのアクセルを踏み込もう",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
+     "challenge",
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5IT",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 7434677.0,
@@ -92,6 +78,10 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
    "facts": []
   },
   "grow": {

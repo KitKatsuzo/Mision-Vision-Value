@@ -26,24 +26,43 @@
  "mvv": {
   "words": [
    {
-    "text": "働き易い、高収益企業",
+    "text": "お客様の「毎日の生活」を、より豊かに、楽しく、健康で、快適にする、「より良い商品」を、「安心の価格（価値価格の安さ）」と",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "地域の持続性がマキヤの持続性",
-    "kind": "経営理念",
+    "text": "ゼロ廃棄社会への挑戦者",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "地域の暮らしと共鳴",
+    "kind": "その他",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "働くが誇れる学び続ける組織",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YN3H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 5449803.0,
@@ -85,6 +104,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "35.4%",
+     "avg": "33.5%",
+     "pos": 53,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15年",
+     "avg": "10.9年",
+     "pos": 75,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "545万円",
+     "avg": "546万円",
+     "pos": 50,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

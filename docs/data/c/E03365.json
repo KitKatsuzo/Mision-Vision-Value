@@ -26,24 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "自然の恵みへの感謝・環境への配慮",
+    "text": "私達は、自然の恵みに感謝すると共に、より高品質の食材とサービスをお客様に提供することを喜びとし、良き企業市民として社会の",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
-   },
-   {
-    "text": "労働生産性の向上",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5OG",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "bench": {
   "salary": {
    "value": 4350000.0,
@@ -84,6 +80,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }
