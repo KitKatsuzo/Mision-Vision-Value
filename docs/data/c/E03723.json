@@ -22,13 +22,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客様第一を旨とします",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠実な経営を歩みます",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "豊かな社会の実現に寄与します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YJB4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6312052.0,
@@ -52,5 +74,14 @@
    "avg": 30.7
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -25,23 +25,33 @@
   "words": [
    {
     "text": "ＯＷＮＥＲＳ ＦＩＲＳＴ(オーナーズ・ファースト)",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "企業は人なり、組織は人なり・・・社会に貢献する少数精鋭のプロ集団たれ",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "安心・安全・快適",
+    "kind": "その他",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH5L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7436000.0,
@@ -66,7 +76,15 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

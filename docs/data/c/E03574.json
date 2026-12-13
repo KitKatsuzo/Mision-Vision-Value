@@ -26,30 +26,57 @@
  "mvv": {
   "words": [
    {
+    "text": "信用を大切にする社会をささえます。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
     "text": "公明正大で責任ある経営をします。",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "良識ある社会人として誠実に行動します。",
     "kind": "経営理念",
     "themes": [
-     "society",
      "sincere"
     ]
    },
    {
     "text": "グリーン＆コンサルバンクグループをめざして",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "良き社会人として、知見を深め、常に挑戦を続ける集団",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "一人ひとりが能力を最大限に発揮し、いきいきと働くことのできる組織",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBNQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7764000.0,
@@ -88,13 +115,63 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "64.6%",
+     "avg": "53.7%",
+     "pos": 63,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.2%",
+     "avg": "17.7%",
+     "pos": 26,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "110%",
+     "avg": "100%",
+     "pos": 81,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

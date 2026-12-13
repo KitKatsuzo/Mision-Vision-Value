@@ -25,29 +25,56 @@
  "mvv": {
   "words": [
    {
-    "text": "経営姿勢",
+    "text": "安全・安心をブランドの礎とし、人と社会に貢献します。",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "行動憲章",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "健康経営",
-    "kind": "バリュー",
     "themes": [
-     "care"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、「経営理念」を実現し、愛され、なくてはならない企業となることを誓います。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全・安心・感動を基礎に、社会と一体となって歩みます。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "進取・挑戦の歩みを止めず、日々進化し続けます。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人と自然を敬愛します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "沿線深耕～私たちのまちをさらに楽しくにぎやかに～",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEN3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 4986000.0,
@@ -79,32 +106,28 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "13.7年",
-     "avg": "15.5年",
-     "pos": 33,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.3%",
+     "avg": "28.3%",
+     "pos": 50,
      "n": 61,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "499万円",
-     "avg": "652万円",
-     "pos": 8,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
     }
    ]
   }

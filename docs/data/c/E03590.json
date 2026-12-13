@@ -31,6 +31,29 @@
  "mvv": {
   "words": [
    {
+    "text": "地域の皆さまに最も愛され、親しまれ、信頼される銀行",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域と社会の発展に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健全経営に徹し、金融を基盤とするサービスを通じて社会の発展に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "地域と産業を牽引するベスト＆リライアブル カンパニー",
     "kind": "ビジョン",
     "themes": [
@@ -39,19 +62,19 @@
    },
    {
     "text": "ビジョン実現に向けた変革の深化と更なる成長",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "challenge",
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD3N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6983000.0,
@@ -92,6 +115,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {

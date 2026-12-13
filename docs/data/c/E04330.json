@@ -26,6 +26,22 @@
  "mvv": {
   "words": [
    {
+    "text": "和を追求し、笑顔ある豊かな社会の実現に貢献します。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "多様な個性や価値観を尊重し、みんなが力を存分に発揮できる明るく活力のある企業風土を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
     "text": "笑顔溢れる活気のある企業へ",
     "kind": "バリュー",
     "themes": []
@@ -34,38 +50,38 @@
     "text": "安心でき、やりがいを感じることができる企業へ",
     "kind": "バリュー",
     "themes": [
-     "sincere"
+     "care"
     ]
    },
    {
-    "text": "誠実で誇りある仕事",
+    "text": "本質を見極めた挑戦",
     "kind": "バリュー",
     "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "Challenge ～つなぐ物流で未来へ",
-    "kind": "経営理念",
-    "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
     "text": "和を重んじた つなぐ物流で、地域・港湾の発展に寄与する",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "team"
+     "society"
+    ]
+   },
+   {
+    "text": "Challenge ～つなぐ物流で未来へ",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE7Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8190262.0,
@@ -104,17 +120,92 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "0.8%",
+     "avg": "9.6%",
+     "pos": 4,
+     "n": 29,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "60%",
+     "avg": "67%",
+     "pos": 35,
+     "n": 27,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "team": {
    "v": "hard",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.8年",
+     "avg": "15.9年",
+     "pos": 73,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "819万円",
+     "avg": "648万円",
+     "pos": 85,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.2%",
+     "avg": "8.3%",
+     "pos": 67,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

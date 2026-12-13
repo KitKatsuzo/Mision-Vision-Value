@@ -32,19 +32,47 @@
  "mvv": {
   "words": [
    {
-    "text": "・知見を持つ社員を積極的に採用しており、今後も継続する予定です。",
-    "kind": "バリュー",
+    "text": "できる真の金融プロフェッショナルの育成を行います。",
+    "kind": "その他",
     "themes": [
-     "care"
+     "grow"
+    ]
+   },
+   {
+    "text": "人材の多様性確保",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "高度な職業倫理の確立と普及",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "次世代リーダーの育成",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "ＤＸ人材の活用",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB7U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7058861.0,
@@ -83,29 +111,54 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "2.9年",
-     "avg": "12.1年",
-     "pos": 3,
-     "n": 32,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "1.8%",
+     "avg": "11.4%",
+     "pos": 4,
+     "n": 25,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "706万円",
-     "avg": "862万円",
-     "pos": 13,
-     "n": 32,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "94.8%",
+     "pos": 73,
+     "n": 23,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.9%",
+     "avg": "30.7%",
+     "pos": 28,
+     "n": 33,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1

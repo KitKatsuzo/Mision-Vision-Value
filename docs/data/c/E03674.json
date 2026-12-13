@@ -30,16 +30,57 @@
     "kind": "経営理念",
     "themes": [
      "society",
-     "team"
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域経済・社会",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "金融サービス",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "環境保全",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客基盤の強化・拡大",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "事業者支援の質的向上",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "人財基盤・デジタル活用の強化",
+    "kind": "その他",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHKN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5707000.0,
@@ -82,8 +123,12 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

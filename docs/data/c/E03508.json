@@ -29,16 +29,24 @@
     "text": "食の魅力を世界に伝え、お客様に安心と笑顔をお届けする",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "生産効率・品質の向上、環境への配慮、健康増進",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK48",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5985999.0,
@@ -77,6 +85,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

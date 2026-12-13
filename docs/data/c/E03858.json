@@ -34,33 +34,33 @@
    },
    {
     "text": "場づくりの連続で、非連続な成長を遂げる“Bazukuri Company”へ",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "challenge"
     ]
    },
    {
-    "text": "非連続な成長へのスタートダッシュ",
-    "kind": "ビジョン",
+    "text": "“Bazukuri Company”としての活動により、環境・社会課題の解決に取り組み、各ステークホルダーとの双方向のコ",
+    "kind": "経営理念",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
     "text": "平和不動産グループは、多様な人材の獲得と大切にする価値観を備えた人材の育成により、人的資本経営を推進します。",
-    "kind": "行動指針",
+    "kind": "その他",
     "themes": [
      "grow",
      "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ5I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 12253000.0,
@@ -102,6 +102,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-12%",
+     "avg": "47%",
+     "pos": 6,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   },
   "grow": {
    "v": "none",

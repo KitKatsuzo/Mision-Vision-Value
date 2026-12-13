@@ -29,8 +29,8 @@
     "text": "地域社会の繁栄に奉仕する。これが銀行の発展と行員の幸福を併せもたらすものである。",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -50,27 +50,36 @@
     ]
    },
    {
-    "text": "将来にわたり活躍し続ける人財の育成",
-    "kind": "パーパス",
+    "text": "私たちは、法人のお客さまと一緒になって会社の発展につながる未来を創ります。",
+    "kind": "行動指針",
     "themes": [
-     "grow"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "お客さまとともに成長する地域No.１金融グループ",
-    "kind": "ビジョン",
+    "text": "私たちは、個人のお客さまと一緒になって家族の幸せにつながる未来を創ります。",
+    "kind": "行動指針",
     "themes": [
-     "grow",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちはお客さまと自分の未来のために一生懸命に仕事をします。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCZ0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6629000.0,
@@ -109,37 +118,12 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "17年",
-     "avg": "16.7年",
-     "pos": 55,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "663万円",
-     "avg": "726万円",
-     "pos": 28,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {

@@ -23,13 +23,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "経営理念に共感する新卒及び第二新卒社員を採用する",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XUX4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7966338.0,
@@ -60,5 +68,10 @@
    "avg": 47.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

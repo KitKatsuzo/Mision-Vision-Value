@@ -26,17 +26,19 @@
  "mvv": {
   "words": [
    {
-    "text": "あらゆる不動産シーンにおいて新たな価値と感動を創造する",
-    "kind": "経営理念",
+    "text": "多様なソリューション力を持つユニークな不動産ポートフォリオマネージャーとしてサステナブルな社会の実現に貢献する",
+    "kind": "ビジョン",
     "themes": [
+     "society",
      "challenge"
     ]
    },
    {
-    "text": "新たな価値の創造",
+    "text": "あらゆる不動産シーンにおいて新たな価値と感動を創造する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
@@ -44,16 +46,16 @@
     "kind": "経営理念",
     "themes": [
      "grow",
-     "society"
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMC1",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 9443000.0,
@@ -92,6 +94,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -113,9 +119,34 @@
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.6年",
+     "avg": "6.3年",
+     "pos": 43,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "944万円",
+     "avg": "709万円",
+     "pos": 85,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

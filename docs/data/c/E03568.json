@@ -35,37 +35,49 @@
    },
    {
     "text": "Ａｌｗａｙｓ ～変わらぬ想いで、明日を変える～",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "地域にとってなくてはならない存在",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "地域と社員を幸せにするＯＫＢグループ",
     "kind": "ビジョン",
     "themes": [
-     "care",
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "地域循環型社会の担い手として、持続可能な地域づくりに貢献する",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "地域に愛され、親しまれ、信頼されるＯＫＢグループ",
-    "kind": "経営理念",
+    "text": "高活力・自律型組織",
+    "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "grow",
+     "team"
     ]
-   },
-   {
-    "text": "ＯＫＢ ＳＤＧｓ宣言",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YELN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6811000.0,
@@ -112,6 +124,23 @@
    "v": "hard",
    "facts": []
   },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "53%",
+     "avg": "53.7%",
+     "pos": 46,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "care": {
    "v": "avg",
    "facts": [
@@ -140,6 +169,14 @@
      "good": 0
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

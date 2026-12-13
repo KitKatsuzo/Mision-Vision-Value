@@ -32,27 +32,57 @@
  "mvv": {
   "words": [
    {
-    "text": "市場の持続的な発展を図り、豊かな社会の実現に貢献",
+    "text": "市場の持続的な発展を図り、豊かな社会の実現に貢献します",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "社員の成長",
-    "kind": "経営理念",
+    "text": "幅広い社会課題に、資金調達・資金循環機能をはじめとしたソリューションを提供するグローバルな総合金融・情報プラットフォーム",
+    "kind": "ビジョン",
     "themes": [
-     "grow",
-     "care"
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "信頼性の高い市場基盤の構築や魅力的なサービスの提供により、豊かな社会の実現に貢献することを第一のミッションとし",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Exchange & beyond",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "総合プラットフォーム化へ邁進する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "デジタルイノベーションを共創する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YA84",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 11132643.0,
@@ -95,38 +125,30 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "19.8年",
-     "avg": "10.8年",
-     "pos": 98,
-     "n": 41,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,113万円",
-     "avg": "714万円",
-     "pos": 95,
-     "n": 41,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46.7%",
+     "avg": "27.1%",
+     "pos": 63,
+     "n": 42,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -32,14 +32,28 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "ワクワクで満たされる世界を",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "早く、快適で、楽しい",
+    "kind": "その他",
+    "themes": [
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKL4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7709000.0,
@@ -80,6 +94,27 @@
    "facts": []
   },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "148.9%",
+     "avg": null,
+     "pos": null,
+     "n": 4,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "speed": {
    "v": "hard",
    "facts": []
   }

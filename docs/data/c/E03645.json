@@ -24,13 +24,41 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客様に信頼され、親しまれる銀行として地域社会の繁栄に奉仕する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "健全経営に徹し、強固な経営体質を築き、安定した発展を持続する。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "優れた人材の育成に力を注ぎ、清新はつらつとした行風を確立する。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "Value Up～ワクワクする未来へ～",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YC1U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5930000.0,
@@ -68,5 +96,35 @@
    "avg": 53.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.3%",
+     "avg": "53.7%",
+     "pos": 23,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

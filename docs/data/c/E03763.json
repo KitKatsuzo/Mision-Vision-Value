@@ -31,37 +31,64 @@
  "mvv": {
   "words": [
    {
-    "text": "アイザワ宣言",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "働きがい",
-    "kind": "ビジョン",
+    "text": "より多くの人に より豊かな生活を",
+    "kind": "パーパス",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
-    "text": "働きやすさ",
+    "text": "資産運用・資産形成を通じて お客さまとそのご家族の人生の伴走者となる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "感を持つ伴走者へお客さま社会プロフェッショナリズム",
-    "kind": "ミッション",
+    "text": "チャレンジ・・・行動力 成長 変革",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "リレーションシップ・・・信頼 思いやり 安心",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "プロフェッショナリズム・・・誠実 責任 使命感",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域社会に伴走し より多くの人と地域とともに成長していく",
+    "kind": "その他",
     "themes": [
      "society",
-     "sincere"
+     "grow"
+    ]
+   },
+   {
+    "text": "社員一人ひとりがやりがいを持って、活き活きと働ける会社を創る",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIEX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7477272.0,
@@ -100,6 +127,35 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "30.7%",
+     "avg": "30.7%",
+     "pos": 50,
+     "n": 33,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "mixed",
    "facts": [
@@ -128,14 +184,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

@@ -24,22 +24,31 @@
  "mvv": {
   "words": [
    {
+    "text": "Change in the way of thinking",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "守SHU",
     "kind": "経営理念",
     "themes": []
    },
    {
-    "text": "不動産×テック",
-    "kind": "バリュー",
-    "themes": []
+    "text": "未来を創造し続ける不動産・投資会社を目指し",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XI3C",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5163000.0,
@@ -63,5 +72,27 @@
    "avg": 47.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "3069.8%",
+     "avg": "47%",
+     "pos": 100,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

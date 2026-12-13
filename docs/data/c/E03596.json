@@ -27,31 +27,33 @@
   "words": [
    {
     "text": "地域社会の繁栄に貢献するため銀行業務を通じ最善をつくす",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域の持続可能性を高める価値創造カンパニー ～ステークホルダーとともに～",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "地域の持続可能性を高める価値創造カンパニー ～ステークホルダーとともに～",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
     "text": "感動を、シェアしたい。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDA0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7075000.0,
@@ -94,22 +96,9 @@
    "v": "none",
    "facts": []
   },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "79.1%",
-     "avg": "53.7%",
-     "pos": 79,
-     "n": 83,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

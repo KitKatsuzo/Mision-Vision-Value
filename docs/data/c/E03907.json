@@ -30,32 +30,48 @@
  "mvv": {
   "words": [
    {
-    "text": "住友の事業精神",
+    "text": "信用を重んじ、浮利を追わない",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自身を利するとともに社会を利する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "より良い社会資産を創造し、それを後世に残していく",
     "kind": "ミッション",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "信用と創造",
-    "kind": "経営理念",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   },
+   {
+    "text": "新しい価値を創造",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI5D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8242230.0,
@@ -94,6 +110,14 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -110,10 +134,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

@@ -26,22 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "おもてなし",
+    "text": "快適な時間と空間づくりを通して日本の魅力と精神性を「体験価値」として提供し、あらゆるお客様に感動と安定的な繁栄をお届けす",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "ものづくり",
+    "text": "サステナビリティと自然環境・地域社会との共生",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "新たな経験や価値の創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "日本の『資産』を未来の力に",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGX4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7032000.0,
@@ -79,5 +98,31 @@
    "avg": 47.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-48%",
+     "avg": "47%",
+     "pos": 2,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -39,6 +39,20 @@
     ]
    },
    {
+    "text": "全員が働くことに喜びをもち誇りに思う銀行になろう",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "地域に密着し、真に地域の発展に役立つ銀行",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "“つながり”の強さで、地域の輝く未来をつくる",
     "kind": "パーパス",
     "themes": [
@@ -46,19 +60,20 @@
     ]
    },
    {
-    "text": "自発的に考えて行動できる人材",
-    "kind": "パーパス",
+    "text": "Speed & Challenge～変革から成長へ～",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "challenge",
+     "speed"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGBN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6199000.0,
@@ -98,8 +113,54 @@
    "v": "hard",
    "facts": []
   },
-  "grow": {
-   "v": "none",
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.5年",
+     "avg": "16.7年",
+     "pos": 25,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "620万円",
+     "avg": "726万円",
+     "pos": 19,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "10.6%",
+     "avg": "53.7%",
+     "pos": 2,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

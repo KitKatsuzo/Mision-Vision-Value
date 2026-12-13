@@ -26,27 +26,71 @@
  "mvv": {
   "words": [
    {
+    "text": "お客様に喜ばれる良質な商品・サービスを、安全・快適に提供し、健全な事業成長のもと、社会の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "安全、接客、成長、企業倫理、環境",
     "kind": "行動指針",
     "themes": [
      "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "京成グループの事業エリアのみなさまとの共創、及び、日本の玄関口、成田空港の機能強化への寄与を通じ、サステナブルな社会の実",
+    "kind": "ビジョン",
+    "themes": [
      "society"
     ]
    },
    {
     "text": "安全・安心",
-    "kind": "経営理念",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ダイバーシティの推進",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "チャレンジする人材の育成",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様第一主義",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＢＭＫ（ベストマナー向上）推進運動",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL5Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7987187.0,
@@ -85,10 +129,6 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
@@ -96,6 +136,56 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4%",
+     "avg": "6.3%",
+     "pos": 31,
+     "n": 55,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "63.8%",
+     "avg": "88.4%",
+     "pos": 32,
+     "n": 58,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "55.2%",
+     "avg": "28.3%",
+     "pos": 85,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

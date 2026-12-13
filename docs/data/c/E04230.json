@@ -31,14 +31,50 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "お客様の期待以上のサービスを創造することにより、豊かな社会の発展に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自動車流通サービスのインフラ企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界を未来に繋ぐこと",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誰一人取り残さないこと",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "現在の世代だけではなく将来世代も一人ひとりが豊かな暮らしを築けること",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z5AL",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6177115.0,
@@ -80,6 +116,56 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "40.6%",
+     "avg": "28.3%",
+     "pos": 72,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.5%",
+     "avg": "6.3%",
+     "pos": 78,
+     "n": 55,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "88.4%",
+     "pos": 82,
+     "n": 58,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

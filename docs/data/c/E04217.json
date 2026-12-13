@@ -26,19 +26,40 @@
   "words": [
    {
     "text": "社会とお客様のニーズに積極的に応え、企業の発展と社員の豊かさを追求する。",
-    "kind": "パーパス",
+    "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "教育立社",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "門戸開放",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "自力実行",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YADW",
   "end": "2026-03-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5009000.0,
@@ -70,27 +91,44 @@
   }
  },
  "check": {
-  "care": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
    "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "13.9年",
-     "avg": "15.5年",
-     "pos": 38,
-     "n": 61,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "0.4%",
+     "avg": "88.4%",
+     "pos": 4,
+     "n": 58,
      "src": "有価証券報告書",
      "at": "2026-03-20",
-     "good": 0
-    },
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "501万円",
-     "avg": "652万円",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "4.2%",
+     "avg": "28.3%",
      "pos": 10,
      "n": 61,
      "src": "有価証券報告書",
@@ -98,10 +136,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

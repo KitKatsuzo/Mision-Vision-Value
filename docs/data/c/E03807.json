@@ -31,27 +31,24 @@
   "words": [
    {
     "text": "お客様の豊かな人生をサポートする。",
-    "kind": "経営理念",
+    "kind": "ミッション",
     "themes": [
-     "society",
-     "sincere"
+     "sincere",
+     "society"
     ]
    },
    {
     "text": "個人投資家にとって価値のある金融商品・サービスを提供する。",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "投資をまじめに、おもしろく。",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "安定した取引環境",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
@@ -65,14 +62,21 @@
     "text": "こだわり",
     "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "社会への貢献",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFPS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 11548000.0,
@@ -111,13 +115,30 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "73.3%",
+     "avg": "30.7%",
+     "pos": 66,
+     "n": 33,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

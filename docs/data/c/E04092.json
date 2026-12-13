@@ -26,25 +26,71 @@
  "mvv": {
   "words": [
    {
-    "text": "京王グループ理念",
+    "text": "信頼のトップブランド",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "ほか多様な個性を積極的に評価し新たな価値を創造する組織を実現する 組織風土",
-    "kind": "バリュー",
+    "text": "幸せな暮らしの実現に向かって生活に溶け込むサービスの充実に日々チャレンジします。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "日本一安全で、快適なサービスの実現",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様が足を運びたくなる沿線拠点",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多世代が交流・共生し、住民が増加、企業も集まる沿線",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "暮らしやすく、愛着を持ってもらえるまちづくり",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全・安心はすべてに優先する",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "挑戦を認め、失敗を許容する組織風土",
+    "kind": "行動指針",
     "themes": [
      "challenge",
-     "diverse"
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF0G",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7583834.0,
@@ -83,6 +129,14 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -123,6 +177,35 @@
      "avg": "88.4%",
      "pos": 95,
      "n": 58,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.7年",
+     "avg": "15.5年",
+     "pos": 78,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "758万円",
+     "avg": "652万円",
+     "pos": 73,
+     "n": 61,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1

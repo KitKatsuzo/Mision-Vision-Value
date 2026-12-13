@@ -28,44 +28,64 @@
    {
     "text": "次世代デベロッパーへ",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "企業としての成長",
-    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "社会価値創出",
-    "kind": "ビジョン",
+    "text": "社会課題の解決",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "従業員の成長と働きがいの向上",
-    "kind": "ビジョン",
+    "text": "企業としての成長",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "強靭かつしなやかな事業ポートフォリオの構築により、成長加速・資本効率向上を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "会社は社員の貢献に応え、社員の成長を会社の成長につなげる",
+    "kind": "経営理念",
     "themes": [
      "grow",
      "care"
     ]
    },
    {
-    "text": "ダイバーシティ＆インクルージョン",
-    "kind": "ビジョン",
+    "text": "社員が成長を実感できる「働きがいのある」職場の実現",
+    "kind": "その他",
     "themes": [
-     "diverse"
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "従業員の成長と働きがいの向上",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSKF",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 11859000.0,
@@ -104,11 +124,28 @@
   }
  },
  "check": {
-  "grow": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.4%",
+     "avg": "47%",
+     "pos": 44,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   },
@@ -138,35 +175,6 @@
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 1
-    }
-   ]
-  },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "13.7%",
-     "avg": "11.8%",
-     "pos": 61,
-     "n": 86,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "87.5%",
-     "avg": "71.4%",
-     "pos": 58,
-     "n": 78,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
     }
    ]
   }

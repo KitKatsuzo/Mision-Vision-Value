@@ -24,13 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "経営理念の実践により、社会課題を解決し持続可能な社会の形成に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健康で元気な人を増やし、活力ある社会を実現する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Y3QN",
   "end": "2026-02-28"
  },
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8277511.0,
@@ -68,5 +83,10 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

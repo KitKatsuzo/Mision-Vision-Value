@@ -26,21 +26,46 @@
     "text": "奉仕・創造・団結",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "Do Create Mystyle くらしの夢をカタチに",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
     ]
    },
    {
     "text": "Demand Chain Management for Customer",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "生活快適化総合企業への変革",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "すべてをお客さま視点からの発想で",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6MK",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "female_mgr": {
    "value": 3.5,
@@ -65,6 +90,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -81,6 +114,10 @@
      "good": 0
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

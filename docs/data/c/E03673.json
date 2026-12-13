@@ -26,26 +26,61 @@
  "mvv": {
   "words": [
    {
-    "text": "お客さま第一主義",
+    "text": "・Contribution：貢献わたくしたち豊和銀行は、地域の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "・Customers：お客様第一主義わたくしたち豊和銀行は、常にお客さまに寄り添い、ありがとうと言っていただける銀行を目",
     "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "挑戦と変革",
+    "text": "・Challenge&Change：挑戦と変革わたくしたち豊和銀行は、たゆまぬ挑戦と変革により、未来を切り開きます。",
     "kind": "経営理念",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "「地元大分になくてはならない地域銀行」",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "「地域への徹底支援による地元経済の活性化」",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "『お客さま第一主義』の経営理念のもと、先ずは、お客さまに“ありがとう”と言っていただける付加価値をご提供し",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "『共通価値の創造』の実現に向けて取り組み",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF85",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5227000.0,
@@ -84,6 +119,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

@@ -26,19 +26,55 @@
  "mvv": {
   "words": [
    {
+    "text": "顧客に対する最高のサービス",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "適正利潤の追求",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
     "text": "眞に働きがいのある会社",
     "kind": "経営理念",
     "themes": [
      "care"
     ]
+   },
+   {
+    "text": "顧客第一",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業規模の拡大",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "高収益体質の確立",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "盤石な安全性の確立",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIGL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6258000.0,
@@ -77,6 +113,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [

@@ -26,22 +26,58 @@
  "mvv": {
   "words": [
    {
-    "text": "Soaring Together",
+    "text": "JALグループ企業理念",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "気候関連財務情報開示タスクフォース（TCFD）",
-    "kind": "ミッション",
-    "themes": []
+    "text": "全社員の物心両面の幸福を追求し",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "お客さまに最高のサービスを提供します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業価値を高め、社会の進歩発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Soaring Together",
+    "kind": "ビジョン",
+    "themes": [
+     "team",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Sustainable Well-being Future",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFIO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 10112000.0,
@@ -76,5 +112,76 @@
    "n": 4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.9年",
+     "avg": "9年",
+     "pos": 100,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,011万円",
+     "avg": "730万円",
+     "pos": 100,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "33.6%",
+     "avg": "23.7%",
+     "pos": 100,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "96.4%",
+     "avg": "100%",
+     "pos": 25,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

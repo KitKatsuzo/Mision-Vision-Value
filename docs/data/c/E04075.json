@@ -27,16 +27,17 @@
     "text": "理想のすまいへ飽くなき挑戦",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XXPI",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6151000.0,
@@ -77,6 +78,10 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

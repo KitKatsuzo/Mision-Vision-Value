@@ -25,20 +25,35 @@
  "mvv": {
   "words": [
    {
-    "text": "我々は、住宅産業を通じて価値創造し、人々に夢と希望の創出を永続することが社会貢献であり、 企業としての宿命であると考える",
+    "text": "我々は、住宅産業を通じて価値創造し、人々に夢と希望の創出を永続することが、社会貢献であり、企業としての宿命であると考える",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様と共に栄える企業へ成長する",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様に選ばれる満足度No.1の住宅会社",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XS94",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7411000.0,
@@ -70,6 +85,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -87,7 +106,11 @@
     }
    ]
   },
-  "society": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

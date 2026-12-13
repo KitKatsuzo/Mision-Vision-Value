@@ -30,25 +30,35 @@
  "mvv": {
   "words": [
    {
-    "text": "動かす人",
-    "kind": "経営理念",
-    "themes": []
+    "text": "人、まち、地域を『動かす人』がいる銀行へ",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "grow"
+    ]
    },
    {
-    "text": "お客さま支援ビジネスの多様化",
-    "kind": "経営理念",
+    "text": "すべての人々がゆたかな経済生活を営み、すぐれた文化を展開し、人間的に魅力ある社会を安定的に維持する、持続可能な社会の実現",
+    "kind": "その他",
     "themes": [
-     "diverse",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "“人を動かし、心を動かし、未来を動かす”人",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE9H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5499000.0,
@@ -87,38 +97,30 @@
   }
  },
  "check": {
-  "diverse": {
-   "v": "gap",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "9.8%",
-     "avg": "17.7%",
-     "pos": 16,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "49.1%",
+     "avg": "53.7%",
+     "pos": 42,
      "n": 83,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "100%",
-     "avg": "100%",
-     "pos": 40,
-     "n": 82,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

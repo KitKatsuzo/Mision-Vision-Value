@@ -27,21 +27,25 @@
     "text": "多様性を通貨にする",
     "kind": "経営理念",
     "themes": [
-     "diverse"
+     "diverse",
+     "society"
     ]
    },
    {
-    "text": "Web3コンサルティング事業",
-    "kind": "パーパス",
-    "themes": []
+    "text": "善いことをした人が得をする世界",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZKP1",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6235000.0,
@@ -68,6 +72,14 @@
  "check": {
   "diverse": {
    "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

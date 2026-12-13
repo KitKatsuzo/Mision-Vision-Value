@@ -29,8 +29,8 @@
     "text": "お客様本位の金融サービスで、確かな信頼を育み、ともに想いを実現する",
     "kind": "経営理念",
     "themes": [
-     "sincere",
-     "team"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -49,12 +49,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC95",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7729000.0,
@@ -93,11 +93,11 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

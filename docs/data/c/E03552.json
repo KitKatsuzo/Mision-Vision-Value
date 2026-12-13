@@ -38,29 +38,38 @@
     ]
    },
    {
-    "text": "～地域のために 未来のために～",
+    "text": "地域のために 未来のために",
     "kind": "パーパス",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "何のために存在するのか",
-    "kind": "パーパス",
-    "themes": []
+    "text": "ツクバ ワクワク、はじまる",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "地域のファースト・コール・バンク",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "筑波プライド",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDJN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6571000.0,
@@ -106,6 +115,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.1%",
+     "avg": "53.7%",
+     "pos": 22,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

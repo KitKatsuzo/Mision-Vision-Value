@@ -29,28 +29,69 @@
     "text": "託された未来をひらく",
     "kind": "パーパス",
     "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "全てのステークホルダーのWell-being向上に貢献してまいります。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さま本位の徹底",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会への貢献",
+    "kind": "バリュー",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "資金・資産・資本の好循環",
-    "kind": "ミッション",
-    "themes": []
+    "text": "組織能力の発揮",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "diverse"
+    ]
    },
    {
-    "text": "人的資本（専門性・多様性）",
-    "kind": "パーパス",
+    "text": "個の確立",
+    "kind": "バリュー",
     "themes": [
-     "diverse"
+     "diverse",
+     "challenge"
+    ]
+   },
+   {
+    "text": "法令等の厳格な遵守",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "反社会的勢力への毅然とした対応",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBGM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 13927000.0,
@@ -91,6 +132,31 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "112.9%",
+     "avg": "53.7%",
+     "pos": 93,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   },
   "diverse": {

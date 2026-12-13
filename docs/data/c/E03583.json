@@ -29,29 +29,41 @@
     "text": "地域の夢、お客様の夢をかなえる創造的なベストバンク",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域・お客様のお役に立つ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Ｎｏ．１の課題解決力で持続的に成長する広域地方銀行",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "grow"
     ]
    },
    {
     "text": "チームごうぎん",
     "kind": "バリュー",
     "themes": [
-     "team"
+     "team",
+     "diverse"
     ]
-   },
-   {
-    "text": "ＧＯＧＩＮ Five Values",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBU8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7521000.0,
@@ -90,30 +102,50 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "75.7%",
-     "avg": "53.7%",
-     "pos": 73,
-     "n": 83,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   },
   "team": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "25.7%",
+     "avg": "17.7%",
+     "pos": 90,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "103.3%",
+     "avg": "100%",
+     "pos": 63,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

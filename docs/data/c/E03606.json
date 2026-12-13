@@ -28,20 +28,33 @@
    {
     "text": "世界が進むチカラになる。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "財務的影響",
-    "kind": "バリュー",
-    "themes": []
+    "text": "社会課題の解決",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業変革の加速",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJQO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 11702000.0,
@@ -79,5 +92,31 @@
    "avg": 53.7
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "140.6%",
+     "avg": "53.7%",
+     "pos": 96,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -29,47 +29,55 @@
     "text": "住まい創りや不動産価値創造事業を通じて地域社会の文化と歴史の創造に貢献します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "最大たるより最良たるべし",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "オンリーワン（なくてはならない）企業",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "地域の環境、風土に結びついて人間の心が和む物を創り出す",
-    "kind": "経営理念",
+    "text": "CS(顧客満足)・ES（従業員満足）推進企業",
+    "kind": "その他",
     "themes": [
-     "society",
-     "team"
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域の環境、風土に結びついて人間の心が和む物を創り出す",
+    "kind": "ミッション",
+    "themes": [
+     "society"
     ]
    },
    {
     "text": "建物創りや事業活動を通じて、後世に影響を与えてゆく",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "地域に生かされ生きる",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4HA",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6994130.0,
@@ -108,16 +116,32 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "24.7%",
-     "avg": "47%",
-     "pos": 31,
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.7年",
+     "avg": "6.3年",
+     "pos": 83,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "699万円",
+     "avg": "709万円",
+     "pos": 48,
      "n": 128,
      "src": "有価証券報告書",
      "at": "2026-06-30",
@@ -125,11 +149,7 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

@@ -28,7 +28,9 @@
    {
     "text": "新天地開拓",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "信頼と挑戦",
@@ -37,14 +39,30 @@
      "challenge",
      "sincere"
     ]
+   },
+   {
+    "text": "お客様のしなやかな生き方に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ご一緒します、いい人生 ～より豊かで、しあわせな時間（とき）を創造します～",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFZK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6616090.0,
@@ -102,6 +120,10 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

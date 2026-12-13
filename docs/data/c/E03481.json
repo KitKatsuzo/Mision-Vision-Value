@@ -29,35 +29,69 @@
     "text": "“お客様喜ばせ業”をつなぎ、期待を超える",
     "kind": "パーパス",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
     "text": "個社の特長・強みを伸ばすグループ経営の実現",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "顧客基盤の拡充と経営基盤の強化",
-    "kind": "パーパス",
+    "kind": "経営理念",
     "themes": [
-     "sincere"
+     "challenge"
     ]
    },
    {
     "text": "人の力を会社成長の原動力とする",
-    "kind": "経営理念",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "企業理念に共感し体現する人財を育てる",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "個の提供価値に着目した能力開発を行う",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "ＯＪＴ教育をベースとして、各現場において成長の機会提供を行う",
+    "kind": "行動指針",
     "themes": [
      "grow"
     ]
+   },
+   {
+    "text": "従業員が仕事に誇りと情熱を持つ",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZI7X",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5697515.0,
@@ -96,13 +130,92 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.4%",
+     "avg": "33.5%",
+     "pos": 48,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.9年",
+     "avg": "10.9年",
+     "pos": 63,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "570万円",
+     "avg": "546万円",
+     "pos": 58,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.6%",
+     "avg": "12.5%",
+     "pos": 39,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "80%",
+     "avg": "75%",
+     "pos": 56,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

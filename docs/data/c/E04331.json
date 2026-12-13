@@ -26,22 +26,54 @@
  "mvv": {
   "words": [
    {
-    "text": "人を愛し 国を愛し 勤めを愛す",
-    "kind": "経営理念",
-    "themes": []
+    "text": "私たちは誠実・正直に行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "Obbli",
-    "kind": "経営理念",
-    "themes": []
+    "text": "私たちは法令、ルールを順守します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは自然環境・地域社会との関係を大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは顧客の満足を追求します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、自ら学び、自ら考え、自ら行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "自ら学び、自ら考え、自ら行動する見識のある人財",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH4U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8232781.0,
@@ -79,5 +111,18 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

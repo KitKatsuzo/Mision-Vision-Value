@@ -26,35 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "総合物流企業の枠を超え、中核事業の深化と新規事業の成長で、未来に必要な価値を共創します",
-    "kind": "ビジョン",
+    "text": "Bringing value to life.",
+    "kind": "経営理念",
     "themes": [
-     "grow",
      "society"
     ]
    },
    {
-    "text": "ありたい組織像",
+    "text": "総合物流企業の枠を超え、中核事業の深化と新規事業の成長で、未来に必要な価値を共創します",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "グループに求められる５つの力",
+    "text": "A Global Company Headquartered in Japan",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
    },
    {
-    "text": "Bringing value to life.",
-    "kind": "ミッション",
-    "themes": []
+    "text": "D＆I Promise",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBT6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 15545044.0,
@@ -93,13 +99,55 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.3%",
+     "avg": "22.3%",
+     "pos": 20,
+     "n": 11,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "15.4%",
+     "avg": "7.1%",
+     "pos": 86,
+     "n": 8,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "85.9%",
+     "avg": "83.4%",
+     "pos": 80,
+     "n": 6,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

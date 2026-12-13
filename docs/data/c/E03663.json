@@ -26,29 +26,65 @@
  "mvv": {
   "words": [
    {
+    "text": "ふるさとの発展に役立つ銀行",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "たくましく発展する銀行",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "働きがいのある銀行",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "care",
+     "grow"
     ]
    },
    {
     "text": "思いやり",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "care",
+     "sincere"
+    ]
    },
    {
     "text": "相互扶助",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
+    "text": "変革への挑戦3rd stage",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "地域の産業と人々の暮らしを支えていくこと",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YENS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6556000.0,
@@ -87,6 +123,27 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "62.3%",
+     "avg": "53.7%",
+     "pos": 60,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -115,6 +172,18 @@
      "good": -1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

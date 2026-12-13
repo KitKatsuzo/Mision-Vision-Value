@@ -29,32 +29,64 @@
     "text": "新たな金融の付加価値を創造し、社会の発展に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "倫理・行動基準",
+    "text": "時代の変化に機動的に対応し、常に信頼され親しまれるスペシャリティー高い金融グループであり続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ユニークで専門性の高い金融サービスを提供する",
     "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "可能性をつくる銀行グループ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "迅速に行動し、粘り強く丁寧に対応する",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
    },
    {
-    "text": "あおぞら",
-    "kind": "経営理念",
-    "themes": []
+    "text": "チームワークを重視し、みんなで楽しく仕事をする",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "仲間の多様な生き方、考え方、働き方を尊重し、仲間の成長を支援する",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "創意工夫で新規領域にチャレンジする",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会のサステナブルな発展に積極的に貢献する",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCRO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 9277000.0,
@@ -93,6 +125,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -110,7 +146,44 @@
     }
    ]
   },
-  "society": {
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "15.2%",
+     "avg": "17.7%",
+     "pos": 41,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "102%",
+     "avg": "100%",
+     "pos": 62,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

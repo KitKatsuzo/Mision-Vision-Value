@@ -29,24 +29,25 @@
     "text": "私たちは、地域のお客さまに寄り添い、ともに豊かな未来を創造します。",
     "kind": "パーパス",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "ＴＯＷＡお客様応援活動",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
+     "society",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCZF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6317000.0,
@@ -85,23 +86,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "17.9%",
-     "avg": "53.7%",
-     "pos": 6,
-     "n": 83,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

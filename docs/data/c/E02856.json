@@ -30,19 +30,71 @@
  "mvv": {
   "words": [
    {
-    "text": "ビジネスを通じた社会貢献の実行",
-    "kind": "バリュー",
+    "text": "世界中のものづくりの課題解決屋になる",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "リックスグループは、“販売・技術・製造・サービスの高度な融合”とパートナーとの“協創”により、世界の産業界の課題解決のた",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "CSV-Creating Shared Value ビジネスを通じた社会貢献の実行",
+    "kind": "その他",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "私たちは、常に未来を見つめ、販売・技術・製造・サービスの高度な融合を目指す「メーカー商社」として、世界の産業界に貢献しま",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "地球上で活動をする一企業として、持続可能な社会/世界の実現に向けた取り組みを行います。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "RIXing Actionの実践",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "環境変化に対応できる人材の育成",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "エンゲージメントの向上",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGQ4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7726000.0,
@@ -84,6 +136,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.7%",
+     "avg": "23%",
+     "pos": 72,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11年",
+     "avg": "13.8年",
+     "pos": 27,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "773万円",
+     "avg": "680万円",
+     "pos": 74,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

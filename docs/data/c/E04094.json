@@ -28,23 +28,40 @@
    {
     "text": "東武グループ経営理念",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "挑戦と協創で進化させる社会と沿線",
     "kind": "ビジョン",
     "themes": [
      "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "人にやさしく 人と地域が共に輝きつづける社会",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
      "society"
+    ]
+   },
+   {
+    "text": "東武グループダイバーシティ＆インクルージョン宣言",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y8FK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7446807.0,
@@ -83,6 +100,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -100,9 +121,38 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.8%",
+     "avg": "6.3%",
+     "pos": 9,
+     "n": 55,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "98%",
+     "avg": "88.4%",
+     "pos": 67,
+     "n": 58,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

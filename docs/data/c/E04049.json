@@ -24,17 +24,50 @@
  "mvv": {
   "words": [
    {
+    "text": "建築の技術者集団",
+    "kind": "その他",
+    "themes": []
+   },
+   {
     "text": "より良い家をより安く提供する",
     "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "新しい価値を創造するトータルハウジング",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "品質の良さ",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "価格の安さ",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "顧客第一主義",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI2H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5417000.0,
@@ -58,5 +91,27 @@
    "avg": 47.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-0.3%",
+     "avg": "47%",
+     "pos": 13,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

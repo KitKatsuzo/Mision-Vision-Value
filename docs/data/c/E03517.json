@@ -26,30 +26,69 @@
  "mvv": {
   "words": [
    {
-    "text": "家庭では味わえない美味しい料理",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "気持ちよいサービス",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
     "text": "仲間の物心両面の幸福と社会の発展貢献",
     "kind": "経営理念",
     "themes": [
      "care",
      "society"
     ]
+   },
+   {
+    "text": "顧客創造",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ご馳走カンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "最高の料理",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "最高のサービス",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "最高の空間",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "全員経営",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "自主責任経営",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT8X",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5144000.0,
@@ -120,6 +159,31 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "91.6%",
+     "avg": "33.5%",
+     "pos": 83,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

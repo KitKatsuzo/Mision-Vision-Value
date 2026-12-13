@@ -30,47 +30,58 @@
  "mvv": {
   "words": [
    {
-    "text": "明るい働きがいのある職場を作ります",
+    "text": "豊かな地域社会づくりに貢献し、信頼される銀行を目指します",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "ありがとう",
+    "text": "新たな時代に柔軟に対応できる強い体力のある銀行として発展します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "困りごとを『ありがとう』に変えながら、“笑顔”と“幸せ”を守りつづける",
     "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "収益力の強化",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "人的資本投資の強化",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "資本効率の向上",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "地域の未来を共創する",
-    "kind": "ビジョン",
     "themes": [
      "society",
-     "team"
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境関連の法令等を遵守します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "役職員の人権を尊重し、健康と安全に配慮した職場環境を確保します。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "心理的安全性に満ちた明るい働きがいのある職場を作ります。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE6L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6762000.0,
@@ -109,6 +120,31 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31%",
+     "avg": "53.7%",
+     "pos": 18,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -138,13 +174,34 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.2%",
+     "avg": "17.7%",
+     "pos": 6,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "100%",
+     "pos": 40,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

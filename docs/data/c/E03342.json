@@ -31,14 +31,22 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "働きやすい職場づくりで一人ひとりが自分らしく活躍できる素敵な職場環境へ",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT5G",
   "end": "2025-12-31"
  },
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5290916.0,
@@ -80,6 +88,64 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "15.6%",
+     "avg": "14.3%",
+     "pos": 56,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.7%",
+     "pos": 79,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6.9年",
+     "avg": "6.3年",
+     "pos": 56,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "529万円",
+     "avg": "655万円",
+     "pos": 12,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

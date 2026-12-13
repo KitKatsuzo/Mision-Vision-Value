@@ -25,46 +25,72 @@
  "mvv": {
   "words": [
    {
-    "text": "社員の創意を活かし、仕事の喜びと心ゆたかな生活の創造を目指します",
+    "text": "物流の未来を見つめ、物流に関わるすべての事業の創造に挑戦します",
     "kind": "経営理念",
     "themes": [
      "challenge",
-     "care"
-    ]
-   },
-   {
-    "text": "人財価値の向上",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "取引先との協働",
-    "kind": "ミッション",
-    "themes": [
-     "team"
-    ]
-   },
-   {
-    "text": "環境への配慮",
-    "kind": "ミッション",
-    "themes": [
      "society"
     ]
    },
    {
+    "text": "お客様の期待に応えて信頼を築き、豊かな社会の創造に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "社員の創意を活かし、仕事の喜びと心ゆたかな生活の創造を目指します",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "Be More LOGITEM. Do More LOGITEM.",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "日本一信頼される企業グループ",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "学ぶ機会の提供",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "キャリア形成の支援",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な意見の尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YNBV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5377389.0,
@@ -113,6 +139,14 @@
     }
    ]
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -142,15 +176,28 @@
     }
    ]
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "41.7%",
+     "avg": "88.4%",
+     "pos": 14,
+     "n": 58,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
+  "team": {
    "v": "hard",
    "facts": []
   }

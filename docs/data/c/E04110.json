@@ -26,19 +26,58 @@
  "mvv": {
   "words": [
    {
+    "text": "出逢いをつくり、期待をはこぶ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "にしてつグループの企業理念",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "濃(こま)やかに、共に、創り支える ～Grow in harmony with you～",
     "kind": "ビジョン",
     "themes": [
+     "society",
      "team"
+    ]
+   },
+   {
+    "text": "従業員が幸福感を感じ、自律的に学び挑戦しつづける姿",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "西鉄グループで働く従業員のありたい姿",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "西鉄グループの未来を自ら創る人財",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAAB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6519510.0,
@@ -77,9 +116,38 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11%",
+     "avg": "28.3%",
+     "pos": 17,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

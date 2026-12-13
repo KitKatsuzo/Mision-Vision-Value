@@ -26,36 +26,42 @@
  "mvv": {
   "words": [
    {
-    "text": "あったらいいな",
+    "text": "お客さまの「あったらいいな」を超えて、日常の未来を生みだし続ける。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "近くて便利",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "信頼と安心",
-    "kind": "パーパス",
+    "text": "お客さまのニーズに的確に応え、信頼される銀行を目指します。",
+    "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "日常の未来",
-    "kind": "パーパス",
+    "text": "社員一人一人が、技術革新の成果をスピーディーに取り入れ、自己変革に取組んでいきます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "安全かつ効率的な決済インフラの提供を通じて、我が国の金融システムの安定と発展に貢献します。",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC1N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7734000.0,
@@ -94,11 +100,32 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "society": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "61%",
+     "avg": "53.7%",
+     "pos": 57,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

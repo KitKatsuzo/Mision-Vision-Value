@@ -26,36 +26,64 @@
  "mvv": {
   "words": [
    {
-    "text": "究極の安全",
-    "kind": "ミッション",
+    "text": "安心と感動を持続的に生み出し、ステークホルダーの信頼に応え、すべての人の心豊かな生活を実現します。",
+    "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "OIMACHI TRACKS",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "すべての人の心豊かな生活の実現",
-    "kind": "経営理念",
+    "text": "四方良しの経営",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "融合と連携",
-    "kind": "バリュー",
-    "themes": []
+    "text": "当たり前を超えていく。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "ヒト起点のマーケットイン",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "究極の安全",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さま体験価値ファースト",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "志の高い企業グループ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC7N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8191696.0,
@@ -94,12 +122,33 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "55.9%",
+     "avg": "28.3%",
+     "pos": 87,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

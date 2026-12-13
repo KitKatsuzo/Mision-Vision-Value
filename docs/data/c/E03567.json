@@ -29,36 +29,39 @@
     "text": "地域産業の育成・発展と地域に暮らす人々の豊かな生活の実現",
     "kind": "経営理念",
     "themes": [
-     "grow",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "感動の瞬間（とき）を、ともに。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域の課題解決業",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "行動理念",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "感動の瞬間（とき）を、ともに。",
-    "kind": "経営理念",
-    "themes": [
-     "team"
-    ]
-   },
-   {
     "text": "地域価値循環モデルの実現",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFJC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6041000.0,
@@ -97,15 +100,11 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

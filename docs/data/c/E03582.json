@@ -29,19 +29,20 @@
     "text": "地域社会への貢献と健全経営",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "地域を支え地域社会の発展に全力を尽くす",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
    },
    {
     "text": "プロフェッショナル人財を育成する",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
      "grow"
     ]
@@ -50,24 +51,14 @@
     "text": "強靭な経営体質を構築する",
     "kind": "ミッション",
     "themes": []
-   },
-   {
-    "text": "人権の尊重",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "食品・飲料",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDT2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5404000.0,
@@ -108,6 +99,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "grow": {

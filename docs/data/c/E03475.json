@@ -26,19 +26,41 @@
  "mvv": {
   "words": [
    {
+    "text": "スポーツをもっと身近に",
+    "kind": "パーパス",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "スポーツ業界のイノベーターになる",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "最高の人材育成",
     "kind": "行動指針",
     "themes": [
      "grow"
     ]
+   },
+   {
+    "text": "多様性の尊重",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z2YO",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5696664.0,
@@ -77,9 +99,63 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23.1%",
+     "avg": "33.5%",
+     "pos": 41,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "14.9%",
+     "avg": "12.5%",
+     "pos": 58,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "90.4%",
+     "avg": "75%",
+     "pos": 68,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -30,44 +30,65 @@
  "mvv": {
   "words": [
    {
+    "text": "サステナブルな環境をデザインする力で、人と地球の未来を幸せにする。",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "環境創造に情熱を注ぎ、人々と感動を分かちあう。",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人、自然、社会の共存を目指し、サステナブルな世界をつくる。",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "スピード感を持って変革を続け、新しい価値を創出する。",
+    "kind": "バリュー",
+    "themes": [
+     "speed",
+     "challenge"
+    ]
+   },
+   {
+    "text": "一人ひとりのアイデアを大切に、地域社会との共創を進める。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "誠実な行動で、人と社会の安全・安心を約束する。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
     "text": "地域社会のタカラであれ。",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "攻守のバランスを重視した成長投資実行期",
-    "kind": "ビジョン",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "あるべき姿",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "存在意義 サステナブルな環境をデザインする力で、人と地球の未来を幸せにする。",
-    "kind": "パーパス",
-    "themes": [
-     "care",
-     "society"
-    ]
-   },
-   {
-    "text": "価値観 情熱",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIRG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8311000.0,
@@ -110,38 +131,59 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
-   "v": "mixed",
+  "challenge": {
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "2.6年",
-     "avg": "6.3年",
-     "pos": 9,
-     "n": 129,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.7%",
+     "avg": "47%",
+     "pos": 39,
+     "n": 128,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": -1
+     "good": 0
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "12.9%",
+     "avg": "11.8%",
+     "pos": 54,
+     "n": 86,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "831万円",
-     "avg": "709万円",
-     "pos": 74,
-     "n": 128,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "71.4%",
+     "pos": 79,
+     "n": 78,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

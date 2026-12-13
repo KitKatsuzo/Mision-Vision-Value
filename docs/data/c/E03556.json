@@ -30,39 +30,59 @@
  "mvv": {
   "words": [
    {
-    "text": "ステークホルダーの思いが叶う場所",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
     "text": "一人ひとりの思いを、もっと実現できる地域社会にする",
     "kind": "パーパス",
     "themes": [
-     "diverse",
-     "society"
+     "society",
+     "diverse"
     ]
    },
    {
     "text": "地域に寄り添う エンゲージメントバンクグループ",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "地域エコシステム",
-    "kind": "パーパス",
+    "text": "共に走り続ける人に。",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "考え抜け",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "自分の強みを持て",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "仲間を増やせ",
+    "kind": "行動指針",
+    "themes": [
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDSE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8370000.0,
@@ -101,6 +121,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "diverse": {
    "v": "gap",
    "facts": [
@@ -130,9 +154,34 @@
     }
    ]
   },
-  "society": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "88.5%",
+     "avg": "53.7%",
+     "pos": 85,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

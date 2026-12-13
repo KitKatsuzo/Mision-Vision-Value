@@ -31,37 +31,25 @@
   "words": [
    {
     "text": "北海道の魅力度・幸福度をともに日本一へ",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
-     "care",
-     "team"
+     "society"
     ]
    },
    {
-    "text": "新たな成長へのチャレンジ",
-    "kind": "ビジョン",
+    "text": "今はまだ無い“Way”を私たちがつくる",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "grow"
+     "challenge"
     ]
-   },
-   {
-    "text": "専門項目",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "人財づくり",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBAP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7400000.0,
@@ -100,37 +88,8 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "19.1年",
-     "avg": "16.7年",
-     "pos": 78,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "740万円",
-     "avg": "726万円",
-     "pos": 54,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   },
   "challenge": {
@@ -149,10 +108,6 @@
      "good": 1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

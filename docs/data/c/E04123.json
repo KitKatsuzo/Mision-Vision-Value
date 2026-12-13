@@ -29,24 +29,46 @@
     "text": "広島のワクワクを創造する",
     "kind": "パーパス",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人々の快適で安全・安心な移動を担います",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "新たな価値を求め生み出し続けます",
+    "kind": "ビジョン",
+    "themes": [
      "challenge"
     ]
    },
    {
-    "text": "過去を継承し未来を創造する起点",
+    "text": "社会の一員としての責任を果たし続けます",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "地域で選ばれ、従業員が誇れる存在であり続けます",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI48",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5779680.0,
@@ -85,6 +107,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -102,9 +132,34 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.2年",
+     "avg": "15.5年",
+     "pos": 67,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "578万円",
+     "avg": "652万円",
+     "pos": 32,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

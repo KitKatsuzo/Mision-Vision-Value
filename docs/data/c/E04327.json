@@ -28,36 +28,41 @@
    {
     "text": "奉仕こそ我が務め（Service is my Business）",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "安全・フェア・信頼・チャレンジ・ハーモニー",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "sincere"
+     "challenge"
     ]
    },
    {
     "text": "ＪＯＴグループ・ミッション",
-    "kind": "経営理念",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "国内No.1のエネルギー輸送会社",
+    "kind": "ビジョン",
     "themes": []
    },
    {
     "text": "あらゆる活動を通じて、自然との調和に努め、環境負荷の低減を図り、継続的に環境保全活動を推進する。",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC3A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7151000.0,
@@ -96,6 +101,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -113,16 +122,8 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

@@ -30,6 +30,29 @@
  "mvv": {
   "words": [
    {
+    "text": "商品・サービスの使命：顧客・荷主の満足する物流サービスを提供し、信頼の向上に努めます。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "社会的使命：良き企業市民として社会のルールを守り、地域に貢献、環境保全に取り組みます。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経済的使命：社会、株主、社員の繁栄を図るため、常に経営基盤の強化・安定を図ってまいります。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
     "text": "安心をずっと、驚きをもっと。人と技術とＩＴで、新たな価値を創造し、豊かな明日へつなぎます。",
     "kind": "パーパス",
     "themes": [
@@ -47,26 +70,35 @@
    },
    {
     "text": "Evolution for Customers－全進で未来へ“シンカ”－",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "society"
+     "challenge",
+     "sincere"
     ]
    },
    {
-    "text": "安心をずっと、驚きをもっと。人と技術とITで、新たな価値を創造し、豊かな明日へつなぎます。",
-    "kind": "パーパス",
+    "text": "変化を楽しむ企業文化の醸成",
+    "kind": "行動指針",
     "themes": [
      "challenge",
-     "society"
+     "grow"
+    ]
+   },
+   {
+    "text": "価値創造をリードするマネジメント人材の育成",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y848",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5827000.0,
@@ -105,6 +137,43 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.6年",
+     "avg": "15.5年",
+     "pos": 3,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "583万円",
+     "avg": "652万円",
+     "pos": 35,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -122,12 +191,8 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

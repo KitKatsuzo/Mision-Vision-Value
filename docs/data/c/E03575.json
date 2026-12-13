@@ -26,38 +26,28 @@
  "mvv": {
   "words": [
    {
-    "text": "三方よし",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "地域社会",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "自分にきびしく 人には親切 社会につくす",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "地球環境との共存共栄",
-    "kind": "経営理念",
+    "text": "自分らしく未来を描き、誰もが幸せに暮らせる社会",
+    "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBKA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7320000.0,
@@ -99,6 +89,39 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "19%",
+     "avg": "17.7%",
+     "pos": 55,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "100%",
+     "pos": 40,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

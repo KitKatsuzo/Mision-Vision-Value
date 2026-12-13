@@ -42,36 +42,33 @@
     "text": "価値をつくる。未来へつなぐ。",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "あきぎんVALUE",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "grow",
+     "sincere"
+    ]
    },
    {
-    "text": "人的資本の充実",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "３つの価値観",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "５つの素養",
-    "kind": "バリュー",
-    "themes": []
+    "text": "あきぎん“長活き”健康宣言",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YATN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6787000.0,
@@ -113,6 +110,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "53.7%",
+     "avg": "53.7%",
+     "pos": 49,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.3年",
+     "avg": "16.7年",
+     "pos": 72,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "679万円",
+     "avg": "726万円",
+     "pos": 32,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

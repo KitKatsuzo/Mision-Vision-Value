@@ -26,39 +26,66 @@
  "mvv": {
   "words": [
    {
-    "text": "活力創造銀行",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
+    "text": "健全かつ効率的な経営に努めます",
+    "kind": "経営理念",
+    "themes": []
    },
    {
-    "text": "地域の発展",
-    "kind": "ミッション",
+    "text": "優れた総合金融サービスを提供します",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "地域の発展に尽くします",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "活力創造人材の創出",
-    "kind": "ミッション",
+    "text": "信頼され親しまれる、魅力的な銀行を目指します",
+    "kind": "経営理念",
     "themes": [
-     "challenge",
-     "grow"
+     "sincere"
     ]
    },
    {
-    "text": "収益性の向上",
-    "kind": "ミッション",
-    "themes": []
+    "text": "活力創造銀行",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人財の力で地域の活力を創造する",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "自ら考え行動し、地域の課題を解決する人財の創出",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "地域とともに発展するサステナブル経営",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEBM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7215000.0,
@@ -97,6 +124,18 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -113,14 +152,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

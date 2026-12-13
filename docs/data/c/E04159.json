@@ -26,20 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "環境との和",
+    "text": "顧客満足（ＣＳ）を第一に",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会発展に貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "「環境との和」",
     "kind": "経営理念",
     "themes": [
      "society",
-     "team"
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHKH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5212989.0,
@@ -78,12 +92,12 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

@@ -26,21 +26,26 @@
   "words": [
    {
     "text": "よくはこぶ",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "あしたも元気",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "Fun to Work",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD46",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8865000.0,
@@ -71,5 +76,43 @@
    "avg": 22.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14年",
+     "avg": "13.4年",
+     "pos": 70,
+     "n": 11,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "886万円",
+     "avg": "956万円",
+     "pos": 40,
+     "n": 11,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

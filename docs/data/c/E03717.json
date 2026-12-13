@@ -27,17 +27,35 @@
     "text": "人と社会に貢献し、価値を創造する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
+   },
+   {
+    "text": "常に人の役に立つために考え、行動しよう",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "広く社会の役に立つために、視野を広げよう",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "すべてのものごとに、感謝の気持ちで取り組もう",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YNMZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5847076.0,
@@ -62,23 +80,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "82.3%",
-     "avg": "30.7%",
-     "pos": 69,
-     "n": 33,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

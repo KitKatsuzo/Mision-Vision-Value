@@ -35,45 +35,64 @@
  "mvv": {
   "words": [
    {
-    "text": "地域の皆さま",
+    "text": "地域とともに成長発展し すべてのお客さまにご満足をいただき 行員に安定と機会を与える",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
-   },
-   {
-    "text": "株主の皆さま",
-    "kind": "経営理念",
-    "themes": []
    },
    {
     "text": "お客さまの価値を共に創造し、地域ポテンシャルを最大化する金融・産業参画型ハイブリッドカンパニー",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Trust「やまぎんグループ」の“価値”を最大化し、“お客さまからいちばんに頼られる存在” になる",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さま本位の営業を徹底するとともに、業務見直しを進め“意思決定スピード”を 高める",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "持続可能な地域社会の実現に貢献してまいります。",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "やまぎんグループ",
-    "kind": "バリュー",
-    "themes": []
+    "text": "挑戦・キャリア自律",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "地域とともに成長発展する",
-    "kind": "経営理念",
+    "text": "ダイバーシティ推進",
+    "kind": "その他",
     "themes": [
-     "grow",
-     "society"
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE2M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6917000.0,
@@ -116,6 +135,14 @@
    "v": "none",
    "facts": []
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -133,9 +160,34 @@
     }
    ]
   },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "19.5%",
+     "avg": "17.7%",
+     "pos": 60,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "90.5%",
+     "avg": "100%",
+     "pos": 5,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

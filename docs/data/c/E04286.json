@@ -26,36 +26,73 @@
  "mvv": {
   "words": [
    {
+    "text": "物流を越えた、新たな価値創造により、持続可能で豊かな社会の実現を支えること",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "お客さまの事業活動に新たな価値を生み出す Value Partner",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "sincere"
     ]
    },
    {
     "text": "正しい道理で追求した利益だけが永続し、社会を豊かにできる",
-    "kind": "バリュー",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "永続する使命。",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "永続する使命。",
-    "kind": "経営理念",
-    "themes": []
+    "text": "地球温暖化の防止",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "地球温暖化の防止",
-    "kind": "ミッション",
-    "themes": []
+    "text": "循環経済への転換",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全・安心の実現",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人権の尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI5J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8215906.0,
@@ -94,13 +131,88 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.1%",
+     "avg": "8.3%",
+     "pos": 64,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17年",
+     "avg": "15.9年",
+     "pos": 65,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "822万円",
+     "avg": "648万円",
+     "pos": 88,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "1.1%",
+     "avg": "9.6%",
+     "pos": 7,
+     "n": 29,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "116.7%",
+     "avg": "67%",
+     "pos": 96,
+     "n": 27,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

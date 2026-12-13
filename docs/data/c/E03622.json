@@ -30,38 +30,33 @@
  "mvv": {
   "words": [
    {
-    "text": "使命・存在意義（パーパス）",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "将来のあるべき姿（ビジョン）",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
     "text": "地域の豊かな未来を共創する",
     "kind": "パーパス",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    },
    {
     "text": "地域に選ばれ、地域の信頼に応える、地域価値向上企業グループ",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "健全なる積極進取",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE1V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8371000.0,
@@ -104,13 +99,22 @@
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "78.2%",
+     "avg": "53.7%",
+     "pos": 76,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -26,27 +26,63 @@
  "mvv": {
   "words": [
    {
-    "text": "総合デベロッパーとして。都市と住まいの未来を見据えて。",
+    "text": "総合デベロッパーとして。",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "多様化する社会のニーズへの対応を通じ、持続可能な社会に貢献する。",
-    "kind": "ミッション",
+    "text": "都市と住まいの未来を見据えて。",
+    "kind": "経営理念",
     "themes": [
-     "diverse",
      "society"
+    ]
+   },
+   {
+    "text": "厳選された良質なマンション供給体制を維持する。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "グループ一体となりシナジーを生みながらマンション周辺事業を拡充する。",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "総合不動産会社として都市の豊かさに貢献する。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の暮らしの豊かさ向上に貢献する。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "多様化する社会のニーズへの対応を通じ、持続可能な社会に貢献する。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHNU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8933360.0,
@@ -89,32 +125,28 @@
    "v": "none",
    "facts": []
   },
-  "diverse": {
-   "v": "gap",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "3.5%",
-     "avg": "11.8%",
-     "pos": 6,
-     "n": 86,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "56.7%",
+     "avg": "47%",
+     "pos": 56,
+     "n": 128,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "21.1%",
-     "avg": "71.4%",
-     "pos": 8,
-     "n": 78,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   }

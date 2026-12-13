@@ -28,39 +28,53 @@
    {
     "text": "限りなくクリア（透明）、サウンド（健全）、フェア（公平）",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "われらのねがい（幸福・躍進・奉仕）",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
-    "text": "金利のある世界",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "人財ポートフォリオの最適化",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "学び続け成長し続けることができる人財",
-    "kind": "バリュー",
+    "text": "仕事への熱意がある人財",
+    "kind": "行動指針",
     "themes": [
      "grow"
     ]
+   },
+   {
+    "text": "自ら考え主体的にチャレンジできる人財",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "学び続け成長し続けることができる人財",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "価値観を共有できる人財",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCB2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6863000.0,
@@ -99,37 +113,37 @@
   }
  },
  "check": {
-  "care": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16.6年",
-     "avg": "16.7年",
-     "pos": 47,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "686万円",
-     "avg": "726万円",
-     "pos": 36,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "87.5%",
+     "avg": "53.7%",
+     "pos": 84,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

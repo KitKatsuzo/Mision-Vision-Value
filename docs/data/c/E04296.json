@@ -33,7 +33,16 @@
    {
     "text": "社業の発展を通じて市民生活の向上に貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人間尊重の経営に徹する",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
    },
    {
     "text": "お客様に完全な業務を提供する",
@@ -43,19 +52,27 @@
     ]
    },
    {
-    "text": "お客さま目線",
-    "kind": "経営理念",
+    "text": "従業員の労働衛生及び職場環境の改善に努めます",
+    "kind": "その他",
     "themes": [
-     "sincere"
+     "care"
+    ]
+   },
+   {
+    "text": "従業員が能力、個性を発揮できるよう、適正な研修・教育制",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XN1B",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6755338.0,
@@ -82,6 +99,47 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.5年",
+     "avg": "15.9年",
+     "pos": 91,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "676万円",
+     "avg": "648万円",
+     "pos": 61,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
    "facts": []
   }
  }

@@ -27,26 +27,47 @@
   "words": [
    {
     "text": "Ｓｍｉｌｅ ＆ Ｓｅｘｙ",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自己実現を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
     "text": "長期経営ビジョン",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": []
    },
    {
     "text": "素敵に自由に正々堂々、人間味豊かに自分を表現しよう",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "自ら意思決定できる自立した“人財”",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3ME",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5748478.0,
@@ -84,5 +105,56 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "107%",
+     "avg": "33.5%",
+     "pos": 86,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "7.5%",
+     "avg": "12.5%",
+     "pos": 31,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "65.4%",
+     "avg": "75%",
+     "pos": 42,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

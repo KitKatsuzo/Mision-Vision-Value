@@ -26,47 +26,73 @@
  "mvv": {
   "words": [
    {
-    "text": "次世代の金融、共に築き切り拓く未来",
-    "kind": "ビジョン",
+    "text": "正しい倫理的価値観を持つ",
+    "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "sincere"
     ]
    },
    {
-    "text": "構成要素",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "次世代金融",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "第４のメガバンクの中核",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "持続的な成長の実現",
-    "kind": "ビジョン",
+    "text": "金融イノベーターたれ",
+    "kind": "経営理念",
     "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "新産業クリエイターを目指す",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "セルフエボリューションの継続",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
      "grow"
     ]
    },
    {
-    "text": "SBI新生銀行グループ行動憲章",
-    "kind": "行動指針",
-    "themes": []
+    "text": "社会的責任を全うする",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安定した収益力を持ち、国内外産業経済の発展に貢献し、お客さまに求められる銀行グループ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "経験・歴史を踏まえた上で、多様な才能・文化を評価し、新たな変化に挑戦し続ける銀行グループ",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "次世代の金融、共に築き切り拓く未来",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDBB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8558000.0,
@@ -105,16 +131,66 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "107.3%",
+     "avg": "53.7%",
+     "pos": 91,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "22.2%",
+     "avg": "17.7%",
+     "pos": 73,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "95%",
+     "avg": "100%",
+     "pos": 7,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

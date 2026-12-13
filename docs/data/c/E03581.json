@@ -31,33 +31,42 @@
  "mvv": {
   "words": [
    {
-    "text": "お客さまとの価値共創と企業変革への挑戦を続け、人が未来を創造する地域金融グループとなる",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
-    "text": "行動憲章・役職員行動規範",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "地域社会の繁栄に貢献し、地域とともに歩む堅実経営に徹し、たくましく着実な発展をめざす",
     "kind": "経営理念",
     "themes": [
      "society",
-     "team"
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまとの価値共創と企業変革への挑戦を続け、人が未来を創造する地域金融グループとなる",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "多様かつ高度な総合金融サービスのご提供",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域の金融リーディンググループとしての機能発揮による地元地域との価値共創",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE5S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6048000.0,
@@ -96,6 +105,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -113,12 +130,8 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

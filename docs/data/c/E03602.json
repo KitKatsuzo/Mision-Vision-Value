@@ -33,22 +33,51 @@
     "text": "地域から親しまれ、信頼され、地域社会の発展に寄与する銀行",
     "kind": "経営理念",
     "themes": [
-     "society",
+     "society"
+    ]
+   },
+   {
+    "text": "職業倫理と高度の専門性を身につけるよう努めるとともに、真にお客様にとって必要とされる商品、サービスを提供し、お客様の最善",
+    "kind": "その他",
+    "themes": [
      "sincere"
     ]
    },
    {
-    "text": "行動特性",
-    "kind": "バリュー",
-    "themes": []
+    "text": "自身の強みを磨き上げる",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "個の力を組織の力に",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "Diversity〈多様な人材の獲得〉",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "Inclusion〈個を活かした活躍〉",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCM2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6395000.0,
@@ -94,6 +123,43 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "32.5%",
+     "avg": "17.7%",
+     "pos": 99,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "109.7%",
+     "avg": "100%",
+     "pos": 80,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

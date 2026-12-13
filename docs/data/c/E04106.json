@@ -30,56 +30,48 @@
  "mvv": {
   "words": [
    {
-    "text": "ＮＡＮＫＡＩグループの経営規範",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "しあわせなくらし",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "地球環境保全",
+    "text": "私たちは、地域を起点に人々と向き合い、「しあわせなくらし」を育み、広げ、未来へとつなげます",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "持続的な企業価値の向上",
+    "text": "安全・安心の徹底",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "持続可能な社会の実現",
+    "text": "環境重視",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "多様な人財と多様な専門性の向上",
-    "kind": "バリュー",
+    "text": "コンプライアンスの徹底",
+    "kind": "経営理念",
     "themes": [
-     "diverse"
+     "sincere"
     ]
    },
    {
-    "text": "いきいきと健康に働ける環境づくり",
-    "kind": "バリュー",
+    "text": "顧客志向の追求",
+    "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBA0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6665128.0,
@@ -122,63 +114,9 @@
    "v": "none",
    "facts": []
   },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "8.3%",
-     "avg": "6.3%",
-     "pos": 72,
-     "n": 55,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "93%",
-     "avg": "88.4%",
-     "pos": 58,
-     "n": 58,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "22.6年",
-     "avg": "15.5年",
-     "pos": 97,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "667万円",
-     "avg": "652万円",
-     "pos": 55,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

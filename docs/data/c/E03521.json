@@ -27,25 +27,25 @@
   "words": [
    {
     "text": "お客さまの暮らしを豊かにする、“特別な”百貨店を中核とした小売グループ",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "個客業へのビジネスモデル変革",
-    "kind": "経営理念",
+    "text": "think good",
+    "kind": "その他",
     "themes": [
-     "challenge"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD7C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 8964463.0,
@@ -88,22 +88,9 @@
    "v": "hard",
    "facts": []
   },
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "30.4%",
-     "avg": "33.5%",
-     "pos": 46,
-     "n": 313,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

@@ -26,9 +26,28 @@
  "mvv": {
   "words": [
    {
+    "text": "地域の繁栄なくして当行の発展なく、当行の発展なくして地域への奉仕なし",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "常にお客さま第一主義に徹し、地域とともに歩み、地域経済発展のお役に立ち",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "日進月歩の伸展",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
     "text": "地域社会の繁栄",
@@ -40,15 +59,40 @@
    {
     "text": "生活文化の向上",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域と共に持続的発展を目指す経営姿勢",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "質の高いコンサルティングにより課題解決のできる人材の育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な人材が活躍できる組織づくり",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG72",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 5426000.0,
@@ -90,6 +134,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "30.8%",
+     "avg": "53.7%",
+     "pos": 16,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.4%",
+     "avg": "17.7%",
+     "pos": 2,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "35%",
+     "avg": "100%",
+     "pos": 1,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -29,16 +29,47 @@
     "text": "資材調達ネットワークを変革する",
     "kind": "経営理念",
     "themes": [
+     "society",
      "challenge"
+    ]
+   },
+   {
+    "text": "持続可能な産業社会の発展を目指します",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "MoRE！ちがいを価値に",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "challenge"
+    ]
+   },
+   {
+    "text": "MoRE！みんなで一緒に",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "MoRE！働き続けたい会社に",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSYP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7193389.0,
@@ -77,6 +108,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -88,6 +123,68 @@
      "avg": "33.5%",
      "pos": 77,
      "n": 313,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "20.9%",
+     "avg": "12.5%",
+     "pos": 72,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "83%",
+     "avg": "75%",
+     "pos": 59,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.5年",
+     "avg": "10.9年",
+     "pos": 15,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "719万円",
+     "avg": "546万円",
+     "pos": 84,
+     "n": 312,
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 1

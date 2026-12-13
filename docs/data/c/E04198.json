@@ -29,16 +29,32 @@
     "text": "会社を発展させ、従業員を幸福にする",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "『Team Green Logistics』～共に創り、未来に貢献する～",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "輸送立国",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI52",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7118000.0,
@@ -105,6 +121,14 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

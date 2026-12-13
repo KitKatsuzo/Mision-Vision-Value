@@ -30,25 +30,36 @@
  "mvv": {
   "words": [
    {
+    "text": "地域とともに、お客さまのために、「親切」の心で",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "親切なパートナーとしてみなさまの幸せをともにデザインし続ける",
     "kind": "ビジョン",
     "themes": [
-     "care",
-     "team"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "いちばん近くで、いちばん先まで。千のしあわせを、興そう。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDK0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 6808000.0,
@@ -87,36 +98,11 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15年",
-     "avg": "16.7年",
-     "pos": 17,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "681万円",
-     "avg": "726万円",
-     "pos": 33,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

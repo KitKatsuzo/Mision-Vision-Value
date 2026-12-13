@@ -27,16 +27,23 @@
   "words": [
    {
     "text": "行動の指針",
-    "kind": "ビジョン",
+    "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "経営理念に基づいた人材の育成",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YELE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7936247.0,
@@ -74,5 +81,10 @@
    "avg": 8.3
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

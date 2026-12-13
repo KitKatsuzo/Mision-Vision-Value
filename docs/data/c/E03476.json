@@ -28,22 +28,39 @@
    {
     "text": "わたしたちは、すべての人の、クオリティ オブ ライフに向きあいます。いつでも、どこでも、あなたに。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "あなたの、いちばん近くにある安心",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "すべての人に、医療の安心を届ける存在へ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "深化と進化",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJYW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7241000.0,
@@ -82,9 +99,30 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "75%",
+     "avg": "33.5%",
+     "pos": 77,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

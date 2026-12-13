@@ -26,15 +26,18 @@
  "mvv": {
   "words": [
    {
-    "text": "Values",
-    "kind": "バリュー",
-    "themes": []
+    "text": "信は万事の本を為す",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "挑戦を楽しむ",
     "kind": "バリュー",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    },
    {
@@ -47,7 +50,10 @@
    {
     "text": "“ありがとう”を繋げる",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere",
+     "team"
+    ]
    },
    {
     "text": "多様な人財が集い、社会に貢献する力を生み出す",
@@ -58,17 +64,20 @@
     ]
    },
    {
-    "text": "信は万事の本を為す",
-    "kind": "経営理念",
-    "themes": []
+    "text": "物流と食の流通を通じ、より豊かな社会づくりにチャレンジしていく",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEYD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 7109000.0,
@@ -107,6 +116,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -123,6 +136,10 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   },
   "team": {
    "v": "hard",

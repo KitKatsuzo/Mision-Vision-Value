@@ -26,32 +26,69 @@
  "mvv": {
   "words": [
    {
-    "text": "従業員重視の経営",
+    "text": "英国ＰＵＢ文化を日本において広く普及させるため、英国風ＰＵＢを通じてお客様に感動を与える感動文化創造事業を展開する",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会に愛される経営",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "着実な経営",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "着実な成長をめざす",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "常に変革する経営",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ワイガヤでアイデアを出し合い、すぐに実行する",
+    "kind": "行動指針",
+    "themes": [
+     "speed",
+     "team"
+    ]
+   },
+   {
+    "text": "従業員重視の経営",
+    "kind": "その他",
     "themes": [
      "care"
     ]
    },
    {
-    "text": "英国ＰＵＢ文化を日本において広く普及させるため、英国風ＰＵＢを通じてお客様に感動を与える感動文化創造事業を展開する",
-    "kind": "経営理念",
+    "text": "社内外で通用する自立した個人と活力ある組織を実現する",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "sincere"
+     "grow",
+     "team"
     ]
-   },
-   {
-    "text": "長期的な企業競争力の確保",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y764",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "bench": {
   "salary": {
    "value": 4773000.0,
@@ -90,6 +127,43 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "375.1%",
+     "avg": "33.5%",
+     "pos": 99,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -118,27 +192,6 @@
      "good": -1
     }
    ]
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "375.1%",
-     "avg": "33.5%",
-     "pos": 99,
-     "n": 313,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 1
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }
