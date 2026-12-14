@@ -24,13 +24,40 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "社会・株主に対して存在価値の高い会社を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客より高い評価と信頼を受ける会社を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "厳しい中にも公正で夢と誇りを持てる会社を目指します。",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "共に築こう、未来のインフラ都市創出",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YEAG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7644927.0,
@@ -68,5 +95,14 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

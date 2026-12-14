@@ -24,13 +24,66 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "良質な医療インフラを創造し生涯を見守る「まちのあかり」として健やかな暮らしに貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "処方箋依存からの脱却と「ひと」起点への転換",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "クロスセルを起点とした総合ソリューションによる顧客価値の最大化",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "需給最適化と安定供給の両立による社会価値と収益性の向上",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "働く人の成長と幸せを支える職場づくり",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "多様な人材活躍によるイノベーション創出",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "challenge"
+    ]
+   },
+   {
+    "text": "信頼あるデジタル基盤で医療体験の向上を実現",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YDT5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5862000.0,
@@ -68,5 +121,93 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "23.9%",
+     "avg": "33.5%",
+     "pos": 41,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8年",
+     "avg": "10.9年",
+     "pos": 33,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "586万円",
+     "avg": "546万円",
+     "pos": 63,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "26.6%",
+     "avg": "12.5%",
+     "pos": 84,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "45.5%",
+     "avg": "75%",
+     "pos": 25,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

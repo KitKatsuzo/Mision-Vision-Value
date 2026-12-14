@@ -27,30 +27,34 @@
   "words": [
    {
     "text": "総合教育ソリューション企業として、たくましい知性・しなやかな感性を育む能力開発のLeading Companyとなります",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "grow",
+     "society"
     ]
    },
    {
     "text": "学びをアップデートせよ",
     "kind": "経営理念",
     "themes": [
+     "challenge",
      "grow"
     ]
    },
    {
     "text": "生徒第一主義の実践",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKMH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4426641.0,
@@ -91,6 +95,31 @@
  "check": {
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-10.1%",
+     "avg": "42.4%",
+     "pos": 10,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

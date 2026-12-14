@@ -30,14 +30,54 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "顧客満足",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "株主満足",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "社員満足",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "社会満足",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ビューティブランドプラットフォームへの進化",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "すべての人に夢と希望を与える",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFEW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4100684.0,
@@ -79,6 +119,56 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.6年",
+     "avg": "6.5年",
+     "pos": 86,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "410万円",
+     "avg": "588万円",
+     "pos": 6,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-22.1%",
+     "avg": "42.4%",
+     "pos": 6,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -24,13 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "皆様に笑顔と健康とコミュニケーションの場を提供する",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YJKU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7636000.0,
@@ -68,5 +77,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -26,32 +26,43 @@
  "mvv": {
   "words": [
    {
-    "text": "４つの柱",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "顧客満足を第一としたプロフェッショナル集団として、新たな価値創造を通じて社会に貢献します。",
+    "text": "顧客満足を第一としたプロフェッショナル集団として、新たな価値創造を通じて社会に貢献する。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "未来まで、よりそい抜く",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
     ]
    },
    {
     "text": "世の中に創造業を増やす",
     "kind": "パーパス",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "顧客満足を第一としたプロフェッショナル集団として、新たな価値創造を通じて社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD7D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 9149000.0,
@@ -90,6 +101,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -106,10 +125,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

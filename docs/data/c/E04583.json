@@ -26,37 +26,55 @@
  "mvv": {
   "words": [
    {
-    "text": "我々の享くる幸福はお客様の賜ものなり",
-    "kind": "バリュー",
+    "text": "健全な娯楽を広く大衆に提供すること",
+    "kind": "経営理念",
     "themes": [
-     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "我々の享くる幸福はお客様の賜ものなり",
+    "kind": "経営理念",
+    "themes": [
      "sincere"
     ]
    },
    {
-    "text": "朗らかに、清く正しく美しく",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
     "text": "Moments for Life その時間が、人生の力になる。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "を“創業精神を未来へつなぐ羅針盤”とし、グループ一丸となって経営を推進してまいります。",
+    "text": "心を揺り動かし、人生の力となる時間を届け、人々の幸福に貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "心が動き、心を動かす仕事を通じて、幸福を得られる会社へ",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "東宝グループは、エンタテインメントの提供を通じて誰もが幸福で心豊かになれる社会の実現に向けて“朗らかに、清く正しく美しく",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5O3",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 9522132.0,
@@ -95,6 +113,18 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -123,14 +153,6 @@
      "good": 1
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

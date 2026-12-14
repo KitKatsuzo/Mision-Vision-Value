@@ -24,13 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "WOW Our Users!",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "サステナビリティを社会、事業の両軸で捉え推進する",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "グループ各社の特性を活かしながら、一丸となってサステナビリティに取り組む",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
+    "text": "前例に捉われずにチャレンジし、イノベーションを継続的に生む努力をする",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YBXD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 9023870.0,
@@ -68,5 +99,35 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "29.9%",
+     "avg": "45%",
+     "pos": 36,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

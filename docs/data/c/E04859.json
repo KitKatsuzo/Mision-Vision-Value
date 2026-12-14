@@ -26,51 +26,63 @@
  "mvv": {
   "words": [
    {
-    "text": "パーパス/バリューズ",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
     "text": "無限の想像力で、新しい世界を創り出そう。",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "心にまで届けよう",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "全力で挑戦しよう",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "すばやく先駆けよう",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "speed"
+    ]
    },
    {
     "text": "みんなで高め合おう",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "進化し続けよう",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
     "text": "誠実であろう",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHJ4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 13150577.0,
@@ -127,6 +139,18 @@
    ]
   },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

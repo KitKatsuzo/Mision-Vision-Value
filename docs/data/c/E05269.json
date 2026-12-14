@@ -29,17 +29,24 @@
     "text": "創造力が生み出す優れた作品やサービスを、広く社会に普及させ、より豊かなコミュニティーの形成・発展に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "持続可能で、かつ倫理的なビジネスで成長する",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK4A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5093672.0,
@@ -78,6 +85,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -95,7 +106,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

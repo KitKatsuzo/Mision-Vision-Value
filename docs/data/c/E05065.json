@@ -29,19 +29,45 @@
  "mvv": {
   "words": [
    {
+    "text": "お客様第一主義を誠実に実践し",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "堅実経営をモットー",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
     "text": "毎年の成長を誇りとする。",
     "kind": "経営理念",
     "themes": [
      "grow"
     ]
+   },
+   {
+    "text": "社員一人ひとりの人間的成長",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "常に新しいものを求めて変革を続ける",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC8S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5502000.0,
@@ -73,9 +99,30 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.2%",
+     "avg": "27.6%",
+     "pos": 32,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

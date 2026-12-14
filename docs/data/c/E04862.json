@@ -26,24 +26,46 @@
  "mvv": {
   "words": [
    {
-    "text": "良き企業市民",
+    "text": "持続可能な成長基盤の構築",
     "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会の実現に貢献します",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "変革を求め会社の活性化に総力を結集せよ",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "我が社は利益を追求する戦斗集団であることを自覚せよ",
+    "kind": "行動指針",
     "themes": []
    },
    {
     "text": "自主・自律の心を持て",
     "kind": "行動指針",
     "themes": [
-     "speed"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XGOW",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5597056.0,
@@ -82,7 +104,28 @@
   }
  },
  "check": {
-  "speed": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.6%",
+     "avg": "42.4%",
+     "pos": 23,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

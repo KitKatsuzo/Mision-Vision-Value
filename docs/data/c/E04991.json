@@ -24,13 +24,37 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "勉強を通して自立する力を養う",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "社会に貢献できる人を育てる",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "思いやりが持てる人を育てる",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YJWK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4950000.0,
@@ -68,5 +92,43 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.5年",
+     "avg": "6.5年",
+     "pos": 86,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "495万円",
+     "avg": "588万円",
+     "pos": 22,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

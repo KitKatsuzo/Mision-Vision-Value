@@ -26,34 +26,46 @@
  "mvv": {
   "words": [
    {
-    "text": "社業を通じ、社会に貢献する",
+    "text": "社業を通じて社会に貢献すること",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "企業と社会が共に持続的に発展することが重要である",
-    "kind": "経営理念",
+    "text": "社会システム産業",
+    "kind": "ビジョン",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
+   },
+   {
+    "text": "先回りの安心",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "あんしんプラットフォーム構想",
+    "kind": "ビジョン",
+    "themes": []
    },
    {
     "text": "会社の発展と社員の向上は一体不可分",
     "kind": "経営理念",
     "themes": [
+     "grow",
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YICV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6729386.0,
@@ -96,8 +108,12 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   },
   "care": {

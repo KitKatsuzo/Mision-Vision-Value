@@ -27,17 +27,39 @@
     "text": "未来を拓く夢創造企業～人がいるかぎり、心をこめた夢創り～",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "第一に、劇場経営を中心とした芸能文化事業のパイオニアとして、お客様のための一流の夢創りをプロデュースします。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "第二に、新しい時代のニーズに的確に対応し、常に歴史と伝統を踏まえ、未来の可能性にチャレンジします。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "第三に、当社のメンバー一人一人は、伝統とチームワークを重んじ、お客様に夢と感動をお届けするために、常に真心をもってベスト",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG20",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4085000.0,
@@ -62,6 +84,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -79,8 +109,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

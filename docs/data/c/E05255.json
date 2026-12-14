@@ -23,13 +23,51 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客様の驚きと満足、当社社員並びに株主の皆様の喜びを実現すること",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員並びに株主の皆様と利益配分の喜びを共有する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会に価値ある変化を提供します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "新しい働き方や働く環境の創出にチャレンジしています。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社員やお客様と一緒に大きな喜びと成長を掴み取ることに取り組みます。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Z571",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7145000.0,
@@ -60,5 +98,35 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.4%",
+     "avg": "45%",
+     "pos": 45,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

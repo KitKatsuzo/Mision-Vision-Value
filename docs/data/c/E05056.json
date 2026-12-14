@@ -26,32 +26,19 @@
  "mvv": {
   "words": [
    {
-    "text": "さらなる品質",
-    "kind": "ビジョン",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "相互の発展",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "豊かな健康文化を創造します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFSM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5472375.0,
@@ -90,55 +77,9 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
-  },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-19.2%",
-     "avg": "42.4%",
-     "pos": 6,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "11年",
-     "avg": "6.5年",
-     "pos": 79,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "547万円",
-     "avg": "588万円",
-     "pos": 37,
-     "n": 547,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
   }
  }
 }

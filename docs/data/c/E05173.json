@@ -26,32 +26,72 @@
  "mvv": {
   "words": [
    {
-    "text": "スマートフル（Smart＋Heartful)IT",
+    "text": "はたらくをスマートに。はたらく人にスマイルを。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "人のつながり",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "はたらくをスマートに、はたらく人にスマイルを。",
+    "text": "スマートフルITの力で 「できるんだ！」を広げます。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "組織内で共有する",
+    "text": "Smart 理にかなった思考で、常識を変え、はたらくをカッコよく。",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Collaborate ナレッジ共有と多彩な知のつながりで、新たなアイデアを。",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "Empower 「こうなりたい」に向き合い、学び、はたらくを創造的に。",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "Challenge 考え抜いた挑戦には、失敗はない。新たな学びがある。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "Speed 変化の激しい時代、スピードは圧倒的な価値を生み出す。",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "GOOD RELATIONSHIPSをなにより大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCWP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8610129.0,
@@ -89,5 +129,72 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.9%",
+     "avg": "45%",
+     "pos": 24,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19年",
+     "avg": "6.3年",
+     "pos": 98,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "861万円",
+     "avg": "655万円",
+     "pos": 88,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

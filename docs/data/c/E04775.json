@@ -26,24 +26,47 @@
  "mvv": {
   "words": [
    {
-    "text": "我々の想い",
+    "text": "正しさを求める",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "求める人材像",
-    "kind": "ビジョン",
+    "text": "信頼を育む",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "未来を想う",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "挑戦を楽しむ",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人事ビジョン",
+    "kind": "その他",
     "themes": [
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCKH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6663653.0,
@@ -82,6 +105,31 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7.8%",
+     "avg": "27.1%",
+     "pos": 10,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []

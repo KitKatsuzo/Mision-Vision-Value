@@ -26,9 +26,18 @@
  "mvv": {
   "words": [
    {
+    "text": "“The Business Producing Company”",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "社会を変える 事業を創る。",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
     ]
    },
@@ -38,14 +47,40 @@
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "枠を超える。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナブルな環境創造を、ビジネスの力で実現する。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "挑戦者を応援しつつ、自らも挑戦者であり続ける。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "プロフェッショナルな個人としての矜持と規律。",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD1A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 12208000.0,

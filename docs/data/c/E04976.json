@@ -30,24 +30,54 @@
     "kind": "経営理念",
     "themes": [
      "grow",
-     "care"
+     "society"
     ]
    },
    {
-    "text": "社員相互が信頼し合い、安心かつ働きがいのある会社を作ります。",
-    "kind": "ビジョン",
+    "text": "個人責任 人間性と技術力を磨き、最高のサービスをお客様に提供します。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業責任 社員相互が信頼し合い、安心かつ働きがいのある会社を作ります。",
+    "kind": "その他",
     "themes": [
      "care",
+     "team"
+    ]
+   },
+   {
+    "text": "社会責任 お客様、投資家、株主から信頼され、社会から必要とされる会社を作ります。",
+    "kind": "その他",
+    "themes": [
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "未来から必要とされる会社を目指し持続可能な社会と環境の実現に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な人材が安心して働ける職場へ",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFP2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6272000.0,
@@ -90,6 +120,14 @@
    "v": "none",
    "facts": []
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -119,9 +157,38 @@
     }
    ]
   },
-  "sincere": {
+  "team": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.3%",
+     "avg": "14.3%",
+     "pos": 5,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "79.2%",
+     "avg": "85.7%",
+     "pos": 42,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

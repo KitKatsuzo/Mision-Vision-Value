@@ -6,19 +6,19 @@
  "sec": "7711",
  "jcn": "6050001023279",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XAGE",
-  "submitted": "2025-12-15"
+  "end": "2026-09-30",
+  "doc": "S100ZNQW",
+  "submitted": "2026-12-14"
  },
  "metrics": {
-  "employees": 191.0,
-  "age": 44.0,
-  "tenure": 21.3,
-  "salary": 6033014.0,
-  "roe": 17.4,
-  "equity_ratio": 64.8,
-  "revenue": 5467931000.0,
-  "growth": 47.8
+  "employees": 193.0,
+  "age": 44.2,
+  "tenure": 21.1,
+  "salary": 6429240.0,
+  "roe": 19.4,
+  "equity_ratio": 65.1,
+  "revenue": 6440154000.0,
+  "growth": 48.7
  },
  "flags": {},
  "mvv": {
@@ -27,7 +27,8 @@
     "text": "顧客には誠実をむねとし、優秀な製品とゆき届いたサービスを提供し、好意にむくいることを目標とします。",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "sincere",
+     "society"
     ]
    },
    {
@@ -49,42 +50,34 @@
     "text": "株主には誠意をむねとし、最善な運営を行い、公正適正な利益還元を行うことを目標とします。",
     "kind": "経営理念",
     "themes": []
-   },
-   {
-    "text": "産業の進歩発展と人々の安全で快適な暮らしの維持向上に貢献する企業として成長していく",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "grow"
-    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XAGE",
-  "end": "2025-09-30"
+  "doc": "S100ZNQW",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
-   "value": 6033014.0,
-   "pos": 21,
+   "value": 6429240.0,
+   "pos": 35,
    "n": 49,
-   "top": 79,
+   "top": 65,
    "avg": 6896000.0
   },
   "tenure": {
-   "value": 21.3,
+   "value": 21.1,
    "pos": 100,
    "n": 50,
    "top": 1,
    "avg": 13.1
   },
   "growth": {
-   "value": 47.8,
-   "pos": 78,
+   "value": 48.7,
+   "pos": 80,
    "n": 50,
-   "top": 22,
+   "top": 20,
    "avg": 32.2
   }
  },
@@ -93,45 +86,41 @@
    "v": "hard",
    "facts": []
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
-   "v": "mixed",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
-     "val": "21.3年",
+     "val": "21.1年",
      "avg": "13.1年",
      "pos": 100,
      "n": 50,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     },
     {
      "kind": "metric",
      "k": "平均年間給与",
      "item": "salary",
-     "val": "603万円",
+     "val": "643万円",
      "avg": "690万円",
-     "pos": 21,
+     "pos": 35,
      "n": 49,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
+     "at": "2026-09-30",
+     "good": 0
     }
    ]
   },
   "team": {
    "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
    "facts": []
   }
  }

@@ -27,24 +27,25 @@
   "words": [
    {
     "text": "人間尊重に立脚し 新しい価値の創造によって 豊かな人間環境づくりに貢献する",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "歓びと感動",
+    "text": "空間創造によって 人々に『歓びと感動』を届ける",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y66D",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 9535205.0,
@@ -83,23 +84,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "46.5%",
-     "avg": "42.4%",
-     "pos": 53,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

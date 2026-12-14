@@ -26,24 +26,43 @@
  "mvv": {
   "words": [
    {
+    "text": "ひとりひとりのアントレプレナーシップで世界を元気に",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "VALUE MAXIMIZER",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "当事者意識が高く起業家精神あふれる人材",
     "kind": "バリュー",
     "themes": [
+     "challenge",
      "grow"
     ]
    },
    {
     "text": "新しい時代をつくる人が育つ場となる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT7F",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6552821.0,
@@ -82,6 +101,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41.7%",
+     "avg": "42.4%",
+     "pos": 50,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []

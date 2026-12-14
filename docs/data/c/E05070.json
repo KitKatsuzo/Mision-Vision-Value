@@ -26,6 +26,13 @@
  "mvv": {
   "words": [
    {
+    "text": "新しい足場文化と安全文化の創造",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "私たちは志を高く持ち常に未来を創造し、社会の持続と発展に貢献します",
     "kind": "経営理念",
     "themes": [
@@ -34,17 +41,27 @@
     ]
    },
    {
+    "text": "ファーストなサービスを心から",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "人と現場を守り抜く",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YNWZ",
   "end": "2026-04-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5015045.0,
@@ -62,9 +79,9 @@
   },
   "female_mgr": {
    "value": 5.8,
-   "pos": 12,
+   "pos": 11,
    "n": 444,
-   "top": 88,
+   "top": 89,
    "avg": 18.6
   },
   "male_leave": {
@@ -83,6 +100,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -100,8 +121,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

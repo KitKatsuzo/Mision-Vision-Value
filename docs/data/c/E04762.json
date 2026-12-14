@@ -26,27 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "ORIX Group Purpose & Culture",
+    "text": "変化に挑み、柔軟な発想と知の融合で、未来をひらくインパクトを。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "世界の人口増加・動態変化",
-    "kind": "行動指針",
-    "themes": []
+    "text": "多様性を力に変える。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
    },
    {
-    "text": "サプライヤー行動指針",
-    "kind": "行動指針",
-    "themes": []
+    "text": "挑戦をおもしろがる。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "変化にチャンスを見出す。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG5L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 10396546.0,
@@ -84,5 +98,56 @@
    "avg": 27.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.8%",
+     "avg": "27.1%",
+     "pos": 56,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "34.1%",
+     "avg": "18.9%",
+     "pos": 85,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "98.4%",
+     "avg": "92.8%",
+     "pos": 63,
+     "n": 28,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

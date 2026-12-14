@@ -26,6 +26,20 @@
  "mvv": {
   "words": [
    {
+    "text": "顧客満足度向上の追究",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "魅力ある人間の育成",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
     "text": "社会への貢献",
     "kind": "経営理念",
     "themes": [
@@ -33,24 +47,19 @@
     ]
    },
    {
-    "text": "+ transform",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "DX人材の育成",
-    "kind": "バリュー",
+    "text": "顧客満足度の追求",
+    "kind": "経営理念",
     "themes": [
-     "grow"
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE2I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6021000.0,
@@ -89,11 +98,15 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

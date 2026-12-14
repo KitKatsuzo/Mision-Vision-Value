@@ -29,27 +29,43 @@
     "text": "情報化の創造・提供による社会貢献",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
+    "text": "変わらぬ信念",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "変わる経営",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "不易流行",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "四方良し",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI5H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6698000.0,
@@ -88,6 +104,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -104,10 +128,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

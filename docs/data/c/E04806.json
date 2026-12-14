@@ -30,7 +30,7 @@
     "kind": "パーパス",
     "themes": [
      "challenge",
-     "grow"
+     "society"
     ]
    },
    {
@@ -44,15 +44,41 @@
    {
     "text": "当事者たる覚悟でやり抜く",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "多様な強みで共創を",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "開拓者たれ、真摯であれ",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＣＯ－ＦＯＵＮＤＥＲ",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCOQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 13656206.0,
@@ -108,12 +134,45 @@
     }
    ]
   },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.4%",
+     "avg": "11.4%",
+     "pos": 50,
+     "n": 25,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "25%",
+     "avg": "94.8%",
+     "pos": 5,
+     "n": 23,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

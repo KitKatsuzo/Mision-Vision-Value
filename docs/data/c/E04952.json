@@ -26,9 +26,44 @@
  "mvv": {
   "words": [
    {
+    "text": "優れたシステムを創造、提供し、社会を豊かにしたい",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "Humanware By Systemware",
     "kind": "経営理念",
     "themes": []
+   },
+   {
+    "text": "常に時代の先を見る視点",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様中心のビジネス発想",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人間の持つ可能性を最大限に活かす人材活用の思想",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "自立自営の精神と礼儀正しく謙虚で誠実な社風",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "社会に貢献する企業姿勢",
@@ -41,19 +76,14 @@
     "text": "NSW Way",
     "kind": "行動指針",
     "themes": []
-   },
-   {
-    "text": "障害の有無",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ3Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6487000.0,
@@ -93,6 +123,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.7%",
+     "avg": "45%",
+     "pos": 29,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

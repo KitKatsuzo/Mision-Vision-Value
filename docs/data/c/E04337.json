@@ -26,22 +26,49 @@
  "mvv": {
   "words": [
    {
-    "text": "共生（ともいき）",
+    "text": "社会との共生",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "徹底した現場力の向上による収益構造の改革",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "お客様・取引先との共生",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員同士、グループ各社の共生",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "多彩で卓越した専門性を有し、自律して協働できる人財を育てる",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "従業員一人ひとりが心身ともに健康で活き活きとビジネスの現場で活躍し成長を実感できる環境づくり",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIBT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7251000.0,
@@ -79,5 +106,51 @@
    "avg": 8.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.6年",
+     "avg": "15.9年",
+     "pos": 12,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "725万円",
+     "avg": "648万円",
+     "pos": 70,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -26,55 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "Development ＆ Evolution",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "未来の社会インフラを創造する",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
-    "text": "知恵・実行・貢献",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "Development & Evolution",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "多様な人財",
-    "kind": "バリュー",
-    "themes": [
-     "diverse"
-    ]
-   },
-   {
-    "text": "活き活き",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
     "text": "知恵で地理空間情報のイノベーションを実行し社会資本の豊かな発展に貢献する。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "Development ＆ Evolution",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "未来の社会インフラを創造する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBI7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6894000.0,
@@ -113,6 +93,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -127,39 +111,6 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "diverse": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "9.8%",
-     "avg": "14.3%",
-     "pos": 29,
-     "n": 425,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "0%",
-     "avg": "85.7%",
-     "pos": 1,
-     "n": 377,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
     }
    ]
   }

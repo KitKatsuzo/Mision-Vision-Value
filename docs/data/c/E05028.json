@@ -26,17 +26,28 @@
  "mvv": {
   "words": [
    {
-    "text": "インオーガニック領域の拡充促進",
-    "kind": "バリュー",
-    "themes": []
+    "text": "本気でやる子を育てる",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "目標に向かって真剣に取り組む人間の創造",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHCO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6112860.0,
@@ -74,5 +85,27 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.9%",
+     "avg": "42.4%",
+     "pos": 41,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

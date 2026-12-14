@@ -30,22 +30,30 @@
     "kind": "ミッション",
     "themes": [
      "society",
-     "sincere"
+     "team"
+    ]
+   },
+   {
+    "text": "人が最大の財産、かつ成長の原動力であり、価値創造の源泉である",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4CX",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5467789.0,
-   "pos": 18,
+   "pos": 17,
    "n": 595,
-   "top": 82,
+   "top": 83,
    "avg": 6547000.0
   },
   "tenure": {
@@ -82,9 +90,42 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
+  "team": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.1年",
+     "avg": "6.3年",
+     "pos": 58,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "547万円",
+     "avg": "655万円",
+     "pos": 17,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
   }
  }
 }

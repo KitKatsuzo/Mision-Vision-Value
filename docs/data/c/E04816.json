@@ -32,14 +32,21 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "健康経営宣言",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTJV",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7234218.0,
@@ -64,9 +71,9 @@
   },
   "male_leave": {
    "value": 95.7,
-   "pos": 69,
+   "pos": 68,
    "n": 407,
-   "top": 31,
+   "top": 32,
    "avg": 75.0
   },
   "growth": {
@@ -85,6 +92,35 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.1年",
+     "avg": "6.5年",
+     "pos": 97,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "723万円",
+     "avg": "588万円",
+     "pos": 79,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

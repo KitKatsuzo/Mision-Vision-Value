@@ -26,30 +26,50 @@
  "mvv": {
   "words": [
    {
-    "text": "コンテンツの力で、“世界”を変える。",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "日テレ、開国！ Gear up, go global",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "正確で速やかな報道、良質なコンテンツの提供と、多彩な文化の創造により、人々の生活を豊かなものにする。",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "コンテンツの力で、“世界”を変える。",
+    "kind": "ビジョン",
     "themes": [
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "Change the‘World’ Through the Power of Content",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "感動×信頼のNo.1企業",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "日テレ、開国！Gear up, go global 日本発グローバルコンテンツメーカーへ",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9BG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 13983167.0,
@@ -88,6 +108,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -104,10 +132,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

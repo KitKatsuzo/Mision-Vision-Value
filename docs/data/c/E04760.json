@@ -29,34 +29,27 @@
  "mvv": {
   "words": [
    {
-    "text": "人起点の改革",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "経営視点での重要性",
+    "text": "an invitation to the never before.",
     "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "人起点の重要性",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "人起点の変革",
-    "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "B2B2S 顧客企業と共に社会課題を解決し、社会全体の持続的成長を実現する",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XS0O",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 15959402.0,
@@ -111,6 +104,10 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

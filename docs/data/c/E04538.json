@@ -26,17 +26,33 @@
  "mvv": {
   "words": [
    {
+    "text": "美しい自然、美しい四季、美しい景色、美しい日本",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自由で持続可能な旅",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "美しい日本のコレクション",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSK1",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8382000.0,
@@ -74,5 +90,10 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

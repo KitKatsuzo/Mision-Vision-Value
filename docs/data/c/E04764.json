@@ -28,15 +28,38 @@
    {
     "text": "積極進取",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "まちづくりのソリューション企業",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全と安心で持続可能なまちづくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "NEXT CENTURY",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YY0T",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7803000.0,
@@ -61,18 +84,40 @@
   },
   "male_leave": {
    "value": 66.7,
-   "pos": 41,
+   "pos": 40,
    "n": 407,
-   "top": 59,
+   "top": 60,
    "avg": 75.0
   },
   "growth": {
    "value": 6.8,
-   "pos": 19,
+   "pos": 18,
    "n": 555,
-   "top": 81,
+   "top": 82,
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.8%",
+     "avg": "42.4%",
+     "pos": 18,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

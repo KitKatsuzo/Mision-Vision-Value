@@ -26,36 +26,27 @@
  "mvv": {
   "words": [
    {
-    "text": "トイ・ストーリー５",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "映画ちいかわ 人魚の島のひみつ",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
     "text": "感動の創造",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "sincere"
     ]
    },
    {
     "text": "すべての源泉は人、従業員にある",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
+     "diverse",
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJUB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5301000.0,
@@ -94,20 +85,36 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "49.5%",
-     "avg": "42.4%",
-     "pos": 55,
-     "n": 555,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "18.18%",
+     "avg": "18.6%",
+     "pos": 49,
+     "n": 444,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 83,
+     "n": 407,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   },

@@ -28,7 +28,21 @@
     "text": "海上安全のサポート",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "海上の安全への貢献",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "港湾の円滑な運営への貢献",
+    "kind": "ミッション",
+    "themes": [
+     "society"
     ]
    },
    {
@@ -37,21 +51,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "海上の安全への貢献",
-    "kind": "ミッション",
-    "themes": [
-     "sincere"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEHQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 10663000.0,
@@ -83,10 +90,6 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []

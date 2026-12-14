@@ -26,36 +26,42 @@
  "mvv": {
   "words": [
    {
-    "text": "ソフトウェアで社会インフラ分野の安全・安心、快適・便利に貢献する",
-    "kind": "ビジョン",
+    "text": "情報通信技術を応用した新しい価値創造で顧客とともに社会に貢献する",
+    "kind": "経営理念",
     "themes": [
      "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "ソフトウェアで社会インフラ分野の安全・安心、快適・便利に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    },
    {
     "text": "情報通信技術を応用した新しい価値創造で顧客とともに社会に貢献します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "ソフトウェアで社会インフラ分野の安心・安全、快適・便利に貢献する",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYEW",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8850345.0,
@@ -101,23 +107,6 @@
   "sincere": {
    "v": "hard",
    "facts": []
-  },
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "52.5%",
-     "avg": "45%",
-     "pos": 55,
-     "n": 604,
-     "src": "有価証券報告書",
-     "at": "2026-05-31",
-     "good": 0
-    }
-   ]
   }
  }
 }

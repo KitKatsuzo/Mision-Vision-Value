@@ -28,25 +28,18 @@
    {
     "text": "Heart to Heart",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "技術要請",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "アルプス技研企業倫理憲章",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTGN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5579071.0,
@@ -84,5 +77,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

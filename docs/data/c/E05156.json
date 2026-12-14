@@ -29,21 +29,17 @@
     "text": "持続可能な社会に向けた“新しいコンテクスト”をデザインし、テクノロジーで社会実装する",
     "kind": "パーパス",
     "themes": [
+     "challenge",
      "society"
     ]
-   },
-   {
-    "text": "キャッシュレス推進検討会 とりまとめ",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIB5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8495812.0,
@@ -82,6 +78,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.2%",
+     "avg": "45%",
+     "pos": 35,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

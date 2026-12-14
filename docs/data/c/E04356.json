@@ -26,27 +26,57 @@
  "mvv": {
   "words": [
    {
-    "text": "①環境負荷の低減",
+    "text": "『ありがとう』にありがとう",
     "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "暮らしと産業の未来を支えるロジスティクス・パートナー ～Stronger Together～",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "環境負荷の低減",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "②労働環境の改善と人材育成",
-    "kind": "経営理念",
+    "text": "労働環境の改善と人材育成",
+    "kind": "その他",
     "themes": [
      "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "安心・安全なサービスの提供",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域社会との共生",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH3W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6870920.0,
@@ -85,13 +115,50 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.9年",
+     "avg": "15.9年",
+     "pos": 50,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "687万円",
+     "avg": "648万円",
+     "pos": 64,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

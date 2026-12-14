@@ -26,25 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "人材・情報ビジネスを通じて社会に貢献する",
+    "text": "関わった人全てをハッピーに",
     "kind": "経営理念",
     "themes": [
-     "grow",
+     "care",
      "society"
     ]
    },
    {
-    "text": "持続的な企業価値の向上",
-    "kind": "経営理念",
-    "themes": []
+    "text": "人材・情報ビジネスを通じて社会に貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界の人事部®",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF5Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6475585.0,
@@ -69,9 +78,9 @@
   },
   "male_leave": {
    "value": 94.0,
-   "pos": 68,
+   "pos": 67,
    "n": 407,
-   "top": 32,
+   "top": 33,
    "avg": 75.0
   },
   "growth": {
@@ -83,9 +92,34 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6.5年",
+     "avg": "6.5年",
+     "pos": 50,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "648万円",
+     "avg": "588万円",
+     "pos": 64,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "society": {
    "v": "none",

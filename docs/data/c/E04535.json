@@ -26,17 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "次の100年",
+    "text": "確かな味とサービス、格調高い施設を提供し、お客様のご要望にお応えするとともに、わが国の食文化の発展に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "確かな味とサービス、格調高い施設を提供することで、わが国の食文化の発展に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "期待を超える上質な食と接客を提供すること",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFQM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4952000.0,
@@ -74,5 +92,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

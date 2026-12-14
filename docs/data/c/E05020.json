@@ -29,17 +29,17 @@
     "text": "世の中の常識にとらわれない独創性と誠実さを通じて幸せで豊かな未来をつくります",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSVU",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6037000.0,
@@ -78,37 +78,12 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "8年",
-     "avg": "6.5年",
-     "pos": 61,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "604万円",
-     "avg": "588万円",
-     "pos": 54,
-     "n": 547,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

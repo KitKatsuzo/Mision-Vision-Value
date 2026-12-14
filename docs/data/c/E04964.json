@@ -32,6 +32,13 @@
  "mvv": {
   "words": [
    {
+    "text": "次世代へ快適な環境を",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "環境とエネルギーのトップ企業へ",
     "kind": "ビジョン",
     "themes": [
@@ -39,24 +46,54 @@
     ]
    },
    {
-    "text": "仕事が教育で教育が経営である",
-    "kind": "経営理念",
-    "themes": []
+    "text": "快適な住環境を次世代に繋ぐのがアタリマエの社会",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "人財育成",
+    "text": "捨てないがアタリマエの社会",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境負荷の低いエネルギーがアタリマエの社会",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "事業を通じた持続可能な社会への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様満足の追求",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "仕事が教育で教育が経営である",
     "kind": "経営理念",
     "themes": [
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKAR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4801000.0,
@@ -97,6 +134,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "grow": {

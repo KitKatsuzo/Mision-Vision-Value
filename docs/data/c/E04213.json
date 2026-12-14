@@ -29,49 +29,41 @@
     "text": "わたしたちは 人と食を笑顔で結び いつも信頼される企業グループです",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
     "text": "創意工夫",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "楽業偕悦",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "ひとりの人",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "ひとつの事",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "みんなの想い",
-    "kind": "行動指針",
-    "themes": []
+    "text": "脱炭素社会の実現 資源管理と資源循環の推進",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "従業員の成長＝企業価値の向上",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "grow",
-     "care"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMO8",
   "end": "2025-11-30"
  },
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6070143.0,
@@ -110,6 +102,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
@@ -117,35 +113,6 @@
   "grow": {
    "v": "none",
    "facts": []
-  },
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15.1年",
-     "avg": "15.9年",
-     "pos": 33,
-     "n": 34,
-     "src": "有価証券報告書",
-     "at": "2025-11-30",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "607万円",
-     "avg": "648万円",
-     "pos": 27,
-     "n": 34,
-     "src": "有価証券報告書",
-     "at": "2025-11-30",
-     "good": -1
-    }
-   ]
   }
  }
 }

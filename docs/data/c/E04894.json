@@ -26,42 +26,56 @@
  "mvv": {
   "words": [
    {
-    "text": "As-One",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "はたらく",
+    "text": "『はたらく』に新しい価値を創出し、すべての人に豊かな時間と可能性を提供する",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "マネジメントサポート・カンパニーであり続ける",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会の変化をいち早く捉えて、働く人に寄り添い課題を解決する",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "Professional",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    },
    {
-    "text": "Customer First",
+    "text": "Customer-First",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "As One",
-    "kind": "行動指針",
-    "themes": []
+    "text": "As-One",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGVP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7000000.0,
@@ -99,5 +113,39 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "29.3%",
+     "avg": "45%",
+     "pos": 36,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

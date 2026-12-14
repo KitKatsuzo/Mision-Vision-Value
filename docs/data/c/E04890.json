@@ -26,36 +26,68 @@
  "mvv": {
   "words": [
    {
+    "text": "社会への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "わたしたちは、社会に役立ち、人々の心や暮らしを豊かにし、よって社会に貢献することを目的とします。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "開拓の精神",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "わたしたちは、失敗を恐れず、情熱を持って、未開の地（新しい分野）に挑戦することを誇りとします。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "不断の努力",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "わたしたちは、弛みない努力によって、困難に打ち勝ち、目的の実現に至ることを喜びとします。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "誠実な意志",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "Mobile Space を世界の常識にし、ハピネスあふれる社会の実現に貢献する",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "モバイルスペースを世界の常識にし、ハピネスあふれる社会の実現に貢献する",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "部門ビジョン",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "個人ビジョン",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF0N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5590000.0,
@@ -80,9 +112,9 @@
   },
   "male_leave": {
    "value": 66.7,
-   "pos": 41,
+   "pos": 40,
    "n": 407,
-   "top": 59,
+   "top": 60,
    "avg": 75.0
   },
   "growth": {
@@ -96,6 +128,31 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1.7%",
+     "avg": "42.4%",
+     "pos": 14,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

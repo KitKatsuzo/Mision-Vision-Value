@@ -27,8 +27,10 @@
   "words": [
    {
     "text": "All for Family.",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "新たな価値でこの島の未来を豊かにする 地元に全力! 沖縄セルラー",
@@ -43,12 +45,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9T5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7200451.0,
@@ -87,6 +89,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []

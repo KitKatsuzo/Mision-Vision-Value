@@ -27,39 +27,50 @@
   "words": [
    {
     "text": "誠実を旨とし、テクノロジーの可能性を切り拓く挑戦者として、顧客、生活者、社会の進化と共存に寄与する。",
-    "kind": "経営理念",
+    "kind": "ミッション",
     "themes": [
      "challenge",
      "society"
     ]
    },
    {
+    "text": "社会と企業の変革を実現する存在“X Innovator”を目指し、自己変革していく",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "社会の進化を実装する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人権と多様性を尊重し、健康に配慮した働きやすい環境を整備します。",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
     "text": "AHEAD～先駆けとなる～",
     "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "電通グループ行動憲章",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "私たちの行動宣言",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "強みとなるケイパビリティを強化",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRJK",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 11250000.0,
@@ -117,6 +128,68 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.7年",
+     "avg": "6.3年",
+     "pos": 80,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,125万円",
+     "avg": "655万円",
+     "pos": 96,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.5%",
+     "avg": "14.3%",
+     "pos": 16,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "76.5%",
+     "avg": "85.7%",
+     "pos": 38,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

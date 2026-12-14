@@ -26,14 +26,18 @@
  "mvv": {
   "words": [
    {
-    "text": "世界に最も必要とされる会社",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "情報革命で人々を幸せに",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "Activate AI for Society",
+    "text": "世界に最も必要とされる会社",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "デジタル化社会の発展に不可欠な次世代社会インフラを提供する企業",
@@ -41,14 +45,37 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "お客さま本位の企業活動を通じて「驚き」と「安心」と「うれしい」を提供します。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "株主の期待に沿えるよう、成長への挑戦を忘れず、透明で公正な情報開示をし",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "チャレンジする人の可能性を支援し、成果を出した人にはしっかりと応える",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE76",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8713000.0,
@@ -88,6 +115,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "10.4%",
+     "avg": "45%",
+     "pos": 21,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

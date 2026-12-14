@@ -27,20 +27,40 @@
   "words": [
    {
     "text": "会計事務所とともに中小企業の発展に貢献する",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
-     "team"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "MJS DXコンサルティング",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "私たちは、企業理念のもと、税理士・公認会計士事務所と共に、中小企業の成長・発展を支援し、また、中小企業のサステナビリティ",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "人材の確保と育成、成長機会の創出",
-    "kind": "経営理念",
+    "text": "DX推進による地球環境への貢献",
+    "kind": "バリュー",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "会計事務所と中小企業の経営革新、成長・発展を支援",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "多様なプロフェッショナル人材が活躍する働きがいのある職場づくり",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
      "grow"
     ]
    },
@@ -48,16 +68,17 @@
     "text": "社会的人格の錬成",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "grow",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKDZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6924864.0,
@@ -96,15 +117,44 @@
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "14.2%",
+     "avg": "14.3%",
+     "pos": 49,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "56.7%",
+     "avg": "85.7%",
+     "pos": 18,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

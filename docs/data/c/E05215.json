@@ -29,17 +29,53 @@
     "text": "顧客と共に何を創るかを定義し、価値を創出し続ける価値共創企業",
     "kind": "ビジョン",
     "themes": [
-     "sincere",
-     "team"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安定的な収益基盤の拡大",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "新たな成長領域への挑戦と創出",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "価値創造-たえざる自己革新-",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "論理的思考力",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "モノづくり",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "やり抜く力",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC5V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6055000.0,
@@ -78,13 +114,30 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.2%",
+     "avg": "45%",
+     "pos": 20,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

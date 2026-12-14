@@ -26,17 +26,25 @@
  "mvv": {
   "words": [
    {
-    "text": "Going Forward Beyond Borders",
+    "text": "暮らしとビジネスの“さらなる進化”のお役に立つ企業グループ",
     "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Daigasグループ企業理念",
+    "kind": "経営理念",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFQT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8458000.0,
@@ -74,5 +82,14 @@
    "avg": 28.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

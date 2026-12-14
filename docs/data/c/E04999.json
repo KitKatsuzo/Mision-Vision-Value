@@ -26,19 +26,33 @@
  "mvv": {
   "words": [
    {
-    "text": "デジタルインフォメーションを安全に交換できる世界",
+    "text": "Our Vision: A world safe for exchanging digital information.",
     "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "デジタルインフォメーションを安全に交換できる世界の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "デジタルとフィジカルの両面から世界をより良く、より安全な場所にすること",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUHN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 9888472.0,
@@ -77,8 +91,8 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

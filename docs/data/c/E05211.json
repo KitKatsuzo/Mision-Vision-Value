@@ -26,29 +26,65 @@
  "mvv": {
   "words": [
    {
-    "text": "もっと素敵な伝え方を。",
+    "text": "最先端の動画ソリューションを提供し、企業活動の支援を通じて社会の発展に貢献する",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "もっと素敵な伝え方を。",
+    "kind": "ビジョン",
     "themes": []
    },
    {
     "text": "ＪストリームWAY",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "自ら考え、周囲の力を借りながら、自ら一歩前に踏み出すような活躍を、楽しみながらし続けられる人",
+    "text": "The Streaming AX Company",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Ｊストリーム行動規範",
     "kind": "行動指針",
     "themes": [
-     "speed"
+     "society"
+    ]
+   },
+   {
+    "text": "チャレンジした人を評価し、チャレンジする風土を醸成する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自ら考え、周囲の力を借りながら、自ら一歩前に踏み出すような活躍を、楽しみながらし続けられる人",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "ダイバーシティ推進宣言",
+    "kind": "パーパス",
+    "themes": [
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH2T",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6052478.0,
@@ -87,9 +123,59 @@
   }
  },
  "check": {
-  "speed": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-3.3%",
+     "avg": "45%",
+     "pos": 12,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "12%",
+     "avg": "14.3%",
+     "pos": 39,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "75%",
+     "avg": "85.7%",
+     "pos": 35,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "ミッション、ビジョン、バリュー",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
     "text": "IT基盤の提供により社会の仕組みを支える",
     "kind": "ミッション",
     "themes": [
@@ -41,29 +36,57 @@
     "text": "人々の生活に価値をもたらし、新たな信頼性を創造する",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "探究と研鑽",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "対話と創造",
-    "kind": "ビジョン",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "大局的な視点",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "誠実さと価値を追求",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Transformation for the Future",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "変化を恐れず、社内外との『共奏』によって未来を切り拓く、“信頼されるプロフェッショナル集団”の形成",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z2KC",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7417000.0,
@@ -106,6 +129,18 @@
    "v": "none",
    "facts": []
   },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -122,10 +157,6 @@
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

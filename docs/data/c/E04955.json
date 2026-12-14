@@ -26,20 +26,34 @@
  "mvv": {
   "words": [
    {
+    "text": "生活環境の保全に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "たゆまざる努力と先端技術の開発とによって卓越したテクノロジーを提供する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "社会の信頼を基盤として企業の発展と社員の福祉増進を追求する",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU33",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7659116.0,
@@ -78,6 +92,27 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.2%",
+     "avg": "42.4%",
+     "pos": 47,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -106,10 +141,6 @@
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

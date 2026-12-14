@@ -23,32 +23,43 @@
  "mvv": {
   "words": [
    {
-    "text": "人と技術で次代を拓く",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "デジタル化",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "共生と繁栄",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人と技術で次代を拓く",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "プロの約束",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "生涯プロエンジニア",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE6X",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "female_mgr": {
    "value": 6.3,
@@ -72,5 +83,35 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.5%",
+     "avg": "42.4%",
+     "pos": 38,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

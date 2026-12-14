@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "都市ガス・ＬＰＧ事業",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "エネルギーを中心としたグループ総合力で、豊かで持続可能な未来を追い求めます",
     "kind": "経営理念",
     "themes": [
@@ -39,18 +34,25 @@
    },
    {
     "text": "湧く想い、沸かせる未来。",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "society"
+     "challenge"
+    ]
+   },
+   {
+    "text": "安全・安心",
+    "kind": "その他",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTDX",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7740918.0,
@@ -91,6 +93,27 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51.3%",
+     "avg": "28.6%",
+     "pos": 80,
+     "n": 26,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -28,7 +28,9 @@
    {
     "text": "全員経営",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care"
+    ]
    },
    {
     "text": "商品開発の考え方",
@@ -41,17 +43,34 @@
     "themes": []
    },
    {
-    "text": "建設業の思いを創る。INNOVATION for ALL.",
+    "text": "相手の立場に立ちきる",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会の進歩と発展に寄与すること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "建設業の思いを創る。INNOVATION for ALL.",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHZN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8179891.0,
@@ -89,5 +108,60 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11.9年",
+     "avg": "6.3年",
+     "pos": 85,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "818万円",
+     "avg": "655万円",
+     "pos": 84,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16.2%",
+     "avg": "45%",
+     "pos": 25,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

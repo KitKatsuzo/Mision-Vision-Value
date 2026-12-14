@@ -25,19 +25,59 @@
  "mvv": {
   "words": [
    {
-    "text": "創発人材の育成",
-    "kind": "経営理念",
+    "text": "創発により、変化の激しい環境に適応し、お客様と共に持続的に成長します。",
+    "kind": "その他",
     "themes": [
+     "challenge",
      "grow"
+    ]
+   },
+   {
+    "text": "お客様のニーズに基づいた拠点網を拡充し、組織全体が創発により有機的に結びつき創造性あふれる活発な組織を構築します。",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "一人ひとりの想像力を高め、創発が生まれる企業文化を作ります。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "世界に挑戦できる主体的・自律的な人材を育成し、創発による変革を実現します。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "創発人材の育成",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "多様性とヒラメキ",
+    "kind": "その他",
+    "themes": [
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y53V",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6600000.0,
@@ -69,9 +109,51 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-2.6%",
+     "avg": "8.3%",
+     "pos": 18,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "16.7%",
+     "avg": "9.6%",
+     "pos": 86,
+     "n": 29,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
   }
  }
 }

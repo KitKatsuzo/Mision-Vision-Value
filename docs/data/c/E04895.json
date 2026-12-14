@@ -28,30 +28,69 @@
    {
     "text": "人生に潤いと豊かさを。よりよく生きる喜びを。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "葬儀事業の拡大",
+    "text": "人の心に寄り添い、人生の喜びと幸せを創出する企業",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "ライフエンディングサポート事業の拡大",
+    "text": "新しい価値、高い付加価値を創造し、持続的に安定成長していく企業",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "一人ひとりが情熱を持って、主体的に行動し挑戦しつづける企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "シニア世代とそのご家族の人生によりそい、ささえるライフエンディングパートナー",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "健全な成長を実現する事業活動の推進",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "顧客満足の向上",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "従業員満足の向上",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZK1J",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6754000.0,
@@ -89,5 +128,60 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "188.7%",
+     "avg": "42.4%",
+     "pos": 92,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12年",
+     "avg": "6.5年",
+     "pos": 83,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "675万円",
+     "avg": "588万円",
+     "pos": 71,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

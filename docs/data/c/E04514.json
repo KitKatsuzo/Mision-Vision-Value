@@ -26,24 +26,26 @@
  "mvv": {
   "words": [
    {
-    "text": "CO2ネット・ゼロ",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "「LNGバリューチェーンの変革」",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "価値共創",
-    "kind": "ビジョン",
+    "text": "社会的価値創出と経済価値創出を両立し、持続的成長を実現する",
+    "kind": "経営理念",
     "themes": [
-     "team"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH8W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7840953.0,
@@ -82,8 +84,25 @@
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.6%",
+     "avg": "28.6%",
+     "pos": 64,
+     "n": 26,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

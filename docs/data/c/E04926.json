@@ -28,50 +28,49 @@
    {
     "text": "祈りの経営",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "喜びのタネまき",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "人に社会に寄り添い、安心と喜びのある豊かな明日を創造します。",
-    "kind": "ビジョン",
+    "kind": "パーパス",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "人と人、人と社会、人と明日をつなぐ笑顔の環を届けます。",
-    "kind": "バリュー",
+    "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "team"
     ]
    },
    {
     "text": "想いを今、動かせ。",
     "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "Ｄｏ-Ｃｏｎｎｅｃｔ",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "ビジョン実現のための大切な",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEAI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7812432.0,
@@ -110,6 +109,18 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -127,8 +138,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

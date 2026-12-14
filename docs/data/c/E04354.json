@@ -24,22 +24,34 @@
  "mvv": {
   "words": [
    {
-    "text": "まごころ",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "ＡＤＤ ＳＹＳＴＥＭ",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "まごころ",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "タカセグループ 企業行動指針",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD4T",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5795000.0,
@@ -63,5 +75,14 @@
    "avg": 28.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

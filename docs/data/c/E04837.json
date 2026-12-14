@@ -36,36 +36,25 @@
     "text": "共に挑み、実現する。かなえる力を、もっと世界に。",
     "kind": "パーパス",
     "themes": [
-     "team"
+     "challenge",
+     "society"
     ]
-   },
-   {
-    "text": "多様な人材の獲得",
-    "kind": "経営理念",
-    "themes": [
-     "grow",
-     "diverse"
-    ]
-   },
-   {
-    "text": "社内研修プログラムの充実",
-    "kind": "経営理念",
-    "themes": []
    },
    {
     "text": "誰にも公平に、誰もが活躍できる環境を創る",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "diverse",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YENI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4993509.0,
@@ -108,11 +97,24 @@
    "v": "hard",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.2%",
+     "avg": "42.4%",
+     "pos": 22,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
@@ -145,9 +147,34 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9年",
+     "avg": "6.5年",
+     "pos": 68,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "499万円",
+     "avg": "588万円",
+     "pos": 23,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

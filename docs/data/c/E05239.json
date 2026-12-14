@@ -26,39 +26,66 @@
  "mvv": {
   "words": [
    {
-    "text": "THE INTAGE GROUPWAY",
-    "kind": "経営理念",
-    "themes": []
+    "text": "知る、つなぐ、未来を拓く",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "分からない、知らない、意識していない",
+    "text": "お客様と生活者をつなぐ架け橋として、豊かで可能性の広がる社会を創造する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "Know today, Power tomorrow",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "顧客提供価値への誇り",
-    "kind": "ビジョン",
+    "text": "最適を探求せよ！ 常に、相手にとっての最適を考え抜け。",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "［グループ",
+    "text": "品質にこだわれ！ 期待を超える品質を追求し、適切な利益を実現せよ。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "責任を全うせよ！ 仕事に情熱を持ち、自分の責任としてやり遂げよ。",
     "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "変化に柔軟であれ！ 多様な価値観を受け入れ、変化に対応せよ。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "挑戦を楽しめ！ 前例にとらわれず、新たな挑戦をし続けよ。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Know today, Power tomorrow",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z39P",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 9505000.0,
@@ -97,9 +124,59 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "29.8%",
+     "avg": "14.3%",
+     "pos": 86,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "90%",
+     "avg": "85.7%",
+     "pos": 56,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.4%",
+     "avg": "45%",
+     "pos": 22,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
   }
  }
 }

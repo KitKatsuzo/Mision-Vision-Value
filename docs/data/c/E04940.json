@@ -30,19 +30,43 @@
  "mvv": {
   "words": [
    {
+    "text": "『株主には利益還元で奉仕を』『顧客にはニーズにあった質のよいサービスを』『社員には幸せで豊かなくらしを』『社会には貢献を",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "顧客企業と生活者のよい関係づくりをトータルサポート",
     "kind": "ビジョン",
     "themes": [
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "デジタル・リアルの総合情報ソリューション企業への変貌",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "変革力とリーダーシップを備えた人材の創造",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIWH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5876385.0,
@@ -81,8 +105,33 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.3%",
+     "avg": "42.4%",
+     "pos": 20,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

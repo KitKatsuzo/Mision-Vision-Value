@@ -28,34 +28,39 @@
    {
     "text": "みんなの広場をつくる。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "地域社会への貢献",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
     "text": "多様な仲間と広場をつくる",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
-     "diverse"
+     "diverse",
+     "society"
     ]
    },
    {
     "text": "つくる責任 つかう責任",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJCG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5774393.0,

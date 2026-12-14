@@ -28,15 +28,49 @@
    {
     "text": "Space for your Smile",
     "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "不安が「安心」にかわる社会へ不便が「快適」にかわる生活へ 好きが「大好き」にかわる人生へ",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "収益基盤強化",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "事業の進化",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "新規領域の開拓",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "スカパーJSATグループは、地球、宇宙、そして未来の社会、すべての「Space」と人に笑顔を届ける企業として、私たち自身",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBNS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 12132577.0,
@@ -74,5 +108,56 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.6%",
+     "avg": "45%",
+     "pos": 18,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4年",
+     "avg": "6.3年",
+     "pos": 25,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,213万円",
+     "avg": "655万円",
+     "pos": 97,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

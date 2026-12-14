@@ -6,64 +6,96 @@
  "sec": "9233",
  "jcn": "6011101000700",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XAIS",
-  "submitted": "2025-12-17"
+  "end": "2026-09-30",
+  "doc": "S100ZNQ5",
+  "submitted": "2026-12-14"
  },
  "metrics": {
-  "employees": 1379.0,
+  "employees": 1422.0,
   "age": 44.0,
   "tenure": 13.0,
-  "salary": 7301389.0,
-  "female_mgr": 8.7,
-  "male_leave": 61.9,
-  "roe": 8.4,
-  "equity_ratio": 55.4,
-  "revenue": 41591491000.0,
-  "growth": 27.9
+  "salary": 7167274.0,
+  "female_mgr": 8.9,
+  "male_leave": 85.7,
+  "roe": 7.5,
+  "equity_ratio": 55.7,
+  "revenue": 42240760000.0,
+  "growth": 25.4
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "空間情報技術で社会をつなぎ、地球の未来を創造する",
-    "kind": "ミッション",
+    "text": "事業は人が創る新しい道である",
+    "kind": "経営理念",
     "themes": [
      "challenge",
      "society"
     ]
    },
    {
-    "text": "事業ポートフォリオ経営の確立、多様な人財が集まる企業グループの形成",
-    "kind": "ビジョン",
+    "text": "事業は永遠の道である",
+    "kind": "経営理念",
     "themes": [
-     "diverse"
+     "society"
     ]
    },
    {
-    "text": "センシングロボットSIer",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "事業は人格の集大成である",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
    },
    {
-    "text": "SDGs経営",
+    "text": "事業は技術に始まり営業力で開花する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "事業は社会のために存続する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "事業はより高い利益創造で発展する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "空間情報技術で社会をつなぎ、地球の未来を創造する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業の根源は人であり、人の成長の総和で発展する",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "doc": "S100XAIS",
-  "end": "2025-09-30"
+  "doc": "S100ZNQ5",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
-   "value": 7301389.0,
+   "value": 7167274.0,
    "pos": 50,
    "n": 5,
    "top": 50,
-   "avg": 7301389.0
+   "avg": 7167274.0
   },
   "tenure": {
    "value": 13.0,
@@ -73,21 +105,21 @@
    "avg": 9.0
   },
   "female_mgr": {
-   "value": 8.7,
+   "value": 8.9,
    "pos": 0,
    "n": 5,
    "top": 100,
    "avg": 23.7
   },
   "male_leave": {
-   "value": 61.9,
+   "value": 85.7,
    "pos": 0,
    "n": 5,
    "top": 100,
    "avg": 100.0
   },
   "growth": {
-   "value": 27.9,
+   "value": 25.4,
    "n": 4
   }
  },
@@ -99,12 +131,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "27.9%",
+     "val": "25.4%",
      "avg": null,
      "pos": null,
      "n": 4,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 0
     }
    ]
@@ -113,34 +145,9 @@
    "v": "none",
    "facts": []
   },
-  "diverse": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "8.7%",
-     "avg": "23.7%",
-     "pos": 0,
-     "n": 5,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "61.9%",
-     "avg": "100%",
-     "pos": 0,
-     "n": 5,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    }
-   ]
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

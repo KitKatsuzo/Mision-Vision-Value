@@ -28,16 +28,33 @@
     "text": "お客様に寄り添うライフスタイルパートナーであり続ける",
     "kind": "経営理念",
     "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "美容を通じて顧客のより豊かな生活や心の形成に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "株主、取引先、従業員が共に喜びを亨受し、将来にわたり大きく成長する",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4B6",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5684000.0,
@@ -72,6 +89,43 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.8年",
+     "avg": "6.5年",
+     "pos": 66,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "568万円",
+     "avg": "588万円",
+     "pos": 44,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
   }
  }
 }

@@ -26,42 +26,47 @@
  "mvv": {
   "words": [
    {
-    "text": "すべてのステークホルダーから選ばれる企業",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "中核事業の拡大",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "次期成長事業の創出",
-    "kind": "ビジョン",
+    "text": "しっかりとしたモノ（システム）づくりと高品質なサービスの提供",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "sincere"
     ]
    },
    {
-    "text": "事業基盤の強化",
+    "text": "すべてのステークホルダーから選ばれる企業",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "社会とＩＴの未来をともにつなぐ（Connecting people one world）",
+    "text": "社会とＩＴの未来をともにつなぐ",
     "kind": "パーパス",
     "themes": [
-     "society",
-     "team"
+     "society"
+    ]
+   },
+   {
+    "text": "Connecting people one world",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "情報サービスを通じ人と社会の豊かさに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIII",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6088649.0,
@@ -100,16 +105,12 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

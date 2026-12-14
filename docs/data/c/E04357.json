@@ -29,27 +29,69 @@
     "text": "会社はお客様のためにあり 社員とともに会社は栄える",
     "kind": "経営理念",
     "themes": [
-     "care",
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "全員参画によるＯｎｅ Ｔｅａｍ経営",
-    "kind": "経営理念",
-    "themes": []
+    "text": "人を大切にし、人と人のつながりで社会課題を解決し、「夢・豊かさ・安心」な社会を実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
    },
    {
-    "text": "３つの理念",
-    "kind": "行動指針",
-    "themes": []
+    "text": "車社会に、夢・豊かさ・安心を",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "どんな人材も輝く人財に",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "お客様の成功が私たちの成長",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全で健康な職場づくり",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "公正で健全な企業活動",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地球環境のお困りごと解決への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCXZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6258514.0,
@@ -88,6 +130,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -117,9 +167,38 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.9%",
+     "avg": "9.6%",
+     "pos": 29,
+     "n": 29,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "71.8%",
+     "avg": "67%",
+     "pos": 62,
+     "n": 27,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -24,29 +24,67 @@
  "mvv": {
   "words": [
    {
-    "text": "世界を豊かに、健やかに、そして幸せにする",
-    "kind": "ミッション",
+    "text": "世界で最も信頼、尊敬されるインベストメント・カンパニー",
+    "kind": "ビジョン",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
-    "text": "ARTSの精神（注４）",
-    "kind": "バリュー",
+    "text": "世界を豊かに、健やかに、そして幸せにする",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "マクロはミクロの集積である。",
+    "kind": "経営理念",
     "themes": []
    },
    {
-    "text": "もっと良い投資",
-    "kind": "バリュー",
+    "text": "ARTSの精神",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "Arigato",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "Responsiveness",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "Thoroughness",
+    "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "Sympathy",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y7MV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 12551000.0,
@@ -71,34 +109,25 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "11年",
-     "avg": "12.1年",
-     "pos": 44,
-     "n": 32,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,255万円",
-     "avg": "862万円",
-     "pos": 87,
-     "n": 32,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
   }
  }
 }

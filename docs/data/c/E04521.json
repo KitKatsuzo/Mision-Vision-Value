@@ -29,29 +29,23 @@
     "text": "地域社会から信頼される会社をめざす",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
-    "text": "広島ガスグループ このまち思い ＳＤＧｓ実行宣言 ～笑顔あふれる未来へのAction～",
-    "kind": "ビジョン",
-    "themes": [
      "society"
     ]
    },
    {
-    "text": "グループ組織力の強化",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "広島ガスグループ このまち思い ＳＤＧｓ実行宣言 ～笑顔あふれる未来へのAction～",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEHM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6019000.0,
@@ -92,10 +86,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

@@ -26,19 +26,36 @@
  "mvv": {
   "words": [
    {
-    "text": "一人ひとりがＴＥＰＣＯ",
-    "kind": "経営理念",
+    "text": "HR-Vision",
+    "kind": "ビジョン",
     "themes": [
+     "grow",
      "diverse"
+    ]
+   },
+   {
+    "text": "一人ひとりがＴＥＰＣＯ",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "TEPCO Work Innovation",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIHR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8828772.0,
@@ -77,6 +94,10 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "diverse": {
    "v": "match",
    "facts": [
@@ -103,6 +124,39 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "22.1年",
+     "avg": "18.5年",
+     "pos": 100,
+     "n": 26,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "883万円",
+     "avg": "827万円",
+     "pos": 68,
+     "n": 26,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   }

@@ -38,17 +38,38 @@
     ]
    },
    {
-    "text": "急激な気候変動",
-    "kind": "ミッション",
+    "text": "社会への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員の幸せ",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "会社の発展",
+    "kind": "経営理念",
     "themes": []
+   },
+   {
+    "text": "Imagine it. Make it. 『人の力』により、ビジネスと社会のあるべき姿を『形』にするデジタル実装パートナ",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDZP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5520000.0,
@@ -73,9 +94,9 @@
   },
   "male_leave": {
    "value": 84.0,
-   "pos": 61,
+   "pos": 60,
    "n": 407,
-   "top": 39,
+   "top": 40,
    "avg": 75.0
   },
   "growth": {
@@ -90,6 +111,35 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.2年",
+     "avg": "6.5年",
+     "pos": 27,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "552万円",
+     "avg": "588万円",
+     "pos": 39,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

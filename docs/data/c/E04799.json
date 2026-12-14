@@ -38,7 +38,9 @@
    {
     "text": "脈々たる創意",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "渾然たる融和",
@@ -53,12 +55,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6FE",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5086949.0,
@@ -83,9 +85,9 @@
   },
   "male_leave": {
    "value": 81.5,
-   "pos": 58,
+   "pos": 57,
    "n": 407,
-   "top": 42,
+   "top": 43,
    "avg": 75.0
   },
   "growth": {
@@ -97,6 +99,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "14%",
+     "avg": "42.4%",
+     "pos": 25,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
   "team": {
    "v": "hard",
    "facts": []

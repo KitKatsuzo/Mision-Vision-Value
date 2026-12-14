@@ -25,27 +25,28 @@
  "mvv": {
   "words": [
    {
-    "text": "新しい時代の体験を創る",
-    "kind": "パーパス",
-    "themes": []
+    "text": "人と人とのコミュニケーションを大切にする心豊かな社会作りに貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "体験価値",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "２軸の拡張",
+    "text": "新しい時代の体験を創る多様な人材が活躍できる会社を目指す",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3IZ",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6858206.0,
@@ -76,5 +77,35 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "19.4%",
+     "avg": "18.6%",
+     "pos": 53,
+     "n": 444,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

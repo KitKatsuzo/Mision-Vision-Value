@@ -29,26 +29,34 @@
     "text": "人々の清潔で、快適な生活空間づくりのために、たゆまぬ技術革新と感動を与えるサービスを提供し、社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "世界の人々の清潔で快適な空間づくりに貢献し、感動を与え続ける企業集団",
     "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "奉仕の徹底",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "一人代表",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "開拓者精神",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "人々の清潔で、快適な生活空間づくりのために、たゆまぬ技術革新と感動を与えるサービスを提供し、社会に貢献します",
-    "kind": "パーパス",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "society"
+     "challenge"
     ]
    },
    {
@@ -61,22 +69,24 @@
    {
     "text": "魅力ある職場",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "care"
+    ]
    },
    {
     "text": "自然との調和",
     "kind": "ビジョン",
     "themes": [
-     "team"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT2K",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4708742.0,
@@ -101,9 +111,9 @@
   },
   "male_leave": {
    "value": 66.7,
-   "pos": 41,
+   "pos": 40,
    "n": 407,
-   "top": 59,
+   "top": 60,
    "avg": 75.0
   },
   "growth": {
@@ -115,6 +125,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -132,17 +150,34 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.6年",
+     "avg": "6.5年",
+     "pos": 93,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "471万円",
+     "avg": "588万円",
+     "pos": 16,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

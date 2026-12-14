@@ -26,51 +26,54 @@
  "mvv": {
   "words": [
    {
-    "text": "創業の精神",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "信為萬事本（信を万事の本と為す）",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "信義は全てのものごとの基本である",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "夢のある未来",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "society"
+     "sincere"
     ]
    },
    {
-    "text": "豊かな社会",
-    "kind": "経営理念",
+    "text": "信義は全てのものごとの基本である",
+    "kind": "その他",
     "themes": [
-     "society"
+     "sincere"
     ]
    },
    {
     "text": "アジアのコンシューマーファイナンスカンパニーとしてトップブランドを確立する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "Do next!",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "日本とASEANにおける豊かな地域、コミュニティ形成への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境保全に貢献する取り組みの推進",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEIM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6765000.0,
@@ -109,6 +112,27 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.2%",
+     "avg": "27.1%",
+     "pos": 22,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

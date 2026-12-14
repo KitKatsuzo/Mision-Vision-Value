@@ -73,9 +73,9 @@
  "bench": {
   "salary": {
    "value": 6344778.0,
-   "pos": 35,
+   "pos": 33,
    "n": 49,
-   "top": 65,
+   "top": 67,
    "avg": 6896000.0
   },
   "tenure": {
@@ -108,6 +108,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
@@ -131,10 +135,6 @@
   },
   "speed": {
    "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
    "facts": []
   }
  }

@@ -28,17 +28,23 @@
     "text": "豊かな食事文化を創造、提供する",
     "kind": "ミッション",
     "themes": [
-     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "美味しい料理、心のこもったおもてなし、快適な設備・雰囲気、食事を楽しむための知識・情報を提供することをお客様との４つのお",
+    "kind": "その他",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6NU",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4163000.0,
@@ -70,25 +76,12 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "140.7%",
-     "avg": "33.5%",
-     "pos": 90,
-     "n": 313,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

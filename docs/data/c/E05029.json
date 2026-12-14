@@ -29,14 +29,16 @@
     "text": "和、信頼、技術",
     "kind": "経営理念",
     "themes": [
-     "sincere",
-     "team"
+     "sincere"
     ]
    },
    {
     "text": "常に発展する技術者集団",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
     "text": "発展の成果を社会に常に還元する企業",
@@ -44,14 +46,50 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "上質なサービスの提供",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様第一主義",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ソフトウェア生産技術でトップ",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社員がイキイキと働き、業界・お客様に一目置かれ、業績をきちんと上げ続ける企業",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会インフラを支える企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK7V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6799927.0,
@@ -94,13 +132,59 @@
    "v": "hard",
    "facts": []
   },
-  "team": {
-   "v": "hard",
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.2%",
+     "avg": "45%",
+     "pos": 29,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.7年",
+     "avg": "6.3年",
+     "pos": 96,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "680万円",
+     "avg": "655万円",
+     "pos": 59,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

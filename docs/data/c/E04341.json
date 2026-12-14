@@ -27,8 +27,10 @@
   "words": [
    {
     "text": "私たちの約束：期待を超えなければ、仕事ではない",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "私たちの覚悟",
@@ -38,15 +40,40 @@
    {
     "text": "技術で、人が、高みを目指す",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "カーボンニュートラルの実現を目指し、循環型社会の形成に貢献してまいります。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "技術革新・DXによる自動化・省力化、技術を活用した安全・安心な労働環境づくりに努めてまいります。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "人と絆を大切にする",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGFS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5867068.0,
@@ -84,5 +111,39 @@
    "avg": 28.3
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18%",
+     "avg": "28.3%",
+     "pos": 35,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

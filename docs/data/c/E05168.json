@@ -27,11 +27,14 @@
   "words": [
    {
     "text": "CONNECT YOUR DREAMS TO THE FUTURE.",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "世界を革新し続ける",
+    "text": "『技術』『知恵』『創造性』と『勇気』で世界を革新し続ける独立系、企画・研究型企業",
     "kind": "ビジョン",
     "themes": [
      "challenge"
@@ -40,15 +43,18 @@
    {
     "text": "Unique、Fair、Open-minded",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y070",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7818948.0,
@@ -87,6 +93,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -103,6 +113,39 @@
      "good": 1
     }
    ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.45%",
+     "avg": "14.3%",
+     "pos": 12,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "83.3%",
+     "avg": "85.7%",
+     "pos": 47,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

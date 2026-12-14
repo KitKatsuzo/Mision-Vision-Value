@@ -26,6 +26,14 @@
  "mvv": {
   "words": [
    {
+    "text": "わが社は、最新の情報技術を提供し、お客様の繁栄に寄与するとともに、社員の生きがいを大切にし、社会と共に発展することを目指",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "情報通信技術で社会とお客様の繁栄に寄与し、最も信頼されるパートナー企業となる",
     "kind": "ビジョン",
     "themes": [
@@ -34,27 +42,41 @@
     ]
    },
    {
-    "text": "最新の情報技術を提供し、お客様の繁栄に寄与するとともに、社員の生きがいを大切にし、社会とともに発展することを目指します",
-    "kind": "経営理念",
+    "text": "Be a Visionary System Integrator",
+    "kind": "ビジョン",
     "themes": [
-     "care",
+     "challenge"
+    ]
+   },
+   {
+    "text": "世の中をもっとSmartに",
+    "kind": "パーパス",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "社員の生きがいを大切にする",
-    "kind": "経営理念",
+    "text": "働きやすい、やりがいのある会社",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "Smart Work構想",
+    "kind": "その他",
     "themes": [
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH3J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6200000.0,
@@ -101,6 +123,23 @@
    "v": "hard",
    "facts": []
   },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "56.4%",
+     "avg": "45%",
+     "pos": 57,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -129,6 +168,10 @@
      "good": 0
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

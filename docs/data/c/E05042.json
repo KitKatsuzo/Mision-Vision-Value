@@ -28,6 +28,20 @@
    {
     "text": "永遠に続く会社づくり",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "より良い製品とサービスを社会に提供し、健全で豊かな社会の実現に寄与する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球のココロおどらせよう。",
+    "kind": "その他",
     "themes": []
    },
    {
@@ -41,15 +55,18 @@
    {
     "text": "人財との共生",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "care",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZIUS",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4918000.0,
@@ -88,6 +105,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -108,6 +129,64 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11年",
+     "avg": "6.3年",
+     "pos": 82,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "492万円",
+     "avg": "655万円",
+     "pos": 6,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "3.4%",
+     "avg": "14.3%",
+     "pos": 6,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.7%",
+     "pos": 79,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

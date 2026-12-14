@@ -33,16 +33,23 @@
     "text": "空間に思いを馳せ、人々の笑顔を創造する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
+    ]
+   },
+   {
+    "text": "笑顔あふれる“まちづくり”を牽引する空間創造企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTJA",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7303000.0,
@@ -81,22 +88,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "31.3%",
-     "avg": "42.4%",
-     "pos": 41,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

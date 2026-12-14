@@ -26,9 +26,42 @@
  "mvv": {
   "words": [
    {
-    "text": "基本姿勢",
+    "text": "私達らしい金融・サービスで豊かな未来への架け橋となります。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実な事業活動を通じて持続可能な地球社会の発展に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "想定を超えるサービスでお客さまと未来・社会をつなぎます。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "一人ひとりが尊重しあい楽しくいきいきと働ける環境をつくります。",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "企業価値の増大によりステークホルダーの期待に応えます。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "循環創造企業へ",
@@ -40,15 +73,25 @@
    {
     "text": "リースの可能性を広げ、中小企業を支える基盤へ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "クリーンな地球環境をつくる",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF3N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8082000.0,
@@ -87,6 +130,72 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.5年",
+     "avg": "10.8年",
+     "pos": 62,
+     "n": 41,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "808万円",
+     "avg": "714万円",
+     "pos": 62,
+     "n": 41,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "25.9%",
+     "avg": "18.9%",
+     "pos": 67,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "80%",
+     "avg": "92.8%",
+     "pos": 26,
+     "n": 28,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "challenge": {
    "v": "gap",
    "facts": [

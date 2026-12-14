@@ -27,27 +27,25 @@
   "words": [
    {
     "text": "ＤＸ推進と共創による新たな価値創造に向けた変革への挑戦",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "team"
+     "challenge"
     ]
    },
    {
     "text": "安全・安心で快適な社会の持続的発展と健全で恵み豊かな環境の保全と継承を支えることを通じて社会に貢献する",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTWL",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7770000.0,
@@ -103,16 +101,8 @@
     }
    ]
   },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

@@ -29,17 +29,32 @@
     "text": "ITの新しい価値を創造し、お客様の成功と社会の発展に貢献する",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人々が新たな方法でデータを理解し、本質を見極め、無限の可能性を解き放てるよう支援していく",
+    "kind": "ミッション",
+    "themes": [
      "challenge",
-     "society"
+     "grow"
+    ]
+   },
+   {
+    "text": "AI Changes Everything ― AIの光を力に、信頼で加速する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YY0V",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 12982722.0,
@@ -78,6 +93,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -95,7 +118,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

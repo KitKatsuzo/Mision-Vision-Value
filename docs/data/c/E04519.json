@@ -25,19 +25,26 @@
  "mvv": {
   "words": [
    {
+    "text": "業を通じて地域社会の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "安定供給、安全の確保、天然ガスの普及拡大",
     "kind": "ミッション",
     "themes": [
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIW6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5841328.0,
@@ -69,8 +76,8 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

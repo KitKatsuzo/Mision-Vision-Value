@@ -26,6 +26,21 @@
  "mvv": {
   "words": [
    {
+    "text": "お客様の企業価値の向上を通して、社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の発展の原動力となる",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "お客様の利益増加に貢献する",
     "kind": "経営理念",
     "themes": [
@@ -33,19 +48,33 @@
     ]
    },
    {
-    "text": "BPOを継続してお客様に提供します。",
-    "kind": "バリュー",
+    "text": "八ヶ岳経営",
+    "kind": "その他",
     "themes": [
-     "sincere"
+     "team"
+    ]
+   },
+   {
+    "text": "波乗り経営",
+    "kind": "その他",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "ケーキを売る",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG97",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7306330.0,
@@ -84,9 +113,38 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "30.2%",
+     "avg": "45%",
+     "pos": 37,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

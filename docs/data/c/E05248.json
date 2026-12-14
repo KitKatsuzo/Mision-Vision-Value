@@ -26,7 +26,7 @@
  "mvv": {
   "words": [
    {
-    "text": "社会に何をもたらすのか＞ホスピタリティ業界にイノベーションを起こし日本を躍動させる",
+    "text": "ホスピタリティ業界にイノベーションを起こし日本を躍動させる",
     "kind": "パーパス",
     "themes": [
      "challenge",
@@ -34,27 +34,31 @@
     ]
    },
    {
-    "text": "私たちのあるべき姿＞日本を代表するホスピタリティ業界のリーディングカンパニーになる",
+    "text": "あそびごころとやさしさで、人の心を人生を豊かにする",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "日本を代表するホスピタリティ業界のリーディングカンパニーになる",
     "kind": "ビジョン",
     "themes": []
    },
    {
-    "text": "大切にする",
+    "text": "Creativity/Challenge/Kindness",
     "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "価値観＞Creativity/Challenge/Kindness",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XVY3",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 4645000.0,
@@ -112,6 +116,10 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -33,19 +33,20 @@
     ]
    },
    {
-    "text": "Innovation〜破壊と創造〜",
+    "text": "人財の成長が会社の成長」、「Innovation〜破壊と創造〜",
     "kind": "経営理念",
     "themes": [
+     "grow",
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGBS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 11292000.0,
@@ -100,6 +101,10 @@
      "good": 0
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

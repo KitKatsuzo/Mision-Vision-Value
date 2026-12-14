@@ -26,36 +26,27 @@
  "mvv": {
   "words": [
    {
-    "text": "マーケットの変化",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "HIS Group Philosophy",
-    "kind": "行動指針",
-    "themes": []
+    "text": "HIS Group Purpose“「心躍る」を解き放つ”",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Always be a challenger 常に挑戦者であり続けよう。",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "挑戦心あふれ 世界をつなぎ 選ばれ続ける企業に Change＆Create",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHDP",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 5492354.0,
@@ -94,6 +85,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -110,6 +105,10 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

@@ -29,47 +29,51 @@
     "text": "金融をもっと近くに。一人ひとりに向き合い、まいにちのくらしを安心とよろこびで彩る。",
     "kind": "パーパス",
     "themes": [
-     "diverse",
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "生活者視点",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "Our Purpose",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
     "text": "イオンの基本理念",
-    "kind": "パーパス",
+    "kind": "経営理念",
     "themes": []
    },
    {
     "text": "イオングループ未来ビジョン",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
      "society"
+    ]
+   },
+   {
+    "text": "人間尊重の経営",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "care"
     ]
    },
    {
     "text": "国籍、年齢、性別、従業員区分を廃し、能力と成果に貫かれた人事",
     "kind": "経営理念",
     "themes": [
-     "grow",
-     "care"
+     "diverse"
+    ]
+   },
+   {
+    "text": "イオン脱炭素ビジョン",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y53G",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 7117000.0,
@@ -108,6 +112,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "diverse": {
    "v": "avg",
    "facts": [
@@ -136,18 +148,6 @@
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   },
   "care": {
    "v": "avg",

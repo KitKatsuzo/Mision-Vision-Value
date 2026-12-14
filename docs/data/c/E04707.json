@@ -27,28 +27,27 @@
   "words": [
    {
     "text": "自由でみずみずしい発想を原動力に すばらしい夢と感動 ひととしての喜び そしてやすらぎを提供する",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "自立した人材",
-    "kind": "バリュー",
+    "kind": "経営理念",
     "themes": [
-     "grow"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "(Will)をもち、責任を担う役割(Must)と自分の動機",
-    "kind": "バリュー",
-    "themes": []
+    "text": "自立した人材",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCJX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6051217.0,
@@ -73,9 +72,9 @@
   },
   "male_leave": {
    "value": 91.6,
-   "pos": 66,
+   "pos": 65,
    "n": 407,
-   "top": 34,
+   "top": 35,
    "avg": 75.0
   },
   "growth": {
@@ -87,9 +86,34 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "155.5%",
+     "avg": "42.4%",
+     "pos": 89,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

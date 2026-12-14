@@ -26,34 +26,57 @@
  "mvv": {
   "words": [
    {
-    "text": "KDDIフィロソフィ",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "つなぐチカラ",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "KDDIグループは、全従業員の物心両面の幸福を追求すると同時に、お客さまの期待を超える感動をお届けすることにより、豊かな",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "Spark Your Journey",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "KDDIグループ健康経営宣言",
-    "kind": "経営理念",
+    "text": "夢中に挑戦できる会社",
+    "kind": "その他",
     "themes": [
-     "care"
+     "challenge"
+    ]
+   },
+   {
+    "text": "未来をつくる仲間とつながる。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "つなぐチカラを世界に広める。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客さまの今とこれからにつながる。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKG2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 10510939.0,
@@ -92,34 +115,34 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16.4年",
-     "avg": "6.3年",
-     "pos": 96,
-     "n": 597,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.5%",
+     "avg": "45%",
+     "pos": 22,
+     "n": 604,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,051万円",
-     "avg": "655万円",
-     "pos": 95,
-     "n": 595,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
+     "good": -1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -29,7 +29,7 @@
     "text": "世界をフィールドに先進のICTをもって新しい価値を創造する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
@@ -38,14 +38,43 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "地球環境へ配慮した企業活動",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員にとって働きがいのある『選ばれる』職場環境",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "豊かな社会づくりへの貢献・価値提供",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Creativity、Humanity、Challenge、Respect、Pride",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSXA",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 9456000.0,
@@ -84,6 +113,39 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11.5年",
+     "avg": "6.3年",
+     "pos": 84,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "946万円",
+     "avg": "655万円",
+     "pos": 93,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -101,9 +163,34 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "26%",
+     "avg": "14.3%",
+     "pos": 80,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "108.3%",
+     "avg": "85.7%",
+     "pos": 96,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -27,15 +27,14 @@
   "words": [
    {
     "text": "地域と共に～地域の発展と、快適・安全・安心な暮らしに貢献します～",
-    "kind": "パーパス",
+    "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "エネルギーとデジタルで未来を創造",
-    "kind": "パーパス",
+    "kind": "ビジョン",
     "themes": [
      "challenge",
      "society"
@@ -43,8 +42,11 @@
    },
    {
     "text": "しあわせのチカラになりたい。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "よんでんグループビジョン",
@@ -52,12 +54,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH23",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8738019.0,

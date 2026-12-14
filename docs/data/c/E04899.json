@@ -29,23 +29,39 @@
     "text": "イベントを通じて自らを含む周囲の幸福を実現し、笑顔のある明るい社会づくりに貢献する",
     "kind": "経営理念",
     "themes": [
-     "care",
      "society"
     ]
+   },
+   {
+    "text": "基盤強化",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "信頼関係の構築",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "現場対応力の発揮",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF00",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6447220.0,
-   "pos": 64,
+   "pos": 63,
    "n": 547,
-   "top": 36,
+   "top": 37,
    "avg": 5883000.0
   },
   "tenure": {
@@ -64,9 +80,9 @@
   },
   "male_leave": {
    "value": 66.7,
-   "pos": 41,
+   "pos": 40,
    "n": 407,
-   "top": 59,
+   "top": 60,
    "avg": 75.0
   },
   "growth": {
@@ -78,37 +94,12 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "18.1年",
-     "avg": "6.5年",
-     "pos": 99,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "645万円",
-     "avg": "588万円",
-     "pos": 64,
-     "n": 547,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

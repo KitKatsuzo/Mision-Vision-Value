@@ -30,30 +30,39 @@
  "mvv": {
   "words": [
    {
-    "text": "インターネットの文化・産業とお客様の笑顔・感動を創造し、社会と人々に貢献する",
-    "kind": "経営理念",
+    "text": "すべての人にインターネット",
+    "kind": "ビジョン",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "スピリットベンチャー宣言",
+    "text": "インターネットの文化・産業とお客様の笑顔・感動を創造し、社会と人々に貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "GMOイズム",
     "kind": "経営理念",
     "themes": []
+   },
+   {
+    "text": "スピリットベンチャー宣言",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSG3",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 8412000.0,
@@ -92,6 +101,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -108,10 +125,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

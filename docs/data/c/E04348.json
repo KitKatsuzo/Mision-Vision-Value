@@ -28,22 +28,18 @@
    {
     "text": "まだ見ぬところへ、まだ見ぬ明日へ",
     "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "まだ見ぬ新しい価値",
-    "kind": "パーパス",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9UU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "bench": {
   "salary": {
    "value": 6548000.0,
@@ -82,22 +78,13 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "112.3%",
-     "avg": "42.4%",
-     "pos": 81,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }
