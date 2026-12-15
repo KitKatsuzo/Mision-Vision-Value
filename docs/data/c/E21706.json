@@ -24,13 +24,62 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "医薬品開発のあらゆる場面で常にプロフェッショナルとしての質を提供し、ステークホルダーである製薬会社、医療機関、患者ならび",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "日本発のグローバルＣＲＯを目指しています。",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "持続可能な社会の実現と企業価値の向上を目指します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界中の人々の健康で豊かな生活に貢献することです。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "革新的な医薬品の開発",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "倫理とコンプライアンス",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "将来世代への責任",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YGWG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6830097.0,
@@ -68,5 +117,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -28,13 +28,59 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "ネットワーク社会の発展に貢献してまいります。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "技術革新によりネットワークインフラストラクチャ―を発展させてまいります",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "デジタル社会の未来を切り拓いてまいります。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "ネットワーク社会を支える仕組み(ITサービス)を提供してまいります",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自己実現する職場の提供",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な才能・価値観を有する人材が活躍できる場",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YHYH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7472000.0,
@@ -72,5 +118,60 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "52.6%",
+     "avg": "45%",
+     "pos": 55,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8%",
+     "avg": "14.3%",
+     "pos": 20,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "61.8%",
+     "avg": "85.7%",
+     "pos": 22,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

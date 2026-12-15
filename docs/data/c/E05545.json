@@ -28,35 +28,45 @@
    {
     "text": "コトをITで変えていく。",
     "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "One ＆ 1st",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "GMOイズム",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "はじめて",
-    "kind": "ミッション",
-    "themes": []
+    "text": "One GlobalSign Way流ホラクラシー型組織",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "speed"
+    ]
    },
    {
-    "text": "勝利の法則",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "One GlobalSign Way",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "幹部の心得",
-    "kind": "ミッション",
-    "themes": []
+    "text": "スピリットベンチャー宣言",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XREJ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6208000.0,
@@ -94,5 +104,60 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "47.2%",
+     "avg": "45%",
+     "pos": 52,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.5%",
+     "avg": "14.3%",
+     "pos": 27,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "57.1%",
+     "avg": "85.7%",
+     "pos": 18,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

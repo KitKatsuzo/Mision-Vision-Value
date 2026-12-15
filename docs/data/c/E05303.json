@@ -29,27 +29,29 @@
     "text": "より便利な、より快適な、より安全なインターネットライフに貢献していく",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "人間性の尊重",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKKS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6990000.0,
-   "pos": 65,
+   "pos": 64,
    "n": 595,
-   "top": 35,
+   "top": 36,
    "avg": 6547000.0
   },
   "tenure": {
@@ -82,9 +84,38 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.6%",
+     "avg": "14.3%",
+     "pos": 23,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "33.3%",
+     "avg": "85.7%",
+     "pos": 8,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

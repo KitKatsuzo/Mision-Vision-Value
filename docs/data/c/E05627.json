@@ -26,15 +26,17 @@
    {
     "text": "ユーザーニーズ実現企業",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUT2",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5330724.0,
@@ -55,8 +57,13 @@
    "pos": 1,
    "n": 296,
    "top": 99,
-   "avg": 23.0
+   "avg": 22.9
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

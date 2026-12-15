@@ -24,26 +24,26 @@
  "mvv": {
   "words": [
    {
-    "text": "自然や住環境の安全・安心",
+    "text": "課題を価値に変えるイノベーション・カンパニー～未来技術ですべての人を幸せにする～",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSUL",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7397000.0,
-   "pos": 73,
+   "pos": 72,
    "n": 595,
-   "top": 27,
+   "top": 28,
    "avg": 6547000.0
   },
   "tenure": {
@@ -62,12 +62,25 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.6%",
+     "avg": "45%",
+     "pos": 25,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

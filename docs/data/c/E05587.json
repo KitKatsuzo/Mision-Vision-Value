@@ -24,17 +24,20 @@
  "mvv": {
   "words": [
    {
-    "text": "ありがとう",
+    "text": "社会のウェルビーイング向上のため、世界中の「ありがとう」の物語を蓄積し、可視化する",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4IW",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6503495.0,
@@ -58,5 +61,14 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

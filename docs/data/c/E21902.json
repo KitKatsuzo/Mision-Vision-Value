@@ -26,49 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "食と健康",
+    "text": "おいしさ・楽しさの世界を拡げ、「健康・安心」への期待に応えてゆくこと。",
     "kind": "ミッション",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
-    "text": "おいしさ・楽しさ",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "健康・安心",
+    "text": "お客さまの気持ちに寄り添い、日々の生活充実に貢献すること。",
     "kind": "ミッション",
     "themes": [
-     "care",
-     "sincere"
+     "sincere",
+     "society"
     ]
    },
    {
-    "text": "お客さま起点",
-    "kind": "経営理念",
+    "text": "多様な人財が自律・挑戦・成長・共創し、イノベーションを生み出す",
+    "kind": "行動指針",
     "themes": [
-     "sincere"
+     "challenge",
+     "grow"
     ]
-   },
-   {
-    "text": "事業ビジョン",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "経営基盤ビジョン",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YILP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 9380000.0,
@@ -107,37 +93,33 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "18年",
-     "avg": "15.2年",
-     "pos": 87,
-     "n": 123,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "938万円",
-     "avg": "645万円",
-     "pos": 94,
-     "n": 122,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.9%",
+     "avg": "22.1%",
+     "pos": 37,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

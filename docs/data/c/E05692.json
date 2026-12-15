@@ -27,16 +27,42 @@
     "text": "JINUSHIビジネスを通じて安全な不動産金融商品を創り出し、世界の人々の資産を守る一翼を担う。",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "society"
     ]
+   },
+   {
+    "text": "取り組む仕事に対して自らの頭で考えること。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "常識を疑うこと。そこに商品は生まれる。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "市場を知り、冷静に向き合うこと。市場は自らの手で作るものだと思うこと。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "利益を出さないことは悪徳であると思うこと。",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XS0T",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 17500000.0,
@@ -54,16 +80,33 @@
   },
   "growth": {
    "value": 35.9,
-   "pos": 41,
+   "pos": 43,
    "n": 128,
-   "top": 59,
-   "avg": 47.0
+   "top": 57,
+   "avg": 44.3
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "35.9%",
+     "avg": "44.3%",
+     "pos": 43,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

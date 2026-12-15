@@ -29,17 +29,25 @@
     "text": "生成AIを活用して未来の社会を創造する",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "多様な価値観を持つ多様な人材が、やりがいを持っていきいきと挑戦できる魅力的な職場環境作り",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF6I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5952000.0,
@@ -78,6 +86,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -95,9 +107,34 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "37%",
+     "avg": "14.3%",
+     "pos": 94,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.7%",
+     "pos": 79,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

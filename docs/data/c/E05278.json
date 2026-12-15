@@ -23,13 +23,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客様第一主義",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "品質の追求",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "サービスの追求",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "清潔さの追求",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "存在価値の追求",
+    "kind": "その他",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6G1",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4258775.0,
@@ -60,5 +90,10 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

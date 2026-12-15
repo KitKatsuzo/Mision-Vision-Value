@@ -27,27 +27,17 @@
   "words": [
    {
     "text": "企業の元気を創り出す",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "安心して働ける環境",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
-    "text": "活力ある個と組織",
+    "text": "私たちは、人々が「安心して働ける環境」と企業の「活力ある個と組織」を皆様と共に創り出します。",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "人材こそが最も重要な経営資源",
-    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "society",
+     "team"
     ]
    },
    {
@@ -56,19 +46,27 @@
     "themes": []
    },
    {
-    "text": "新規市場の創造と既存市場の革新",
+    "text": "企業に未来基準の元気を！",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "常識にとらわれず、市場を創造し、革新する。常にリーダーシップをとり、自ら変わり続けることで先頭を走り、生み出した価値と幸",
     "kind": "行動指針",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKPM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6439000.0,
@@ -111,12 +109,8 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
+  "team": {
    "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
    "facts": []
   },
   "challenge": {

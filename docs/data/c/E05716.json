@@ -27,7 +27,25 @@
    {
     "text": "人の役に立つ",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "働く人達の役に立つ",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "地域社会の役に立つ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "地域の人と人をつなぎ、あたたかい地域社会を創る",
@@ -35,19 +53,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "アセット活用型シーパワー・ストラテジー",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZK8A",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4530000.0,
@@ -82,6 +95,39 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.9年",
+     "avg": "6.5年",
+     "pos": 67,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "453万円",
+     "avg": "588万円",
+     "pos": 13,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

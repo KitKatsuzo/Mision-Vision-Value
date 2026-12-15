@@ -26,21 +26,49 @@
  "mvv": {
   "words": [
    {
-    "text": "変化への挑戦",
+    "text": "我々は、エプコグループで働く情熱ある社員とその家族の幸福を追求します。",
     "kind": "経営理念",
     "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "エプコグループの存在目的は、社会問題を解決し、国民生活に貢献することです。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "エプコグループは、世界の人々の住まい、暮らしを支えるインフラ企業を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様からパートナーと認められる思考と行動をする。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会問題を解決するサービス・技術を提供する。",
+    "kind": "その他",
+    "themes": [
+     "society",
      "challenge"
     ]
    },
    {
-    "text": "脱炭素×建築DX",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "HCDs（Housing Carbon Neutrality Digital Solutions）",
+    "text": "住まい・暮らし・地球環境をデジタル技術で支える",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "住まいと暮らし、環境を支える",
@@ -50,12 +78,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSPG",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4488619.0,
@@ -73,9 +101,9 @@
   },
   "female_mgr": {
    "value": 24.3,
-   "pos": 65,
+   "pos": 64,
    "n": 444,
-   "top": 35,
+   "top": 36,
    "avg": 18.6
   },
   "male_leave": {
@@ -94,6 +122,43 @@
   }
  },
  "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.7年",
+     "avg": "6.5年",
+     "pos": 66,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "449万円",
+     "avg": "588万円",
+     "pos": 12,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -110,10 +175,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

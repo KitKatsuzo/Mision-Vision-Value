@@ -26,19 +26,41 @@
  "mvv": {
   "words": [
    {
+    "text": "事業を通じた社会貢献を果たす",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "人材が企業力の本質である",
     "kind": "経営理念",
     "themes": [
      "grow"
     ]
+   },
+   {
+    "text": "従業員一人ひとりが高いモチベーションを維持し、向上心を持って高い目標にチャレンジする",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "社員が自ら考え、行動する＝自走",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFC3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5650241.0,
@@ -77,9 +99,30 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.6%",
+     "avg": "42.4%",
+     "pos": 25,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

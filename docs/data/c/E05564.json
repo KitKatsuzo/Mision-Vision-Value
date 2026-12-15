@@ -26,13 +26,42 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "世界中のモノやコトとの連携で人々の手間を無くし、それによって創出されるたくさんの出会いや時間などが、社会を豊かにしていく",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "広く有用な存在であり続け、社会と共存する企業であること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人権の尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "社会への貢献",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3MW",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5553000.0,
@@ -56,5 +85,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

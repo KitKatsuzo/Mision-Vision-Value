@@ -27,19 +27,41 @@
   "words": [
    {
     "text": "顧客との“共創”に基づいた高い“成長”の実現、より大きな“信頼”の獲得",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "grow",
-     "sincere"
+     "sincere",
+     "grow"
+    ]
+   },
+   {
+    "text": "健康意識の向上に努めます。",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "ワークライフバランスをサポートします。",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "コミュニケーションの活性化を推進します。",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBTF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7518000.0,
@@ -78,11 +100,44 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.1年",
+     "avg": "6.3年",
+     "pos": 58,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "752万円",
+     "avg": "655万円",
+     "pos": 75,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

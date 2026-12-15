@@ -22,13 +22,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "社員・家族・顧客・株主・取引先と共に歩み社会価値創出を通してそれぞれに幸せを分配することを目指す",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YKOH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7179000.0,
@@ -52,5 +61,14 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

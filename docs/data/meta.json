@@ -1,7 +1,7 @@
 {
- "built": "2026-12-14",
- "companies": 3775,
- "tracked": 937,
+ "built": "2026-12-15",
+ "companies": 3774,
+ "tracked": 947,
  "industries": [
   [
    "情報・通信業",
@@ -25,7 +25,7 @@
   ],
   [
    "機械",
-   210
+   209
   ],
   [
    "化学",
@@ -138,23 +138,19 @@
  ],
  "years": 5,
  "model": "gemini-flash-lite-latest",
- "words": 12664,
+ "words": 13024,
  "gbiz": false,
  "ai": {
-  "ok": 372,
-  "fail": 17,
+  "ok": 294,
+  "fail": 23,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
   "errors": [
    [
     "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (503, b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message",
-    4
+    12
    ],
    [
     "Expecting property name enclosed in double quotes: line 6 column 7 (char 69)",
-    1
-   ],
-   [
-    "Expecting ',' delimiter: line 18 column 3 (char 307)",
     1
    ],
    [
@@ -162,15 +158,19 @@
     1
    ],
    [
-    "Extra data: line 21 column 4 (char 424)",
+    "Extra data: line 8 column 4 (char 109)",
+    1
+   ],
+   [
+    "Extra data: line 21 column 4 (char 422)",
     1
    ]
   ]
  },
  "mvv": {
-  "ai": 2181,
+  "ai": 2411,
   "none": 114,
-  "fail": 244,
-  "rule": 1236
+  "fail": 203,
+  "rule": 1046
  }
 }

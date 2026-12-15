@@ -26,34 +26,60 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様からの信頼",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "食の安全安心推進室",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "わくわく無限大！個性いろいろともに創る驚きの未来。",
     "kind": "ミッション",
     "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "私たちは、継続的にチャンスを切り拓き、世界のマーケットで成長します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "私たちは、常にスピードをもって、クリエイティブにチャレンジします。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "私たちは、個性豊かな事業会社が互いに尊重し、連携し合うことで、新しい価値を創造します。",
+    "kind": "経営理念",
+    "themes": [
      "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "私たちは、外食業界の未来のために、リーディングカンパニーとして、イノベーションを起こします。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "私たちは、お客様に彩り豊かな食のシーンを提供し続けることで、社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y2PC",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6800000.0,
@@ -92,9 +118,22 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "111.2%",
+     "avg": "33.5%",
+     "pos": 88,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
   },
   "diverse": {
    "v": "match",
@@ -125,8 +164,24 @@
     }
    ]
   },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

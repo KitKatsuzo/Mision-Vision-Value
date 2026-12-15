@@ -33,18 +33,48 @@
    },
    {
     "text": "企業にとって、最大の資源は人材である",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
+     "care",
      "grow"
+    ]
+   },
+   {
+    "text": "仕事とプライベートのバランスを大切にする社風",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "高信頼・高技術・高品質・高性能・高意欲・高知識・高効率",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "守納期・守環境・守機密・守法令",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "エンジニアがわくわくできる会社",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5RH",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5805000.0,
@@ -80,9 +110,59 @@
    "v": "none",
    "facts": []
   },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.4年",
+     "avg": "6.5年",
+     "pos": 85,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "580万円",
+     "avg": "588万円",
+     "pos": 48,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "10%",
+     "avg": "42.4%",
+     "pos": 21,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
   }
  }
 }

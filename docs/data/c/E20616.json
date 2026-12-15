@@ -29,17 +29,16 @@
     "text": "空間再生流通企業(遊休資産を再生し、シェアリングすることで社会に価値を創造する)",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y7OL",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4261408.0,
@@ -74,27 +73,10 @@
    "pos": 83,
    "n": 128,
    "top": 17,
-   "avg": 47.0
+   "avg": 44.3
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "155.9%",
-     "avg": "47%",
-     "pos": 83,
-     "n": 128,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

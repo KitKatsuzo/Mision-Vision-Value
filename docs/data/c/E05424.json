@@ -24,17 +24,34 @@
  "mvv": {
   "words": [
    {
-    "text": "人とのつながり",
+    "text": "お客様視点での行動",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "好奇心と勇気",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "迅速な判断と誠実な対応",
+    "kind": "経営理念",
+    "themes": [
+     "speed",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XB0Y",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5833000.0,
@@ -58,5 +75,31 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-14.9%",
+     "avg": "45%",
+     "pos": 9,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

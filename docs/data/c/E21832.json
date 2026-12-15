@@ -22,13 +22,75 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "信頼を得るを第一とし、自己研鑽・社業発展に励み、因って社会に貢献するを旨とする",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お取引先と共に成長できるよう、商品・サービスに真心を添えて活動する",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "食と環境を中心として、グローバルコミュニケーションの架け橋となる",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員が希望と誇りを持ち仕事ができる会社にする",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "ゼロをイチにすべく、自ら考え、発想し、行動し、結果を出す",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "和を尊重し、仲間に関心を持ち、お互いに協力しあうことを徹底する",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "できない理由ではなく、できる方法を考え、効率を意識し For the Company の視点で積極的にチャレンジする",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "チャレンジ精神・好奇心を持ち、現状に甘んじることなく改善を常に行う人材",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YI27",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6999000.0,
@@ -46,11 +108,78 @@
   },
   "growth": {
    "value": 48.0,
-   "pos": 79,
+   "pos": 78,
    "n": 296,
-   "top": 21,
-   "avg": 23.0
+   "top": 22,
+   "avg": 22.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.1年",
+     "avg": "13.8年",
+     "pos": 14,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "700万円",
+     "avg": "680万円",
+     "pos": 56,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "48%",
+     "avg": "22.9%",
+     "pos": 78,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

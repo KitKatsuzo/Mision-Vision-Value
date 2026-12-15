@@ -19,13 +19,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "有効性が高く、より副作用の少ないがん治療薬・治療法を一日も早くがんに苦しむ患者さんに届けること、がんとの闘いに勝つこと",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YHRD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5981000.0,
@@ -42,5 +51,14 @@
    "avg": 9.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

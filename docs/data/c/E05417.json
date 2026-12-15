@@ -26,20 +26,45 @@
  "mvv": {
   "words": [
    {
+    "text": "法令遵守",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "株主重視",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "顧客満足",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "従業員尊重",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
     "text": "イノベーションと創造性に満ちた取り組みでクライアント企業の業績発展を支援する活動を通じて、豊かな社会の実現に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEOU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5741000.0,
@@ -78,17 +103,33 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "1.4%",
-     "avg": "45%",
-     "pos": 15,
-     "n": 604,
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12年",
+     "avg": "6.3年",
+     "pos": 86,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "574万円",
+     "avg": "655万円",
+     "pos": 25,
+     "n": 595,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1

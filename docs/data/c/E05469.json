@@ -30,32 +30,50 @@
  "mvv": {
   "words": [
    {
-    "text": "ステークホルダーとともに社会の持続的な成長に貢献する",
-    "kind": "経営理念",
+    "text": "Design for the future 人とデジタル技術でより良い社会を実現する",
+    "kind": "その他",
     "themes": [
-     "grow",
      "society"
     ]
    },
    {
-    "text": "新たな収益基盤を拡大する",
+    "text": "ステークホルダーとともに 社会の持続的な成長に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "デジタルサービス企業として 価値ある技術・サービスを提供し続ける",
     "kind": "ビジョン",
     "themes": []
    },
    {
-    "text": "Design for the future 人とデジタル技術でより良い社会を実現する",
-    "kind": "経営理念",
+    "text": "ONE sdc －ステークホルダーとともに新たなステージへ－",
+    "kind": "その他",
     "themes": [
-     "society"
+     "team"
+    ]
+   },
+   {
+    "text": "安定的収益を拡大する",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "ステークホルダーとともに、広がる価値をカタチに",
+    "kind": "その他",
+    "themes": [
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGLS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5528388.0,
@@ -94,12 +112,12 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

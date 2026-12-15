@@ -24,16 +24,11 @@
  "mvv": {
   "words": [
    {
-    "text": "社会全体に対して、どのような使命を果たすか",
-    "kind": "パーパス",
+    "text": "変化に強い経営",
+    "kind": "経営理念",
     "themes": [
-     "society"
+     "challenge"
     ]
-   },
-   {
-    "text": "経営姿勢（約束）",
-    "kind": "パーパス",
-    "themes": []
    },
    {
     "text": "デジタル情報化社会に貢献する経営",
@@ -43,20 +38,55 @@
     ]
    },
    {
-    "text": "① 変化に強い経営環境の変化や技術革新をチャンスと捉えて行動し、常に勝ち残る企業体質を築きます。",
+    "text": "プロフェッショナルを育む経営",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "grow"
+    ]
+   },
+   {
+    "text": "個人と会社の目標を一致させる経営",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "「仕事を頼んでよかった」",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "「ともに仕事をしてよかった」",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "grow"
+    ]
+   },
+   {
+    "text": "「ここで働いてよかった」",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "「お客様を第一に」",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH2V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5631000.0,
@@ -88,10 +118,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -103,6 +129,51 @@
      "avg": "45%",
      "pos": 11,
      "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "11.1年",
+     "avg": "6.3年",
+     "pos": 83,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "563万円",
+     "avg": "655万円",
+     "pos": 22,
+     "n": 595,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1

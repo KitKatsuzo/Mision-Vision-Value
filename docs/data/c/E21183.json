@@ -26,36 +26,66 @@
  "mvv": {
   "words": [
    {
-    "text": "地球環境",
+    "text": "Otsuka-people creating new products for better health worldw",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "企業理念のもと、事業を通じた社会課題の解決に取り組み、自らの持続的な成長と健康でサステナブルな社会の実現を目指す",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "Better healthからBeyond health、そしてWell-beingへ",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "女性の健康",
+    "text": "トータルヘルスケア企業として世界の人々へWell-beingを提供",
     "kind": "ビジョン",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業理念を実現する人財の育成と環境整備",
+    "kind": "その他",
+    "themes": [
+     "grow",
      "care"
     ]
    },
    {
-    "text": "個別化医療や病気の克服を目指す治療法の開発",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "ビジネスパートナーと協働したサステナブルな社会の実現",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "society"
+    ]
    },
    {
-    "text": "サステナビリティ経営",
-    "kind": "ミッション",
-    "themes": []
+    "text": "流汗悟道",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUA7",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 10004876.0,
@@ -80,21 +110,42 @@
   },
   "male_leave": {
    "value": 100.0,
-   "pos": 77,
+   "pos": 79,
    "n": 40,
-   "top": 23,
-   "avg": 88.2
+   "top": 21,
+   "avg": 87.5
   },
   "growth": {
    "value": 64.8,
-   "pos": 76,
+   "pos": 74,
    "n": 63,
-   "top": 24,
+   "top": 26,
    "avg": 25.1
   }
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "64.8%",
+     "avg": "25.1%",
+     "pos": 74,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   },
@@ -126,6 +177,10 @@
      "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

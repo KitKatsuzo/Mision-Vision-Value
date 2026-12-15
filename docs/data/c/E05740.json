@@ -24,19 +24,34 @@
  "mvv": {
   "words": [
    {
+    "text": "クライアント企業にとっての最高のマーケティングパートナーを目指す",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "いつも生活者の視点から立案し、生活者の心に届く広告の創造",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
+    ]
+   },
+   {
+    "text": "クライアント、地域社会、取引先、従業員とともに成長し、その成長による利益を株主に還元し続ける",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4PA",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4925803.0,
@@ -61,22 +76,17 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "3%",
-     "avg": "42.4%",
-     "pos": 15,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-06-30",
-     "good": -1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

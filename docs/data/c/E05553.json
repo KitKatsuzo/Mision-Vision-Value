@@ -26,34 +26,55 @@
  "mvv": {
   "words": [
    {
-    "text": "100年先までも選ばれ続ける企業へ",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "基盤事業の質的転換",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "プライムビジネスの拡大",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "新領域へのチャレンジ",
-    "kind": "ビジョン",
+    "text": "ＩＴ can create it.",
+    "kind": "経営理念",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "100年先までも選ばれ続ける企業へ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "基盤事業の質的転換",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "プライムビジネスの拡大",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "新領域へチャレンジ",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社員一人ひとりが将来を託し夢をかなえられる環境を目指します",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI9M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6427000.0,
@@ -103,6 +124,43 @@
      "avg": "45%",
      "pos": 31,
      "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17年",
+     "avg": "6.3年",
+     "pos": 97,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "643万円",
+     "avg": "655万円",
+     "pos": 46,
+     "n": 595,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0

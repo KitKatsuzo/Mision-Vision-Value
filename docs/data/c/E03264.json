@@ -6,21 +6,21 @@
  "sec": "7505",
  "jcn": "6010001055706",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XAQS",
-  "submitted": "2025-12-17"
+  "end": "2026-09-30",
+  "doc": "S100ZNVC",
+  "submitted": "2026-12-15"
  },
  "metrics": {
-  "employees": 1005.0,
-  "age": 45.2,
-  "tenure": 20.7,
-  "salary": 7449000.0,
-  "female_mgr": 2.7,
-  "male_leave": 33.0,
-  "roe": 18.03,
-  "equity_ratio": 38.79,
-  "revenue": 54684025000.0,
-  "growth": 26.0
+  "employees": 1009.0,
+  "age": 45.6,
+  "tenure": 20.9,
+  "salary": 7824000.0,
+  "female_mgr": 2.9,
+  "male_leave": 60.0,
+  "roe": 15.15,
+  "equity_ratio": 42.43,
+  "revenue": 63201579000.0,
+  "growth": 73.3
  },
  "flags": {},
  "mvv": {
@@ -34,17 +34,11 @@
     ]
    },
    {
-    "text": "ともに歩み、ともに見つめ、ワクワクする未来へ",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "ココロ躍る未来を創造するICTデザインパートナー",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -65,6 +59,7 @@
     "text": "お客様とともに未来を見据えお客様の企業価値向上に貢献します。",
     "kind": "ミッション",
     "themes": [
+     "society",
      "sincere"
     ]
    },
@@ -72,51 +67,68 @@
     "text": "当社の社員であることに誇りを持ち、働き甲斐をもってイキイキと働ける企業を目指します。",
     "kind": "ミッション",
     "themes": [
-     "care"
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "ビジネスパートナーとともに固い信頼を結び合い、成長・発展する関係を築きます。",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "ともに歩み、ともに見つめ、ワクワクする未来へ",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "team"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XAQS",
-  "end": "2025-09-30"
+  "doc": "S100ZNVC",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
-   "value": 7449000.0,
-   "pos": 66,
+   "value": 7824000.0,
+   "pos": 75,
    "n": 297,
-   "top": 34,
+   "top": 25,
    "avg": 6803772.0
   },
   "tenure": {
-   "value": 20.7,
+   "value": 20.9,
    "pos": 97,
    "n": 296,
    "top": 3,
    "avg": 13.8
   },
   "female_mgr": {
-   "value": 2.7,
-   "pos": 21,
+   "value": 2.9,
+   "pos": 23,
    "n": 236,
-   "top": 79,
+   "top": 77,
    "avg": 7.7
   },
   "male_leave": {
-   "value": 33.0,
-   "pos": 13,
+   "value": 60.0,
+   "pos": 35,
    "n": 222,
-   "top": 87,
+   "top": 65,
    "avg": 75.0
   },
   "growth": {
-   "value": 26.0,
-   "pos": 55,
+   "value": 73.3,
+   "pos": 89,
    "n": 296,
-   "top": 45,
-   "avg": 23.0
+   "top": 11,
+   "avg": 22.9
   }
  },
  "check": {
@@ -129,19 +141,19 @@
    "facts": []
   },
   "challenge": {
-   "v": "avg",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "26%",
-     "avg": "23%",
-     "pos": 55,
+     "val": "73.3%",
+     "avg": "22.9%",
+     "pos": 89,
      "n": 296,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
+     "at": "2026-09-30",
+     "good": 1
     }
    ]
   },
@@ -152,27 +164,64 @@
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
-     "val": "20.7年",
+     "val": "20.9年",
      "avg": "13.8年",
      "pos": 97,
      "n": 296,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     },
     {
      "kind": "metric",
      "k": "平均年間給与",
      "item": "salary",
-     "val": "745万円",
+     "val": "782万円",
      "avg": "680万円",
-     "pos": 66,
+     "pos": 75,
      "n": 297,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     }
    ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.9%",
+     "avg": "7.7%",
+     "pos": 23,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "60%",
+     "avg": "75%",
+     "pos": 35,
+     "n": 222,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

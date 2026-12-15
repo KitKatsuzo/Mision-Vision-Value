@@ -26,25 +26,36 @@
  "mvv": {
   "words": [
    {
-    "text": "ともに未来を考え 社会の新たな可能性を テクノロジーと情熱で切り拓く",
-    "kind": "パーパス",
+    "text": "創造 信頼 成長",
+    "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "challenge",
+     "grow"
     ]
    },
    {
-    "text": "Producerを体現する3つの収益モデルであるTAM型を主軸とした高収益モデルへシフトいたします。",
-    "kind": "バリュー",
-    "themes": []
+    "text": "ともに未来を考え 社会の新たな可能性を テクノロジーと情熱で切り拓く",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Social Value Producer with Digital",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAEV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 9357000.0,
@@ -83,12 +94,29 @@
   }
  },
  "check": {
-  "society": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41.1%",
+     "avg": "45%",
+     "pos": 46,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

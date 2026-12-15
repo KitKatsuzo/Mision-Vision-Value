@@ -29,22 +29,62 @@
     "text": "私たちは、新しい価値の創造を通じ、社会からの期待に応え、一人ひとりが輝く豊かな世界の実現を目指す。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
      "diverse"
     ]
    },
    {
-    "text": "(GMV)の最大化を実現します。",
+    "text": "Follow Your Heart",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "challenge"
+    ]
+   },
+   {
+    "text": "一人ひとりが、自分に素直に、自分で決める、自分らしい人生。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "本当に大切なことに夢中になれるとき、人や組織は、より良い未来を生み出せると信じています。",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "まだ、ここにない、出会い。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界中があっと驚く未来のあたりまえを創りたい。",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Help Businesses Work Smarter",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDHL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 11624997.0,
@@ -83,22 +123,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "28.8%",
-     "avg": "42.4%",
-     "pos": 39,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "diverse": {
    "v": "mixed",
@@ -128,6 +155,31 @@
      "good": -1
     }
    ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.8%",
+     "avg": "42.4%",
+     "pos": 39,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -26,50 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "社会価値創造企業～自らが社会を創造する担い手になる～",
+    "text": "自らが社会を創造する担い手になる",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "世界の人々の豊かなくらしと夢の創造",
     "kind": "ミッション",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "事業創造・拡大",
-    "kind": "ビジョン",
+    "text": "誰一人取り残さない",
+    "kind": "その他",
     "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "人材確保・育成",
-    "kind": "ビジョン",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "多様な人材の確保",
-    "kind": "ビジョン",
-    "themes": [
-     "grow",
+     "society",
      "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBHA",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7068000.0,
@@ -108,6 +93,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -124,14 +113,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   },
   "diverse": {
    "v": "gap",

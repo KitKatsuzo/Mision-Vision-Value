@@ -26,27 +26,59 @@
  "mvv": {
   "words": [
    {
+    "text": "中堅企業並びに大手企業内部門に、最適なＩＴソリューション・サービスを、営業・技術が一体となって提供し、顧客企業の成長と社",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "Ｓｐｅｅｄ＆Ｃｈａｎｇｅ",
-    "kind": "経営理念",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "実利主義経営",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "Ｗｅｂソリューション・サービスを基盤とした高収益会社",
-    "kind": "ビジョン",
+    "text": "環境変化への素早い対応",
+    "kind": "その他",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "実績・実力主義",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "のもと、法令",
-    "kind": "経営理念",
-    "themes": []
+    "text": "誠実・公正な企業活動",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "従業員・人権の尊重",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF8C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6894000.0,
@@ -84,5 +116,93 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "62%",
+     "avg": "45%",
+     "pos": 61,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7年",
+     "avg": "6.3年",
+     "pos": 57,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "689万円",
+     "avg": "655万円",
+     "pos": 61,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.4%",
+     "avg": "14.3%",
+     "pos": 3,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "33%",
+     "avg": "85.7%",
+     "pos": 6,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

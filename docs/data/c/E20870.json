@@ -26,41 +26,40 @@
  "mvv": {
   "words": [
    {
+    "text": "精神的に豊かな社会の創造",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "社員第一主義",
-    "kind": "ミッション",
+    "kind": "行動指針",
     "themes": [
      "care"
     ]
    },
    {
     "text": "顧客中心主義",
-    "kind": "ミッション",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "社会的に価値ある事業を行う",
-    "kind": "ミッション",
+    "kind": "行動指針",
     "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "精神的に豊かな社会の創造",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6L3",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5951000.0,
@@ -99,6 +98,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -131,27 +134,6 @@
   "sincere": {
    "v": "hard",
    "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "33.7%",
-     "avg": "42.4%",
-     "pos": 44,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 0
-    }
-   ]
   }
  }
 }

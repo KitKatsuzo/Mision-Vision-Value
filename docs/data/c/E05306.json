@@ -29,34 +29,64 @@
     "text": "子育て支援を通じて笑顔溢れる社会づくりに貢献します",
     "kind": "経営理念",
     "themes": [
-     "grow",
      "society"
     ]
    },
    {
-    "text": "未来(あす)を生きる力を培う",
-    "kind": "経営理念",
+    "text": "すべてはこどもたちの笑顔のために",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "長期経営ビジョン",
-    "kind": "ビジョン",
+    "text": "未来(あす)を生きる力を培う",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自分らしく、生きる道を歩み、どんな時代にも対応できる資質と能力を培います。",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "一人ひとりに心をかけ、愛情を注ぎ、成長に合わせたきめ細やかな保育を行う",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自ら伸びようとする力を支えます",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "五感を養って感性を豊かにします",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "・保育理念",
-    "kind": "経営理念",
-    "themes": []
+    "text": "後伸びする力を育",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF75",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5173000.0,
@@ -95,12 +125,16 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

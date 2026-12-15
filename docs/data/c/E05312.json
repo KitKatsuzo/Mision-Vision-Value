@@ -27,36 +27,40 @@
   "words": [
    {
     "text": "顧客第一主義",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
      "sincere"
+    ]
+   },
+   {
+    "text": "重点主義",
+    "kind": "経営理念",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "総員営業主義",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
     ]
    },
    {
     "text": "社員自らが志とビジネスマインドを持ち、自ら考え、行動する",
     "kind": "ミッション",
     "themes": [
-     "care",
-     "speed"
+     "challenge",
+     "grow"
     ]
-   },
-   {
-    "text": "第１ 企業の概況 ３ 事業の内容",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "企業風土改革",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCVG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5458555.0,
@@ -99,38 +103,30 @@
    "v": "hard",
    "facts": []
   },
-  "care": {
-   "v": "mixed",
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "8.7年",
-     "avg": "6.3年",
-     "pos": 68,
-     "n": 597,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "546万円",
-     "avg": "655万円",
-     "pos": 17,
-     "n": 595,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "14.9%",
+     "avg": "45%",
+     "pos": 24,
+     "n": 604,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
     }
    ]
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

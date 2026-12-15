@@ -29,27 +29,38 @@
     "text": "安心で快適な生活環境の創造",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "八方よし",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "ビジネスと人権に関する指導原則",
-    "kind": "経営理念",
-    "themes": []
+    "text": "川田ならでは",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "建設×ロボティクス",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF5H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7978692.0,
@@ -88,6 +99,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -104,10 +123,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

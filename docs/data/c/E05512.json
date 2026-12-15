@@ -23,13 +23,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Innovation「革新」「Idea」「Action」「Identity」におけるInnovationを追求。独創的な",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Fair「公正」公明公正なお客様への対応で最良のパートナーシップを構築。社内では公平かつ正当な人事制度を確立。社内外で強",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Initiative「先取」技術・サービス・マーケットにおいて常にイニシアチブを取り、アイフィスジャパンならではの高い付",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Satisfaction「充足」創意工夫と自立の精神を養い、お客様の満足に確実に応える姿勢を徹底。社員の自己実現の喜びと",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XT95",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5637715.0,
@@ -60,5 +90,31 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.7%",
+     "avg": "17.2%",
+     "pos": 70,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

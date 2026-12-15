@@ -27,26 +27,35 @@
   "words": [
    {
     "text": "More Contributions to More Doctors",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "あらゆる方法で解決する",
-    "kind": "経営理念",
-    "themes": []
+    "text": "医師をはじめとする医療従事者が抱える課題を『あらゆる方法で解決する』プラットフォーム",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "汚職・贈収賄防止",
-    "kind": "行動指針",
-    "themes": []
+    "text": "テクノロジーを創造的に活用し、健康で楽しく長生きする人を１人でも増やし、不必要な医療コストを１円でも減らすこと",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ25",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 9759000.0,
@@ -84,5 +93,31 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "68.8%",
+     "avg": "42.4%",
+     "pos": 66,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

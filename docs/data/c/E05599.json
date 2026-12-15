@@ -26,19 +26,52 @@
  "mvv": {
   "words": [
    {
+    "text": "全世界に「なにこれすげー こんなのはじめて」を届け、すべての人の可能性をひろげる「人儲け」を実現する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "インターネット環境の健全化を推進し、有意義な情報や本質的な価値を提供する事で、多様な人々が活躍できる社会を実現する",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "信じろ、自分を。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "進もう、大胆に。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
     "text": "愛そう、違いを。",
     "kind": "バリュー",
     "themes": [
-     "diverse"
+     "diverse",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSXU",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6382000.0,
@@ -77,6 +110,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26%",
+     "avg": "42.4%",
+     "pos": 36,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "diverse": {
    "v": "avg",
    "facts": [
@@ -103,6 +157,43 @@
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6年",
+     "avg": "6.5年",
+     "pos": 46,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "638万円",
+     "avg": "588万円",
+     "pos": 62,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
     }
    ]
   }

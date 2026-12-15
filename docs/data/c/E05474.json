@@ -33,17 +33,26 @@
     ]
    },
    {
-    "text": "感動と楽しい経験",
-    "kind": "経営理念",
-    "themes": []
+    "text": "感動と楽しい経験をお客様に提供すること",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "情熱を持った事業活動を行うこと",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRW5",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7570000.0,
@@ -98,6 +107,10 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

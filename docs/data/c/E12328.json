@@ -27,25 +27,33 @@
   "words": [
    {
     "text": "患者価値を最大化",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "変革を通じて医療・介護のあるべき姿を実現する",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "ヘルスケアの産業化",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "オーナーシップを持つ",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "本質を見極める",
@@ -55,15 +63,17 @@
    {
     "text": "伝える・受け入れる",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUVY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7514000.0,
@@ -102,6 +112,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -118,6 +136,10 @@
      "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -26,10 +26,19 @@
  "mvv": {
   "words": [
    {
+    "text": "知識・技術・創意",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
     "text": "心技の融和",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "challenge",
+     "sincere"
     ]
    },
    {
@@ -41,25 +50,25 @@
    },
    {
     "text": "提供価値を高め、お客様に必要とされる企業",
-    "kind": "バリュー",
+    "kind": "ミッション",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "地球温暖化及び気候変動による環境変化",
-    "kind": "経営理念",
+    "text": "当社の提供価値である品質・効率性・専門性・ノウハウを組み合わせたサービスの質を高め、カスタマーサクセスへの貢献を目指す",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJU2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5732098.0,
@@ -98,16 +107,33 @@
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42.9%",
+     "avg": "45%",
+     "pos": 48,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

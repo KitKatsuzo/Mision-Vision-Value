@@ -26,41 +26,31 @@
  "mvv": {
   "words": [
    {
+    "text": "バリューＨＲクレド",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
     "text": "健康情報のデジタル化と健康管理のインフラ企業",
     "kind": "ビジョン",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
-    "text": "バリューカフェテリア®",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "非常にそう思う",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "どちらでもない",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "ＨＲ健康経営宣言や",
-    "kind": "バリュー",
+    "text": "バリューＨＲ健康経営宣言",
+    "kind": "経営理念",
     "themes": [
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT60",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 3996909.0,
@@ -99,6 +89,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [

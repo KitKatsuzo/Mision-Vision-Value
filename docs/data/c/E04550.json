@@ -28,15 +28,25 @@
    {
     "text": "第二創業",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "WIN-WIN HOTEL",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIC1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4852434.0,
@@ -74,5 +84,31 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "129%",
+     "avg": "42.4%",
+     "pos": 86,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

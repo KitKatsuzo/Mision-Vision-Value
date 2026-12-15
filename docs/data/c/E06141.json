@@ -30,63 +30,58 @@
  "mvv": {
   "words": [
    {
-    "text": "グループの社会における存在意義",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "大切にする価値観",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
     "text": "共に歩み、未来をひらく 多様な幸せと希望に満ちた世界へ",
     "kind": "パーパス",
     "themes": [
-     "care",
-     "diverse"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "いちばん、人を考える",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "まっすぐに、最良を追求する",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "まっさきに、変革を実現する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    },
    {
     "text": "一生涯のパートナー",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "保険サービス業",
-    "kind": "パーパス",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "多様な人財が可能性を最大限に発揮し、挑戦と変革を実現する",
-    "kind": "パーパス",
+    "kind": "行動指針",
     "themes": [
      "challenge",
-     "diverse"
-    ]
-   },
-   {
-    "text": "多様な幸せと希望に満ちた世界の実現",
-    "kind": "パーパス",
-    "themes": [
-     "care",
-     "diverse"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC7A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 11426000.0,
@@ -129,6 +124,10 @@
    "v": "none",
    "facts": []
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -158,35 +157,6 @@
     }
    ]
   },
-  "diverse": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "17.7%",
-     "avg": "20.5%",
-     "pos": 43,
-     "n": 15,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "75%",
-     "avg": "75%",
-     "pos": 46,
-     "n": 15,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -203,6 +173,14 @@
      "good": 1
     }
    ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

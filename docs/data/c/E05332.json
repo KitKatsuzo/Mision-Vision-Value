@@ -31,25 +31,66 @@
  "mvv": {
   "words": [
    {
-    "text": "ベンチャースピリッツによって育まれた技術と経験をもって社会に貢献",
+    "text": "Self・創（Creative）・技（Technology）・動（Action & Challenge）の精神",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Idea・Fight・Service",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "＜３Ｓ-ＣＴＡＣ＞＋ＩＦＳ",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "情報サービス産業の核（CORE）になれ",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "常に前向きに進め",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "challenge"
+    ]
+   },
+   {
+    "text": "＜夢・理想・方向＞を持って創造・実行せよ",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "コアグループは、ベンチャースピリッツによって育まれた技術と経験をもって社会に貢献し、併せて企業としての存続基盤を確固たる",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE3S",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7006000.0,
-   "pos": 66,
+   "pos": 65,
    "n": 595,
-   "top": 34,
+   "top": 35,
    "avg": 6547000.0
   },
   "tenure": {
@@ -82,6 +123,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.7%",
+     "avg": "45%",
+     "pos": 30,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

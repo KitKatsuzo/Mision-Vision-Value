@@ -28,20 +28,62 @@
    {
     "text": "世界中の人々のために、不可能を可能に。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人がやらないことをやる",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "SIOS Values 2.0",
-    "kind": "行動指針",
+    "kind": "バリュー",
     "themes": []
+   },
+   {
+    "text": "Creativity（創造）",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Passion（情熱）",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Commitment（コミットメント）",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "Integrity（誠実）",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Teamwork（チームワーク）",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTY8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6524000.0,
@@ -79,5 +121,35 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.2%",
+     "avg": "45%",
+     "pos": 30,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

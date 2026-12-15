@@ -29,16 +29,24 @@
     "text": "エネルギー領域の情報格差を解消し、お客様の経営力の改善に貢献。活力と競争力のある会社を増やしていく。",
     "kind": "パーパス",
     "themes": [
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "社会から応援され続ける企業を目指していく",
+    "kind": "ミッション",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFUS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4917000.0,
@@ -70,13 +78,17 @@
   },
   "growth": {
    "value": 45.9,
-   "pos": 78,
+   "pos": 77,
    "n": 296,
-   "top": 22,
-   "avg": 23.0
+   "top": 23,
+   "avg": 22.9
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

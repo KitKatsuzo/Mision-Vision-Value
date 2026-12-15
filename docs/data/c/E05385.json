@@ -28,13 +28,16 @@
    {
     "text": "創薬と医療技術の向上を支援し、人類を苦痛から解放する事を絶対的な使命とします。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "環境、生命、人材を大切にする会社であり続ける",
     "kind": "経営理念",
     "themes": [
-     "grow",
+     "care",
      "society"
     ]
    },
@@ -42,17 +45,16 @@
     "text": "ステークホルダーに寄り添い、幸せの連鎖を創造する",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "care"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK73",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6702701.0,
@@ -70,9 +72,9 @@
   },
   "female_mgr": {
    "value": 24.7,
-   "pos": 66,
+   "pos": 65,
    "n": 444,
-   "top": 34,
+   "top": 35,
    "avg": 18.6
   },
   "male_leave": {
@@ -91,30 +93,13 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "83.3%",
-     "avg": "42.4%",
-     "pos": 72,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "care": {
    "v": "match",

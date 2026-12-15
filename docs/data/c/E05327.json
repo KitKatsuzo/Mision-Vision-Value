@@ -25,22 +25,50 @@
  "mvv": {
   "words": [
    {
+    "text": "ハッピートライアングル：関わる人全てがハッピーなビジネスを",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自然、お客様、そして地域社会の全てがハッピーに",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "スキー場の運営に関するあらゆる問題を解決し、非日常的な時間と空間を演出することにより、１人でも多くの方に自然の素晴らしさ",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "世界100都市に展開し、100人の社長を輩出し、100年続く会社",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
     "text": "Challenge Change Create",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9DY",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4589696.0,
@@ -65,11 +93,41 @@
   },
   "growth": {
    "value": 54.9,
-   "pos": 54,
+   "pos": 56,
    "n": 128,
-   "top": 46,
-   "avg": 47.0
+   "top": 44,
+   "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "54.9%",
+     "avg": "44.3%",
+     "pos": 56,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -26,17 +26,51 @@
  "mvv": {
   "words": [
    {
-    "text": "食の流通情報を活用し、生産者の暮らしを支え、生活者の食生活に貢献する",
+    "text": "全ては生産者と生活者のために",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "食の流通情報を活用し、生産者の暮らしを支え、生活者の食生活に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "食に携わる人が正しく評価されるよう、流通を支える",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "生活を営む人が安全な食品を適正な価格で入手できるよう、流通を支える",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "食の生産から消費までの流通を、情報面で支える",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XNBS",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6249000.0,
@@ -74,5 +108,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -25,17 +25,67 @@
  "mvv": {
   "words": [
    {
+    "text": "Support the Hospitality",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、人々の夢や感動、喜び・楽しみ、安心・やすらぎの質を高め、活力に満ちた社会を実現することを約束する。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Create Together",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "主客双方がお互いに満足し、信頼関係を強め、共に価値を高めていく「共創」に満ちた世界に貢献する。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
     "text": "Go Beyond！",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "心と汗の奉仕によるお客様の満足、会社及び従業員の成長ややりがいの実現、そして事業サービスの提供による社会への貢献。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様・社会・株主の皆さまの期待を超えよう、昨日までの自分自身を超えよう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XC7V",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7918000.0,
@@ -66,5 +116,39 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "107.2%",
+     "avg": "42.4%",
+     "pos": 79,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

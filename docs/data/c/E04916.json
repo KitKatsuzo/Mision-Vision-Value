@@ -26,20 +26,18 @@
    {
     "text": "人や組織が、そのもてる力を最大限に発揮できるようお手伝いします---充実感を伴ったパフォーマンス---",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "L×ETC構想",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "grow",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YNLK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6437150.0,
@@ -63,5 +61,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

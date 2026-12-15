@@ -6,21 +6,21 @@
  "sec": "4554",
  "jcn": "5010001084045",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XAU2",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZNV4",
+  "submitted": "2026-12-15"
  },
  "metrics": {
-  "employees": 969.0,
-  "age": 43.1,
-  "tenure": 11.0,
-  "salary": 6941194.0,
-  "female_mgr": 18.9,
-  "male_leave": 104.0,
-  "roe": 6.5,
-  "equity_ratio": 50.2,
-  "revenue": 51677000000.0,
-  "growth": 52.0
+  "employees": 995.0,
+  "age": 43.2,
+  "tenure": 10.9,
+  "salary": 7597033.0,
+  "female_mgr": 19.5,
+  "male_leave": 87.5,
+  "roe": 5.7,
+  "equity_ratio": 53.4,
+  "revenue": 62386000000.0,
+  "growth": 76.1
  },
  "flags": {},
  "mvv": {
@@ -48,68 +48,62 @@
     ]
    },
    {
-    "text": "話しやすさ",
+    "text": "自己の最善を他者に尽くしきること",
     "kind": "行動指針",
     "themes": [
-     "team"
+     "sincere",
+     "care"
     ]
    },
    {
-    "text": "助け合い",
-    "kind": "行動指針",
+    "text": "人間力とスキルを磨き、仲間とともに挑戦しているひと",
+    "kind": "その他",
     "themes": [
-     "team"
-    ]
-   },
-   {
-    "text": "新奇歓迎",
-    "kind": "行動指針",
-    "themes": [
-     "challenge",
-     "diverse"
+     "grow",
+     "challenge"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XAU2",
-  "end": "2025-09-30"
+  "doc": "S100ZNV4",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-08",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
-   "value": 6941194.0,
-   "pos": 25,
+   "value": 7597033.0,
+   "pos": 38,
    "n": 81,
-   "top": 75,
+   "top": 62,
    "avg": 8292000.0
   },
   "tenure": {
-   "value": 11.0,
-   "pos": 58,
+   "value": 10.9,
+   "pos": 57,
    "n": 81,
-   "top": 42,
+   "top": 43,
    "avg": 9.6
   },
   "female_mgr": {
-   "value": 18.9,
-   "pos": 67,
+   "value": 19.5,
+   "pos": 69,
    "n": 46,
-   "top": 33,
+   "top": 31,
    "avg": 16.8
   },
   "male_leave": {
-   "value": 104.0,
-   "pos": 92,
+   "value": 87.5,
+   "pos": 50,
    "n": 40,
-   "top": 8,
-   "avg": 88.2
+   "top": 50,
+   "avg": 87.5
   },
   "growth": {
-   "value": 52.0,
-   "pos": 71,
+   "value": 76.1,
+   "pos": 82,
    "n": 63,
-   "top": 29,
+   "top": 18,
    "avg": 25.1
   }
  },
@@ -136,9 +130,34 @@
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.9年",
+     "avg": "9.6年",
+     "pos": 57,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "760万円",
+     "avg": "829万円",
+     "pos": 38,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
   },
   "challenge": {
    "v": "match",
@@ -147,41 +166,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "52%",
+     "val": "76.1%",
      "avg": "25.1%",
-     "pos": 71,
+     "pos": 82,
      "n": 63,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
-    }
-   ]
-  },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "18.9%",
-     "avg": "16.8%",
-     "pos": 67,
-     "n": 46,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "104%",
-     "avg": "88.2%",
-     "pos": 92,
-     "n": 40,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     }
    ]

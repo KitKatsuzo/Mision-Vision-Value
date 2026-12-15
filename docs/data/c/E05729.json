@@ -33,16 +33,18 @@
     ]
    },
    {
-    "text": "Well-being産業",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "人を活かす",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    },
    {
-    "text": "未来をともに創る人財の発掘",
-    "kind": "ビジョン",
+    "text": "自分の未来は自分で創る",
+    "kind": "行動指針",
     "themes": [
-     "society",
-     "team"
+     "challenge",
+     "grow"
     ]
    },
    {
@@ -51,12 +53,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YW7F",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6497000.0,
@@ -99,9 +101,26 @@
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-15.7%",
+     "avg": "42.4%",
+     "pos": 7,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -28,20 +28,25 @@
    {
     "text": "ユーザーファーストで、新しい常識を作る",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
    },
    {
     "text": "AI EXCELLENCE",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBGN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7547000.0,
@@ -79,5 +84,27 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "82%",
+     "avg": "42.4%",
+     "pos": 71,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

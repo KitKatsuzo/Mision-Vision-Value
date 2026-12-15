@@ -28,21 +28,41 @@
     "text": "はずむライフスタイルを提供し、人々を幸せにする",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "株式会社フォーシーズＨＤ",
-    "kind": "経営理念",
+    "text": "Harmonious Development",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境・人と調和して発展していく会社",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "HAZUMUをDailyに",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "はずむライフスタイルのある毎日を",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCAO",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 3568000.0,
@@ -74,34 +94,13 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "7.8年",
-     "avg": "10.9年",
-     "pos": 31,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "357万円",
-     "avg": "546万円",
-     "pos": 1,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

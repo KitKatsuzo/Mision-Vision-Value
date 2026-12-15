@@ -28,30 +28,29 @@
    {
     "text": "情報価値のサステナビリティを目指して",
     "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "CMC GROUP Way",
+    "kind": "行動指針",
     "themes": []
    },
    {
     "text": "人とデータの共生で、くらしをもっと楽しく",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "浸透活動",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "体操の実施、精神保健福祉士による相談窓口の設置など ［外部機関からの認定取得］",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZMSD",
   "end": "2026-09-30"
  },
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6475000.0,
@@ -89,5 +88,10 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

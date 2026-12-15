@@ -28,17 +28,28 @@
  "mvv": {
   "words": [
    {
-    "text": "THE WHY HOW DO COMPANY",
+    "text": "多くの出会いや情報ネットワークを通じて、先端的でユニークな顧客価値・社員価値・社会価値を発見し、真に豊かな生活文化を創造",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "新しい社会の到来、変化に迅速に対応する",
+    "kind": "行動指針",
+    "themes": [
+     "speed",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YTBE",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4961000.0,
@@ -62,5 +73,60 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.3年",
+     "avg": "6.3年",
+     "pos": 60,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "496万円",
+     "avg": "655万円",
+     "pos": 7,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "153.8%",
+     "avg": "45%",
+     "pos": 85,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

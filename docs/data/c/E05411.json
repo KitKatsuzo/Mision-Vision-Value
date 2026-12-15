@@ -28,28 +28,19 @@
    {
     "text": "心に灼きつくプロのおもてなしで、人々が集うシーンをプロデュースする",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "世界最高のおもてなし企業",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "美楽温泉SPA-HERBS",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "BEST STYLE FITNESS",
-    "kind": "行動指針",
+    "kind": "ビジョン",
     "themes": []
    },
    {
     "text": "感動で、人と人を結ぶ 幸せがあふれる 心豊かな社会へ",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "care",
      "society"
     ]
    },
@@ -57,16 +48,16 @@
     "text": "志ある人々が集い 時代と共に進化し続ける 最高のおもてなし企業へ",
     "kind": "ビジョン",
     "themes": [
-     "team"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTC0",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5641000.0,
@@ -105,42 +96,30 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "7.9年",
-     "avg": "6.5年",
-     "pos": 60,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "564万円",
-     "avg": "588万円",
-     "pos": 43,
-     "n": 547,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "118.7%",
+     "avg": "42.4%",
+     "pos": 82,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

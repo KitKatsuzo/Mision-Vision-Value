@@ -24,13 +24,70 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "100年続くいい会社",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "最大ではなく最高のサービスの提供",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人間の尊厳を尊重し、ご利用者本位の真心と優しさのこもったサービスの提供",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "福祉理念と市場原理の融合",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "現場第一主義",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "徹底討論・徹底和解",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "人を大事にし、人を育てる",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "常に考え、変わり続ける",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XHNL",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4050000.0,
@@ -68,5 +125,72 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.3年",
+     "avg": "6.5年",
+     "pos": 28,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "405万円",
+     "avg": "588万円",
+     "pos": 5,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.4%",
+     "avg": "42.4%",
+     "pos": 42,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 0
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -29,36 +29,61 @@
     "text": "100年企業の創造",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
     "text": "経営情報の大衆化",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "BE GLOBAL（世界に通用するソフトウエア会社）",
     "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様志向",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "一芸志向",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "高収益志向",
+    "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "グループ経営",
-    "kind": "ミッション",
-    "themes": []
+    "text": "信用第一",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "OPEN、VALUE、STRETCH",
-    "kind": "行動指針",
+    "text": "赤字は悪",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z38F",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 11265100.0,
@@ -97,6 +122,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -113,6 +142,14 @@
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

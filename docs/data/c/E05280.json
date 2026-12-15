@@ -28,47 +28,46 @@
     "text": "お客様が最適・快適な購買環境で、簡単便利に保険を購入いただく",
     "kind": "経営理念",
     "themes": [
-     "society",
      "sincere"
     ]
    },
    {
-    "text": "保険の小売業",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
     "text": "人生は有限、可能性は無限！",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "固定給制",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    },
    {
     "text": "人とテクノロジーを深化させ進化する会社",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "人財・人的資本経営",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "売りに行く",
+    "text": "お客さま満足の向上は、当社の根幹的なミッションに直結する重要課題です。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "新たな保険流通市場の創造",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XB5U",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6147000.0,
@@ -107,12 +106,33 @@
   }
  },
  "check": {
-  "society": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-30%",
+     "avg": "50.2%",
+     "pos": 9,
+     "n": 12,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

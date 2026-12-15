@@ -34,48 +34,47 @@
    },
    {
     "text": "くらしの安全・健康・快適",
-    "kind": "パーパス",
-    "themes": [
-     "care",
-     "sincere"
-    ]
-   },
-   {
-    "text": "地域と環境",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "水と環境のインフラ",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "水と環境のオペレーションカンパニー",
     "kind": "ミッション",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "成長し合える魅力的な職場をともにつくる",
+    "text": "地域と環境",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "水と環境のインフラ",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "水と環境のオペレーションカンパニー",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "成長し合える魅力的な職場をともにつくる",
+    "kind": "行動指針",
     "themes": [
      "grow",
      "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV5A",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 8494179.0,
@@ -116,39 +115,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15年",
-     "avg": "6.5年",
-     "pos": 94,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "849万円",
-     "avg": "588万円",
-     "pos": 90,
-     "n": 547,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   },
   "grow": {

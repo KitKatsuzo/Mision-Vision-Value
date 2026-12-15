@@ -30,29 +30,46 @@
     "kind": "ミッション",
     "themes": [
      "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "社会課題の解決",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "相互信頼と共創",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "社員の挑戦と成長",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
      "grow"
     ]
    },
    {
     "text": "前例のない場所へ。",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "挑戦と成長",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
-     "challenge",
-     "grow"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF6A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 9788000.0,
@@ -70,10 +87,10 @@
   },
   "female_mgr": {
    "value": 33.0,
-   "pos": 82,
-   "n": 34,
-   "top": 18,
-   "avg": 18.9
+   "pos": 84,
+   "n": 33,
+   "top": 16,
+   "avg": 18.8
   },
   "male_leave": {
    "value": 121.4,
@@ -107,6 +124,18 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   },
   "grow": {
    "v": "none",

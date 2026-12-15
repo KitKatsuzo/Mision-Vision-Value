@@ -26,30 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "DeNA Quality",
-    "kind": "バリュー",
-    "themes": []
+    "text": "一人ひとりに 想像を超えるDelightを",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "DeNA Promise",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "多様な社員が活躍し成長する環境作り",
+    "text": "DeNA Quality",
     "kind": "バリュー",
     "themes": [
-     "grow",
-     "care"
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLDV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 11179000.0,
@@ -88,38 +92,17 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "7年",
-     "avg": "6.5年",
-     "pos": 55,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,118万円",
-     "avg": "588万円",
-     "pos": 97,
-     "n": 547,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

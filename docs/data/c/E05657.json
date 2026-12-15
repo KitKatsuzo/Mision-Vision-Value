@@ -29,28 +29,31 @@
     "kind": "経営理念",
     "themes": [
      "grow",
-     "care"
+     "society"
     ]
    },
    {
     "text": "ともに、新たな時代を設計する。",
-    "kind": "バリュー",
+    "kind": "ミッション",
     "themes": [
-     "team"
+     "challenge"
     ]
    },
    {
     "text": "ハイブリッドな技術者のホームであり続ける。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "care",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEJ2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5118000.0,
@@ -85,6 +88,27 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.4%",
+     "avg": "42.4%",
+     "pos": 30,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   },
   "care": {
    "v": "mixed",

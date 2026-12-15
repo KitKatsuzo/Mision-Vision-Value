@@ -26,23 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "グローバル展開の加速",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "外部資本の活用",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "事業ポートフォリオの変革",
-    "kind": "バリュー",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
     "text": "青い地球の未来をつくる",
     "kind": "パーパス",
     "themes": [
@@ -50,17 +33,20 @@
     ]
    },
    {
-    "text": "ステークホルダーにとっての重要度",
-    "kind": "経営理念",
-    "themes": []
+    "text": "地球規模の社会課題を解決に導く“永遠のベンチャー企業”",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDRI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 9316000.0,
@@ -78,10 +64,10 @@
   },
   "female_mgr": {
    "value": 14.7,
-   "pos": 39,
-   "n": 34,
-   "top": 61,
-   "avg": 18.9
+   "pos": 41,
+   "n": 33,
+   "top": 59,
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -99,6 +85,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -115,10 +105,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

@@ -23,13 +23,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "将来にわたり地域経済や社会に貢献すること",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YY3A",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6727000.0,
@@ -54,11 +62,16 @@
   },
   "growth": {
    "value": 43.2,
-   "pos": 47,
+   "pos": 49,
    "n": 128,
-   "top": 53,
-   "avg": 47.0
+   "top": 51,
+   "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

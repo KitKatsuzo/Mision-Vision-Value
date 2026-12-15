@@ -28,20 +28,32 @@
    {
     "text": "企業＝人",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care",
+     "diverse"
+    ]
    },
    {
-    "text": "知識集約型ビジネスモデル",
-    "kind": "経営理念",
-    "themes": []
+    "text": "FREE,LOVE&DREAM",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "アイルの常識は業界の非常識",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z8PG",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6531504.0,
@@ -79,5 +91,81 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.9年",
+     "avg": "6.3年",
+     "pos": 69,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "653万円",
+     "avg": "655万円",
+     "pos": 50,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "10.7%",
+     "avg": "14.3%",
+     "pos": 32,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "59.1%",
+     "avg": "85.7%",
+     "pos": 20,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "61.4%",
+     "avg": "45%",
+     "pos": 60,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

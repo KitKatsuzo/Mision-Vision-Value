@@ -29,19 +29,66 @@
  "mvv": {
   "words": [
    {
+    "text": "私たちは常に前向きです",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様に役立つ企業、社会に役立つ企業をめざします。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "専門性の高い精鋭企業として常にトップを走り続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "常に挑戦し、学び、革新していく企業をめざします。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "独自の価値を生み出すＯＮＬＹ ＯＮＥ企業をめざします。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "個人の夢を実現できる自由闊達な企業風土をめざします。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
     "text": "金融会計×ITで未来の金融サービスを創る",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XAQC",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6149553.0,
@@ -66,16 +113,58 @@
   },
   "growth": {
    "value": 22.1,
-   "pos": 31,
+   "pos": 30,
    "n": 604,
-   "top": 69,
+   "top": 70,
    "avg": 45.0
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.1%",
+     "avg": "45%",
+     "pos": 30,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "15.7%",
+     "avg": "14.3%",
+     "pos": 57,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
   }
  }
 }

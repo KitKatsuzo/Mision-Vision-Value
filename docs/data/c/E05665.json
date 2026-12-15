@@ -27,20 +27,38 @@
    {
     "text": "Innovation in Finance",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "信用を可視化し、経済を回す",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自社の経営資源に拘らず、信頼できるパートナーとの協力と自社の専門性に基づき、常に先進的かつ夢の広がる金融サービスを創造し",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自分で考え、行動でき、信頼される魅力に溢れた社員を育成し、自由な発想を活かせる企業を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKOI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6314000.0,
@@ -58,10 +76,10 @@
   },
   "female_mgr": {
    "value": 8.9,
-   "pos": 18,
-   "n": 34,
-   "top": 82,
-   "avg": 18.9
+   "pos": 19,
+   "n": 33,
+   "top": 81,
+   "avg": 18.8
   },
   "growth": {
    "value": 39.7,
@@ -71,5 +89,31 @@
    "avg": 27.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.7%",
+     "avg": "27.1%",
+     "pos": 59,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

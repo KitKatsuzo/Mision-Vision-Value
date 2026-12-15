@@ -26,27 +26,38 @@
  "mvv": {
   "words": [
    {
-    "text": "５０Ｘ（フィフティー・エックス）",
+    "text": "地域社会への貢献",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "人が命、人が宝、人が財産",
-    "kind": "経営理念",
-    "themes": []
+    "text": "人が命・人が宝・人が財産",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
    },
    {
     "text": "機会損失の排除",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "５０Ｘ（フィフティー・エックス）",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHNL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4902000.0,
@@ -84,5 +95,56 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.8年",
+     "avg": "6.5年",
+     "pos": 78,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "490万円",
+     "avg": "588万円",
+     "pos": 20,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "72.1%",
+     "avg": "42.4%",
+     "pos": 67,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

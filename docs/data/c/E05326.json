@@ -25,33 +25,71 @@
   "words": [
    {
     "text": "愛 仕事に愛情と誇りを持とう",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "知 常に研鑽し知識を広げよう",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "和 互いの人格を尊重し融和を図ろう",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "情報通信分野において常に最先端技術に挑戦し、高度な機器の提供とネットワークシステムの構築を通じて社会に貢献するとともに、",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "つなぐネットワーク、つくるミライ",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会のニーズを的確に捉え先進的技術をもって提供します",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客エンゲージメントの向上で、潜在的課題を捉え解決を共に図ります",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "充実したサポート体制で、安定した技術フォローと品質を提供します",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT97",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5910000.0,
@@ -76,8 +114,41 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-19.7%",
+     "avg": "27.6%",
+     "pos": 3,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

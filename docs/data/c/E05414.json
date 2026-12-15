@@ -28,20 +28,25 @@
    {
     "text": "永遠のあと百年",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "遥古荘研修(ようこそうけんしゅう)",
-    "kind": "経営理念",
-    "themes": []
+    "text": "日本の駐車場不足を解消し、快適なクルマ社会を実現すること",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XB3E",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6037000.0,
@@ -73,11 +78,20 @@
   },
   "growth": {
    "value": 49.9,
-   "pos": 52,
+   "pos": 53,
    "n": 128,
-   "top": 48,
-   "avg": 47.0
+   "top": 47,
+   "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

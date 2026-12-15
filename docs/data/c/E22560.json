@@ -26,23 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "ないと困る",
+    "text": "大幸薬品は『自立』『共生』『創造』を基本理念とし、世界のお客様に健康という大きな幸せを提供します。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "健康社会の『ないと困る』を追求する。",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSJ2",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7382753.0,
-   "pos": 32,
+   "pos": 31,
    "n": 81,
-   "top": 68,
+   "top": 69,
    "avg": 8292000.0
   },
   "tenure": {
@@ -61,10 +72,10 @@
   },
   "male_leave": {
    "value": 100.0,
-   "pos": 77,
+   "pos": 79,
    "n": 40,
-   "top": 23,
-   "avg": 88.2
+   "top": 21,
+   "avg": 87.5
   },
   "growth": {
    "value": -43.4,
@@ -74,5 +85,31 @@
    "avg": 25.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-43.4%",
+     "avg": "25.1%",
+     "pos": 11,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

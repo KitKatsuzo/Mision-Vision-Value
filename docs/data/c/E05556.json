@@ -32,20 +32,26 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちはお客様にとって最高のひとときを創造します。",
+    "text": "Ｗe create the prime time for you.",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちはお客様にとって最高のひとときを創造します",
+    "kind": "経営理念",
+    "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI0O",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5599713.0,
@@ -84,23 +90,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "85.3%",
-     "avg": "33.5%",
-     "pos": 80,
-     "n": 313,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "sincere": {
    "v": "hard",
    "facts": []

@@ -26,32 +26,56 @@
  "mvv": {
   "words": [
    {
+    "text": "顧客を大切にして共に繁栄しよう",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "プロフェッショナリズムを繁栄の源泉にしよう",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "プロフェッショナルな商品及びサービスを提供",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "RismonＧ-30",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "新しいスタンダードを提供する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会に有用な付加価値のある信頼されるサービスを提供する",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "信用を判断するだけでなく信用を生み出す",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "公正で安心できる仕組み作りの役割を担う",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGM6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5493000.0,
@@ -83,11 +107,41 @@
   },
   "growth": {
    "value": 2.1,
-   "pos": 16,
+   "pos": 15,
    "n": 604,
-   "top": 84,
+   "top": 85,
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "2.1%",
+     "avg": "45%",
+     "pos": 15,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

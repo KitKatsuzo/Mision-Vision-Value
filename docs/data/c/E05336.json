@@ -24,22 +24,33 @@
  "mvv": {
   "words": [
    {
+    "text": "『個』を大切にする",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
     "text": "最新の技術に敏感である",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "持てるエネルギーのすべてを商品にぶつける",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XDG9",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5134000.0,
@@ -57,11 +68,33 @@
   },
   "growth": {
    "value": 8.6,
-   "pos": 20,
+   "pos": 19,
    "n": 604,
-   "top": 80,
+   "top": 81,
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8.6%",
+     "avg": "45%",
+     "pos": 19,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

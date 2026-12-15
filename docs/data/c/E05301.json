@@ -23,15 +23,25 @@
    {
     "text": "遺伝子の力を活用し、すべての人に治療の機会を届けます",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "遺伝子医薬のグローバルリーダーとして、未だ有効な治療法が存在しない疾患に革新をもたらし、世界中の人々のQOL向上に貢献し",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTMQ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 10538741.0,
@@ -48,5 +58,14 @@
    "avg": 9.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

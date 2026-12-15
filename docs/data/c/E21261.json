@@ -28,13 +28,22 @@
    {
     "text": "はたらいて、笑おう。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "“はたらくWell-being”創造カンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "雇用の創造",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
@@ -50,19 +59,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "とありたい姿 当社グループは、グループ",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGCS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 8818492.0,
@@ -101,28 +105,11 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "46.7%",
-     "avg": "42.4%",
-     "pos": 53,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

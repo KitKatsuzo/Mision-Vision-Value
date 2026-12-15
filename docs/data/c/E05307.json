@@ -29,16 +29,30 @@
     "text": "映像文化の創造と発展",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "society"
+    ]
+   },
+   {
+    "text": "より豊かな社会の実現に貢献すること",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "新しい驚きや喜び、そして感動を提供してまいります",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKO9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6000000.0,
@@ -77,22 +91,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-9.6%",
-     "avg": "45%",
-     "pos": 11,
-     "n": 604,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

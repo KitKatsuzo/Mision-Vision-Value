@@ -29,16 +29,24 @@
     "text": "最先端テクノロジーと創造力で、産業の変革をリードします。",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ITの力を、社会に役立てる",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z468",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6404000.0,
@@ -93,6 +101,10 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

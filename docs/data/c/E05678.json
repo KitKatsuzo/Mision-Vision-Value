@@ -26,26 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "社会貢献",
+    "text": "お客様には“感動”を、社員には“夢”を",
     "kind": "経営理念",
     "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "持続的成長",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
+     "sincere",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL64",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 7000000.0,
@@ -84,13 +78,38 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.7年",
+     "avg": "6.3年",
+     "pos": 68,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "700万円",
+     "avg": "655万円",
+     "pos": 65,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

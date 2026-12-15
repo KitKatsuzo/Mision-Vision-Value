@@ -27,40 +27,50 @@
   "words": [
    {
     "text": "アルピコグループ経営理念",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "アルピコグループ行動指針",
     "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "アルピコグループ行動指針",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "安全・安心",
-    "kind": "経営理念",
+    "text": "アルピコグループの宝は地域のお客様からの信頼です。 私たちはお客様の満足でＮｏ.１を目指し、誠実に行動します。",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "楽しさ・ときめき",
-    "kind": "ビジョン",
+    "text": "アルピコグループ人事基本理念",
+    "kind": "経営理念",
     "themes": []
    },
    {
     "text": "求められる人材像",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "失敗を恐れず常に改革・改善にチャレンジでき",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC5Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5526926.0,
@@ -99,13 +109,30 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.4%",
+     "avg": "28.3%",
+     "pos": 43,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

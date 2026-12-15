@@ -25,6 +25,14 @@
  "mvv": {
   "words": [
    {
+    "text": "テクノロジーと心で、たくさんのいい生活を",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "心地いいくらしが循環する、社会のしくみをつくる",
     "kind": "ビジョン",
     "themes": [
@@ -32,12 +40,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF6G",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6281000.0,
@@ -71,6 +79,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

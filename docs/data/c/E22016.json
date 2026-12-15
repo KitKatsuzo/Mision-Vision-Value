@@ -22,13 +22,61 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "グループ企業行動規範",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "地域社会への参画・貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "次世代の人材基盤の構築",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "健康経営の推進とエンゲージメント向上",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "ダイバーシティ＆インクルージョンの確立",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "成果と貢献への公正な評価・報奨",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人権の尊重",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YROC",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 4732000.0,
@@ -52,5 +100,64 @@
    "avg": 15.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "19.3年",
+     "avg": "16.3年",
+     "pos": 83,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "473万円",
+     "avg": "630万円",
+     "pos": 2,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.8%",
+     "avg": "15.8%",
+     "pos": 61,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -32,17 +32,61 @@
     ]
    },
    {
+    "text": "常に技術の向上を図り、優れたサービスを提供し、顧客のさらなる信頼を得る",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "先を見据えたグローバルな視野で、未来を創造する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "働く喜び・生きがいを感じられる、魅力ある会社生活を実現する",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "Chance チャンスを見つけ出し、必ず掴み取る意欲を持って",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "Change 変化を恐れず、柔軟な姿勢を持って",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Challenge 高い目標を持って、常に挑戦し続けよう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "ビジネスを、スマートにつなぐ。人生の、ストーリーをつむぐ。",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHN8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 6244000.0,
@@ -60,9 +104,9 @@
   },
   "growth": {
    "value": 21.0,
-   "pos": 30,
+   "pos": 29,
    "n": 604,
-   "top": 70,
+   "top": 71,
    "avg": 45.0
   }
  },
@@ -72,6 +116,60 @@
    "facts": []
   },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21%",
+     "avg": "45%",
+     "pos": 29,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.1年",
+     "avg": "6.3年",
+     "pos": 87,
+     "n": 597,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "624万円",
+     "avg": "655万円",
+     "pos": 39,
+     "n": 595,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
    "v": "hard",
    "facts": []
   }

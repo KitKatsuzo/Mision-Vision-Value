@@ -30,39 +30,65 @@
  "mvv": {
   "words": [
    {
-    "text": "あなたに信頼されるITサービス",
+    "text": "技術を探究し、価値を創造し、お客様とともに成長する",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "技術と創造力で人と社会の安心と幸せを支え続けます",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "価値を共創するデジタルデータ社会の実現に向けて、「あなたに信頼されるITサービス」のリーディングカンパニーへ",
     "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "技術を創意工夫し、時と場の制約を超え、業務を自動化し、人の力を補完補強するITサービスを真心を込めて提供します",
+    "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "Quest For More",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "働きがいにあふれる職場",
-    "kind": "ビジョン",
+    "text": "Digital Future As One",
+    "kind": "その他",
     "themes": [
+     "team",
      "care"
     ]
    },
    {
-    "text": "成長意欲・チャレンジ精神を促す人材育成の仕組みづくり",
-    "kind": "ビジョン",
+    "text": "多様な人財が学び、活躍し、成長できる働きがいあふれる職場の醸成",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "grow"
+     "grow",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAQJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5965656.0,
@@ -101,7 +127,36 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "50.8%",
+     "avg": "45%",
+     "pos": 54,
+     "n": 604,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
   },
@@ -134,26 +189,34 @@
     }
    ]
   },
-  "challenge": {
+  "diverse": {
    "v": "avg",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "50.8%",
-     "avg": "45%",
-     "pos": 54,
-     "n": 604,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.2%",
+     "avg": "14.3%",
+     "pos": 35,
+     "n": 425,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "83.3%",
+     "avg": "85.7%",
+     "pos": 47,
+     "n": 377,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

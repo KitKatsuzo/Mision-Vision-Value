@@ -32,29 +32,57 @@
  "mvv": {
   "words": [
    {
-    "text": "生活者、企業、社会。それぞれの内なる想いを解き放ち、時代をひらく力にする Aspirations Unleashed",
+    "text": "生活者、企業、社会。それぞれの内なる想いを解き放ち、時代をひらく力にする。Aspirations Unleashed",
     "kind": "パーパス",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "人を中心としたサステナブルな経営",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "持続可能な地球環境への貢献",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "イノ ベーション理論",
-    "kind": "バリュー",
-    "themes": []
+    "text": "多様な個の成長と尊重によるクリエイティビティの発揮",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "コンプライアンスとインテグリティの追求",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "生活者発想",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHXU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 11683000.0,
@@ -95,6 +123,89 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "77.5%",
+     "avg": "42.4%",
+     "pos": 69,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13年",
+     "avg": "6.5年",
+     "pos": 88,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,168万円",
+     "avg": "588万円",
+     "pos": 98,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.5%",
+     "avg": "18.6%",
+     "pos": 23,
+     "n": 444,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 83,
+     "n": 407,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

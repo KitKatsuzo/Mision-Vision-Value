@@ -23,13 +23,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "すべてのステークホルダーの皆様と良好な関係を築き、積極的かつ継続的な取引をしたいと考えていただける企業で有り続けること",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "VALUE YOUR LIFE with Global Human Communication.",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "デジタルコミュニケーションを通じて人々を心から楽しませ、不安や悩みを解決する一助となり、世界的に人々が豊かな人間関係を構",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJ65",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5282000.0,
@@ -60,5 +83,14 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

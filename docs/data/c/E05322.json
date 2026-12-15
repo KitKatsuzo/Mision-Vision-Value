@@ -29,24 +29,25 @@
     "text": "＜ヒューマンウェア＞人が真ん中のしあわせな社会を知恵と技術で拓いていきます。",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "社員の多様性や個性を尊重し、安心して働ける職場環境を整備し、コミュニケーションを重視した活き活きした組織をつくります。",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
      "care",
      "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK0N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 5931000.0,
@@ -87,6 +88,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "care": {

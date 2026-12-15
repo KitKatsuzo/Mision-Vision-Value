@@ -38,58 +38,86 @@
     ]
    },
    {
-    "text": "浸透を目的とした経営者との座談会やタウンミーティングの開催",
-    "kind": "経営理念",
-    "themes": []
+    "text": "世界中のプロフェッショナルな屋外作業に付加価値を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Value Creator for Professional Outdoor Solutions across the ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSYR",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 8060774.0,
    "pos": 84,
-   "n": 209,
+   "n": 208,
    "top": 16,
-   "avg": 6912000.0
+   "avg": 6911000.0
   },
   "tenure": {
    "value": 18.4,
    "pos": 78,
-   "n": 210,
+   "n": 209,
    "top": 22,
    "avg": 15.6
   },
   "female_mgr": {
    "value": 4.7,
    "pos": 63,
-   "n": 172,
+   "n": 171,
    "top": 37,
    "avg": 4.0
   },
   "male_leave": {
    "value": 88.2,
    "pos": 63,
-   "n": 179,
+   "n": 178,
    "top": 37,
    "avg": 83.2
   },
   "growth": {
    "value": 22.3,
    "pos": 45,
-   "n": 210,
+   "n": 209,
    "top": 55,
-   "avg": 27.2
+   "avg": 27.1
   }
  },
  "check": {
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.3%",
+     "avg": "27.1%",
+     "pos": 45,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

@@ -26,6 +26,42 @@
  "mvv": {
   "words": [
    {
+    "text": "人と企業と経済と社会をつなぎ、その成長に貢献し続けていきます",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "ハイクオリティを重視し、意識の高い仕事をすること",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "企業、求職者両者の満足度が最高水準である仕事をすること",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に改善、改革,をスピーディーに行う会社であること",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "株主・顧客・従業員が満足できる「魅力的」な企業を目指すこと",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   },
+   {
     "text": "JAC as No.1",
     "kind": "ビジョン",
     "themes": []
@@ -34,17 +70,17 @@
     "text": "人と企業と経済と社会をつなぎ、その成長に貢献し続ける",
     "kind": "ミッション",
     "themes": [
-     "grow",
-     "society"
+     "society",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU6Z",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-15",
  "bench": {
   "salary": {
    "value": 8159000.0,
@@ -62,9 +98,9 @@
   },
   "female_mgr": {
    "value": 26.4,
-   "pos": 70,
+   "pos": 69,
    "n": 444,
-   "top": 30,
+   "top": 31,
    "avg": 18.6
   },
   "male_leave": {
@@ -83,13 +119,67 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "85.5%",
+     "avg": "42.4%",
+     "pos": 73,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.9年",
+     "avg": "6.5年",
+     "pos": 22,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "816万円",
+     "avg": "588万円",
+     "pos": 88,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }
