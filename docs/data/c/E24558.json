@@ -26,32 +26,59 @@
  "mvv": {
   "words": [
    {
-    "text": "ワクワクするみらい",
+    "text": "技術と挑戦で「ワクワクするみらい」を共創する",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "ＤＥＩ推進室",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "魅力的な企業グループ",
+    "text": "お客様の期待にお応えし、豊かな社会の実現に貢献する",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "チェーン改革、スマート施工、BPO／RPA",
-    "kind": "バリュー",
-    "themes": []
+    "text": "常に技術とビジネスモデルを磨き、高い付加価値を創造する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "パートナー会社と協力し合い 「みらいのインフラ」を創り守り続ける",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "多様な社員がいきいきと働く「魅力的な企業グループ」であり続ける",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "サステナビリティとコンプライアンスを重視し、社会の信頼に応える",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG40",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7726016.0,
@@ -89,5 +116,93 @@
    "avg": 27.6
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28.1%",
+     "avg": "27.6%",
+     "pos": 50,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.8年",
+     "avg": "15.6年",
+     "pos": 73,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "773万円",
+     "avg": "812万円",
+     "pos": 42,
+     "n": 147,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.3%",
+     "avg": "3.4%",
+     "pos": 61,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "68.7%",
+     "avg": "75%",
+     "pos": 40,
+     "n": 127,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

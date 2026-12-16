@@ -28,16 +28,57 @@
     "text": "人と技術を育て、人と家と森を守る",
     "kind": "経営理念",
     "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様満足度の向上",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境と社会に貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実な経営の推進",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "優秀な人材の育成",
+    "kind": "その他",
+    "themes": [
      "grow"
     ]
+   },
+   {
+    "text": "従業員満足度の向上",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "持続的な発展の実現",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9ZW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5834000.0,
@@ -55,23 +96,60 @@
   },
   "male_leave": {
    "value": 66.7,
-   "pos": 40,
+   "pos": 41,
    "n": 407,
-   "top": 60,
+   "top": 59,
    "avg": 75.0
   },
   "growth": {
    "value": 4.8,
    "pos": 16,
-   "n": 555,
+   "n": 554,
    "top": 84,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
  "check": {
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13年",
+     "avg": "6.5年",
+     "pos": 88,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "583万円",
+     "avg": "588万円",
+     "pos": 49,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

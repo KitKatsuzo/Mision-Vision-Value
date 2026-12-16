@@ -24,11 +24,6 @@
  "mvv": {
   "words": [
    {
-    "text": "積分、積み重ね",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "Trusted Investor＝信頼できる資本家",
     "kind": "経営理念",
     "themes": [
@@ -36,19 +31,42 @@
     ]
    },
    {
-    "text": "持続可能",
+    "text": "ハートのある信頼関係と最高の英知の積み重ね",
     "kind": "経営理念",
     "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "ハートのある信頼関係を事業すべての基礎とします。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "次の世代に繋げていく価値を追求します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "最高の英知を結集し、未来を創造します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XOZ3",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 21356000.0,
@@ -77,9 +95,30 @@
    "v": "hard",
    "facts": []
   },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "253.5%",
+     "avg": "27.1%",
+     "pos": 95,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -33,63 +33,154 @@
     ]
    },
    {
-    "text": "GMOイズム",
+    "text": "市場を開拓・創造する強い意思と誠実かつ公明正大な事業展開により、社会の進歩発展に貢献します。",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "同志とは、信じあえる高潔な役職員、お客様、及びお取引いただいている事業関連者を指します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "当社役職員は、豊かな心、真の問題解決力、高い専門性を発揮し、お客様と価値の交換を行う事により、心物両面の豊かさを追求しま",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "GMOイズム",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "スピリットベンチャー宣言",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "人種・国籍・性別・学歴・言葉・宗教、すべての差別を排除する。実力本位。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100X9RU",
   "end": "2025-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 10973370.0,
    "pos": 96,
-   "n": 595,
+   "n": 596,
    "top": 4,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 6.3,
-   "pos": 49,
-   "n": 597,
-   "top": 51,
+   "pos": 50,
+   "n": 598,
+   "top": 50,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 15.3,
    "pos": 55,
-   "n": 425,
+   "n": 427,
    "top": 45,
    "avg": 14.3
   },
   "male_leave": {
    "value": 75.0,
    "pos": 35,
-   "n": 377,
+   "n": 378,
    "top": 65,
    "avg": 85.7
   },
   "growth": {
    "value": 98.0,
    "pos": 74,
-   "n": 604,
+   "n": 605,
    "top": 26,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
  "check": {
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "98%",
+     "avg": "44.9%",
+     "pos": 74,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "15.3%",
+     "avg": "14.3%",
+     "pos": 55,
+     "n": 427,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "75%",
+     "avg": "85.7%",
+     "pos": 35,
+     "n": 378,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
   }
  }
 }

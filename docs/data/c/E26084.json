@@ -26,17 +26,64 @@
  "mvv": {
   "words": [
    {
-    "text": "感動のあるエアライン",
+    "text": "企業理念である『感動のあるエアライン』",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、安全運航のもと、人とその心を大切に、個性、創造性、ホスピタリティをもって、『感動のあるエアライン』であり続けま",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "安全運航に徹します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "コンプライアンスを徹底します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自らの仕事に責任と誇りを持ちます。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様の視点から発想し、創造します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "仲間とともに輝き、ともに挑戦します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJFT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6967000.0,
@@ -71,5 +118,93 @@
    "n": 4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.6年",
+     "avg": "9年",
+     "pos": 25,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "697万円",
+     "avg": "717万円",
+     "pos": 25,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "24.7%",
+     "avg": "23.7%",
+     "pos": 75,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "100%",
+     "pos": 50,
+     "n": 5,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "112%",
+     "avg": null,
+     "pos": null,
+     "n": 4,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

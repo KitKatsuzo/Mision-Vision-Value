@@ -26,36 +26,52 @@
  "mvv": {
   "words": [
    {
+    "text": "Hoosiers WAY 私たちが大切にしていること",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "Hoosiers PROMISE 私たちは何を約束するのか",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Hoosiers PURPOSE 私たちは何をめざすのか",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB28",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7132000.0,
    "pos": 50,
    "n": 128,
    "top": 50,
-   "avg": 7087512.5
+   "avg": 7135000.0
   },
   "tenure": {
    "value": 4.0,
-   "pos": 22,
+   "pos": 21,
    "n": 129,
-   "top": 78,
+   "top": 79,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 18.1,
    "pos": 76,
-   "n": 86,
+   "n": 87,
    "top": 24,
    "avg": 11.8
   },
@@ -68,11 +84,20 @@
   },
   "growth": {
    "value": 74.2,
-   "pos": 72,
+   "pos": 71,
    "n": 128,
-   "top": 28,
+   "top": 29,
    "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

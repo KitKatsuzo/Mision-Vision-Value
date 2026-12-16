@@ -37,22 +37,35 @@
     ]
    },
    {
-    "text": "やっぱり“トモニ”を選んでよかったと言われる広域金融グループ",
+    "text": "お客さまとともに成長",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "grow"
+    ]
    },
    {
-    "text": "実現に向けたインセンティブの強化",
-    "kind": "パーパス",
-    "themes": []
+    "text": "信頼と安心の経営",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "やっぱり“トモニ”を選んでよかったと言われる広域金融グループ",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAZU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 9452000.0,
@@ -93,6 +106,14 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

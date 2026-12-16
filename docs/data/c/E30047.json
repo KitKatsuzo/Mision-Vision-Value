@@ -28,51 +28,58 @@
    {
     "text": "生活機会の最大化",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YERG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5540000.0,
    "pos": 20,
-   "n": 595,
+   "n": 596,
    "top": 80,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 4.0,
    "pos": 25,
-   "n": 597,
+   "n": 598,
    "top": 75,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 15.3,
    "pos": 55,
-   "n": 425,
+   "n": 427,
    "top": 45,
    "avg": 14.3
   },
   "male_leave": {
    "value": 75.0,
    "pos": 35,
-   "n": 377,
+   "n": 378,
    "top": 65,
    "avg": 85.7
   },
   "growth": {
    "value": 91.3,
    "pos": 71,
-   "n": 604,
+   "n": 605,
    "top": 29,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

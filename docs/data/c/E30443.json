@@ -30,26 +30,40 @@
  "mvv": {
   "words": [
    {
-    "text": "人の成長なくして企業の成長はなし",
+    "text": "お客様第一義を基本に、サードパーティ・ロジスティクス（３ＰＬ）業界のＮｏ.１企業を目指し、同志の幸福と豊かな社会づくりに",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人の成長なくして企業の成長はなし",
+    "kind": "その他",
     "themes": [
      "grow"
     ]
    },
    {
-    "text": "同志の幸福",
-    "kind": "経営理念",
+    "text": "挑戦・成長・貢献",
+    "kind": "行動指針",
     "themes": [
-     "care"
+     "challenge",
+     "grow"
     ]
+   },
+   {
+    "text": "桃太郎文化",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCWN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7538000.0,
@@ -88,32 +102,28 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "care": {
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15.6年",
-     "avg": "15.5年",
-     "pos": 53,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "754万円",
-     "avg": "652万円",
-     "pos": 72,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "73.3%",
+     "avg": "28.3%",
+     "pos": 93,
      "n": 61,
      "src": "有価証券報告書",
      "at": "2026-03-31",

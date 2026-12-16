@@ -28,51 +28,58 @@
    {
     "text": "時間価値を高める",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJSR",
   "end": "2026-08-31"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6898000.0,
    "pos": 61,
-   "n": 595,
+   "n": 596,
    "top": 39,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.1,
    "pos": 13,
-   "n": 597,
+   "n": 598,
    "top": 87,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 11.7,
-   "pos": 37,
-   "n": 425,
-   "top": 63,
+   "pos": 38,
+   "n": 427,
+   "top": 62,
    "avg": 14.3
   },
   "male_leave": {
    "value": 90.0,
    "pos": 56,
-   "n": 377,
+   "n": 378,
    "top": 44,
    "avg": 85.7
   },
   "growth": {
    "value": -17.5,
    "pos": 8,
-   "n": 604,
+   "n": 605,
    "top": 92,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

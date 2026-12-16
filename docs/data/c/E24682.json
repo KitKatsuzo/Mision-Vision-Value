@@ -27,16 +27,25 @@
     "text": "共創・共生",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "共に創り、共に生きる",
+    "kind": "経営理念",
+    "themes": [
+     "society",
      "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XNE5",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 13758000.0,
@@ -68,6 +77,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []

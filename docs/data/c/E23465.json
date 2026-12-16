@@ -25,27 +25,36 @@
  "mvv": {
   "words": [
    {
-    "text": "笑顔を、咲かせよう。",
-    "kind": "経営理念",
-    "themes": []
+    "text": "あらゆる人たちの身近に笑顔を。",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "美しく装う",
-    "kind": "経営理念",
-    "themes": []
+    "text": "逃げずに、まっすぐ、そして最速で。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    },
    {
-    "text": "健やかに装う",
+    "text": "世界中の多様な個人の「笑顔を、咲かせよう。」という企業理念",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "diverse",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XAKV",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6219646.0,
@@ -76,5 +85,52 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "56.6%",
+     "avg": "17.2%",
+     "pos": 83,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.3%",
+     "avg": "9.6%",
+     "pos": 44,
+     "n": 92,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -31,7 +31,7 @@
   "words": [
    {
     "text": "首都圏における中小企業と個人のお客さまのための金融グループとして、総合金融サービスを通じて、地域社会の発展に貢献します。",
-    "kind": "パーパス",
+    "kind": "経営理念",
     "themes": [
      "society",
      "sincere"
@@ -40,25 +40,55 @@
    {
     "text": "ＴＯＫＹＯに、つくそう。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "きらぼしフィロソフィー",
-    "kind": "経営理念",
-    "themes": []
+    "text": "社会貢献、組織の発展、自己実現、自らの幸せを実現させること",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "grow"
+    ]
    },
    {
-    "text": "金融にも強い総合サービス業",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "“高い志”を持つひと",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "どうしたら出来るのかを常に考えるひと",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "結果にコミットし、果敢に挑戦し続けるひと",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "良好な職場環境を常に追求し、職員一人ひとりの働きがいを高めていく",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBHI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 8848000.0,
@@ -104,6 +134,85 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "83.9%",
+     "avg": "53.7%",
+     "pos": 82,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.6年",
+     "avg": "16.7年",
+     "pos": 5,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "885万円",
+     "avg": "726万円",
+     "pos": 74,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "20.5%",
+     "avg": "17.7%",
+     "pos": 65,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "100%",
+     "pos": 40,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

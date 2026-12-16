@@ -24,17 +24,27 @@
  "mvv": {
   "words": [
    {
+    "text": "我々は情熱と創造性で顧客の課題解決を図り、100年のコミュニケーションをつなぐＰＲエージェンシーである",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "New’S design company",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUFT",
   "end": "2025-12-31"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6386535.0,
@@ -53,10 +63,36 @@
   "growth": {
    "value": 52.5,
    "pos": 57,
-   "n": 555,
+   "n": 554,
    "top": 43,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "52.5%",
+     "avg": "42.1%",
+     "pos": 57,
+     "n": 554,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

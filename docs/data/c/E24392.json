@@ -26,58 +26,151 @@
  "mvv": {
   "words": [
    {
-    "text": "アート＆ビジネス",
-    "kind": "経営理念",
-    "themes": []
+    "text": "アート＆ビジネスで社会に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "恋愛と戦いのドラマ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "みんなが働きやすい職場環境を作る",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "女性が活躍できる職場を目指す",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "若い世代への職業観の形成を手助けする",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "環境負荷の低減を心掛け、地球環境に優しく仕事に取り組む",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4MR",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5648574.0,
    "pos": 23,
-   "n": 595,
+   "n": 596,
    "top": 77,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 10.2,
    "pos": 78,
-   "n": 597,
+   "n": 598,
    "top": 22,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 50.0,
    "pos": 99,
-   "n": 425,
+   "n": 427,
    "top": 1,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 377,
+   "n": 378,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
    "value": -56.1,
    "pos": 2,
-   "n": 604,
+   "n": 605,
    "top": 98,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "50%",
+     "avg": "14.3%",
+     "pos": 99,
+     "n": 427,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.7%",
+     "pos": 79,
+     "n": 378,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.2年",
+     "avg": "6.3年",
+     "pos": 78,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "565万円",
+     "avg": "655万円",
+     "pos": 23,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -22,35 +22,59 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "持続可能な社会の実現に貢献してまいります",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "クリエイティブな人材",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XSM4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 9104000.0,
    "pos": 91,
-   "n": 595,
+   "n": 596,
    "top": 9,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 8.1,
    "pos": 66,
-   "n": 597,
+   "n": 598,
    "top": 34,
    "avg": 6.3
   },
   "growth": {
    "value": 73.1,
    "pos": 65,
-   "n": 604,
+   "n": 605,
    "top": 35,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

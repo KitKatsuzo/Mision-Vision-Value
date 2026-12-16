@@ -25,37 +25,62 @@
    {
     "text": "希望や熱意を持った人々をつなぎワクワクを創出し続ける企業",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YNSR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5303000.0,
    "pos": 13,
-   "n": 595,
+   "n": 596,
    "top": 87,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.0,
    "pos": 38,
-   "n": 597,
+   "n": 598,
    "top": 62,
    "avg": 6.3
   },
   "growth": {
    "value": -10.8,
    "pos": 10,
-   "n": 604,
+   "n": 605,
    "top": 90,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-10.8%",
+     "avg": "44.9%",
+     "pos": 10,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

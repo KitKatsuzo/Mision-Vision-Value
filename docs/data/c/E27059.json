@@ -27,17 +27,17 @@
     "text": "“生活者の不利益解消”という正義を貫き、安心で豊かな暮らしの創造をめざします。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YM7M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7160000.0,
@@ -55,32 +55,19 @@
   },
   "growth": {
    "value": 44.1,
-   "pos": 51,
-   "n": 555,
-   "top": 49,
-   "avg": 42.4
+   "pos": 52,
+   "n": 554,
+   "top": 48,
+   "avg": 42.1
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "44.1%",
-     "avg": "42.4%",
-     "pos": 51,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -26,19 +26,27 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様満足度の最大化",
+    "text": "お客様のライフスタイルに寄り添い、より豊かで充実した日々を提供すること",
     "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様満足度の最大化",
+    "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100X7OR",
   "end": "2025-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7875000.0,
@@ -66,7 +74,7 @@
    "pos": 5,
    "n": 265,
    "top": 95,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": -65.1,
@@ -77,6 +85,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

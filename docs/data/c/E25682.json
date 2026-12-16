@@ -22,35 +22,86 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "新たなイメージング・テクノロジーを創造する集団として、革新的な技術を最適な「かたち」で実用化させ、技術の発展と豊かな文化",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Rise above what we see, to realize what we feel",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人間の目を拡張し、感動に満ちた世界を実現しよう",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "テクノロジーによるイノベーションを通じて社会問題の解決への貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XHZH",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6745206.0,
    "pos": 57,
-   "n": 595,
+   "n": 596,
    "top": 43,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.6,
    "pos": 43,
-   "n": 597,
+   "n": 598,
    "top": 57,
    "avg": 6.3
   },
   "growth": {
    "value": 94.1,
    "pos": 72,
-   "n": 604,
+   "n": 605,
    "top": 28,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "94.1%",
+     "avg": "44.9%",
+     "pos": 72,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

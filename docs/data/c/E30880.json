@@ -27,24 +27,30 @@
     "text": "住まいの未来を創造するという大志を抱いて、出会った人全てに夢を提供できるリアルカンパニーを目指します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "夢を目標に！目標を現実に！",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3CP",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5529124.0,
    "pos": 22,
    "n": 128,
    "top": 78,
-   "avg": 7087512.5
+   "avg": 7135000.0
   },
   "tenure": {
    "value": 3.6,
@@ -55,13 +61,17 @@
   },
   "growth": {
    "value": 71.3,
-   "pos": 66,
+   "pos": 65,
    "n": 128,
-   "top": 34,
+   "top": 35,
    "avg": 44.3
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -71,17 +81,13 @@
      "item": "growth",
      "val": "71.3%",
      "avg": "44.3%",
-     "pos": 66,
+     "pos": 65,
      "n": 128,
      "src": "有価証券報告書",
      "at": "2026-06-30",
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

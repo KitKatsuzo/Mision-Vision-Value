@@ -25,15 +25,31 @@
    {
     "text": "innovators for life",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "未だ治療薬のない疾病に苦しむ患者に医薬品を届けることを使命とし",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "病に苦しむ人々のもとへ一日でも早く新薬を届けたい",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSQX",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7557868.0,
@@ -57,5 +73,10 @@
    "avg": 16.8
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -28,12 +28,9 @@
    {
     "text": "Global YAKITORI Family",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "うぬぼれ",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "外食産業の社会的価値向上",
@@ -44,16 +41,23 @@
    },
    {
     "text": "永遠の会社",
-    "kind": "経営理念",
+    "kind": "パーパス",
     "themes": []
+   },
+   {
+    "text": "うぬぼれでつながるいのちの連鎖と食の未来",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9DH",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7391000.0,
@@ -81,7 +85,7 @@
    "pos": 5,
    "n": 265,
    "top": 95,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": 152.6,

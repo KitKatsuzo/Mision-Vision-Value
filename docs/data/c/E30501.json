@@ -31,35 +31,57 @@
  "mvv": {
   "words": [
    {
-    "text": "必要必在",
+    "text": "「『必要必在』と『生活提案』で地域社会の喜びと夢を共創する」",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "生活提案",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "未来志向で変化に挑戦する",
     "kind": "行動指針",
     "themes": [
      "challenge",
-     "society"
+     "speed"
     ]
    },
    {
-    "text": "（５か条）＞",
+    "text": "お客様基点で全てを発想する",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の“不”の解消を続ける",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   },
+   {
+    "text": "常に謙虚な気持ちで感謝を忘れない",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "倫理・道徳を重視し、共に成長する",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z1T7",
   "end": "2026-06-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5389000.0,
@@ -87,7 +109,7 @@
    "pos": 56,
    "n": 265,
    "top": 44,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": 7.5,
@@ -98,6 +120,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -115,8 +141,20 @@
     }
    ]
   },
-  "society": {
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

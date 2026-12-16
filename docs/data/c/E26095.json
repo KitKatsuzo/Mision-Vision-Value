@@ -29,6 +29,14 @@
     "text": "自分にも地球にも心地良い、感性豊かなライフスタイルをすべての人に。",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "心地良い暮らし",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    },
@@ -40,25 +48,49 @@
     ]
    },
    {
-    "text": "心地良い暮らし",
-    "kind": "ミッション",
-    "themes": []
+    "text": "社会への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "環境への配慮",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人材の育成",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "自分にも地球にも心地よいライフスタイルを",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "絶えず変化し、ひとところに留まらない、お客様も社員もワクワクして幸せになれる会社",
     "kind": "ビジョン",
     "themes": [
-     "care",
-     "sincere"
+     "challenge",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y0VC",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 4922234.0,
@@ -86,7 +118,7 @@
    "pos": 56,
    "n": 265,
    "top": 44,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": 4.6,
@@ -98,6 +130,14 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   },
@@ -130,9 +170,22 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "4.6%",
+     "avg": "33.5%",
+     "pos": 22,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

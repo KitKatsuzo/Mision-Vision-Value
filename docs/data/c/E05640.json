@@ -29,8 +29,7 @@
     "text": "自らの職業的実践を通じ、コンピュータサイエンスの諸分野を発展させ、それによって人類の未来に貢献する",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "speed"
+     "society"
     ]
    },
    {
@@ -41,56 +40,52 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHQM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 12713000.0,
    "pos": 98,
-   "n": 595,
+   "n": 596,
    "top": 2,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 7.8,
    "pos": 64,
-   "n": 597,
+   "n": 598,
    "top": 36,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 8.4,
    "pos": 23,
-   "n": 425,
+   "n": 427,
    "top": 77,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 377,
+   "n": 378,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
    "value": 32.5,
    "pos": 38,
-   "n": 604,
+   "n": 605,
    "top": 62,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
    "facts": []
   }
  }

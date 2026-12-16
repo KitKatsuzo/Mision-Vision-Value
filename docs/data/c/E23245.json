@@ -29,29 +29,29 @@
     "text": "情報と技術で、新しい価値、サービスを創造・提供し、社会の発展に貢献します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "エレクトロニクスの情報プラットフォーマー",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "ステークホルダーの人権、個性、人格及び多様性を尊重します。",
     "kind": "行動指針",
     "themes": [
-     "diverse"
+     "diverse",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ4V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7481686.0,
@@ -86,27 +86,10 @@
    "pos": 83,
    "n": 296,
    "top": 17,
-   "avg": 22.9
+   "avg": 23.0
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "57.9%",
-     "avg": "22.9%",
-     "pos": 83,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []
@@ -139,6 +122,10 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

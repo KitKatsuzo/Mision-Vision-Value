@@ -27,68 +27,48 @@
     "text": "インターネットを活用し 健康と生活の質を向上させることにより 笑顔を増やします。",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYS4",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5317000.0,
    "pos": 13,
-   "n": 595,
+   "n": 596,
    "top": 87,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.5,
    "pos": 42,
-   "n": 597,
+   "n": 598,
    "top": 58,
    "avg": 6.3
   },
   "growth": {
    "value": 79.7,
    "pos": 67,
-   "n": 604,
+   "n": 605,
    "top": 33,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "5.5年",
-     "avg": "6.3年",
-     "pos": 42,
-     "n": 597,
-     "src": "有価証券報告書",
-     "at": "2026-05-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "532万円",
-     "avg": "655万円",
-     "pos": 13,
-     "n": 595,
-     "src": "有価証券報告書",
-     "at": "2026-05-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

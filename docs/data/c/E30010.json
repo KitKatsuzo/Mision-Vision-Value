@@ -28,107 +28,56 @@
    {
     "text": "世の中の情報通信産業革命に貢献します。",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "地球の一員として多様な社会と共に創る未来のビジョン",
-    "kind": "ビジョン",
     "themes": [
-     "diverse",
      "society"
     ]
-   },
-   {
-    "text": "人材育成",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "組織サーベイ",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV85",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5581000.0,
    "pos": 21,
-   "n": 595,
+   "n": 596,
    "top": 79,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 8.1,
    "pos": 66,
-   "n": 597,
+   "n": 598,
    "top": 34,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 12.1,
-   "pos": 40,
-   "n": 425,
-   "top": 60,
+   "pos": 41,
+   "n": 427,
+   "top": 59,
    "avg": 14.3
   },
   "male_leave": {
    "value": 36.4,
    "pos": 10,
-   "n": 377,
+   "n": 378,
    "top": 90,
    "avg": 85.7
   },
   "growth": {
    "value": 115.5,
    "pos": 78,
-   "n": 604,
+   "n": 605,
    "top": 22,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
  "check": {
-  "diverse": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "12.1%",
-     "avg": "14.3%",
-     "pos": 40,
-     "n": 425,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "36.4%",
-     "avg": "85.7%",
-     "pos": 10,
-     "n": 377,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
-  },
   "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
    "v": "none",
    "facts": []
   }

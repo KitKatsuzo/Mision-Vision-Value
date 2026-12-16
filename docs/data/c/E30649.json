@@ -28,7 +28,9 @@
    {
     "text": "夢現 －夢を現実に－",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "不動産に新たな価値を創造し、すべての人の豊かな暮らしと夢に挑戦する",
@@ -40,67 +42,71 @@
    },
    {
     "text": "速さを追求",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
    },
    {
     "text": "あくなき挑戦",
-    "kind": "ミッション",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "多様な連携",
-    "kind": "ミッション",
+    "kind": "行動指針",
     "themes": [
-     "diverse"
+     "diverse",
+     "team"
     ]
    },
    {
     "text": "先を見通す",
-    "kind": "ミッション",
+    "kind": "行動指針",
     "themes": []
    },
    {
     "text": "貫く責任",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "不動産事業を通じた持続可能な経済価値・社会価値の創造",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT1L",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7487000.0,
-   "pos": 57,
+   "pos": 56,
    "n": 128,
-   "top": 43,
-   "avg": 7087512.5
+   "top": 44,
+   "avg": 7135000.0
   },
   "tenure": {
    "value": 3.4,
-   "pos": 14,
+   "pos": 13,
    "n": 129,
-   "top": 86,
+   "top": 87,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 4.7,
    "pos": 13,
-   "n": 86,
+   "n": 87,
    "top": 87,
    "avg": 11.8
   },
@@ -141,6 +147,10 @@
    "v": "none",
    "facts": []
   },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
   "diverse": {
    "v": "mixed",
    "facts": [
@@ -151,7 +161,7 @@
      "val": "4.7%",
      "avg": "11.8%",
      "pos": 13,
-     "n": 86,
+     "n": 87,
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": -1
@@ -169,6 +179,14 @@
      "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -29,66 +29,89 @@
     "text": "著作物の健全なる創造サイクルの実現",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
     "text": "MORE CONTENT FOR MORE PEOPLE!",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "成長と可能性",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "私たちを育んでくれた環境を感謝でき、敬意を持って自ら動く",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y71R",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6109000.0,
    "pos": 35,
-   "n": 595,
+   "n": 596,
    "top": 65,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 6.4,
    "pos": 51,
-   "n": 597,
+   "n": 598,
    "top": 49,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 34.0,
    "pos": 91,
-   "n": 425,
+   "n": 427,
    "top": 9,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 377,
+   "n": 378,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
    "value": 3.6,
    "pos": 16,
-   "n": 604,
+   "n": 605,
    "top": 84,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -97,18 +120,14 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "3.6%",
-     "avg": "45%",
+     "avg": "44.9%",
      "pos": 16,
-     "n": 604,
+     "n": 605,
      "src": "有価証券報告書",
      "at": "2026-02-28",
      "good": -1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

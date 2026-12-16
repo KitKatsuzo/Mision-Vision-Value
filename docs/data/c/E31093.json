@@ -26,52 +26,122 @@
    {
     "text": "つくる人を増やす",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
     "text": "面白法人",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
    },
    {
     "text": "何をするかより誰とするか",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "diverse"
+    ]
    },
    {
-    "text": "サイコロ給",
-    "kind": "経営理念",
-    "themes": []
+    "text": "仕事場が楽しい",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTE7",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6652000.0,
    "pos": 54,
-   "n": 595,
+   "n": 596,
    "top": 46,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 7.5,
    "pos": 61,
-   "n": 597,
+   "n": 598,
    "top": 39,
    "avg": 6.3
   },
   "growth": {
    "value": 59.9,
    "pos": 59,
-   "n": 604,
+   "n": 605,
    "top": 41,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "59.9%",
+     "avg": "44.9%",
+     "pos": 59,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.5年",
+     "avg": "6.3年",
+     "pos": 61,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "665万円",
+     "avg": "655万円",
+     "pos": 54,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

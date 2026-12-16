@@ -26,55 +26,42 @@
  "mvv": {
   "words": [
    {
-    "text": "未来の可能性を解き放つ (The vision to unlock possibilities)",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "“安心・安全・健康”であふれる未来へ",
     "kind": "パーパス",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "健康応援企業",
+    "text": "未来の可能性を解き放つ",
     "kind": "ビジョン",
     "themes": [
-     "care"
+     "challenge"
     ]
    },
    {
     "text": "ウェルビーイング応援企業",
     "kind": "ビジョン",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
     "text": "日本の介護を変える。そして、日本の未来を創る。",
     "kind": "パーパス",
     "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "未来の介護",
-    "kind": "パーパス",
-    "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC6Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 12595575.0,
@@ -117,32 +104,24 @@
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "match",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "12.5年",
-     "avg": "6.4年",
-     "pos": 77,
-     "n": 14,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-91.5%",
+     "avg": "50.2%",
+     "pos": 0,
+     "n": 12,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,260万円",
-     "avg": "836万円",
-     "pos": 85,
-     "n": 14,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
+     "good": -1
     }
    ]
   }

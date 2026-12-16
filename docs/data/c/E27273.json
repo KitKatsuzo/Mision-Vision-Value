@@ -30,7 +30,7 @@
  "mvv": {
   "words": [
    {
-    "text": "社会になくてはならない存在",
+    "text": "我々は、「社会になくてはならない存在」でありつづけます。",
     "kind": "ビジョン",
     "themes": [
      "society"
@@ -38,14 +38,28 @@
    },
    {
     "text": "人と地球がよろこぶ住まい",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "快適空間の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "退屈しない人生の提案",
     "kind": "経営理念",
     "themes": []
    },
    {
-    "text": "お客様満足の向上",
-    "kind": "経営理念",
+    "text": "エコ＆セーフティ",
+    "kind": "バリュー",
     "themes": [
-     "sincere"
+     "society"
     ]
    },
    {
@@ -54,24 +68,14 @@
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "経営指針（Mission）",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "事業コンセプト（Value）",
-    "kind": "行動指針",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGLY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6600371.0,
@@ -113,6 +117,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-1.2%",
+     "avg": "27.6%",
+     "pos": 9,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   },
   "sincere": {
    "v": "hard",

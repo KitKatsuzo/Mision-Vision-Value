@@ -24,27 +24,55 @@
  "mvv": {
   "words": [
    {
-    "text": "経営信条",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "経営指針",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "進化と向上",
+    "text": "我等、人間の使命である進化と向上を企業経営を通じて具現し、社会に貢献する",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "一、誠意を込めつくして対応しよう",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "一、創意に満ちあふれた商品にしよう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "一、熱意を燃し続けて成果をみよう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "技術立社",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "体力をつけ、小なりといえども洗練された会社になる。",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "ヨコタＤＮＡ",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YETX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6986000.0,
@@ -65,8 +93,34 @@
    "pos": 63,
    "n": 209,
    "top": 37,
-   "avg": 27.1
+   "avg": 26.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "33.7%",
+     "avg": "26.9%",
+     "pos": 63,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

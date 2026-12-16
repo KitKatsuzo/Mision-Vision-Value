@@ -33,31 +33,74 @@
     "text": "より多くの人々が幸せに暮らせる住環境を創造し、豊かな社会作りに貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "誰もがあたり前に家を買える社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "良質で安全、安価な住宅を供給して社会に貢献する",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "時代の変革をいち早く読み、素早く対応できる企業集団",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "人生100年時代、持続可能な社会の創造へ",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "より多くの人々が長く安心して活き活きと暮らせる住環境の実現を目指します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "個人の人権、多様な価値観を尊重する",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "誠実かつ公正な企業活動を遂行します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YID4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7651000.0,
    "pos": 61,
    "n": 128,
    "top": 39,
-   "avg": 7087512.5
+   "avg": 7135000.0
   },
   "tenure": {
    "value": 4.9,
@@ -68,9 +111,9 @@
   },
   "female_mgr": {
    "value": 4.2,
-   "pos": 11,
-   "n": 86,
-   "top": 89,
+   "pos": 10,
+   "n": 87,
+   "top": 90,
    "avg": 11.8
   },
   "male_leave": {
@@ -89,6 +132,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -106,38 +157,38 @@
     }
    ]
   },
-  "care": {
-   "v": "match",
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "4.9年",
-     "avg": "6.3年",
-     "pos": 34,
-     "n": 129,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.2%",
+     "avg": "11.8%",
+     "pos": 10,
+     "n": 87,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 0
+     "good": -1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "765万円",
-     "avg": "709万円",
-     "pos": 61,
-     "n": 128,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "33.3%",
+     "avg": "71.4%",
+     "pos": 16,
+     "n": 78,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
+     "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

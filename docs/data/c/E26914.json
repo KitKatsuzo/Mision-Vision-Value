@@ -26,43 +26,48 @@
  "mvv": {
   "words": [
    {
+    "text": "紙の可能性を追求し、多様な機能材との新結合を図ると同時に、環境との調和を目指した商品・サービスの提供を通じて、人類・社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "超品質の実現",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "顧客に最適な機能を提供し、環境にやさしく、便利で快適な生活と文化を創造する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "道徳経済合一",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "阿波製紙は、謙虚に学びつづけ、助け合い、自ら変化にチャレンジしていく人財を求める",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "grow"
+     "sincere"
     ]
    },
    {
-    "text": "何のために働いているのか",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "将来のありたい姿",
-    "kind": "パーパス",
-    "themes": []
+    "text": "阿波製紙は、謙虚に学びつづけ、助け合い、自ら変化にチャレンジしていく人財を求める",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL59",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5226285.0,
@@ -101,6 +106,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -118,8 +127,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "grow": {

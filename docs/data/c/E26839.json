@@ -26,25 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "日本一親身な人材サービスカンパニー",
-    "kind": "ミッション",
+    "text": "すべての人に働くよろこびを",
+    "kind": "経営理念",
     "themes": [
-     "grow"
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "日本一親身な人材サービスカンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHI9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5297000.0,
-   "pos": 32,
+   "pos": 31,
    "n": 547,
-   "top": 68,
+   "top": 69,
    "avg": 5883000.0
   },
   "tenure": {
@@ -59,26 +68,63 @@
    "pos": 38,
    "n": 444,
    "top": 62,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 77.3,
-   "pos": 53,
+   "pos": 54,
    "n": 407,
-   "top": 47,
+   "top": 46,
    "avg": 75.0
   },
   "growth": {
    "value": 3.6,
    "pos": 15,
-   "n": 555,
+   "n": 554,
    "top": 85,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.4年",
+     "avg": "6.5年",
+     "pos": 29,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "530万円",
+     "avg": "588万円",
+     "pos": 31,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

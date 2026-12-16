@@ -21,13 +21,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "クライアント（お客様）と建築家と建設会社が共有する高度なプラットホームを構築し、新しいスタイルのサプライチェーン・マネジ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Y7A6",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 4557000.0,
@@ -46,10 +55,19 @@
   "growth": {
    "value": -10.6,
    "pos": 10,
-   "n": 555,
+   "n": 554,
    "top": 90,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

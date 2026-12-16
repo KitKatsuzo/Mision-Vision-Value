@@ -29,23 +29,31 @@
     "text": "美を創造し、演出する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "sincere"
     ]
    },
    {
     "text": "美しさを共に奏でる",
     "kind": "ビジョン",
     "themes": [
+     "sincere",
      "team"
+    ]
+   },
+   {
+    "text": "シーボン サステナビリティ宣言",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIUO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 4474448.0,
@@ -84,25 +92,16 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "1.2%",
-     "avg": "18%",
-     "pos": 19,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

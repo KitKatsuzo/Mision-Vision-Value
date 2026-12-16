@@ -73,7 +73,7 @@
    "pos": 84,
    "n": 265,
    "top": 16,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": 4.5,
@@ -84,10 +84,6 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -104,6 +100,10 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -29,72 +29,54 @@
     "text": "価値ある技術創造で社会を豊かにする",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTNK",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6067000.0,
    "pos": 33,
-   "n": 595,
+   "n": 596,
    "top": 67,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 8.0,
    "pos": 66,
-   "n": 597,
+   "n": 598,
    "top": 34,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 18.5,
-   "pos": 65,
-   "n": 425,
-   "top": 35,
+   "pos": 66,
+   "n": 427,
+   "top": 34,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 377,
+   "n": 378,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
    "value": 23.0,
-   "pos": 31,
-   "n": 604,
-   "top": 69,
-   "avg": 45.0
+   "pos": 30,
+   "n": 605,
+   "top": 70,
+   "avg": 44.9
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "23%",
-     "avg": "45%",
-     "pos": 31,
-     "n": 604,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

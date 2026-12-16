@@ -27,25 +27,32 @@
     "text": "バイオで価値を創造する－こども・家族・社会をつつむケアを目指して－",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "こどもの力になること、こどもが力になれること",
+    "kind": "ビジョン",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "バイオで価値を創造する〜こども・家族・社会をつつむケアを目指して〜",
-    "kind": "経営理念",
+    "text": "病気に苦しむ患者様、特に病気のこどもたちに、早期に新たな治療薬・治療法を提供し、みんなが幸せに明るく暮らすことができる社",
+    "kind": "ミッション",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YMXX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 9168000.0,
@@ -70,26 +77,38 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "319.9%",
-     "avg": "25.1%",
-     "pos": 95,
-     "n": 63,
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.6年",
+     "avg": "9.6年",
+     "pos": 29,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "917万円",
+     "avg": "829万円",
+     "pos": 68,
+     "n": 81,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

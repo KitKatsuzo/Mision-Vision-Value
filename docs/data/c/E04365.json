@@ -23,13 +23,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "公正（フェア）さと透明性と説明責任",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XCUO",
   "end": "2025-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5389666.0,
@@ -50,15 +58,20 @@
    "pos": 97,
    "n": 444,
    "top": 3,
-   "avg": 18.6
+   "avg": 18.8
   },
   "growth": {
    "value": 2034.0,
    "pos": 99,
-   "n": 555,
+   "n": 554,
    "top": 1,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

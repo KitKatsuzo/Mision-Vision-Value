@@ -29,67 +29,78 @@
     "text": "お客様とともに未来を創造し、ＩＴで夢のある社会づくりに貢献します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＩＴ事業を通じて社会課題の解決に取り組み、夢のある未来の創造に貢献する企業",
+    "kind": "ビジョン",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "持続的に成長可能な経営基盤の構築",
-    "kind": "ビジョン",
+    "text": "Keep On Changing ～事業を通じて社会課題を解決し、変革し続ける～",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "challenge",
+     "society"
     ]
-   },
-   {
-    "text": "倫理綱領",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEL6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6887000.0,
-   "pos": 61,
-   "n": 595,
-   "top": 39,
-   "avg": 6547000.0
+   "pos": 60,
+   "n": 596,
+   "top": 40,
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 19.4,
    "pos": 98,
-   "n": 597,
+   "n": 598,
    "top": 2,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 11.2,
    "pos": 35,
-   "n": 425,
+   "n": 427,
    "top": 65,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 377,
+   "n": 378,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
    "value": 35.1,
-   "pos": 41,
-   "n": 604,
-   "top": 59,
-   "avg": 45.0
+   "pos": 42,
+   "n": 605,
+   "top": 58,
+   "avg": 44.9
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -98,22 +109,14 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "35.1%",
-     "avg": "45%",
-     "pos": 41,
-     "n": 604,
+     "avg": "44.9%",
+     "pos": 42,
+     "n": 605,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

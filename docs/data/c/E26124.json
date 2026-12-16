@@ -29,6 +29,7 @@
     "text": "技術を磨き 産業を支え 未来を拓く",
     "kind": "経営理念",
     "themes": [
+     "challenge",
      "society"
     ]
    },
@@ -36,26 +37,46 @@
     "text": "安全最優先",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "care"
     ]
    },
    {
-    "text": "人をつなぐＪＭ",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "Win-Win-Win(トリプルウィン)",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "人をつなぐ",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "環境をつなぐ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Work by ３G（トリプルジェネレーション）",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHDN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6374052.0,
@@ -66,9 +87,9 @@
   },
   "tenure": {
    "value": 7.2,
-   "pos": 57,
+   "pos": 56,
    "n": 550,
-   "top": 43,
+   "top": 44,
    "avg": 6.5
   },
   "female_mgr": {
@@ -76,31 +97,102 @@
    "pos": 31,
    "n": 444,
    "top": 69,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 46.2,
-   "pos": 20,
+   "pos": 21,
    "n": 407,
-   "top": 80,
+   "top": 79,
    "avg": 75.0
   },
   "growth": {
    "value": 52.6,
    "pos": 57,
-   "n": 555,
+   "n": 554,
    "top": 43,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "52.6%",
+     "avg": "42.1%",
+     "pos": 57,
+     "n": 554,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.2年",
+     "avg": "6.5年",
+     "pos": 56,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "637万円",
+     "avg": "588万円",
+     "pos": 61,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.9%",
+     "avg": "18.8%",
+     "pos": 31,
+     "n": 444,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "46.2%",
+     "avg": "75%",
+     "pos": 21,
+     "n": 407,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

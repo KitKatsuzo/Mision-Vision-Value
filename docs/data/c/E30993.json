@@ -29,56 +29,66 @@
     "text": "人にやさしいシステムの提供で社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
+   },
+   {
+    "text": "人事労務領域総合サービスの提供",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL5Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5446000.0,
    "pos": 16,
-   "n": 595,
+   "n": 596,
    "top": 84,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 6.7,
    "pos": 54,
-   "n": 597,
+   "n": 598,
    "top": 46,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 22.2,
    "pos": 73,
-   "n": 425,
+   "n": 427,
    "top": 27,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 377,
+   "n": 378,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
    "value": 18.7,
    "pos": 27,
-   "n": 604,
+   "n": 605,
    "top": 73,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

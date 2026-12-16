@@ -27,28 +27,60 @@
   "words": [
    {
     "text": "美しくを、変えていく。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "日本発のグローバルブランド・カンパニー",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "志をカタチに",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "オリジナリティの追求",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "チャンスは自ら",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客さまファースト",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "共に創る",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
      "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSSJ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 4698000.0,
@@ -87,6 +119,31 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-57.9%",
+     "avg": "20.1%",
+     "pos": 2,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []

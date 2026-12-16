@@ -26,16 +26,11 @@
  "mvv": {
   "words": [
    {
-    "text": "ＴＯＫＡＩ－ＷＡＹ",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "お客様の暮らしのために。地域とともに、地球とともに、成長・発展し続けます。",
     "kind": "経営理念",
     "themes": [
-     "grow",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -49,16 +44,55 @@
     "text": "全国展開から世界への持続的な歩みを通してお客様の求める商品サービスをワンストップで提供する。",
     "kind": "ビジョン",
     "themes": [
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "ずっと、あなたとともに笑顔と感動を。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "身近なパートナーとして、大切にするのはコミュニケーション。",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安心・安全を第一に、常に感謝の心と、最善のサービスをお届けします。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域と共に未来につなぐ成長を。",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "私たちは、自由な発想とチャレンジで、暮らしに、社会に、笑顔を広げていきます。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFV5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6950962.0,
@@ -93,16 +127,16 @@
    "pos": 34,
    "n": 296,
    "top": 66,
-   "avg": 22.9
+   "avg": 23.0
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {
@@ -113,7 +147,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "16.2%",
-     "avg": "22.9%",
+     "avg": "23%",
      "pos": 34,
      "n": 296,
      "src": "有価証券報告書",
@@ -122,8 +156,12 @@
     }
    ]
   },
-  "sincere": {
+  "team": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

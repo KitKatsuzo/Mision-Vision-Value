@@ -31,38 +31,33 @@
   "words": [
    {
     "text": "感受性のスイッチを全開にする",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "ブランドひとつひとつの異なる個性を生かして、世界中の人々の人生を彩る企業グループ",
     "kind": "ビジョン",
     "themes": [
+     "society",
      "diverse"
     ]
    },
    {
-    "text": "再挑戦と成長基盤確立の3年間",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
-   },
-   {
     "text": "ポーラ・オルビスグループ健康経営宣言",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSDL",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7662268.0,
@@ -101,6 +96,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-4.7%",
+     "avg": "18%",
+     "pos": 11,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "diverse": {
    "v": "match",
    "facts": [
@@ -129,27 +145,6 @@
      "good": 0
     }
    ]
-  },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-4.7%",
-     "avg": "18%",
-     "pos": 11,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   },
   "care": {
    "v": "mixed",

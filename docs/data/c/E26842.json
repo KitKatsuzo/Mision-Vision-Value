@@ -26,22 +26,58 @@
  "mvv": {
   "words": [
    {
-    "text": "生販直結モデル",
+    "text": "日本の食のあるべき姿を追求する",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "生販直結モデル",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "MVV（ミッション・ビジョン・バリュー）・感情移入文化の再点火",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "フードクリエイター育成",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "連鎖型カンパニー制",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "個が輝く組織＆多様なキャリア",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLZQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5249000.0,
@@ -69,7 +105,7 @@
    "pos": 84,
    "n": 265,
    "top": 16,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": 172.8,
@@ -79,5 +115,72 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "172.8%",
+     "avg": "33.5%",
+     "pos": 95,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "60.7%",
+     "avg": "12.5%",
+     "pos": 99,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "73.3%",
+     "pos": 84,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

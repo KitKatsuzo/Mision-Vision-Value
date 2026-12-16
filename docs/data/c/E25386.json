@@ -25,9 +25,51 @@
  "mvv": {
   "words": [
    {
+    "text": "誰よりも先に新しいものを生み出す",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "いつも先の時代を見つめる",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "柔軟で斬新な考えを持ち続ける",
     "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会に必要とされ続ける存在価値の追求",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人の記憶に残る独特で面白い企業",
+    "kind": "パーパス",
     "themes": []
+   },
+   {
+    "text": "新しいもの世にないものに執着",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "見えないものを追い求める",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "真のグローバル企業",
@@ -35,12 +77,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ3G",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6937000.0,
@@ -71,5 +113,27 @@
    "avg": 20.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.8%",
+     "avg": "20.1%",
+     "pos": 51,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

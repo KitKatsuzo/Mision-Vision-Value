@@ -32,37 +32,59 @@
    {
     "text": "百術不及一誠",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "独立独歩",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "進取の気性",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "誠心誠意",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "自ら考え、自ら行動する",
     "kind": "行動指針",
     "themes": [
-     "speed"
+     "challenge"
+    ]
+   },
+   {
+    "text": "未来を見据え、新たなチャレンジを行う",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "思い切って一歩を踏み出す",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCMX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 8987000.0,
@@ -101,9 +123,26 @@
   }
  },
  "check": {
-  "speed": {
+  "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9%",
+     "avg": "30.7%",
+     "pos": 19,
+     "n": 33,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

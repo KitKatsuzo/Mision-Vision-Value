@@ -32,56 +32,107 @@
    {
     "text": "Wow the World!(すべての人々に感動を)",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Wow the World！（すべての人に感動を）",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Keep on Trying（果敢に挑戦を）",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Stay Positive（常に前向きな姿勢で）",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Unite as One（団結して更なる高みへ）",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YSP4",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6212000.0,
    "pos": 38,
-   "n": 595,
+   "n": 596,
    "top": 62,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 6.0,
    "pos": 46,
-   "n": 597,
+   "n": 598,
    "top": 54,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 10.8,
    "pos": 33,
-   "n": 425,
+   "n": 427,
    "top": 67,
    "avg": 14.3
   },
   "male_leave": {
    "value": 150.0,
    "pos": 100,
-   "n": 377,
+   "n": 378,
    "top": 1,
    "avg": 85.7
   },
   "growth": {
    "value": -51.5,
    "pos": 2,
-   "n": 604,
+   "n": 605,
    "top": 98,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-51.5%",
+     "avg": "44.9%",
+     "pos": 2,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

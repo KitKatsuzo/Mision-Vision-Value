@@ -28,51 +28,175 @@
    {
     "text": "世界の才能と、感動をつなぐ、クリエイティブプラットフォーマーへ",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "グローバル・メディアミックス with Technology",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "IPのLTV（Life Time Value）最大化",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自由で多様な価値観の尊重",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "働きやすい環境づくりと自律的なキャリア選択の実現",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "従業員エンゲージメントの向上",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGF5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 8715000.0,
-   "pos": 89,
-   "n": 595,
-   "top": 11,
-   "avg": 6547000.0
+   "pos": 88,
+   "n": 596,
+   "top": 12,
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 4.8,
    "pos": 36,
-   "n": 597,
+   "n": 598,
    "top": 64,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 28.7,
    "pos": 84,
-   "n": 425,
+   "n": 427,
    "top": 16,
    "avg": 14.3
   },
   "male_leave": {
    "value": 56.8,
    "pos": 18,
-   "n": 377,
+   "n": 378,
    "top": 82,
    "avg": 85.7
   },
   "growth": {
    "value": 27.9,
    "pos": 34,
-   "n": 604,
+   "n": 605,
    "top": 66,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27.9%",
+     "avg": "44.9%",
+     "pos": 34,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "28.7%",
+     "avg": "14.3%",
+     "pos": 84,
+     "n": 427,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "56.8%",
+     "avg": "85.7%",
+     "pos": 18,
+     "n": 378,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.8年",
+     "avg": "6.3年",
+     "pos": 36,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "872万円",
+     "avg": "655万円",
+     "pos": 88,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

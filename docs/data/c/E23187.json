@@ -26,19 +26,54 @@
  "mvv": {
   "words": [
    {
-    "text": "東北を幸せと希望の産地にする",
+    "text": "一人ひとりの情熱と知恵と挑戦で、東北を幸せと希望の産地にします。",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "challenge",
+     "society"
     ]
+   },
+   {
+    "text": "東北に誇りを持つ。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "東北で暮らすことが憧れになる。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域のいちばんのファンとして、サポーターとして、いつだって同じ目線に立ちながら。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界のどこよりも幸せと希望が実る、東北の未来のために、いま。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "行動規範＜Future７＞",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEQ9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6886000.0,
@@ -77,34 +112,30 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
+  "challenge": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "22.25年",
-     "avg": "16.7年",
-     "pos": 91,
-     "n": 82,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.7%",
+     "avg": "53.7%",
+     "pos": 1,
+     "n": 83,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "689万円",
-     "avg": "726万円",
-     "pos": 37,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
+     "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

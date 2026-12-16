@@ -33,15 +33,22 @@
     ]
    },
    {
-    "text": "社会デザイン事業",
-    "kind": "ビジョン",
+    "text": "未来デザイン企業",
+    "kind": "その他",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
-    "text": "社会が発展すればするほど、自然資本と人間関係資本が増加する、持続可能社会の実現",
-    "kind": "経営理念",
+    "text": "統合サステナビリティ・ソリューション企業",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "豊かな関係性が価値となる持続可能社会の実現",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
@@ -54,24 +61,31 @@
     ]
    },
    {
-    "text": "AMITA信頼５原則",
+    "text": "Our Mission",
     "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "AMITA信頼５原則",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "凡人集まりて非凡を成す",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRZ8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6167000.0,
@@ -92,7 +106,7 @@
    "pos": 81,
    "n": 444,
    "top": 19,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -104,9 +118,9 @@
   "growth": {
    "value": -5.7,
    "pos": 11,
-   "n": 555,
+   "n": 554,
    "top": 89,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
  "check": {
@@ -114,7 +128,28 @@
    "v": "none",
    "facts": []
   },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-5.7%",
+     "avg": "42.1%",
+     "pos": 11,
+     "n": 554,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

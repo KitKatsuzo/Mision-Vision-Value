@@ -26,17 +26,50 @@
  "mvv": {
   "words": [
    {
+    "text": "びっくりするほど良い商品で、世界のQOLを１％上げる",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "日本を代表する次世代のグローバルメーカーになる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "一生使い続けるモノづくり",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "創造性や独創性を大切にする人間成長企業",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "共存共栄",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5VV",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7224671.0,
@@ -74,5 +107,68 @@
    "avg": 18.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.9%",
+     "avg": "18%",
+     "pos": 50,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "20%",
+     "avg": "6.3%",
+     "pos": 89,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "75%",
+     "avg": "85.3%",
+     "pos": 34,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

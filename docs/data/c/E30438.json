@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "基盤の構築",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "社員の幸福と繁栄を願い、人・社会・地球を大切にする企業を実現します。",
     "kind": "経営理念",
     "themes": [
@@ -39,17 +34,66 @@
     ]
    },
    {
-    "text": "DNC-Way",
-    "kind": "行動指針",
-    "themes": []
+    "text": "感動創造企業を目指し、技術開発と革新的なものづくりにチャレンジします。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "企業倫理の徹底を図り、地域から信頼される企業を築きます。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "樹脂で新たな価値を生み出しサステナブルな社会を実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "社員一人ひとりがサステナブルな社会の実現を自分事として捉え、担当業務と一体化し、課題解決に取り組みます。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "ものづくり力を駆使し、創造と変革を起こし、社会課題の解決に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "社員一人ひとりが主役となれる",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "ものづくりから向かうはひとづくり",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCYY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5938000.0,
@@ -120,6 +164,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42%",
+     "avg": "18%",
+     "pos": 87,
+     "n": 200,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.6%",
+     "avg": "6.3%",
+     "pos": 30,
+     "n": 177,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "72.9%",
+     "avg": "85.3%",
+     "pos": 30,
+     "n": 171,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

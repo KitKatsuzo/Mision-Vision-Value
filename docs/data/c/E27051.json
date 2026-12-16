@@ -26,27 +26,55 @@
  "mvv": {
   "words": [
    {
+    "text": "企業は社員と社会に対し、夢を与え続けること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "やる気こそ会社発展の原動力",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "４つのシンカ",
-    "kind": "バリュー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "進む価値",
+    "kind": "ビジョン",
     "themes": []
    },
    {
-    "text": "実績に対し、適切な利益配分がされなくてはならない",
-    "kind": "経営理念",
+    "text": "知識を深める価値",
+    "kind": "ビジョン",
     "themes": []
+   },
+   {
+    "text": "真実の価値",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "新しい価値",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHC7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5934401.0,
@@ -74,7 +102,7 @@
    "pos": 84,
    "n": 265,
    "top": 16,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": 19.5,
@@ -84,5 +112,31 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "19.5%",
+     "avg": "33.5%",
+     "pos": 39,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

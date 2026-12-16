@@ -27,23 +27,27 @@
   "words": [
    {
     "text": "美容業界を変える",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "美容業界に新しい価値を創造し、サロンビジネスの繁栄に貢献する",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YS74",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6199000.0,
@@ -78,7 +82,7 @@
    "pos": 85,
    "n": 296,
    "top": 15,
-   "avg": 22.9
+   "avg": 23.0
   }
  },
  "check": {
@@ -90,7 +94,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "63.2%",
-     "avg": "22.9%",
+     "avg": "23%",
      "pos": 85,
      "n": 296,
      "src": "有価証券報告書",
@@ -98,6 +102,14 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

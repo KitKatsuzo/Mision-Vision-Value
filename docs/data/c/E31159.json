@@ -26,11 +26,19 @@
  "mvv": {
   "words": [
    {
+    "text": "真の顧客起点を絶対の価値観とし、経営構造の変革に挑み続ける",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   },
+   {
     "text": "お客さまの豊かで健康的な食生活",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "sincere"
+     "sincere",
+     "society"
     ]
    },
    {
@@ -39,14 +47,28 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "時代に適応する企業",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "家族に誇れる仕事をするため",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y585",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6000000.0,
@@ -74,7 +96,7 @@
    "pos": 84,
    "n": 265,
    "top": 16,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": 34.7,
@@ -85,6 +107,31 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.7%",
+     "avg": "33.5%",
+     "pos": 52,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "mixed",
    "facts": [
@@ -113,14 +160,6 @@
      "good": 1
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

@@ -30,39 +30,68 @@
  "mvv": {
   "words": [
    {
-    "text": "教育ＩＣＴ",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "企業・自治体ＤＸ",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "ＦＡロボット",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "人と社会",
+    "text": "グローバルな「人と社会」に貢献する",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "映像＆ＩＴ事業",
-    "kind": "経営理念",
-    "themes": []
+    "text": "映像＆ＩＴとロボティクスが生み出す、人と技術が共に生きる未来",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人々が安心して学び、働き、そして暮らしていける、持続可能な社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "コンプライアンスの徹底",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客満足に徹すること",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "公正かつ透明な事業活動を行うこと",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ベンチャー企業の機動力と大手企業の力強さを兼ね備えた",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "個人と企業がともに成長する環境と風土づくり",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLV9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5246000.0,
@@ -102,6 +131,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "48.8%",
+     "avg": "20.1%",
+     "pos": 88,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

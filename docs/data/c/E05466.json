@@ -34,61 +34,154 @@
    {
     "text": "Speciality for Customer",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "世界で最も優れた固定資産管理ソリューションを提供する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "１人ひとりのSpecialityが輝く",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "情報システム＆サービスの特定領域で、プロフェッショナルとして最強のSpeciality（専門性）をグローバル市場で展開す",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "より多くの顧客の企業力・競争力向上に貢献し、グローバル高度情報化社会の普及発展に参画し、企業の社会的責任を果たしていく。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "組織として高い透明性、ルール性、統治性があり、その活動は徹底した基本をベースに、常に独創性があり、自己責任であり、かつ迅",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD0F",
   "end": "2026-03-31"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6795947.0,
    "pos": 58,
-   "n": 595,
+   "n": 596,
    "top": 42,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 8.2,
    "pos": 67,
-   "n": 597,
+   "n": 598,
    "top": 33,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 12.2,
    "pos": 41,
-   "n": 425,
+   "n": 427,
    "top": 59,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 377,
+   "n": 378,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
    "value": 25.2,
    "pos": 32,
-   "n": 604,
+   "n": 605,
    "top": 68,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25.2%",
+     "avg": "44.9%",
+     "pos": 32,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "12.2%",
+     "avg": "14.3%",
+     "pos": 41,
+     "n": 427,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.7%",
+     "pos": 79,
+     "n": 378,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

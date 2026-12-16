@@ -26,45 +26,48 @@
  "mvv": {
   "words": [
    {
-    "text": "今日のあたり前",
+    "text": "ENEOSグループ理念",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "明日のあたり前",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "筋肉質な経営体質への転換",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ポートフォリオ再編",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "安全・環境・健康",
     "kind": "バリュー",
     "themes": [
-     "care",
-     "society"
+     "care"
     ]
    },
    {
-    "text": "ENEOSグループ長期ビジョン",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "チェーン上のあらゆる段階における資源の効率的な利用により資源循環を目指す経済の仕組み",
-    "kind": "バリュー",
-    "themes": []
+    "text": "健康経営",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF7I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 11376982.0,
@@ -103,6 +106,27 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7.7%",
+     "avg": "9.7%",
+     "pos": 38,
+     "n": 9,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -132,7 +156,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

@@ -27,23 +27,40 @@
   "words": [
    {
     "text": "PROTECT×CHANGE",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "守るべきものは守り、変えるべきものは変える。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界の環境課題を技術とアイデアで解決し、世界の人々の生活を支える",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "環境を守る。未来を変える。",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU1D",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5964000.0,
@@ -82,6 +99,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "27.8%",
+     "avg": "17.2%",
+     "pos": 66,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

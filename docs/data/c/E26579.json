@@ -36,7 +36,15 @@
     "text": "人生の豊かさの創造～関係するすべての人の人生の豊かさの創造～",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "おもてなしの接客",
+    "kind": "その他",
+    "themes": [
+     "sincere"
     ]
    },
    {
@@ -46,16 +54,16 @@
    },
    {
     "text": "ラグジュアリーをもっと身近に楽しめる文化を作る",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJSY",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 4229000.0,
@@ -83,7 +91,7 @@
    "pos": 21,
    "n": 265,
    "top": 79,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": -39.3,
@@ -98,22 +106,9 @@
    "v": "hard",
    "facts": []
   },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-39.3%",
-     "avg": "33.5%",
-     "pos": 2,
-     "n": 313,
-     "src": "有価証券報告書",
-     "at": "2026-08-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

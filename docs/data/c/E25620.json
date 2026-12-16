@@ -25,43 +25,68 @@
    {
     "text": "Making the Image Intelligent",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "現実世界の問題を解決し、ステークホルダーに価値をもたらす革新的な製品とサービスの創造",
-    "kind": "パーパス",
+    "text": "Diversity & Inclusion",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "事業活動を通じた持続可能な社会の実現",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人的資本のアライメントと充実",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "挑戦する風土の醸成",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGPD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 8845000.0,
-   "pos": 90,
-   "n": 595,
-   "top": 10,
-   "avg": 6547000.0
+   "pos": 89,
+   "n": 596,
+   "top": 11,
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 6.0,
    "pos": 46,
-   "n": 597,
+   "n": 598,
    "top": 54,
    "avg": 6.3
   },
   "growth": {
    "value": 45.9,
-   "pos": 51,
-   "n": 604,
-   "top": 49,
-   "avg": 45.0
+   "pos": 52,
+   "n": 605,
+   "top": 48,
+   "avg": 44.9
   }
  },
  "check": {
@@ -73,12 +98,53 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "45.9%",
-     "avg": "45%",
-     "pos": 51,
-     "n": 604,
+     "avg": "44.9%",
+     "pos": 52,
+     "n": 605,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6年",
+     "avg": "6.3年",
+     "pos": 46,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "884万円",
+     "avg": "655万円",
+     "pos": 89,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   }

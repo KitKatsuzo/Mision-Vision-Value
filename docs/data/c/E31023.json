@@ -24,49 +24,74 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "情報・サービスを通じて自動車産業の発展と豊かな社会づくりに貢献する。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "相互繁栄",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XSGJ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5831000.0,
    "pos": 27,
-   "n": 595,
+   "n": 596,
    "top": 73,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.62,
    "pos": 19,
-   "n": 597,
+   "n": 598,
    "top": 81,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 30.8,
    "pos": 88,
-   "n": 425,
+   "n": 427,
    "top": 12,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 377,
+   "n": 378,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
    "value": 59.2,
    "pos": 59,
-   "n": 604,
+   "n": 605,
    "top": 41,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

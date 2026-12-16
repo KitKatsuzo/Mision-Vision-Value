@@ -29,7 +29,8 @@
     "text": "次世代に通用する最高の商品・サービスを提供し、社会に貢献します",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -38,20 +39,28 @@
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "全社員が最高のパフォーマンスを発揮できる環境を整え、継続的な成長を目指します",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFK9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7574000.0,
-   "pos": 75,
+   "pos": 74,
    "n": 208,
-   "top": 25,
+   "top": 26,
    "avg": 6911000.0
   },
   "tenure": {
@@ -73,19 +82,23 @@
    "pos": 1,
    "n": 178,
    "top": 99,
-   "avg": 83.2
+   "avg": 83.3
   },
   "growth": {
    "value": 121.8,
    "pos": 99,
    "n": 209,
    "top": 1,
-   "avg": 27.1
+   "avg": 26.9
   }
  },
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {
@@ -96,9 +109,42 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "121.8%",
-     "avg": "27.1%",
+     "avg": "26.9%",
      "pos": 99,
      "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13年",
+     "avg": "15.6年",
+     "pos": 19,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "757万円",
+     "avg": "691万円",
+     "pos": 74,
+     "n": 208,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1

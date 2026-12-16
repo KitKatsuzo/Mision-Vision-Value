@@ -28,15 +28,18 @@
    {
     "text": "みんなに愛されるクルマ屋さん",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XM1X",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5258000.0,
@@ -64,7 +67,7 @@
    "pos": 45,
    "n": 265,
    "top": 55,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": 123.9,
@@ -74,5 +77,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

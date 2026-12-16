@@ -29,16 +29,25 @@
     "text": "美と健康を通じてすべての人に夢と感動をお届けする",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自立した人をつくり、社会に役立ち貢献できる人を輩出する企業であること",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCJ4",
   "end": "2026-03-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6116000.0,
@@ -77,34 +86,17 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "7.6年",
-     "avg": "16年",
-     "pos": 7,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-20",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "612万円",
-     "avg": "716万円",
-     "pos": 24,
-     "n": 200,
-     "src": "有価証券報告書",
-     "at": "2026-03-20",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

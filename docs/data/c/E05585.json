@@ -28,35 +28,65 @@
    {
     "text": "哀悼と感動のセレモニー",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "儀式を尊厳する形と洗練された心の追求",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "ありがとう",
+    "text": "デスケアを通じて社会貢献する事",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "日本で一番『ありがとう』と言われる葬儀社",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "明瞭な価格体系による葬儀費用の明確化",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "徹底した人財教育によるサービスの向上",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "ドミナント出店による利便性の向上",
+    "kind": "行動指針",
     "themes": []
    },
    {
     "text": "新生ティアグループ",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "倫理コンプライアンス体制を高める施策",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBVP",
   "end": "2025-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5745000.0,
@@ -77,7 +107,7 @@
    "pos": 41,
    "n": 444,
    "top": 59,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -88,11 +118,41 @@
   },
   "growth": {
    "value": 76.7,
-   "pos": 68,
-   "n": 555,
-   "top": 32,
-   "avg": 42.4
+   "pos": 69,
+   "n": 554,
+   "top": 31,
+   "avg": 42.1
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "76.7%",
+     "avg": "42.1%",
+     "pos": 69,
+     "n": 554,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

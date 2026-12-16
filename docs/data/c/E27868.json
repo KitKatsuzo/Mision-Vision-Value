@@ -31,6 +31,14 @@
  "mvv": {
   "words": [
    {
+    "text": "創業企業・循環企業・求道企業",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "持続可能社会実現の一翼を担う",
     "kind": "ミッション",
     "themes": [
@@ -38,27 +46,27 @@
     ]
    },
    {
-    "text": "サーキュラーエコノミーをリードする",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "サーキュラーエコノミー総合プラットフォーム企業になる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "創業企業・循環企業・求道企業",
-    "kind": "経営理念",
-    "themes": []
+    "text": "サーキュラーエコノミーをリードする",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z2QT",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7894000.0,
@@ -97,6 +105,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-22.5%",
+     "avg": "5.3%",
+     "pos": 3,
+     "n": 36,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

@@ -22,20 +22,50 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "個々の価値観（個性）を尊重した人材育成",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "次世代を担う人材の育成に取り組む",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "自律的な学び合いやキャリア形成",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "お互いの個性を認め合い、お互いに尊重し合う",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YF0Z",
   "end": "2026-03-31"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 4696000.0,
    "pos": 6,
    "n": 128,
    "top": 94,
-   "avg": 7087512.5
+   "avg": 7135000.0
   },
   "tenure": {
    "value": 0.0,
@@ -52,5 +82,14 @@
    "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

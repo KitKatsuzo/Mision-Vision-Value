@@ -32,39 +32,45 @@
    {
     "text": "住む論理の追求",
     "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "オーナーの資産価値の最大化",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "持続可能な賃貸経営を。",
-    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "オーナー資産の最大化",
+    "text": "オーナーの資産価値の最大化",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な賃貸経営を。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "エクセレントカンパニーの創造",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTQS",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5268000.0,
    "pos": 18,
    "n": 128,
    "top": 82,
-   "avg": 7087512.5
+   "avg": 7135000.0
   },
   "tenure": {
    "value": 4.4,
@@ -75,9 +81,9 @@
   },
   "female_mgr": {
    "value": 2.7,
-   "pos": 4,
-   "n": 86,
-   "top": 96,
+   "pos": 3,
+   "n": 87,
+   "top": 97,
    "avg": 11.8
   },
   "male_leave": {
@@ -99,6 +105,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.5%",
+     "avg": "44.3%",
+     "pos": 20,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

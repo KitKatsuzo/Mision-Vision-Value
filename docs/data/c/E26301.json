@@ -29,66 +29,71 @@
     "text": "生活者中心の市場の創造",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
     ]
-   },
-   {
-    "text": "＠cosme",
-    "kind": "ビジョン",
-    "themes": []
    },
    {
     "text": "Beautyの世界をアップデートしながら、多くの人を幸せにしよう",
     "kind": "ミッション",
     "themes": [
-     "care"
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3T5",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7052000.0,
    "pos": 66,
-   "n": 595,
+   "n": 596,
    "top": 34,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.0,
    "pos": 38,
-   "n": 597,
+   "n": 598,
    "top": 62,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 52.6,
    "pos": 99,
-   "n": 425,
+   "n": 427,
    "top": 1,
    "avg": 14.3
   },
   "male_leave": {
    "value": 88.0,
    "pos": 53,
-   "n": 377,
+   "n": 378,
    "top": 47,
    "avg": 85.7
   },
   "growth": {
    "value": 137.8,
    "pos": 82,
-   "n": 604,
+   "n": 605,
    "top": 18,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -97,38 +102,9 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "137.8%",
-     "avg": "45%",
+     "avg": "44.9%",
      "pos": 82,
-     "n": 604,
-     "src": "有価証券報告書",
-     "at": "2026-06-30",
-     "good": 1
-    }
-   ]
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "5年",
-     "avg": "6.3年",
-     "pos": 38,
-     "n": 597,
-     "src": "有価証券報告書",
-     "at": "2026-06-30",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "705万円",
-     "avg": "655万円",
-     "pos": 66,
-     "n": 595,
+     "n": 605,
      "src": "有価証券報告書",
      "at": "2026-06-30",
      "good": 1

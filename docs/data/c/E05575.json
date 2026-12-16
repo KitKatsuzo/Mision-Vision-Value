@@ -22,13 +22,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "社員が多様な業務に携わり能力を発揮できるようローテーションを行うことで、社員自らが自律的にキャリア形成できる環境を整える",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YGTA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6493000.0,
@@ -47,10 +56,19 @@
   "growth": {
    "value": 33.1,
    "pos": 43,
-   "n": 555,
+   "n": 554,
    "top": 57,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

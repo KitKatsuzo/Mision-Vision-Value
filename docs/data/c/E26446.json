@@ -24,13 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "世界一の園芸会社となる",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "植物を中心としたあらゆる関連商品・技術・サービスを広く社会に提供すること",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "快適な環境と潤いをもたらせ、人々の健康と環境作りに貢献できる",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Z404",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 4821000.0,
@@ -51,7 +73,7 @@
    "pos": 68,
    "n": 444,
    "top": 32,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 33.3,
@@ -63,10 +85,32 @@
   "growth": {
    "value": 94.0,
    "pos": 76,
-   "n": 555,
+   "n": 554,
    "top": 24,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "94%",
+     "avg": "42.1%",
+     "pos": 76,
+     "n": 554,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -6,19 +6,19 @@
  "sec": "3747",
  "jcn": "3010001080186",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XB0Y",
-  "submitted": "2025-12-17"
+  "end": "2026-09-30",
+  "doc": "S100ZOI5",
+  "submitted": "2026-12-16"
  },
  "metrics": {
-  "employees": 85.0,
-  "age": 40.0,
-  "tenure": 11.0,
-  "salary": 5833000.0,
-  "roe": -12.6,
-  "equity_ratio": 72.6,
-  "revenue": 1836486000.0,
-  "growth": -14.9
+  "employees": 81.0,
+  "age": 42.0,
+  "tenure": 12.0,
+  "salary": 6029000.0,
+  "roe": 11.7,
+  "equity_ratio": 78.0,
+  "revenue": 1850658000.0,
+  "growth": -10.0
  },
  "flags": {},
  "mvv": {
@@ -41,38 +41,38 @@
     "text": "迅速な判断と誠実な対応",
     "kind": "経営理念",
     "themes": [
-     "speed",
-     "sincere"
+     "sincere",
+     "speed"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XB0Y",
-  "end": "2025-09-30"
+  "doc": "S100ZOI5",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
-   "value": 5833000.0,
-   "pos": 27,
-   "n": 595,
-   "top": 73,
-   "avg": 6547000.0
+   "value": 6029000.0,
+   "pos": 32,
+   "n": 596,
+   "top": 68,
+   "avg": 6549000.0
   },
   "tenure": {
-   "value": 11.0,
-   "pos": 82,
-   "n": 597,
-   "top": 18,
+   "value": 12.0,
+   "pos": 86,
+   "n": 598,
+   "top": 14,
    "avg": 6.3
   },
   "growth": {
-   "value": -14.9,
-   "pos": 9,
-   "n": 604,
-   "top": 91,
-   "avg": 45.0
+   "value": -10.0,
+   "pos": 10,
+   "n": 605,
+   "top": 90,
+   "avg": 44.9
   }
  },
  "check": {
@@ -87,12 +87,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "-14.9%",
-     "avg": "45%",
-     "pos": 9,
-     "n": 604,
+     "val": "-10%",
+     "avg": "44.9%",
+     "pos": 10,
+     "n": 605,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     }
    ]

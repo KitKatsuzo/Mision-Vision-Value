@@ -29,35 +29,41 @@
     "text": "Lifetime Empowerment（一生涯学び続け、一生涯成長し続ける学び舎になる）",
     "kind": "ビジョン",
     "themes": [
-     "grow"
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "世界で活躍するリーダーの育成",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "society"
     ]
    },
    {
     "text": "私たちの約束：Our Commitment",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "世界で活躍するリーダーの育成",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "sincere",
+     "team"
     ]
    },
    {
     "text": "世界で活躍する人材を育成する",
     "kind": "ミッション",
     "themes": [
-     "grow"
+     "grow",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE51",
   "end": "2026-03-31"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6372000.0,
@@ -78,7 +84,7 @@
    "pos": 83,
    "n": 444,
    "top": 17,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -90,14 +96,26 @@
   "growth": {
    "value": 13.5,
    "pos": 24,
-   "n": 555,
+   "n": 554,
    "top": 76,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
  "check": {
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

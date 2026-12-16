@@ -29,16 +29,17 @@
     "text": "水を通じて健康づくりに貢献する",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGXC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 4650976.0,
@@ -56,10 +57,10 @@
   },
   "female_mgr": {
    "value": 21.1,
-   "pos": 58,
+   "pos": 57,
    "n": 444,
-   "top": 42,
-   "avg": 18.6
+   "top": 43,
+   "avg": 18.8
   },
   "male_leave": {
    "value": 50.0,
@@ -71,40 +72,19 @@
   "growth": {
    "value": 13.1,
    "pos": 24,
-   "n": 555,
+   "n": 554,
    "top": 76,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "15.1年",
-     "avg": "6.5年",
-     "pos": 95,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "465万円",
-     "avg": "588万円",
-     "pos": 16,
-     "n": 547,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

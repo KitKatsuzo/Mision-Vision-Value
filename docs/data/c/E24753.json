@@ -31,24 +31,41 @@
  "mvv": {
   "words": [
    {
-    "text": "挑戦するって面白い",
+    "text": "モノづくりを通し地球環境に配慮した商品を提供することにより社会貢献を行う",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
-    "text": "チェーンの深化による付加価値の獲得の３軸の拡大によりエコシステムの強化を目指してまいります。",
-    "kind": "バリュー",
-    "themes": []
+    "text": "法令遵守はもとより社会から尊敬される会社でありつづける",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業活動を通し、お客様、社員、株主、さらに広く社会の幸福を実現する",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "挑戦するって面白い",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJZS",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6409000.0,
@@ -87,6 +104,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [

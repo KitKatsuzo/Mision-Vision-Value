@@ -31,31 +31,33 @@
   "words": [
    {
     "text": "不動産を安心と信頼のできる財産としてグローバルに提供し、社会に貢献する",
-    "kind": "ビジョン",
+    "kind": "パーパス",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "21世紀を代表する不動産会社を創る",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHS4",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7720000.0,
    "pos": 63,
    "n": 128,
    "top": 37,
-   "avg": 7087512.5
+   "avg": 7135000.0
   },
   "tenure": {
    "value": 4.6,
@@ -66,9 +68,9 @@
   },
   "female_mgr": {
    "value": 11.8,
-   "pos": 50,
-   "n": 86,
-   "top": 50,
+   "pos": 49,
+   "n": 87,
+   "top": 51,
    "avg": 11.8
   },
   "male_leave": {
@@ -80,9 +82,9 @@
   },
   "growth": {
    "value": 59.5,
-   "pos": 61,
+   "pos": 60,
    "n": 128,
-   "top": 39,
+   "top": 40,
    "avg": 44.3
   }
  },
@@ -91,9 +93,22 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "59.5%",
+     "avg": "44.3%",
+     "pos": 60,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

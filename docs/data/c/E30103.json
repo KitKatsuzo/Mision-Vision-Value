@@ -35,29 +35,23 @@
     "kind": "経営理念",
     "themes": [
      "society",
-     "team"
+     "sincere"
     ]
    },
    {
     "text": "地域とともにあゆむ価値創造グループ",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
      "society"
     ]
-   },
-   {
-    "text": "・文化の醸成［R/0］",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAVM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 13050000.0,
@@ -100,26 +94,9 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "65.4%",
-     "avg": "53.7%",
-     "pos": 66,
-     "n": 83,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   }
  }
 }

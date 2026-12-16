@@ -29,16 +29,70 @@
     "text": "金融で未来を拓く",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "持続可能な社会の実現と企業価値の向上",
+    "kind": "その他",
+    "themes": [
      "society"
+    ]
+   },
+   {
+    "text": "地域経済・地域社会への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球環境にやさしい取り組みの実践",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人権・ダイバーシティの尊重及び人材育成・働き方の改革",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "挑戦するお客さまに寄り添いながら、強く豊かな社会の創造に貢献します",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "多様な価値観を尊重し合える人材の育成及び多様な人材が活躍できる職場環境の整備",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "多様な人材の採用・育成・登用を推進",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBXT",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 10187000.0,
@@ -80,6 +134,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.3%",
+     "avg": "11.4%",
+     "pos": 21,
+     "n": 25,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "94.8%",
+     "pos": 73,
+     "n": 23,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "769.5%",
+     "avg": "30.7%",
+     "pos": 100,
+     "n": 33,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

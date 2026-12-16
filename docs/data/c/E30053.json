@@ -28,17 +28,16 @@
     "text": "世界中の人と企業の創造がめぐる社会へ",
     "kind": "ミッション",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XVCC",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6430000.0,
@@ -49,9 +48,9 @@
   },
   "tenure": {
    "value": 5.34,
-   "pos": 39,
+   "pos": 38,
    "n": 550,
-   "top": 61,
+   "top": 62,
    "avg": 6.5
   },
   "female_mgr": {
@@ -59,7 +58,7 @@
    "pos": 55,
    "n": 444,
    "top": 45,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 25.0,
@@ -71,29 +70,12 @@
   "growth": {
    "value": -51.9,
    "pos": 2,
-   "n": 555,
+   "n": 554,
    "top": 98,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-51.9%",
-     "avg": "42.4%",
-     "pos": 2,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

@@ -26,19 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "地球環境の保全",
+    "text": "常に豊かな知性と感性を磨き、市場に適応した価値ある製品を創出し、豊かな社会の実現と地球環境の保全に貢献するとともに、私た",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Powerfully Small!",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "CMOS電源ICと半導体パワーデバイスで、持続的成長と共に省エネ社会を推進し、全てのステークホルダーが誇れる半導体企業へ",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "学ぶ組織風土づくり",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFAJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7112000.0,
@@ -78,6 +100,31 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-18.8%",
+     "avg": "20.1%",
+     "pos": 8,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

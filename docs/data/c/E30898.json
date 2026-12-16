@@ -36,15 +36,18 @@
    {
     "text": "“日本一うまい”食を通じて“ほっとした安らぎ”と“笑顔いっぱいのだんらん”を提供できることを最上の喜びとする。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU8Z",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5381138.0,
@@ -72,7 +75,7 @@
    "pos": 5,
    "n": 265,
    "top": 95,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": 72.0,
@@ -82,5 +85,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -28,51 +28,71 @@
    {
     "text": "良いもの面白いもの望まれるものを徹底的に追求していく",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YET5",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6709000.0,
    "pos": 56,
-   "n": 595,
+   "n": 596,
    "top": 44,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.6,
    "pos": 43,
-   "n": 597,
+   "n": 598,
    "top": 57,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 46.7,
    "pos": 97,
-   "n": 425,
+   "n": 427,
    "top": 3,
    "avg": 14.3
   },
   "male_leave": {
    "value": 0.0,
    "pos": 1,
-   "n": 377,
+   "n": 378,
    "top": 99,
    "avg": 85.7
   },
   "growth": {
    "value": 82.7,
    "pos": 68,
-   "n": 604,
+   "n": 605,
    "top": 32,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "82.7%",
+     "avg": "44.9%",
+     "pos": 68,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

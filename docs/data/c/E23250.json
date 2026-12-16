@@ -32,49 +32,36 @@
  "mvv": {
   "words": [
    {
-    "text": "幅広いご縁",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "進取の精神",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "未来に掲げる志",
-    "kind": "パーパス",
+    "text": "皆さまのあしたを描くパートナーとして、まっさきに選ばれる存在",
+    "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "speed"
     ]
    },
    {
-    "text": "向かう方向に進むうえでの拠りどころ",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "変わることのない価値観",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "サステナビリティ宣言",
-    "kind": "経営理念",
-    "themes": []
+    "text": "事業活動を通じて地域の課題を解決することで、持続可能な地域社会の実現に貢献するとともに自らの持続的な成長に努めてまいりま",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "grow"
+    ]
    },
    {
     "text": "人に集い、仕事に集う",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAWY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 8411000.0,
@@ -116,6 +103,31 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "43.9%",
+     "avg": "53.7%",
+     "pos": 35,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

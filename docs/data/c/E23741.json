@@ -28,15 +28,17 @@
    {
     "text": "企業行動憲章",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEWH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7408678.0,
@@ -68,11 +70,16 @@
   },
   "growth": {
    "value": -1.5,
-   "pos": 13,
+   "pos": 12,
    "n": 296,
-   "top": 87,
-   "avg": 22.9
+   "top": 88,
+   "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

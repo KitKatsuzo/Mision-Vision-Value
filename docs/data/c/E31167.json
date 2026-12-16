@@ -28,27 +28,70 @@
    {
     "text": "足下に種を蒔き続ける",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "変化の先頭に立ち、最先端のその先にある技と知を探索し、未来を描き“今”を創る。",
     "kind": "パーパス",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "強い組織づくりアンケート",
-    "kind": "経営理念",
-    "themes": []
+    "text": "明るく・楽しく・元気よく！！",
+    "kind": "パーパス",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "Trust",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Excitement",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Aggressiveness",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "Move",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "Stretch",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGVR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 16285818.0,
@@ -83,11 +126,44 @@
    "pos": 84,
    "n": 296,
    "top": 16,
-   "avg": 22.9
+   "avg": 23.0
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "59.4%",
+     "avg": "23%",
+     "pos": 84,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

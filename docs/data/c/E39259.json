@@ -6,21 +6,26 @@
  "sec": "166A",
  "jcn": "8010401181579",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBKO",
-  "submitted": "2025-12-19"
+  "end": "2026-09-30",
+  "doc": "S100ZO8J",
+  "submitted": "2026-12-16"
  },
  "metrics": {
-  "employees": 29.0,
-  "age": 39.3,
-  "tenure": 3.8,
-  "salary": 7043025.0,
-  "roe": 18.54,
-  "equity_ratio": 38.35,
-  "revenue": 74412166000.0,
-  "growth": 56.8
+  "employees": 31.0,
+  "age": 38.1,
+  "tenure": 4.3,
+  "salary": 7617443.0,
+  "female_mgr": 18.2,
+  "roe": 22.3,
+  "equity_ratio": 29.72,
+  "revenue": 101909556000.0,
+  "growth": 114.7
  },
- "flags": {},
+ "flags": {
+  "benefit": [
+   "紹介による採用活動への参画を促進するリファラル採用手当を整備するとともに、従業員持株会に対する奨励金制度（拠出額の10％）や企業型確定拠出年金制度を導入しております"
+  ]
+ },
  "mvv": {
   "words": [
    {
@@ -43,6 +48,11 @@
     "themes": []
    },
    {
+    "text": "都市開発の基盤を創る次世代ライフプラットフォーマー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
     "text": "・TECHNOLOGY 最先端のテクノロジーを人のために。",
     "kind": "バリュー",
     "themes": []
@@ -50,30 +60,37 @@
   ],
   "by": "rule",
   "v": 2,
-  "doc": "S100XBKO",
-  "end": "2025-09-30"
+  "doc": "S100ZO8J",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
-   "value": 7043025.0,
-   "pos": 50,
+   "value": 7617443.0,
+   "pos": 57,
    "n": 128,
-   "top": 50,
-   "avg": 7087512.5
+   "top": 43,
+   "avg": 7135000.0
   },
   "tenure": {
-   "value": 3.8,
-   "pos": 20,
+   "value": 4.3,
+   "pos": 23,
    "n": 129,
-   "top": 80,
+   "top": 77,
    "avg": 6.3
   },
+  "female_mgr": {
+   "value": 18.2,
+   "pos": 77,
+   "n": 87,
+   "top": 23,
+   "avg": 11.8
+  },
   "growth": {
-   "value": 56.8,
-   "pos": 58,
+   "value": 114.7,
+   "pos": 81,
    "n": 128,
-   "top": 42,
+   "top": 19,
    "avg": 44.3
   }
  },

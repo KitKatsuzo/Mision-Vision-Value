@@ -29,78 +29,108 @@
     "text": "未来をつくろう / Discover Something New.",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
     "text": "やればいいじゃん！ / Just go for it！",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "未来をつくろう Discover Something New.",
-    "kind": "ビジョン",
     "themes": [
-     "society"
+     "challenge",
+     "speed"
     ]
-   },
-   {
-    "text": "やればいいじゃん！ Just go for it！",
-    "kind": "ビジョン",
-    "themes": []
    },
    {
     "text": "Road of Growth",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "CMG Culture",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z49G",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6372000.0,
    "pos": 43,
-   "n": 595,
+   "n": 596,
    "top": 57,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 6.4,
    "pos": 51,
-   "n": 597,
+   "n": 598,
    "top": 49,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 17.4,
-   "pos": 62,
-   "n": 425,
-   "top": 38,
+   "pos": 63,
+   "n": 427,
+   "top": 37,
    "avg": 14.3
   },
   "male_leave": {
    "value": 33.3,
    "pos": 8,
-   "n": 377,
+   "n": 378,
    "top": 92,
    "avg": 85.7
   },
   "growth": {
    "value": 33.4,
    "pos": 40,
-   "n": 604,
+   "n": 605,
    "top": 60,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "33.4%",
+     "avg": "44.9%",
+     "pos": 40,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

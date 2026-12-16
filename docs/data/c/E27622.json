@@ -26,42 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "わたしたちの目的 / Our Purpose",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "わたしたちの価値観 / Our Values",
+    "text": "人と自然と響きあい、豊かな生活文化を創造し、「人間の生命（いのち）の輝き」をめざす。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "わたしたちのDNA / Who We Are",
+    "text": "Growing for Good",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "人間の生命（いのち）の輝き",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "温室効果ガス",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "天然水の森",
+    "text": "やってみなはれ",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "利益三分主義",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSOA",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 11708279.0,
@@ -99,5 +98,27 @@
    "avg": 22.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "35.2%",
+     "avg": "22.1%",
+     "pos": 73,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

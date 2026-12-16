@@ -26,95 +26,122 @@
  "mvv": {
   "words": [
    {
-    "text": "頼りになる企業",
+    "text": "DENSAN VALUES（電算の価値観）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Corporate Mission（会社の使命）",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "お客さまにワンランク上の仕事を",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人々の生活に便利さを",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Business Values（仕事の価値観）",
     "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "輝く会社",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "輝いている社員",
-    "kind": "ビジョン",
+    "text": "お客さまにとって「頼りになる企業」になろう",
+    "kind": "行動指針",
     "themes": [
-     "care"
+     "sincere"
     ]
    },
    {
-    "text": "輝ける仕事",
+    "text": "高い志を持ち、自ら創り出す事ができる社員になろう",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "Corporate Vision（目指す企業像）",
     "kind": "ビジョン",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ1O",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 8054485.0,
    "pos": 82,
-   "n": 595,
+   "n": 596,
    "top": 18,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 19.6,
    "pos": 99,
-   "n": 597,
+   "n": 598,
    "top": 1,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 12.1,
-   "pos": 40,
-   "n": 425,
-   "top": 60,
+   "pos": 41,
+   "n": 427,
+   "top": 59,
    "avg": 14.3
   },
   "male_leave": {
    "value": 77.8,
    "pos": 39,
-   "n": 377,
+   "n": 378,
    "top": 61,
    "avg": 85.7
   },
   "growth": {
    "value": 61.7,
    "pos": 61,
-   "n": 604,
+   "n": 605,
    "top": 39,
-   "avg": 45.0
+   "avg": 44.9
   }
  },
  "check": {
-  "care": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "19.6年",
-     "avg": "6.3年",
-     "pos": 99,
-     "n": 597,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "805万円",
-     "avg": "655万円",
-     "pos": 82,
-     "n": 595,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "61.7%",
+     "avg": "44.9%",
+     "pos": 61,
+     "n": 605,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1

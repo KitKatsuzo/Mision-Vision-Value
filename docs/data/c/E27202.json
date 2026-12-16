@@ -28,25 +28,54 @@
    {
     "text": "夢ある商品とサービスを通して、喜びと心の満足を創りだしていきます。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "また来るね",
-    "kind": "経営理念",
-    "themes": []
+    "text": "すべての行動はお客様の「また来るね」の一言のために",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "同じ根っこ",
-    "kind": "バリュー",
-    "themes": []
+    "text": "REUSE IS GOOD ～リユースを日常に～",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "仲間と共に勝つ",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "同根異才",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "GUTs（Grow Up Together System）『仲間と共に学び成長する制度』",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6PJ",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 4448000.0,
@@ -74,7 +103,7 @@
    "pos": 5,
    "n": 265,
    "top": 95,
-   "avg": 75.0
+   "avg": 73.3
   },
   "growth": {
    "value": 88.5,
@@ -84,5 +113,51 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "9.1%",
+     "avg": "12.5%",
+     "pos": 38,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "0%",
+     "avg": "73.3%",
+     "pos": 5,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

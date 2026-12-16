@@ -6,112 +6,98 @@
  "sec": "7646",
  "jcn": "5210001007068",
  "latest": {
-  "end": "2025-09-20",
-  "doc": "S100XAET",
-  "submitted": "2025-12-17"
+  "end": "2026-09-20",
+  "doc": "S100ZNHW",
+  "submitted": "2026-12-16"
  },
  "metrics": {
-  "employees": 651.0,
-  "age": 45.9,
-  "tenure": 14.7,
-  "salary": 6312868.0,
-  "female_mgr": 14.5,
-  "male_leave": 78.0,
-  "roe": 9.1,
-  "equity_ratio": 41.4,
-  "revenue": 97764000000.0,
-  "growth": 1.6
+  "employees": 640.0,
+  "age": 46.6,
+  "tenure": 15.4,
+  "salary": 6492652.0,
+  "female_mgr": 14.3,
+  "male_leave": 71.4,
+  "roe": 8.3,
+  "equity_ratio": 44.1,
+  "revenue": 96018000000.0,
+  "growth": 0.7
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "生活のよりどころとなる店",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "地域社会との共生に努力します",
+    "text": "地域社会との共生に努力します。",
     "kind": "行動指針",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "従業員の働き易い職場環境を絶えず整備します",
+    "text": "従業員の働き易い職場環境を絶えず整備します。",
     "kind": "行動指針",
     "themes": [
      "care"
     ]
    },
    {
-    "text": "あらゆるお取引先との信頼関係を構築します",
+    "text": "あらゆるお取引先との信頼関係を構築します。",
     "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "商品の安全性の確保に全力を尽くします",
+    "text": "商品の安全性の確保に全力を尽くします。",
     "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "如何なるときも、法令や社会規範を遵守します",
+    "text": "如何なるときも、法令や社会規範を遵守します。",
     "kind": "行動指針",
     "themes": [
      "sincere"
-    ]
-   },
-   {
-    "text": "生活のよりどころ・最強の生活インフラを目指す",
-    "kind": "経営理念",
-    "themes": [
-     "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XAET",
-  "end": "2025-09-20"
+  "doc": "S100ZNHW",
+  "end": "2026-09-20"
  },
- "updated": "2026-12-12",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
-   "value": 6312868.0,
-   "pos": 74,
+   "value": 6492652.0,
+   "pos": 76,
    "n": 312,
-   "top": 26,
+   "top": 24,
    "avg": 5458901.5
   },
   "tenure": {
-   "value": 14.7,
-   "pos": 74,
+   "value": 15.4,
+   "pos": 77,
    "n": 312,
-   "top": 26,
+   "top": 23,
    "avg": 10.9
   },
   "female_mgr": {
-   "value": 14.5,
-   "pos": 58,
+   "value": 14.3,
+   "pos": 57,
    "n": 288,
-   "top": 42,
+   "top": 43,
    "avg": 12.5
   },
   "male_leave": {
-   "value": 78.0,
-   "pos": 54,
+   "value": 71.4,
+   "pos": 48,
    "n": 265,
-   "top": 46,
-   "avg": 75.0
+   "top": 52,
+   "avg": 73.3
   },
   "growth": {
-   "value": 1.6,
+   "value": 0.7,
    "pos": 20,
    "n": 313,
    "top": 80,
@@ -119,6 +105,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -126,31 +116,27 @@
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
-     "val": "14.7年",
+     "val": "15.4年",
      "avg": "10.9年",
-     "pos": 74,
+     "pos": 77,
      "n": 312,
      "src": "有価証券報告書",
-     "at": "2025-09-20",
+     "at": "2026-09-20",
      "good": 1
     },
     {
      "kind": "metric",
      "k": "平均年間給与",
      "item": "salary",
-     "val": "631万円",
+     "val": "649万円",
      "avg": "546万円",
-     "pos": 74,
+     "pos": 76,
      "n": 312,
      "src": "有価証券報告書",
-     "at": "2025-09-20",
+     "at": "2026-09-20",
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   },
   "sincere": {
    "v": "hard",

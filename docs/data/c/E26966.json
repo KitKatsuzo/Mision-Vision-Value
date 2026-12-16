@@ -27,27 +27,31 @@
    {
     "text": "率先垂範の精励",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "人と地球にやさしい暮らし",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6PQ",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 5349000.0,
    "pos": 20,
    "n": 128,
    "top": 80,
-   "avg": 7087512.5
+   "avg": 7135000.0
   },
   "tenure": {
    "value": 7.3,
@@ -59,7 +63,7 @@
   "female_mgr": {
    "value": 10.0,
    "pos": 35,
-   "n": 86,
+   "n": 87,
    "top": 65,
    "avg": 11.8
   },
@@ -71,5 +75,14 @@
    "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

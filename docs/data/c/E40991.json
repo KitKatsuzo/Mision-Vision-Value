@@ -6,21 +6,25 @@
  "sec": "476A",
  "jcn": "2011001073585",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XDEA",
-  "submitted": "2025-12-26"
+  "end": "2026-09-30",
+  "doc": "S100ZNOS",
+  "submitted": "2026-12-16"
  },
  "metrics": {
-  "employees": 86.0,
-  "age": 39.9,
-  "tenure": 2.4,
-  "salary": 6209000.0,
-  "roe": 18.3,
-  "equity_ratio": 60.4,
-  "revenue": 2124225000.0,
-  "growth": 2419.5
+  "employees": 117.0,
+  "age": 41.1,
+  "tenure": 2.5,
+  "salary": 6323000.0,
+  "roe": 19.9,
+  "equity_ratio": 74.8,
+  "revenue": 2679854000.0,
+  "growth": 715.5
  },
- "flags": {},
+ "flags": {
+  "benefit": [
+   "6年５月には、従業員のエンゲージメント向上及び財産形成の支援等を目的として従業員持株会を設立し、同年８月に拠出を開始いたしました"
+  ]
+ },
  "mvv": {
   "words": [
    {
@@ -41,31 +45,31 @@
   ],
   "by": "rule",
   "v": 2,
-  "doc": "S100XDEA",
-  "end": "2025-09-30"
+  "doc": "S100ZNOS",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
-   "value": 6209000.0,
-   "pos": 58,
+   "value": 6323000.0,
+   "pos": 60,
    "n": 547,
-   "top": 42,
+   "top": 40,
    "avg": 5883000.0
   },
   "tenure": {
-   "value": 2.4,
-   "pos": 6,
+   "value": 2.5,
+   "pos": 7,
    "n": 550,
-   "top": 94,
+   "top": 93,
    "avg": 6.5
   },
   "growth": {
-   "value": 2419.5,
-   "pos": 99,
-   "n": 555,
-   "top": 1,
-   "avg": 42.4
+   "value": 715.5,
+   "pos": 98,
+   "n": 554,
+   "top": 2,
+   "avg": 42.1
   }
  },
  "check": {}

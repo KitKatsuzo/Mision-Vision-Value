@@ -26,27 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "弁護士ドットコム",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "まだないやり方で、世界を前へ。",
+    "text": "「まだないやり方で、世界を前へ。」",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "プロフェッショナル・テックで、次の常識をつくる。",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFWI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 7247000.0,
@@ -64,10 +57,10 @@
   },
   "female_mgr": {
    "value": 23.1,
-   "pos": 62,
+   "pos": 61,
    "n": 444,
-   "top": 38,
-   "avg": 18.6
+   "top": 39,
+   "avg": 18.8
   },
   "male_leave": {
    "value": 2.167,
@@ -79,10 +72,32 @@
   "growth": {
    "value": 136.8,
    "pos": 88,
-   "n": 555,
+   "n": 554,
    "top": 12,
-   "avg": 42.4
+   "avg": 42.1
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "136.8%",
+     "avg": "42.1%",
+     "pos": 88,
+     "n": 554,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

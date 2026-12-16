@@ -29,19 +29,36 @@
     "text": "医療のあり方や患者さんの人生に変革をもたらす次世代医薬品の創出",
     "kind": "ミッション",
     "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "グローバル製薬企業へ成長を遂げる",
+    "kind": "ビジョン",
+    "themes": [
      "challenge"
     ]
    },
    {
-    "text": "グローバル製薬企業",
+    "text": "グローバル製薬企業への進化",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "革新的な次世代医薬品を世界中の患者さんに届ける",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "society"
+    ]
+   },
+   {
+    "text": "世界中の人々の健康及び医療・社会の持続的な発展に貢献すること",
+    "kind": "パーパス",
+    "themes": [
+     "society"
     ]
    },
    {
@@ -52,12 +69,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRP4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 9519000.0,
@@ -112,6 +129,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

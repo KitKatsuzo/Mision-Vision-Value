@@ -24,49 +24,102 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "ネットを空気に変える",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "インターネットそのものを空気のように意識することなく使いこなせる存在にすることをミッション",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界の人々に大きく良い影響を与える普遍的なテクノロジー・サービス・ビジネスモデルを創出する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "AIであらゆる産業の未来を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YLSB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 6229000.0,
    "pos": 38,
-   "n": 595,
+   "n": 596,
    "top": 62,
-   "avg": 6547000.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.7,
    "pos": 44,
-   "n": 597,
+   "n": 598,
    "top": 56,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 6.3,
    "pos": 16,
-   "n": 425,
+   "n": 427,
    "top": 84,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 377,
+   "n": 378,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
    "value": 41.2,
-   "pos": 46,
-   "n": 604,
-   "top": 54,
-   "avg": 45.0
+   "pos": 47,
+   "n": 605,
+   "top": 53,
+   "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41.2%",
+     "avg": "44.9%",
+     "pos": 47,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

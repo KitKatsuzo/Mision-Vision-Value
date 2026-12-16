@@ -33,52 +33,69 @@
     "text": "誰もが自分らしく、いきいきと輝ける未来の実現",
     "kind": "ビジョン",
     "themes": [
+     "diverse",
      "society"
     ]
    },
    {
-    "text": "価値を創造する企業グループへ",
-    "kind": "経営理念",
+    "text": "多彩なライフスタイルをつくる",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "ウェルビーイングな街と暮らしをつくる",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "サステナブルな環境をつくる",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "デジタル時代の価値をつくる",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "東急リゾートタウン蓼科",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "チェーンにおける地域および関わっている自然の特性を踏まえ、物理的",
-    "kind": "バリュー",
+    "text": "多様な人財が活きる組織風土をつくる",
+    "kind": "その他",
     "themes": [
-     "society"
+     "diverse",
+     "grow"
     ]
    },
    {
-    "text": "チェーン段階別に依存",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "チェーンにおける自然への依存",
-    "kind": "バリュー",
-    "themes": []
+    "text": "価値を創造する企業グループへ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHXW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "bench": {
   "salary": {
    "value": 13199000.0,
    "pos": 94,
    "n": 128,
    "top": 6,
-   "avg": 7087512.5
+   "avg": 7135000.0
   },
   "tenure": {
    "value": 15.3,
@@ -90,7 +107,7 @@
   "female_mgr": {
    "value": 8.4,
    "pos": 29,
-   "n": 86,
+   "n": 87,
    "top": 71,
    "avg": 11.8
   },
@@ -110,9 +127,67 @@
   }
  },
  "check": {
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "8.4%",
+     "avg": "11.8%",
+     "pos": 29,
+     "n": 87,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "71.4%",
+     "pos": 79,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.3年",
+     "avg": "6.3年",
+     "pos": 97,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,320万円",
+     "avg": "714万円",
+     "pos": 94,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "challenge": {
    "v": "avg",
@@ -130,6 +205,10 @@
      "good": 0
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }
