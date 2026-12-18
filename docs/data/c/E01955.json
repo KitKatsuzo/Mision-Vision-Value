@@ -6,45 +6,46 @@
  "sec": "6965",
  "jcn": "2080401004193",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XAWU",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZOOR",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 4262.0,
-  "age": 39.8,
-  "tenure": 15.9,
-  "salary": 7284746.0,
+  "employees": 4302.0,
+  "age": 40.0,
+  "tenure": 16.1,
+  "salary": 7600455.0,
   "female_mgr": 4.4,
-  "male_leave": 92.1,
-  "roe": 4.4,
-  "equity_ratio": 70.7,
-  "revenue": 212051000000.0,
-  "growth": 25.5
+  "male_leave": 94.7,
+  "roe": 6.2,
+  "equity_ratio": 66.8,
+  "revenue": 243360000000.0,
+  "growth": 16.6
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "光技術により人類、社会、環境に貢献します。",
+    "text": "光技術を用いた世界一のものづくりを通じて、社会そして科学技術発展に貢献する",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "社員を尊重し、能力開発を支援し、働きやすく安全な職場環境を提供する",
+    "text": "社員を尊重し、能力開発を支援し、働きやすく安全な職場環境を提供すること",
     "kind": "その他",
     "themes": [
-     "care",
-     "grow"
+     "grow",
+     "care"
     ]
    },
    {
     "text": "幸福度の高い雇用制度と職場づくり",
     "kind": "その他",
     "themes": [
-     "care"
+     "care",
+     "diverse"
     ]
    },
    {
@@ -58,23 +59,23 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XAWU",
-  "end": "2025-09-30"
+  "doc": "S100ZOOR",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-10",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 7284746.0,
-   "pos": 56,
+   "value": 7600455.0,
+   "pos": 63,
    "n": 226,
-   "top": 44,
+   "top": 37,
    "avg": 7098500.0
   },
   "tenure": {
-   "value": 15.9,
-   "pos": 47,
+   "value": 16.1,
+   "pos": 50,
    "n": 226,
-   "top": 53,
+   "top": 50,
    "avg": 16.1
   },
   "female_mgr": {
@@ -85,18 +86,18 @@
    "avg": 5.1
   },
   "male_leave": {
-   "value": 92.1,
-   "pos": 69,
+   "value": 94.7,
+   "pos": 74,
    "n": 187,
-   "top": 31,
+   "top": 26,
    "avg": 81.8
   },
   "growth": {
-   "value": 25.5,
-   "pos": 58,
+   "value": 16.6,
+   "pos": 46,
    "n": 229,
-   "top": 42,
-   "avg": 20.1
+   "top": 54,
+   "avg": 19.8
   }
  },
  "check": {
@@ -123,38 +124,67 @@
     }
    ]
   },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
-   "v": "avg",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
-     "val": "15.9年",
+     "val": "16.1年",
      "avg": "16.1年",
-     "pos": 47,
+     "pos": 50,
      "n": 226,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 0
     },
     {
      "kind": "metric",
      "k": "平均年間給与",
      "item": "salary",
-     "val": "728万円",
+     "val": "760万円",
      "avg": "710万円",
-     "pos": 56,
+     "pos": 63,
      "n": 226,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
+     "at": "2026-09-30",
+     "good": 1
     }
    ]
   },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.4%",
+     "avg": "5.1%",
+     "pos": 39,
+     "n": 190,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "94.7%",
+     "avg": "81.8%",
+     "pos": 74,
+     "n": 187,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
   }
  },
  "history": {

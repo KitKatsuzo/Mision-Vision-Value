@@ -26,37 +26,44 @@
    {
     "text": "出会いをつくる。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBUR",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5175000.0,
    "pos": 28,
-   "n": 547,
+   "n": 548,
    "top": 72,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 5.4,
    "pos": 39,
-   "n": 550,
+   "n": 551,
    "top": 61,
    "avg": 6.5
   },
   "growth": {
    "value": 35.3,
-   "pos": 46,
-   "n": 554,
-   "top": 54,
-   "avg": 42.1
+   "pos": 45,
+   "n": 555,
+   "top": 55,
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

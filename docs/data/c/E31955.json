@@ -31,24 +31,26 @@
     ]
    },
    {
-    "text": "付加価値の追求による企業価値の向上",
+    "text": "ソーシャル時代のPRリーダーへ",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF9R",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5390000.0,
    "pos": 15,
    "n": 596,
    "top": 85,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 3.0,
@@ -69,6 +71,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-24.1%",
+     "avg": "44.9%",
+     "pos": 6,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -26,24 +26,23 @@
     "text": "安全なデジタル社会をつくり、日本を前進させ続ける。",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6AI",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6019000.0,
    "pos": 31,
    "n": 596,
    "top": 69,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 4.3,
@@ -63,10 +62,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

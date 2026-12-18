@@ -26,32 +26,49 @@
  "mvv": {
   "words": [
    {
-    "text": "Mission、Vision、Value",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "ワークライフをハッピーに！",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "ユニフォームの常識を変え、日本の働くを変える",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "困難にワクワクする。",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "アイデアを実現する。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人を喜ばせる。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTR8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 4380789.0,
@@ -76,10 +93,10 @@
   },
   "male_leave": {
    "value": 83.3,
-   "pos": 61,
+   "pos": 60,
    "n": 265,
-   "top": 39,
-   "avg": 73.3
+   "top": 40,
+   "avg": 75.0
   },
   "growth": {
    "value": 92.7,
@@ -89,5 +106,35 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "92.7%",
+     "avg": "33.5%",
+     "pos": 84,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

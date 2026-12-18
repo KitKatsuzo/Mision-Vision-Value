@@ -28,37 +28,37 @@
     "kind": "経営理念",
     "themes": [
      "grow",
-     "care"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YMFF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5085000.0,
    "pos": 25,
-   "n": 547,
+   "n": 548,
    "top": 75,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 5.0,
-   "pos": 35,
-   "n": 550,
-   "top": 65,
+   "pos": 34,
+   "n": 551,
+   "top": 66,
    "avg": 6.5
   },
   "growth": {
    "value": -89.8,
    "pos": 0,
-   "n": 554,
+   "n": 555,
    "top": 100,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
  "check": {
@@ -66,34 +66,9 @@
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "5年",
-     "avg": "6.5年",
-     "pos": 35,
-     "n": 550,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "508万円",
-     "avg": "588万円",
-     "pos": 25,
-     "n": 547,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

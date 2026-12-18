@@ -26,63 +26,118 @@
  "mvv": {
   "words": [
    {
-    "text": "オンライン旅行事業",
-    "kind": "ミッション",
-    "themes": []
+    "text": "和製OTA No.1を目指し、エアトリが国民的サービスになることを目標にまい進",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "ITオフショア開発事業",
-    "kind": "ミッション",
-    "themes": []
+    "text": "ユーザーファーストで「毎日がファン作り」を標ぼう",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "投資事業",
+    "text": "役職員が誇りを持てる「エアトリ」ブランド作りをミッション",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "終わりなき成長を目指し",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCN2",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6097000.0,
-   "pos": 55,
-   "n": 547,
-   "top": 45,
-   "avg": 5883000.0
+   "pos": 56,
+   "n": 548,
+   "top": 44,
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 4.0,
    "pos": 24,
-   "n": 550,
+   "n": 551,
    "top": 76,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 23.9,
    "pos": 63,
-   "n": 444,
+   "n": 446,
    "top": 37,
-   "avg": 18.8
+   "avg": 18.6
   },
   "male_leave": {
    "value": 66.7,
-   "pos": 41,
-   "n": 407,
-   "top": 59,
+   "pos": 40,
+   "n": 411,
+   "top": 60,
    "avg": 75.0
   },
   "growth": {
    "value": 60.4,
    "pos": 62,
-   "n": 554,
+   "n": 555,
    "top": 38,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4年",
+     "avg": "6.5年",
+     "pos": 24,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "610万円",
+     "avg": "588万円",
+     "pos": 56,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

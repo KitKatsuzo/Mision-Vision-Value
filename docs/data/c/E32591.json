@@ -25,33 +25,42 @@
  "mvv": {
   "words": [
    {
-    "text": "社会の進歩発展に貢献",
+    "text": "社員の物心両面の幸福の追求",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "物心両面の幸福を追求すること",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "社会の進歩発展に貢献できること",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "社員の物心両面の幸福の追求",
-    "kind": "経営理念",
-    "themes": [
-     "care"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTIP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6444000.0,
    "pos": 46,
    "n": 596,
    "top": 54,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 9.6,
@@ -63,7 +72,7 @@
   "female_mgr": {
    "value": 12.0,
    "pos": 40,
-   "n": 427,
+   "n": 428,
    "top": 60,
    "avg": 14.3
   },
@@ -76,10 +85,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "care": {
    "v": "match",
    "facts": [
@@ -100,7 +105,7 @@
      "k": "平均年間給与",
      "item": "salary",
      "val": "644万円",
-     "avg": "655万円",
+     "avg": "654万円",
      "pos": 46,
      "n": 596,
      "src": "有価証券報告書",
@@ -108,6 +113,14 @@
      "good": 0
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

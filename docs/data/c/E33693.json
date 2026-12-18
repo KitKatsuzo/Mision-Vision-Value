@@ -29,25 +29,30 @@
     "text": "地域のお客さまから愛され信頼される金融グループとして、地域とともに成長し、活力あふれる未来の創造に貢献します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "grow"
+     "society"
     ]
    },
    {
     "text": "地域信頼度ナンバー１金融グループ",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会・経済の実現",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD2K",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 10028000.0,
@@ -86,33 +91,8 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "33.1%",
-     "avg": "53.7%",
-     "pos": 20,
-     "n": 83,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

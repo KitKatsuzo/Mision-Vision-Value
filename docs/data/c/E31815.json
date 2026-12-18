@@ -27,57 +27,94 @@
   "words": [
    {
     "text": "食から始まる日本創再生",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "スタッフによるオリジナルな価値の創造",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "食べる、食べていただく仕事を通して、なりたい自分になる",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9PF",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5481000.0,
    "pos": 37,
-   "n": 547,
+   "n": 548,
    "top": 63,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 8.1,
    "pos": 63,
-   "n": 550,
+   "n": 551,
    "top": 37,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 38.9,
    "pos": 86,
-   "n": 444,
+   "n": 446,
    "top": 14,
-   "avg": 18.8
+   "avg": 18.6
   },
   "male_leave": {
    "value": 0.0,
    "pos": 3,
-   "n": 407,
+   "n": 411,
    "top": 97,
    "avg": 75.0
   },
   "growth": {
    "value": 51.3,
    "pos": 56,
-   "n": 554,
+   "n": 555,
    "top": 44,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51.3%",
+     "avg": "42.4%",
+     "pos": 56,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

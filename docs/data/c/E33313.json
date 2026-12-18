@@ -24,20 +24,70 @@
  "mvv": {
   "words": [
    {
-    "text": "未来に挑戦",
+    "text": "全従業員の物心両面の幸福と安定を追求致します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "世界中の人々の喜びのためにクリエイティブな美しさを宿したジュエリーを創造し提供し続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "夢あふれる商品を造ります。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "造り手の満足、買い手の満足、使用者の満足、この三つの満足が成り立つことだけを行います。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "感謝の心を忘れません。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠実で透明な情報公開を致します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世の為、人の為になる個人であり企業体であり続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "100年企業を創造する",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9I0",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6959000.0,
@@ -62,25 +112,45 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
+  "care": {
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "78.7%",
-     "avg": "17.2%",
-     "pos": 88,
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.6年",
+     "avg": "14.2年",
+     "pos": 27,
      "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "696万円",
+     "avg": "573万円",
+     "pos": 74,
+     "n": 109,
      "src": "有価証券報告書",
      "at": "2026-07-31",
      "good": 1
     }
    ]
   },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -28,31 +28,32 @@
    {
     "text": "ビジネスを通じて”偉大な作品”を創る",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "リユース・リサイクル事業",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "リユースの促進",
-    "kind": "バリュー",
-    "themes": []
+    "text": "ビジネスの力で社会課題を解決する",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCQX",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6013000.0,
-   "pos": 67,
+   "pos": 66,
    "n": 312,
-   "top": 33,
+   "top": 34,
    "avg": 5458901.5
   },
   "tenure": {
@@ -74,7 +75,7 @@
    "pos": 84,
    "n": 265,
    "top": 16,
-   "avg": 73.3
+   "avg": 75.0
   },
   "growth": {
    "value": 34.3,
@@ -84,5 +85,27 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.3%",
+     "avg": "33.5%",
+     "pos": 51,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

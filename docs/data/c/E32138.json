@@ -27,50 +27,53 @@
     "text": "いつまでも、この“おいしい”を楽しめる社会へ",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "地域の“おいしい”を守り、育て、世界へ",
     "kind": "ビジョン",
     "themes": [
-     "grow",
      "society"
     ]
    },
    {
     "text": "あなた“らしさ”を大切にします",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "diverse",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y77U",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 9112000.0,
    "pos": 94,
-   "n": 547,
+   "n": 548,
    "top": 6,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 6.6,
    "pos": 51,
-   "n": 550,
+   "n": 551,
    "top": 49,
    "avg": 6.5
   },
   "growth": {
    "value": 96.3,
    "pos": 77,
-   "n": 554,
+   "n": 555,
    "top": 23,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
  "check": {
@@ -78,9 +81,42 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6.6年",
+     "avg": "6.5年",
+     "pos": 51,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "911万円",
+     "avg": "588万円",
+     "pos": 94,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -24,49 +24,62 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Success for people,organization and society.",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YK5W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 10800000.0,
    "pos": 97,
-   "n": 547,
+   "n": 548,
    "top": 3,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 2.3,
    "pos": 5,
-   "n": 550,
+   "n": 551,
    "top": 95,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 10.1,
    "pos": 25,
-   "n": 444,
+   "n": 446,
    "top": 75,
-   "avg": 18.8
+   "avg": 18.6
   },
   "male_leave": {
    "value": 60.0,
-   "pos": 34,
-   "n": 407,
-   "top": 66,
+   "pos": 33,
+   "n": 411,
+   "top": 67,
    "avg": 75.0
   },
   "growth": {
    "value": 10.5,
    "pos": 21,
-   "n": 554,
+   "n": 555,
    "top": 79,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

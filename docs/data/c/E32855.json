@@ -27,48 +27,53 @@
    {
     "text": "マーケティングの再現性で世界を変える",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "日本を代表するマーケティングクラウドになる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "お客様の立場に立つ",
-    "kind": "ビジョン",
+    "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "個人と会社の成長",
-    "kind": "ビジョン",
+    "kind": "バリュー",
     "themes": [
      "grow"
     ]
    },
    {
     "text": "創造思考",
-    "kind": "ビジョン",
+    "kind": "バリュー",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV3B",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5860000.0,
    "pos": 28,
    "n": 596,
    "top": 72,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 6.4,
@@ -80,14 +85,14 @@
   "female_mgr": {
    "value": 18.2,
    "pos": 64,
-   "n": 427,
+   "n": 428,
    "top": 36,
    "avg": 14.3
   },
   "male_leave": {
    "value": 2.0,
    "pos": 4,
-   "n": 378,
+   "n": 377,
    "top": 96,
    "avg": 85.7
   },
@@ -100,14 +105,6 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -124,6 +121,18 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

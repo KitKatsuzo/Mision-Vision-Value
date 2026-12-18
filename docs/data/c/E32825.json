@@ -26,39 +26,67 @@
  "mvv": {
   "words": [
    {
-    "text": "MISSION",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "VALUE",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "人・仕事・組織のつながりを円滑にして、成長と笑顔あふれる未来を共創する",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "grow"
+    ]
    },
    {
     "text": "ワークフローのチカラを全ての企業へ",
-    "kind": "ミッション",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ユーザー共感を原点に",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に進化する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "セキュリティは最優先事項",
+    "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "企業行動基準",
-    "kind": "経営理念",
-    "themes": []
+    "text": "挑戦を楽しもう",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "協力と連携",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE46",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5780000.0,
    "pos": 26,
    "n": 596,
    "top": 74,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 4.5,
@@ -70,14 +98,14 @@
   "female_mgr": {
    "value": 0.0,
    "pos": 1,
-   "n": 427,
+   "n": 428,
    "top": 99,
    "avg": 14.3
   },
   "male_leave": {
    "value": 80.0,
    "pos": 43,
-   "n": 378,
+   "n": 377,
    "top": 57,
    "avg": 85.7
   },
@@ -89,5 +117,39 @@
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.3%",
+     "avg": "44.9%",
+     "pos": 44,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

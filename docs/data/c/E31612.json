@@ -34,37 +34,31 @@
     "text": "地域価値共創グループ",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    },
    {
-    "text": "半導体・半導体製造装置",
-    "kind": "バリュー",
-    "themes": []
+    "text": "お客様・地域・社員とともに、より良い未来を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "各種金属・鉱業",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "基礎化学品",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "副業制度",
-    "kind": "バリュー",
-    "themes": []
+    "text": "持続可能な地域社会の実現に貢献していくことが、役割であり使命である",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAQW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 10031000.0,
@@ -107,7 +101,7 @@
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

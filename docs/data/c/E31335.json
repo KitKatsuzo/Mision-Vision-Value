@@ -22,13 +22,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "iPSC再生医薬品を活用し、世界中の患者さんに治癒と希望を届ける。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界中に承認販売まで自社で行う体制を構築し、全ての人からRespectを受けるバイオ企業を確立する。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XTBP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 9115000.0,
@@ -52,5 +67,27 @@
    "avg": 25.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "153.7%",
+     "avg": "25.1%",
+     "pos": 92,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

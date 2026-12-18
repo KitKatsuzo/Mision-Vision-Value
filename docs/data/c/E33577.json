@@ -31,44 +31,75 @@
    {
     "text": "Challenge 80th",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "水と大地と空気そして人、すべてが共に栄えるかけがえのない地球を次の世代に美しく渡すために、その前線を担う環境創造集団とし",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YMTN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5943703.0,
    "pos": 52,
-   "n": 547,
+   "n": 548,
    "top": 48,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 6.2,
    "pos": 47,
-   "n": 550,
+   "n": 551,
    "top": 53,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 11.1,
    "pos": 28,
-   "n": 444,
+   "n": 446,
    "top": 72,
-   "avg": 18.8
+   "avg": 18.6
   },
   "growth": {
    "value": 85.6,
    "pos": 73,
-   "n": 554,
+   "n": 555,
    "top": 27,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "85.6%",
+     "avg": "42.4%",
+     "pos": 73,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

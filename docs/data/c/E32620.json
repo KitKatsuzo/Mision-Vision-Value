@@ -28,32 +28,33 @@
    {
     "text": "Change People、Change Business、Change Japan",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "生産性をCHANGEする",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "人×技術",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJC3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 11062000.0,
    "pos": 96,
    "n": 596,
    "top": 4,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 4.1,
@@ -64,15 +65,15 @@
   },
   "female_mgr": {
    "value": 28.6,
-   "pos": 84,
-   "n": 427,
-   "top": 16,
+   "pos": 83,
+   "n": 428,
+   "top": 17,
    "avg": 14.3
   },
   "male_leave": {
    "value": 75.0,
    "pos": 35,
-   "n": 378,
+   "n": 377,
    "top": 65,
    "avg": 85.7
   },
@@ -84,5 +85,27 @@
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "421%",
+     "avg": "44.9%",
+     "pos": 97,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

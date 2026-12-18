@@ -28,15 +28,18 @@
    {
     "text": "変えよう、毎日の美味しさを。広めよう、世界に喜びを。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBTY",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 8927507.0,
@@ -61,10 +64,10 @@
   },
   "male_leave": {
    "value": 85.7,
-   "pos": 64,
+   "pos": 63,
    "n": 265,
-   "top": 36,
-   "avg": 73.3
+   "top": 37,
+   "avg": 75.0
   },
   "growth": {
    "value": 78.4,
@@ -74,5 +77,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

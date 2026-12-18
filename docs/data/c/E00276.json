@@ -6,20 +6,21 @@
  "sec": "1771",
  "jcn": "1290001028382",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XB9B",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZOKN",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 213.0,
+  "employees": 211.0,
   "age": 46.0,
-  "tenure": 14.0,
-  "salary": 5903572.0,
-  "female_mgr": 5.2,
-  "roe": 5.7,
-  "equity_ratio": 66.5,
-  "revenue": 17594435000.0,
-  "growth": -2.5
+  "tenure": 13.0,
+  "salary": 5924104.0,
+  "female_mgr": 3.1,
+  "male_leave": 80.0,
+  "roe": 6.4,
+  "equity_ratio": 68.2,
+  "revenue": 19416892000.0,
+  "growth": 15.3
  },
  "flags": {},
  "mvv": {
@@ -33,13 +34,6 @@
     ]
    },
    {
-    "text": "Connect with everything～全てと繋げる～",
-    "kind": "行動指針",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "地域の安全に貢献し、進化し続けることでお客様の信頼に応える",
     "kind": "ビジョン",
     "themes": [
@@ -48,10 +42,11 @@
     ]
    },
    {
-    "text": "人が育つ・活かされる",
+    "text": "Connect with everything ～全てと繋げる",
     "kind": "その他",
     "themes": [
-     "grow"
+     "team",
+     "society"
     ]
    },
    {
@@ -64,37 +59,44 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XB9B",
-  "end": "2025-09-30"
+  "doc": "S100ZOKN",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 5903572.0,
-   "pos": 9,
+   "value": 5924104.0,
+   "pos": 10,
    "n": 147,
-   "top": 91,
+   "top": 90,
    "avg": 8120722.0
   },
   "tenure": {
-   "value": 14.0,
-   "pos": 32,
+   "value": 13.0,
+   "pos": 28,
    "n": 148,
-   "top": 68,
+   "top": 72,
    "avg": 15.6
   },
   "female_mgr": {
-   "value": 5.2,
-   "pos": 75,
+   "value": 3.1,
+   "pos": 48,
    "n": 129,
-   "top": 25,
-   "avg": 3.4
+   "top": 52,
+   "avg": 3.2
+  },
+  "male_leave": {
+   "value": 80.0,
+   "pos": 56,
+   "n": 128,
+   "top": 44,
+   "avg": 75.0
   },
   "growth": {
-   "value": -2.5,
-   "pos": 9,
+   "value": 15.3,
+   "pos": 25,
    "n": 142,
-   "top": 91,
+   "top": 75,
    "avg": 27.6
   }
  },
@@ -106,12 +108,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "-2.5%",
+     "val": "15.3%",
      "avg": "27.6%",
-     "pos": 9,
+     "pos": 25,
      "n": 142,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     },
     {
@@ -133,8 +135,8 @@
    "v": "hard",
    "facts": []
   },
-  "grow": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
   }
  },

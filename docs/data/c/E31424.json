@@ -24,39 +24,116 @@
  "mvv": {
   "words": [
    {
+    "text": "すべての人に、人生を豊かにする教育を",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "教育メディアNo.1",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "長く一緒に働ける会社",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHX1",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5264000.0,
    "pos": 30,
-   "n": 547,
+   "n": 548,
    "top": 70,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 6.2,
    "pos": 47,
-   "n": 550,
+   "n": 551,
    "top": 53,
    "avg": 6.5
   },
   "growth": {
    "value": -14.0,
    "pos": 8,
-   "n": 554,
+   "n": 555,
    "top": 92,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-14%",
+     "avg": "42.4%",
+     "pos": 8,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6.2年",
+     "avg": "6.5年",
+     "pos": 47,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "526万円",
+     "avg": "588万円",
+     "pos": 30,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -24,39 +24,54 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "わたしたちが創造するモノを通じて世界の人々をハッピーにすること",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "未来を創造するためチャレンジし続けてまいります",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XQ8M",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6120000.0,
    "pos": 36,
    "n": 596,
    "top": 64,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 7.5,
-   "pos": 61,
+   "pos": 62,
    "n": 598,
-   "top": 39,
+   "top": 38,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 37.5,
    "pos": 94,
-   "n": 427,
+   "n": 428,
    "top": 6,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 378,
+   "n": 377,
    "top": 21,
    "avg": 85.7
   },
@@ -68,5 +83,27 @@
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.3%",
+     "avg": "44.9%",
+     "pos": 26,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -22,13 +22,55 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "３つのＣを企業理念とし",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "金融商品取引を通じて世界中の人々に平等な投資のチャンスを提供する為",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Customer satisfaction",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Challenge",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Compliance",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員の多様性を活かし、一人一人の成長をサポートすることが持続的かつ安定的な組織成長につながる",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YJPR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6998000.0,
@@ -52,5 +94,39 @@
    "avg": 27.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "20.3%",
+     "avg": "27.1%",
+     "pos": 28,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

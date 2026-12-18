@@ -27,16 +27,35 @@
   "words": [
    {
     "text": "BAROQUE発の文化を世界へ発信する",
-    "kind": "経営理念",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Enjoy life more.",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "もっと人生を楽しもう。",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "小売業の未来を変える",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6V9",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 3615976.0,
@@ -64,7 +83,7 @@
    "pos": 44,
    "n": 265,
    "top": 56,
-   "avg": 73.3
+   "avg": 75.0
   },
   "growth": {
    "value": -12.9,
@@ -74,5 +93,27 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-12.9%",
+     "avg": "33.5%",
+     "pos": 10,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

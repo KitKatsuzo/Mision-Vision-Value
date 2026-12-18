@@ -27,30 +27,62 @@
   "words": [
    {
     "text": "“KUTSUROGI”で人と地域と世界をつなぐ",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "Café Delas",
-    "kind": "バリュー",
-    "themes": []
+    "text": "くつろぎをともに創る",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "くつろぎを創る人を支える",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
    },
    {
     "text": "くつろぎの環境を守る",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "心にもっとくつろぎを",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全で働きやすい職場の実現",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "多様な人財の活躍と成長支援",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6O9",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 11005000.0,
@@ -71,13 +103,13 @@
    "pos": 82,
    "n": 236,
    "top": 18,
-   "avg": 7.7
+   "avg": 7.6
   },
   "male_leave": {
    "value": 75.0,
-   "pos": 51,
-   "n": 222,
-   "top": 49,
+   "pos": 50,
+   "n": 221,
+   "top": 50,
    "avg": 75.0
   },
   "growth": {
@@ -92,6 +124,72 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.7年",
+     "avg": "13.8年",
+     "pos": 19,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,100万円",
+     "avg": "680万円",
+     "pos": 96,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "16.7%",
+     "avg": "7.6%",
+     "pos": 82,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "75%",
+     "avg": "75%",
+     "pos": 50,
+     "n": 221,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
   }
  }
 }

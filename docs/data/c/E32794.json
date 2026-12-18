@@ -26,43 +26,40 @@
  "mvv": {
   "words": [
    {
-    "text": "IT・AIと人のチカラ",
+    "text": "労働力不足を解決し 人と企業を豊かに",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "労働力不足解決のリーディングカンパニー",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "T型人材",
-    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
-    "text": "のもと、強みを活かしたビジネスを展開し、持続的な社会への貢献と企業価値の向上を実現します。",
-    "kind": "ビジョン",
+    "text": "世界に期待され 応援される企業であれ",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJOL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6690466.0,
    "pos": 55,
    "n": 596,
    "top": 45,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 4.3,
@@ -74,14 +71,14 @@
   "female_mgr": {
    "value": 18.8,
    "pos": 67,
-   "n": 427,
+   "n": 428,
    "top": 33,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 378,
+   "n": 377,
    "top": 21,
    "avg": 85.7
   },
@@ -94,10 +91,6 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []

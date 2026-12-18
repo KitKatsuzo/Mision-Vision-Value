@@ -26,7 +26,9 @@
    {
     "text": "情報を世界中の人に最適に届ける",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Gunosy Pride",
@@ -34,34 +36,39 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYKZ",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 7000000.0,
    "pos": 76,
-   "n": 547,
+   "n": 548,
    "top": 24,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 5.4,
    "pos": 39,
-   "n": 550,
+   "n": 551,
    "top": 61,
    "avg": 6.5
   },
   "growth": {
    "value": -28.4,
    "pos": 4,
-   "n": 554,
+   "n": 555,
    "top": 96,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

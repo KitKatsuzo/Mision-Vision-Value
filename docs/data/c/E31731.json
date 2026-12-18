@@ -29,17 +29,40 @@
     "text": "柔軟な発想と創造性、それを活かした技術力により地球環境に貢献します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "壊すことを考える会社",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "誇れる仕事をしよう",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "共に創ろう",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "挑戦を楽しもう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XZ7G",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6538000.0,
@@ -57,15 +80,15 @@
   },
   "female_mgr": {
    "value": 4.5,
-   "pos": 65,
+   "pos": 66,
    "n": 129,
-   "top": 35,
-   "avg": 3.4
+   "top": 34,
+   "avg": 3.2
   },
   "male_leave": {
    "value": 100.0,
    "pos": 81,
-   "n": 127,
+   "n": 128,
    "top": 19,
    "avg": 75.0
   },
@@ -78,6 +101,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -94,10 +125,6 @@
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

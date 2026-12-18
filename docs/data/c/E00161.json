@@ -88,12 +88,12 @@
    "pos": 41,
    "n": 129,
    "top": 59,
-   "avg": 3.4
+   "avg": 3.2
   },
   "male_leave": {
    "value": 16.6,
    "pos": 6,
-   "n": 127,
+   "n": 128,
    "top": 94,
    "avg": 75.0
   },
@@ -106,6 +106,14 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -123,15 +131,7 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "speed": {
-   "v": "hard",
-   "facts": []
-  },
-  "sincere": {
    "v": "hard",
    "facts": []
   }

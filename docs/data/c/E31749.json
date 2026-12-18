@@ -26,28 +26,32 @@
    {
     "text": "才能をつなぎ、世界をポジティブにする",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "世界中の才能をつなげるクリエイティブプラットフォームを創造していく",
     "kind": "ビジョン",
     "themes": [
+     "society",
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUME",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6349000.0,
-   "pos": 74,
+   "pos": 73,
    "n": 312,
-   "top": 26,
+   "top": 27,
    "avg": 5458901.5
   },
   "tenure": {
@@ -66,6 +70,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [

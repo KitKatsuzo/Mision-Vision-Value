@@ -27,28 +27,38 @@
     "text": "教育に変革を、子どもたちに生きる力を。",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society",
+     "grow"
     ]
    },
    {
-    "text": "大人になっても役に立つ真の学力",
-    "kind": "経営理念",
-    "themes": []
+    "text": "教育格差を根絶すること",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "教育にまつわる社会課題を解決する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUP0",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5494000.0,
    "pos": 18,
    "n": 596,
    "top": 82,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 3.66,
@@ -66,22 +76,13 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-1.1%",
-     "avg": "44.9%",
-     "pos": 14,
-     "n": 605,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

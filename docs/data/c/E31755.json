@@ -26,20 +26,64 @@
    {
     "text": "いつでもそばにいる。どこにいても支える。すべての人生を、守り続けたい。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere",
+     "society"
+    ]
    },
    {
-    "text": "人的資本経営",
-    "kind": "経営理念",
-    "themes": []
+    "text": "新たな価値を生み出し続け、安心を全国に届けるエッセンシャル・カンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "かんぽ生命保険は、お客さまから選ばれる真に日本一の保険会社を目指します。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員一人ひとりが成長でき、明るく生き生きと活躍できる環境をつくります。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "かんぽ生命保険は、経営理念を実現し、お客さまの人生を保険の力でお守りするという社会的使命を果たす",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員が主体的に行動する企業風土の定着",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な人材の活躍と柔軟な働き方の推進",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD29",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 7348000.0,
@@ -70,5 +114,80 @@
    "avg": 75.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "20.5年",
+     "avg": "6.4年",
+     "pos": 92,
+     "n": 14,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "735万円",
+     "avg": "836万円",
+     "pos": 31,
+     "n": 14,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "10.6%",
+     "avg": "20.5%",
+     "pos": 14,
+     "n": 15,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 86,
+     "n": 15,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

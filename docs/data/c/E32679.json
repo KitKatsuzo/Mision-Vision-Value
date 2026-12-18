@@ -26,19 +26,11 @@
  "mvv": {
   "words": [
    {
-    "text": "わたしたちの夢",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "おこない",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
     "text": "九州の元気を、世界へ",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "安全を最優先し、お客さま視点で考え、安心で快適な毎日と “わくわく”するときをつくる。",
@@ -48,25 +40,20 @@
     ]
    },
    {
-    "text": "健全な企業運営",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "環境と調和した事業展開",
-    "kind": "ビジョン",
+    "text": "デジタルの力で、まちを、お客さまを、社員を、元気に",
+    "kind": "その他",
     "themes": [
      "society",
-     "team"
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6HR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6399403.0,
@@ -105,15 +92,11 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

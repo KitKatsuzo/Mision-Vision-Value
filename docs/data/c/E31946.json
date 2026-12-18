@@ -26,19 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "新たな価値の創造",
+    "text": "もっと人のために",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様に満足いただける品質の高い製品を供給する",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "新たな価値の創造",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTF0",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 7897000.0,
@@ -77,6 +93,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [

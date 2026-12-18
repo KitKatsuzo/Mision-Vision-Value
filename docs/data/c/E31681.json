@@ -27,16 +27,16 @@
     "text": "セルフストレージ業界で必要不可欠のインフラとなり、セルフストレージ業界とともに発展する",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZNQN",
   "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 4201000.0,
@@ -61,8 +61,8 @@
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

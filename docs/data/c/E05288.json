@@ -6,20 +6,21 @@
  "sec": "2304",
  "jcn": "2010001072812",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XC7V",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZOTG",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 3.0,
-  "age": 53.3,
-  "tenure": 13.0,
-  "salary": 7918000.0,
+  "employees": 2.0,
+  "age": 51.5,
+  "tenure": 6.0,
+  "salary": 6077000.0,
   "female_mgr": 9.2,
-  "roe": 20.4,
-  "equity_ratio": 48.9,
-  "revenue": 19499573000.0,
-  "growth": 107.2
+  "male_leave": 50.0,
+  "roe": 19.1,
+  "equity_ratio": 49.7,
+  "revenue": 20794870000.0,
+  "growth": 91.1
  },
  "flags": {},
  "mvv": {
@@ -28,8 +29,8 @@
     "text": "Support the Hospitality",
     "kind": "ミッション",
     "themes": [
-     "society",
-     "sincere"
+     "sincere",
+     "society"
     ]
    },
    {
@@ -43,15 +44,15 @@
     "text": "Create Together",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "team"
+     "team",
+     "society"
     ]
    },
    {
     "text": "主客双方がお互いに満足し、信頼関係を強め、共に価値を高めていく「共創」に満ちた世界に貢献する。",
     "kind": "ビジョン",
     "themes": [
-     "society",
+     "sincere",
      "team"
     ]
    },
@@ -68,11 +69,11 @@
     "kind": "バリュー",
     "themes": [
      "grow",
-     "society"
+     "care"
     ]
    },
    {
-    "text": "お客様・社会・株主の皆さまの期待を超えよう、昨日までの自分自身を超えよう",
+    "text": "お客様・社会・株主の皆さまの期待を超えよう、昨日までの自分自身を超えようという気持ちが土台になる。",
     "kind": "行動指針",
     "themes": [
      "challenge",
@@ -82,47 +83,54 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XC7V",
-  "end": "2025-09-30"
+  "doc": "S100ZOTG",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 7918000.0,
-   "pos": 87,
-   "n": 547,
-   "top": 13,
-   "avg": 5883000.0
+   "value": 6077000.0,
+   "pos": 55,
+   "n": 548,
+   "top": 45,
+   "avg": 5885000.0
   },
   "tenure": {
-   "value": 13.0,
-   "pos": 88,
-   "n": 550,
-   "top": 12,
+   "value": 6.0,
+   "pos": 46,
+   "n": 551,
+   "top": 54,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 9.2,
    "pos": 20,
-   "n": 444,
+   "n": 446,
    "top": 80,
-   "avg": 18.8
+   "avg": 18.6
+  },
+  "male_leave": {
+   "value": 50.0,
+   "pos": 25,
+   "n": 411,
+   "top": 75,
+   "avg": 75.0
   },
   "growth": {
-   "value": 107.2,
-   "pos": 80,
-   "n": 554,
-   "top": 20,
-   "avg": 42.1
+   "value": 91.1,
+   "pos": 74,
+   "n": 555,
+   "top": 26,
+   "avg": 42.4
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   },
   "team": {
@@ -136,12 +144,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "107.2%",
-     "avg": "42.1%",
-     "pos": 80,
-     "n": 554,
+     "val": "91.1%",
+     "avg": "42.4%",
+     "pos": 74,
+     "n": 555,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     }
    ]
@@ -149,6 +157,35 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6年",
+     "avg": "6.5年",
+     "pos": 46,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "608万円",
+     "avg": "588万円",
+     "pos": 55,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
   }
  }
 }

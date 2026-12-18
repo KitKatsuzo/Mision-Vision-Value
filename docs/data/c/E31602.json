@@ -30,17 +30,26 @@
  "mvv": {
   "words": [
    {
+    "text": "全社員の一心同体経営",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
     "text": "仕事から得られる心の利益を大切にする",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z44N",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 9975807.0,
@@ -78,5 +87,39 @@
    "avg": 32.2
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.29年",
+     "avg": "13.1年",
+     "pos": 10,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "998万円",
+     "avg": "690万円",
+     "pos": 94,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

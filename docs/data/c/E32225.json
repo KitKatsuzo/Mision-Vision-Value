@@ -26,6 +26,13 @@
  "mvv": {
   "words": [
    {
+    "text": "“人”と“技術”を新しい時代のために",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "人々や企業から最も信頼される存在を目指して",
     "kind": "ビジョン",
     "themes": [
@@ -34,25 +41,26 @@
    },
    {
     "text": "人材こそが最大の資本である",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIGW",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6498000.0,
    "pos": 48,
    "n": 596,
    "top": 52,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 4.4,
@@ -64,14 +72,14 @@
   "female_mgr": {
    "value": 16.7,
    "pos": 61,
-   "n": 427,
+   "n": 428,
    "top": 39,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 378,
+   "n": 377,
    "top": 21,
    "avg": 85.7
   },
@@ -84,6 +92,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
@@ -91,6 +103,35 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.4年",
+     "avg": "6.3年",
+     "pos": 31,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "650万円",
+     "avg": "654万円",
+     "pos": 48,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

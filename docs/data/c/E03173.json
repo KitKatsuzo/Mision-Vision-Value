@@ -6,116 +6,134 @@
  "sec": "9823",
  "jcn": "5030001071058",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBFS",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZOEX",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 1058.0,
-  "age": 41.5,
-  "tenure": 11.7,
-  "salary": 5915000.0,
-  "female_mgr": 5.4,
-  "male_leave": 60.0,
-  "roe": 13.1,
-  "equity_ratio": 48.8,
-  "revenue": 191390000000.0,
-  "growth": 41.4
+  "employees": 57.0,
+  "age": 47.7,
+  "tenure": 13.2,
+  "salary": 6770000.0,
+  "female_mgr": 9.7,
+  "male_leave": 100.0,
+  "roe": 12.3,
+  "equity_ratio": 46.9,
+  "revenue": 228944000000.0,
+  "growth": 75.2
  },
  "flags": {},
  "mvv": {
   "words": [
    {
+    "text": "生産性の高い、魅力ある新フォーマット店舗の確立",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "高い店舗生産性を支える、人材の育成と仕組みの構築",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
     "text": "お客様とのつながりを通じた地域の笑顔への貢献",
     "kind": "その他",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "社員心得",
     "kind": "行動指針",
     "themes": [
-     "care"
+     "sincere"
+    ]
+   },
+   {
+    "text": "未来へとつなぐ、人と環境を笑顔にする店舗づくり",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBFS",
-  "end": "2025-09-30"
+  "doc": "S100ZOEX",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 5915000.0,
-   "pos": 64,
+   "value": 6770000.0,
+   "pos": 78,
    "n": 312,
-   "top": 36,
+   "top": 22,
    "avg": 5458901.5
   },
   "tenure": {
-   "value": 11.7,
-   "pos": 57,
+   "value": 13.2,
+   "pos": 65,
    "n": 312,
-   "top": 43,
+   "top": 35,
    "avg": 10.9
   },
   "female_mgr": {
-   "value": 5.4,
-   "pos": 22,
+   "value": 9.7,
+   "pos": 40,
    "n": 288,
-   "top": 78,
+   "top": 60,
    "avg": 12.5
   },
   "male_leave": {
-   "value": 60.0,
-   "pos": 37,
+   "value": 100.0,
+   "pos": 84,
    "n": 265,
-   "top": 63,
-   "avg": 73.3
+   "top": 16,
+   "avg": 75.0
   },
   "growth": {
-   "value": 41.4,
-   "pos": 58,
+   "value": 75.2,
+   "pos": 77,
    "n": 313,
-   "top": 42,
+   "top": 23,
    "avg": 33.5
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
+  "challenge": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "11.7年",
-     "avg": "10.9年",
-     "pos": 57,
-     "n": 312,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "75.2%",
+     "avg": "33.5%",
+     "pos": 77,
+     "n": 313,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "592万円",
-     "avg": "546万円",
-     "pos": 64,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

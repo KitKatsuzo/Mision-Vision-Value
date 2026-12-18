@@ -31,40 +31,48 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "社会有用の人材として社員を育成すること",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XAHG",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 4886000.0,
    "pos": 5,
    "n": 596,
    "top": 95,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 7.5,
-   "pos": 61,
+   "pos": 62,
    "n": 598,
-   "top": 39,
+   "top": 38,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 3.7,
    "pos": 7,
-   "n": 427,
+   "n": 428,
    "top": 93,
    "avg": 14.3
   },
   "male_leave": {
    "value": 40.0,
    "pos": 11,
-   "n": 378,
+   "n": 377,
    "top": 89,
    "avg": 85.7
   },
@@ -78,6 +86,10 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

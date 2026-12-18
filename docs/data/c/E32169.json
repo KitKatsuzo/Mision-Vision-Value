@@ -28,15 +28,42 @@
    {
     "text": "心のこもった製品をおとどけします",
     "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "コンプライアンス推進",
+    "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "従業員の安全と満足度向上",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "企業価値の向上",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "全てのステークホルダーへの貢献",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK9A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6234524.0,
@@ -71,8 +98,46 @@
    "pos": 11,
    "n": 229,
    "top": 89,
-   "avg": 20.1
+   "avg": 19.8
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "13.3年",
+     "avg": "16.1年",
+     "pos": 25,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "623万円",
+     "avg": "710万円",
+     "pos": 24,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

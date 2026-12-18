@@ -79,10 +79,10 @@
   },
   "male_leave": {
    "value": 90.1,
-   "pos": 60,
+   "pos": 59,
    "n": 83,
-   "top": 40,
-   "avg": 80.5
+   "top": 41,
+   "avg": 81.1
   },
   "growth": {
    "value": 14.0,
@@ -119,7 +119,7 @@
    "facts": []
   },
   "diverse": {
-   "v": "match",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
@@ -138,12 +138,12 @@
      "k": "男性の育休取得率",
      "item": "male_leave",
      "val": "90.1%",
-     "avg": "80.5%",
-     "pos": 60,
+     "avg": "81.1%",
+     "pos": 59,
      "n": 83,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
+     "good": 0
     }
    ]
   }

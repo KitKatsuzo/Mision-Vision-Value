@@ -28,22 +28,40 @@
    {
     "text": "勇者たらんと。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "小さな僕等が持ち得るものは、一人一人の知恵と勇気と諦めない強い心だけだ。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "どんな時でも、「その一歩」が踏み出せるように。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCY2",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6112395.0,
    "pos": 35,
    "n": 596,
    "top": 65,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 7.6,
@@ -55,14 +73,14 @@
   "female_mgr": {
    "value": 7.7,
    "pos": 19,
-   "n": 427,
+   "n": 428,
    "top": 81,
    "avg": 14.3
   },
   "male_leave": {
    "value": 2.0,
    "pos": 4,
-   "n": 378,
+   "n": 377,
    "top": 96,
    "avg": 85.7
   },
@@ -74,5 +92,27 @@
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.7%",
+     "avg": "44.9%",
+     "pos": 30,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

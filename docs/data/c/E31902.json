@@ -31,31 +31,49 @@
     ]
    },
    {
-    "text": "リアルなITコミュニケーションで豊かな社会形成に貢献する",
-    "kind": "経営理念",
+    "text": "柔軟な思考と発想で、次世代のニーズをつかむ",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
-    "text": "すべての働く人を支える",
-    "kind": "経営理念",
-    "themes": []
+    "text": "ゼロから何かを生み出す喜びをお客様とともに",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "一人ひとりがパイオニア精神を持ち続けること",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ビジネスICTツールを社会インフラに、すべての企業にITメリットを",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y0W0",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6154000.0,
    "pos": 36,
    "n": 596,
    "top": 64,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 9.0,
@@ -75,6 +93,27 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39%",
+     "avg": "44.9%",
+     "pos": 45,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

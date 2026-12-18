@@ -28,62 +28,82 @@
     "text": "新しいテクノロジーを駆使し、今までになかった新しい便利、新しいよろこびを創り出し、世の中に応援し、社会に貢献していく",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "新しい便利、新しいよろこびをつくる。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YMZU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5328000.0,
    "pos": 33,
-   "n": 547,
+   "n": 548,
    "top": 67,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 5.0,
-   "pos": 35,
-   "n": 550,
-   "top": 65,
+   "pos": 34,
+   "n": 551,
+   "top": 66,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 10.0,
    "pos": 24,
-   "n": 444,
+   "n": 446,
    "top": 76,
-   "avg": 18.8
+   "avg": 18.6
   },
   "male_leave": {
    "value": 0.0,
    "pos": 3,
-   "n": 407,
+   "n": 411,
    "top": 97,
    "avg": 75.0
   },
   "growth": {
    "value": 578.7,
    "pos": 97,
-   "n": 554,
+   "n": 555,
    "top": 3,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
  "check": {
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "578.7%",
+     "avg": "42.4%",
+     "pos": 97,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

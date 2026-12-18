@@ -27,28 +27,46 @@
   "words": [
    {
     "text": "日本発を世界へ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "日本発を世界に発信するファッションカンパニーを創造するとともに、事業拡大を通じて、顧客、従業員、取引先、株主の幸せと夢を",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "ファッションプロフェッショナル集団",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "営業力＝人材",
     "kind": "ビジョン",
     "themes": [
-     "grow"
+     "grow",
+     "team"
     ]
+   },
+   {
+    "text": "Next Made in Japan",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界10大都市展開",
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y0D8",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6787000.0,
@@ -76,7 +94,7 @@
    "pos": 5,
    "n": 265,
    "top": 95,
-   "avg": 73.3
+   "avg": 75.0
   },
   "growth": {
    "value": 34.7,
@@ -87,8 +105,20 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

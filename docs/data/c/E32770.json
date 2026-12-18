@@ -27,34 +27,41 @@
    {
     "text": "ＭＡＤＥ ＢＹ ＪＭＣ",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "ものづくりに知性を。",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "全ての患者さんが安全に心臓カテーテル治療を受けられることを目指す",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "持続可能な社会の実現を、ものづくりの現場から加速させる。",
-    "kind": "ビジョン",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "全ての患者さんが安全に心臓カテーテル治療を受けられることを目指す",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSBE",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 4755948.0,
@@ -93,9 +100,22 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "33.4%",
+     "avg": "35.8%",
+     "pos": 48,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
   },
   "society": {
    "v": "none",

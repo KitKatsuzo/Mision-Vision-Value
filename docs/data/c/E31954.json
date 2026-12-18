@@ -28,20 +28,25 @@
    {
     "text": "精密加工の力で世界を動かす",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "精密の力で世界を動かす",
-    "kind": "パーパス",
-    "themes": []
+    "text": "グローバルでの協働：グループ全体の力を活かし、共に働きます。",
+    "kind": "ミッション",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTLM",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5162000.0,
@@ -55,19 +60,19 @@
    "pos": 66,
    "n": 209,
    "top": 34,
-   "avg": 15.6
+   "avg": 15.8
   },
   "female_mgr": {
    "value": 14.5,
    "pos": 94,
-   "n": 171,
+   "n": 172,
    "top": 6,
    "avg": 4.0
   },
   "male_leave": {
    "value": 100.0,
    "pos": 88,
-   "n": 178,
+   "n": 179,
    "top": 12,
    "avg": 83.3
   },
@@ -79,5 +84,31 @@
    "avg": 26.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "2.8%",
+     "avg": "26.9%",
+     "pos": 18,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

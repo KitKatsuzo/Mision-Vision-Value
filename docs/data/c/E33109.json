@@ -28,21 +28,21 @@
     "kind": "経営理念",
     "themes": [
      "challenge",
-     "sincere"
+     "society"
     ]
    },
    {
-    "text": "人権の尊重",
+    "text": "コスト意識",
     "kind": "行動指針",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y14Y",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6316000.0,
@@ -84,8 +84,8 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

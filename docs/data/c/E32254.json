@@ -26,34 +26,42 @@
  "mvv": {
   "words": [
    {
-    "text": "優秀な人材の確保と、能力開発・育成を図ることが企業の発展と成長の根源である",
-    "kind": "ミッション",
+    "text": "食を守り、ひとを育む",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "人材育成",
+    "kind": "経営理念",
     "themes": [
      "grow"
     ]
    },
    {
-    "text": "食を守り、ひとを育む",
-    "kind": "経営理念",
-    "themes": []
+    "text": "真のプロフェッショナル",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "夢をカタチにできる",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "チェーン各段階における課税",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9E6",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5334000.0,
@@ -81,7 +89,7 @@
    "pos": 15,
    "n": 265,
    "top": 85,
-   "avg": 73.3
+   "avg": 75.0
   },
   "growth": {
    "value": 41.0,
@@ -92,9 +100,30 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41%",
+     "avg": "33.5%",
+     "pos": 57,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

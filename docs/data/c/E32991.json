@@ -28,15 +28,33 @@
    {
     "text": "やさしく、つよく、おもしろく。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "関わる人たちひとりひとりに、「よかった」と思ってもらえる「いい時間」を提供する",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠実と貢献",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZKDF",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 7130000.0,
@@ -64,7 +82,7 @@
    "pos": 84,
    "n": 265,
    "top": 16,
-   "avg": 73.3
+   "avg": 75.0
   },
   "growth": {
    "value": 81.5,
@@ -74,5 +92,31 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "81.5%",
+     "avg": "33.5%",
+     "pos": 79,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

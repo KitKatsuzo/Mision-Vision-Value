@@ -25,26 +25,47 @@
  "mvv": {
   "words": [
    {
-    "text": "顧客に満足を戴ける取引に徹する",
+    "text": "Customer Satisfaction through Lumber",
     "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "Customer Satisfaction through Lumber 木材を通じて顧客に満足戴ける取引に徹する",
+    "text": "木材を通じて顧客に満足いただける取引に徹する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "一、我社は、木造住宅資材の販売流通を通して社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "適正な価格による高品質商品の供給、的確な情報と真心のこもったサービスの提供により顧客の信頼を勝ち取ること",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客に満足を戴ける取引に徹する",
     "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYY4",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 4932000.0,
@@ -78,6 +99,10 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

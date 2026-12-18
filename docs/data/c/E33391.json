@@ -29,33 +29,32 @@
     "text": "未来のソフトウエアを形にする",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "各種ソフトウエア・ハードウエアを知能化する技術",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
     "text": "人とソフトウエアの共進化",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XC4P",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 9228000.0,
    "pos": 91,
    "n": 596,
    "top": 9,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 1.5,
@@ -66,15 +65,15 @@
   },
   "female_mgr": {
    "value": 8.1,
-   "pos": 21,
-   "n": 427,
-   "top": 79,
+   "pos": 20,
+   "n": 428,
+   "top": 80,
    "avg": 14.3
   },
   "male_leave": {
    "value": 90.0,
    "pos": 56,
-   "n": 378,
+   "n": 377,
    "top": 44,
    "avg": 85.7
   },
@@ -87,6 +86,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "149.5%",
+     "avg": "44.9%",
+     "pos": 84,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

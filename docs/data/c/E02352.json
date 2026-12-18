@@ -6,21 +6,21 @@
  "sec": "7760",
  "jcn": "3120001059756",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XAL6",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZOOA",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 212.0,
-  "age": 43.3,
-  "tenure": 12.4,
-  "salary": 8038000000.0,
-  "female_mgr": 0.0,
+  "employees": 220.0,
+  "age": 41.0,
+  "tenure": 11.7,
+  "salary": 8511000000.0,
+  "female_mgr": 3.3,
   "male_leave": 100.0,
-  "roe": 17.5,
-  "equity_ratio": 51.0,
-  "revenue": 17941000000.0,
-  "growth": 55.0
+  "roe": 16.8,
+  "equity_ratio": 54.0,
+  "revenue": 21019000000.0,
+  "growth": 76.8
  },
  "flags": {},
  "mvv": {
@@ -31,27 +31,62 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "社会の安全・快適・エコロジーに貢献すること",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界の安全・安心と持続可能な社会の実現に貢献してまいります",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "プロフェッショナル人材が集結する企業",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "イノベーションの推進",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "チャレンジ精神と自己実現を追求できる組織文化を醸成する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XAL6",
-  "end": "2025-09-30"
+  "doc": "S100ZOOA",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-11",
+ "updated": "2026-12-17",
  "bench": {
   "tenure": {
-   "value": 12.4,
-   "pos": 45,
+   "value": 11.7,
+   "pos": 33,
    "n": 50,
-   "top": 55,
+   "top": 67,
    "avg": 13.1
   },
   "female_mgr": {
-   "value": 0.0,
-   "pos": 0,
+   "value": 3.3,
+   "pos": 11,
    "n": 42,
-   "top": 100,
+   "top": 89,
    "avg": 8.8
   },
   "male_leave": {
@@ -62,10 +97,10 @@
    "avg": 87.5
   },
   "growth": {
-   "value": 55.0,
-   "pos": 82,
+   "value": 76.8,
+   "pos": 88,
    "n": 50,
-   "top": 18,
+   "top": 12,
    "avg": 32.2
   }
  },
@@ -73,6 +108,27 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "76.8%",
+     "avg": "32.2%",
+     "pos": 88,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

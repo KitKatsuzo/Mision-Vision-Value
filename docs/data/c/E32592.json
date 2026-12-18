@@ -29,32 +29,24 @@
     "text": "唯一無二の”おもてなし”と”おいしさ”で笑顔あふれる未来を創造する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "串カツ田中",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "鳥と卵の専門店 鳥玉",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "タレ焼肉と包み野菜の専門店 焼肉くるとん",
-    "kind": "経営理念",
-    "themes": []
+    "text": "お客様の笑顔を生む",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XN24",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5837000.0,
@@ -82,7 +74,7 @@
    "pos": 12,
    "n": 265,
    "top": 88,
-   "avg": 73.3
+   "avg": 75.0
   },
   "growth": {
    "value": 323.2,
@@ -93,25 +85,12 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "323.2%",
-     "avg": "33.5%",
-     "pos": 98,
-     "n": 313,
-     "src": "有価証券報告書",
-     "at": "2025-11-30",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

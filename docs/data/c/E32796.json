@@ -31,74 +31,95 @@
     "themes": []
    },
    {
-    "text": "未来を創る人材の育成と獲得",
-    "kind": "経営理念",
+    "text": "未来にやさしい空間を",
+    "kind": "ミッション",
     "themes": [
-     "grow",
      "society"
     ]
    },
    {
-    "text": "“Good Ethical Company”のファンベース構築",
-    "kind": "経営理念",
-    "themes": []
+    "text": "Create More Fun and More Fans!",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "Good Ethical Company 気のあうエシカルな仲間たち",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTA7",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 7613000.0,
    "pos": 84,
-   "n": 547,
+   "n": 548,
    "top": 16,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 14.4,
    "pos": 92,
-   "n": 550,
+   "n": 551,
    "top": 8,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 13.9,
    "pos": 37,
-   "n": 444,
+   "n": 446,
    "top": 63,
-   "avg": 18.8
+   "avg": 18.6
   },
   "male_leave": {
    "value": 75.0,
    "pos": 50,
-   "n": 407,
+   "n": 411,
    "top": 50,
    "avg": 75.0
   },
   "growth": {
    "value": 70.4,
    "pos": 67,
-   "n": 554,
+   "n": 555,
    "top": 33,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "70.4%",
+     "avg": "42.4%",
+     "pos": 67,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

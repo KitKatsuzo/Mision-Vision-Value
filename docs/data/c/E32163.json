@@ -32,30 +32,40 @@
    {
     "text": "新しい常識で、地球と人をグリーンにする。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
-    "text": "自分でつかうエネルギー",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "自分で創る",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "Green300",
+    "text": "1000万人が、『自分でつかうエネルギー』を『自分で創る』社会を実現する。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "個人や企業の永続性",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "再生可能エネルギー社会",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YRWH",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6491033.0,
@@ -74,7 +84,7 @@
   "male_leave": {
    "value": 0.0,
    "pos": 2,
-   "n": 127,
+   "n": 128,
    "top": 98,
    "avg": 75.0
   },
@@ -86,5 +96,27 @@
    "avg": 27.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "155.4%",
+     "avg": "27.6%",
+     "pos": 99,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

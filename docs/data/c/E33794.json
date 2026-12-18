@@ -24,49 +24,69 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "私たちの目標",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "われわれは地球環境の保全と持続可能な社会の実現を経営の最重要事項の一つであることを認識し、企業活動すべてにおいて地球環境",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YACF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6386000.0,
    "pos": 62,
-   "n": 547,
+   "n": 548,
    "top": 38,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 11.9,
    "pos": 83,
-   "n": 550,
+   "n": 551,
    "top": 17,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 13.4,
    "pos": 35,
-   "n": 444,
+   "n": 446,
    "top": 65,
-   "avg": 18.8
+   "avg": 18.6
   },
   "male_leave": {
    "value": 83.3,
    "pos": 60,
-   "n": 407,
+   "n": 411,
    "top": 40,
    "avg": 75.0
   },
   "growth": {
    "value": 22.2,
    "pos": 33,
-   "n": 554,
+   "n": 555,
    "top": 67,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

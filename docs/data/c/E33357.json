@@ -27,56 +27,103 @@
    {
     "text": "人と企業の笑顔が見たい",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere",
+     "society"
+    ]
    },
    {
     "text": "社会人学校",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "society"
+     "grow"
+    ]
+   },
+   {
+    "text": "健康経営宣言",
+    "kind": "その他",
+    "themes": [
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBSY",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 4372000.0,
    "pos": 10,
-   "n": 547,
+   "n": 548,
    "top": 90,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 4.9,
    "pos": 33,
-   "n": 550,
+   "n": 551,
    "top": 67,
    "avg": 6.5
   },
   "male_leave": {
    "value": 56.0,
-   "pos": 31,
-   "n": 407,
-   "top": 69,
+   "pos": 30,
+   "n": 411,
+   "top": 70,
    "avg": 75.0
   },
   "growth": {
    "value": 59.4,
    "pos": 62,
-   "n": 554,
+   "n": 555,
    "top": 38,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.9年",
+     "avg": "6.5年",
+     "pos": 33,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "437万円",
+     "avg": "588万円",
+     "pos": 10,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
   }
  }
 }

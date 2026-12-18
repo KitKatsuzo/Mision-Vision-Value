@@ -26,17 +26,17 @@
     "text": "私たちは、がん免疫治療分野の最先端を切り拓くことにより、一人ひとりが自らの力でがんを克服する世界を実現します。",
     "kind": "経営理念",
     "themes": [
-     "diverse",
-     "speed"
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ3C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 9382000.0,
@@ -61,12 +61,25 @@
   }
  },
  "check": {
-  "diverse": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-99.5%",
+     "avg": "25.1%",
+     "pos": 0,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   },
-  "speed": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

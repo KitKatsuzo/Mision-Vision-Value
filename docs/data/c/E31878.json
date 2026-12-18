@@ -29,38 +29,61 @@
     "text": "ITサービスで企業の成長を継続的に支援します",
     "kind": "ミッション",
     "themes": [
-     "grow"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "日本を代表する企業になる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "継続的な進化",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "誠実な合理性",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "不確実性への挑戦",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "ラクスリーダーシッププリンシプル（RLP）",
     "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "ラクスAWARD",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "grow",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL65",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6647000.0,
    "pos": 54,
    "n": 596,
    "top": 46,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 3.2,
@@ -72,14 +95,14 @@
   "female_mgr": {
    "value": 5.8,
    "pos": 14,
-   "n": 427,
+   "n": 428,
    "top": 86,
    "avg": 14.3
   },
   "male_leave": {
    "value": 75.8,
    "pos": 37,
-   "n": 378,
+   "n": 377,
    "top": 63,
    "avg": 85.7
   },
@@ -92,8 +115,37 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "192.2%",
+     "avg": "44.9%",
+     "pos": 89,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

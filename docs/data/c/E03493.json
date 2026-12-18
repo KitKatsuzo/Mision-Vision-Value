@@ -113,10 +113,10 @@
   },
   "male_leave": {
    "value": 100.0,
-   "pos": 82,
+   "pos": 81,
    "n": 83,
-   "top": 18,
-   "avg": 80.5
+   "top": 19,
+   "avg": 81.1
   },
   "growth": {
    "value": 10.3,
@@ -127,6 +127,14 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -143,14 +151,6 @@
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

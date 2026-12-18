@@ -6,21 +6,21 @@
  "sec": "7792",
  "jcn": "8120001073372",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBZW",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZOLA",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 104.0,
-  "age": 44.1,
-  "tenure": 7.1,
-  "salary": 6069000.0,
-  "female_mgr": 11.8,
-  "male_leave": 75.0,
-  "roe": 28.6,
-  "equity_ratio": 76.9,
-  "revenue": 6917910000.0,
-  "growth": 84.4
+  "employees": 108.0,
+  "age": 43.9,
+  "tenure": 7.3,
+  "salary": 6317000.0,
+  "female_mgr": 17.6,
+  "male_leave": 125.0,
+  "roe": 26.4,
+  "equity_ratio": 79.5,
+  "revenue": 9001342000.0,
+  "growth": 93.0
  },
  "flags": {},
  "mvv": {
@@ -46,74 +46,74 @@
   ],
   "by": "rule",
   "v": 2,
-  "doc": "S100XBZW",
-  "end": "2025-09-30"
+  "doc": "S100ZOLA",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 6069000.0,
-   "pos": 57,
+   "value": 6317000.0,
+   "pos": 63,
    "n": 109,
-   "top": 43,
+   "top": 37,
    "avg": 5728256.0
   },
   "tenure": {
-   "value": 7.1,
-   "pos": 11,
+   "value": 7.3,
+   "pos": 13,
    "n": 110,
-   "top": 89,
+   "top": 87,
    "avg": 14.2
   },
   "female_mgr": {
-   "value": 11.8,
-   "pos": 66,
+   "value": 17.6,
+   "pos": 81,
    "n": 92,
-   "top": 34,
+   "top": 19,
    "avg": 9.6
   },
   "male_leave": {
-   "value": 75.0,
-   "pos": 37,
+   "value": 125.0,
+   "pos": 100,
    "n": 83,
-   "top": 63,
-   "avg": 80.5
+   "top": 1,
+   "avg": 81.1
   },
   "growth": {
-   "value": 84.4,
-   "pos": 89,
+   "value": 93.0,
+   "pos": 90,
    "n": 110,
-   "top": 11,
+   "top": 10,
    "avg": 17.2
   }
  },
  "check": {
   "care": {
-   "v": "gap",
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
-     "val": "7.1年",
+     "val": "7.3年",
      "avg": "14.2年",
-     "pos": 11,
+     "pos": 13,
      "n": 110,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     },
     {
      "kind": "metric",
      "k": "平均年間給与",
      "item": "salary",
-     "val": "607万円",
+     "val": "632万円",
      "avg": "573万円",
-     "pos": 57,
+     "pos": 63,
      "n": 109,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
+     "at": "2026-09-30",
+     "good": 1
     }
    ]
   },

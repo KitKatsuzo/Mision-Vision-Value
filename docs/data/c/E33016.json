@@ -27,7 +27,8 @@
     "text": "アイデアと探究心で、“あたりまえ”を革新する。",
     "kind": "パーパス",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
@@ -39,16 +40,47 @@
    },
    {
     "text": "アイデア、どんどん発信しよう！",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "たゆまぬ探究心で、形にしよう！",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "学び続け、成長し続け！",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "失敗はステップ、恐れず飛び込もう！",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ハートフルな話し方、心地よい聴き方！",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH49",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5705000.0,
@@ -89,6 +121,22 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

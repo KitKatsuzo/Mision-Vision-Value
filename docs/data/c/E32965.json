@@ -26,25 +26,18 @@
    {
     "text": "食の力で、人と人をつないでいく。",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "理論原価差異",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "United & Collective",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y7EJ",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 4387000.0,
@@ -68,5 +61,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

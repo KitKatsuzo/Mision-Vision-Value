@@ -1,7 +1,7 @@
 {
  "built": "2026-12-17",
- "companies": 3775,
- "tracked": 1034,
+ "companies": 3776,
+ "tracked": 1212,
  "industries": [
   [
    "情報・通信業",
@@ -9,7 +9,7 @@
   ],
   [
    "サービス業",
-   558
+   559
   ],
   [
    "小売業",
@@ -138,23 +138,39 @@
  ],
  "years": 5,
  "model": "gemini-flash-lite-latest",
- "words": 13433,
+ "words": 13741,
  "gbiz": false,
  "ai": {
-  "ok": 7,
-  "fail": 1,
+  "ok": 474,
+  "fail": 16,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
   "errors": [
    [
-    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
+    "Expecting property name enclosed in double quotes: line 6 column 7 (char 69)",
+    1
+   ],
+   [
+    "AIの答えにJSONが無い",
+    1
+   ],
+   [
+    "Expecting property name enclosed in double quotes: line 57 column 7 (char 869)",
+    1
+   ],
+   [
+    "Extra data: line 21 column 4 (char 422)",
+    1
+   ],
+   [
+    "Extra data: line 14 column 4 (char 261)",
     1
    ]
   ]
  },
  "mvv": {
-  "ai": 2655,
+  "ai": 2878,
   "none": 114,
-  "fail": 164,
-  "rule": 842
+  "fail": 138,
+  "rule": 646
  }
 }

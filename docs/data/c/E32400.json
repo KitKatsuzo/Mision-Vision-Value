@@ -31,37 +31,39 @@
    {
     "text": "世界中の人々を魅了する会社を創る",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "テクノロジーによって人の可能性を拡げる事業を創造していく",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    },
    {
-    "text": "働きがいのある社会",
-    "kind": "ビジョン",
+    "text": "People Tech Company",
+    "kind": "その他",
     "themes": [
-     "care",
-     "society"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZO95",
   "end": "2026-09-30"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 9106000.0,
    "pos": 91,
    "n": 596,
    "top": 9,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 4.6,
@@ -73,19 +75,23 @@
   "female_mgr": {
    "value": 0.0,
    "pos": 1,
-   "n": 427,
+   "n": 428,
    "top": 99,
    "avg": 14.3
   },
   "growth": {
    "value": 25.7,
-   "pos": 33,
+   "pos": 32,
    "n": 605,
-   "top": 67,
+   "top": 68,
    "avg": 44.9
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -95,7 +101,7 @@
      "item": "growth",
      "val": "25.7%",
      "avg": "44.9%",
-     "pos": 33,
+     "pos": 32,
      "n": 605,
      "src": "有価証券報告書",
      "at": "2026-09-30",
@@ -103,36 +109,7 @@
     }
    ]
   },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "4.6年",
-     "avg": "6.3年",
-     "pos": 34,
-     "n": 598,
-     "src": "有価証券報告書",
-     "at": "2026-09-30",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "911万円",
-     "avg": "655万円",
-     "pos": 91,
-     "n": 596,
-     "src": "有価証券報告書",
-     "at": "2026-09-30",
-     "good": 1
-    }
-   ]
-  },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

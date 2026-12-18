@@ -74,24 +74,28 @@
    "pos": 85,
    "n": 129,
    "top": 15,
-   "avg": 3.4
+   "avg": 3.2
   },
   "male_leave": {
    "value": 88.6,
-   "pos": 63,
-   "n": 127,
-   "top": 37,
+   "pos": 64,
+   "n": 128,
+   "top": 36,
    "avg": 75.0
   },
   "growth": {
    "value": 14.7,
-   "pos": 24,
+   "pos": 23,
    "n": 142,
-   "top": 76,
+   "top": 77,
    "avg": 27.6
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -101,7 +105,7 @@
      "item": "growth",
      "val": "14.7%",
      "avg": "27.6%",
-     "pos": 24,
+     "pos": 23,
      "n": 142,
      "src": "有価証券報告書",
      "at": "2026-03-31",
@@ -110,10 +114,6 @@
    ]
   },
   "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "society": {
    "v": "none",
    "facts": []
   }

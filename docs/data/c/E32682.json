@@ -26,19 +26,33 @@
   "words": [
    {
     "text": "環境創造企業",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "業界一働きがいのある会社",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "緑空間創造企業としての使命を果たしてまいります",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCY4",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5737000.0,
@@ -59,7 +73,7 @@
    "pos": 83,
    "n": 129,
    "top": 17,
-   "avg": 3.4
+   "avg": 3.2
   },
   "growth": {
    "value": 45.5,
@@ -70,24 +84,40 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "45.5%",
-     "avg": "27.6%",
-     "pos": 79,
-     "n": 142,
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.7年",
+     "avg": "15.6年",
+     "pos": 13,
+     "n": 148,
      "src": "有価証券報告書",
      "at": "2025-09-30",
-     "good": 1
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "574万円",
+     "avg": "812万円",
+     "pos": 7,
+     "n": 147,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

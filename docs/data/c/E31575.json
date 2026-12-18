@@ -24,17 +24,56 @@
  "mvv": {
   "words": [
    {
-    "text": "プラント運営・メンテナンス",
-    "kind": "バリュー",
+    "text": "技術の革新と開発で未来に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "顧客満足の向上",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "働き甲斐のある社風",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "技術革新と開発力による社会貢献",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "コンプライアンス経営の徹底",
+    "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "技術の革新と開発で社会に貢献することを経営理念とし",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3CO",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 7087456.0,
@@ -48,7 +87,7 @@
    "pos": 2,
    "n": 209,
    "top": 98,
-   "avg": 15.6
+   "avg": 15.8
   },
   "growth": {
    "value": 18.0,
@@ -58,5 +97,64 @@
    "avg": 26.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18%",
+     "avg": "26.9%",
+     "pos": 42,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.7年",
+     "avg": "15.8年",
+     "pos": 2,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "709万円",
+     "avg": "691万円",
+     "pos": 61,
+     "n": 208,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

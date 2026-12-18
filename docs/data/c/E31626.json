@@ -27,22 +27,31 @@
    {
     "text": "Tech Tomorrow ～テクノロジーを活用して、わたしたちがつくった新しいサービスで、昨日よりも便利な生活を創る～",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Work Style for Next iRidge",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG4N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 7475000.0,
    "pos": 74,
    "n": 596,
    "top": 26,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 4.0,
@@ -54,7 +63,7 @@
   "male_leave": {
    "value": 50.0,
    "pos": 14,
-   "n": 378,
+   "n": 377,
    "top": 86,
    "avg": 85.7
   },
@@ -66,5 +75,27 @@
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "50%",
+     "avg": "85.7%",
+     "pos": 14,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

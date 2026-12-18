@@ -6,21 +6,21 @@
  "sec": "4051",
  "jcn": "5011001064508",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100X9ZE",
-  "submitted": "2025-12-12"
+  "end": "2026-09-30",
+  "doc": "S100ZOJQ",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 106.0,
-  "age": 39.7,
+  "employees": 122.0,
+  "age": 39.6,
   "tenure": 3.9,
-  "salary": 13346000.0,
-  "female_mgr": 4.7,
+  "salary": 11461000.0,
+  "female_mgr": 8.2,
   "male_leave": 100.0,
-  "roe": 27.5,
-  "equity_ratio": 757.88,
-  "revenue": 17927780000.0,
-  "growth": 152.9
+  "roe": 28.7,
+  "equity_ratio": 888.12,
+  "revenue": 22596320000.0,
+  "growth": 119.5
  },
  "flags": {},
  "mvv": {
@@ -51,17 +51,17 @@
   ],
   "by": "rule",
   "v": 2,
-  "doc": "S100X9ZE",
-  "end": "2025-09-30"
+  "doc": "S100ZOJQ",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 13346000.0,
-   "pos": 99,
+   "value": 11461000.0,
+   "pos": 97,
    "n": 596,
-   "top": 1,
-   "avg": 6549000.0
+   "top": 3,
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 3.9,
@@ -71,24 +71,24 @@
    "avg": 6.3
   },
   "female_mgr": {
-   "value": 4.7,
-   "pos": 9,
-   "n": 427,
-   "top": 91,
+   "value": 8.2,
+   "pos": 21,
+   "n": 428,
+   "top": 79,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 378,
+   "n": 377,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
-   "value": 152.9,
-   "pos": 85,
+   "value": 119.5,
+   "pos": 78,
    "n": 605,
-   "top": 15,
+   "top": 22,
    "avg": 44.9
   }
  },

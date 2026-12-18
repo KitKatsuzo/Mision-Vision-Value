@@ -26,6 +26,13 @@
  "mvv": {
   "words": [
    {
+    "text": "より豊かなインターネット社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "事業成長と働きやすさの高次元での両立",
     "kind": "ミッション",
     "themes": [
@@ -33,19 +40,19 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZASH",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6798867.0,
    "pos": 58,
    "n": 596,
    "top": 42,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 5.5,
@@ -56,15 +63,15 @@
   },
   "female_mgr": {
    "value": 25.0,
-   "pos": 79,
-   "n": 427,
-   "top": 21,
+   "pos": 78,
+   "n": 428,
+   "top": 22,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 378,
+   "n": 377,
    "top": 21,
    "avg": 85.7
   },
@@ -77,6 +84,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []

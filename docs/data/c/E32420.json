@@ -26,20 +26,33 @@
  "mvv": {
   "words": [
    {
+    "text": "ECの可能性を無限大に",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "誠実・愛・感謝・謙虚・調和",
     "kind": "バリュー",
     "themes": [
-     "sincere",
-     "team"
+     "sincere"
+    ]
+   },
+   {
+    "text": "“ありがとう”を、未来に繋げよう",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIJ8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5709000.0,
@@ -67,7 +80,7 @@
    "pos": 17,
    "n": 265,
    "top": 83,
-   "avg": 73.3
+   "avg": 75.0
   },
   "growth": {
    "value": 7.7,
@@ -78,12 +91,29 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "7.7%",
+     "avg": "33.5%",
+     "pos": 25,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

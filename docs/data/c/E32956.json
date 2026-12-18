@@ -29,72 +29,108 @@
     "text": "マーケテイングの力で、企業をもっと顧客の近くへ。",
     "kind": "ミッション",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
     "text": "The Marketer",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "Fellowship",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "Breakthrough",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6LQ",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 4961460.0,
    "pos": 22,
-   "n": 547,
+   "n": 548,
    "top": 78,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 6.4,
    "pos": 49,
-   "n": 550,
+   "n": 551,
    "top": 51,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 29.4,
    "pos": 75,
-   "n": 444,
+   "n": 446,
    "top": 25,
-   "avg": 18.8
+   "avg": 18.6
   },
   "male_leave": {
    "value": 0.0,
    "pos": 3,
-   "n": 407,
+   "n": 411,
    "top": 97,
    "avg": 75.0
   },
   "growth": {
    "value": 6.3,
    "pos": 18,
-   "n": 554,
+   "n": 555,
    "top": 82,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.3%",
+     "avg": "42.4%",
+     "pos": 18,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
   }
  }
 }

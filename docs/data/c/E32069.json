@@ -26,26 +26,63 @@
  "mvv": {
   "words": [
    {
-    "text": "成長投資による利益拡大",
-    "kind": "バリュー",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
     "text": "私たちは事業を通じて、健やかで豊かな社会の実現に貢献します",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "フェアスピリットと変革への挑戦を大切にし、従業員とともに持続的に成長する食品リーディングカンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "安全安心と品質の追求による、価値ある商品とサービスの提供",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "有言実行の徹底による信頼関係の構築、強化",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "全員参加の闊達な意思疎通と相互理解による能力開発と育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "コンプライアンスを最優先とした、公明正大で透明性のある行動",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地球環境に配慮した事業活動の推進",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCXD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 7659584.0,
@@ -84,12 +121,37 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25.4%",
+     "avg": "22.1%",
+     "pos": 57,
+     "n": 125,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

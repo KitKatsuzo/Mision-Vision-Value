@@ -24,20 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "エンドユーザーの視点にたって、高い信頼性と安全性を備えたシステム構築を目指し、金融資本市場の発展と豊かな社会の実現に貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "彩りある未来",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の期待を超える商品・サービスの継続的な提供を通じてあらゆるお客様のさらなる満足の確保、維持、向上",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XVCG",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6350000.0,
    "pos": 42,
    "n": 596,
    "top": 58,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 6.5,
@@ -49,24 +72,33 @@
   "female_mgr": {
    "value": 4.8,
    "pos": 10,
-   "n": 427,
+   "n": 428,
    "top": 90,
    "avg": 14.3
   },
   "male_leave": {
    "value": 100.0,
    "pos": 79,
-   "n": 378,
+   "n": 377,
    "top": 21,
    "avg": 85.7
   },
   "growth": {
    "value": 97.8,
-   "pos": 73,
+   "pos": 74,
    "n": 605,
-   "top": 27,
+   "top": 26,
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

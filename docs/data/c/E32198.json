@@ -23,20 +23,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "私たちは、国際社会の中で社員一人一人の自己の成長と企業の安定、発展をはかり感謝と誠意をもって顧客へサービスを提供し社会に",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "新しいバリュー",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YEVM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 4144000.0,
    "pos": 1,
    "n": 596,
    "top": 99,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 9.8,
@@ -48,7 +64,7 @@
   "female_mgr": {
    "value": 36.4,
    "pos": 93,
-   "n": 427,
+   "n": 428,
    "top": 7,
    "avg": 14.3
   },
@@ -60,5 +76,31 @@
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-22.2%",
+     "avg": "44.9%",
+     "pos": 7,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

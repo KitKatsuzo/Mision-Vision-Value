@@ -27,22 +27,25 @@
    {
     "text": "ビッグデータ×人工知能で世界を進化させる",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z2OT",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6514000.0,
    "pos": 49,
    "n": 596,
    "top": 51,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 4.8,
@@ -54,7 +57,7 @@
   "female_mgr": {
    "value": 23.8,
    "pos": 76,
-   "n": 427,
+   "n": 428,
    "top": 24,
    "avg": 14.3
   },
@@ -66,5 +69,27 @@
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "99.1%",
+     "avg": "44.9%",
+     "pos": 74,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

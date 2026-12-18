@@ -31,8 +31,44 @@
  "mvv": {
   "words": [
    {
+    "text": "お客さまの豊かな人生、事業の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域社会の持続的な発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "従業員が誇りを持って働ける魅力ある会社であり続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "持続的に成長し、企業価値を向上させます。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "地域に根ざし、ともに歩む存在として選ばれるソリューション・カンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "信頼と信用",
-    "kind": "行動指針",
+    "kind": "バリュー",
     "themes": [
      "sincere"
     ]
@@ -46,30 +82,18 @@
    },
    {
     "text": "変革と挑戦",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
-   },
-   {
-    "text": "従業員が誇りを持って働ける魅力ある会社",
-    "kind": "経営理念",
-    "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "人づくり",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YA32",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 9952000.0,
@@ -108,26 +132,13 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "71%",
-     "avg": "53.7%",
-     "pos": 67,
-     "n": 83,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   },
   "care": {
    "v": "match",
@@ -152,6 +163,27 @@
      "avg": "726万円",
      "pos": 85,
      "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "71%",
+     "avg": "53.7%",
+     "pos": 67,
+     "n": 83,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1

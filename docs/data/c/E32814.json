@@ -28,23 +28,24 @@
     "text": "ＩＣＴの提供による中小企業支援を通じた社会貢献",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XH0H",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5139000.0,
    "pos": 9,
    "n": 596,
    "top": 91,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 16.9,
@@ -56,7 +57,7 @@
   "female_mgr": {
    "value": 9.8,
    "pos": 29,
-   "n": 427,
+   "n": 428,
    "top": 71,
    "avg": 14.3
   },
@@ -71,6 +72,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

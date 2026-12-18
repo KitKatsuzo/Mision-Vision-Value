@@ -26,37 +26,49 @@
    {
     "text": "We are the User Experience Company.すべての人に最高のユーザーエクスペリエンスを！",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4I4",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6140000.0,
-   "pos": 56,
-   "n": 547,
-   "top": 44,
-   "avg": 5883000.0
+   "pos": 57,
+   "n": 548,
+   "top": 43,
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 12.79,
-   "pos": 86,
-   "n": 550,
-   "top": 14,
+   "pos": 87,
+   "n": 551,
+   "top": 13,
    "avg": 6.5
   },
   "growth": {
    "value": 6.8,
    "pos": 18,
-   "n": 554,
+   "n": 555,
    "top": 82,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

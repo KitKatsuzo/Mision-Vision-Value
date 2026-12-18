@@ -27,33 +27,48 @@
   "words": [
    {
     "text": "テクノロジー×クリエイティビティ",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "ホワイトカラーの生産性向上",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "優れた商品・サービスを、本当に必要な人に届ける。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、創造力豊かな自律した人材を継続的に育成し、より多くの人々に対してより多くの「幸せ・喜び」を提供できるよう、組織",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XR9Z",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6636000.0,
    "pos": 53,
    "n": 596,
    "top": 47,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 6.1,
@@ -65,15 +80,15 @@
   "female_mgr": {
    "value": 11.8,
    "pos": 38,
-   "n": 427,
+   "n": 428,
    "top": 62,
    "avg": 14.3
   },
   "male_leave": {
    "value": 90.9,
-   "pos": 58,
-   "n": 378,
-   "top": 42,
+   "pos": 57,
+   "n": 377,
+   "top": 43,
    "avg": 85.7
   },
   "growth": {
@@ -84,5 +99,35 @@
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "50.2%",
+     "avg": "44.9%",
+     "pos": 54,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

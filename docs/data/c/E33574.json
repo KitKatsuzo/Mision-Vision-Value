@@ -22,13 +22,64 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "あらゆる服づくりの舞台裏に私たちがいる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "新たな道を切り拓き、未来を紡ぐ",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様の全てのニーズに応える",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "事実を確認せよ（情報に惑わされるな 現物・現場・現実主義）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "決め打ちするな、選択肢を示せ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "すぐに断らず、諦めず、できる方法を考え抜け",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "間違ってもよい、すぐに報告し改善せよ",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "人とは違う発想で、新しい目標にチャレンジせよ",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YHK4",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5552000.0,
@@ -52,5 +103,31 @@
    "avg": 13.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "45.4%",
+     "avg": "13.6%",
+     "pos": 87,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

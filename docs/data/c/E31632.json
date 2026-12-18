@@ -30,62 +30,40 @@
  "mvv": {
   "words": [
    {
-    "text": "Ｏｉｌ ＆ Ｎｅｗ エネルギーと、その先へ。",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "収益力最大化",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "成長機会の追求",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "生産性向上",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "三位一体の資本政策",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "私たちは、地球と人間と社会の調和と共生を図り、無限に広がる未来に向けての持続的発展をめざします。",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    },
    {
-    "text": "人材の活躍推進・健康増進・働きがいの向上",
-    "kind": "バリュー",
+    "text": "未来を変えるエネルギー、社会を支えるエネルギー、新たな価値を創造する。",
+    "kind": "ビジョン",
     "themes": [
-     "grow",
-     "care"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "デジタル変革（ＤＸ）",
-    "kind": "バリュー",
+    "text": "次世代エネルギー・低炭素化への挑戦",
+    "kind": "その他",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
+   },
+   {
+    "text": "自社電源の拡大・構成最適化を図り電力サプライチェーン全体で電力価値を最大化",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI3A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 11881994.0,
@@ -124,46 +102,9 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "13年",
-     "avg": "17年",
-     "pos": 0,
-     "n": 9,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,188万円",
-     "avg": "845万円",
-     "pos": 100,
-     "n": 9,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   },
   "challenge": {
    "v": "avg",

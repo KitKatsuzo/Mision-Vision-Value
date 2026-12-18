@@ -30,26 +30,6 @@
  "mvv": {
   "words": [
    {
-    "text": "Mission",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "Vision",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "Value",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "Culture",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
     "text": "投資により未来価値を創出する",
     "kind": "ミッション",
     "themes": [
@@ -64,24 +44,31 @@
     ]
    },
    {
-    "text": "不動産×環境×DXにより、サステナブルな不動産開発・運用No.1",
+    "text": "テクノロジーで全てのビジネスに革新を",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界をリードするサステナブルな企業グループへ",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "GLM1000",
-    "kind": "経営理念",
+    "text": "Respect",
+    "kind": "行動指針",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU06",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 13218067.0,
@@ -109,7 +96,7 @@
    "pos": 57,
    "n": 78,
    "top": 43,
-   "avg": 71.4
+   "avg": 71.5
   },
   "growth": {
    "value": 125.8,
@@ -123,6 +110,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "125.8%",
+     "avg": "44.3%",
+     "pos": 82,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

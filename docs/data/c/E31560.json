@@ -26,32 +26,33 @@
  "mvv": {
   "words": [
    {
-    "text": "紙の調達におけるバイオマス資源",
-    "kind": "バリュー",
-    "themes": []
+    "text": "人にも動物にも環境にも優しい地球企業",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "気候調整や水の浄化",
-    "kind": "バリュー",
-    "themes": []
+    "text": "健康で心豊かな社会の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "廃棄物の浄化",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "チェーン全体における生態系サービスへの依存と自然資本への影響を特定",
-    "kind": "バリュー",
-    "themes": []
+    "text": "五感を刺激する生活の提供",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIHS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6314000.0,
@@ -62,9 +63,9 @@
   },
   "tenure": {
    "value": 12.0,
-   "pos": 38,
+   "pos": 40,
    "n": 50,
-   "top": 62,
+   "top": 60,
    "avg": 13.1
   },
   "female_mgr": {
@@ -89,5 +90,10 @@
    "avg": 32.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

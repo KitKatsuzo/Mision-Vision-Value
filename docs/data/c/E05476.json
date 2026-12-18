@@ -6,21 +6,21 @@
  "sec": "3769",
  "jcn": "6011001005411",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100X9RU",
-  "submitted": "2025-12-12"
+  "end": "2026-09-30",
+  "doc": "S100ZOG3",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 594.0,
-  "age": 37.5,
-  "tenure": 6.3,
-  "salary": 10973370.0,
-  "female_mgr": 15.3,
-  "male_leave": 75.0,
-  "roe": 20.2,
-  "equity_ratio": 1489.88,
-  "revenue": 82499385000.0,
-  "growth": 98.0
+  "employees": 610.0,
+  "age": 38.0,
+  "tenure": 6.8,
+  "salary": 10262394.0,
+  "female_mgr": 14.6,
+  "male_leave": 47.4,
+  "roe": 20.7,
+  "equity_ratio": 1706.49,
+  "revenue": 95201000000.0,
+  "growth": 89.3
  },
  "flags": {},
  "mvv": {
@@ -29,23 +29,23 @@
     "text": "社会の進歩発展に貢献する事で、同志の心物両面の豊かさを追求する",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "市場を開拓・創造する強い意思と誠実かつ公明正大な事業展開により、社会の進歩発展に貢献します。",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "同志とは、信じあえる高潔な役職員、お客様、及びお取引いただいている事業関連者を指します。",
     "kind": "経営理念",
     "themes": [
-     "sincere",
-     "team"
+     "sincere"
     ]
    },
    {
@@ -57,65 +57,76 @@
     ]
    },
    {
-    "text": "GMOイズム",
-    "kind": "その他",
-    "themes": []
-   },
-   {
-    "text": "スピリットベンチャー宣言",
-    "kind": "行動指針",
+    "text": "消費者と事業者にとって安全で便利な決済の実現に貢献することを使命",
+    "kind": "ミッション",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "人種・国籍・性別・学歴・言葉・宗教、すべての差別を排除する。実力本位。",
+    "text": "成長市場でのスピード感のある提案活動を実践します。",
     "kind": "行動指針",
     "themes": [
-     "diverse"
+     "speed"
+    ]
+   },
+   {
+    "text": "自己完結度の高いビジネスマンを目指し、成果、姿勢、マインド全ての面で見本となります。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "健全なビジネスに徹し、多様な決済手段における未開拓市場を積極的に開拓し続けます",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100X9RU",
-  "end": "2025-09-30"
+  "doc": "S100ZOG3",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 10973370.0,
-   "pos": 96,
+   "value": 10262394.0,
+   "pos": 95,
    "n": 596,
-   "top": 4,
-   "avg": 6549000.0
+   "top": 5,
+   "avg": 6543500.0
   },
   "tenure": {
-   "value": 6.3,
-   "pos": 50,
+   "value": 6.8,
+   "pos": 55,
    "n": 598,
-   "top": 50,
+   "top": 45,
    "avg": 6.3
   },
   "female_mgr": {
-   "value": 15.3,
-   "pos": 55,
-   "n": 427,
-   "top": 45,
+   "value": 14.6,
+   "pos": 51,
+   "n": 428,
+   "top": 49,
    "avg": 14.3
   },
   "male_leave": {
-   "value": 75.0,
-   "pos": 35,
-   "n": 378,
-   "top": 65,
+   "value": 47.4,
+   "pos": 12,
+   "n": 377,
+   "top": 88,
    "avg": 85.7
   },
   "growth": {
-   "value": 98.0,
-   "pos": 74,
+   "value": 89.3,
+   "pos": 70,
    "n": 605,
-   "top": 26,
+   "top": 30,
    "avg": 44.9
   }
  },
@@ -128,14 +139,6 @@
    "v": "hard",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -143,44 +146,23 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "98%",
+     "val": "89.3%",
      "avg": "44.9%",
-     "pos": 74,
+     "pos": 70,
      "n": 605,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     }
    ]
   },
-  "diverse": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "15.3%",
-     "avg": "14.3%",
-     "pos": 55,
-     "n": 427,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "75%",
-     "avg": "85.7%",
-     "pos": 35,
-     "n": 378,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
-    }
-   ]
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

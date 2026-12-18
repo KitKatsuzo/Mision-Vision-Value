@@ -26,30 +26,50 @@
  "mvv": {
   "words": [
    {
-    "text": "住み心地の良い家",
-    "kind": "ミッション",
-    "themes": []
+    "text": "建物創りを通して、志を持って事業にあたる",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "都市型・狭小・低価格",
-    "kind": "ミッション",
-    "themes": []
+    "text": "時に合わせて柔軟に変化する能力を養いスピーディな営業を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "社内の協調と協働により一人当たりの生産性において地域においての業界ナンバーワンを目指す",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "お客様に、安心と安全を備えた、低価格で高品質な住宅を提供する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "都市に調和する快適で安心な戸建住宅の提供",
     "kind": "パーパス",
     "themes": [
-     "sincere",
-     "team"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKFC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 8576000.0,
@@ -77,7 +97,7 @@
    "pos": 79,
    "n": 78,
    "top": 21,
-   "avg": 71.4
+   "avg": 71.5
   },
   "growth": {
    "value": 41.4,
@@ -88,11 +108,36 @@
   }
  },
  "check": {
-  "sincere": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41.4%",
+     "avg": "44.3%",
+     "pos": 48,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
    "v": "hard",
    "facts": []
   },
   "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
    "v": "hard",
    "facts": []
   }

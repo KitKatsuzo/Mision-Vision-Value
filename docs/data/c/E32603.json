@@ -6,44 +6,30 @@
  "sec": "3939",
  "jcn": "9010701012714",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XAZ4",
-  "submitted": "2025-12-17"
+  "end": "2026-09-30",
+  "doc": "S100ZOIL",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 68.0,
-  "age": 43.4,
-  "tenure": 7.7,
-  "salary": 5648000.0,
-  "female_mgr": 5.26,
-  "male_leave": 100.0,
-  "roe": 26.2,
-  "equity_ratio": 71.1,
-  "revenue": 5500786000.0,
-  "growth": 164.4
+  "employees": 73.0,
+  "age": 40.0,
+  "tenure": 7.0,
+  "salary": 6248000.0,
+  "female_mgr": 7.14,
+  "roe": 27.7,
+  "equity_ratio": 74.2,
+  "revenue": 6164539000.0,
+  "growth": 146.3
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "人生を抱きしめるクラウド",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "事業コンテンツ",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "事業エリア",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "事業ツール",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "人生を抱きしめるクラウドで人と社会に貢献すること",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "超高齢社会の地域包括ケアをクラウドで支える",
@@ -53,46 +39,39 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "doc": "S100XAZ4",
-  "end": "2025-09-30"
+  "doc": "S100ZOIL",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 5648000.0,
-   "pos": 22,
+   "value": 6248000.0,
+   "pos": 39,
    "n": 596,
-   "top": 78,
-   "avg": 6549000.0
+   "top": 61,
+   "avg": 6543500.0
   },
   "tenure": {
-   "value": 7.7,
-   "pos": 63,
+   "value": 7.0,
+   "pos": 57,
    "n": 598,
-   "top": 37,
+   "top": 43,
    "avg": 6.3
   },
   "female_mgr": {
-   "value": 5.26,
-   "pos": 12,
-   "n": 427,
-   "top": 88,
+   "value": 7.14,
+   "pos": 17,
+   "n": 428,
+   "top": 83,
    "avg": 14.3
   },
-  "male_leave": {
-   "value": 100.0,
-   "pos": 79,
-   "n": 378,
-   "top": 21,
-   "avg": 85.7
-  },
   "growth": {
-   "value": 164.4,
-   "pos": 86,
+   "value": 146.3,
+   "pos": 84,
    "n": 605,
-   "top": 14,
+   "top": 16,
    "avg": 44.9
   }
  },

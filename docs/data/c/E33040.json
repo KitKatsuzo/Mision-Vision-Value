@@ -24,22 +24,64 @@
  "mvv": {
   "words": [
    {
-    "text": "みんなのためにぶっちゃけ合う",
+    "text": "サブスクで世の中を豊かに",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "強みを作ってとがらせる",
     "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "の３つの総称になります。",
+    "text": "なぜなぜ思考を深める",
     "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "スピーディーに行動する",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "変化と失敗を恐れずチャレンジする",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "相手の期待値を超える行動をする",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "みんなのためにぶっちゃけ合う",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "当事者として取り組む",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBTL",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "tenure": {
    "value": 4.41,
@@ -50,11 +92,45 @@
   },
   "growth": {
    "value": -23.8,
-   "pos": 7,
+   "pos": 6,
    "n": 605,
-   "top": 93,
+   "top": 94,
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-23.8%",
+     "avg": "44.9%",
+     "pos": 6,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

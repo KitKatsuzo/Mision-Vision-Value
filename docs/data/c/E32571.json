@@ -24,22 +24,35 @@
  "mvv": {
   "words": [
    {
-    "text": "まちづくり",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "Phil=共存共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "全てのチカラ",
-    "kind": "バリュー",
-    "themes": []
+    "text": "まちのスキマを、「創造」で満たす。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "チーム力",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMZE",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 7000000.0,
@@ -63,5 +76,35 @@
    "avg": 27.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51.6%",
+     "avg": "27.6%",
+     "pos": 84,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

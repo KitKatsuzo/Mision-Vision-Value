@@ -23,42 +23,80 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "健康な未来",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "創意革新と挑戦による、超高齢社会における課題解決",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YLGZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6240823.0,
    "pos": 59,
-   "n": 547,
+   "n": 548,
    "top": 41,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 6.6,
    "pos": 51,
-   "n": 550,
+   "n": 551,
    "top": 49,
    "avg": 6.5
   },
   "male_leave": {
    "value": 100.0,
-   "pos": 83,
-   "n": 407,
-   "top": 17,
+   "pos": 84,
+   "n": 411,
+   "top": 16,
    "avg": 75.0
   },
   "growth": {
    "value": 41.4,
-   "pos": 50,
-   "n": 554,
-   "top": 50,
-   "avg": 42.1
+   "pos": 49,
+   "n": 555,
+   "top": 51,
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41.4%",
+     "avg": "42.4%",
+     "pos": 49,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

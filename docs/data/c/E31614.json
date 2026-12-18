@@ -26,17 +26,51 @@
  "mvv": {
   "words": [
    {
-    "text": "MOONSHOT",
+    "text": "何事においてもお客様を第一と考え、世界中に感動を与えるものを発信し、お客様の夢の実現に貢献していくこと",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "住宅産業を再発明し、地球に新しい住まいの供給システムを実装する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "BUILD THE OPERATING SYSTEM FOR HOUSING",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナブル＆テクノロジーで住まいにイノベーションを起こす",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "暮らしを変える、世界を変える、未来をつくる",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3WK",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5082849.0,
@@ -57,22 +91,48 @@
    "pos": 95,
    "n": 129,
    "top": 5,
-   "avg": 3.4
+   "avg": 3.2
   },
   "male_leave": {
    "value": 36.3,
    "pos": 13,
-   "n": 127,
+   "n": 128,
    "top": 87,
    "avg": 75.0
   },
   "growth": {
    "value": 13.9,
-   "pos": 22,
+   "pos": 21,
    "n": 142,
-   "top": 78,
+   "top": 79,
    "avg": 27.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.9%",
+     "avg": "27.6%",
+     "pos": 21,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

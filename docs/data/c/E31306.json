@@ -30,14 +30,41 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "人々の安心・安全への追求を社会的使命とし",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員１人１人の成長が会社の成長につながる",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "当たり前のことを当たり前に",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "安心・安全と品質は全てのものに優先する",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YXXB",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 8809000.0,
@@ -55,10 +82,10 @@
   },
   "female_mgr": {
    "value": 3.2,
-   "pos": 49,
+   "pos": 50,
    "n": 129,
-   "top": 51,
-   "avg": 3.4
+   "top": 50,
+   "avg": 3.2
   },
   "growth": {
    "value": 20.7,
@@ -70,6 +97,14 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

@@ -30,43 +30,27 @@
  "mvv": {
   "words": [
    {
-    "text": "くらしに価値タス",
+    "text": "未来への扉を。『くらしに価値タス』ことを通じて、地域とお客様に。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "日本で一番、ひとびとの暮らしを豊かにする会社",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "循環型社会の実現",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "ウェルビーイングの向上",
-    "kind": "パーパス",
-    "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "未来への扉を。",
-    "kind": "経営理念",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGXU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5910000.0,
@@ -94,7 +78,7 @@
    "pos": 79,
    "n": 78,
    "top": 21,
-   "avg": 71.4
+   "avg": 71.5
   },
   "growth": {
    "value": 49.9,
@@ -109,34 +93,9 @@
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "6.2年",
-     "avg": "6.3年",
-     "pos": 48,
-     "n": 129,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "591万円",
-     "avg": "714万円",
-     "pos": 26,
-     "n": 128,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

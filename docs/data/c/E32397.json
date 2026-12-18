@@ -26,58 +26,143 @@
  "mvv": {
   "words": [
    {
-    "text": "世の為人の為に、貢献する",
+    "text": "永続的に発展する企業を目指す",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "・永続的に発展する企業を目指す",
+    "text": "変化にチャレンジする",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世の為人の為に、貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員の幸福を追求する",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "主体的に学び、となりの人と共に成長し続ける人材",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZK2N",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 4248000.0,
    "pos": 8,
-   "n": 547,
+   "n": 548,
    "top": 92,
-   "avg": 5883000.0
+   "avg": 5885000.0
   },
   "tenure": {
    "value": 5.9,
-   "pos": 45,
-   "n": 550,
-   "top": 55,
+   "pos": 44,
+   "n": 551,
+   "top": 56,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 8.6,
    "pos": 19,
-   "n": 444,
+   "n": 446,
    "top": 81,
-   "avg": 18.8
+   "avg": 18.6
   },
   "male_leave": {
    "value": 74.5,
    "pos": 49,
-   "n": 407,
+   "n": 411,
    "top": 51,
    "avg": 75.0
   },
   "growth": {
    "value": 42.9,
    "pos": 50,
-   "n": 554,
+   "n": 555,
    "top": 50,
-   "avg": 42.1
+   "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42.9%",
+     "avg": "42.4%",
+     "pos": 50,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.9年",
+     "avg": "6.5年",
+     "pos": 44,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "425万円",
+     "avg": "588万円",
+     "pos": 8,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

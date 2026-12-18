@@ -6,79 +6,84 @@
  "sec": "2410",
  "jcn": "8010401008039",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBEJ",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZOP5",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 768.0,
-  "age": 30.7,
-  "tenure": 5.9,
-  "salary": 5514000.0,
-  "female_mgr": 48.7,
-  "male_leave": 20.0,
-  "roe": 25.7,
-  "equity_ratio": 59.8,
-  "revenue": 18646255000.0,
-  "growth": 97.6
+  "employees": 727.0,
+  "age": 31.1,
+  "tenure": 6.3,
+  "salary": 5820000.0,
+  "female_mgr": 47.5,
+  "male_leave": 50.0,
+  "roe": 22.9,
+  "equity_ratio": 65.6,
+  "revenue": 18744342000.0,
+  "growth": 20.9
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "いい仕事・いい人生",
+    "text": "「いい仕事・いい人生」",
     "kind": "経営理念",
     "themes": [
-     "grow"
+     "grow",
+     "sincere"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBEJ",
-  "end": "2025-09-30"
+  "doc": "S100ZOP5",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 5514000.0,
-   "pos": 39,
-   "n": 547,
-   "top": 61,
-   "avg": 5883000.0
+   "value": 5820000.0,
+   "pos": 48,
+   "n": 548,
+   "top": 52,
+   "avg": 5885000.0
   },
   "tenure": {
-   "value": 5.9,
-   "pos": 45,
-   "n": 550,
-   "top": 55,
+   "value": 6.3,
+   "pos": 48,
+   "n": 551,
+   "top": 52,
    "avg": 6.5
   },
   "female_mgr": {
-   "value": 48.7,
+   "value": 47.5,
    "pos": 91,
-   "n": 444,
+   "n": 446,
    "top": 9,
-   "avg": 18.8
+   "avg": 18.6
   },
   "male_leave": {
-   "value": 20.0,
-   "pos": 10,
-   "n": 407,
-   "top": 90,
+   "value": 50.0,
+   "pos": 25,
+   "n": 411,
+   "top": 75,
    "avg": 75.0
   },
   "growth": {
-   "value": 97.6,
-   "pos": 77,
-   "n": 554,
-   "top": 23,
-   "avg": 42.1
+   "value": 20.9,
+   "pos": 32,
+   "n": 555,
+   "top": 68,
+   "avg": 42.4
   }
  },
  "check": {
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

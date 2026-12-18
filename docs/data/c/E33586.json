@@ -29,23 +29,29 @@
     "text": "医療ヘルスケアの未来をつくる",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
+   },
+   {
+    "text": "Our Essentials",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUX3",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 5629000.0,
-   "pos": 22,
+   "pos": 21,
    "n": 596,
-   "top": 78,
-   "avg": 6549000.0
+   "top": 79,
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 3.6,
@@ -57,14 +63,14 @@
   "female_mgr": {
    "value": 36.4,
    "pos": 93,
-   "n": 427,
+   "n": 428,
    "top": 7,
    "avg": 14.3
   },
   "male_leave": {
    "value": 95.8,
    "pos": 62,
-   "n": 378,
+   "n": 377,
    "top": 38,
    "avg": 85.7
   },
@@ -80,6 +86,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "238.6%",
+     "avg": "44.9%",
+     "pos": 92,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

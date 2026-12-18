@@ -33,56 +33,93 @@
     "text": "我々は、お客様の満足を通じて全社員の幸せを追求し、そして社会の発展に貢献します。",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "環境変化や技術進化に対応して積極的に変化し、革新する",
-    "kind": "パーパス",
+    "text": "安定した事業成長を実現します",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "ユーザーに適したソリューションを提供します",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "応援して頂ける企業を目指します",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "積極的（Positively）に変化（Change）を求め、革新（Innovate）します",
+    "kind": "その他",
     "themes": [
      "challenge",
-     "society"
+     "speed"
     ]
    },
    {
-    "text": "人的資本投資の強化、人的資本経営の再構築",
+    "text": "全てのステークホルダーに満足して頂ける企業を目指します",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ＩＴの力で様々な社会課題を解決する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "ＩＴの可能性を探求し続け、安心・安全・豊かな社会（＝サステナブルな社会）の実現に貢献するとともに、常に変化に対応し成長す",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YECU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 7469000.0,
    "pos": 73,
    "n": 596,
    "top": 27,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 7.5,
-   "pos": 61,
+   "pos": 62,
    "n": 598,
-   "top": 39,
+   "top": 38,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 4.5,
    "pos": 8,
-   "n": 427,
+   "n": 428,
    "top": 92,
    "avg": 14.3
   },
   "male_leave": {
    "value": 116.7,
    "pos": 97,
-   "n": 378,
+   "n": 377,
    "top": 3,
    "avg": 85.7
   },
@@ -95,36 +132,15 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "7.5年",
-     "avg": "6.3年",
-     "pos": 61,
-     "n": 598,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "747万円",
-     "avg": "655万円",
-     "pos": 73,
-     "n": 596,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   },
@@ -144,6 +160,10 @@
      "good": -1
     }
    ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

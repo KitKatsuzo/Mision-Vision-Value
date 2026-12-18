@@ -6,21 +6,21 @@
  "sec": "4769",
  "jcn": "3010701001012",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBNE",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZOAI",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 722.0,
-  "age": 39.2,
-  "tenure": 15.0,
-  "salary": 6019000.0,
+  "employees": 710.0,
+  "age": 39.7,
+  "tenure": 15.3,
+  "salary": 6131000.0,
   "female_mgr": 0.0,
-  "male_leave": 58.3,
-  "roe": 7.8,
-  "equity_ratio": 73.9,
-  "revenue": 10136104000.0,
-  "growth": 25.0
+  "male_leave": 66.7,
+  "roe": 6.6,
+  "equity_ratio": 72.8,
+  "revenue": 10430252000.0,
+  "growth": 22.9
  },
  "flags": {},
  "mvv": {
@@ -73,44 +73,44 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBNE",
-  "end": "2025-09-30"
+  "doc": "S100ZOAI",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-14",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 6019000.0,
-   "pos": 31,
+   "value": 6131000.0,
+   "pos": 36,
    "n": 596,
-   "top": 69,
-   "avg": 6549000.0
+   "top": 64,
+   "avg": 6543500.0
   },
   "tenure": {
-   "value": 15.0,
-   "pos": 94,
+   "value": 15.3,
+   "pos": 95,
    "n": 598,
-   "top": 6,
+   "top": 5,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 0.0,
    "pos": 1,
-   "n": 427,
+   "n": 428,
    "top": 99,
    "avg": 14.3
   },
   "male_leave": {
-   "value": 58.3,
-   "pos": 19,
-   "n": 378,
-   "top": 81,
+   "value": 66.7,
+   "pos": 25,
+   "n": 377,
+   "top": 75,
    "avg": 85.7
   },
   "growth": {
-   "value": 25.0,
-   "pos": 32,
+   "value": 22.9,
+   "pos": 30,
    "n": 605,
-   "top": 68,
+   "top": 70,
    "avg": 44.9
   }
  },
@@ -130,24 +130,24 @@
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
-     "val": "15年",
+     "val": "15.3年",
      "avg": "6.3年",
-     "pos": 94,
+     "pos": 95,
      "n": 598,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     },
     {
      "kind": "metric",
      "k": "平均年間給与",
      "item": "salary",
-     "val": "602万円",
-     "avg": "655万円",
-     "pos": 31,
+     "val": "613万円",
+     "avg": "654万円",
+     "pos": 36,
      "n": 596,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 0
     }
    ]

@@ -24,20 +24,43 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "エンターテインメントを通じて培った世界最高水準の技術力、クリエイティビティと人材サービスでカスタマーの課題を解決し、社会",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "EnterNext",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "最先端の感動を提供すること",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XNL3",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
    "value": 6350000.0,
    "pos": 42,
    "n": 596,
    "top": 58,
-   "avg": 6549000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 7.2,
@@ -48,15 +71,15 @@
   },
   "female_mgr": {
    "value": 17.7,
-   "pos": 64,
-   "n": 427,
-   "top": 36,
+   "pos": 63,
+   "n": 428,
+   "top": 37,
    "avg": 14.3
   },
   "male_leave": {
    "value": 57.1,
    "pos": 18,
-   "n": 378,
+   "n": 377,
    "top": 82,
    "avg": 85.7
   },
@@ -68,5 +91,31 @@
    "avg": 44.9
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "8%",
+     "avg": "44.9%",
+     "pos": 19,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

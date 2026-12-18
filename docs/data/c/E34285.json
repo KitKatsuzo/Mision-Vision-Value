@@ -6,21 +6,21 @@
  "sec": "3496",
  "jcn": "9011001062508",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XADZ",
-  "submitted": "2025-12-16"
+  "end": "2026-09-30",
+  "doc": "S100ZOK1",
+  "submitted": "2026-12-17"
  },
  "metrics": {
-  "employees": 342.0,
+  "employees": 469.0,
   "age": 27.9,
-  "tenure": 2.7,
-  "salary": 4363000.0,
-  "female_mgr": 18.2,
-  "male_leave": 60.0,
-  "roe": 34.7,
-  "equity_ratio": 76.7,
-  "revenue": 13479945000.0,
-  "growth": 171.0
+  "tenure": 2.5,
+  "salary": 4403000.0,
+  "female_mgr": 22.5,
+  "male_leave": 75.0,
+  "roe": 32.1,
+  "equity_ratio": 72.1,
+  "revenue": 17044969000.0,
+  "growth": 165.6
  },
  "flags": {},
  "mvv": {
@@ -29,48 +29,68 @@
     "text": "もったいない",
     "kind": "経営理念",
     "themes": []
+   },
+   {
+    "text": "採用による組織拡大",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "AI活用による一人当たり生産性の向上",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "AZOOM WAY",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "プロフェッショナルであろう",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
   "by": "rule",
   "v": 2,
-  "doc": "S100XADZ",
-  "end": "2025-09-30"
+  "doc": "S100ZOK1",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-17",
  "bench": {
   "salary": {
-   "value": 4363000.0,
+   "value": 4403000.0,
    "pos": 4,
    "n": 128,
    "top": 96,
    "avg": 7135000.0
   },
   "tenure": {
-   "value": 2.7,
-   "pos": 10,
+   "value": 2.5,
+   "pos": 7,
    "n": 129,
-   "top": 90,
+   "top": 93,
    "avg": 6.3
   },
   "female_mgr": {
-   "value": 18.2,
-   "pos": 77,
+   "value": 22.5,
+   "pos": 83,
    "n": 87,
-   "top": 23,
+   "top": 17,
    "avg": 11.8
   },
   "male_leave": {
-   "value": 60.0,
-   "pos": 41,
+   "value": 75.0,
+   "pos": 53,
    "n": 78,
-   "top": 59,
-   "avg": 71.4
+   "top": 47,
+   "avg": 71.5
   },
   "growth": {
-   "value": 171.0,
-   "pos": 87,
+   "value": 165.6,
+   "pos": 86,
    "n": 128,
-   "top": 13,
+   "top": 14,
    "avg": 44.3
   }
  },
