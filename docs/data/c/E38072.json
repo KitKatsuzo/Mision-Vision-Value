@@ -27,27 +27,31 @@
     "text": "最高の旅行ソリューションを通じて、宿泊施設の持続可能な成長と、世界中の地域社会の発展を支援する。",
     "kind": "パーパス",
     "themes": [
-     "grow",
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "Market-In for Customer Satisfaction",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "従量収益",
-    "kind": "バリュー",
-    "themes": []
+    "text": "マーケットイン思考を徹底し、顧客満足を常に追い求めます",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XH92",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6648000.0,
@@ -72,12 +76,29 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "408.6%",
+     "avg": "45%",
+     "pos": 96,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

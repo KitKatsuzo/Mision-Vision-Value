@@ -23,19 +23,63 @@
  "mvv": {
   "words": [
    {
+    "text": "地域の未来を創る",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまと歩み続ける",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "一人ひとりの想いを実現する",
     "kind": "経営理念",
     "themes": [
-     "diverse"
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ふるさとの地域課題を解決し 彩り豊かな未来を創造する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "挑戦と創意で未来をつくる",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "可能性を活かす機会を広げる",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "主体的な行動と成果に報いる",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD0C",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "female_mgr": {
    "value": 24.0,
@@ -60,6 +104,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "diverse": {
    "v": "match",
    "facts": [
@@ -88,6 +140,27 @@
      "good": 1
     }
    ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.7%",
+     "avg": "53.7%",
+     "pos": 10,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

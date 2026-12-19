@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "CCT WAY",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
     "text": "テクノロジーと人の力で産業のサステナブルな発展に貢献します",
     "kind": "パーパス",
     "themes": [
@@ -39,21 +34,48 @@
    },
    {
     "text": "IT産業の次世代を創出する",
-    "kind": "パーパス",
-    "themes": []
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "＜Our",
-    "kind": "パーパス",
-    "themes": []
+    "text": "Think Big, Act Together.",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "オーナーシップ（あらゆることに当事者意識を持つ）",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "カスタマーズ・ルール（自社の都合ではなく顧客への提供価値を判断基準とする）",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ロジック×パッション（ロジックと情熱・感情のバランスをとって行動する）",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUXC",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6873000.0,
@@ -94,6 +116,31 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "167.6%",
+     "avg": "45%",
+     "pos": 86,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

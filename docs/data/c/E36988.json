@@ -27,20 +27,25 @@
    {
     "text": "世の中を、テクノロジーでシンプルに。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "進化に、加速を。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XNEI",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6977000.0,
@@ -78,5 +83,31 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "89.6%",
+     "avg": "42.4%",
+     "pos": 74,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

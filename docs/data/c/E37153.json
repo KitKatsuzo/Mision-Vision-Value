@@ -27,21 +27,23 @@
     "text": "グリーンテクノロジーを育み、地球と共に歩む",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "society"
     ]
    },
    {
-    "text": "National Vision for Engineering Biology",
+    "text": "創造的な技術力、提案力でバイオものづくり分野を牽引し、常識を変革する企業になる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XC32",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6836000.0,
@@ -66,9 +68,26 @@
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "114%",
+     "avg": "42.4%",
+     "pos": 81,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

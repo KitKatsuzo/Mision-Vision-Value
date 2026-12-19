@@ -27,15 +27,15 @@
   "words": [
    {
     "text": "先進テクノロジーを利用し、お客様の成長と変革に貢献するビジネスパートナーになる",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
      "challenge",
-     "grow"
+     "society"
     ]
    },
    {
     "text": "企業の経済活動を活性化し、世の中にポジティブなエネルギーを与え、実りをもたらす存在であり続けることで社会に貢献する",
-    "kind": "バリュー",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
@@ -43,20 +43,24 @@
    {
     "text": "わくわく",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "With Customer",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5VS",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7816000.0,
@@ -112,12 +116,12 @@
     }
    ]
   },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

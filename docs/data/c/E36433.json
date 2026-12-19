@@ -40,17 +40,38 @@
     "text": "顧客へマテリアルソリューションを提供し、社会の発展に貢献する",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "単結晶を核とした製品を開発し、未来の市場機会を創造し続ける",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世の中に無い、また敢えて他社ができないものに取り組む",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世の中にない、また敢えて他社ができないものに取り組む",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5QW",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5025000.0,
@@ -96,6 +117,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "111.1%",
+     "avg": "17.2%",
+     "pos": 93,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
   }
  }
 }

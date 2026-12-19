@@ -19,13 +19,50 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "ヒトが心身ともに生涯にわたって健康を享受できるための新しい医療を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員が自ら長期的な視野で考え行動すること",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "多様性を尊重し、相互に影響し成長し合うこと",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "立場や状況に捉われず積極的に意見を述べ参加すること",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "迅速かつ効率的に情報発信と情報共有に努めること",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YGXR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4984000.0,
@@ -42,5 +79,26 @@
    "avg": 9.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -27,20 +27,26 @@
   "words": [
    {
     "text": "一人ひとりが、スターのように輝くメンバー",
-    "kind": "ビジョン",
+    "kind": "経営理念",
     "themes": [
+     "grow",
      "diverse"
     ]
    },
    {
     "text": "人と組織で勝つ会社（Win as One）",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "Get Things Done（やり遂げる）",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    },
    {
     "text": "Buff the Team（チームにバフを）",
@@ -48,14 +54,21 @@
     "themes": [
      "team"
     ]
+   },
+   {
+    "text": "More and Better（より良く、より早く）",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTWU",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6634000.0,
@@ -94,6 +107,10 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "diverse": {
    "v": "gap",
    "facts": [
@@ -124,6 +141,27 @@
    ]
   },
   "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "317.8%",
+     "avg": "45%",
+     "pos": 95,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
    "v": "hard",
    "facts": []
   }

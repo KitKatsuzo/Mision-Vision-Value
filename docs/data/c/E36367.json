@@ -29,17 +29,17 @@
     "text": "プロフェッショナルの力と可能性を信じ、共に未来を創り出す",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "team"
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKQ9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 3851000.0,
@@ -78,12 +78,25 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "125.3%",
+     "avg": "42.4%",
+     "pos": 85,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

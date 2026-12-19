@@ -26,21 +26,39 @@
   "words": [
    {
     "text": "Good Mobility, Happy Life",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Mobility Parts取引のリーディングカンパニーとして、取引の利便性を高め、国内外での場や機会を増やすことで、市",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "パーツの買取や販売、取付、また、それらを企業向けにサポートするサービスによって、モビリティライフの充実を推進する",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "カスタムによる高揚感や楽しさ、充実した時間と空間を提供することで、リユースでのパーツの売買をライフスタイルとして定着させ",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFV1",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6235000.0,
@@ -71,5 +89,10 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

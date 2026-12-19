@@ -28,15 +28,71 @@
    {
     "text": "Transforming Tomorrow thru Disruptive Technology!",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "データとグローバルの最先端テクノロジーを活用し、人と組織の変革を支援する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "誰もがデータとテクノロジーを使いこなし、未来に挑戦できる社会を創る",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Beyond Borders, Beyond Limits",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "国境も限界も超えて挑戦する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Enjoy the Challenge",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "変革・成長を前向きに楽しむ",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "Co-create the Future",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHBZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6240000.0,
@@ -74,5 +130,35 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "100.4%",
+     "avg": "45%",
+     "pos": 74,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

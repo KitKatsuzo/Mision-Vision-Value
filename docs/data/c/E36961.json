@@ -26,20 +26,25 @@
    {
     "text": "カスタマーの意思決定を円滑に―デジタルの力でクライアントとエンドユーザー双方の利益をLIFTします―",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "User Experienceをデジタル技術で最適化する",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCIW",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5649000.0,
@@ -63,5 +68,31 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "49.4%",
+     "avg": "42.4%",
+     "pos": 55,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

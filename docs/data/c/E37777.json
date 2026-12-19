@@ -33,36 +33,31 @@
     "text": "地域とともに夢と豊かさを広げます。",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    },
    {
-    "text": "未来がはじまる場所になる。",
-    "kind": "経営理念",
+    "text": "社会価値の創造と企業価値の向上",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "働きがい",
-    "kind": "ビジョン",
+    "text": "未来がはじまる場所になる。",
+    "kind": "その他",
     "themes": [
-     "care"
+     "society",
+     "challenge"
     ]
-   },
-   {
-    "text": "働きやすさ",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9RT",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 11115000.0,
@@ -105,36 +100,20 @@
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "care": {
-   "v": "match",
+  "challenge": {
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "17.1年",
-     "avg": "16.7年",
-     "pos": 58,
-     "n": 82,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "52.6%",
+     "avg": "53.7%",
+     "pos": 45,
+     "n": 83,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,112万円",
-     "avg": "726万円",
-     "pos": 91,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
     }
    ]
   }

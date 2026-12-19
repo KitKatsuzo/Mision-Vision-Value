@@ -27,9 +27,8 @@
   "words": [
    {
     "text": "環境ニーズを創造する",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "challenge",
      "society"
     ]
    },
@@ -41,17 +40,19 @@
     ]
    },
    {
-    "text": "人的資源管理",
-    "kind": "ミッション",
-    "themes": []
+    "text": "生産性、多様性、創造性",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEHE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5773000.0,
@@ -90,26 +91,38 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "30.4%",
-     "avg": "18.2%",
-     "pos": 76,
-     "n": 199,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.5%",
+     "avg": "6.2%",
+     "pos": 28,
+     "n": 176,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "70%",
+     "avg": "85.5%",
+     "pos": 26,
+     "n": 170,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

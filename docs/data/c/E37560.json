@@ -29,45 +29,60 @@
     "text": "世のため 人のため 地球のため 社員のため 持続可能な社会を創造します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
      "care"
     ]
    },
    {
-    "text": "人材の確保と多様性の推進",
-    "kind": "行動指針",
-    "themes": [
-     "grow",
-     "diverse"
-    ]
-   },
-   {
-    "text": "収益基盤を創出できる人材の育成",
-    "kind": "行動指針",
+    "text": "自ら未来を創造する人材",
+    "kind": "その他",
     "themes": [
      "grow"
     ]
    },
    {
-    "text": "自ら未来を創造する人材",
-    "kind": "経営理念",
+    "text": "新しい可能性にチャレンジし、持続可能な社会を実現します。",
+    "kind": "行動指針",
     "themes": [
      "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の立場に立って考え、ニーズに応えます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "プラス発想と行動力で付加価値を高めます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "知性・技術・感性を育て、使命感を持って仕事に取組みます。",
+    "kind": "行動指針",
+    "themes": [
      "grow"
     ]
    },
    {
-    "text": "FULUHASHI Spirits",
+    "text": "豊かなこころでユーモアを忘れず仕事を楽しみます。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBWO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5588000.0,
@@ -106,22 +121,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "29.7%",
-     "avg": "42.4%",
-     "pos": 40,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "care": {
    "v": "match",
@@ -156,34 +158,26 @@
    "v": "none",
    "facts": []
   },
-  "diverse": {
-   "v": "mixed",
+  "challenge": {
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "4.5%",
-     "avg": "18.8%",
-     "pos": 7,
-     "n": 447,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "29.7%",
+     "avg": "42.4%",
+     "pos": 40,
+     "n": 555,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "100%",
-     "avg": "75%",
-     "pos": 84,
-     "n": 411,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
+     "good": 0
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

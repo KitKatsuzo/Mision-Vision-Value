@@ -24,29 +24,51 @@
  "mvv": {
   "words": [
    {
-    "text": "行動支援サービス事業",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "幸せな暮らしの意思決定",
+    "text": "思いやりとテクノロジーで、一人ひとりの『幸せな暮らしの意思決定』を支え続ける。",
     "kind": "パーパス",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "人生100年時代の意思決定",
+    "text": "『人生100年時代の意思決定』を支える企業へ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Creation（変化を創る能力）",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "Integration（統合思考）",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "Collaboration（相乗効果でより大きな成果を生みだす共創力）",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB8F",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7442000.0,
@@ -71,34 +93,42 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "3.7年",
-     "avg": "6.3年",
-     "pos": 21,
-     "n": 598,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "744万円",
-     "avg": "655万円",
-     "pos": 73,
-     "n": 596,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "90%",
+     "avg": "45%",
+     "pos": 70,
+     "n": 605,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

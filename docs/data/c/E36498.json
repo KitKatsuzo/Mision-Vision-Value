@@ -30,32 +30,55 @@
    {
     "text": "世界に冠たる投資グループへ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "ファンドの力で日本の今を変える",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "幸せの総量を最大化する",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
     "text": "クロスボーダー（国の壁、心の壁、世代の壁を超えて）",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "diverse",
+     "challenge"
+    ]
+   },
+   {
+    "text": "全ては事業のために",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "５年後の常識",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XQHE",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 20083000.0,
@@ -80,34 +103,34 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "6.4年",
-     "avg": "12.1年",
-     "pos": 29,
-     "n": 32,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "2,008万円",
-     "avg": "862万円",
-     "pos": 100,
-     "n": 32,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "73%",
+     "avg": "30.7%",
+     "pos": 66,
+     "n": 33,
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

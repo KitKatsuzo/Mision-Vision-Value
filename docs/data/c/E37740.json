@@ -25,29 +25,34 @@
    {
     "text": "Make Wave, Make World 世界が知らない世界をつくれ",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "社会実装を超える",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
     "text": "自律的なプロフェッショナル集団の形成",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
-     "speed"
+     "grow",
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z32B",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7858196.0,
@@ -72,11 +77,32 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "22.9%",
+     "avg": "42.4%",
+     "pos": 34,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "speed": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

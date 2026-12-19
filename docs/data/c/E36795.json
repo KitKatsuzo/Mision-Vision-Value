@@ -26,17 +26,25 @@
  "mvv": {
   "words": [
    {
+    "text": "CX-Branding Tech.",
+    "kind": "その他",
+    "themes": []
+   },
+   {
     "text": "すべてのビジネスに、一歩先行くCXを。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJVK",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7705000.0,
@@ -74,5 +82,14 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

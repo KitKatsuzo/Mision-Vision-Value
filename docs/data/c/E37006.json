@@ -26,37 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "自己成長志向",
-    "kind": "バリュー",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
     "text": "人の可能性を引き出し、豊かな未来をともにつくる。",
     "kind": "ミッション",
     "themes": [
-     "society",
-     "team"
+     "challenge",
+     "society"
     ]
-   },
-   {
-    "text": "高い内発的動機",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "循環経営",
-    "kind": "ミッション",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4UP",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5605786.0,
@@ -95,16 +78,25 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.1%",
+     "avg": "42.4%",
+     "pos": 22,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
   },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

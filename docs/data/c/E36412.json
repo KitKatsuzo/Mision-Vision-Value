@@ -26,6 +26,13 @@
  "mvv": {
   "words": [
    {
+    "text": "省エネルギー事業で世の中の役に立ちたい",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "顧客重視・顧客満足",
     "kind": "経営理念",
     "themes": [
@@ -34,16 +41,32 @@
    },
    {
     "text": "脱炭素のリーディングカンパニー",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "顧客のTotal Energy Saving & Solutionを実現する会社",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Total Energy Saving & Solutionの実現により、世界的なエネルギーの脱炭素化に貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z42D",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6171000.0,
@@ -82,9 +105,30 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "46.6%",
+     "avg": "27.6%",
+     "pos": 81,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

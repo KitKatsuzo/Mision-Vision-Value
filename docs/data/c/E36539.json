@@ -26,24 +26,32 @@
     "text": "大地と空間、人と社会の可能性を引き出し、未来を拓く",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "誠実に、現場、人、失敗から学び、社会に貢献する",
     "kind": "バリュー",
     "themes": [
-     "grow",
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "信頼のもと、社会になくてはならない企業グループに",
+    "kind": "ビジョン",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4Q1",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "female_mgr": {
    "value": 3.0,
@@ -72,8 +80,25 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.5%",
+     "avg": "42.4%",
+     "pos": 29,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

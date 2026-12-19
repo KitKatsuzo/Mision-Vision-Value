@@ -24,22 +24,41 @@
  "mvv": {
   "words": [
    {
-    "text": "しあわせ",
-    "kind": "パーパス",
-    "themes": []
+    "text": "子どもたちの 子どもたちの 子どもたちへ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "アパート専門メーカー",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "ゲストに最高の笑顔と感動を届け続ける",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員一人ひとりの「しあわせ」の総和が企業価値",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "持続可能な安定的成長",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5GZ",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7914000.0,
@@ -63,5 +82,64 @@
    "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8年",
+     "avg": "6.4年",
+     "pos": 65,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "791万円",
+     "avg": "714万円",
+     "pos": 65,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.6%",
+     "avg": "44.3%",
+     "pos": 20,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

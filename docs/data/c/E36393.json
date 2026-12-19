@@ -39,17 +39,48 @@
     "themes": []
    },
    {
-    "text": "指定障害福祉サービス事業",
-    "kind": "行動指針",
+    "text": "CocorportＨＲ７",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "開かれた制度",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "公平な取り扱い",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "多様性に応える",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "一人はチームのために",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "チャレンジを讃える",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z37I",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4182000.0,
@@ -120,6 +151,27 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "70.3%",
+     "avg": "42.4%",
+     "pos": 67,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -32,20 +32,26 @@
    {
     "text": "UPGRADE JAPAN",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "産業の価値源泉に深く入り込み、その潜在力をデータ・AI・テクノロジーで解き放つ。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z461",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 10110000.0,
@@ -83,5 +89,27 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1515.6%",
+     "avg": "45%",
+     "pos": 100,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

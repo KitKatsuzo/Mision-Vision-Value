@@ -24,16 +24,31 @@
     "text": "自律型AIでROIを向上させる",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "speed"
+    ]
+   },
+   {
+    "text": "多様性、公平性、一体性（DE&I）",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "Code of Conduct（行動規範）",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTNG",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "growth": {
    "value": 245.4,
@@ -44,8 +59,29 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "245.4%",
+     "avg": "45%",
+     "pos": 93,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
   "speed": {
    "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
    "facts": []
   }
  }

@@ -28,28 +28,31 @@
    {
     "text": "本気の笑顔の実現",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "人々に、健やかで幸せな人生を実感できる製品・サービスを提供し、“本気の笑顔”にあふれた社会の実現に貢献していく",
     "kind": "ミッション",
     "themes": [
-     "care",
      "society"
     ]
    },
    {
     "text": "今日も、笑顔のそばにいる。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZOLA",
   "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6317000.0,
@@ -88,35 +91,6 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "7.3年",
-     "avg": "14.2年",
-     "pos": 13,
-     "n": 110,
-     "src": "有価証券報告書",
-     "at": "2026-09-30",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "632万円",
-     "avg": "573万円",
-     "pos": 63,
-     "n": 109,
-     "src": "有価証券報告書",
-     "at": "2026-09-30",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

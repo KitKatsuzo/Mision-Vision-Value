@@ -28,22 +28,43 @@
  "mvv": {
   "words": [
    {
-    "text": "手づくり",
+    "text": "心豊かなくらしの実現を提案する感動創造企業",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "のもと、グループ各社の経緯に基づく",
+    "text": "手づくりの喜びと幸せをあらゆる世代のお客様にお届けし、手づくりを通して世代や地域を越えて人と人を結ぶお手伝いをするととも",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "多様な価値観を尊重し、働き甲斐のある職場を実現します。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "グループ経営理念・ビジョン・行動指針のもと、グループ各社の経緯に基づく経営理念も尊重し、それらの基盤を軸として自ら考え主",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3BG",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "female_mgr": {
    "value": 19.1,
@@ -67,5 +88,51 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "19.1%",
+     "avg": "12.5%",
+     "pos": 68,
+     "n": 288,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 84,
+     "n": 265,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

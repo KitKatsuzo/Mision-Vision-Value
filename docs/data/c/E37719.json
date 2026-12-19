@@ -28,16 +28,38 @@
     "text": "自らが輝き、人を元気にする",
     "kind": "経営理念",
     "themes": [
-     "speed"
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "福祉の職場をもっと魅力的に！",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "介護サービスに進化と変化を！",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "未来を作る「人」を育成する！",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL7U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4842157.0,
@@ -76,9 +98,34 @@
   }
  },
  "check": {
-  "speed": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "244.2%",
+     "avg": "42.4%",
+     "pos": 94,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -29,32 +29,40 @@
     "text": "社員と会社が一体となって、人のために、次世代のために今できることを真剣に考え、社業を通じて社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "care"
     ]
    },
    {
     "text": "より良いものを、より早く、より確実に造る。お客様に対し、信頼感、安心感、満足感を与える",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "sincere",
+     "speed"
     ]
    },
    {
     "text": "全ての事業活動を通して人と自然が調和する環境の創造と環境負荷の低減を図り、持続的発展が可能な社会の実現を目指す",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "企業は人なり",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YSTZ",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7716000.0,
@@ -93,6 +101,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "avg",
    "facts": [
@@ -122,30 +134,17 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-0%",
-     "avg": "27.6%",
-     "pos": 9,
-     "n": 142,
-     "src": "有価証券報告書",
-     "at": "2026-04-30",
-     "good": -1
-    }
-   ]
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

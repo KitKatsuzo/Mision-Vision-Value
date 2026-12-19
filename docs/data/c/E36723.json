@@ -28,50 +28,59 @@
    {
     "text": "どこまでも、インフラサービスの自由が広がる世界。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "インフラストラクチャー・ビジネスの既成概念に挑み、イノベーティブなアイデアで世界中に最適なサービスを提供する。",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "社会・地域の安全安心とサステナビリティ",
-    "kind": "バリュー",
     "themes": [
-     "society",
-     "sincere"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "環境配慮社会の実現",
+    "text": "社会・地域の安全安心とサステナビリティ",
     "kind": "バリュー",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "価値創造人材と相互尊重",
-    "kind": "バリュー",
+    "text": "安全安心とより快適な社会の創造",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "grow"
+     "society"
     ]
    },
    {
-    "text": "思考に基づく、価値創造プロセスの最適化",
-    "kind": "バリュー",
+    "text": "環境配慮社会の実現",
+    "kind": "その他",
     "themes": [
-     "challenge"
+     "society"
+    ]
+   },
+   {
+    "text": "バリューチェーンの強化",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "価値創造人材と相互尊重",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCIP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 11888000.0,
@@ -114,10 +123,6 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -138,6 +143,35 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "13.3%",
+     "avg": "18.8%",
+     "pos": 34,
+     "n": 447,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "0%",
+     "avg": "75%",
+     "pos": 3,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

@@ -28,22 +28,18 @@
    {
     "text": "人の数だけ、キャリアをつくる。",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "社員の強みをどのように伸ばし、どのような活躍を目指すか",
-    "kind": "バリュー",
     "themes": [
-     "care"
+     "diverse",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUP3",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6743000.0,
@@ -82,34 +78,38 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
+  "diverse": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "2.3年",
-     "avg": "6.3年",
-     "pos": 3,
-     "n": 598,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "35.4%",
+     "avg": "14.3%",
+     "pos": 91,
+     "n": 429,
      "src": "有価証券報告書",
      "at": "2025-12-31",
-     "good": -1
+     "good": 1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "674万円",
-     "avg": "655万円",
-     "pos": 57,
-     "n": 596,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "75%",
+     "avg": "85.7%",
+     "pos": 35,
+     "n": 377,
      "src": "有価証券報告書",
      "at": "2025-12-31",
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

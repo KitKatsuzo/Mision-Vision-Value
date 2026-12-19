@@ -29,14 +29,28 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "安全でおいしい製品を作るための品質管理",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "従業員のモラルアップと安全・健康を第一とした職場づくり",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y62P",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "female_mgr": {
    "value": 6.6,
@@ -67,6 +81,10 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "none",
    "facts": []
   }
  }

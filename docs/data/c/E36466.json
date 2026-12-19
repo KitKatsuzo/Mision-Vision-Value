@@ -26,11 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "感謝即実行",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "革新と挑戦と夢",
     "kind": "経営理念",
     "themes": [
@@ -38,22 +33,52 @@
     ]
    },
    {
+    "text": "感謝 即 実行",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "日本の食の力でWell-beingな世界に貢献する食の総合グループ。",
-    "kind": "経営理念",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ひらめき：常識の枠にとらわれず、新しいことに挑戦すること",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "わざあり：タンパク加工技術等の独自技術で価値を生むこと",
+    "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "商品開発力",
+    "text": "つながり：グループ全体の連携により、大きな価値を生み出すこと",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "まっすぐ：感謝の気持ちや公正さを大切にし、誠実に動くこと",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGHF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5349000.0,
@@ -108,6 +133,18 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

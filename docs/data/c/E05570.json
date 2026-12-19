@@ -24,13 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "人と技術をつなぎ、お客様に満足を超える感動と悦びを与える商品・サービスの提供",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Z2S2",
   "end": "2026-06-30"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 8133000.0,
@@ -68,5 +76,10 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

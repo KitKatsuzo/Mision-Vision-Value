@@ -26,17 +26,25 @@
     "text": "私たちは、顧客価値を創造するプラットフォームを提供し続けることで、社会に貢献します。",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "変わりゆく社会において顧客と共に成長するため、これまで培ってきた経験と実績にさらに磨きをかけ、より大きなバリューを提供す",
+    "kind": "ビジョン",
+    "themes": [
      "challenge",
-     "society"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUPN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6570000.0,
@@ -61,6 +69,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -78,7 +94,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

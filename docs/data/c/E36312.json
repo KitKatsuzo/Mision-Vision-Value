@@ -29,23 +29,24 @@
     "text": "独自の技術とノウハウを開発し、地域社会にとって価値のある新しいインターネットサービスを提供する",
     "kind": "経営理念",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
     "text": "地域社会の活性化",
-    "kind": "ミッション",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3C1",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4657470.0,
@@ -84,6 +85,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-2.4%",
+     "avg": "45%",
+     "pos": 13,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

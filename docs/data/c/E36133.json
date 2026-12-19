@@ -26,22 +26,32 @@
    {
     "text": "喜びを企画して世の中を面白くする",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "ダイバーシティの考え方に基づき、多様な",
+    "text": "BUZZMADE",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "diverse"
+    ]
+   },
+   {
+    "text": "売るノウハウ",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XVNJ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5264000.0,
@@ -66,6 +76,27 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "99.5%",
+     "avg": "18.2%",
+     "pos": 98,
+     "n": 199,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
   "diverse": {
    "v": "none",
    "facts": []

@@ -32,14 +32,62 @@
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "Create the Next by Advanced and Innovative technologies",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "先進・革新技術により、人々がより便利に、より豊かに生活する社会の実現に貢献いたします。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様に、確かなソリューション提供力を評価・支持され、新たな取り組みにあたり、常に１番に声がかかる会社",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "半導体、光学デバイス分野におけるグローバルニッチトップの会社",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "従業員がプライドを持って能動的に働き、自らの成長、仲間の成長を実感できる会社",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "人々の生活を、より安全・安心・便利で豊かにすることで、社会に貢献し続ける会社",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会・顧客の動向にセンシティブな人財",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3FB",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7656000.0,
@@ -97,6 +145,18 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

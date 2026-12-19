@@ -29,29 +29,37 @@
  "mvv": {
   "words": [
    {
-    "text": "第１ 企業の概況 ３ 事業の内容",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
     "text": "次世代を率いるプロフェッショナル人材の輩出",
-    "kind": "ミッション",
+    "kind": "その他",
     "themes": [
      "grow"
     ]
    },
    {
-    "text": "コンサル×事業開発",
-    "kind": "ビジョン",
+    "text": "日本企業を変革する多様なソリューションの提供",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "企業理念（Mission・Vision・Values）",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "PHD Professional Ism",
+    "kind": "行動指針",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUQY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6656000.0,
@@ -84,6 +92,27 @@
  },
  "check": {
   "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "156.4%",
+     "avg": "42.4%",
+     "pos": 89,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

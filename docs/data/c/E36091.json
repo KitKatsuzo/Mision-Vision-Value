@@ -26,15 +26,33 @@
    {
     "text": "卓越した創意工夫と最良の科学技術によって、どこにもなかった素晴らしい方法を創出し、人々の役に立つ",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "グローバルブランドへの進化",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "今までにない新しい価値を創造し、お客様に素晴らしい体験をお届けすること",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTCP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 8143000.0,
@@ -58,5 +76,31 @@
    "avg": 19.8
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-45%",
+     "avg": "19.8%",
+     "pos": 4,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

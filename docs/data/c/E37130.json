@@ -26,24 +26,28 @@
  "mvv": {
   "words": [
    {
-    "text": "インターネットを通じてみんなの人生満足を追求する",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "あるべき未来をクラウドでカタチにする",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "インターネットを通じてみんなの人生満足を追求する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG80",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6654000.0,
@@ -82,9 +86,55 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "126.5%",
+     "avg": "45%",
+     "pos": 80,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.2年",
+     "avg": "6.3年",
+     "pos": 14,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "665万円",
+     "avg": "655万円",
+     "pos": 54,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

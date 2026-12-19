@@ -28,21 +28,39 @@
     "text": "人と企業の架け橋となる価値ある情報サービスを提供し、人々の生活向上と社会発展に貢献する",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Make everyone Wonderful",
+    "kind": "ビジョン",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "６つのバリュー",
-    "kind": "バリュー",
-    "themes": []
+    "text": "Professional team for client success",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "Customer driven marketing",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCJL",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5437406.0,
@@ -76,6 +94,14 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

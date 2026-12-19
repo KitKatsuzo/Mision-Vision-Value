@@ -31,7 +31,7 @@
     "text": "創造によって世界中のエモーショナルを刺激する",
     "kind": "パーパス",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
@@ -40,12 +40,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU1Y",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6932000.0,
@@ -70,22 +70,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "31.4%",
-     "avg": "45%",
-     "pos": 37,
-     "n": 605,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

@@ -25,19 +25,11 @@
  "mvv": {
   "words": [
    {
-    "text": "MISSION",
+    "text": "経営者の支援と輩出を通じて、日本国経済に貢献する。",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "VALUE",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "経営者の支援と輩出を通じて日本国経済に貢献する",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "挑戦者たちとパートナーとなり、相互の成長と広がりを実現する場。",
@@ -55,12 +47,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XS2Y",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 9262000.0,
@@ -92,6 +84,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [

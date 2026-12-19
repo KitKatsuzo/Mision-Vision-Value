@@ -24,17 +24,28 @@
  "mvv": {
   "words": [
    {
-    "text": "10のコミットメント",
-    "kind": "バリュー",
-    "themes": []
+    "text": "ペットライフをハッピーに",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ハッピーペットライフ・ハッピーワールド～ペットライフを幸せに・世の中を幸せに",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI94",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5039000.0,
@@ -58,5 +69,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

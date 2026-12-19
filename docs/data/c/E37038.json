@@ -40,15 +40,17 @@
    },
    {
     "text": "Challenge Yourself（自分に挑戦する）",
-    "kind": "ビジョン",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "Never Give Up（決して諦めない）",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "Stay Innovative（革新的であり続ける）",
@@ -58,12 +60,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHI8",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7552000.0,

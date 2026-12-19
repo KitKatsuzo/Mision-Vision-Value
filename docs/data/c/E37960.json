@@ -25,28 +25,54 @@
   "words": [
    {
     "text": "時代の顔を創る",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "価値のある商品の提供",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "プレミアムラグジュアリーブランドの創造",
     "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "プレミアムラグジュアリーブランドの創造",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ゴルフに、自由を",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人を創る",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "環境を創る",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会の未来を創る",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTL6",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5520000.0,
@@ -87,6 +113,18 @@
      "good": 0
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

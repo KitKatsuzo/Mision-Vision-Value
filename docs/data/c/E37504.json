@@ -28,31 +28,25 @@
     "text": "不動産投資を変え、社会を変える",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "ＣＲＥＡＬ ｃｏｎｃｉｅｒｇｅ",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
     "text": "Grit・Imagination・Fairness・Team",
     "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "人的資本の強化",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIOE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "tenure": {
    "value": 2.2,
@@ -77,8 +71,29 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "257.2%",
+     "avg": "44.3%",
+     "pos": 91,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

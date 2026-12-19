@@ -26,39 +26,59 @@
  "mvv": {
   "words": [
    {
-    "text": "Challenge together.",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "ビジョン（Vision）：達成したいことは何か？",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "価値（Values）：達成するうえで大切な信念は何か？",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "方法（Methods）：達成するためにどうするか？",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "① クラウドを活用したお客様の成功を真摯に考え、実践して参ります",
+    "text": "クラウドを活用したお客様の成功を真摯に考え、実践して参ります",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "北海道でクラウドを活用することによって、地方創生に貢献して参ります",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Challenge together.",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "ビジネスを改革していく取組みを、お客様と共に行う",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "拡大するDXの世界を、仲間（社員）と共に切り拓いていく",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "成功はお客様と共に生み出す成果",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU41",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5280124.0,
@@ -97,7 +117,32 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "60.2%",
+     "avg": "45%",
+     "pos": 60,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

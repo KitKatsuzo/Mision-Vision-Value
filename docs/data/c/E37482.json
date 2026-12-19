@@ -28,24 +28,24 @@
     "text": "企業と地域社会の未来に、テクノロジーの追い風を。",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "地域社会との共創",
-    "kind": "パーパス",
+    "kind": "その他",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4FT",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4368991.0,
@@ -81,9 +81,22 @@
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "6.3%",
+     "avg": "45%",
+     "pos": 17,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
   }
  }
 }

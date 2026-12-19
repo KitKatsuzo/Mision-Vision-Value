@@ -26,34 +26,40 @@
  "mvv": {
   "words": [
    {
-    "text": "失敗するかもしれない",
+    "text": "“できっこない”に挑み続ける",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "知的好奇心を持つ：Get Interested!",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "個性を受け入れる：Respect and Accept",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
    },
    {
     "text": "楽しみ続ける：Keep the Passion and Enjoy Much!",
     "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "THECOO DNA",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "個性を受け入れる",
-    "kind": "バリュー",
     "themes": [
-     "diverse"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTKE",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5879000.0,
@@ -92,6 +98,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.8%",
+     "avg": "45%",
+     "pos": 45,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
   "diverse": {
    "v": "match",
    "facts": [

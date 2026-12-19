@@ -27,24 +27,39 @@
   "words": [
    {
     "text": "社会の基盤を創り、人と社会の未来と幸福を支える",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
-     "care",
      "society"
     ]
    },
    {
     "text": "Update The World～変化し、変化させ、必要不可欠なOnly Oneへ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サステナブルな社会を支えるICTインフラを創る・守る",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "関わる人を 大切にする",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3RZ",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5073000.0,
@@ -83,6 +98,27 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.5%",
+     "avg": "45%",
+     "pos": 41,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -111,10 +147,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

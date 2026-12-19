@@ -23,43 +23,43 @@
  "mvv": {
   "words": [
    {
+    "text": "細胞から希望をつくる",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "細胞のみから成る立体的な組織・臓器を患者さまへお届けする",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "革新的な三次元細胞積層技術の実用化を通じて医療の飛躍的な進歩に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
-   },
-   {
-    "text": "革新的技術を用いて医療の飛躍的な進歩に貢献する",
-    "kind": "経営理念",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "細胞から希望をつくる",
-    "kind": "ミッション",
-    "themes": []
    },
    {
     "text": "革新的な技術の実用化を通じて医療の飛躍的な進歩に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
-   },
-   {
-    "text": "3D細胞製品",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV4M",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 9351000.0,
@@ -84,6 +84,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [

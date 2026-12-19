@@ -28,15 +28,44 @@
    {
     "text": "世界で自由に活躍できる人を増やす",
     "kind": "ミッション",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "Customer Oriented - 顧客起点で考えよう",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Go Higher - 高い目標を掲げよう",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Take Ownership - 当事者意識を持って仕事をしよう",
+    "kind": "バリュー",
     "themes": []
+   },
+   {
+    "text": "Respect All - 互いにリスペクトし合おう",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJIK",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5870000.0,
@@ -74,5 +103,39 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "239.4%",
+     "avg": "42.4%",
+     "pos": 93,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

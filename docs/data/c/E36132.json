@@ -28,16 +28,23 @@
     "kind": "経営理念",
     "themes": [
      "challenge",
-     "grow"
+     "society"
+    ]
+   },
+   {
+    "text": "企業の生産性を飛躍的に高める。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMTU",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7260000.0,
@@ -79,7 +86,7 @@
     }
    ]
   },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   }

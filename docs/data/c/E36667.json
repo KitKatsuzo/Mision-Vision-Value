@@ -28,14 +28,14 @@
     "text": "人と人のこころのつながりをサポートし、社会のこころを豊かにする",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "ポジティブな超高齢社会を創造する",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
      "society"
     ]
    },
@@ -43,27 +43,23 @@
     "text": "みんなの未来を安心とワクワクで満たすサービスを提供する",
     "kind": "ミッション",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
-   },
-   {
-    "text": "独居老人＝おひとり様シニア",
-    "kind": "バリュー",
-    "themes": []
    },
    {
     "text": "ワクワク力",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZK71",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7347013.0,

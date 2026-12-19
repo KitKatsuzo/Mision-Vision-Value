@@ -28,23 +28,32 @@
    {
     "text": "夢をはぐくむひとりひとりに、快適で美しいくらしを提供します",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "世界のブランドを、日本の技術で、すべてのお客様に届ける、空環創造マルチブランドカンパニー",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "Creating Value for Dreams",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHQB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4766372.0,
@@ -83,6 +92,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -99,10 +116,6 @@
      "good": 1
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

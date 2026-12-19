@@ -27,6 +27,37 @@
  "mvv": {
   "words": [
    {
+    "text": "情報技術と決済で豊かな社会を実現し、お客様の感動とその夢を叶えることによって、社会に貢献する。",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "サステナブル社会の実現に向けた価値創造企業への変革。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "新しい価値の創造。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Challenge、Innovation、Speed。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
     "text": "新たな価値を創造し、社会に貢献する",
     "kind": "ミッション",
     "themes": [
@@ -35,12 +66,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSJW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "female_mgr": {
    "value": 9.2,
@@ -65,6 +96,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -82,8 +121,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

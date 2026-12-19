@@ -29,23 +29,32 @@
     "text": "人と技術を活かし、常に社会から必要とされる集団を目指す。",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人財と技術の多様性を活かし、社会インフラ整備の様々な需要に応え、挑戦と前進を続ける企業集団",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
      "society"
     ]
    },
    {
     "text": "変革の完遂と領域を超える挑戦",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDUO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 8895000.0,
@@ -87,6 +96,39 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.2%",
+     "avg": "3.2%",
+     "pos": 31,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "62.5%",
+     "avg": "75%",
+     "pos": 33,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   },
   "challenge": {
    "v": "gap",

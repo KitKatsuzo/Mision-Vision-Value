@@ -26,27 +26,27 @@
  "mvv": {
   "words": [
    {
+    "text": "洞察を通じた社会への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "根元から新芽まで健康に成長し続ける会社",
     "kind": "ビジョン",
     "themes": [
      "grow",
-     "care"
-    ]
-   },
-   {
-    "text": "洞察を通じた社会への貢献",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYAI",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "tenure": {
    "value": 7.1,
@@ -78,30 +78,30 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "avg",
+  "challenge": {
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "7.1年",
-     "avg": "6.5年",
-     "pos": 56,
-     "n": 551,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "12.1%",
+     "avg": "42.4%",
+     "pos": 22,
+     "n": 555,
      "src": "有価証券報告書",
      "at": "2026-05-31",
-     "good": 0
+     "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

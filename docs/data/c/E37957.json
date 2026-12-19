@@ -29,27 +29,39 @@
     "text": "一人ひとりの多様な魅力、想い、能力の発揮を支援し、働く人が幸せを感じられる社会の持続的発展を可能にする",
     "kind": "パーパス",
     "themes": [
-     "grow",
-     "care"
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "人的資本経営のプロデューサー",
+    "kind": "その他",
+    "themes": [
+     "grow"
     ]
    },
    {
     "text": "実行人財の創出",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    },
    {
     "text": "一流で一番",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCST",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6674000.0,
@@ -88,33 +100,54 @@
   }
  },
  "check": {
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "20%",
+     "avg": "18.8%",
+     "pos": 55,
+     "n": 447,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "3.3%",
+     "avg": "75%",
+     "pos": 8,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "mixed",
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "3.5年",
-     "avg": "6.5年",
-     "pos": 16,
-     "n": 551,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "667万円",
-     "avg": "588万円",
-     "pos": 69,
-     "n": 548,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "100.1%",
+     "avg": "42.4%",
+     "pos": 78,
+     "n": 555,
      "src": "有価証券報告書",
      "at": "2025-09-30",
      "good": 1

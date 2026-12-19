@@ -31,27 +31,69 @@
  "mvv": {
   "words": [
    {
-    "text": "どうあるべきか",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "Fact・Think・Act",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "ものづくり力",
+    "text": "和して拓く",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "社業を通じ社会に奉仕",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業の永続と繁栄",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員の幸福と人格の向上",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "自ら考え自ら行動する。挑戦なくして成功はない。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "テクノロジーで新しい価値を創造し、安全・安心・効率的な社会の実現に貢献",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会が求めるソリューションを「計測」×「デバイス」×「カメラ」で提案・実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "常に「どうあるべきか」を念頭にチャレンジ、事実を直視し考え行動する「Fact・Think・Act」の実践",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHLM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5007000.0,
@@ -89,5 +131,64 @@
    "avg": 19.8
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.2年",
+     "avg": "16.1年",
+     "pos": 17,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "501万円",
+     "avg": "710万円",
+     "pos": 4,
+     "n": 226,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21%",
+     "avg": "19.8%",
+     "pos": 52,
+     "n": 229,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

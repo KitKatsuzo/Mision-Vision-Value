@@ -36,58 +36,19 @@
   "words": [
    {
     "text": "地域・お客さま・従業員と分かち合える豊かな未来を共創する",
-    "kind": "ビジョン",
-    "themes": [
-     "care",
-     "society"
-    ]
-   },
-   {
-    "text": "豊かな未来を創る取組み",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "経営の土台を創る取組み",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "未来共創プラン ステージⅠ",
-    "kind": "ビジョン",
+    "kind": "経営理念",
     "themes": [
      "society",
-     "team"
+     "sincere"
     ]
-   },
-   {
-    "text": "地域経済・社会の活性化",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "少子高齢化社会への対応",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "ＤＸの推進",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB0D",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 9505000.0,
@@ -126,40 +87,11 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16.7年",
-     "avg": "16.7年",
-     "pos": 50,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "950万円",
-     "avg": "726万円",
-     "pos": 80,
-     "n": 82,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

@@ -26,19 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "ジェネリック医薬品を通じて、すべての人々の健康に貢献する",
-    "kind": "ミッション",
+    "text": "信頼される企業の地位確立",
+    "kind": "経営理念",
     "themes": [
-     "care"
+     "sincere"
+    ]
+   },
+   {
+    "text": "なによりも健やかな暮らしのために",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "なによりも患者さんのために",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YITS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 9377000.0,
@@ -77,34 +92,13 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "8.8年",
-     "avg": "9.6年",
-     "pos": 48,
-     "n": 81,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "938万円",
-     "avg": "829万円",
-     "pos": 71,
-     "n": 81,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

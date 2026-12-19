@@ -32,27 +32,40 @@
    {
     "text": "感動提案で今を拓き、変化の先まで伴走する。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "関係法令・社会のルールを守り、高い倫理観を持ちます",
-    "kind": "経営理念",
+    "text": "「『叶えたい』が、あふれる社会へ。」",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "叶えたい",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "関係法令・社会のルールを守り、高い倫理観を持ちます",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "UNISOLグループ健康経営宣言",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU07",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7060935.0,
@@ -91,7 +104,61 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "114.1%",
+     "avg": "23%",
+     "pos": 95,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.4年",
+     "avg": "13.8年",
+     "pos": 23,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "706万円",
+     "avg": "680万円",
+     "pos": 57,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

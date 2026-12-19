@@ -31,21 +31,52 @@
   "words": [
    {
     "text": "喜びをカタチにする",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Mission：最先端の技術を追求し、世界で価値創造できる企業にする",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Vision：世界中の人々に笑顔と喜び（glad）を届ける",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Value：変化を愉しみ、新しい技術やアイデアに挑戦する",
     "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "GC WAY",
+    "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "今までの常識",
-    "kind": "バリュー",
-    "themes": []
+    "text": "約束は必ず守ろう：目標達成に向けてスケジュール管理",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV2A",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5448000.0,
@@ -83,5 +114,31 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "44.4%",
+     "avg": "42.4%",
+     "pos": 52,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

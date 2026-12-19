@@ -28,17 +28,54 @@
     "text": "価値の高い情報サービスの創造と提供を通して社会に貢献し、常に期待される企業を目指す。",
     "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "技術と情熱をもってお客様に楽しさと満足を提供するサービスを創造する",
+    "kind": "その他",
+    "themes": [
      "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員一人ひとりの個性を尊重し社員の成長を支援する。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "価値あるサービスの創造",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "顧客ファーストのサービス開発",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境意識の高まり",
+    "kind": "その他",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XS86",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6528520.0,
@@ -70,6 +107,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -87,9 +132,26 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "22.2%",
+     "avg": "14.3%",
+     "pos": 73,
+     "n": 429,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

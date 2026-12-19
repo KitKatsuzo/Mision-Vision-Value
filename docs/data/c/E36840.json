@@ -26,20 +26,57 @@
  "mvv": {
   "words": [
    {
+    "text": "私たちは国際化社会の中で、社員ひとり一人の個性を尊重し、誠実を旨とし、情報技術の先進的活用により顧客企業と社会の発展に貢",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客に信頼される会社となる。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "創造性あふれる専門家集団であり続ける。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会への貢献、個人への還元バランスをはかる。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "情報技術の先進的活用により顧客企業と社会の発展に貢献する",
     "kind": "経営理念",
     "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "Creating New value for Sustainable～持続可能な新しい価値の創造～",
+    "kind": "その他",
+    "themes": [
      "society",
-     "sincere"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYRG",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6775000.0,
@@ -78,12 +115,58 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "15.2%",
+     "avg": "14.3%",
+     "pos": 55,
+     "n": 429,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "0%",
+     "avg": "85.7%",
+     "pos": 1,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    }
+   ]
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "43.5%",
+     "avg": "45%",
+     "pos": 49,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

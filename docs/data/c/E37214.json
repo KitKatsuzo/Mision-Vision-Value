@@ -28,7 +28,9 @@
    {
     "text": "医療という希望を創る。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "患者視点の医療をひとりでも多くの方へ提供できる環境を創る。",
@@ -36,14 +38,43 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "地域に求められ、働きがいのある職場環境を創る。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "医療課題の解決によって健全で持続可能な社会を創る。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "変わるまで、変える",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Change Until Change",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKO7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6661000.0,
@@ -85,6 +116,52 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.5年",
+     "avg": "6.5年",
+     "pos": 16,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "666万円",
+     "avg": "588万円",
+     "pos": 69,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "53.9%",
+     "avg": "42.4%",
+     "pos": 58,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

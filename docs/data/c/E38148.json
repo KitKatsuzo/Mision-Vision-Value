@@ -41,17 +41,51 @@
     "text": "事業の永続性を高め、環境創造企業として進化する",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "未来は、信頼から生まれる。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Development（進化）",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Integrity（誠実）",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Nature（自然）",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Social contribution（社会貢献）",
+    "kind": "行動指針",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKY3",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6009000.0,
@@ -109,6 +143,10 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

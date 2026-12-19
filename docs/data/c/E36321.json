@@ -28,33 +28,38 @@
    {
     "text": "アジアの美を日本から世界へ発信する総合ビューティーソリューションカンパニー",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "先進的かつ革新的なビューティー プロダクツを、スピード感を持って、柔軟に、発信・提案し続け、全ての人を美しく幸せにする",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "care"
+     "speed"
     ]
    },
    {
     "text": "まず行動し、常識・慣習を打ち破れ",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "思いやりを持ち、謙虚たれ",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9OJ",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5360000.0,
@@ -93,6 +98,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -110,34 +123,9 @@
     }
    ]
   },
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "3.4年",
-     "avg": "16年",
-     "pos": 2,
-     "n": 199,
-     "src": "有価証券報告書",
-     "at": "2026-07-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "536万円",
-     "avg": "716万円",
-     "pos": 9,
-     "n": 199,
-     "src": "有価証券報告書",
-     "at": "2026-07-31",
-     "good": -1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

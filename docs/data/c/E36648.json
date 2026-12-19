@@ -28,20 +28,26 @@
    {
     "text": "すべての人の夢の実現に貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "世界の可能性を広げる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZKN1",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5981000.0,
@@ -79,5 +85,27 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "130.8%",
+     "avg": "42.4%",
+     "pos": 86,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -28,20 +28,26 @@
    {
     "text": "テクノロジーに想像力を載せる",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "トリプルアイズ１５の約束",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "grow",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJM5",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5553000.0,
@@ -79,5 +85,60 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "136%",
+     "avg": "45%",
+     "pos": 81,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.1年",
+     "avg": "6.3年",
+     "pos": 39,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "555万円",
+     "avg": "655万円",
+     "pos": 19,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

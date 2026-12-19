@@ -32,19 +32,72 @@
  "mvv": {
   "words": [
    {
-    "text": "さあ、協創社会へ。",
+    "text": "未来を構想し、挑戦し、創造する「ビジョナリーリージョン」を実現し、地域から世界をよりよいものにする。",
     "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "さあ、協創社会へ。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "環境保全と資源の有効活用",
+    "kind": "その他",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "地域のカーボンニュートラル社会への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "デジタルとリアルを融合した金融サービスによる豊かな未来の実現",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "オープンなコラボレーションと知見を活かした先進的で魅力ある地域の協創",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
+    "text": "能登半島の創造的復興",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様性を尊重し、公平な機会と包摂的な環境を育む組織",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAOX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 9305000.0,
@@ -83,9 +136,88 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "97.2%",
+     "avg": "53.7%",
+     "pos": 89,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "22.1%",
+     "avg": "17.7%",
+     "pos": 72,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "105.6%",
+     "avg": "100%",
+     "pos": 69,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "22年",
+     "avg": "16.7年",
+     "pos": 90,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "930万円",
+     "avg": "726万円",
+     "pos": 78,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

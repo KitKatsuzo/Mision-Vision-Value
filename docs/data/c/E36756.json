@@ -26,40 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "流通のトータルサポーター",
+    "text": "業界の公共性を十分理解し、社業の進展を通して社会に奉仕することを目標に、効率の高い営業体制をもって収益の向上に邁進する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "パーパス（存在意義）",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "Progress（進化）",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "ヤマエWay",
-    "kind": "行動指針",
-    "themes": []
+    "text": "流通のトータルサポーター",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "サプライチェーンのあらゆる場面でビジネスを創造し、サステナブルな成長を目指す企業グループへ",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "grow"
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは人・企業・社会をつなぎ、多様な豊かさと暮らしを一人ひとりの生活にお届けすることを通じて地域の発展、そして持続可能",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE2O",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6957000.0,
@@ -98,26 +99,38 @@
   }
  },
  "check": {
-  "challenge": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "115.5%",
-     "avg": "23%",
-     "pos": 95,
-     "n": 296,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.7%",
+     "avg": "7.6%",
+     "pos": 44,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 82,
+     "n": 221,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

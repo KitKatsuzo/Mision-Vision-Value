@@ -23,22 +23,30 @@
  "mvv": {
   "words": [
    {
-    "text": "Discoveriez",
+    "text": "ビジネス現場に革命的な「楽」をつくる",
     "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "まとめる",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "SRM Design Lab",
-    "kind": "バリュー",
+    "text": "活用する",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIOX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6394000.0,
@@ -62,5 +70,27 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "105.1%",
+     "avg": "45%",
+     "pos": 75,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

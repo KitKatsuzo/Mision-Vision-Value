@@ -26,28 +26,33 @@
     "text": "世の中を変革する台風の目になる",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "広告業界のインフラへ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "みんなの感動と幸せを追求する",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "care",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU39",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4672000.0,
@@ -89,6 +94,10 @@
     }
    ]
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -117,6 +126,10 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

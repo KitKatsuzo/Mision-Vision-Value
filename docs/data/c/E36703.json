@@ -32,16 +32,6 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちの行動基軸",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "16Vision-10",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "一歩先を行き、いつも地域の力になる",
     "kind": "ビジョン",
     "themes": [
@@ -49,24 +39,41 @@
     ]
    },
    {
-    "text": "お客さま",
-    "kind": "ビジョン",
+    "text": "お客さま・地域の成長と豊かさの実現",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "多様性と受容(Diversity & Inclusion)",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "信頼と倫理観",
+    "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "１st stage",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "創造と革新",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YA7J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 10569000.0,
@@ -112,6 +119,52 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "12.3%",
+     "avg": "17.7%",
+     "pos": 31,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "105.5%",
+     "avg": "100%",
+     "pos": 68,
+     "n": 82,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "44.1%",
+     "avg": "53.7%",
+     "pos": 37,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

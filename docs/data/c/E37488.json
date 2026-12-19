@@ -32,18 +32,19 @@
    },
    {
     "text": "技術と対話で未来をつくる",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJUA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 9607105.0,
@@ -84,6 +85,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

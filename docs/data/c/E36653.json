@@ -27,16 +27,52 @@
     "text": "新たな価値を創造し、常識を変え、文化を進化させる",
     "kind": "経営理念",
     "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "信頼（嘘をつかない、約束を守る）",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "真摯（アドバイスを真剣に聞き、全力で理解し行動する）",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "行動（何事にも信じて行動する）",
+    "kind": "行動指針",
+    "themes": [
      "challenge"
+    ]
+   },
+   {
+    "text": "反省（常に失敗を受け入れる）",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "継続（何事もあきらめずに継続することができる）",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z5HJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5650000.0,
@@ -77,6 +113,18 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

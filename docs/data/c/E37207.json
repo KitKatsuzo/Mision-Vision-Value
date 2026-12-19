@@ -21,16 +21,11 @@
  "mvv": {
   "words": [
    {
-    "text": "成長を楽しむ",
-    "kind": "行動指針",
+    "text": "ICTの活用によって持続可能な医療サービスを社会に提供し続けること",
+    "kind": "ミッション",
     "themes": [
-     "grow"
+     "society"
     ]
-   },
-   {
-    "text": "プロフェッショナルとして尊重する",
-    "kind": "行動指針",
-    "themes": []
    },
    {
     "text": "持続可能な医療（Sustainable Medicine）の実現",
@@ -42,22 +37,52 @@
    {
     "text": "サイエンスと専門性の融合によって新たな医療を切り拓く",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "・常に社会的意義を考える",
+    "text": "常に社会的意義を考える",
     "kind": "行動指針",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "本質的な成果にこだわる",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "プロフェッショナルとして尊重する",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "成長を楽しむ",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "客観的に考え主体的に動く",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4GF",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 8844000.0,
@@ -75,11 +100,19 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

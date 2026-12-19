@@ -30,24 +30,60 @@
  "mvv": {
   "words": [
    {
-    "text": "新しい感動体験をつくり、文化として浸透させる",
-    "kind": "ミッション",
+    "text": "Happiness",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Beauty",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Wellness",
+    "kind": "経営理念",
     "themes": []
    },
    {
     "text": "フォトウエディングサービスのさらなる成長",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "ライフフォトカンパニーの礎を創る",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "フレームを超える感動を",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "新しい感動体験をつくり、文化として浸透させる",
     "kind": "ミッション",
     "themes": [
-     "grow"
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZP2E",
   "end": "2026-09-30"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5822303.0,
@@ -86,7 +122,32 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25.8%",
+     "avg": "42.4%",
+     "pos": 36,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
+  },
   "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

@@ -27,21 +27,26 @@
   "words": [
    {
     "text": "金融の力を解き放つ",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "(LTV)の向上",
-    "kind": "バリュー",
-    "themes": []
+    "text": "金融に倫理を、人生に自由を",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKOR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6241116.0,
@@ -79,5 +84,14 @@
    "avg": 27.1
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

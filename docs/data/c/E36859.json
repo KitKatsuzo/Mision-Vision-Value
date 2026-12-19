@@ -29,26 +29,46 @@
     "text": "AI×セキュリティで新しい価値を創る",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Make place Secure upgrade place Smart",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    },
    {
     "text": "Mission",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": []
    },
    {
     "text": "Vision",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": []
+   },
+   {
+    "text": "セキュアが大切にする５つのこと",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "人が育ち 人が育てる SECURE",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTNP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5882000.0,
@@ -103,6 +123,14 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

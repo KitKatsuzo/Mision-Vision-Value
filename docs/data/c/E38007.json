@@ -34,17 +34,43 @@
     ]
    },
    {
-    "text": "Tech",
+    "text": "「『主体性』×『生産性』で人的資本の最大化に貢献する",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "社会の課題をビジネスで解決する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人の可能性を高め、社会の未来を切り開く",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "アントレプレナーファーム（企業家集団）FCE",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XDAL",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5809000.0,
@@ -102,6 +128,14 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

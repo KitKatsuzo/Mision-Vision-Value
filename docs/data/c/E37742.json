@@ -32,20 +32,31 @@
    {
     "text": "Redesigning The Future Life",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "データとテクノロジーの力によって、マーケティングを変革し、人々の生活をより良いものに、より充実したものにすること",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Redesigning the Future Life",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZOSN",
   "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6949000.0,
@@ -83,5 +94,10 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

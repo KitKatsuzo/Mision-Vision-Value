@@ -35,14 +35,36 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "WX環境企業",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "高度循環型社会の実現",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "脱炭素社会の実現",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFHS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 8894000.0,
@@ -84,6 +106,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "74.6%",
+     "avg": "42.4%",
+     "pos": 68,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

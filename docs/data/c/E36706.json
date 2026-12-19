@@ -28,22 +28,33 @@
    {
     "text": "グローバル市場で存在感を持つロジスティクスカンパニー",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "事業を通じた持続可能な社会への貢献の実現",
-    "kind": "ビジョン",
+    "text": "We Find the Way",
+    "kind": "その他",
     "themes": [
-     "society"
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会発展の原動力であり、物流から新たな価値を創り、信頼される存在である",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTG8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 8331000.0,
@@ -82,8 +93,29 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-1.7%",
+     "avg": "28.3%",
+     "pos": 3,
+     "n": 61,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

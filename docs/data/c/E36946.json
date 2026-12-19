@@ -36,17 +36,24 @@
     "text": "異才が集い、常に挑み、顧客とともに未来をつくる",
     "kind": "ビジョン",
     "themes": [
-     "society",
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "セーフィー データ憲章",
+    "kind": "その他",
+    "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUXF",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7671000.0,
@@ -88,6 +95,52 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "125%",
+     "avg": "45%",
+     "pos": 79,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.1%",
+     "avg": "14.3%",
+     "pos": 34,
+     "n": 429,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "107.7%",
+     "avg": "85.7%",
+     "pos": 95,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   },
   "sincere": {
    "v": "hard",

@@ -32,28 +32,23 @@
     "kind": "ビジョン",
     "themes": [
      "grow",
-     "care"
+     "society"
     ]
    },
    {
     "text": "公認会計士の経験・知見・想いを集約し、最適配分するプラットフォームを創る",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "人の究極の目的は、幸せになることです。",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
-     "care"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XC8K",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7983000.0,
@@ -82,34 +77,9 @@
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "3年",
-     "avg": "6.5年",
-     "pos": 12,
-     "n": 551,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "798万円",
-     "avg": "588万円",
-     "pos": 87,
-     "n": 548,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

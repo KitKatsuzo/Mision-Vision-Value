@@ -26,22 +26,32 @@
  "mvv": {
   "words": [
    {
-    "text": "企業価値向上に貢献する Vitalize Company グループ",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "企業価値向上に貢献するVitalize Company グループ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "世界と戦える一流の知的アスリート集団を目指します",
     "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "Pro’s TeQ",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMVG",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4335000.0,
@@ -79,5 +89,31 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.4%",
+     "avg": "45%",
+     "pos": 38,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

@@ -32,14 +32,30 @@
      "challenge",
      "sincere"
     ]
+   },
+   {
+    "text": "私たちは、同業他社には真似できない自社独自の価値を創造し続け、独創的で高品質なサービスを提供する唯一無二のマーケティング",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "クライアントが市場で成功を収めるための支援を提供することで、持続可能な社会づくりと課題解決を目指します",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XNPA",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4672000.0,
@@ -97,6 +113,14 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

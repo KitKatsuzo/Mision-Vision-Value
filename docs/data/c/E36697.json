@@ -25,7 +25,7 @@
   "words": [
    {
     "text": "自国の未来に希望を創る",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
@@ -33,15 +33,18 @@
    {
     "text": "細胞＝人類（ヒト）の可能性を最大限に引き出し、悩める人に選択肢を提供する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCAJ",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5870000.0,
@@ -67,6 +70,27 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-58.1%",
+     "avg": "18.2%",
+     "pos": 1,
+     "n": 199,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

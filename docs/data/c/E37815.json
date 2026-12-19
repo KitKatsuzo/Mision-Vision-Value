@@ -33,44 +33,59 @@
     ]
    },
    {
-    "text": "環境知能",
-    "kind": "ミッション",
+    "text": "電気・ガス・水道・unerry",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "電気・ガス・水道・unerry",
-    "kind": "経営理念",
-    "themes": []
+    "text": "unerry, everywhere",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "全社人事データ基盤の整備",
-    "kind": "ミッション",
+    "text": "ミッション・ビジョン・バリュー（MVV）の浸透",
+    "kind": "行動指針",
     "themes": []
    },
    {
     "text": "未来をつくる人材の継続的な確保・拡大",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
      "grow",
-     "society"
+     "challenge"
     ]
    },
    {
     "text": "グローバル企業としてのダイバーシティ実現",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
      "diverse"
     ]
+   },
+   {
+    "text": "チャレンジを褒め称えるチームワーク",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "高い生産性と競争力のある報酬体系",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z46V",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7796000.0,
@@ -117,6 +132,23 @@
    "v": "none",
    "facts": []
   },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "237.4%",
+     "avg": "45%",
+     "pos": 92,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
   "diverse": {
    "v": "match",
    "facts": [
@@ -145,6 +177,10 @@
      "good": 0
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

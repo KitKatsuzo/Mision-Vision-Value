@@ -32,39 +32,24 @@
    {
     "text": "あらゆる判断を、Data-Informedに。",
     "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "すべての人がデータという武器を有効に用いて論理的に考え、合理的に判断する社会",
-    "kind": "パーパス",
     "themes": [
      "society"
     ]
    },
    {
     "text": "クライアントを、AI-Informedに。",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "行動指針（＝高いマインドを持ち、行動に移していく実現力）",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "アセットベースの人材育成",
-    "kind": "行動指針",
+    "kind": "その他",
     "themes": [
-     "grow"
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z45E",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 8101000.0,
@@ -107,8 +92,8 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -26,42 +26,63 @@
  "mvv": {
   "words": [
    {
-    "text": "Mission",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "Vision",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "Value",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "ひとを幸せにする",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "私たちは在宅療養に新しい価値の創造を行い、すべての人が安心して暮らせる社会を実現します",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Be a challenger：努力と挑戦を続け、成長し続けます。",
     "kind": "バリュー",
     "themes": [
      "challenge",
-     "society"
+     "grow"
+    ]
+   },
+   {
+    "text": "Be innovative：新しいことを追求し、新たな価値を創造し続けます。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Be sincere：真心をもって誠実にひとに向き合い、信頼に溢れる豊かな人生を築きます。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Be positive：物事を自分事として捉え、何事もチャンスと解釈し、前進させます。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Be professional：法と秩序を守り、ひとに安心と感動を与えるプロ集団を目指します。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSJZ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5219659.0,
@@ -100,34 +121,13 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "3年",
-     "avg": "6.3年",
-     "pos": 11,
-     "n": 598,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "522万円",
-     "avg": "655万円",
-     "pos": 11,
-     "n": 596,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "challenge": {
    "v": "match",
@@ -146,7 +146,7 @@
     }
    ]
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

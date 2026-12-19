@@ -27,37 +27,29 @@
    {
     "text": "“ワクワク”が空気のようにあたりまえになる世界へ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "発想とITで人々の日常に新しいワクワクを創造する",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
     "text": "時間価値",
     "kind": "ビジョン",
     "themes": []
-   },
-   {
-    "text": "事業のサステナビリティ",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "組織のサステナビリティ",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3ST",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5775000.0,
@@ -96,22 +88,9 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "52.7%",
-     "avg": "42.4%",
-     "pos": 57,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-06-30",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

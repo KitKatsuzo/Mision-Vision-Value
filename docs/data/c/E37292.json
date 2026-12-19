@@ -26,17 +26,72 @@
  "mvv": {
   "words": [
    {
-    "text": "もう一人のあたたかい家族",
+    "text": "在宅での看取りを増やしていくこと",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "利用者様の健康寿命を延伸すること",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "医療従事者がいきいき働ける職場環境を提供すること",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "もう一人のあたたかい家族",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   },
+   {
+    "text": "在宅医療領域で最大限に時間を活かす仕組みを提供し、チームで” いきいき” と働く人を増やすこと",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "利用者目線のサービスを追求すること",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自発的な相互扶助を推進すること",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "主体的に社会課題へ挑戦すること",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV6A",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4868000.0,
@@ -74,5 +129,64 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.8年",
+     "avg": "6.5年",
+     "pos": 10,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "487万円",
+     "avg": "588万円",
+     "pos": 19,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "139.5%",
+     "avg": "42.4%",
+     "pos": 88,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

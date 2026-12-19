@@ -22,13 +22,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "世界中の\"好き\"を加速する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "個の力を最大化し、“小さな経済”を成長させる",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XURW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 3571000.0,
@@ -52,5 +68,31 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-13.7%",
+     "avg": "42.4%",
+     "pos": 8,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

@@ -29,26 +29,51 @@
     "text": "Eコマースで、日本の未来をリードする",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
-    "text": "いつも．TX（Total Transformation）",
-    "kind": "バリュー",
-    "themes": []
+    "text": "ECのリーディングカンパニー",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "社内原理原則",
     "kind": "バリュー",
     "themes": []
+   },
+   {
+    "text": "いつも5バリュー",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "素直誠実",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "当事者意識",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "成果への情熱",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI9F",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5587000.0,
@@ -89,6 +114,27 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "53.4%",
+     "avg": "42.4%",
+     "pos": 58,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

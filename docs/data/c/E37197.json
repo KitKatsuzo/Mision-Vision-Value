@@ -26,24 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "わくわく広場",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "安心と笑顔が広がる世界をつくる",
     "kind": "ビジョン",
     "themes": [
+     "society",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCXG",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 4787000.0,
@@ -82,6 +78,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

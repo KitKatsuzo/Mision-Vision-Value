@@ -26,31 +26,27 @@
  "mvv": {
   "words": [
    {
-    "text": "営業社員の増加",
+    "text": "私たちは『本来あるべき保険業』を追求し、本気で取り組み、お客さまの大切な人生を保険で守り続けます。",
     "kind": "経営理念",
     "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "営業社員の質の向上",
-    "kind": "経営理念",
-    "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "NEXT",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XN8S",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 7680000.0,
@@ -89,32 +85,28 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "4.4年",
-     "avg": "6.4年",
-     "pos": 15,
-     "n": 14,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "53.5%",
+     "avg": "50.2%",
+     "pos": 64,
+     "n": 12,
      "src": "有価証券報告書",
      "at": "2025-11-30",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "768万円",
-     "avg": "836万円",
-     "pos": 38,
-     "n": 14,
-     "src": "有価証券報告書",
-     "at": "2025-11-30",
-     "good": 0
+     "good": 1
     }
    ]
   }

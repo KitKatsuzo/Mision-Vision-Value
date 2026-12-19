@@ -29,24 +29,24 @@
     "text": "わたしたちは、たゆみない努力で健康を願うすべての人々に新たな価値を創造し、豊かな社会づくりに貢献します",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
+     "society"
     ]
    },
    {
     "text": "精緻な技術でヘルスケアの未来を切り拓くリーダーとなる",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHPK",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 9834195.0,
@@ -85,6 +85,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -101,39 +105,6 @@
      "good": 0
     }
    ]
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "17.5年",
-     "avg": "16.1年",
-     "pos": 68,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "983万円",
-     "avg": "710万円",
-     "pos": 92,
-     "n": 226,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

@@ -30,29 +30,40 @@
  "mvv": {
   "words": [
    {
-    "text": "ＶＩＳＩＯＮ",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "金融サービスを通じ、地域社会の繁栄に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "金融サービスを通じ、地域社会の繁栄に貢献する",
-    "kind": "ビジョン",
+    "text": "愛知県Ｎｏ．１の地域金融グループ",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
    },
    {
     "text": "あなたの、いちばんちかくで。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "金融サービスを通じて、地域社会の繁栄に貢献します",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE5H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 10671000.0,
@@ -93,6 +104,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -24,39 +24,63 @@
  "mvv": {
   "words": [
    {
-    "text": "人と産業の可能性を解き放つ",
+    "text": "人と産業の可能性を、解き放つ",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "人的資本の高度化・価値最大化",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "あらゆる産業とFintechの融合",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Challenge the Possibilities（可能性に挑戦しよう）",
-    "kind": "ミッション",
+    "kind": "バリュー",
     "themes": [
      "challenge"
     ]
    },
    {
+    "text": "Build Leadership（全員がリーダーであろう）",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "Act As One（一丸となってコトを成そう）",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "Have Integrity（常に誠実さを持とう）",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "Keep It Fun（日常に遊び心を）",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU0E",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 10230000.0,
@@ -97,6 +121,22 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -27,24 +27,25 @@
     "text": "人手に依存しない、自律型の物理空間で、社会を自由化する。",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "speed"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "つながるモノづくりで感動体験を未来に組み込む",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV3D",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6555000.0,
@@ -69,12 +70,25 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "111.5%",
+     "avg": "45%",
+     "pos": 77,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
    "facts": []
   }
  }

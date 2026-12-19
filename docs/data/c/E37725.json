@@ -32,11 +32,6 @@
  "mvv": {
   "words": [
    {
-    "text": "経営姿勢",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
     "text": "潤いと活力ある地域の明日を創る",
     "kind": "パーパス",
     "themes": [
@@ -45,7 +40,7 @@
    },
    {
     "text": "最適のサービスで信頼に応える",
-    "kind": "パーパス",
+    "kind": "経営理念",
     "themes": [
      "sincere"
     ]
@@ -53,22 +48,25 @@
    {
     "text": "感謝の心でベストをつくす",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "新たな価値を創造・提供し続ける企業グループ",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YBIB",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 9873000.0,

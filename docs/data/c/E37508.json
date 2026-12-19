@@ -28,16 +28,17 @@
     "text": "ウェルビーイングのスタンダードを創る",
     "kind": "ビジョン",
     "themes": [
-     "care"
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XVL7",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6656841.0,
@@ -69,32 +70,24 @@
   }
  },
  "check": {
-  "care": {
-   "v": "avg",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "5.9年",
-     "avg": "6.3年",
-     "pos": 45,
-     "n": 598,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "342.7%",
+     "avg": "45%",
+     "pos": 96,
+     "n": 605,
      "src": "有価証券報告書",
      "at": "2025-12-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "666万円",
-     "avg": "655万円",
-     "pos": 54,
-     "n": 596,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
+     "good": 1
     }
    ]
   }

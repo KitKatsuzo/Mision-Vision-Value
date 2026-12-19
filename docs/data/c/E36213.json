@@ -24,13 +24,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "共創・共学",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "人材育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "生産力向上",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Y16K",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 5600000.0,
@@ -68,5 +91,14 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

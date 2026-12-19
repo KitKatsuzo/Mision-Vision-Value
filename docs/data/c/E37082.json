@@ -28,30 +28,20 @@
  "mvv": {
   "words": [
    {
-    "text": "人に優しい新技術",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "変化する社会環境の中でイノベーションを起こし続け、皆様に信頼される企業を目指す",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "challenge",
-     "society"
+     "sincere"
     ]
-   },
-   {
-    "text": "CSSG",
-    "kind": "行動指針",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHE7",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6086000.0,
@@ -93,8 +83,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

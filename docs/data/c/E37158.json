@@ -25,34 +25,55 @@
  "mvv": {
   "words": [
    {
+    "text": "AIを用いた社会課題解決を通じて、幸せな社会を実現する",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
     "text": "Move fast",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
    },
    {
     "text": "Wow Users",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "Go Beyond",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "第５ 企業の状況 ５ 従業員の状況 (1)及び(2)",
-    "kind": "経営理念",
+    "text": "AI First",
+    "kind": "行動指針",
     "themes": [
-     "care"
+     "challenge"
+    ]
+   },
+   {
+    "text": "Grow and Grow",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFZ6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 8550000.0,
@@ -84,34 +105,38 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "3年",
-     "avg": "6.3年",
-     "pos": 11,
-     "n": 598,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "855万円",
-     "avg": "655万円",
-     "pos": 87,
-     "n": 596,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "149.4%",
+     "avg": "45%",
+     "pos": 84,
+     "n": 605,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 1
     }
    ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

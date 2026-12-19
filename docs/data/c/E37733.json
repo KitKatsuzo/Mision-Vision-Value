@@ -26,13 +26,29 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "データとテクノロジーを活用し、定量的な視点で社会や産業の課題に向き合うことで、既存産業の高度化と新たな価値創出を推進し、",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "ＡＩ・ＤＸを駆使したテクノロジーによりＭ＆Ａ業界を変革する。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100ZOBQ",
   "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "bench": {
   "female_mgr": {
    "value": 7.0,
@@ -56,5 +72,27 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "160.3%",
+     "avg": "42.4%",
+     "pos": 89,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

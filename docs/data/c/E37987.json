@@ -27,20 +27,66 @@
    {
     "text": "マッチングで世界を変える",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "Linkers Quality",
     "kind": "バリュー",
     "themes": []
+   },
+   {
+    "text": "三方良し ― 業界を変えるプラットフォーマーであり続けたい ―",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "悩んだらブレスト ― 組織として最高のアウトプットを更新し続ける ―",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "強固な信頼インフラ ― 摩擦を恐れずにオープンで本質的な議論を ―",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "トライ＆エラーの高速回転 ― スピード感をもって課題解決と組織学習を実現する ―",
+    "kind": "行動指針",
+    "themes": [
+     "speed",
+     "challenge"
+    ]
+   },
+   {
+    "text": "ユーザーファースト ― ユーザーの期待を超えるサービスを提供する ―",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "オーナーシップ ― リンカーズの事業成長、ひいては顧客への価値提供を最大化する ―",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9WO",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6514000.0,
@@ -78,5 +124,39 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-4.2%",
+     "avg": "45%",
+     "pos": 12,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

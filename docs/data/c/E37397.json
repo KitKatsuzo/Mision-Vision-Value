@@ -33,30 +33,26 @@
    },
    {
     "text": "不動産IT革命により不動産取引に関わる全ての人の満足を創造する",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "challenge"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "Big Data × Technology で不動産の未来は私たちが動かす",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "challenge"
     ]
-   },
-   {
-    "text": "不動産マーケティングプラットフォーマー",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6Q0",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "bench": {
   "salary": {
    "value": 6477000.0,
@@ -104,6 +100,10 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }
