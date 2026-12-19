@@ -21,13 +21,68 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "イノベーションで世界中の人々にワクワクを",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自律し成長するメンバー",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "謙虚に学び続ける",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "チャレンジし続ける",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ワクワクを発見する",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "顧客視点で感動を提供する",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "スピーディーに対応する",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "仲間と共に築く",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YNSQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5433000.0,
@@ -51,5 +106,43 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-46.9%",
+     "avg": "42.4%",
+     "pos": 2,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

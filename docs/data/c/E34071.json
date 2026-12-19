@@ -23,19 +23,48 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "加速する“超高齢社会”で必要とされる医薬品企業であり続けるために",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ジェネリックのベストパートナー",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "New Business Model Innovation",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "医薬品専門商社と特長ある注射剤トップメーカーを目指し、全く新しいタイプの医薬品企業グループを作り上げていく",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Z2Z6",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7037000.0,
-   "pos": 26,
+   "pos": 25,
    "n": 81,
-   "top": 74,
+   "top": 75,
    "avg": 8292000.0
   },
   "tenure": {
@@ -54,11 +83,37 @@
   },
   "growth": {
    "value": 21.3,
-   "pos": 44,
+   "pos": 45,
    "n": 63,
-   "top": 56,
-   "avg": 25.1
+   "top": 55,
+   "avg": 25.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "21.3%",
+     "avg": "25%",
+     "pos": 45,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

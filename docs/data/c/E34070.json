@@ -25,17 +25,42 @@
  "mvv": {
   "words": [
    {
+    "text": "私たちが関わる全ての人に最上級の感動を提供し続けること",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "常にお客様の要望に応えるため、一人一人がより良き選択肢を「思考」し「行動」すること",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様、仲間、全てのステークホルダーに貢献するため、常に良きサービスを探求し、提供し続けること",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "企業・エンドユーザーの枠を超えた全ての利用者が豊かになるサービスを提供する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YMRC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5427000.0,
@@ -54,9 +79,9 @@
   "female_mgr": {
    "value": 45.5,
    "pos": 91,
-   "n": 446,
+   "n": 447,
    "top": 9,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 66.7,
@@ -73,5 +98,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

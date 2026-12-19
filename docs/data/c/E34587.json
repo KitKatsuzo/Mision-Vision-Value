@@ -26,29 +26,26 @@
  "mvv": {
   "words": [
    {
-    "text": "どこにもないふつう",
+    "text": "「どこにもないふつう」",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "新しいサービスビジネス",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK7L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5119000.0,
    "pos": 9,
    "n": 596,
    "top": 91,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 9.56,
@@ -60,7 +57,7 @@
   "female_mgr": {
    "value": 50.0,
    "pos": 99,
-   "n": 428,
+   "n": 429,
    "top": 1,
    "avg": 14.3
   },
@@ -76,8 +73,13 @@
    "pos": 69,
    "n": 605,
    "top": 31,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

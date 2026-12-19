@@ -33,13 +33,45 @@
     "text": "恵愛・感謝・真心の想いとともに あなたのそばにいつも",
     "kind": "ミッション",
     "themes": [
-     "team"
+     "sincere"
     ]
    },
    {
-    "text": "\"\"お役に立つ\"\" \"\"ご信頼いただく\"\" \"\"常に力強く発展する\"\"",
-    "kind": "経営理念",
+    "text": "お役に立つ",
+    "kind": "その他",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ご信頼いただく",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に力強く発展する",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "未来に向けてしあわせの枝を伸ばし続けていこう！",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "奉仕のこころで豊かな社会の実現に進もう！",
+    "kind": "その他",
+    "themes": [
+     "society",
      "sincere"
     ]
    },
@@ -51,17 +83,20 @@
     ]
    },
    {
-    "text": "Sustain100",
+    "text": "Sustain100〜持続可能な明日へ〜",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIEN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5240000.0,
@@ -80,9 +115,9 @@
   "female_mgr": {
    "value": 18.2,
    "pos": 49,
-   "n": 446,
+   "n": 447,
    "top": 51,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -100,12 +135,33 @@
   }
  },
  "check": {
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "28%",
+     "avg": "42.4%",
+     "pos": 38,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

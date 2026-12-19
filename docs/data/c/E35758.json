@@ -26,30 +26,46 @@
    {
     "text": "Make Things Intelligent",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "あらゆるモノのインテリジェント化を目指し、スマート社会の安全や快適、効率に貢献する",
     "kind": "経営理念",
     "themes": [
-     "society",
+     "society"
+    ]
+   },
+   {
+    "text": "社会に対する行動",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実・健全な企業活動",
+    "kind": "行動指針",
+    "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z1RU",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6338000.0,
    "pos": 42,
    "n": 596,
    "top": 58,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.5,
@@ -63,10 +79,27 @@
    "pos": 48,
    "n": 605,
    "top": 52,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "42.1%",
+     "avg": "45%",
+     "pos": 48,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

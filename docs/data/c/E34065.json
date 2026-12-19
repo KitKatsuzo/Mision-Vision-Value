@@ -28,14 +28,22 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "私達はものづくりを通じてお客様の発展に寄与し、信頼を積み重ね、社会の豊かさに貢献することで、耀き疾走する傍楽仲間達の物心",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLYF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "female_mgr": {
    "value": 5.0,
@@ -62,6 +70,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

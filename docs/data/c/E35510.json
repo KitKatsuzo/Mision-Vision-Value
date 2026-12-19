@@ -25,15 +25,17 @@
    {
     "text": "最先端の抗体技術で世界の医療に貢献する",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE8V",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7778263.0,
@@ -51,11 +53,16 @@
   },
   "growth": {
    "value": 88.4,
-   "pos": 85,
+   "pos": 87,
    "n": 63,
-   "top": 15,
-   "avg": 25.1
+   "top": 13,
+   "avg": 25.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

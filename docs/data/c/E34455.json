@@ -25,9 +25,25 @@
  "mvv": {
   "words": [
    {
+    "text": "利他利己",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "INNOVATION & CREATION",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "ONE FOR ALL, ALL FOR ONE",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "企業理念に基づいて、社業の発展を図り、顧客との共存を維持し、社会に貢献しつづける存在でありたい",
@@ -36,14 +52,28 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "会社の発展と社員の幸せの一致を図る",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "家族を含めた人が財産であり、人を大切にする企業集団であり続ける",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZNUH",
   "end": "2026-09-30"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7098000.0,
@@ -75,13 +105,63 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "57.6%",
+     "avg": "23%",
+     "pos": 83,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.5年",
+     "avg": "13.8年",
+     "pos": 19,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "710万円",
+     "avg": "680万円",
+     "pos": 58,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
   }
  }
 }

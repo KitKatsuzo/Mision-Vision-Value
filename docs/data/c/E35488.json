@@ -24,13 +24,44 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客様の豊かな人生を実現していただくこと",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "病気と介護の不安と孤独のない生きるエネルギーが溢れる社会をつくる",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私達は、 正しい運動習慣を広めることを通じて、 お客様と私達自身の豊かな人生と 社会の問題の解決を実現します。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "『地域密着の健康インフラ』を目指し、社会課題の解決に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100ZIYT",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "tenure": {
    "value": 6.4,
@@ -42,9 +73,9 @@
   "female_mgr": {
    "value": 62.5,
    "pos": 96,
-   "n": 446,
+   "n": 447,
    "top": 4,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 66.7,
@@ -61,5 +92,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

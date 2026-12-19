@@ -28,20 +28,46 @@
    {
     "text": "Quality of Life 全ての人に質の高い生活を‼",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域密着企業として地域社会に貢献する。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "時代や顧客ニーズの変化に柔軟に対応したサービスを提供していく。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "弊社に関わる全てのステークホルダーに信頼される企業であり続ける。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "すべての人に、質の高い生活を‼",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHTD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 3563000.0,
@@ -60,9 +86,9 @@
   "female_mgr": {
    "value": 25.0,
    "pos": 66,
-   "n": 446,
+   "n": 447,
    "top": 34,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 50.0,
@@ -79,5 +105,31 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "113.3%",
+     "avg": "42.4%",
+     "pos": 81,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

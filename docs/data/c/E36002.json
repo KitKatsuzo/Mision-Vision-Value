@@ -6,74 +6,144 @@
  "sec": "4172",
  "jcn": "2260001004724",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCQ7",
-  "submitted": "2025-12-24"
+  "end": "2026-09-30",
+  "doc": "S100ZOZV",
+  "submitted": "2026-12-18"
  },
  "metrics": {
-  "employees": 117.0,
-  "age": 38.6,
-  "tenure": 10.3,
-  "salary": 5361000.0,
-  "roe": 11.0,
-  "equity_ratio": 88.9,
-  "revenue": 2406943000.0,
-  "growth": 1.6
+  "employees": 118.0,
+  "age": 38.5,
+  "tenure": 11.1,
+  "salary": 5756000.0,
+  "female_mgr": 14.8,
+  "roe": 11.4,
+  "equity_ratio": 87.1,
+  "revenue": 2516241000.0,
+  "growth": 13.6
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "最先端の技術と知識を駆使したお客様の為の電子カルテシステムの開発",
+    "text": "商いの原点に忠実たれ",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "商いの王道を歩む",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "サポートなくして販売なし",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の笑顔、お客様の満足が私たちの喜び",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "顔が見え、心が触れ合う",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域密着のサポート",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "精緻なサポート",
     "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "商いの原点",
+    "text": "最先端の技術と知識を駆使したお客様の為の電子カルテシステムの開発",
     "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "顔が見え、心が触れ合う",
-    "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "doc": "S100XCQ7",
-  "end": "2025-09-30"
+  "doc": "S100ZOZV",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
-   "value": 5361000.0,
-   "pos": 13,
+   "value": 5756000.0,
+   "pos": 25,
    "n": 596,
-   "top": 87,
-   "avg": 6543500.0
+   "top": 75,
+   "avg": 6549000.0
   },
   "tenure": {
-   "value": 10.3,
-   "pos": 79,
+   "value": 11.1,
+   "pos": 82,
    "n": 598,
-   "top": 21,
+   "top": 18,
    "avg": 6.3
   },
+  "female_mgr": {
+   "value": 14.8,
+   "pos": 52,
+   "n": 429,
+   "top": 48,
+   "avg": 14.3
+  },
   "growth": {
-   "value": 1.6,
-   "pos": 15,
+   "value": 13.6,
+   "pos": 23,
    "n": 605,
-   "top": 85,
-   "avg": 44.9
+   "top": 77,
+   "avg": 45.0
   }
  },
  "check": {
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.6%",
+     "avg": "45%",
+     "pos": 23,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    }
+   ]
   }
  }
 }

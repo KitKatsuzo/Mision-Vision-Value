@@ -6,21 +6,21 @@
  "sec": "4475",
  "jcn": "2011001034562",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCC9",
-  "submitted": "2025-12-24"
+  "end": "2026-09-30",
+  "doc": "S100ZOQ4",
+  "submitted": "2026-12-18"
  },
  "metrics": {
-  "employees": 378.0,
-  "age": 35.3,
-  "tenure": 4.5,
-  "salary": 8478000.0,
-  "female_mgr": 26.6,
-  "male_leave": 92.3,
-  "roe": 40.6,
-  "equity_ratio": 35.0,
-  "revenue": 10923564000.0,
-  "growth": 125.5
+  "employees": 422.0,
+  "age": 35.4,
+  "tenure": 4.8,
+  "salary": 8937000.0,
+  "female_mgr": 26.3,
+  "male_leave": 69.2,
+  "roe": 43.4,
+  "equity_ratio": 34.2,
+  "revenue": 12781770000.0,
+  "growth": 126.4
  },
  "flags": {},
  "mvv": {
@@ -28,61 +28,113 @@
    {
     "text": "テクノロジーの解放（Liberation of Technology）",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "SUSTAINABLE HENNGE",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "失敗を恐れず変化に挑戦しつづける文化",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "HENNGE WAY",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "Win Together",
     "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "メンバー間の良好な関係性",
-    "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "doc": "S100XCC9",
-  "end": "2025-09-30"
+  "doc": "S100ZOQ4",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
-   "value": 8478000.0,
-   "pos": 86,
+   "value": 8937000.0,
+   "pos": 90,
    "n": 596,
-   "top": 14,
-   "avg": 6543500.0
+   "top": 10,
+   "avg": 6549000.0
   },
   "tenure": {
-   "value": 4.5,
-   "pos": 33,
+   "value": 4.8,
+   "pos": 36,
    "n": 598,
-   "top": 67,
+   "top": 64,
    "avg": 6.3
   },
   "female_mgr": {
-   "value": 26.6,
+   "value": 26.3,
    "pos": 81,
-   "n": 428,
+   "n": 429,
    "top": 19,
    "avg": 14.3
   },
   "male_leave": {
-   "value": 92.3,
-   "pos": 59,
+   "value": 69.2,
+   "pos": 28,
    "n": 377,
-   "top": 41,
+   "top": 72,
    "avg": 85.7
   },
   "growth": {
-   "value": 125.5,
+   "value": 126.4,
    "pos": 80,
    "n": 605,
    "top": 20,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "126.4%",
+     "avg": "45%",
+     "pos": 80,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

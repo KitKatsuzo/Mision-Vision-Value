@@ -27,27 +27,31 @@
    {
     "text": "あらゆる価値を解放し、ココロ震える体験を世界に。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "IP価値の最大化",
-    "kind": "パーパス",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZA5J",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6070000.0,
    "pos": 33,
    "n": 596,
    "top": 67,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 2.7,
@@ -59,7 +63,7 @@
   "female_mgr": {
    "value": 16.7,
    "pos": 61,
-   "n": 428,
+   "n": 429,
    "top": 39,
    "avg": 14.3
   },
@@ -68,8 +72,30 @@
    "pos": 76,
    "n": 605,
    "top": 24,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "110.9%",
+     "avg": "45%",
+     "pos": 76,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

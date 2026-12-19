@@ -29,35 +29,65 @@
     "text": "AIで、人類の進化と人々の幸福に貢献する",
     "kind": "パーパス",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
     "text": "AI inside X",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "X=様々な環境",
-    "kind": "ビジョン",
+    "text": "デジタルトランスフォーメーションを支援する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "パートナーシップで目標を達成する",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "働く環境のダイバーシティ（多様性）を推進する",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "環境配慮",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "利益を社会に還元する",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJYU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 9321000.0,
    "pos": 92,
    "n": 596,
    "top": 8,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.04,
@@ -69,7 +99,7 @@
   "female_mgr": {
    "value": 29.7,
    "pos": 86,
-   "n": 428,
+   "n": 429,
    "top": 14,
    "avg": 14.3
   },
@@ -85,42 +115,46 @@
    "pos": 49,
    "n": 605,
    "top": 51,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "3.04年",
-     "avg": "6.3年",
-     "pos": 12,
-     "n": 598,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "932万円",
-     "avg": "654万円",
-     "pos": 92,
-     "n": 596,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "29.7%",
+     "avg": "14.3%",
+     "pos": 86,
+     "n": 429,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "83.3%",
+     "avg": "85.7%",
+     "pos": 47,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

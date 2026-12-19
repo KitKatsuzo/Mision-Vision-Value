@@ -6,25 +6,25 @@
  "sec": "3723",
  "jcn": "2012801004044",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBL7",
-  "submitted": "2025-12-19"
+  "end": "2026-09-30",
+  "doc": "S100ZOWA",
+  "submitted": "2026-12-18"
  },
  "metrics": {
-  "employees": 69.0,
-  "age": 39.3,
+  "employees": 73.0,
+  "age": 40.3,
   "tenure": 14.8,
-  "salary": 5569000.0,
-  "roe": 8.6,
-  "equity_ratio": 94.6,
-  "revenue": 2612982000.0,
-  "growth": 5.4
+  "salary": 6520000.0,
+  "roe": 17.5,
+  "equity_ratio": 90.7,
+  "revenue": 4474420000.0,
+  "growth": 76.6
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "人材育成",
+    "text": "人材の採用及び育成に注力します。",
     "kind": "その他",
     "themes": [
      "grow"
@@ -47,17 +47,17 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBL7",
-  "end": "2025-09-30"
+  "doc": "S100ZOWA",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
-   "value": 5569000.0,
-   "pos": 21,
+   "value": 6520000.0,
+   "pos": 49,
    "n": 596,
-   "top": 79,
-   "avg": 6543500.0
+   "top": 51,
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 14.8,
@@ -67,11 +67,11 @@
    "avg": 6.3
   },
   "growth": {
-   "value": 5.4,
-   "pos": 17,
+   "value": 76.6,
+   "pos": 65,
    "n": 605,
-   "top": 83,
-   "avg": 44.9
+   "top": 35,
+   "avg": 45.0
   }
  },
  "check": {
@@ -84,19 +84,19 @@
    "facts": []
   },
   "challenge": {
-   "v": "gap",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "5.4%",
-     "avg": "44.9%",
-     "pos": 17,
+     "val": "76.6%",
+     "avg": "45%",
+     "pos": 65,
      "n": 605,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
+     "at": "2026-09-30",
+     "good": 1
     }
    ]
   }

@@ -27,6 +27,7 @@
     "text": "全人類の能力を全面開花させ、世界を変える",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "grow"
     ]
    },
@@ -36,12 +37,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XVTU",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 8506000.0,
@@ -66,6 +67,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "123.5%",
+     "avg": "42.4%",
+     "pos": 84,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": 1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []

@@ -27,16 +27,46 @@
     "text": "新たな価値の創造による新たな領域の開拓",
     "kind": "経営理念",
     "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Full：充実した人生のため",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "First：率先して",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "Footwork：素早く対応する",
+    "kind": "その他",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "Frontier：開拓者たれ",
+    "kind": "その他",
+    "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMWH",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 3414000.0,
@@ -77,6 +107,43 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.7年",
+     "avg": "6.5年",
+     "pos": 42,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "341万円",
+     "avg": "588万円",
+     "pos": 1,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

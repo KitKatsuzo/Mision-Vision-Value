@@ -22,20 +22,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Smart Work, Smart Life～人生のいい時間をつくりつづける。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XUJV",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 9789000.0,
    "pos": 94,
    "n": 596,
    "top": 6,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.3,
@@ -49,8 +57,13 @@
    "pos": 64,
    "n": 605,
    "top": 36,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

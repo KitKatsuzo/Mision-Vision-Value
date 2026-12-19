@@ -33,38 +33,45 @@
     "text": "お客様企業のパーパスすべてが、私たちのパーパスです。",
     "kind": "パーパス",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
     "text": "つながり",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "中堅・中小企業のコーポレートＩＴ部門において最も影響力のある会社となる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "UGビジョン30th",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XRU1",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6408866.0,
    "pos": 45,
    "n": 596,
    "top": 55,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 4.2,
@@ -75,9 +82,9 @@
   },
   "female_mgr": {
    "value": 23.1,
-   "pos": 74,
-   "n": 428,
-   "top": 26,
+   "pos": 75,
+   "n": 429,
+   "top": 25,
    "avg": 14.3
   },
   "male_leave": {
@@ -89,16 +96,41 @@
   },
   "growth": {
    "value": 69.4,
-   "pos": 64,
+   "pos": 63,
    "n": 605,
-   "top": 36,
-   "avg": 44.9
+   "top": 37,
+   "avg": 45.0
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "69.4%",
+     "avg": "45%",
+     "pos": 63,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

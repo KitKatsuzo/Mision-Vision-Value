@@ -28,27 +28,31 @@
     "text": "新しい食文化を創造し、来店されたすべてのお客様に豊かでハッピーな食事時間を提供します",
     "kind": "ミッション",
     "themes": [
-     "challenge",
      "sincere"
     ]
    },
    {
     "text": "おいしい時間はつながる時間",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "昨日より今日 今日より より良い明日へ",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9RV",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 4914000.0,
@@ -80,6 +84,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -97,8 +105,8 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

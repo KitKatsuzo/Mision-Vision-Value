@@ -26,32 +26,38 @@
    {
     "text": "MAXIMIZE CORPORATE VALUE",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "IR-navi",
+    "text": "上場企業と投資家を繋ぐことにより効率的な資本市場の実現と上場企業の企業価値最大化を支援すること",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "効率的な資本市場の形成",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUGF",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6285000.0,
    "pos": 41,
    "n": 596,
    "top": 59,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.3,
@@ -65,8 +71,13 @@
    "pos": 66,
    "n": 605,
    "top": 34,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

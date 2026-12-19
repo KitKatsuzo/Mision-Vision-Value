@@ -27,27 +27,39 @@
    {
     "text": "データによって人の価値を最大化する",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "個客中心のサービス体験をあたりまえに",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "PLAY&AID",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XAX3",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 9397000.0,
    "pos": 92,
    "n": 596,
    "top": 8,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 2.8,
@@ -68,8 +80,30 @@
    "pos": 83,
    "n": 605,
    "top": 17,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "146%",
+     "avg": "45%",
+     "pos": 83,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

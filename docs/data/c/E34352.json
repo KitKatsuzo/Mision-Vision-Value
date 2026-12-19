@@ -29,16 +29,34 @@
     "text": "成長を愉しもう。",
     "kind": "経営理念",
     "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "ステークホルダーとのコミュニケーションを図り",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "関係性を構築し",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "共に成長をしていく",
+    "kind": "その他",
+    "themes": [
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCNC",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6849000.0,
@@ -57,9 +75,9 @@
   "female_mgr": {
    "value": 10.0,
    "pos": 24,
-   "n": 446,
+   "n": 447,
    "top": 76,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 57.1,
@@ -80,6 +98,23 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-15.7%",
+     "avg": "42.4%",
+     "pos": 7,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
   }
  }
 }

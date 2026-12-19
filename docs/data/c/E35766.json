@@ -24,28 +24,39 @@
  "mvv": {
   "words": [
    {
-    "text": "出会えて良かった！",
-    "kind": "経営理念",
-    "themes": []
+    "text": "心から頼んで良かった",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "心から頼んで良かった",
-    "kind": "経営理念",
-    "themes": []
+    "text": "心から働いて良かった",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "お客様に嘘をつかない、お客様をがっかりさせない",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG44",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5387000.0,
-   "pos": 34,
+   "pos": 33,
    "n": 548,
-   "top": 66,
+   "top": 67,
    "avg": 5885000.0
   },
   "tenure": {
@@ -63,5 +74,39 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.2年",
+     "avg": "6.5年",
+     "pos": 37,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "539万円",
+     "avg": "588万円",
+     "pos": 33,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

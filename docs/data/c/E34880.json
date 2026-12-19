@@ -26,6 +26,22 @@
  "mvv": {
   "words": [
    {
+    "text": "私たちは品質にコミットし、安心・安全なICT社会の実現に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちはICT社会に貢献する人材を育成します",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
     "text": "私たちは多くの価値を創り、お客様と共に歓びを分かち合います",
     "kind": "経営理念",
     "themes": [
@@ -37,56 +53,38 @@
     "text": "ソフトウェアテスト市場の社会的価値を高めるバリューアッププラットフォーマーへ",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
     "text": "品質向上のトータルサポート企業",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "バルテス株式会社",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "VALTES Advanced Technology,Inc.",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "私たちはICT社会に貢献する人材を育成します",
-    "kind": "経営理念",
+    "text": "人と社会に品質を",
+    "kind": "その他",
     "themes": [
-     "grow",
      "society"
-    ]
-   },
-   {
-    "text": "安心・安全なICT社会の実現に貢献します",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE1A",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6246000.0,
    "pos": 39,
    "n": 596,
    "top": 61,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 4.5,
@@ -97,9 +95,9 @@
   },
   "female_mgr": {
    "value": 19.0,
-   "pos": 69,
-   "n": 428,
-   "top": 31,
+   "pos": 68,
+   "n": 429,
+   "top": 32,
    "avg": 14.3
   },
   "male_leave": {
@@ -114,25 +112,42 @@
    "pos": 66,
    "n": 605,
    "top": 34,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   },
   "team": {
    "v": "hard",
    "facts": []
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "78%",
+     "avg": "45%",
+     "pos": 66,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

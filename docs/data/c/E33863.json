@@ -28,15 +28,17 @@
    {
     "text": "空室のない元気な街を創る",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6VO",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6506000.0,
@@ -50,7 +52,7 @@
    "pos": 34,
    "n": 129,
    "top": 66,
-   "avg": 6.3
+   "avg": 6.4
   },
   "female_mgr": {
    "value": 13.0,
@@ -74,5 +76,10 @@
    "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

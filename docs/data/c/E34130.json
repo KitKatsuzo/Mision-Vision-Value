@@ -28,20 +28,24 @@
    {
     "text": "明るく積極堅実経営",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "積極行動、情熱行動",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSK6",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 4990000.0,
@@ -60,9 +64,9 @@
   "female_mgr": {
    "value": 10.0,
    "pos": 24,
-   "n": 446,
+   "n": 447,
    "top": 76,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 20.0,
@@ -79,5 +83,23 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.6%",
+     "avg": "42.4%",
+     "pos": 29,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

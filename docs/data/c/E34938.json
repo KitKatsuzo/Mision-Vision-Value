@@ -29,23 +29,24 @@
     "text": "21世紀の都市空間の創造をテーマに、常に住空間の新しい可能性を追求します。",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "人に優しい、生活に優しい、環境に優しい、未来に優しい",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIXO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 4838000.0,
@@ -59,7 +60,7 @@
    "pos": 68,
    "n": 129,
    "top": 32,
-   "avg": 6.3
+   "avg": 6.4
   },
   "female_mgr": {
    "value": 0.0,

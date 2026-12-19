@@ -28,12 +28,13 @@
     "text": "ヒトの進化を共創する",
     "kind": "ミッション",
     "themes": [
-     "team"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "ヒトが楽しむ力が躍動する社会",
-    "kind": "バリュー",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
@@ -47,17 +48,46 @@
     ]
    },
    {
+    "text": "ヒトの可能性を開放し、ともに成長する",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
     "text": "一流であれ",
-    "kind": "ビジョン",
+    "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "自ら仕掛ける",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ヒトをつくる",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "変化を進化に",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y69Y",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 10315000.0,
@@ -89,14 +119,6 @@
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -108,6 +130,35 @@
      "avg": "42.4%",
      "pos": 47,
      "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "69.2%",
+     "avg": "75%",
+     "pos": 45,
+     "n": 411,
      "src": "有価証券報告書",
      "at": "2026-02-28",
      "good": 0

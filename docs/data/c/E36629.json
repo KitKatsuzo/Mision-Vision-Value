@@ -6,23 +6,27 @@
  "sec": "7372",
  "jcn": "2010001180292",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBN5",
-  "submitted": "2025-12-19"
+  "end": "2026-09-30",
+  "doc": "S100ZP2E",
+  "submitted": "2026-12-18"
  },
  "metrics": {
-  "employees": 27.0,
+  "employees": 29.0,
   "age": 37.7,
   "tenure": 5.1,
-  "salary": 4787581.0,
-  "female_mgr": 11.1,
+  "salary": 5822303.0,
+  "female_mgr": 40.0,
   "male_leave": 100.0,
-  "roe": 3.0,
-  "equity_ratio": 971.68,
-  "revenue": 6046172000.0,
-  "growth": 31.7
+  "roe": 5.6,
+  "equity_ratio": 1026.25,
+  "revenue": 6694309000.0,
+  "growth": 25.8
  },
- "flags": {},
+ "flags": {
+  "reloc": [
+   "・発揮できるよう、異動を前提とした職群に加え、異動を伴わず勤務地域を固定して働く地域限定職を導入しているほか、育児・介護等の両立支援や労働時間の適正管理に取り組んでいま"
+  ]
+ },
  "mvv": {
   "words": [
    {
@@ -40,16 +44,16 @@
   ],
   "by": "rule",
   "v": 2,
-  "doc": "S100XBN5",
-  "end": "2025-09-30"
+  "doc": "S100ZP2E",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
-   "value": 4787581.0,
-   "pos": 17,
+   "value": 5822303.0,
+   "pos": 48,
    "n": 548,
-   "top": 83,
+   "top": 52,
    "avg": 5885000.0
   },
   "tenure": {
@@ -60,11 +64,11 @@
    "avg": 6.5
   },
   "female_mgr": {
-   "value": 11.1,
-   "pos": 28,
-   "n": 446,
-   "top": 72,
-   "avg": 18.6
+   "value": 40.0,
+   "pos": 87,
+   "n": 447,
+   "top": 13,
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -74,10 +78,10 @@
    "avg": 75.0
   },
   "growth": {
-   "value": 31.7,
-   "pos": 40,
+   "value": 25.8,
+   "pos": 36,
    "n": 555,
-   "top": 60,
+   "top": 64,
    "avg": 42.4
   }
  },

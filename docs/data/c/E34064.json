@@ -28,44 +28,61 @@
    {
     "text": "あらゆる価値を循環させ、あらゆる人の可能性を広げる",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界中の多様なタレントの可能性を解き放つ組織を体現",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    },
    {
     "text": "Go Bold",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "All for One",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "Be a Pro",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    },
    {
-    "text": "世界中の多様なタレントの可能性を解き放つ組織を体現",
-    "kind": "ミッション",
+    "text": "Move Fast",
+    "kind": "行動指針",
     "themes": [
-     "diverse"
+     "speed"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z2BE",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 12325000.0,
    "pos": 98,
    "n": 596,
    "top": 2,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 4.5,
@@ -77,15 +94,15 @@
   "female_mgr": {
    "value": 25.2,
    "pos": 79,
-   "n": 428,
+   "n": 429,
    "top": 21,
    "avg": 14.3
   },
   "male_leave": {
    "value": 86.4,
-   "pos": 51,
+   "pos": 52,
    "n": 377,
-   "top": 49,
+   "top": 48,
    "avg": 85.7
   },
   "growth": {
@@ -93,10 +110,31 @@
    "pos": 57,
    "n": 605,
    "top": 43,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "55.9%",
+     "avg": "45%",
+     "pos": 57,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
+  },
   "diverse": {
    "v": "match",
    "facts": [
@@ -107,7 +145,7 @@
      "val": "25.2%",
      "avg": "14.3%",
      "pos": 79,
-     "n": 428,
+     "n": 429,
      "src": "有価証券報告書",
      "at": "2026-06-30",
      "good": 1
@@ -118,13 +156,25 @@
      "item": "male_leave",
      "val": "86.4%",
      "avg": "85.7%",
-     "pos": 51,
+     "pos": 52,
      "n": 377,
      "src": "有価証券報告書",
      "at": "2026-06-30",
      "good": 0
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

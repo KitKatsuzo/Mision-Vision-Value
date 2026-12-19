@@ -27,24 +27,30 @@
     "text": "新しい知識社会の創造",
     "kind": "ミッション",
     "themes": [
-     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "知識の集約により顧客の業務に革命を 顧客の資産に価値向上を",
+    "kind": "ビジョン",
+    "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHXO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7762677.0,
    "pos": 77,
    "n": 596,
    "top": 23,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.4,
@@ -58,27 +64,10 @@
    "pos": 62,
    "n": 605,
    "top": 38,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "65.4%",
-     "avg": "44.9%",
-     "pos": 62,
-     "n": 605,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

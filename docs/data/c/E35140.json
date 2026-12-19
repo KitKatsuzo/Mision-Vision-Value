@@ -26,24 +26,33 @@
  "mvv": {
   "words": [
    {
-    "text": "世界で最もエキサイティングな医療・ヘルスケアカンパニーへ",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "Ambitious Vision",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "（大志ある未来像）の造語であります。",
+    "text": "世界で最もエキサイティングな医療・ヘルスケアカンパニーへ",
     "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "医療過疎地の医療課題をビジネスの力で解決すること",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZOOI",
   "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5934000.0,
@@ -62,9 +71,9 @@
   "female_mgr": {
    "value": 16.7,
    "pos": 45,
-   "n": 446,
+   "n": 447,
    "top": 55,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 20.0,
@@ -82,6 +91,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "117.2%",
+     "avg": "42.4%",
+     "pos": 82,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

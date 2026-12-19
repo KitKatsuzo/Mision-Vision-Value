@@ -28,47 +28,59 @@
    {
     "text": "LIVE-MIXED ENTERTAINMENT",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "BanG Dream!（バンドリ！）",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "自社IPの活性化および新規IPの創出",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "カードゲーム世界一を目指す",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "海外進出を加速する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "もっと沢山体験してもらう",
-    "kind": "ビジョン",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "優秀な人材の採用・育成",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "grow"
     ]
+   },
+   {
+    "text": "世界に “面白い” を届ける",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4J4",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 4991175.0,
@@ -107,8 +119,29 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "37.8%",
+     "avg": "17.2%",
+     "pos": 77,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

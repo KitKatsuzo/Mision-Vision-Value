@@ -29,33 +29,31 @@
     "text": "出会いからイノベーションを生み出す",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "ビジネスインフラになる",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "チェーンへの影響財務的影響",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YXFQ",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 8100000.0,
    "pos": 83,
    "n": 596,
    "top": 17,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.4,
@@ -67,15 +65,15 @@
   "female_mgr": {
    "value": 14.2,
    "pos": 49,
-   "n": 428,
+   "n": 429,
    "top": 51,
    "avg": 14.3
   },
   "male_leave": {
    "value": 80.2,
-   "pos": 44,
+   "pos": 45,
    "n": 377,
-   "top": 56,
+   "top": 55,
    "avg": 85.7
   },
   "growth": {
@@ -83,7 +81,7 @@
    "pos": 86,
    "n": 605,
    "top": 14,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
@@ -95,7 +93,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "163.3%",
-     "avg": "44.9%",
+     "avg": "45%",
      "pos": 86,
      "n": 605,
      "src": "有価証券報告書",
@@ -103,6 +101,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

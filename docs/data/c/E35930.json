@@ -26,42 +26,32 @@
    {
     "text": "仕事をラクに。オモシロく。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    },
    {
     "text": "次のいつもの働き方へ。",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "STARTRE CMS",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "AGENT SHARE",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "四半期会",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUZC",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5500000.0,
    "pos": 18,
    "n": 596,
    "top": 82,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.8,
@@ -75,8 +65,34 @@
    "pos": 70,
    "n": 605,
    "top": 30,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "89.9%",
+     "avg": "45%",
+     "pos": 70,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

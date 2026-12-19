@@ -25,6 +25,14 @@
  "mvv": {
   "words": [
    {
+    "text": "思いやり・信頼・感謝",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
     "text": "お客様・社員・家族・地域社会・環境への思いやり",
     "kind": "経営理念",
     "themes": [
@@ -36,17 +44,44 @@
     "text": "会社・技術・社員への信頼",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "sincere"
+     "care"
     ]
+   },
+   {
+    "text": "お客様・家族・仲間・仕事への感謝",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "人にやさしい環境づくりに貢献していく",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能なエコ社会の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "TANAKEN“Vision NEXT 10”",
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEWF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7215000.0,
@@ -107,11 +142,15 @@
     }
    ]
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
+  "team": {
    "v": "hard",
    "facts": []
   }

@@ -29,23 +29,60 @@
     "text": "デジタルネイティブ発想で心躍る未来を創る。",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "好奇心を起点にする。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "当事者意識でやりぬく。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "世の中に寄り添う。",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "素直さとリスペクトで学ぶ。",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "得意なことで繋がり合うチームワークで。",
+    "kind": "バリュー",
+    "themes": [
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YMC7",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7080000.0,
    "pos": 67,
    "n": 596,
    "top": 33,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 6.8,
@@ -57,7 +94,7 @@
   "female_mgr": {
    "value": 40.0,
    "pos": 95,
-   "n": 428,
+   "n": 429,
    "top": 5,
    "avg": 14.3
   },
@@ -73,12 +110,37 @@
    "pos": 55,
    "n": 605,
    "top": 45,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "51.4%",
+     "avg": "45%",
+     "pos": 55,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

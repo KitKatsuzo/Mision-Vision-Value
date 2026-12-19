@@ -26,6 +26,7 @@
     "text": "私達は自利利他の精神に基づき、お客様の明日への発展のために今日一日を価値あるものとします",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
@@ -33,16 +34,16 @@
     "text": "中堅中小企業の成長発展に、Ｍ＆Ａコンサルティングを通じて貢献します",
     "kind": "ビジョン",
     "themes": [
-     "grow"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XALI",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7654000.0,
@@ -67,12 +68,12 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

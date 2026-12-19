@@ -28,20 +28,17 @@
    {
     "text": "BREAK THE RULES",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "不合理な常識を疑い、新しい常識を創り出す",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJHX",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5770000.0,
@@ -60,9 +57,9 @@
   "female_mgr": {
    "value": 12.0,
    "pos": 31,
-   "n": 446,
+   "n": 447,
    "top": 69,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -79,5 +76,23 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "217.4%",
+     "avg": "42.4%",
+     "pos": 93,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

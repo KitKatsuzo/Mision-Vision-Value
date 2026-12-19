@@ -6,20 +6,20 @@
  "sec": "4346",
  "jcn": "1011001017948",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBEF",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZP2J",
+  "submitted": "2026-12-18"
  },
  "metrics": {
-  "employees": 41.0,
+  "employees": 53.0,
   "age": 36.1,
-  "tenure": 9.33,
+  "tenure": 9.11,
   "salary": 5400000.0,
   "female_mgr": 15.8,
-  "roe": 26.8,
-  "equity_ratio": 17.8,
-  "revenue": 28433000000.0,
-  "growth": 51.5
+  "roe": 23.5,
+  "equity_ratio": 14.8,
+  "revenue": 31935000000.0,
+  "growth": 66.2
  },
  "flags": {},
  "mvv": {
@@ -28,25 +28,23 @@
     "text": "まだない常識を、次のあたりまえに。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "challenge"
     ]
    },
    {
     "text": "新しい価値を広げ、ワクワクする未来を。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBEF",
-  "end": "2025-09-30"
+  "doc": "S100ZP2J",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5400000.0,
@@ -56,42 +54,42 @@
    "avg": 5885000.0
   },
   "tenure": {
-   "value": 9.33,
-   "pos": 71,
+   "value": 9.11,
+   "pos": 69,
    "n": 551,
-   "top": 29,
+   "top": 31,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 15.8,
    "pos": 42,
-   "n": 446,
+   "n": 447,
    "top": 58,
-   "avg": 18.6
+   "avg": 18.8
   },
   "growth": {
-   "value": 51.5,
-   "pos": 56,
+   "value": 66.2,
+   "pos": 65,
    "n": 555,
-   "top": 44,
+   "top": 35,
    "avg": 42.4
   }
  },
  "check": {
   "challenge": {
-   "v": "avg",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "51.5%",
+     "val": "66.2%",
      "avg": "42.4%",
-     "pos": 56,
+     "pos": 65,
      "n": 555,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
+     "at": "2026-09-30",
+     "good": 1
     }
    ]
   },

@@ -27,27 +27,24 @@
    {
     "text": "全国、全ての中小企業を黒字にする",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "感をもって取り組んでまいります。",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLCH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 4756000.0,
    "pos": 4,
    "n": 596,
    "top": 96,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.9,
@@ -59,17 +56,22 @@
   "female_mgr": {
    "value": 30.0,
    "pos": 86,
-   "n": 428,
+   "n": 429,
    "top": 14,
    "avg": 14.3
   },
   "growth": {
    "value": 27.1,
-   "pos": 34,
+   "pos": 33,
    "n": 605,
-   "top": 66,
-   "avg": 44.9
+   "top": 67,
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

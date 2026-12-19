@@ -31,32 +31,65 @@
    {
     "text": "情報コミュニケーションに感性と体温を。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "誰もが、より良い変化を愉しめる社会へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "人とITのちからで、ヒト・モノ・コトの繋がりをアップデートする。",
     "kind": "ミッション",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "人とITのちからで、ヒト・モノ・コトの繋がりをアップデートする。",
-    "kind": "経営理念",
+    "text": "礼儀とモラルがはじめの一歩",
+    "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "人の魅力と可能性を引き出す",
+    "text": "昨日の自分を超えていく",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "他責にせず、自ら動く",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "できる理由を想像し、改善し続ける",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "達成こそが仕事の流儀",
     "kind": "バリュー",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y78X",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5390000.0,
@@ -74,10 +107,10 @@
   },
   "female_mgr": {
    "value": 39.1,
-   "pos": 87,
-   "n": 446,
-   "top": 13,
-   "avg": 18.6
+   "pos": 86,
+   "n": 447,
+   "top": 14,
+   "avg": 18.8
   },
   "growth": {
    "value": 38.6,
@@ -90,6 +123,35 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.6%",
+     "avg": "42.4%",
+     "pos": 47,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

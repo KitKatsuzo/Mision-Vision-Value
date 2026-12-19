@@ -31,35 +31,61 @@
   "words": [
    {
     "text": "Find the Value",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "“作る”から“活かす”社会の実現へ",
-    "kind": "経営理念",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "プロフェッショナルとは学び続ける人",
+    "text": "プロフェッショナルとは、学び続ける人",
     "kind": "行動指針",
     "themes": [
      "grow"
     ]
    },
    {
-    "text": "①オープン＆フラットコミュニケーションはオープン＆フラット",
+    "text": "オープン＆フラット",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "スピードで驚かせよう",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "オーナーシップを持てばやるべきことが見えてくる",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "チャレンジに限界も後悔もなし",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XM43",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6812000.0,
@@ -70,10 +96,10 @@
   },
   "tenure": {
    "value": 5.3,
-   "pos": 42,
+   "pos": 41,
    "n": 129,
-   "top": 58,
-   "avg": 6.3
+   "top": 59,
+   "avg": 6.4
   },
   "female_mgr": {
    "value": 16.7,
@@ -98,12 +124,62 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "87.4%",
+     "avg": "44.3%",
+     "pos": 75,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
   },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "16.7%",
+     "avg": "11.8%",
+     "pos": 74,
+     "n": 87,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "71.5%",
+     "pos": 79,
+     "n": 78,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

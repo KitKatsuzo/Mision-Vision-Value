@@ -26,68 +26,134 @@
  "mvv": {
   "words": [
    {
-    "text": "Uniqueな価値",
+    "text": "人の時間（とき）を、解き放つ。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Forever vivid",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Unique な感性と 思考で生み出した製品やサービスで、すべての人を年齢から解き放ち、新たな価値観で輝かせる",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "Forever vivid 人の時間（とき）を、解き放つ。 Untether time.",
-    "kind": "経営理念",
-    "themes": []
+    "text": "Skin for Longevity",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Promises（No limits／Never boring／Always true）",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自律的に挑戦し、最後までやり切る人財",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "ブランド・チャネル・部門を越えて価値を共創する人財",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9QW",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7526000.0,
    "pos": 59,
-   "n": 200,
+   "n": 199,
    "top": 41,
-   "avg": 7157000.0
+   "avg": 7155000.0
   },
   "tenure": {
    "value": 4.4,
    "pos": 3,
-   "n": 200,
+   "n": 199,
    "top": 97,
    "avg": 16.0
   },
   "female_mgr": {
    "value": 40.0,
    "pos": 98,
-   "n": 177,
+   "n": 176,
    "top": 2,
-   "avg": 6.3
+   "avg": 6.2
   },
   "male_leave": {
    "value": 100.0,
    "pos": 84,
-   "n": 171,
+   "n": 170,
    "top": 16,
-   "avg": 85.3
+   "avg": 85.5
   },
   "growth": {
    "value": -59.1,
    "pos": 0,
-   "n": 200,
+   "n": 199,
    "top": 100,
-   "avg": 18.0
+   "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-59.1%",
+     "avg": "18.2%",
+     "pos": 0,
+     "n": 199,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

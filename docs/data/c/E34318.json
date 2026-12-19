@@ -21,17 +21,19 @@
  "mvv": {
   "words": [
    {
-    "text": "モジュール創薬",
-    "kind": "経営理念",
-    "themes": []
+    "text": "がん患者のＱＯＬ(Quality Of Life)向上に寄与すること",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJOM",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5948000.0,
@@ -48,5 +50,10 @@
    "avg": 9.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

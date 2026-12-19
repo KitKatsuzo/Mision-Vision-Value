@@ -6,27 +6,23 @@
  "sec": "9699",
  "jcn": "8120001086432",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XB09",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZOPE",
+  "submitted": "2026-12-18"
  },
  "metrics": {
-  "employees": 36.0,
+  "employees": 33.0,
   "age": 45.0,
-  "tenure": 18.0,
-  "salary": 7175084.0,
-  "female_mgr": 1.2,
-  "male_leave": 39.7,
-  "roe": 8.9,
-  "equity_ratio": 46.6,
-  "revenue": 214954000000.0,
-  "growth": 32.9
+  "tenure": 19.0,
+  "salary": 7476679.0,
+  "female_mgr": 0.6,
+  "male_leave": 45.5,
+  "roe": 8.8,
+  "equity_ratio": 47.0,
+  "revenue": 215328000000.0,
+  "growth": 26.2
  },
- "flags": {
-  "benefit": [
-   "そのために、事業展開における経営判断をスピードアップする目的で、2023年４月に持株会社体制へ移行しました"
-  ]
- },
+ "flags": {},
  "mvv": {
   "words": [
    {
@@ -35,53 +31,48 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "心学五則",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XB09",
-  "end": "2025-09-30"
+  "doc": "S100ZOPE",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-14",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
-   "value": 7175084.0,
-   "pos": 79,
+   "value": 7476679.0,
+   "pos": 82,
    "n": 548,
-   "top": 21,
+   "top": 18,
    "avg": 5885000.0
   },
   "tenure": {
-   "value": 18.0,
-   "pos": 98,
+   "value": 19.0,
+   "pos": 99,
    "n": 551,
-   "top": 2,
+   "top": 1,
    "avg": 6.5
   },
   "female_mgr": {
-   "value": 1.2,
+   "value": 0.6,
    "pos": 2,
-   "n": 446,
+   "n": 447,
    "top": 98,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
-   "value": 39.7,
-   "pos": 18,
+   "value": 45.5,
+   "pos": 20,
    "n": 411,
-   "top": 82,
+   "top": 80,
    "avg": 75.0
   },
   "growth": {
-   "value": 32.9,
-   "pos": 42,
+   "value": 26.2,
+   "pos": 37,
    "n": 555,
-   "top": 58,
+   "top": 63,
    "avg": 42.4
   }
  },

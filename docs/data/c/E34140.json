@@ -22,20 +22,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "組込みシステム開発の変革に取り組まれるお客さまを現場から支援し、成功に導くためのプロフェッショナル集団です。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XN3A",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7237000.0,
    "pos": 69,
    "n": 596,
    "top": 31,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 6.5,
@@ -49,8 +58,30 @@
    "pos": 50,
    "n": 605,
    "top": 50,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "44.8%",
+     "avg": "45%",
+     "pos": 50,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

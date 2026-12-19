@@ -32,29 +32,48 @@
  "mvv": {
   "words": [
    {
+    "text": "産業の持続的発展と社会インフラを支え続ける",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様と現場を起点とした本質思考",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "発明によるシンプル化とAI・ITへの委任",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
     "text": "ハコからチエへ",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "DXプラットフォーム企業",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "全体を捉え経営参画意識が高く、提案力を持った専門性の高い人材",
+    "text": "For Employee 業界ナンバーワンの報酬を目指す・業界ナンバーワンの品質を目指す・業界ナンバーワンの生産性を目指",
     "kind": "ミッション",
     "themes": [
+     "care",
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y7I7",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 4552000.0,
@@ -93,6 +112,64 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "81.7%",
+     "avg": "8.3%",
+     "pos": 100,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.7年",
+     "avg": "15.9年",
+     "pos": 3,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "455万円",
+     "avg": "648万円",
+     "pos": 0,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []

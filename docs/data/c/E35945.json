@@ -26,27 +26,69 @@
    {
     "text": "伝えたいことを、知りたい人に。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "クリエイターファースト、個人ファースト",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "Empower Your Dreams",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "多様な才能を肯定し、その実現を支援することで、より豊かな社会を創造する。",
+    "kind": "パーパス",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "Let’s Try It まず取り組み、失敗から学び続ける文化を重視する。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "Move Fast, Learn Fast",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "Empathy First, Stay Curious",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Commit First, Enjoy More",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZOQU",
   "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5649000.0,
    "pos": 22,
    "n": 596,
    "top": 78,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.1,
@@ -60,8 +102,46 @@
    "pos": 8,
    "n": 605,
    "top": 92,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-14.8%",
+     "avg": "45%",
+     "pos": 8,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

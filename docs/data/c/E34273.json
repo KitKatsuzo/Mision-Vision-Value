@@ -26,22 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "Mission",
-    "kind": "経営理念",
-    "themes": []
+    "text": "つなぐ。ツクル。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "人を想う",
+    "text": "私たちは、３つの使命で人と社会と環境に貢献する",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "日本の「残すべき文化」を、新しい形で未来につなぐ",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBSH",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5450793.0,
@@ -79,5 +91,27 @@
    "avg": 26.9
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "4.4%",
+     "avg": "26.9%",
+     "pos": 21,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

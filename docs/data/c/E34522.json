@@ -25,23 +25,26 @@
   "words": [
    {
     "text": "価値を創り、成長し続ける。",
-    "kind": "経営理念",
+    "kind": "ミッション",
     "themes": [
+     "challenge",
      "grow"
     ]
    },
    {
     "text": "プライム上場を果たし、時価総額1,000億を実現。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTGG",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 4834000.0,
@@ -52,10 +55,10 @@
   },
   "tenure": {
    "value": 3.7,
-   "pos": 18,
+   "pos": 17,
    "n": 129,
-   "top": 82,
-   "avg": 6.3
+   "top": 83,
+   "avg": 6.4
   },
   "growth": {
    "value": 231.6,
@@ -66,6 +69,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "231.6%",
+     "avg": "44.3%",
+     "pos": 90,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []

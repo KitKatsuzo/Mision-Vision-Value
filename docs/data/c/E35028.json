@@ -24,13 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "住まいの『もつ』を自由に。『かえる』を何度でも。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100ZA12",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6706000.0,
@@ -44,7 +53,7 @@
    "pos": 9,
    "n": 129,
    "top": 91,
-   "avg": 6.3
+   "avg": 6.4
   },
   "female_mgr": {
    "value": 36.8,
@@ -68,5 +77,27 @@
    "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "308.9%",
+     "avg": "44.3%",
+     "pos": 94,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

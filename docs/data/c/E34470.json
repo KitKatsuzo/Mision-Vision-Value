@@ -26,36 +26,70 @@
  "mvv": {
   "words": [
    {
-    "text": "社会的使命",
+    "text": "最適整合の創造",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "最適整合の創造",
-    "kind": "ミッション",
+    "text": "意欲あふれる快心企業",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "顧客志向の実践",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "理と情との調和",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "社会との共感",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "違いをつくる思考",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "意欲あふれる快心企業",
-    "kind": "ミッション",
-    "themes": []
+    "text": "先を行く元気",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
-    "text": "グローバルブランドO-Wellの樹立",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "あたたかい言動",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFWA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6857000.0,
@@ -98,6 +132,18 @@
    "v": "none",
    "facts": []
   },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -109,6 +155,35 @@
      "avg": "23%",
      "pos": 42,
      "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.9年",
+     "avg": "13.8年",
+     "pos": 75,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "686万円",
+     "avg": "680万円",
+     "pos": 52,
+     "n": 297,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0

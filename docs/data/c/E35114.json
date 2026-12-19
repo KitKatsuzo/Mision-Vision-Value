@@ -29,7 +29,7 @@
     "text": "人とコンピューティングの力で世界平和に貢献する",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "society"
     ]
    },
    {
@@ -39,21 +39,28 @@
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "研究者には研究する力、開発者には製品を開発する力を提供すること",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4KT",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6613000.0,
-   "pos": 53,
+   "pos": 52,
    "n": 596,
-   "top": 47,
-   "avg": 6543500.0
+   "top": 48,
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 9.0,
@@ -65,7 +72,7 @@
   "female_mgr": {
    "value": 8.3,
    "pos": 22,
-   "n": 428,
+   "n": 429,
    "top": 78,
    "avg": 14.3
   },
@@ -81,12 +88,12 @@
    "pos": 37,
    "n": 605,
    "top": 63,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   },
   "challenge": {
@@ -97,7 +104,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "31.3%",
-     "avg": "44.9%",
+     "avg": "45%",
      "pos": 37,
      "n": 605,
      "src": "有価証券報告書",
@@ -106,8 +113,8 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

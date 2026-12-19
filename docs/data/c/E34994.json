@@ -33,22 +33,24 @@
     "text": "関わる人を誰よりも深く幸せにすることで、よりよい社会の実現に貢献する",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "メディア事業",
-    "kind": "経営理念",
-    "themes": []
+    "text": "誠実なサービスを提供",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHO2",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5518000.0,
@@ -67,9 +69,9 @@
   "female_mgr": {
    "value": 30.0,
    "pos": 76,
-   "n": 446,
+   "n": 447,
    "top": 24,
-   "avg": 18.6
+   "avg": 18.8
   },
   "growth": {
    "value": 328.1,
@@ -80,37 +82,12 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "2.5年",
-     "avg": "6.5年",
-     "pos": 7,
-     "n": 551,
-     "src": "有価証券報告書",
-     "at": "2025-10-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "552万円",
-     "avg": "588万円",
-     "pos": 39,
-     "n": 548,
-     "src": "有価証券報告書",
-     "at": "2025-10-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

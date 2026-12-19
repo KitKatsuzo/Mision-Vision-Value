@@ -28,33 +28,38 @@
     "text": "クライアントと共に歩む企業",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "sincere"
     ]
    },
    {
     "text": "クライアント企業へのインターネット広告に関する最新の情報と広告運用の提供",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "日本のデジタルマーケティング業界における専門家の育成",
     "kind": "ビジョン",
     "themes": [
-     "grow"
+     "grow",
+     "society"
     ]
    },
    {
     "text": "Beyond the Internet Advertising",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XVWO",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5095000.0,
@@ -73,9 +78,9 @@
   "female_mgr": {
    "value": 48.8,
    "pos": 92,
-   "n": 446,
+   "n": 447,
    "top": 8,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -93,13 +98,34 @@
   }
  },
  "check": {
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-85.1%",
+     "avg": "42.4%",
+     "pos": 1,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

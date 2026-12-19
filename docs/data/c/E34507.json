@@ -21,20 +21,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Eyes to the all machines",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YIKS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 9347000.0,
    "pos": 92,
    "n": 596,
    "top": 8,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 2.2,
@@ -48,8 +56,13 @@
    "pos": 95,
    "n": 605,
    "top": 5,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

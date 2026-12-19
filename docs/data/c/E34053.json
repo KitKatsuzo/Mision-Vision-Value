@@ -28,15 +28,23 @@
    {
     "text": "教育で人生を新しく。",
     "kind": "ミッション",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "ＡＣＴＩＯＮライン（行動指針）",
+    "kind": "行動指針",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCTM",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5085757.0,
@@ -55,9 +63,9 @@
   "female_mgr": {
    "value": 8.6,
    "pos": 19,
-   "n": 446,
+   "n": 447,
    "top": 81,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 0.0,
@@ -68,11 +76,20 @@
   },
   "growth": {
    "value": 35.6,
-   "pos": 46,
+   "pos": 45,
    "n": 555,
-   "top": 54,
+   "top": 55,
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

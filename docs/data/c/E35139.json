@@ -29,23 +29,31 @@
     "text": "レンティアグループは 顧客を創造し 社業発展 進歩を図り 社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人的資本の充実を通じて、自律した事業を確立し、企業価値向上を図るとともに、事業の進化によって社会・環境の持続的な発展に寄",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTYD",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5982778.0,
-   "pos": 53,
+   "pos": 52,
    "n": 548,
-   "top": 47,
+   "top": 48,
    "avg": 5885000.0
   },
   "tenure": {
@@ -58,9 +66,9 @@
   "female_mgr": {
    "value": 1.1,
    "pos": 2,
-   "n": 446,
+   "n": 447,
    "top": 98,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 75.0,
@@ -78,24 +86,15 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "44.6%",
-     "avg": "42.4%",
-     "pos": 52,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

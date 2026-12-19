@@ -28,7 +28,15 @@
     "text": "謙虚な心で皆様と共に進む",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "sincere"
+    ]
+   },
+   {
+    "text": "弊社にかかわる全ての方々が幸せになるための経営を行う",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
     ]
    },
    {
@@ -36,16 +44,16 @@
     "kind": "経営理念",
     "themes": [
      "care",
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJ80",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 4301000.0,
@@ -77,7 +85,7 @@
   }
  },
  "check": {
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   },
@@ -110,8 +118,8 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

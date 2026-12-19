@@ -26,27 +26,40 @@
  "mvv": {
   "words": [
    {
-    "text": "在宅ホスピスの研究と推進",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
     "text": "ホスピスの普及と推進",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "あなたの笑顔と尊厳をさいごまで支えます",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "すべては笑顔のために ～ For The Smile ～",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "在宅ホスピスの研究と推進",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTMW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 9098000.0,
@@ -65,9 +78,9 @@
   "female_mgr": {
    "value": 71.4,
    "pos": 98,
-   "n": 446,
+   "n": 447,
    "top": 2,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -84,5 +97,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

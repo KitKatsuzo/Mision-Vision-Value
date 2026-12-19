@@ -33,6 +33,7 @@
     "text": "働くを変え、チームの力を解き放つ",
     "kind": "ミッション",
     "themes": [
+     "society",
      "team"
     ]
    },
@@ -40,40 +41,45 @@
     "text": "チームの成功を支える プラットフォームになる",
     "kind": "ビジョン",
     "themes": [
-     "team"
+     "team",
+     "sincere"
     ]
    },
    {
-    "text": "お客様の成功",
-    "kind": "ビジョン",
+    "text": "お客さまの期待を超えていこう",
+    "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "TeamSpirit",
-    "kind": "ミッション",
-    "themes": []
+    "text": "変化と挑戦を楽しもう",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "人的資本",
-    "kind": "ミッション",
-    "themes": []
+    "text": "最高のチームになろう",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJO4",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7572000.0,
    "pos": 75,
    "n": 596,
    "top": 25,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.8,
@@ -85,15 +91,15 @@
   "female_mgr": {
    "value": 30.5,
    "pos": 87,
-   "n": 428,
+   "n": 429,
    "top": 13,
    "avg": 14.3
   },
   "male_leave": {
    "value": 80.0,
-   "pos": 43,
+   "pos": 44,
    "n": 377,
-   "top": 57,
+   "top": 56,
    "avg": 85.7
   },
   "growth": {
@@ -101,10 +107,14 @@
    "pos": 69,
    "n": 605,
    "top": 31,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []
@@ -112,6 +122,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "86.4%",
+     "avg": "45%",
+     "pos": 69,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

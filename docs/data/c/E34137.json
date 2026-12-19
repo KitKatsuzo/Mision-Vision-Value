@@ -31,32 +31,34 @@
  "mvv": {
   "words": [
    {
-    "text": "VERTEX Purpose（ベルテクス・パーパス）",
+    "text": "VERTEX Purpose",
     "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "VERTEX POLICY",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "学び合える文化",
+    "text": "経営理念（ブランド・ビジョン）",
     "kind": "経営理念",
-    "themes": [
-     "grow"
-    ]
+    "themes": []
    },
    {
-    "text": "すべての従業員の個性を尊重し、多様性を活かす",
-    "kind": "行動指針",
-    "themes": [
-     "care",
-     "diverse"
-    ]
+    "text": "経営ビジョン",
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGZE",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6987000.0,
@@ -81,40 +83,7 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "1.9年",
-     "avg": "16.7年",
-     "pos": 0,
-     "n": 49,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "699万円",
-     "avg": "690万円",
-     "pos": 58,
-     "n": 49,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "diverse": {
+  "society": {
    "v": "none",
    "facts": []
   }

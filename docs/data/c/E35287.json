@@ -28,27 +28,59 @@
    {
     "text": "個のエンパワーメント",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
    },
    {
     "text": "人と経済の可能性をテクノロジーで解き放つ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "日本の産業をAXでアップデートする",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "すべてはユーザーのために",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "101をやり切る",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "あるべきで考え、大胆に行動する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFEP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5414000.0,
    "pos": 15,
    "n": 596,
    "top": 85,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 4.2,
@@ -60,7 +92,7 @@
   "female_mgr": {
    "value": 20.0,
    "pos": 70,
-   "n": 428,
+   "n": 429,
    "top": 30,
    "avg": 14.3
   },
@@ -76,8 +108,59 @@
    "pos": 40,
    "n": 605,
    "top": 60,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "20%",
+     "avg": "14.3%",
+     "pos": 70,
+     "n": 429,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "75%",
+     "avg": "85.7%",
+     "pos": 35,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "33.5%",
+     "avg": "45%",
+     "pos": 40,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

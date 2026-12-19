@@ -26,39 +26,27 @@
  "mvv": {
   "words": [
    {
-    "text": "成長性のある事業分野",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "社会的意義のある事業",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "速く。手堅く。力強く。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "speed"
+    ]
    },
    {
     "text": "霞ヶ関キャピタルの成長＝よりよい社会への前進",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
-     "grow",
-     "society"
+     "society",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJUL",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 17296000.0,
@@ -72,7 +60,7 @@
    "pos": 5,
    "n": 129,
    "top": 95,
-   "avg": 6.3
+   "avg": 6.4
   },
   "female_mgr": {
    "value": 10.5,
@@ -97,11 +85,15 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
+  "speed": {
+   "v": "hard",
    "facts": []
   },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

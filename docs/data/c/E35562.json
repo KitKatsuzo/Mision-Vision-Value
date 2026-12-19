@@ -27,29 +27,32 @@
   "words": [
    {
     "text": "For the Future of Music ～音楽文化・音楽産業の発展のために、私たちは挑戦を続けます～",
-    "kind": "ビジョン",
+    "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "次代を奏でるオンリーワン・エージェント",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHNA",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5670000.0,
-   "pos": 44,
+   "pos": 43,
    "n": 548,
-   "top": 56,
+   "top": 57,
    "avg": 5885000.0
   },
   "tenure": {
@@ -62,9 +65,9 @@
   "female_mgr": {
    "value": 26.2,
    "pos": 69,
-   "n": 446,
+   "n": 447,
    "top": 31,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -98,6 +101,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

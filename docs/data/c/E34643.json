@@ -29,7 +29,8 @@
     "text": "いい未来をつくる",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -40,22 +41,59 @@
    {
     "text": "お店を元気に、街を元気に！",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "販売データの保有量で日本一",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "キャッシュレス化の推進",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "中小企業者様におけるICT利用の促進",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "行けるとこまで行く！",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "家族に誇れる仕事を",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YSPI",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5437000.0,
    "pos": 16,
    "n": 596,
    "top": 84,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.34,
@@ -67,7 +105,7 @@
   "female_mgr": {
    "value": 13.6,
    "pos": 47,
-   "n": 428,
+   "n": 429,
    "top": 53,
    "avg": 14.3
   },
@@ -83,13 +121,34 @@
    "pos": 90,
    "n": 605,
    "top": 10,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "210.6%",
+     "avg": "45%",
+     "pos": 90,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

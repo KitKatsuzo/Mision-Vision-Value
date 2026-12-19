@@ -25,24 +25,33 @@
  "mvv": {
   "words": [
    {
-    "text": "DeCM-PF",
-    "kind": "バリュー",
-    "themes": []
+    "text": "われわれは在庫に関わる“人”、“もの”、“金”、“時間”、“情報”を最適化するITソリューションを提供し、限りある資源を",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界中の無駄を10%削減する",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUCN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6687000.0,
    "pos": 55,
    "n": 596,
    "top": 45,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 4.8,
@@ -54,7 +63,7 @@
   "female_mgr": {
    "value": 21.1,
    "pos": 72,
-   "n": 428,
+   "n": 429,
    "top": 28,
    "avg": 14.3
   },
@@ -63,8 +72,13 @@
    "pos": 64,
    "n": 605,
    "top": 36,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

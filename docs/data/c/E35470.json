@@ -26,47 +26,57 @@
  "mvv": {
   "words": [
    {
-    "text": "Purpose（パーパス）",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "Mission（果たすべき使命）",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "Value（大切にする想い）",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
     "text": "人の可能性を発掘する～Discovering your potential",
     "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "革新がもたらす豊かな社会",
-    "kind": "ミッション",
     "themes": [
-     "challenge",
-     "society"
+     "grow"
     ]
    },
    {
-    "text": "投資と成長",
-    "kind": "ビジョン",
+    "text": "絶えず学び、成長する",
+    "kind": "バリュー",
     "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "自ら動き、機会を捉える",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "ともに知恵を出し、改善し続ける",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "challenge"
+    ]
+   },
+   {
+    "text": "利他的行動をし、人を大切にする人財",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "変化する環境に対応し、改善・チャレンジし続ける人財",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHRI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 3793420.0,
@@ -85,9 +95,9 @@
   "female_mgr": {
    "value": 15.2,
    "pos": 41,
-   "n": 446,
+   "n": 447,
    "top": 59,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 63.6,
@@ -105,6 +115,10 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -122,13 +136,42 @@
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "speed": {
+   "v": "hard",
    "facts": []
   },
-  "grow": {
-   "v": "none",
+  "team": {
+   "v": "hard",
    "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5.5年",
+     "avg": "6.5年",
+     "pos": 41,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "379万円",
+     "avg": "588万円",
+     "pos": 2,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

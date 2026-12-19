@@ -29,22 +29,23 @@
     "text": "生活者と企業をより密接に結ぶコミュニケーションの創造に努め、より豊かな社会生活の一助となることで、社会貢献を実現します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "心の豊かさを分かち合える生きる喜びに満ちた世界の実現",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YSV9",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6894968.0,
@@ -63,9 +64,9 @@
   "female_mgr": {
    "value": 9.8,
    "pos": 23,
-   "n": 446,
+   "n": 447,
    "top": 77,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 50.0,
@@ -83,23 +84,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "19.1%",
-     "avg": "42.4%",
-     "pos": 30,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-04-30",
-     "good": -1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

@@ -28,23 +28,24 @@
     "text": "解き尽くす。未来を引きよせる。",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XC4C",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5731000.0,
    "pos": 24,
    "n": 596,
    "top": 76,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.0,
@@ -56,7 +57,7 @@
   "female_mgr": {
    "value": 12.2,
    "pos": 41,
-   "n": 428,
+   "n": 429,
    "top": 59,
    "avg": 14.3
   },
@@ -69,13 +70,30 @@
   },
   "growth": {
    "value": 29.5,
-   "pos": 36,
+   "pos": 35,
    "n": 605,
-   "top": 64,
-   "avg": 44.9
+   "top": 65,
+   "avg": 45.0
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "29.5%",
+     "avg": "45%",
+     "pos": 35,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

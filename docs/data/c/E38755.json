@@ -6,19 +6,19 @@
  "sec": "5586",
  "jcn": "7010001174744",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBVM",
-  "submitted": "2025-12-19"
+  "end": "2026-09-30",
+  "doc": "S100ZOTM",
+  "submitted": "2026-12-18"
  },
  "metrics": {
-  "employees": 91.0,
-  "age": 36.2,
+  "employees": 117.0,
+  "age": 37.1,
   "tenure": 2.4,
-  "salary": 9683000.0,
-  "roe": 5.8,
-  "equity_ratio": 90.6,
-  "revenue": 1900339000.0,
-  "growth": 189.4
+  "salary": 10121000.0,
+  "roe": 10.6,
+  "equity_ratio": 87.1,
+  "revenue": 2594545000.0,
+  "growth": 253.9
  },
  "flags": {},
  "mvv": {
@@ -34,13 +34,6 @@
     "themes": []
    },
    {
-    "text": "社会基盤・生活者産業分野",
-    "kind": "バリュー",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "カスタムAIソリューション事業",
     "kind": "ミッション",
     "themes": []
@@ -48,17 +41,17 @@
   ],
   "by": "rule",
   "v": 2,
-  "doc": "S100XBVM",
-  "end": "2025-09-30"
+  "doc": "S100ZOTM",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
-   "value": 9683000.0,
-   "pos": 94,
+   "value": 10121000.0,
+   "pos": 95,
    "n": 596,
-   "top": 6,
-   "avg": 6543500.0
+   "top": 5,
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 2.4,
@@ -68,17 +61,12 @@
    "avg": 6.3
   },
   "growth": {
-   "value": 189.4,
-   "pos": 88,
+   "value": 253.9,
+   "pos": 93,
    "n": 605,
-   "top": 12,
-   "avg": 44.9
+   "top": 7,
+   "avg": 45.0
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

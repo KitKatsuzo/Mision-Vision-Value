@@ -6,21 +6,21 @@
  "sec": "5724",
  "jcn": "7380001004435",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCLW",
-  "submitted": "2025-12-23"
+  "end": "2026-09-30",
+  "doc": "S100ZP4C",
+  "submitted": "2026-12-18"
  },
  "metrics": {
-  "employees": 181.0,
-  "age": 41.5,
-  "tenure": 12.0,
-  "salary": 5609086.0,
-  "female_mgr": 8.3,
+  "employees": 196.0,
+  "age": 41.8,
+  "tenure": 11.2,
+  "salary": 5689283.0,
+  "female_mgr": 7.7,
   "male_leave": 100.0,
-  "roe": 6.3,
-  "equity_ratio": 35.4,
-  "revenue": 8685989000.0,
-  "growth": 7.6
+  "roe": 15.0,
+  "equity_ratio": 33.7,
+  "revenue": 11601665000.0,
+  "growth": 35.0
  },
  "flags": {},
  "mvv": {
@@ -43,30 +43,30 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCLW",
-  "end": "2025-09-30"
+  "doc": "S100ZP4C",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
-   "value": 5609086.0,
+   "value": 5689283.0,
    "pos": 13,
    "n": 31,
    "top": 87,
    "avg": 7329000.0
   },
   "tenure": {
-   "value": 12.0,
-   "pos": 12,
+   "value": 11.2,
+   "pos": 10,
    "n": 31,
-   "top": 88,
+   "top": 90,
    "avg": 16.8
   },
   "female_mgr": {
-   "value": 8.3,
-   "pos": 81,
+   "value": 7.7,
+   "pos": 78,
    "n": 28,
-   "top": 19,
+   "top": 22,
    "avg": 4.8
   },
   "male_leave": {
@@ -77,28 +77,28 @@
    "avg": 82.9
   },
   "growth": {
-   "value": 7.6,
-   "pos": 16,
+   "value": 35.0,
+   "pos": 48,
    "n": 32,
-   "top": 84,
-   "avg": 35.8
+   "top": 52,
+   "avg": 36.6
   }
  },
  "check": {
   "challenge": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "7.6%",
-     "avg": "35.8%",
-     "pos": 16,
+     "val": "35%",
+     "avg": "36.6%",
+     "pos": 48,
      "n": 32,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
+     "at": "2026-09-30",
+     "good": 0
     }
    ]
   },

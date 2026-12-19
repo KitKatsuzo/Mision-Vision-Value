@@ -21,32 +21,48 @@
  "mvv": {
   "words": [
    {
+    "text": "世界の健康と幸福の実現に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "Empower Life Regeneration ― 再生誘導®で命と人生の可能性を拓く",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "世界の未来を変える挑戦をする",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "サイエンスで地球を救う",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "再生誘導医薬®の実現を通じて難治性疾患に苦しむ世界中の患者の皆様に笑顔をお届けする",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "再生誘導医薬®の開発を通じて、難治性疾患に苦しむ世界中の患者の皆様に笑顔を届けたい",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZA4E",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7565000.0,
@@ -63,5 +79,14 @@
    "avg": 9.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

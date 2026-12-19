@@ -28,42 +28,51 @@
    {
     "text": "生まれるべきものが生まれ 広がるべきものが広がり 残るべきものが残る世界の実現",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "世界をつなぎ、アタラシイを創る",
     "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Makuake Recruitment",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "Makuake Standard",
+    "kind": "行動指針",
     "themes": []
    },
    {
     "text": "Makuake HR Policy",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "生産性の向上",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "評価と報酬制度の整合性と連動性強化",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZNV3",
   "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7850000.0,
    "pos": 79,
    "n": 596,
    "top": 21,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 4.6,
@@ -75,7 +84,7 @@
   "female_mgr": {
    "value": 35.9,
    "pos": 92,
-   "n": 428,
+   "n": 429,
    "top": 8,
    "avg": 14.3
   },
@@ -91,8 +100,63 @@
    "pos": 47,
    "n": 605,
    "top": 53,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "41.3%",
+     "avg": "45%",
+     "pos": 47,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "35.9%",
+     "avg": "14.3%",
+     "pos": 92,
+     "n": 429,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.7%",
+     "pos": 79,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

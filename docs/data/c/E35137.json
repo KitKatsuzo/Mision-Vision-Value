@@ -29,28 +29,32 @@
     "text": "誰もが新たな一歩を踏み出せる社会",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
     "text": "あらゆるラストワンマイルにITで立ち向かう",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU6D",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6935000.0,
    "pos": 63,
    "n": 596,
    "top": 37,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 6.3,
@@ -62,7 +66,7 @@
   "female_mgr": {
    "value": 13.5,
    "pos": 47,
-   "n": 428,
+   "n": 429,
    "top": 53,
    "avg": 14.3
   },
@@ -78,10 +82,27 @@
    "pos": 77,
    "n": 605,
    "top": 23,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "113.1%",
+     "avg": "45%",
+     "pos": 77,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

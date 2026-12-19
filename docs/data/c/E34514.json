@@ -25,30 +25,24 @@
    {
     "text": "技術を通じて、人々をもっと大切なことへ",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "世界中の安全・安心を支える人が頼れるパートナーとなる",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "への共感のみを判断軸としており、これまでも多様なバックグラウンドを持つ人材を採用してまいりました。",
-    "kind": "バリュー",
-    "themes": [
-     "grow",
-     "diverse"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XVUY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7881000.0,
@@ -73,15 +67,7 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "diverse": {
+  "society": {
    "v": "none",
    "facts": []
   }

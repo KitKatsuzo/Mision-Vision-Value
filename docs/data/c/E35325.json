@@ -28,32 +28,67 @@
    {
     "text": "スモールビジネスを、世界の主役に。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "だれもが自由に経営できる統合型経営プラットフォーム",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "マジ価値を届けきる集団",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "本質的な価値（マジ価値）をユーザーに届けきること",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "マジ価値２原則",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "マジ価値指針",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ムーブメント型チーム",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4LO",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 8056000.0,
    "pos": 82,
    "n": 596,
    "top": 18,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 2.2,
@@ -65,15 +100,15 @@
   "female_mgr": {
    "value": 21.0,
    "pos": 71,
-   "n": 428,
+   "n": 429,
    "top": 29,
    "avg": 14.3
   },
   "male_leave": {
    "value": 78.7,
-   "pos": 41,
+   "pos": 42,
    "n": 377,
-   "top": 59,
+   "top": 58,
    "avg": 85.7
   },
   "growth": {
@@ -81,8 +116,38 @@
    "pos": 89,
    "n": 605,
    "top": 11,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "195.1%",
+     "avg": "45%",
+     "pos": 89,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

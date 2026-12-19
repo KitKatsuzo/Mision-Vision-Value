@@ -24,20 +24,58 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "ITイノベーションにより社会の高度化に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自己革新と研鑽により社会のニーズにこたえる",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "幅広く人材を受け入れプロフェッショナルとして育成する",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "会社の発展と業績の拡大によって社員の幸福を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "Going All Together to SUCCESS",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YH0Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 7566000.0,
    "pos": 75,
    "n": 596,
    "top": 25,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 10.3,
@@ -49,7 +87,7 @@
   "female_mgr": {
    "value": 41.2,
    "pos": 96,
-   "n": 428,
+   "n": 429,
    "top": 4,
    "avg": 14.3
   },
@@ -65,8 +103,67 @@
    "pos": 79,
    "n": 605,
    "top": 21,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "121.3%",
+     "avg": "45%",
+     "pos": 79,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.3年",
+     "avg": "6.3年",
+     "pos": 79,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "757万円",
+     "avg": "655万円",
+     "pos": 75,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

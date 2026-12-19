@@ -28,36 +28,38 @@
    {
     "text": "笑顔につながる、まだ見ぬアイデア実現の母体となる",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "デザインとエンジニアリングの力で、挑戦を支える",
-    "kind": "パーパス",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "挑戦を、楽しもう。",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z39X",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6119000.0,
    "pos": 35,
    "n": 596,
    "top": 65,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 5.0,
@@ -69,7 +71,7 @@
   "female_mgr": {
    "value": 20.0,
    "pos": 70,
-   "n": 428,
+   "n": 429,
    "top": 30,
    "avg": 14.3
   },
@@ -85,10 +87,14 @@
    "pos": 67,
    "n": 605,
    "top": 33,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -97,7 +103,7 @@
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "80.9%",
-     "avg": "44.9%",
+     "avg": "45%",
      "pos": 67,
      "n": 605,
      "src": "有価証券報告書",

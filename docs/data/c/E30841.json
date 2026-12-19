@@ -101,10 +101,10 @@
   },
   "female_mgr": {
    "value": 8.2,
-   "pos": 33,
+   "pos": 29,
    "n": 25,
-   "top": 67,
-   "avg": 11.4
+   "top": 71,
+   "avg": 12.3
   },
   "male_leave": {
    "value": 100.0,
@@ -115,9 +115,9 @@
   },
   "growth": {
    "value": 174.6,
-   "pos": 91,
+   "pos": 94,
    "n": 33,
-   "top": 9,
+   "top": 6,
    "avg": 30.7
   }
  },
@@ -139,7 +139,7 @@
      "item": "growth",
      "val": "174.6%",
      "avg": "30.7%",
-     "pos": 91,
+     "pos": 94,
      "n": 33,
      "src": "有価証券報告書",
      "at": "2025-12-31",
@@ -148,19 +148,19 @@
    ]
   },
   "diverse": {
-   "v": "match",
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
      "k": "女性管理職比率",
      "item": "female_mgr",
      "val": "8.2%",
-     "avg": "11.4%",
-     "pos": 33,
+     "avg": "12.3%",
+     "pos": 29,
      "n": 25,
      "src": "有価証券報告書",
      "at": "2025-12-31",
-     "good": 0
+     "good": -1
     },
     {
      "kind": "metric",

@@ -28,20 +28,33 @@
    {
     "text": "シアワセを、自分から。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere",
+     "society"
+    ]
    },
    {
     "text": "元気と笑顔と〇〇で、シアワセを届ける。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "世界中に最高のラーメンをお届けできる企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHK4",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5267000.0,
@@ -79,5 +92,14 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

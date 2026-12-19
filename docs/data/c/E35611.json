@@ -30,26 +30,33 @@
  "mvv": {
   "words": [
    {
-    "text": "共働き家族や子育て家族こそが、“日本の伸びしろ”",
-    "kind": "ビジョン",
+    "text": "日本の伸びしろを、花ひらかせる",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "愛情をたっぷりと注ぎ あわてず個性を伸ばす",
+    "kind": "行動指針",
     "themes": [
      "grow"
     ]
    },
    {
-    "text": "心と創造力を同時に育みます。",
-    "kind": "バリュー",
+    "text": "共働き家族や子育て家族こそが、“日本の伸びしろ”",
+    "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9L4",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6000000.0,
@@ -68,9 +75,9 @@
   "female_mgr": {
    "value": 87.8,
    "pos": 99,
-   "n": 446,
+   "n": 447,
    "top": 1,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
@@ -88,26 +95,13 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "46.7%",
-     "avg": "42.4%",
-     "pos": 53,
-     "n": 555,
-     "src": "有価証券報告書",
-     "at": "2026-07-31",
-     "good": 0
-    }
-   ]
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

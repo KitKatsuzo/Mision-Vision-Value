@@ -26,16 +26,25 @@
     "text": "お客様に喜んで戴ける店をつくる",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "個人の能力向上が組織の能力をより一層向上させる",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4K3",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "female_mgr": {
    "value": 36.4,
@@ -61,6 +70,18 @@
  },
  "check": {
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

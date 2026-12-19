@@ -27,20 +27,36 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "多様な働き方の促進",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "学習機会の提供やコミュニケーション活性化によるチームワークの強化とモチベーションの向上",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XV4W",
   "end": "2025-12-31"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5726000.0,
    "pos": 24,
    "n": 596,
    "top": 76,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 12.06,
@@ -54,8 +70,21 @@
    "pos": 8,
    "n": 605,
    "top": 92,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

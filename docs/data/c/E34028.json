@@ -25,27 +25,58 @@
  "mvv": {
   "words": [
    {
-    "text": "自由なアイディアとピースフルなモノづくりですぐ近くのワクワクを、ひとりひとりに。",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
     "text": "We are smile producers!",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "情熱あふれるアートや美しいデザインに触れる喜びを、身近な暮らしへご提供します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様が選び、組み合わせ、工夫し、オンリーワン作りを楽しめる商品をご提案します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "夢中になれる幸せな時間、笑顔と感動をお届けし、世の中になくてはならない企業を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自由なアイディアとピースフルなモノづくりですぐ近くのワクワクを、ひとりひとりに。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
    },
    {
     "text": "Smile Working",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZOAA",
   "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5655000.0,
@@ -76,5 +107,77 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "61.2%",
+     "avg": "23%",
+     "pos": 84,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "28.6%",
+     "avg": "7.6%",
+     "pos": 94,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.3年",
+     "avg": "13.8年",
+     "pos": 10,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "566万円",
+     "avg": "680万円",
+     "pos": 24,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

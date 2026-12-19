@@ -26,17 +26,32 @@
  "mvv": {
   "words": [
    {
-    "text": "COCO way",
+    "text": "仕事の成果の保証と新しい価値の提供",
     "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様の課題を解決し、医療の未来に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "COCO way",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFVI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 4565000.0,
@@ -55,9 +70,9 @@
   "female_mgr": {
    "value": 64.1,
    "pos": 97,
-   "n": 446,
+   "n": 447,
    "top": 3,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 66.7,
@@ -74,5 +89,31 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "33.2%",
+     "avg": "42.4%",
+     "pos": 43,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

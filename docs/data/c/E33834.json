@@ -26,31 +26,50 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちの信条(Our Credo)",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
     "text": "いのちを守り、未来を支える。",
-    "kind": "経営理念",
+    "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "夢と未来",
+    "text": "私たちは、製品・サービスを通じて大切な「命」を守ります。",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、社員のやる気を応援し、「夢と未来」の実現を支えます。",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "私たちは、お客様から信頼される企業を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、お客様とともに成長を続けます。",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJZ0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5598000.0,
@@ -92,6 +111,43 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.2年",
+     "avg": "16.3年",
+     "pos": 8,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "560万円",
+     "avg": "630万円",
+     "pos": 22,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

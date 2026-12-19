@@ -26,47 +26,42 @@
  "mvv": {
   "words": [
    {
-    "text": "光フィロソフィ",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "事業ビジョン",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "グループ経営方式",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "経営の目的",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "一人ひかる 皆ひかる 何もかもひかる",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "各事業の目指すべき姿",
-    "kind": "パーパス",
-    "themes": []
+    "text": "One shines , We shine , All shines",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "VITAL LIFE",
+    "text": "VITAL LIFE世界中の人々の 健康で 美しく 生き生きとした人生を実現します。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "GO VITAL.",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBX1",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6813000.0,
@@ -104,5 +99,14 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

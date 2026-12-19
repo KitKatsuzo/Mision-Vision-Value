@@ -26,25 +26,36 @@
    {
     "text": "創る、造る、売る",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "販売のプラットフォーム",
-    "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "美しく豊かに暮らす",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ＭＲの高い広告素材及び商品を企画、販売すること",
+    "kind": "ミッション",
     "themes": []
+   },
+   {
+    "text": "顧客基盤の構築・拡大",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTL0",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 4489000.0,
@@ -68,5 +79,31 @@
    "avg": 17.2
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "11.6%",
+     "avg": "17.2%",
+     "pos": 39,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

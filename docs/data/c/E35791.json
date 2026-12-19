@@ -29,39 +29,16 @@
     "text": "先端の創薬を通じて人々の健康と明日の社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "care",
      "society"
-    ]
-   },
-   {
-    "text": "アニマルヘルス事業",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "海外事業",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "検査事業",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "健康経営優良法人（大規模法人部門）",
-    "kind": "経営理念",
-    "themes": [
-     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEAY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 10213546.0,
@@ -87,48 +64,19 @@
   "male_leave": {
    "value": 129.4,
    "pos": 99,
-   "n": 40,
+   "n": 39,
    "top": 1,
    "avg": 87.5
   },
   "growth": {
    "value": 25.7,
-   "pos": 53,
+   "pos": 55,
    "n": 63,
-   "top": 47,
-   "avg": 25.1
+   "top": 45,
+   "avg": 25.0
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "17年",
-     "avg": "9.6年",
-     "pos": 84,
-     "n": 81,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,021万円",
-     "avg": "829万円",
-     "pos": 81,
-     "n": 81,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

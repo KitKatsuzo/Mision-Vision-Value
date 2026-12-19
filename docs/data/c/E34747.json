@@ -28,15 +28,55 @@
    {
     "text": "街に永く愛される、粋で鯔背な店づくり～期待以上が当り前、それが我等の心意気～",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "向上心 現状に満足せず、今よりも成長するという強い意思を持ち続ける。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "好奇心 何人や何事にも関心を持ち、新しい事を発見する。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "探究心 足元を振り返り、目の前のものを突き詰める。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自立心 決して人のせいにせず、何事もまずは自分に責任があると思う。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "忠誠心 関わる全ての人々に感謝し、忠誠を尽くし、恩返しをする。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y07P",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 3975000.0,
@@ -74,5 +114,39 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "112.9%",
+     "avg": "33.5%",
+     "pos": 88,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

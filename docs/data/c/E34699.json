@@ -24,13 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "最高の「働き方」と最高の「働き手」を。",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YDFZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5138000.0,
@@ -49,9 +58,9 @@
   "female_mgr": {
    "value": 40.0,
    "pos": 87,
-   "n": 446,
+   "n": 447,
    "top": 13,
-   "avg": 18.6
+   "avg": 18.8
   },
   "male_leave": {
    "value": 48.1,
@@ -68,5 +77,39 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.6年",
+     "avg": "6.5年",
+     "pos": 17,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "514万円",
+     "avg": "588万円",
+     "pos": 27,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

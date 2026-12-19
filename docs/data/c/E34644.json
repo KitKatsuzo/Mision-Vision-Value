@@ -26,19 +26,64 @@
  "mvv": {
   "words": [
    {
-    "text": "企業は人なりの考え方に基づき、社員とその家族、株主及び関係取引先に対し最大限の利益を供給する",
+    "text": "高度化するネットワーク社会の発展に貢献すること",
     "kind": "経営理念",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "信頼される企業であり続ける",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "成長と変革によって企業価値の最大化を図り",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "企業は人なりの考え方に基づき",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
      "care"
+    ]
+   },
+   {
+    "text": "社員とその家族、株主及び関係取引先に対し最大限の利益を供給する",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会づくりに貢献すべく",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "事業活動を通じた社会貢献に取り組んでまいります",
+    "kind": "経営理念",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYF5",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 6740000.0,
@@ -77,6 +122,35 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "25%",
+     "avg": "23%",
+     "pos": 54,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "avg",
    "facts": [

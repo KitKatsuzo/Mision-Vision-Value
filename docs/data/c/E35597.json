@@ -24,41 +24,45 @@
  "mvv": {
   "words": [
    {
-    "text": "地域活性化",
-    "kind": "ミッション",
+    "text": "拓く力、街に息吹。",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "人々が\"\"安心\"\"して住める街づくり",
-    "kind": "ミッション",
+    "text": "夢がかなう世界に。",
+    "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "society"
     ]
    },
    {
-    "text": "人々が\"\"快適\"\"に暮らせる街づくり",
-    "kind": "ミッション",
+    "text": "柔軟な発想",
+    "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "拓く力、街に息吹。",
-    "kind": "経営理念",
-    "themes": []
+    "text": "迅速な行動",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
    },
    {
-    "text": "夢がかなう世界に。",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "常に挑戦",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH26",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 5970000.0,
@@ -69,10 +73,10 @@
   },
   "tenure": {
    "value": 6.8,
-   "pos": 55,
+   "pos": 54,
    "n": 129,
-   "top": 45,
-   "avg": 6.3
+   "top": 46,
+   "avg": 6.4
   },
   "growth": {
    "value": -8.0,
@@ -87,9 +91,26 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
+  "speed": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-8%",
+     "avg": "44.3%",
+     "pos": 8,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

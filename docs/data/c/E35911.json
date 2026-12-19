@@ -25,8 +25,11 @@
   "words": [
    {
     "text": "すべての人を非効率な仕事から解放する",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "speed"
+    ]
    },
    {
     "text": "情報サービスをとおして、世界の豊かな社会生活の実現に貢献する",
@@ -37,23 +40,25 @@
    },
    {
     "text": "ITの大衆化",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XS1A",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "bench": {
   "salary": {
    "value": 9470000.0,
    "pos": 93,
    "n": 596,
    "top": 7,
-   "avg": 6543500.0
+   "avg": 6549000.0
   },
   "tenure": {
    "value": 3.2,
@@ -67,12 +72,16 @@
    "pos": 90,
    "n": 605,
    "top": 10,
-   "avg": 44.9
+   "avg": 45.0
   }
  },
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }
