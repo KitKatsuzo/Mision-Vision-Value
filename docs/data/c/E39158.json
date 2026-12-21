@@ -28,40 +28,33 @@
    {
     "text": "Mobility’s Transformer",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "世の中のあらゆる移動を支える、BPOプレイヤーへの新化",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "複雑で煩わしい業務",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "より心地よく、よりシンプルに、より高品質のサービス",
-    "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "移動を止めない安心を創造するモビリティ・インフラカンパニー",
-    "kind": "経営理念",
+    "text": "移動を止めない 安心を創造する モビリティ・インフラ カンパニー",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGEJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5973000.0,
@@ -100,10 +93,6 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -120,6 +109,10 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

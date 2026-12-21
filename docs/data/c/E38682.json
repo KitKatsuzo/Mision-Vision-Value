@@ -25,33 +25,46 @@
   "words": [
    {
     "text": "善いビジネスで未来に実りを。",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
    },
    {
     "text": "日本一のインパクト企業グループへ。",
-    "kind": "パーパス",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "楽しいお買い物で、みんなトクするソーシャルグッドマーケットを創る",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "Kuradashi",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "フードロス削減のインフラに",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "もったいないを価値へ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4S4",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6413000.0,

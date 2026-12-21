@@ -22,13 +22,36 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "安心・安全な情報の利活用で世界を変える",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "当社のソリューションを通して、安全な情報社会の一翼を担う。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "情報の利活用により、潜在価値の発掘・新たな価値の創造に貢献する。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XV36",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7534000.0,
@@ -52,5 +75,27 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "307.7%",
+     "avg": "45%",
+     "pos": 95,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -26,7 +26,7 @@
  "mvv": {
   "words": [
    {
-    "text": "社会発展の基盤づくりの精神（企業DNA）",
+    "text": "社会発展の基盤づくりの精神",
     "kind": "経営理念",
     "themes": [
      "society"
@@ -34,33 +34,43 @@
    },
    {
     "text": "ソリューションの創造",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "世の中の不をなくす",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "ソリューション企業",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "発見を、発展へ",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "発見を、発展へ（Discovery to Development）",
+    "text": "お客様の課題を解決し、社会に貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y688",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5587000.0,
@@ -119,6 +129,10 @@
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

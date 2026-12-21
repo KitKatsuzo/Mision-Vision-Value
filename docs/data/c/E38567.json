@@ -22,13 +22,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "データ・AIを駆使した最先端技術とビジネス知見を用いて、未解決の課題に挑み、新しい社会を実現する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Z9MR",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8813000.0,
@@ -52,5 +61,27 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "209.1%",
+     "avg": "45%",
+     "pos": 90,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

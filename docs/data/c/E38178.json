@@ -26,17 +26,26 @@
  "mvv": {
   "words": [
    {
-    "text": "物事に対する新たな洞察",
-    "kind": "バリュー",
-    "themes": []
+    "text": "私たちは、世界中の人が対話に参加できる機会を創り出し、社会に貢献しています。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "真のプロフェッショナルを目",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTSA",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8677000.0,
@@ -74,5 +83,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -32,20 +32,27 @@
  "mvv": {
   "words": [
    {
-    "text": "地域社会の繁栄に奉仕する～地域の成長を牽引し、ともに未来を創造する～",
+    "text": "地域社会の繁栄に奉仕する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "grow"
+     "society"
+    ]
+   },
+   {
+    "text": "地域の成長を牽引し、ともに未来を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YEHZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8415000.0,
@@ -84,6 +91,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -100,10 +111,6 @@
      "good": 1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

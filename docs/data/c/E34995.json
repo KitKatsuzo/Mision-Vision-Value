@@ -27,13 +27,22 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "「『働く』を豊かにする。～B2B領域でイノベーションを起こし続ける～」",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YYE5",
   "end": "2026-05-31"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6204430.0,
@@ -64,5 +73,27 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "63.5%",
+     "avg": "42.4%",
+     "pos": 64,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

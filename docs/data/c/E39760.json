@@ -26,37 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "はたらく",
+    "text": "一人ひとりの時間を豊かに",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "働きたい時間",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "働いてほしい時間",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "成果評価",
+    "text": "理想ファースト",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "バリュー評価",
+    "text": "やっていき",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YS8Y",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6246000.0,
@@ -94,5 +91,35 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "237.9%",
+     "avg": "45%",
+     "pos": 92,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

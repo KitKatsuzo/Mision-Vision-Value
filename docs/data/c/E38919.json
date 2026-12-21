@@ -25,17 +25,33 @@
  "mvv": {
   "words": [
    {
-    "text": "ASNET",
+    "text": "全ての会員様に利便性を提供すること",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客満足度向上並びに中古車流通に関わる全ての企業・ユーザーに使いやすく頼られる企業",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "すべての会員様に利便性を提供すること",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTAQ",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5309000.0,
@@ -66,5 +82,10 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

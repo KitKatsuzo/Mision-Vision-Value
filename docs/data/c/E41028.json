@@ -28,20 +28,25 @@
    {
     "text": "決済から、きのうの不可能を可能にする。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "あしたの世界に、いくつもの自由を。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL3J",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7092837.0,
@@ -79,5 +84,27 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "512.4%",
+     "avg": "45%",
+     "pos": 98,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

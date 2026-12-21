@@ -27,13 +27,70 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "『安心・安全・癒し・環境』をテーマに暮らしを提案し、質の高い情報とサービスにより、夢のある住空間とゆとりある生活の実現に",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "仕事を通じて地域社会に貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "不動産業の地位向上に努める",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "永続的な挑戦経営と価値ある利潤の追求",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "働き甲斐があり自己成長のできる職場作り",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "全従業員の生活向上",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "勇気ある革新と決断",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "顧客第一の精神",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XCQ3",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 3933250.0,
@@ -64,5 +121,68 @@
    "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.9%",
+     "avg": "44.3%",
+     "pos": 46,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.2年",
+     "avg": "6.4年",
+     "pos": 79,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "393万円",
+     "avg": "714万円",
+     "pos": 0,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

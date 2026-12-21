@@ -22,13 +22,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "あらゆる情報をなめらかにつなぎ、顧客や世界中のユーザーとの間に「フェア」で持続可能な関係を築くこと",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6MO",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7024000.0,
@@ -52,5 +61,14 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -26,22 +26,26 @@
    {
     "text": "Where It Starts / ことのはじまり",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
    },
    {
     "text": "Get Together / 和をひろげる",
     "kind": "ミッション",
     "themes": [
+     "diverse",
      "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGUZ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7348000.0,
@@ -66,6 +70,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "145%",
+     "avg": "45%",
+     "pos": 83,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []

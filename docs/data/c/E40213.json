@@ -28,41 +28,46 @@
    {
     "text": "大地深く生命の根を張り大空高く自由に伸びよ",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "価値をつくりお取引先様によろこんでいただく",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "常に挑戦し価値を創造する",
-    "kind": "行動指針",
+    "kind": "バリュー",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "お互いに尊敬と信頼の念をもつ",
-    "kind": "行動指針",
+    "kind": "バリュー",
     "themes": [
-     "sincere"
+     "diverse",
+     "team"
     ]
    },
    {
-    "text": "誠実に行動し説明責任をはたす",
-    "kind": "行動指針",
+    "text": "誠実に行動し説明責任を果たす",
+    "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFL2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8040531.0,
@@ -101,6 +106,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -118,7 +131,36 @@
     }
    ]
   },
-  "sincere": {
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "10.5%",
+     "avg": "9.6%",
+     "pos": 56,
+     "n": 92,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "81.1%",
+     "pos": 81,
+     "n": 83,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

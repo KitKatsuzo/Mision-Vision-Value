@@ -26,17 +26,16 @@
     "text": "誰もが安全な社会を作る",
     "kind": "ミッション",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZAH4",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8634000.0,
@@ -63,10 +62,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

@@ -25,38 +25,37 @@
     "text": "人と物の移動をつなぎ、ともに豊かな未来を創ります。",
     "kind": "ミッション",
     "themes": [
-     "society",
-     "team"
+     "society"
     ]
    },
    {
     "text": "商用車の未来をともに作る",
-    "kind": "ミッション",
+    "kind": "その他",
     "themes": [
-     "society",
-     "team"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "HINOウェイ",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK16",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
-   "v": "hard",
+  "challenge": {
+   "v": "none",
    "facts": []
   }
  }

@@ -26,15 +26,55 @@
    {
     "text": "人が輝く舞台を世界につくる",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "ハード×サービス",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "多様な価値観に応えるライフスタイル・街づくりの推進",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "地域特性を活かした環境負荷の低い街づくり",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健やかで上昇志向のある組織風土の醸成",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "ダイバーシティ＆インクルージョンの推進",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XUIC",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8747000.0,
@@ -58,5 +98,35 @@
    "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "270.8%",
+     "avg": "44.3%",
+     "pos": 93,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

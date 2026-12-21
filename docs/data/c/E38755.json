@@ -24,27 +24,35 @@
  "mvv": {
   "words": [
    {
+    "text": "すべての産業の新たな姿をつくる。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "テクノロジーとビジネスを、つなぐ。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "システム開発事業",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "カスタムAIソリューション事業",
-    "kind": "ミッション",
-    "themes": []
+    "text": "企業進化の共生体",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZOTM",
   "end": "2026-09-30"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 10121000.0,
@@ -68,5 +76,27 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "253.9%",
+     "avg": "45%",
+     "pos": 93,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -27,45 +27,47 @@
   "words": [
    {
     "text": "人を育て 人を活かす",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "働く機会と希望を創出する",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "働きやすい職場づくり",
-    "kind": "ミッション",
-    "themes": [
+     "grow",
      "care"
     ]
    },
    {
-    "text": "社会変化や構造変化への対応",
+    "text": "働く機会と希望を創出する",
     "kind": "ミッション",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "高い成長力の企業グループに変革する",
+    "text": "高い成長力のある企業グループに変革する",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "grow"
+     "challenge"
+    ]
+   },
+   {
+    "text": "働きやすい職場づくり",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "社会変化や構造変化への対応",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGQ8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7268247.0,

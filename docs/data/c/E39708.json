@@ -26,25 +26,18 @@
    {
     "text": "最新テクノロジーを使用して、誰でもお金のことを楽しく学べるプラットフォームを拡大",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "PostPrime",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "最新テクノロジーを使用して、だれでもお金のことを楽しく学べるプラットフォームを拡大",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YZ4E",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6600000.0,
@@ -68,5 +61,27 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-14.1%",
+     "avg": "45%",
+     "pos": 9,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

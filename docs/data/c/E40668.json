@@ -23,13 +23,72 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Happiness, for the Next Generations ― 笑顔を新しい世代に",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "北里は、お客様と共に未来を創る会社です。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に挑戦を続け、結果を残し、期待される会社になることをお約束します。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "皆様に喜んでいただき、信頼していただける企業になるため、誠実かつ迅速で正確な対応ができるよう努めます。",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "母親には安心を、未来の子供たちには安全を贈ります。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "技術と品質向上に取り組む姿勢を常に意識することをお約束します。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "感謝の気持ちを忘れず一生懸命に仕事をします。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会と共存し、社会に利益\nを還元できる企業市民を目指します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YIB6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4760000.0,
@@ -60,5 +119,35 @@
    "avg": 32.2
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.5%",
+     "avg": "32.2%",
+     "pos": 57,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -25,24 +25,55 @@
   "words": [
    {
     "text": "フェアに挑戦できる、未来を創る。",
-    "kind": "経営理念",
+    "kind": "パーパス",
     "themes": [
      "challenge",
      "society"
     ]
    },
    {
-    "text": "貯蓄から投資へ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "カネ・ヒト・情報へフェアにアクセスできるプラットフォームを創る",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "未上場株式市場の民主化",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "金融市場をDXでリプレイス",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会課題への挑戦",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "責任感・自走",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XI5B",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6738000.0,
@@ -85,6 +116,10 @@
    ]
   },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

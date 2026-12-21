@@ -26,25 +26,18 @@
    {
     "text": "ひとを科学し、寄り添いをつくる",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "デスクレスワーカーのエンパワーメント",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "人の身体性・精神性・行動をデータとロジックに基づき分析/可視化する",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XBWT",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6949000.0,
@@ -68,5 +61,14 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

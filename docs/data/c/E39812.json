@@ -24,13 +24,35 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "社会価値を創造するため",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な価値観を有する人材を積極的に採用・活用する",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "一人ひとりが能力を最大限発揮できる職場環境の整備を推進",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YSCR",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5822000.0,
@@ -68,5 +90,39 @@
    "avg": 23.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "33.3%",
+     "avg": "7.6%",
+     "pos": 96,
+     "n": 236,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 82,
+     "n": 221,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

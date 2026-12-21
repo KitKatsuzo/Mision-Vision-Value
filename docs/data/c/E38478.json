@@ -28,15 +28,25 @@
    {
     "text": "つくろう。世界が愛するカルチャーを。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界に向かって挑戦していく人材",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGT9",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6700000.0,
@@ -74,5 +84,31 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "261%",
+     "avg": "45%",
+     "pos": 94,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -28,10 +28,13 @@
    {
     "text": "人が活きる、人を活かす。～人的資本の最大化・最適化・再配置～",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    },
    {
-    "text": "事業を通じて、新しい価値を創造し、すべての人が活き活きと働く社会創りをめざします。",
+    "text": "事業を通じて、新しい価値, を創造し、すべての人が活き活きと働く社会創りをめざします。",
     "kind": "ビジョン",
     "themes": [
      "challenge",
@@ -39,42 +42,33 @@
     ]
    },
    {
-    "text": "ハイエンド人材をあまねく活用できる社会",
-    "kind": "ビジョン",
+    "text": "あらゆる課題は、人で解決する。",
+    "kind": "パーパス",
     "themes": [
-     "grow",
      "society"
     ]
    },
    {
-    "text": "ハイエンド人材をあまねく活用できる世界の実現",
-    "kind": "パーパス",
+    "text": "ハイエンド人材をあまねく活用できる社会",
+    "kind": "ビジョン",
     "themes": [
-     "grow"
+     "society"
     ]
-   },
-   {
-    "text": "エコシステムの循環による持続的拡張（遠心力）",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "こうありたい",
-    "kind": "パーパス",
-    "themes": []
    },
    {
     "text": "Professional・Try・Respect・Enjoy",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3ZU",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8319000.0,
@@ -113,6 +107,39 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "11.5%",
+     "avg": "18.8%",
+     "pos": 29,
+     "n": 447,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "37.5%",
+     "avg": "75%",
+     "pos": 16,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -131,10 +158,6 @@
    ]
   },
   "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
    "v": "none",
    "facts": []
   }

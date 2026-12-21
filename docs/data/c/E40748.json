@@ -26,26 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "売り手よし",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "買い手よし",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "世間よし",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "つまらない",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "我社は、お客様へ提供する情報、技術、接客の対価を収益とします。",
     "kind": "行動指針",
     "themes": [
@@ -57,14 +37,14 @@
     "kind": "行動指針",
     "themes": [
      "care",
-     "team"
+     "society"
     ]
    },
    {
     "text": "社員は、お客様に最善の知識とアドバイスを提供すべく、常に、勉強を怠りません。",
     "kind": "行動指針",
     "themes": [
-     "care",
+     "grow",
      "sincere"
     ]
    },
@@ -72,17 +52,17 @@
     "text": "社員は、お客様に喜びと感動を与えられるよう日夜精進します。",
     "kind": "行動指針",
     "themes": [
-     "care",
+     "grow",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YT4P",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6105000.0,
@@ -154,8 +134,12 @@
     }
    ]
   },
-  "team": {
-   "v": "hard",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

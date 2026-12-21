@@ -21,6 +21,14 @@
  "mvv": {
   "words": [
    {
+    "text": "Create the Future to Overcome Cancer",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "がんを克服できる社会の創生に貢献する",
     "kind": "経営理念",
     "themes": [
@@ -28,17 +36,34 @@
     ]
    },
    {
-    "text": "No illness（がんという病を根絶させたい）",
+    "text": "No illness",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "No immunity, No life",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Consideration（許容）",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSP4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7075000.0,
@@ -56,9 +81,46 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.6年",
+     "avg": "9.6年",
+     "pos": 14,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "708万円",
+     "avg": "829万円",
+     "pos": 26,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

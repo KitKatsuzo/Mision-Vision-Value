@@ -25,17 +25,50 @@
  "mvv": {
   "words": [
    {
-    "text": "ありたき姿",
+    "text": "健康を願う人と守る人の『不』を『希望』に",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "新・医療文化創造",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "境界をつくらずジブンゴト化する",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "本質を捉えた発想をする",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "予想を上回る感動をあたえる",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJX2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5041000.0,
@@ -66,5 +99,35 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "55.3%",
+     "avg": "42.4%",
+     "pos": 59,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

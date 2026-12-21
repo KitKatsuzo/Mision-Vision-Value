@@ -28,22 +28,46 @@
    {
     "text": "自転車の〔新しいアタリマエ〕を創る",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "交通安全の確保",
-    "kind": "経営理念",
+    "text": "自転車が宝物になること",
+    "kind": "ビジョン",
     "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "記憶に残る仕事の追求",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "今までにない満足の提供",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "思いやり",
+    "kind": "行動指針",
+    "themes": [
+     "care",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y0CE",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4335000.0,
@@ -82,9 +106,42 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5年",
+     "avg": "10.9年",
+     "pos": 12,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "434万円",
+     "avg": "546万円",
+     "pos": 15,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": -1
+    }
+   ]
   }
  }
 }

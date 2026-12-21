@@ -27,16 +27,25 @@
     "text": "リーダーが育つプラットフォームの創造",
     "kind": "ビジョン",
     "themes": [
+     "grow",
      "challenge"
+    ]
+   },
+   {
+    "text": "真のリーダーが育つプラットフォームを創造することで、日本社会の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSRL",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 9899000.0,
@@ -61,6 +70,10 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -77,6 +90,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

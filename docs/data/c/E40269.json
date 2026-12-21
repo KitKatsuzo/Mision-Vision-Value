@@ -25,17 +25,26 @@
  "mvv": {
   "words": [
    {
+    "text": "各社の技術・技能が失われることを防ぎ、次世代に繋ぐ",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "製造業の技術・技能が失われることを防ぎ、次世代に繋ぐ",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV9V",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 9000000.0,
@@ -66,5 +75,10 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

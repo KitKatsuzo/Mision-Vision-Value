@@ -27,13 +27,16 @@
     "text": "新しい酒文化を創造する",
     "kind": "パーパス",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "驚きと感動で世界中をワクワクさせる",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "私たちの挑戦が世界の新しいスタンダードを創り出す",
@@ -43,17 +46,49 @@
     ]
    },
    {
-    "text": "組織力の底上げ",
-    "kind": "ミッション",
-    "themes": []
+    "text": "進化 ：失敗を恐れず挑戦し、変わり続けることを楽しむ",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "団結力 ：皆を思いやり、絆を深め、同じ方向を向く",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "care"
+    ]
+   },
+   {
+    "text": "誠実 ：規律を守り、ホスピタリティを持ち、小さな約束も守る",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "情熱 ：何事も自分事として能動的に捉え、高い志を持って行動する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "遊び心 ：完璧に捉われず、好奇心やユーモアを大切にし、梅乃宿を楽しむ",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3LJ",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5451000.0,
@@ -94,6 +129,51 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "10.2年",
+     "avg": "15.2年",
+     "pos": 13,
+     "n": 123,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "545万円",
+     "avg": "645万円",
+     "pos": 28,
+     "n": 122,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

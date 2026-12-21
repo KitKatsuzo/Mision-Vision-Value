@@ -32,19 +32,27 @@
     ]
    },
    {
+    "text": "水をつくり、土を活かし、人を育む",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
     "text": "サステナブルな明日を創る",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI8M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6876000.0,
@@ -77,6 +85,10 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

@@ -26,7 +26,10 @@
    {
     "text": "医療現場に、感性を。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "顧客から、はじめよう。",
@@ -38,7 +41,9 @@
    {
     "text": "自分が、つくろう。",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "チームで、こえよう。",
@@ -55,12 +60,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XI7V",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5494000.0,
@@ -85,16 +90,33 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "171.3%",
+     "avg": "13.6%",
+     "pos": 98,
+     "n": 47,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
+  },
   "team": {
    "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
    "facts": []
   }
  }

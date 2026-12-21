@@ -19,13 +19,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Tomorrow is Another Day～明日に希望を感じる社会の実現",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ファーストインクラスの抗がん薬を創ることを設立以来のミッション",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJX0",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 10049229.0,
@@ -42,5 +57,14 @@
    "avg": 9.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

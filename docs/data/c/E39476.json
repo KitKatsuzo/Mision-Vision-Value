@@ -31,17 +31,28 @@
  "mvv": {
   "words": [
    {
+    "text": "一生モノの『あの日』を創り出す",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
     "text": "誰もがジブンの人生を愛せる世界へ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "diverse",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z40G",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5270000.0,
@@ -79,5 +90,60 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "282.2%",
+     "avg": "42.4%",
+     "pos": 94,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "13.8%",
+     "avg": "18.8%",
+     "pos": 36,
+     "n": 447,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 84,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

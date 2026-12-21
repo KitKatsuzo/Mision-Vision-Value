@@ -26,20 +26,41 @@
    {
     "text": "時代の転換点を創る",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "とはZキャリア内で転職が決定し、発生した採用成果報酬及び採用事務手数料の総額を指す。",
+    "text": "ROCK：固定観念に囚われず、自らが正しいことを全力で証明する",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "BAND：互いに欠けている部分を補い、一人ではなし得ない大きな成果を生む",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "SHOW：あらゆる状況においても変化を恐れず、常にベストパフォーマンスを発揮する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCWL",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5606000.0,
@@ -63,5 +84,39 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "409.1%",
+     "avg": "45%",
+     "pos": 96,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

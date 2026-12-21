@@ -26,24 +26,27 @@
  "mvv": {
   "words": [
    {
-    "text": "イノベーションで人と地球を美しく",
-    "kind": "ミッション",
+    "text": "ゼロからイチを創る ～常識を疑い、組織力で難しい課題に挑戦する～",
+    "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "team"
     ]
    },
    {
-    "text": "ゼロからイチを創る",
-    "kind": "経営理念",
-    "themes": []
+    "text": "イノベーションで人と地球を美しく",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4JK",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6374000.0,
@@ -98,6 +101,14 @@
      "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

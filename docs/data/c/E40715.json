@@ -28,28 +28,46 @@
     "text": "屋外広告のリーディングカンパニーとして世界を変えるメディアを創造する",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
     "text": "未来を見据えて発想し、理想を現実にする",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
     "text": "常にクライアント目線に立ち\"\"最小の予算で最大の効果を発揮する\"\"提案をする",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "高い倫理観を持ち、透明な企業活動を築く",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ダイバーシティの考えに基づき、社員お互いが尊重し目標を達成する",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3FH",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6474000.0,
@@ -100,6 +118,31 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "6.67%",
+     "avg": "18.8%",
+     "pos": 14,
+     "n": 447,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -28,15 +28,66 @@
    {
     "text": "ひとつでも多くの笑顔と笑い声に出会いたい",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "もっと笑顔。もっといい日。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "10坪のイノベーションを起こす！！",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "永続・600店舗企業として存続し続けること",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "全国で600店舗を達成し、最もパブリックな企業を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ＬＴＶを最大化する。",
+    "kind": "ミッション",
     "themes": []
+   },
+   {
+    "text": "公民館のような人々の身近な存在、生活の一部になりうるような空間を提供する。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "衛生面で「安全」「清潔」であること。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMX3",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4034000.0,
@@ -74,5 +125,31 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "229.5%",
+     "avg": "33.5%",
+     "pos": 97,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

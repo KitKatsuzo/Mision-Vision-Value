@@ -28,23 +28,31 @@
     "text": "幸せを、後世に。",
     "kind": "ミッション",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
     "text": "日本を変革する矢",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "産業DXカンパニー",
+    "kind": "その他",
+    "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XV5Y",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6055000.0,
@@ -83,34 +91,9 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "3.7年",
-     "avg": "6.3年",
-     "pos": 21,
-     "n": 598,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "606万円",
-     "avg": "655万円",
-     "pos": 32,
-     "n": 596,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "challenge": {
    "v": "match",

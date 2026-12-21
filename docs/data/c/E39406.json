@@ -28,22 +28,25 @@
    {
     "text": "事業家創発",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "世界的視野を持った事業家たちが差別化された事業を通じて社会の進化に貢献する",
     "kind": "経営理念",
     "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHBL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5310000.0,
@@ -82,6 +85,23 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "39.5%",
+     "avg": "42.4%",
+     "pos": 48,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

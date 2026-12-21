@@ -28,20 +28,62 @@
    {
     "text": "人間の閃きが生み出し、人間の手が創り出す輝きを、世界へ。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "HUMAN MADE",
+    "text": "人生に、ココロ弾ける瞬間を",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "SENSIBILITY",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "好奇心をみなぎらせ、全方位にアンテナを張りながら感性を磨き、経験値を高め、みずからをアップデートし続ける。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "ブレない軸を持ち、振る舞いや言動が洗練",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "最後の最後まで決してあきらめず、もうひと手間をかけることで、あらゆるものは輝きだすことを私たちは知っている。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "とことん楽しみ、徹底的にやり抜く。そのマインドを世界へ示そう。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y17X",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6198000.0,
@@ -79,5 +121,35 @@
    "avg": 33.5
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "340.8%",
+     "avg": "33.5%",
+     "pos": 99,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

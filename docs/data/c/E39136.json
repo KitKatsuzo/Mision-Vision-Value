@@ -26,26 +26,39 @@
  "mvv": {
   "words": [
    {
+    "text": "人を大切にするココロのこもったサービスを提供すること",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "最先端技術による創造的なソリューションサービスを提供すること",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "事業の安定化に向けた基盤構築を提供すること",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
     "text": "信頼はすべての礎なり",
     "kind": "行動指針",
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "人（人材）を大切にする",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSJ5",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5651000.0,
@@ -84,13 +97,55 @@
   }
  },
  "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.7年",
+     "avg": "6.3年",
+     "pos": 63,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "565万円",
+     "avg": "655万円",
+     "pos": 22,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "45.8%",
+     "avg": "45%",
+     "pos": 51,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

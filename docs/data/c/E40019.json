@@ -28,39 +28,56 @@
    {
     "text": "水のインパクトカンパニー",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "水の統合インフラマネジメントの担い手",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "価値軸・企業制度・企業文化",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "実行能力",
-    "kind": "ミッション",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
     "text": "潤いのある持続可能な社会の実現",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "水に関する社会問題の解決を通じて経済的成長を実現する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "技術への自負",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "風通しが良く自由闊達",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "個を尊重",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTPW",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8773415.0,
@@ -99,13 +116,55 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "15.7%",
+     "avg": "42.4%",
+     "pos": 26,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "4.4%",
+     "avg": "18.8%",
+     "pos": 7,
+     "n": 447,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "95.2%",
+     "avg": "75%",
+     "pos": 69,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

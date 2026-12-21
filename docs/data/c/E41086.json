@@ -27,20 +27,41 @@
    {
     "text": "テクノロジーで建設業界をアップデートする。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "After Us",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "誰よりも一歩先に。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    },
    {
     "text": "スモールビジネスを前進させるブレークスルーカンパニー。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHL0",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5101632.0,
@@ -71,5 +92,31 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "132.8%",
+     "avg": "45%",
+     "pos": 81,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

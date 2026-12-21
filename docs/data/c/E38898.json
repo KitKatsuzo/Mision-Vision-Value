@@ -33,34 +33,34 @@
     ]
    },
    {
-    "text": "Good Communication, Good Partner",
+    "text": "価値ある人財へ",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow",
+     "care"
+    ]
    },
    {
-    "text": "お客さまの信頼第一",
+    "text": "きっちり 『ルール』、しっかり 『マナー』",
     "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "包む＝パッケージング",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "価値ある人財へ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "Good Communication, Good Partner",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z33V",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5303000.0,
@@ -102,6 +102,39 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "21.3年",
+     "avg": "14.2年",
+     "pos": 98,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "530万円",
+     "avg": "573万円",
+     "pos": 34,
+     "n": 109,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 0
+    }
+   ]
   }
  }
 }

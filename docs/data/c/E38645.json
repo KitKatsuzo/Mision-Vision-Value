@@ -26,12 +26,15 @@
   "words": [
    {
     "text": "永遠に伸びる会社",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
     "text": "社員一人ひとりが幸せになれる会社",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
      "care",
      "diverse"
@@ -45,30 +48,20 @@
     ]
    },
    {
-    "text": "四つの心",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "情報を通じて、お客様や社会に貢献する",
     "kind": "ミッション",
     "themes": [
      "society",
      "sincere"
     ]
-   },
-   {
-    "text": "仕事を通じて自己啓発し、人格向上を図ろう",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC6U",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5745000.0,
@@ -100,6 +93,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "44.5%",
+     "avg": "45%",
+     "pos": 49,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "mixed",
    "facts": [

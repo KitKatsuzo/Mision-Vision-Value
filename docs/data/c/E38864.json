@@ -26,15 +26,17 @@
    {
     "text": "また来たい、日本",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZNOW",
   "end": "2026-09-30"
  },
- "updated": "2026-12-14",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5700000.0,
@@ -58,5 +60,10 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -27,38 +27,36 @@
   "words": [
    {
     "text": "ミッション（存在意義）・ビジョン（目指す姿）・バリュー（価値観）",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "新しい生活を生み出す会社。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "ありえないを、やり遂げる。",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "社会に対する重要度",
-    "kind": "ミッション",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
-    "text": "（目指す姿）",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "（流通取引総額）",
-    "kind": "バリュー",
+    "text": "Mission、Vision、Value",
+    "kind": "その他",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ6W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7390000.0,
@@ -100,6 +98,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "86%",
+     "avg": "45%",
+     "pos": 69,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

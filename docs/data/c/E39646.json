@@ -24,6 +24,13 @@
  "mvv": {
   "words": [
    {
+    "text": "社会課題を解決し、人の願いを叶える",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "医療・福祉事業のより良い未来に貢献する",
     "kind": "ミッション",
     "themes": [
@@ -36,14 +43,36 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "世界のより良い未来に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様、投資家、私たち、そして社会",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "四方良し",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YZ57",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5553000.0,
@@ -70,6 +99,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

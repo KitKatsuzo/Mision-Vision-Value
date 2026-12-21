@@ -27,33 +27,53 @@
   "words": [
    {
     "text": "新たなフィットネス文化の創造で世界を変えていく",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "FIT YOUR STYLE",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "FIT-EASYでは安心安全で楽しくご利用いただけるトレーニング環境を提供し、皆様の生活の一部となれる、世界一のアミュー",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "society"
+    ]
+   },
+   {
+    "text": "日本の健康を守る",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "優れた人材を採用し、育成する",
+    "kind": "その他",
+    "themes": [
+     "grow"
     ]
    },
    {
     "text": "企業に勤めるひとの健康・安全に寄与する",
-    "kind": "ミッション",
+    "kind": "その他",
     "themes": [
-     "care",
-     "sincere"
-    ]
-   },
-   {
-    "text": "ａ．日本の健康を守る",
-    "kind": "ミッション",
-    "themes": [
+     "society",
      "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHWN",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5680326.0,
@@ -109,6 +129,14 @@
     }
    ]
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -137,10 +165,6 @@
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

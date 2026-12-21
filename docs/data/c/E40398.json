@@ -29,8 +29,8 @@
     "text": "健康に前向きな社会を創り、人類のポテンシャルを引き出す。",
     "kind": "ミッション",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
@@ -39,22 +39,24 @@
     "themes": []
    },
    {
-    "text": "TENTIAL",
-    "kind": "ビジョン",
+    "text": "人生は、休むことと、進むことでできている。",
+    "kind": "その他",
     "themes": []
    },
    {
     "text": "みんなのコンディションがいいと、世界はどこまでだっていける。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZK9W",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7627000.0,
@@ -93,38 +95,26 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "1.8年",
-     "avg": "10.9年",
-     "pos": 1,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-08-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "763万円",
-     "avg": "546万円",
-     "pos": 90,
-     "n": 312,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1533.4%",
+     "avg": "33.5%",
+     "pos": 100,
+     "n": 313,
      "src": "有価証券報告書",
      "at": "2026-08-31",
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

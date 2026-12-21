@@ -23,22 +23,59 @@
  "mvv": {
   "words": [
    {
+    "text": "Be a player.～教育の「意欲」の機会均等をあまねく達成し、前向きなひとをたくさんつくる企業～",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
     "text": "教えたいと教わりたいをていねいに紡ぐ",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "熱心に教える姿勢（teach it）",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "素直に教わる姿勢（learn it）",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "知見を磨く姿勢（study it）",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
     "text": "さらに、もっとおもしろいことはできないかを考える前向きな姿勢（and play it all）",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YSR5",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4590000.0,
@@ -62,5 +99,35 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26%",
+     "avg": "45%",
+     "pos": 32,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 0
+    }
+   ]
+  }
+ }
 }

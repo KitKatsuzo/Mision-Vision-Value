@@ -24,17 +24,24 @@
     "text": "医療イノベーションを実現し、医療分野での社会貢献を果たします",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "再生医療および創薬の研究開発を踏まえ、一刻も早く、患者様に有効な医薬品を提供すること",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSVP",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 9091000.0,
@@ -52,12 +59,12 @@
   }
  },
  "check": {
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

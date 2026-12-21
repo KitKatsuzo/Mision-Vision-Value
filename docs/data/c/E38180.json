@@ -26,27 +26,57 @@
  "mvv": {
   "words": [
    {
+    "text": "さあ、自由に生きよう。働きがいをすべての人へ",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
     "text": "ひとりひとりが輝く、ジョブマーケットを創る。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "diverse"
+    ]
    },
    {
-    "text": "OpenWork",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "Action Style",
+    "text": "Act for All",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
+    "text": "Be Honest",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Create the Next",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Direct Yourself",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTDI",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7346000.0,
@@ -84,5 +114,97 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.9年",
+     "avg": "6.3年",
+     "pos": 9,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "735万円",
+     "avg": "655万円",
+     "pos": 71,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "22.8%",
+     "avg": "14.3%",
+     "pos": 74,
+     "n": 429,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.7%",
+     "pos": 79,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "203%",
+     "avg": "45%",
+     "pos": 89,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

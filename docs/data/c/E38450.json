@@ -23,13 +23,29 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "もっと多くのビジネスパーソンが世界で活躍するために",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "英語を話すことではなく、英語で仕事をすること。",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XUK8",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4575643.0,
@@ -60,5 +76,14 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

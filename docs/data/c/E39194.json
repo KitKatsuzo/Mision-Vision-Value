@@ -29,23 +29,25 @@
     "text": "お客様の飛躍的な労働生産性向上を目指す",
     "kind": "パーパス",
     "themes": [
-     "sincere"
+     "sincere",
+     "society"
     ]
    },
    {
     "text": "オペレーションからの解放と創造的業務への後押し",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "challenge",
+     "speed"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL5B",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6506000.0,
@@ -88,6 +90,10 @@
    "v": "hard",
    "facts": []
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -104,6 +110,10 @@
      "good": 1
     }
    ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

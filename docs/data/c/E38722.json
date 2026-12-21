@@ -26,26 +26,57 @@
   "words": [
    {
     "text": "世界一、ヒトを惹きつける会社を創る。",
-    "kind": "バリュー",
-    "themes": []
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "ヒトに寄り添うデジタルを、みんなの手元に。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "頼られる存在になろう。",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "プロフェッショナルであること",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人の和を大切にすること",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "当事者意識を持つこと",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3K6",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5747000.0,
@@ -76,5 +107,64 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "61.4%",
+     "avg": "45%",
+     "pos": 60,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "3.9年",
+     "avg": "6.3年",
+     "pos": 23,
+     "n": 598,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "575万円",
+     "avg": "655万円",
+     "pos": 25,
+     "n": 596,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -26,25 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "良い仕事",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "未来品質の創造",
+    "text": "分析・信頼性評価・微細加工の技術を磨き、表面処理・実装の研究開発を推進し、パワー半導体・先端半導体・電子の分野でブランド",
     "kind": "経営理念",
     "themes": [
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "Pride in Work",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "良い仕事",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "未来品質の創造",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3AF",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5516180.0,
@@ -102,6 +118,10 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

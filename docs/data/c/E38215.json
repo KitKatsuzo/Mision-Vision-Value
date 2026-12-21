@@ -29,8 +29,8 @@
     "text": "ヒトと医療をつないで健康な社会を創る",
     "kind": "ミッション",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -39,26 +39,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "GENOVAカルチャー",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "チームドリブン(Team Driven)",
-    "kind": "行動指針",
-    "themes": [
-     "team"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFQH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5269000.0,
@@ -97,40 +85,11 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "3.6年",
-     "avg": "6.5年",
-     "pos": 17,
-     "n": 551,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "527万円",
-     "avg": "588万円",
-     "pos": 30,
-     "n": 548,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

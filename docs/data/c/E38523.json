@@ -28,29 +28,39 @@
    {
     "text": "The TECNISCO WAY",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "高度なクロスエッジ®Technologyへの継続的なチャレンジによって人びとの喜びの実現の一助となる",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
-    "text": "高度なクロスエッジ®Technologyへの継続的なチャレンジによって人々の喜びの実現の一助になる",
-    "kind": "ミッション",
+    "text": "いつの時代にも人びとから「次も」期待される存在となる",
+    "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "society"
+    ]
+   },
+   {
+    "text": "誠実な企業として生きる 独創の企業として生きる",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3YV",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4934550.0,
@@ -89,6 +99,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -105,6 +119,10 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

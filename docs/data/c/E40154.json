@@ -39,25 +39,49 @@
     ]
    },
    {
-    "text": "360°フルサービス",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "未来イノベーションCOMPANY",
-    "kind": "ビジョン",
+    "kind": "ミッション",
     "themes": [
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "人に投資する会社",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "日本で一番勉強する会社",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "顧客第一主義",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "OneMIC",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YFMQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5877000.0,
@@ -115,6 +139,47 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6.8年",
+     "avg": "6.5年",
+     "pos": 53,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "588万円",
+     "avg": "588万円",
+     "pos": 50,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

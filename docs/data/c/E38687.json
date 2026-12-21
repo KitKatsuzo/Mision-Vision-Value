@@ -28,16 +28,24 @@
     "text": "すべてのヒト・モノ・コト・地域が輝く世界をつくる",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "diverse"
+    ]
+   },
+   {
+    "text": "ヒト・モノ・コト・地域のまだ見ぬ価値を共創し、その価値を最大化させる",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z2G0",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6065465.0,
@@ -72,6 +80,40 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "25%",
+     "avg": "18.8%",
+     "pos": 66,
+     "n": 447,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "111.9%",
+     "avg": "42.4%",
+     "pos": 80,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -24,29 +24,28 @@
  "mvv": {
   "words": [
    {
-    "text": "瞬く間に時間が過ぎた",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
     "text": "子どもの夢中を育て、応援する",
     "kind": "ミッション",
     "themes": [
-     "grow"
+     "grow",
+     "society"
     ]
    },
    {
-    "text": "なりたい",
+    "text": "アジアの子どもたちの『なりたい』を育てるNo.1社会体験プラットフォームになる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "grow",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XTN4",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5661000.0,
@@ -72,6 +71,10 @@
  },
  "check": {
   "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

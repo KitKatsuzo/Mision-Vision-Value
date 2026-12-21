@@ -26,32 +26,40 @@
  "mvv": {
   "words": [
    {
-    "text": "終わりの”L”をなくす",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "あたたかい革命",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "世の中から卒業をなくす",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "すべての人が学び続けられる世界をつくる",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "あたたかい革命が起こり続ける社会を残す",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Laboratory #105",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCX0",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6510000.0,
@@ -89,5 +97,27 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "243.5%",
+     "avg": "42.4%",
+     "pos": 94,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

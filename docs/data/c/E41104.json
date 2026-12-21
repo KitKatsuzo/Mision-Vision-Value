@@ -28,16 +28,22 @@
    {
     "text": "世界をデザインする",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "カッコいい会社を増やす",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
-    "text": "世の中にまだない新しい価値を提供する",
-    "kind": "ミッション",
+    "text": "しつこい",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
@@ -48,12 +54,12 @@
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y1HV",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6893000.0,
@@ -108,6 +114,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

@@ -32,39 +32,64 @@
     "text": "地域のお住まいのすべての方が、健康に毎日を楽しめる世界（ブルーゾーン）を実現する",
     "kind": "ミッション",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
-    "text": "笑顔と感動のあるお店",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "地域の共通資本（コモンズ）になる存在",
+    "text": "地域の共通資本となる",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "おかげさま",
-    "kind": "ビジョン",
+    "text": "豊かで楽しく健康的な食生活提案型スーパーマーケット",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "チェーンとしての個店経営",
+    "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "進化する",
-    "kind": "バリュー",
+    "text": "全員参加の商売",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "徹底した現場主義",
+    "kind": "行動指針",
     "themes": []
+   },
+   {
+    "text": "笑顔と感動のあるお店",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "おかげさま、自分事、こだわる、楽しむ、進化する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YC3L",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8059000.0,
@@ -96,36 +121,23 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "7.3年",
-     "avg": "10.9年",
-     "pos": 26,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "806万円",
-     "avg": "546万円",
-     "pos": 93,
-     "n": 312,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

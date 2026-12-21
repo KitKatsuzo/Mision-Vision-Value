@@ -26,32 +26,65 @@
  "mvv": {
   "words": [
    {
-    "text": "Joint Initiativeサービス",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "Be a“Growth”Infrastructure",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    },
    {
-    "text": "コンサルタント人員数",
-    "kind": "経営理念",
-    "themes": []
+    "text": "成長の核となり、世界を進化で満たす存在であり続けます",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "Passion for Winning“勝たせるコンサル”",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    },
    {
     "text": "全世界のコンサルタントをAIエージェント化する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "Be a “Growth” Infrastructure",
-    "kind": "パーパス",
-    "themes": []
+    "text": "Enjoy Working",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Value Creator",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "People Developer",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYQX",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 15986000.0,
@@ -89,5 +122,39 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "2658%",
+     "avg": "42.4%",
+     "pos": 100,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

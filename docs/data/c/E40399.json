@@ -27,6 +27,7 @@
     "text": "未来のインフラを創出し、HRの歴史を塗り替える",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    },
@@ -34,17 +35,61 @@
     "text": "人と組織のポテンシャルを解放する社会の創造",
     "kind": "パーパス",
     "themes": [
-     "challenge",
+     "grow",
      "society"
+    ]
+   },
+   {
+    "text": "User First顧客価値の創造",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Bold mistake果敢な失敗をしよう",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "Be Columbusコロンブスの卵であろう",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Ownershipオーナーシップを持とう",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "Gale疾さで勝とう",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "Professionalismプロフェッショナルであれ",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGDN",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5781000.0,
@@ -69,10 +114,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -89,6 +130,26 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

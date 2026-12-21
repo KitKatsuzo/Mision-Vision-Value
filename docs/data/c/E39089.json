@@ -26,17 +26,17 @@
     "text": "従業員満足度と顧客満足度を高めて日本と世界をより良くする会社を創る",
     "kind": "経営理念",
     "themes": [
-     "care",
+     "society",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y7MG",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6160000.0,
@@ -61,34 +61,9 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "4.4年",
-     "avg": "6.5年",
-     "pos": 29,
-     "n": 551,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "616万円",
-     "avg": "588万円",
-     "pos": 57,
-     "n": 548,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": 0
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

@@ -23,25 +23,45 @@
    {
     "text": "真にユーザーサイドに立った新しいフィナンシャルサービスを作る",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "テクノロジーと分析の力でユーザーにパワーを",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Enjoy",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Big Try",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "Professional",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3J0",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "growth": {
    "value": 885.9,
@@ -51,5 +71,35 @@
    "avg": 27.1
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "885.9%",
+     "avg": "27.1%",
+     "pos": 100,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

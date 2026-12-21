@@ -24,14 +24,51 @@
  "mvv": {
   "words": [
    {
-    "text": "世界中の欲しいに応える、世界中に想いも届ける",
+    "text": "世界中のワクワクを当たり前に",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界中の欲しいに応える、世界中に想いも届ける",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "海外カスタマーとECサイトを気持ちよく繋ぐ",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "境界（ボーダー）を超える",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "変化を一緒に楽しむ",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "リスペクトする、感謝する",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "責任感、主体性をもって動く",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "挑戦した失敗と学びを称える",
@@ -42,12 +79,12 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYUS",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6042000.0,
@@ -72,6 +109,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -88,6 +129,10 @@
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "grow": {
    "v": "none",

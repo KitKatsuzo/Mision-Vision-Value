@@ -25,19 +25,58 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちが目指す姿 つながり、超えて、未来をつくる。",
+    "text": "つながり、超えて、未来をつくる。",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "地域の幸せが、自分たちの幸せ。",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "リーダーと信念を、若者と夢を、分かち合う。",
+    "kind": "バリュー",
+    "themes": [
+     "speed",
+     "grow"
+    ]
+   },
+   {
+    "text": "誠を尽くし、調和を保ち、相手を思いやる。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "貪欲に、怠けず、一生懸命に。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "語り合い、団結し、やりきる。",
+    "kind": "バリュー",
+    "themes": [
+     "team"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z4H9",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6434848.0,
@@ -71,6 +110,68 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "16.6%",
+     "avg": "27.6%",
+     "pos": 28,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "1.4年",
+     "avg": "15.6年",
+     "pos": 0,
+     "n": 148,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "643万円",
+     "avg": "812万円",
+     "pos": 18,
+     "n": 147,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

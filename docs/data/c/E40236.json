@@ -26,22 +26,35 @@
  "mvv": {
   "words": [
    {
-    "text": "BE THE SUN（世界に明るく大きなインパクトを与える存在になる)",
+    "text": "BE THE SUN",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "世界に明るく大きなインパクトを与える存在になる",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "世界を照らす発明を続ける",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH46",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6417000.0,
@@ -79,5 +92,27 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "169.4%",
+     "avg": "45%",
+     "pos": 87,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

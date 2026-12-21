@@ -26,19 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "スマートに働き、よく学び、よく遊び、夢や理想に近づく",
+    "text": "私たちは、『スマートに働き、よく学び、よく遊び、夢や理想に近づく』という考えを基にした働き方を通じて、全てのステークホル",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "スマートに働く",
+    "kind": "経営理念",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "よく学ぶ",
     "kind": "経営理念",
     "themes": [
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT6D",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5381614.0,
@@ -77,8 +92,16 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

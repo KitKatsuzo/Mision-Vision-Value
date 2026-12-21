@@ -26,16 +26,17 @@
     "text": "デジタル社会のインフラとして高精度位置情報基盤をグローバルに構築し、自動運転をはじめとする新しい未来を拓く",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YITF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 9128000.0,
@@ -63,6 +64,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "846.1%",
+     "avg": "45%",
+     "pos": 98,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

@@ -25,20 +25,17 @@
    {
     "text": "都市と地方をかきまぜる",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "生産者と消費者との分断の解消",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU04",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5421000.0,
@@ -62,5 +59,10 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

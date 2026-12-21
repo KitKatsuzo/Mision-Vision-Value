@@ -26,29 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "創業の精神",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "New Business Contractor",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "未来の産業振興・発展を支える企業グループ",
+    "text": "未来の産業振興・発展を支える「なくてはならない企業」であり続けること",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "未来のConstruction をつくる「New Business Contractor」への変革",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "未来を革新するStory",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "革新と挑戦の精神を持ち、自ら学び続ける姿勢",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIL8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8929211.0,
@@ -88,6 +100,27 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "0.7%",
+     "avg": "27.6%",
+     "pos": 10,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

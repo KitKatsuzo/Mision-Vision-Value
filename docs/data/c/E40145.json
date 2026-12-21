@@ -36,14 +36,38 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "早く！速く！捷く！",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "Edutainmentの実現",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "Customer is Boss",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "倹約のカルチャー",
+    "kind": "行動指針",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YI71",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4273000.0,
@@ -70,6 +94,14 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

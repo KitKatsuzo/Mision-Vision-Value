@@ -26,20 +26,54 @@
    {
     "text": "移動の進化を後押しする",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
    },
    {
     "text": "グローバルで最も利用されるモビリティデータプラットフォームになる",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会をより良くすることに取り組む",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客の期待以上の価値を提供する",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "チームとしての成果にコミットする",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "周囲の人が Values を体現するのをサポート",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XC5Q",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6969000.0,
@@ -63,5 +97,39 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "247.8%",
+     "avg": "45%",
+     "pos": 93,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

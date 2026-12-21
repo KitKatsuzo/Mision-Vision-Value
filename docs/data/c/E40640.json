@@ -24,22 +24,46 @@
  "mvv": {
   "words": [
    {
-    "text": "Boys,Be Beautiful!",
+    "text": "LIPPS philosophy",
     "kind": "経営理念",
     "themes": []
    },
    {
-    "text": "LIPPS Brand Book",
-    "kind": "パーパス",
-    "themes": []
+    "text": "すべての人はカッコいい",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちのミッションは、磨き上げた技術と感性で、その背中を押すことだと。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Boys,Be Beautiful!",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "ありのままの自分を楽しみ、センス良く、自由に、幸福に生きることは、なによりも美しい！",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJGN",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6279000.0,
@@ -63,5 +87,14 @@
    "avg": 18.2
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

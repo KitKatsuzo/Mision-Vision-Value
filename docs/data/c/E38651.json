@@ -28,30 +28,41 @@
    {
     "text": "リモートワークを当たり前にする",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
    },
    {
     "text": "創り変える。働くの全てを。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "自然体で合理的な世界",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
    },
    {
-    "text": "CASTER BIZ",
-    "kind": "ミッション",
-    "themes": []
+    "text": "AI FIRST",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZDCW",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 3954000.0,
@@ -89,5 +100,60 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "33.4%",
+     "avg": "42.4%",
+     "pos": 43,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "69.8%",
+     "avg": "18.8%",
+     "pos": 97,
+     "n": 447,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "80%",
+     "avg": "75%",
+     "pos": 56,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

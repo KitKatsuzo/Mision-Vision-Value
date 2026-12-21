@@ -29,26 +29,32 @@
   "words": [
    {
     "text": "明日を織りなす、決断のパートナー",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "無数の選択肢から、より良い決断に導く",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "専門家のノウハウを新たな次元へ再構築する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZNOS",
   "end": "2026-09-30"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6323000.0,
@@ -72,5 +78,27 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "715.5%",
+     "avg": "42.4%",
+     "pos": 98,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

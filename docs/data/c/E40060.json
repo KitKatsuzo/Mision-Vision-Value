@@ -25,17 +25,64 @@
  "mvv": {
   "words": [
    {
+    "text": "Unlock “X” Dimensions",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "異なる次元を融合し、豊かな未来を創造する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "Terra Way",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Center Pin ＆ Speed",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "Ownership & Grit",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "Inspire & Inspired",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "grow"
+    ]
+   },
+   {
+    "text": "Challenge as Global NO.1",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XY8O",
   "end": "2026-01-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4972000.0,
@@ -73,5 +120,39 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "237.9%",
+     "avg": "45%",
+     "pos": 92,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-01-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -24,6 +24,13 @@
  "mvv": {
   "words": [
    {
+    "text": "自由とは選択肢であり、選択肢が多いことは幸せに繋がる",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
     "text": "新しい自由を創造する会社",
     "kind": "ミッション",
     "themes": [
@@ -31,22 +38,32 @@
     ]
    },
    {
-    "text": "今までにない選択肢",
+    "text": "世界中の人々に今までにない選択肢をもたらす",
     "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "３つのバリュー",
+    "kind": "バリュー",
     "themes": []
    },
    {
-    "text": "D2Cブランド事業",
-    "kind": "バリュー",
-    "themes": []
+    "text": "従業員の行動基準",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGSY",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 16020000.0,
@@ -71,6 +88,10 @@
   }
  },
  "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -80,6 +101,43 @@
      "item": "growth",
      "val": "1725.8%",
      "avg": "18.2%",
+     "pos": 100,
+     "n": 199,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.9年",
+     "avg": "16年",
+     "pos": 1,
+     "n": 199,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,602万円",
+     "avg": "716万円",
      "pos": 100,
      "n": 199,
      "src": "有価証券報告書",

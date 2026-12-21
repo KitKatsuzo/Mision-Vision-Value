@@ -27,16 +27,39 @@
     "text": "思いやりの技術で笑顔あふれる日々を未来へ繋ぐ",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "正々堂々",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境変化への柔軟な対応と自らの変化",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "コミュニケーション溢れる職場",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCGP",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5447000.0,
@@ -64,6 +87,60 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "62.8%",
+     "avg": "42.4%",
+     "pos": 63,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "5年",
+     "avg": "6.5年",
+     "pos": 34,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "545万円",
+     "avg": "588万円",
+     "pos": 36,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 0
+    }
+   ]
   }
  }
 }

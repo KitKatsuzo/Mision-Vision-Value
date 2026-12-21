@@ -26,9 +26,45 @@
  "mvv": {
   "words": [
    {
+    "text": "私たちアズパートナーズは、『世代を超えた暮らし提案型企業』として、あらゆる世代の方々の幸せを追求し、私たちに関わる全ての",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "精神的なサポート",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安心・安全な暮らし",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "快適な住空間の提供",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "ご自分らしい生活",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
     "text": "思いやり",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "謙虚かつ誠実",
@@ -36,46 +72,14 @@
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "人の笑顔をつくる",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "自ら考え行動する",
-    "kind": "行動指針",
-    "themes": [
-     "speed"
-    ]
-   },
-   {
-    "text": "世代を超えた暮らし提案型企業",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "従業員育成とキャリアパス",
-    "kind": "ミッション",
-    "themes": [
-     "grow",
-     "care"
-    ]
-   },
-   {
-    "text": "提案人材",
-    "kind": "ビジョン",
-    "themes": [
-     "grow"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIQV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4556000.0,
@@ -114,44 +118,40 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "speed": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
-   "v": "gap",
+  "diverse": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "4.2年",
-     "avg": "6.5年",
-     "pos": 27,
-     "n": 551,
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "35.6%",
+     "avg": "18.8%",
+     "pos": 82,
+     "n": 447,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": -1
+     "good": 1
     },
     {
      "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "456万円",
-     "avg": "588万円",
-     "pos": 14,
-     "n": 548,
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "92.3%",
+     "avg": "75%",
+     "pos": 66,
+     "n": 411,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": -1
+     "good": 1
     }
    ]
   }

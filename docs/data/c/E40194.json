@@ -24,22 +24,26 @@
  "mvv": {
   "words": [
    {
-    "text": "感動に出会う空間",
-    "kind": "パーパス",
-    "themes": []
+    "text": "住環境におけるあらゆるニーズに応え、人々の暮らしを充実させる企業。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "安らぎ続く暮らし",
-    "kind": "パーパス",
-    "themes": []
+    "text": "公益思考",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y55S",
   "end": "2026-02-20"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4238000.0,
@@ -63,5 +67,14 @@
    "avg": 27.6
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

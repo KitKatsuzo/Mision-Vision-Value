@@ -26,20 +26,24 @@
    {
     "text": "自由と責任",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
    },
    {
     "text": "デジタル領域のNo.1マーケティングパートナー",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHLO",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5831000.0,
@@ -63,5 +67,27 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-70.4%",
+     "avg": "42.4%",
+     "pos": 1,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  }
+ }
 }

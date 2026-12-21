@@ -26,10 +26,18 @@
  "mvv": {
   "words": [
    {
-    "text": "ひとりひとりの輝きが明日の未来を開ける",
+    "text": "全従業員の物心両面の幸福を追求すると同時に、人類、社会の進歩発展に貢献すること",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "ひとりひとりの輝きが明日の未来を開ける",
+    "kind": "その他",
+    "themes": [
+     "grow"
     ]
    },
    {
@@ -38,19 +46,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "ASUA QUALITY",
-    "kind": "行動指針",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z433",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5183112.0,
@@ -90,6 +93,39 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "8.6年",
+     "avg": "6.5年",
+     "pos": 65,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "518万円",
+     "avg": "588万円",
+     "pos": 28,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

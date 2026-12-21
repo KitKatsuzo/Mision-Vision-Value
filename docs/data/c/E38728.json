@@ -25,19 +25,20 @@
  "mvv": {
   "words": [
    {
-    "text": "プロ人材",
+    "text": "深刻化するプロ人材の枯渇を解決し、日本を「課題解決先進国」にする。",
     "kind": "ミッション",
     "themes": [
-     "grow"
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XGYG",
   "end": "2025-10-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 8395000.0,
@@ -69,9 +70,26 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "99.2%",
+     "avg": "42.4%",
+     "pos": 78,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-10-31",
+     "good": 1
+    }
+   ]
   }
  }
 }

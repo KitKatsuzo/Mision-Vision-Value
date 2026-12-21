@@ -29,7 +29,8 @@
     "text": "ユニークであれ。革新的であれ。",
     "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "sincere"
     ]
    },
    {
@@ -38,19 +39,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "行動理念",
-    "kind": "経営理念",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKIG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4307495.0,
@@ -105,6 +101,10 @@
      "good": 0
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "society": {
    "v": "none",

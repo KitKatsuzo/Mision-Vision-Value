@@ -24,13 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "ともに考え、ともに解決すること",
+    "kind": "ミッション",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3SN",
   "end": "2026-06-30"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5534000.0,
@@ -68,5 +76,10 @@
    "avg": 27.1
   }
  },
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

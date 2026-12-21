@@ -29,24 +29,20 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様の利益創出に最善を尽くす～Doing Our Best On Your Behalf～",
-    "kind": "経営理念",
+    "text": "保険の「あんしん」は人で完成する。",
+    "kind": "その他",
     "themes": [
-     "sincere"
+     "sincere",
+     "society"
     ]
-   },
-   {
-    "text": "あんしん",
-    "kind": "ミッション",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XU0T",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6625714.0,
@@ -80,6 +76,10 @@
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

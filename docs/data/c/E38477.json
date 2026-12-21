@@ -28,16 +28,17 @@
     "text": "多様性を活かし、テクノロジーで世界を変える",
     "kind": "ミッション",
     "themes": [
-     "diverse"
+     "diverse",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XVZN",
   "end": "2025-12-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7115000.0,
@@ -104,6 +105,10 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

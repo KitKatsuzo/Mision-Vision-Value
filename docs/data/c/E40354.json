@@ -28,30 +28,49 @@
    {
     "text": "ヒラメキあふれる世界をつくる",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "あらゆる『人』と『組織』が成長し、可能性がひらかれるプロダクトをつくる",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
    },
    {
     "text": "Self-starter",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "flier business",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "Respect",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
    },
    {
-    "text": "本の要約サービスflier",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "三方良し",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y68H",
   "end": "2026-02-28"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6411000.0,
@@ -89,5 +108,64 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "106.8%",
+     "avg": "45%",
+     "pos": 75,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "47%",
+     "avg": "14.3%",
+     "pos": 97,
+     "n": 429,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "50%",
+     "avg": "85.7%",
+     "pos": 14,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

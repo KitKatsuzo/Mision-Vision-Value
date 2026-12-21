@@ -27,7 +27,7 @@
   "words": [
    {
     "text": "Commerce OS for the Agent Era",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": []
    },
    {
@@ -37,16 +37,39 @@
    },
    {
     "text": "コマースに熱狂を。Love Commerce.",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "IGNITION「いいね。」“好奇心”と“向上心”をエネルギーに走り出します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "SPRINT「たのしもうね。」挑戦と学びを繰り返します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "HIGH FIVE「ありがとね。」互いに手を取り合うことで大きな目標を達成します。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YRYV",
   "end": "2026-04-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6360000.0,
@@ -84,5 +107,31 @@
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "60.4%",
+     "avg": "45%",
+     "pos": 60,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-04-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

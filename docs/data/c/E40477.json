@@ -24,25 +24,28 @@
  "mvv": {
   "words": [
    {
-    "text": "ミライロＩＤ",
-    "kind": "バリュー",
-    "themes": []
+    "text": "バリア（障害）をバリュー（価値）に変える",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "誰もが自らの色を描ける未来、自らの路を歩める未来をつくる",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "society",
-     "speed"
+     "diverse",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XCAD",
   "end": "2025-09-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4959940.0,
@@ -67,12 +70,29 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "114.1%",
+     "avg": "42.4%",
+     "pos": 81,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2025-09-30",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
   },
-  "speed": {
-   "v": "hard",
+  "diverse": {
+   "v": "none",
    "facts": []
   }
  }

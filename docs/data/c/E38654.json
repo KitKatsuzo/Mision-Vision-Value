@@ -31,10 +31,17 @@
   "words": [
    {
     "text": "先進性ある技術を通して、顧客の問題解決と社員の幸せを創造し、社会の未来発展に貢献する",
-    "kind": "バリュー",
+    "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "クラウド技術とデータ・AI活用によって、顧客とともに事業変革すなわちビジネストランスフォーメーションを実現していくこと",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
     ]
    },
    {
@@ -46,30 +53,19 @@
     ]
    },
    {
-    "text": "ＡＲＩグループ普遍的価値観",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "High Quality , High Performer の実現",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "社員の幸せの創造",
-    "kind": "バリュー",
+    "kind": "行動指針",
     "themes": [
-     "challenge",
-     "care"
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJY3",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6294000.0,
@@ -108,6 +104,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -125,36 +129,7 @@
     }
    ]
   },
-  "care": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "4.5年",
-     "avg": "6.3年",
-     "pos": 33,
-     "n": 598,
-     "src": "有価証券報告書",
-     "at": "2026-08-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "629万円",
-     "avg": "655万円",
-     "pos": 41,
-     "n": 596,
-     "src": "有価証券報告書",
-     "at": "2026-08-31",
-     "good": 0
-    }
-   ]
-  },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

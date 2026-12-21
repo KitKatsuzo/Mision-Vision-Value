@@ -32,6 +32,7 @@
     "text": "人を起点に。空間をデジタルに。未来を変える仕組みをつくる。",
     "kind": "ミッション",
     "themes": [
+     "challenge",
      "society"
     ]
    },
@@ -39,31 +40,60 @@
     "text": "価値をつなげば、未来はもっと良くなる。",
     "kind": "ビジョン",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
-    "text": "あたりまえ",
+    "text": "TECHNOLOGY 最先端のテクノロジーを人のために。",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "都市開発の基盤を創る次世代ライフプラットフォーマー",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "ADVANCE 未来を見据える先見力を研ぎ澄ます。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "・TECHNOLOGY 最先端のテクノロジーを人のために。",
+    "text": "SUSTAINABLE サステナブルな世界をめざす。",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "USER FIRST お客様のために、あらゆる活動をする。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "KEEN 少数精鋭で挑み続ける。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "INNOVATION ベンチャーマインドを持って変革する。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZO8J",
   "end": "2026-09-30"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7617443.0,
@@ -95,7 +125,32 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "114.7%",
+     "avg": "44.3%",
+     "pos": 81,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

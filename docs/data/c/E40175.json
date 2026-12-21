@@ -26,22 +26,53 @@
    {
     "text": "Technology Makes Happiness",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "先端技術で豊かな社会を創る",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "最高のバリューを提供し続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "社員第一主義",
     "kind": "ビジョン",
     "themes": [
-     "care"
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "最高のバリュー提供",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "コンプライアンス遵守",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100XNNH",
   "end": "2025-11-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6580000.0,
@@ -66,6 +97,27 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "677.2%",
+     "avg": "23%",
+     "pos": 100,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 1
+    }
+   ]
+  },
   "care": {
    "v": "gap",
    "facts": [
@@ -94,6 +146,14 @@
      "good": 0
     }
    ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -24,13 +24,53 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "世界を変えるソーシャルカンパニー",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "不変の存在意義は、時代合わせた価値を創造する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "大切な価値観は、四方よし 買ってよし・売ってよし・世間よし・仲間よし",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "果たすべき使命は、社会課題をビジネスで解決する",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "目指す未来は、かかわる全ての人がしあわせ",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YF60",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6257000.0,
@@ -68,5 +108,60 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1193.5%",
+     "avg": "42.4%",
+     "pos": 99,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "53.3%",
+     "avg": "18.8%",
+     "pos": 94,
+     "n": 447,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "75%",
+     "pos": 84,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

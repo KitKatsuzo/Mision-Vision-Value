@@ -28,23 +28,13 @@
    {
     "text": "エネルギーの民主化を実現する",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "エネルギー制約のない世界を次世代につなぐ",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "人財の育成",
-    "kind": "バリュー",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "社内環境の整備",
-    "kind": "バリュー",
     "themes": [
      "society"
     ]
@@ -52,7 +42,9 @@
    {
     "text": "エッジに立とう（Be on the edge）",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "遠くへ、ともに（Far together）",
@@ -62,22 +54,20 @@
     ]
    },
    {
-    "text": "差異を創り出す",
+    "text": "青春をあきらめない（Stay gold）",
     "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "互いを高めあう",
-    "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZAEK",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 10924000.0,
@@ -116,16 +106,33 @@
   }
  },
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "487.9%",
+     "avg": "28.6%",
+     "pos": 100,
+     "n": 26,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 1
+    }
+   ]
+  },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

@@ -26,34 +26,48 @@
  "mvv": {
   "words": [
    {
-    "text": "Mission：人と技術を育み、安心できるデジタル社会の未来を支える",
-    "kind": "ビジョン",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
-    "text": "Vision：お客様の長期的パートナーとして選ばれ、安心と成功を届ける企業へ",
+    "text": "人と技術を育み、安心できるデジタル社会の未来を支える",
     "kind": "ミッション",
     "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の長期的パートナーとして選ばれ、安心と成功を届ける企業へ",
+    "kind": "ビジョン",
+    "themes": [
      "sincere"
     ]
    },
    {
-    "text": "産業と技術革新の基盤をつくろう",
-    "kind": "ビジョン",
+    "text": "夢や希望を決して諦めない",
+    "kind": "バリュー",
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "成功は行動から",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "ユーモアをもって笑顔で",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJNJ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 4237000.0,
@@ -92,6 +106,10 @@
   }
  },
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
@@ -116,6 +134,14 @@
      "good": 0
     }
    ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

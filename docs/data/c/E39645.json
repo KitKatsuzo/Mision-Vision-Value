@@ -26,19 +26,41 @@
  "mvv": {
   "words": [
    {
-    "text": "診断技術で、安心な毎日を。",
+    "text": "私たちタウンズは、独自の体外診断用医薬品により、人々の生活に安心と潤いを届けます。",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "技術・知識を集積し、新たな製品の開発、品質改善に取り組み続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "診断技術で、安心な毎日を。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "診断技術とデータ・AIで、社会課題を解決する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3TC",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 7137391.0,
@@ -77,9 +99,26 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "-17.7%",
+     "avg": "25%",
+     "pos": 18,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
   }
  }
 }

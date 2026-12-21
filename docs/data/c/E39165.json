@@ -30,6 +30,13 @@
  "mvv": {
   "words": [
    {
+    "text": "生徒第一主義",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "生徒の成績を上げる指導を通じて社会に貢献します。",
     "kind": "経営理念",
     "themes": [
@@ -37,17 +44,19 @@
     ]
    },
    {
-    "text": "生徒第一主義",
-    "kind": "行動指針",
-    "themes": []
+    "text": "社員第二主義",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYSK",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 6143000.0,
@@ -86,9 +95,42 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "7.3年",
+     "avg": "6.5年",
+     "pos": 57,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "614万円",
+     "avg": "588万円",
+     "pos": 57,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    }
+   ]
   }
  }
 }

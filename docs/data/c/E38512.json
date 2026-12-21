@@ -29,16 +29,32 @@
     "text": "喜びの種をまこう 幸せの種をまこう",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
+   },
+   {
+    "text": "遊休不動産の有効活用",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "24時間365日サービス",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "ソフトとハードを組み合わせたシステムの提供",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3PM",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-20",
  "bench": {
   "salary": {
    "value": 5054150.0,
@@ -77,34 +93,13 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "11.4年",
-     "avg": "6.4年",
-     "pos": 86,
-     "n": 129,
-     "src": "有価証券報告書",
-     "at": "2026-06-30",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "505万円",
-     "avg": "714万円",
-     "pos": 12,
-     "n": 128,
-     "src": "有価証券報告書",
-     "at": "2026-06-30",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }
