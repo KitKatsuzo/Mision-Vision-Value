@@ -6,21 +6,21 @@
  "sec": "4809",
  "jcn": "8010401043696",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XB3E",
-  "submitted": "2025-12-19"
+  "end": "2026-09-30",
+  "doc": "S100ZPC2",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 112.0,
-  "age": 32.8,
+  "employees": 126.0,
+  "age": 32.6,
   "tenure": 6.3,
-  "salary": 6037000.0,
-  "female_mgr": 15.4,
+  "salary": 6145000.0,
+  "female_mgr": 14.8,
   "male_leave": 100.0,
-  "roe": 10.2,
-  "equity_ratio": 42.2,
-  "revenue": 17630000000.0,
-  "growth": 49.9
+  "roe": 10.9,
+  "equity_ratio": 41.8,
+  "revenue": 18874000000.0,
+  "growth": 45.5
  },
  "flags": {},
  "mvv": {
@@ -30,12 +30,12 @@
     "kind": "経営理念",
     "themes": [
      "society",
-     "sincere"
+     "grow"
     ]
    },
    {
     "text": "日本の駐車場不足を解消し、快適なクルマ社会を実現すること",
-    "kind": "ミッション",
+    "kind": "その他",
     "themes": [
      "society"
     ]
@@ -43,16 +43,16 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XB3E",
-  "end": "2025-09-30"
+  "doc": "S100ZPC2",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 6037000.0,
-   "pos": 29,
+   "value": 6145000.0,
+   "pos": 31,
    "n": 128,
-   "top": 71,
+   "top": 69,
    "avg": 7135000.0
   },
   "tenure": {
@@ -63,10 +63,10 @@
    "avg": 6.4
   },
   "female_mgr": {
-   "value": 15.4,
-   "pos": 70,
+   "value": 14.8,
+   "pos": 69,
    "n": 87,
-   "top": 30,
+   "top": 31,
    "avg": 11.8
   },
   "male_leave": {
@@ -74,13 +74,13 @@
    "pos": 79,
    "n": 78,
    "top": 21,
-   "avg": 71.5
+   "avg": 75.0
   },
   "growth": {
-   "value": 49.9,
-   "pos": 53,
+   "value": 45.5,
+   "pos": 51,
    "n": 128,
-   "top": 47,
+   "top": 49,
    "avg": 44.3
   }
  },
@@ -89,8 +89,8 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

@@ -6,27 +6,23 @@
  "sec": "3176",
  "jcn": "2010001017016",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XABQ",
-  "submitted": "2025-12-17"
+  "end": "2026-09-30",
+  "doc": "S100ZPI5",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 323.0,
-  "age": 39.08,
-  "tenure": 8.71,
-  "salary": 10204000.0,
-  "female_mgr": 8.6,
-  "male_leave": 69.2,
-  "roe": 9.3,
-  "equity_ratio": 62.9,
-  "revenue": 132703798000.0,
-  "growth": 49.0
+  "employees": 336.0,
+  "age": 40.1,
+  "tenure": 9.1,
+  "salary": 10286000.0,
+  "female_mgr": 8.9,
+  "male_leave": 38.5,
+  "roe": 10.7,
+  "equity_ratio": 61.2,
+  "revenue": 144590000000.0,
+  "growth": 34.8
  },
- "flags": {
-  "reloc": [
-   "また、総合職・エリア総合職に職種転換意向がある業務職に対しては、職種転換を選択できるよう職種転換基準を設け"
-  ]
- },
+ "flags": {},
  "mvv": {
   "words": [
    {
@@ -34,7 +30,7 @@
     "kind": "ミッション",
     "themes": [
      "society",
-     "sincere"
+     "care"
     ]
    },
    {
@@ -54,44 +50,44 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XABQ",
-  "end": "2025-09-30"
+  "doc": "S100ZPI5",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-11",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 10204000.0,
+   "value": 10286000.0,
    "pos": 94,
    "n": 297,
    "top": 6,
    "avg": 6803772.0
   },
   "tenure": {
-   "value": 8.71,
-   "pos": 15,
+   "value": 9.1,
+   "pos": 17,
    "n": 296,
-   "top": 85,
-   "avg": 13.8
+   "top": 83,
+   "avg": 13.7
   },
   "female_mgr": {
-   "value": 8.6,
-   "pos": 54,
-   "n": 236,
-   "top": 46,
+   "value": 8.9,
+   "pos": 57,
+   "n": 237,
+   "top": 43,
    "avg": 7.6
   },
   "male_leave": {
-   "value": 69.2,
-   "pos": 45,
+   "value": 38.5,
+   "pos": 16,
    "n": 221,
-   "top": 55,
+   "top": 84,
    "avg": 75.0
   },
   "growth": {
-   "value": 49.0,
-   "pos": 79,
+   "value": 34.8,
+   "pos": 65,
    "n": 296,
-   "top": 21,
+   "top": 35,
    "avg": 23.0
   }
  },
@@ -119,9 +115,34 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "9.1年",
+     "avg": "13.7年",
+     "pos": 17,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,029万円",
+     "avg": "680万円",
+     "pos": 94,
+     "n": 297,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
   },
   "challenge": {
    "v": "match",
@@ -130,12 +151,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "49%",
+     "val": "34.8%",
      "avg": "23%",
-     "pos": 79,
+     "pos": 65,
      "n": 296,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     },
     {

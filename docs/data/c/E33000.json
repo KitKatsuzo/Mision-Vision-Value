@@ -6,84 +6,93 @@
  "sec": "3563",
  "jcn": "8120901035199",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBTY",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZP7S",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 333.0,
-  "age": 41.3,
-  "tenure": 3.7,
-  "salary": 8927507.0,
-  "female_mgr": 15.5,
-  "male_leave": 85.7,
-  "roe": 26.9,
-  "equity_ratio": 845.61,
-  "revenue": 429574000000.0,
-  "growth": 78.4
+  "employees": 375.0,
+  "age": 41.0,
+  "tenure": 4.1,
+  "salary": 8200309.0,
+  "female_mgr": 19.2,
+  "male_leave": 120.0,
+  "roe": 31.4,
+  "equity_ratio": 571.54,
+  "revenue": 515334000000.0,
+  "growth": 83.2
  },
  "flags": {},
  "mvv": {
   "words": [
    {
+    "text": "SUSHIといえばSUSHIRO",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界中で最も愛されるすしブランドになる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "変えよう、毎日の美味しさを。広めよう、世界に喜びを。",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBTY",
-  "end": "2025-09-30"
+  "doc": "S100ZP7S",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 8927507.0,
-   "pos": 96,
+   "value": 8200309.0,
+   "pos": 93,
    "n": 312,
-   "top": 4,
-   "avg": 5458901.5
+   "top": 7,
+   "avg": 5470000.0
   },
   "tenure": {
-   "value": 3.7,
-   "pos": 8,
+   "value": 4.1,
+   "pos": 9,
    "n": 312,
-   "top": 92,
+   "top": 91,
    "avg": 10.9
   },
   "female_mgr": {
-   "value": 15.5,
-   "pos": 61,
+   "value": 19.2,
+   "pos": 68,
    "n": 288,
-   "top": 39,
+   "top": 32,
    "avg": 12.5
   },
   "male_leave": {
-   "value": 85.7,
-   "pos": 63,
+   "value": 120.0,
+   "pos": 99,
    "n": 265,
-   "top": 37,
+   "top": 1,
    "avg": 75.0
   },
   "growth": {
-   "value": 78.4,
-   "pos": 78,
+   "value": 83.2,
+   "pos": 79,
    "n": 313,
-   "top": 22,
+   "top": 21,
    "avg": 33.5
   }
  },
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

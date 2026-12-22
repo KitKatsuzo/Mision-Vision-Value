@@ -24,30 +24,19 @@
  "mvv": {
   "words": [
    {
-    "text": "期待を超える提案",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "安全で、働きがいのある職場作り",
-    "kind": "ビジョン",
-    "themes": [
-     "care",
-     "sincere"
-    ]
-   },
-   {
     "text": "たたむにはもったいない中小企業を受け継ぎ、選ばれ続けるモノづくりグループをつくる",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYKB",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
    "value": 5925000.0,
@@ -72,37 +61,8 @@
   }
  },
  "check": {
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "2.7年",
-     "avg": "16.3年",
-     "pos": 0,
-     "n": 88,
-     "src": "有価証券報告書",
-     "at": "2026-05-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "592万円",
-     "avg": "630万円",
-     "pos": 33,
-     "n": 88,
-     "src": "有価証券報告書",
-     "at": "2026-05-31",
-     "good": 0
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

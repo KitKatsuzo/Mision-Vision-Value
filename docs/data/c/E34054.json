@@ -6,21 +6,21 @@
  "sec": "7806",
  "jcn": "6180001051390",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBX1",
-  "submitted": "2025-12-19"
+  "end": "2026-09-30",
+  "doc": "S100ZPIU",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 877.0,
-  "age": 38.0,
-  "tenure": 6.0,
-  "salary": 6813000.0,
-  "female_mgr": 14.6,
-  "male_leave": 46.0,
-  "roe": 16.6,
-  "equity_ratio": 67.8,
-  "revenue": 98810000000.0,
-  "growth": 130.9
+  "employees": 1116.0,
+  "age": 38.3,
+  "tenure": 5.4,
+  "salary": 6822000.0,
+  "female_mgr": 19.2,
+  "male_leave": 81.3,
+  "roe": 19.7,
+  "equity_ratio": 54.8,
+  "revenue": 143560000000.0,
+  "growth": 193.1
  },
  "flags": {},
  "mvv": {
@@ -29,73 +29,77 @@
     "text": "一人ひかる 皆ひかる 何もかもひかる",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
-    "text": "One shines , We shine , All shines",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
-    "text": "VITAL LIFE世界中の人々の 健康で 美しく 生き生きとした人生を実現します。",
+    "text": "VITAL LIFE ～美と健康で世界中の人々を幸せにする～",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "GO VITAL.",
-    "kind": "その他",
+    "text": "光フィロソフィ",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "sincere"
     ]
+   },
+   {
+    "text": "全員経営",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "grow"
+    ]
+   },
+   {
+    "text": "JAPAN BEAUTY",
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBX1",
-  "end": "2025-09-30"
+  "doc": "S100ZPIU",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 6813000.0,
+   "value": 6822000.0,
    "pos": 72,
    "n": 109,
    "top": 28,
    "avg": 5728256.0
   },
   "tenure": {
-   "value": 6.0,
-   "pos": 8,
+   "value": 5.4,
+   "pos": 6,
    "n": 110,
-   "top": 92,
+   "top": 94,
    "avg": 14.2
   },
   "female_mgr": {
-   "value": 14.6,
-   "pos": 71,
+   "value": 19.2,
+   "pos": 85,
    "n": 92,
-   "top": 29,
+   "top": 15,
    "avg": 9.6
   },
   "male_leave": {
-   "value": 46.0,
-   "pos": 7,
+   "value": 81.3,
+   "pos": 51,
    "n": 83,
-   "top": 93,
-   "avg": 81.1
+   "top": 49,
+   "avg": 81.3
   },
   "growth": {
-   "value": 130.9,
-   "pos": 97,
+   "value": 193.1,
+   "pos": 98,
    "n": 110,
-   "top": 3,
+   "top": 2,
    "avg": 17.2
   }
  },
@@ -106,6 +110,14 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

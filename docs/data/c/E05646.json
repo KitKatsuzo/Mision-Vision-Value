@@ -6,27 +6,27 @@
  "sec": "2498",
  "jcn": "5011001048948",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBHA",
-  "submitted": "2025-12-23"
+  "end": "2026-09-30",
+  "doc": "S100ZP6W",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 12.0,
-  "age": 47.6,
-  "tenure": 13.3,
-  "salary": 7068000.0,
-  "female_mgr": 6.7,
-  "male_leave": 77.0,
-  "roe": 14.5,
-  "equity_ratio": 36.4,
-  "revenue": 95365512000.0,
-  "growth": 39.6
+  "employees": 13.0,
+  "age": 48.2,
+  "tenure": 14.5,
+  "salary": 7108000.0,
+  "female_mgr": 5.7,
+  "male_leave": 85.0,
+  "roe": 13.0,
+  "equity_ratio": 38.1,
+  "revenue": 100062615000.0,
+  "growth": 29.4
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "自らが社会を創造する担い手になる",
+    "text": "社会価値創造企業～自らが社会を創造する担い手になる～",
     "kind": "ビジョン",
     "themes": [
      "society",
@@ -39,56 +39,48 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "誰一人取り残さない",
-    "kind": "その他",
-    "themes": [
-     "society",
-     "diverse"
-    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBHA",
-  "end": "2025-09-30"
+  "doc": "S100ZP6W",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 7068000.0,
+   "value": 7108000.0,
    "pos": 78,
    "n": 548,
    "top": 22,
    "avg": 5885000.0
   },
   "tenure": {
-   "value": 13.3,
-   "pos": 89,
+   "value": 14.5,
+   "pos": 92,
    "n": 551,
-   "top": 11,
+   "top": 8,
    "avg": 6.5
   },
   "female_mgr": {
-   "value": 6.7,
-   "pos": 14,
-   "n": 447,
-   "top": 86,
+   "value": 5.7,
+   "pos": 11,
+   "n": 449,
+   "top": 89,
    "avg": 18.8
   },
   "male_leave": {
-   "value": 77.0,
-   "pos": 53,
+   "value": 85.0,
+   "pos": 61,
    "n": 411,
-   "top": 47,
+   "top": 39,
    "avg": 75.0
   },
   "growth": {
-   "value": 39.6,
-   "pos": 49,
+   "value": 29.4,
+   "pos": 40,
    "n": 555,
-   "top": 51,
+   "top": 60,
    "avg": 42.4
   }
  },
@@ -104,41 +96,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "39.6%",
+     "val": "29.4%",
      "avg": "42.4%",
-     "pos": 49,
+     "pos": 40,
      "n": 555,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
-    }
-   ]
-  },
-  "diverse": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "6.7%",
-     "avg": "18.8%",
-     "pos": 14,
-     "n": 447,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "77%",
-     "avg": "75%",
-     "pos": 53,
-     "n": 411,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 0
     }
    ]

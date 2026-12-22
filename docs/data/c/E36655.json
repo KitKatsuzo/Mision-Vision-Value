@@ -6,21 +6,21 @@
  "sec": "7376",
  "jcn": "4120001181633",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XC7N",
-  "submitted": "2025-12-23"
+  "end": "2026-09-30",
+  "doc": "S100ZPJ9",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 242.0,
-  "age": 31.1,
-  "tenure": 4.1,
-  "salary": 3537000.0,
+  "employees": 275.0,
+  "age": 31.2,
+  "tenure": 4.0,
+  "salary": 3548000.0,
   "female_mgr": 28.6,
   "male_leave": 0.0,
-  "roe": -12.2,
-  "equity_ratio": 55.8,
-  "revenue": 1467462000.0,
-  "growth": 30.6
+  "roe": -15.5,
+  "equity_ratio": 68.3,
+  "revenue": 1885441000.0,
+  "growth": 65.0
  },
  "flags": {},
  "mvv": {
@@ -34,39 +34,39 @@
     ]
    },
    {
-    "text": "ヒトが活きるBusiness Creative",
+    "text": "ヒトが活きるBusiness Creativeを",
     "kind": "その他",
     "themes": [
-     "grow",
-     "challenge"
+     "diverse",
+     "grow"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XC7N",
-  "end": "2025-09-30"
+  "doc": "S100ZPJ9",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 3537000.0,
+   "value": 3548000.0,
    "pos": 1,
    "n": 548,
    "top": 99,
    "avg": 5885000.0
   },
   "tenure": {
-   "value": 4.1,
-   "pos": 26,
+   "value": 4.0,
+   "pos": 24,
    "n": 551,
-   "top": 74,
+   "top": 76,
    "avg": 6.5
   },
   "female_mgr": {
    "value": 28.6,
    "pos": 73,
-   "n": 447,
+   "n": 449,
    "top": 27,
    "avg": 18.8
   },
@@ -78,34 +78,63 @@
    "avg": 75.0
   },
   "growth": {
-   "value": 30.6,
-   "pos": 40,
+   "value": 65.0,
+   "pos": 64,
    "n": 555,
-   "top": 60,
+   "top": 36,
    "avg": 42.4
   }
  },
  "check": {
   "challenge": {
-   "v": "avg",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "30.6%",
+     "val": "65%",
      "avg": "42.4%",
-     "pos": 40,
+     "pos": 64,
      "n": 555,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
+     "at": "2026-09-30",
+     "good": 1
     }
    ]
   },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "28.6%",
+     "avg": "18.8%",
+     "pos": 73,
+     "n": 449,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "0%",
+     "avg": "75%",
+     "pos": 3,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    }
+   ]
   },
   "grow": {
    "v": "none",

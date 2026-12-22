@@ -69,27 +69,27 @@
   },
   "growth": {
    "value": 18.1,
-   "pos": 30,
+   "pos": 31,
    "n": 142,
-   "top": 70,
-   "avg": 27.6
+   "top": 69,
+   "avg": 27.0
   }
  },
  "check": {
   "challenge": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "18.1%",
-     "avg": "27.6%",
-     "pos": 30,
+     "avg": "27%",
+     "pos": 31,
      "n": 142,
      "src": "有価証券報告書",
      "at": "2026-06-30",
-     "good": -1
+     "good": 0
     }
    ]
   },

@@ -6,74 +6,86 @@
  "sec": "7839",
  "jcn": "5010501005434",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XC55",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZPFU",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 626.0,
-  "age": 36.9,
-  "tenure": 12.8,
-  "salary": 5506145.0,
-  "female_mgr": 3.1,
-  "male_leave": 73.3,
-  "roe": 20.5,
-  "equity_ratio": 85.1,
-  "revenue": 32363623000.0,
-  "growth": 36.3
+  "employees": 654.0,
+  "age": 36.7,
+  "tenure": 12.3,
+  "salary": 5699982.0,
+  "female_mgr": 6.2,
+  "male_leave": 50.0,
+  "roe": 21.6,
+  "equity_ratio": 84.2,
+  "revenue": 34814875000.0,
+  "growth": 20.2
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "お客様がご希望される製品を、安全基準を満足させながら、機動的に供給することが、企業としての使命であり、存在意義である",
-    "kind": "ミッション",
+    "text": "最高のQuality & Valueを追求し、お客様に安全・快適で楽しい二輪車を始めとするモビリティ生活を提供する",
+    "kind": "経営理念",
     "themes": [
      "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "造形(デザイン)・製品開発",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "品質保証",
+    "kind": "ミッション",
+    "themes": [
      "sincere"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XC55",
-  "end": "2025-09-30"
+  "doc": "S100ZPFU",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-11",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 5506145.0,
-   "pos": 44,
+   "value": 5699982.0,
+   "pos": 49,
    "n": 109,
-   "top": 56,
+   "top": 51,
    "avg": 5728256.0
   },
   "tenure": {
-   "value": 12.8,
-   "pos": 38,
+   "value": 12.3,
+   "pos": 34,
    "n": 110,
-   "top": 62,
+   "top": 66,
    "avg": 14.2
   },
   "female_mgr": {
-   "value": 3.1,
-   "pos": 14,
+   "value": 6.2,
+   "pos": 32,
    "n": 92,
-   "top": 86,
+   "top": 68,
    "avg": 9.6
   },
   "male_leave": {
-   "value": 73.3,
-   "pos": 32,
+   "value": 50.0,
+   "pos": 12,
    "n": 83,
-   "top": 68,
-   "avg": 81.1
+   "top": 88,
+   "avg": 81.3
   },
   "growth": {
-   "value": 36.3,
-   "pos": 75,
+   "value": 20.2,
+   "pos": 58,
    "n": 110,
-   "top": 25,
+   "top": 42,
    "avg": 17.2
   }
  },

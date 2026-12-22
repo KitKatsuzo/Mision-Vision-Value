@@ -37,21 +37,38 @@
     "text": "人を信じ、人を愛し、未来を創る",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "be able",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "創意工夫で現場を科学する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
     ]
    },
    {
     "text": "人として正しいことを正しいままに貫く",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZAWS",
   "end": "2026-07-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
    "value": 5947000.0,
@@ -69,10 +86,10 @@
   },
   "female_mgr": {
    "value": 11.5,
-   "pos": 93,
-   "n": 129,
-   "top": 7,
-   "avg": 3.2
+   "pos": 92,
+   "n": 130,
+   "top": 8,
+   "avg": 3.3
   },
   "male_leave": {
    "value": 100.0,
@@ -86,7 +103,7 @@
    "pos": 85,
    "n": 142,
    "top": 15,
-   "avg": 27.6
+   "avg": 27.0
   }
  },
  "check": {
@@ -121,6 +138,31 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "52.3%",
+     "avg": "27%",
+     "pos": 85,
+     "n": 142,
+     "src": "有価証券報告書",
+     "at": "2026-07-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

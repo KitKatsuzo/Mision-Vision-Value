@@ -6,21 +6,21 @@
  "sec": "3288",
  "jcn": "5011001028165",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBTG",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZP04",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 307.0,
-  "age": 34.7,
-  "tenure": 4.5,
-  "salary": 9143467.0,
-  "female_mgr": 14.5,
-  "male_leave": 25.0,
-  "roe": 20.1,
-  "equity_ratio": 38.1,
-  "revenue": 1336468000000.0,
-  "growth": 64.9
+  "employees": 329.0,
+  "age": 34.6,
+  "tenure": 4.9,
+  "salary": 10074852.0,
+  "female_mgr": 12.6,
+  "male_leave": 75.0,
+  "roe": 20.6,
+  "equity_ratio": 39.1,
+  "revenue": 1477986000000.0,
+  "growth": 55.1
  },
  "flags": {},
  "mvv": {
@@ -73,7 +73,8 @@
     "text": "やる気のある人を広く受け入れ、結果に報いる組織を作ります",
     "kind": "バリュー",
     "themes": [
-     "grow"
+     "grow",
+     "diverse"
     ]
    },
    {
@@ -87,44 +88,44 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBTG",
-  "end": "2025-09-30"
+  "doc": "S100ZP04",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 9143467.0,
-   "pos": 82,
+   "value": 10074852.0,
+   "pos": 87,
    "n": 128,
-   "top": 18,
+   "top": 13,
    "avg": 7135000.0
   },
   "tenure": {
-   "value": 4.5,
-   "pos": 28,
+   "value": 4.9,
+   "pos": 33,
    "n": 129,
-   "top": 72,
+   "top": 67,
    "avg": 6.4
   },
   "female_mgr": {
-   "value": 14.5,
-   "pos": 66,
+   "value": 12.6,
+   "pos": 53,
    "n": 87,
-   "top": 34,
+   "top": 47,
    "avg": 11.8
   },
   "male_leave": {
-   "value": 25.0,
-   "pos": 10,
+   "value": 75.0,
+   "pos": 51,
    "n": 78,
-   "top": 90,
-   "avg": 71.5
+   "top": 49,
+   "avg": 75.0
   },
   "growth": {
-   "value": 64.9,
-   "pos": 63,
+   "value": 55.1,
+   "pos": 57,
    "n": 128,
-   "top": 37,
+   "top": 43,
    "avg": 44.3
   }
  },
@@ -138,19 +139,19 @@
    "facts": []
   },
   "challenge": {
-   "v": "match",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "64.9%",
+     "val": "55.1%",
      "avg": "44.3%",
-     "pos": 63,
+     "pos": 57,
      "n": 128,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
+     "at": "2026-09-30",
+     "good": 0
     }
    ]
   },
@@ -158,61 +159,61 @@
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "4.5年",
-     "avg": "6.4年",
-     "pos": 28,
-     "n": 129,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "914万円",
-     "avg": "714万円",
-     "pos": 82,
-     "n": 128,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
-    }
-   ]
-  },
   "diverse": {
-   "v": "mixed",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
      "k": "女性管理職比率",
      "item": "female_mgr",
-     "val": "14.5%",
+     "val": "12.6%",
      "avg": "11.8%",
-     "pos": 66,
+     "pos": 53,
      "n": 87,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
+     "at": "2026-09-30",
+     "good": 0
     },
     {
      "kind": "metric",
      "k": "男性の育休取得率",
      "item": "male_leave",
-     "val": "25%",
-     "avg": "71.5%",
-     "pos": 10,
+     "val": "75%",
+     "avg": "75%",
+     "pos": 51,
      "n": 78,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.9年",
+     "avg": "6.4年",
+     "pos": 33,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,007万円",
+     "avg": "714万円",
+     "pos": 87,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
     }
    ]
   }

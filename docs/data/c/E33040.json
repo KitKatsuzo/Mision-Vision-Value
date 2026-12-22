@@ -6,19 +6,19 @@
  "sec": "3985",
  "jcn": "4010601036512",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBTL",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZP7P",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 69.0,
-  "age": 33.13,
-  "tenure": 4.41,
-  "salary": 5342000000.0,
-  "roe": 10.5,
-  "equity_ratio": 42.0,
-  "revenue": 1832558000.0,
-  "growth": -23.8
+  "employees": 62.0,
+  "age": 34.13,
+  "tenure": 5.12,
+  "salary": 5579000.0,
+  "roe": -4.7,
+  "equity_ratio": 30.7,
+  "revenue": 2009318000.0,
+  "growth": -10.8
  },
  "flags": {},
  "mvv": {
@@ -33,7 +33,9 @@
    {
     "text": "強みを作ってとがらせる",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "なぜなぜ思考を深める",
@@ -78,33 +80,36 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBTL",
-  "end": "2025-09-30"
+  "doc": "S100ZP7P",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "bench": {
+  "salary": {
+   "value": 5579000.0,
+   "pos": 20,
+   "n": 597,
+   "top": 80,
+   "avg": 6540000.0
+  },
   "tenure": {
-   "value": 4.41,
-   "pos": 31,
+   "value": 5.12,
+   "pos": 39,
    "n": 598,
-   "top": 69,
+   "top": 61,
    "avg": 6.3
   },
   "growth": {
-   "value": -23.8,
-   "pos": 6,
+   "value": -10.8,
+   "pos": 9,
    "n": 605,
-   "top": 94,
+   "top": 91,
    "avg": 45.0
   }
  },
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
    "facts": []
   },
   "challenge": {
@@ -114,15 +119,19 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "-23.8%",
+     "val": "-10.8%",
      "avg": "45%",
-     "pos": 6,
+     "pos": 9,
      "n": 605,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     }
    ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

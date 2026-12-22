@@ -6,21 +6,21 @@
  "sec": "3993",
  "jcn": "5011101064787",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XC4P",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZPIH",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 366.0,
-  "age": 36.1,
-  "tenure": 1.5,
-  "salary": 9228000.0,
-  "female_mgr": 8.1,
-  "male_leave": 90.0,
-  "roe": 8.0,
-  "equity_ratio": 1110.79,
-  "revenue": 21771392000.0,
-  "growth": 149.5
+  "employees": 435.0,
+  "age": 36.0,
+  "tenure": 1.91,
+  "salary": 10123000.0,
+  "female_mgr": 14.8,
+  "male_leave": 95.5,
+  "roe": 9.3,
+  "equity_ratio": 1180.51,
+  "revenue": 38697122000.0,
+  "growth": 236.2
  },
  "flags": {},
  "mvv": {
@@ -29,63 +29,66 @@
     "text": "未来のソフトウエアを形にする",
     "kind": "ミッション",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
     "text": "人とソフトウエアの共進化",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XC4P",
-  "end": "2025-09-30"
+  "doc": "S100ZPIH",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 9228000.0,
-   "pos": 91,
-   "n": 596,
-   "top": 9,
-   "avg": 6549000.0
+   "value": 10123000.0,
+   "pos": 95,
+   "n": 597,
+   "top": 5,
+   "avg": 6540000.0
   },
   "tenure": {
-   "value": 1.5,
+   "value": 1.91,
    "pos": 1,
    "n": 598,
    "top": 99,
    "avg": 6.3
   },
   "female_mgr": {
-   "value": 8.1,
-   "pos": 20,
-   "n": 429,
-   "top": 80,
+   "value": 14.8,
+   "pos": 52,
+   "n": 431,
+   "top": 48,
    "avg": 14.3
   },
   "male_leave": {
-   "value": 90.0,
-   "pos": 57,
+   "value": 95.5,
+   "pos": 62,
    "n": 377,
-   "top": 43,
+   "top": 38,
    "avg": 85.7
   },
   "growth": {
-   "value": 149.5,
-   "pos": 84,
+   "value": 236.2,
+   "pos": 92,
    "n": 605,
-   "top": 16,
+   "top": 8,
    "avg": 45.0
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -93,19 +96,15 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "149.5%",
+     "val": "236.2%",
      "avg": "45%",
-     "pos": 84,
+     "pos": 92,
      "n": 605,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

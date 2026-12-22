@@ -25,32 +25,48 @@
   "words": [
    {
     "text": "コミュニケーションによる感動を最大限に追求し、AIを駆使した全自動社会を最速で実現する",
-    "kind": "バリュー",
+    "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "speed"
     ]
    },
    {
-    "text": "顧客生涯価値であり、ある顧客が契約期間中に支払う金額の合計",
+    "text": "安心安全で高品質なサービスを提供し続ける",
     "kind": "バリュー",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "失敗を恐れず挑戦し、最後までやり抜く",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "協調性を大切にし、信頼を築く",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3UE",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
    "value": 5362000.0,
    "pos": 13,
-   "n": 596,
+   "n": 597,
    "top": 87,
-   "avg": 6549000.0
+   "avg": 6540000.0
   },
   "tenure": {
    "value": 3.3,
@@ -72,7 +88,32 @@
    "v": "none",
    "facts": []
   },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "140.4%",
+     "avg": "45%",
+     "pos": 82,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

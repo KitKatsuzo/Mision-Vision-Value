@@ -26,32 +26,34 @@
  "mvv": {
   "words": [
    {
-    "text": "Vision",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "Mission",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "経済活動において人間性の涵養をはかり、それを表現しうる力を持つ",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "grow",
+     "society"
+    ]
    },
    {
     "text": "あらゆる時代において、人が人間性を最大限に発揮できる機会をつくり続けること。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "人と人を、人がやるべき仕事でつなぐ。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YM06",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
    "value": 6363000.0,
@@ -70,7 +72,7 @@
   "female_mgr": {
    "value": 18.2,
    "pos": 49,
-   "n": 447,
+   "n": 449,
    "top": 51,
    "avg": 18.8
   },
@@ -89,5 +91,47 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "18.2%",
+     "avg": "18.8%",
+     "pos": 49,
+     "n": 449,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "0%",
+     "avg": "75%",
+     "pos": 3,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

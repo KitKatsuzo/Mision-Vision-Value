@@ -28,20 +28,25 @@
    {
     "text": "はたらく人をエンパワメントする",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "care"
+    ]
    },
    {
     "text": "世の中にシゲキをつくる",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJLJ",
   "end": "2026-08-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
    "value": 5737000.0,
@@ -60,15 +65,15 @@
   "female_mgr": {
    "value": 38.7,
    "pos": 86,
-   "n": 447,
+   "n": 449,
    "top": 14,
    "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
-   "pos": 84,
+   "pos": 83,
    "n": 411,
-   "top": 16,
+   "top": 17,
    "avg": 75.0
   },
   "growth": {
@@ -79,5 +84,56 @@
    "avg": 42.4
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "2.3年",
+     "avg": "6.5年",
+     "pos": 5,
+     "n": 551,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "574万円",
+     "avg": "588万円",
+     "pos": 45,
+     "n": 548,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "926.6%",
+     "avg": "42.4%",
+     "pos": 98,
+     "n": 555,
+     "src": "有価証券報告書",
+     "at": "2026-08-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

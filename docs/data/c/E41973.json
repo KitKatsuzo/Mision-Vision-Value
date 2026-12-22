@@ -28,17 +28,23 @@
    {
     "text": "明るい変化の積み重なる暮らしを、誰にでも。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "前向きなきっかけを、ひとりひとりの日常にとどける。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "購買に最も近い広告",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "おいしい楽しい「食事」と「健康」をすべての人に",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "360°誠実。",
@@ -50,7 +56,9 @@
    {
     "text": "ユーザーの半歩先を形に。",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "数字と感性を往復する。",
@@ -58,24 +66,34 @@
     "themes": []
    },
    {
-    "text": "評価制度 全社的な",
+    "text": "多彩な視点をつなぐ。",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "100％の愛とこだわりを込める。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z5DN",
   "end": "2026-06-30"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
    "value": 6882000.0,
    "pos": 60,
-   "n": 596,
+   "n": 597,
    "top": 40,
-   "avg": 6549000.0
+   "avg": 6540000.0
   },
   "tenure": {
    "value": 4.1,
@@ -87,7 +105,7 @@
   "female_mgr": {
    "value": 28.6,
    "pos": 83,
-   "n": 429,
+   "n": 431,
    "top": 17,
    "avg": 14.3
   },
@@ -107,7 +125,61 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "107.2%",
+     "avg": "45%",
+     "pos": 75,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "28.6%",
+     "avg": "14.3%",
+     "pos": 83,
+     "n": 431,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.7%",
+     "pos": 79,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

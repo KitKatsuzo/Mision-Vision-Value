@@ -25,15 +25,31 @@
  "mvv": {
   "words": [
    {
-    "text": "自動運転の民主化",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
     "text": "創造と破壊",
     "kind": "ミッション",
     "themes": [
      "challenge"
+    ]
+   },
+   {
+    "text": "誰もやったことのないやりかたで、誰もやったことのないことをやる。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "既存の価値を壊すのは繊細に。新しい価値を創るのは大胆に。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自動運転の民主化",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    },
    {
@@ -43,23 +59,37 @@
    },
    {
     "text": "人々の可能性が、広がるものを。",
-    "kind": "バリュー",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "世界でつくり、世界をつくる。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "主体的に、生産的に。",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZOBK",
   "end": "2026-09-30"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
    "value": 10938000.0,
    "pos": 96,
-   "n": 596,
+   "n": 597,
    "top": 4,
-   "avg": 6549000.0
+   "avg": 6540000.0
   },
   "tenure": {
    "value": 3.33,
@@ -70,9 +100,9 @@
   },
   "female_mgr": {
    "value": 11.5,
-   "pos": 37,
-   "n": 429,
-   "top": 63,
+   "pos": 36,
+   "n": 431,
+   "top": 64,
    "avg": 14.3
   },
   "male_leave": {
@@ -107,6 +137,14 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

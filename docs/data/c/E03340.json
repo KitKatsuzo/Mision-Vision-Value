@@ -6,21 +6,21 @@
  "sec": "7643",
  "jcn": "6460101000896",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XC2D",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZPK7",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 437.0,
-  "age": 38.1,
-  "tenure": 11.4,
-  "salary": 5444820.0,
+  "employees": 454.0,
+  "age": 38.3,
+  "tenure": 11.6,
+  "salary": 5550715.0,
   "female_mgr": 5.4,
-  "male_leave": 33.3,
-  "roe": 5.8,
-  "equity_ratio": 63.0,
-  "revenue": 58570779000.0,
-  "growth": 33.1
+  "male_leave": 40.0,
+  "roe": 1.5,
+  "equity_ratio": 62.3,
+  "revenue": 61919405000.0,
+  "growth": 33.0
  },
  "flags": {},
  "mvv": {
@@ -29,37 +29,46 @@
     "text": "お客様の普段の食生活のお役に立つ",
     "kind": "経営理念",
     "themes": [
-     "sincere",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
     "text": "普段の食生活を通じて、地域を笑顔に",
-    "kind": "ビジョン",
+    "kind": "経営理念",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "選ばれ続ける価値への挑戦、地域と共に未来へ",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XC2D",
-  "end": "2025-09-30"
+  "doc": "S100ZPK7",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-12",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 5444820.0,
-   "pos": 50,
+   "value": 5550715.0,
+   "pos": 54,
    "n": 312,
-   "top": 50,
-   "avg": 5458901.5
+   "top": 46,
+   "avg": 5470000.0
   },
   "tenure": {
-   "value": 11.4,
-   "pos": 55,
+   "value": 11.6,
+   "pos": 56,
    "n": 312,
-   "top": 45,
+   "top": 44,
    "avg": 10.9
   },
   "female_mgr": {
@@ -70,14 +79,14 @@
    "avg": 12.5
   },
   "male_leave": {
-   "value": 33.3,
-   "pos": 21,
+   "value": 40.0,
+   "pos": 23,
    "n": 265,
-   "top": 79,
+   "top": 77,
    "avg": 75.0
   },
   "growth": {
-   "value": 33.1,
+   "value": 33.0,
    "pos": 50,
    "n": 313,
    "top": 50,
@@ -85,13 +94,30 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "society": {
-   "v": "none",
-   "facts": []
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "33%",
+     "avg": "33.5%",
+     "pos": 50,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
   }
  },
  "history": {

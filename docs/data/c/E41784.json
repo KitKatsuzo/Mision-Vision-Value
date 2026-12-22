@@ -29,7 +29,7 @@
     "text": "移動で人を幸せに。",
     "kind": "ミッション",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
@@ -40,24 +40,47 @@
     ]
    },
    {
-    "text": "次の時代をつくる",
+    "text": "次の時代をつくる。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "全方よし。",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "コトに向かう。",
     "kind": "バリュー",
     "themes": []
+   },
+   {
+    "text": "違いを力に。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100YZFU",
   "end": "2026-05-31"
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
    "value": 8794000.0,
    "pos": 89,
-   "n": 596,
+   "n": 597,
    "top": 11,
-   "avg": 6549000.0
+   "avg": 6540000.0
   },
   "tenure": {
    "value": 3.5,
@@ -69,7 +92,7 @@
   "female_mgr": {
    "value": 15.6,
    "pos": 57,
-   "n": 429,
+   "n": 431,
    "top": 43,
    "avg": 14.3
   },
@@ -89,37 +112,62 @@
   }
  },
  "check": {
-  "care": {
-   "v": "mixed",
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "3.5年",
-     "avg": "6.3年",
-     "pos": 17,
-     "n": 598,
-     "src": "有価証券報告書",
-     "at": "2026-05-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "879万円",
-     "avg": "655万円",
-     "pos": 89,
-     "n": 596,
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "393.1%",
+     "avg": "45%",
+     "pos": 96,
+     "n": 605,
      "src": "有価証券報告書",
      "at": "2026-05-31",
      "good": 1
     }
    ]
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "15.6%",
+     "avg": "14.3%",
+     "pos": 57,
+     "n": 431,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "100%",
+     "avg": "85.7%",
+     "pos": 79,
+     "n": 377,
+     "src": "有価証券報告書",
+     "at": "2026-05-31",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

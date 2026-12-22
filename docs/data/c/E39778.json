@@ -6,19 +6,19 @@
  "sec": "220A",
  "jcn": "5010401064118",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBUA",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZPJ8",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 80.0,
-  "age": 33.5,
-  "tenure": 4.0,
-  "salary": 6570681.0,
-  "roe": 11.76,
-  "equity_ratio": 82.7,
-  "revenue": 2560913000.0,
-  "growth": 55.3
+  "employees": 94.0,
+  "age": 33.1,
+  "tenure": 3.8,
+  "salary": 6512441.0,
+  "roe": 8.51,
+  "equity_ratio": 81.54,
+  "revenue": 2838655000.0,
+  "growth": 42.2
  },
  "flags": {},
  "mvv": {
@@ -33,30 +33,30 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBUA",
-  "end": "2025-09-30"
+  "doc": "S100ZPJ8",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 6570681.0,
-   "pos": 51,
-   "n": 596,
-   "top": 49,
-   "avg": 6549000.0
+   "value": 6512441.0,
+   "pos": 48,
+   "n": 597,
+   "top": 52,
+   "avg": 6540000.0
   },
   "tenure": {
-   "value": 4.0,
-   "pos": 25,
+   "value": 3.8,
+   "pos": 22,
    "n": 598,
-   "top": 75,
+   "top": 78,
    "avg": 6.3
   },
   "growth": {
-   "value": 55.3,
-   "pos": 56,
+   "value": 42.2,
+   "pos": 48,
    "n": 605,
-   "top": 44,
+   "top": 52,
    "avg": 45.0
   }
  },

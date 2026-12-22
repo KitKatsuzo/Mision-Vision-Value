@@ -6,25 +6,33 @@
  "sec": "4931",
  "jcn": "5290001023017",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XA5Q",
-  "submitted": "2025-12-16"
+  "end": "2026-09-30",
+  "doc": "S100ZP5L",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 309.0,
+  "employees": 317.0,
   "age": 37.9,
-  "tenure": 7.9,
-  "salary": 5280000.0,
-  "female_mgr": 27.3,
-  "male_leave": 75.0,
-  "roe": 11.5,
-  "equity_ratio": 80.7,
-  "revenue": 41140000000.0,
-  "growth": 21.4
+  "tenure": 7.7,
+  "salary": 5181000.0,
+  "female_mgr": 30.3,
+  "male_leave": 2.0,
+  "roe": 14.7,
+  "equity_ratio": 82.9,
+  "revenue": 43455000000.0,
+  "growth": 20.4
  },
  "flags": {},
  "mvv": {
   "words": [
+   {
+    "text": "美と健康の「新しい」で、笑顔あふれる毎日をつくる。",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
    {
     "text": "お客さまには最高の満足と信頼を社員には幸せと未来への夢を私たちは社会に貢献する企業として限りなく幅広い発展をめざします",
     "kind": "経営理念",
@@ -37,7 +45,8 @@
     "text": "感動創造 creating inspiration",
     "kind": "バリュー",
     "themes": [
-     "challenge"
+     "challenge",
+     "sincere"
     ]
    },
    {
@@ -47,55 +56,48 @@
      "challenge",
      "grow"
     ]
-   },
-   {
-    "text": "限りない未来を当社グループは『美と健康の「新しい」で、笑顔あふれる毎日をつくる。』というパーパスのもと地球環境や社会を取",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XA5Q",
-  "end": "2025-09-30"
+  "doc": "S100ZP5L",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 5280000.0,
-   "pos": 8,
+   "value": 5181000.0,
+   "pos": 6,
    "n": 199,
-   "top": 92,
+   "top": 94,
    "avg": 7155000.0
   },
   "tenure": {
-   "value": 7.9,
+   "value": 7.7,
    "pos": 8,
    "n": 199,
    "top": 92,
    "avg": 16.0
   },
   "female_mgr": {
-   "value": 27.3,
-   "pos": 94,
+   "value": 30.3,
+   "pos": 97,
    "n": 176,
-   "top": 6,
+   "top": 3,
    "avg": 6.2
   },
   "male_leave": {
-   "value": 75.0,
-   "pos": 34,
+   "value": 2.0,
+   "pos": 2,
    "n": 170,
-   "top": 66,
+   "top": 98,
    "avg": 85.5
   },
   "growth": {
-   "value": 21.4,
-   "pos": 60,
+   "value": 20.4,
+   "pos": 57,
    "n": 199,
-   "top": 40,
+   "top": 43,
    "avg": 18.2
   }
  },
@@ -109,19 +111,19 @@
    "facts": []
   },
   "challenge": {
-   "v": "match",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "21.4%",
+     "val": "20.4%",
      "avg": "18.2%",
-     "pos": 60,
+     "pos": 57,
      "n": 199,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
+     "at": "2026-09-30",
+     "good": 0
     }
    ]
   },

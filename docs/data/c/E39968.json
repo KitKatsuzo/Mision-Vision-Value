@@ -6,19 +6,19 @@
  "sec": "269A",
  "jcn": "5010001174267",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBWT",
-  "submitted": "2025-12-19"
+  "end": "2026-09-30",
+  "doc": "S100ZP6Y",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 53.0,
-  "age": 35.6,
-  "tenure": 2.5,
-  "salary": 6949000.0,
-  "roe": 21.2,
-  "equity_ratio": 83.35,
-  "revenue": 996301000.0,
-  "growth": 390.5
+  "employees": 77.0,
+  "age": 37.9,
+  "tenure": 2.18,
+  "salary": 7680000.0,
+  "roe": 30.9,
+  "equity_ratio": 70.36,
+  "revenue": 1920489000.0,
+  "growth": 540.0
  },
  "flags": {},
  "mvv": {
@@ -30,34 +30,63 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "人の身体性・精神性・行動をデータとロジックに基づき分析/可視化する",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人と社会がより最適な状態で触れ合い、人のポテンシャルを解放したり、生活の質を高めたり、と心身豊かになれる世界をつくる",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "デスクレスワーカーのエンパワーメント",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ウェルネスデータの分析・可視化による健康寿命の延伸",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBWT",
-  "end": "2025-09-30"
+  "doc": "S100ZP6Y",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 6949000.0,
-   "pos": 63,
-   "n": 596,
-   "top": 37,
-   "avg": 6549000.0
+   "value": 7680000.0,
+   "pos": 77,
+   "n": 597,
+   "top": 23,
+   "avg": 6540000.0
   },
   "tenure": {
-   "value": 2.5,
-   "pos": 4,
+   "value": 2.18,
+   "pos": 2,
    "n": 598,
-   "top": 96,
+   "top": 98,
    "avg": 6.3
   },
   "growth": {
-   "value": 390.5,
-   "pos": 96,
+   "value": 540.0,
+   "pos": 98,
    "n": 605,
-   "top": 4,
+   "top": 2,
    "avg": 45.0
   }
  },
@@ -68,6 +97,27 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "540%",
+     "avg": "45%",
+     "pos": 98,
+     "n": 605,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

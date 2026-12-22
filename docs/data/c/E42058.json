@@ -29,29 +29,23 @@
     "text": "いいモノが広がっている世の中を創造する",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
     "text": "常識にとらわれない発想とテクノロジーの力で、ユーザー体験に寄り添った価値を探究する",
     "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "挑戦／オーナーシップ／徹底／ポジティブ／変化／クオリティ／客観性／リスペクト／成長／チームワーク",
-    "kind": "ミッション",
     "themes": [
-     "challenge",
-     "grow"
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZOJY",
   "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
    "value": 5742000.0,
@@ -70,7 +64,7 @@
   "female_mgr": {
    "value": 30.0,
    "pos": 76,
-   "n": 447,
+   "n": 449,
    "top": 24,
    "avg": 18.8
   },
@@ -90,6 +84,10 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -106,10 +104,6 @@
      "good": 1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

@@ -6,21 +6,21 @@
  "sec": "6316",
  "jcn": "5010001008788",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XAQD",
-  "submitted": "2025-12-17"
+  "end": "2026-09-30",
+  "doc": "S100ZPB2",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 591.0,
-  "age": 44.5,
+  "employees": 613.0,
+  "age": 45.9,
   "tenure": 16.9,
-  "salary": 6119245.0,
+  "salary": 6656011.0,
   "female_mgr": 6.0,
-  "male_leave": 76.9,
-  "roe": 3.7,
-  "equity_ratio": 52.7,
-  "revenue": 41266000000.0,
-  "growth": 10.0
+  "male_leave": 62.5,
+  "roe": 18.4,
+  "equity_ratio": 52.8,
+  "revenue": 43398000000.0,
+  "growth": 9.5
  },
  "flags": {},
  "mvv": {
@@ -33,34 +33,6 @@
     ]
    },
    {
-    "text": "人と地球が笑顔あふれる世界を目指して",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "安心できる社会の創造に貢献します",
-    "kind": "ミッション",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "安心安全な「食」を世界に届けることに貢献する",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "限りある「水資源」の保全に貢献する",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "人と環境の理想的な調和をめざして",
     "kind": "ビジョン",
     "themes": [
@@ -68,26 +40,32 @@
     ]
    },
    {
-    "text": "次の100年を創る-All for the Future-",
-    "kind": "ビジョン",
+    "text": "人と地球が笑顔あふれる世界を目指して",
+    "kind": "パーパス",
     "themes": [
-     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "安心・安全と持続的成長",
+    "kind": "経営理念",
+    "themes": [
      "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XAQD",
-  "end": "2025-09-30"
+  "doc": "S100ZPB2",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-08",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 6119245.0,
-   "pos": 27,
+   "value": 6656011.0,
+   "pos": 41,
    "n": 208,
-   "top": 73,
+   "top": 59,
    "avg": 6911000.0
   },
   "tenure": {
@@ -99,24 +77,24 @@
   },
   "female_mgr": {
    "value": 6.0,
-   "pos": 73,
+   "pos": 74,
    "n": 172,
-   "top": 27,
+   "top": 26,
    "avg": 4.0
   },
   "male_leave": {
-   "value": 76.9,
-   "pos": 41,
+   "value": 62.5,
+   "pos": 21,
    "n": 179,
-   "top": 59,
+   "top": 79,
    "avg": 83.3
   },
   "growth": {
-   "value": 10.0,
-   "pos": 30,
+   "value": 9.5,
+   "pos": 29,
    "n": 209,
-   "top": 70,
-   "avg": 26.9
+   "top": 71,
+   "avg": 27.1
   }
  },
  "check": {
@@ -135,23 +113,6 @@
      "src": "有価証券報告書",
      "at": "2024-09-30",
      "good": 0
-    }
-   ]
-  },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "10%",
-     "avg": "26.9%",
-     "pos": 30,
-     "n": 209,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
     }
    ]
   }

@@ -6,21 +6,21 @@
  "sec": "4447",
  "jcn": "2290001015909",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCY2",
-  "submitted": "2025-12-24"
+  "end": "2026-09-30",
+  "doc": "S100ZPC9",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 73.0,
-  "age": 42.8,
-  "tenure": 7.6,
-  "salary": 6112395.0,
+  "employees": 81.0,
+  "age": 41.2,
+  "tenure": 7.4,
+  "salary": 5832986.0,
   "female_mgr": 7.7,
-  "male_leave": 2.0,
-  "roe": 6.6,
-  "equity_ratio": 63.4,
-  "revenue": 2634554000.0,
-  "growth": 21.7
+  "male_leave": 0.0,
+  "roe": 14.4,
+  "equity_ratio": 68.9,
+  "revenue": 2719196000.0,
+  "growth": 8.6
  },
  "flags": {},
  "mvv": {
@@ -29,16 +29,14 @@
     "text": "勇者たらんと。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "grow"
+     "challenge"
     ]
    },
    {
     "text": "小さな僕等が持ち得るものは、一人一人の知恵と勇気と諦めない強い心だけだ。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "grow"
+     "challenge"
     ]
    },
    {
@@ -51,44 +49,44 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCY2",
-  "end": "2025-09-30"
+  "doc": "S100ZPC9",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 6112395.0,
-   "pos": 35,
-   "n": 596,
-   "top": 65,
-   "avg": 6549000.0
+   "value": 5832986.0,
+   "pos": 27,
+   "n": 597,
+   "top": 73,
+   "avg": 6540000.0
   },
   "tenure": {
-   "value": 7.6,
-   "pos": 62,
+   "value": 7.4,
+   "pos": 61,
    "n": 598,
-   "top": 38,
+   "top": 39,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 7.7,
    "pos": 18,
-   "n": 429,
+   "n": 431,
    "top": 82,
    "avg": 14.3
   },
   "male_leave": {
-   "value": 2.0,
-   "pos": 4,
+   "value": 0.0,
+   "pos": 1,
    "n": 377,
-   "top": 96,
+   "top": 99,
    "avg": 85.7
   },
   "growth": {
-   "value": 21.7,
-   "pos": 30,
+   "value": 8.6,
+   "pos": 19,
    "n": 605,
-   "top": 70,
+   "top": 81,
    "avg": 45.0
   }
  },
@@ -100,19 +98,15 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "21.7%",
+     "val": "8.6%",
      "avg": "45%",
-     "pos": 30,
+     "pos": 19,
      "n": 605,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  }
 }

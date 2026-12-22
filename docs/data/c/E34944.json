@@ -6,21 +6,21 @@
  "sec": "2974",
  "jcn": "4290801010181",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XC53",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZPBF",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 215.0,
-  "age": 39.2,
-  "tenure": 7.26,
-  "salary": 5012259.0,
-  "female_mgr": 8.5,
-  "male_leave": 50.0,
-  "roe": 7.49,
-  "equity_ratio": 18.67,
-  "revenue": 39093129000.0,
-  "growth": 23.2
+  "employees": 196.0,
+  "age": 39.7,
+  "tenure": 9.3,
+  "salary": 5372974.0,
+  "female_mgr": 8.6,
+  "male_leave": 88.0,
+  "roe": 2.98,
+  "equity_ratio": 18.64,
+  "revenue": 33897810000.0,
+  "growth": -0.3
  },
  "flags": {},
  "mvv": {
@@ -36,7 +36,8 @@
     "text": "ライフスタイルに合った良質な「すまい」を提供し、持続的に発展する「まち」を作る",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -47,37 +48,38 @@
     ]
    },
    {
-    "text": "地域の課題を解決する",
+    "text": "①地域の課題を解決する",
     "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "地域の魅力を創造する",
+    "text": "②地域の魅力を創造する",
     "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "地域のコミュニティと共存する",
+    "text": "③地域のコミュニティと共存する",
     "kind": "その他",
     "themes": [
-     "society"
+     "society",
+     "team"
     ]
    },
    {
-    "text": "人を大切にしている",
-    "kind": "バリュー",
+    "text": "①人を大切にしている",
+    "kind": "行動指針",
     "themes": [
      "care",
      "diverse"
     ]
    },
    {
-    "text": "向上心がある",
-    "kind": "バリュー",
+    "text": "③向上心がある",
+    "kind": "行動指針",
     "themes": [
      "challenge",
      "grow"
@@ -86,44 +88,44 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XC53",
-  "end": "2025-09-30"
+  "doc": "S100ZPBF",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 5012259.0,
-   "pos": 10,
+   "value": 5372974.0,
+   "pos": 20,
    "n": 128,
-   "top": 90,
+   "top": 80,
    "avg": 7135000.0
   },
   "tenure": {
-   "value": 7.26,
-   "pos": 59,
+   "value": 9.3,
+   "pos": 76,
    "n": 129,
-   "top": 41,
+   "top": 24,
    "avg": 6.4
   },
   "female_mgr": {
-   "value": 8.5,
+   "value": 8.6,
    "pos": 30,
    "n": 87,
    "top": 70,
    "avg": 11.8
   },
   "male_leave": {
-   "value": 50.0,
-   "pos": 32,
+   "value": 88.0,
+   "pos": 58,
    "n": 78,
-   "top": 68,
-   "avg": 71.5
+   "top": 42,
+   "avg": 75.0
   },
   "growth": {
-   "value": 23.2,
-   "pos": 31,
+   "value": -0.3,
+   "pos": 14,
    "n": 128,
-   "top": 69,
+   "top": 86,
    "avg": 44.3
   }
  },
@@ -132,31 +134,39 @@
    "v": "none",
    "facts": []
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
-   "v": "gap",
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
-     "val": "7.26年",
+     "val": "9.3年",
      "avg": "6.4年",
-     "pos": 59,
+     "pos": 76,
      "n": 129,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
+     "at": "2026-09-30",
+     "good": 1
     },
     {
      "kind": "metric",
      "k": "平均年間給与",
      "item": "salary",
-     "val": "501万円",
+     "val": "537万円",
      "avg": "714万円",
-     "pos": 10,
+     "pos": 20,
      "n": 128,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     }
    ]
@@ -168,42 +178,42 @@
      "kind": "metric",
      "k": "女性管理職比率",
      "item": "female_mgr",
-     "val": "8.5%",
+     "val": "8.6%",
      "avg": "11.8%",
      "pos": 30,
      "n": 87,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     },
     {
      "kind": "metric",
      "k": "男性の育休取得率",
      "item": "male_leave",
-     "val": "50%",
-     "avg": "71.5%",
-     "pos": 32,
+     "val": "88%",
+     "avg": "75%",
+     "pos": 58,
      "n": 78,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 0
     }
    ]
   },
   "challenge": {
-   "v": "avg",
+   "v": "gap",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "23.2%",
+     "val": "-0.3%",
      "avg": "44.3%",
-     "pos": 31,
+     "pos": 14,
      "n": 128,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
+     "at": "2026-09-30",
+     "good": -1
     }
    ]
   },

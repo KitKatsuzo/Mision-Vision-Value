@@ -6,34 +6,34 @@
  "sec": "6551",
  "jcn": "8010001107240",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCA9",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZOZO",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 386.0,
-  "age": 37.2,
-  "tenure": 8.9,
-  "salary": 4224000.0,
-  "female_mgr": 28.4,
-  "male_leave": 36.0,
-  "roe": 27.05,
-  "equity_ratio": 45.2,
-  "revenue": 18269126000.0,
-  "growth": 65.7
+  "employees": 417.0,
+  "age": 38.1,
+  "tenure": 8.8,
+  "salary": 4487000.0,
+  "female_mgr": 30.1,
+  "male_leave": 66.7,
+  "roe": 22.9,
+  "equity_ratio": 52.38,
+  "revenue": 17851713000.0,
+  "growth": 40.3
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "つなぐ、つなげる、つながる。",
+    "text": "採用市場のインフラになる",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "採用市場のインフラになる",
+    "text": "つなぐ、つなげる、つながる",
     "kind": "経営理念",
     "themes": [
      "society"
@@ -42,44 +42,44 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCA9",
-  "end": "2025-09-30"
+  "doc": "S100ZOZO",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 4224000.0,
-   "pos": 7,
+   "value": 4487000.0,
+   "pos": 12,
    "n": 548,
-   "top": 93,
+   "top": 88,
    "avg": 5885000.0
   },
   "tenure": {
-   "value": 8.9,
+   "value": 8.8,
    "pos": 67,
    "n": 551,
    "top": 33,
    "avg": 6.5
   },
   "female_mgr": {
-   "value": 28.4,
-   "pos": 73,
-   "n": 447,
-   "top": 27,
+   "value": 30.1,
+   "pos": 76,
+   "n": 449,
+   "top": 24,
    "avg": 18.8
   },
   "male_leave": {
-   "value": 36.0,
-   "pos": 15,
+   "value": 66.7,
+   "pos": 40,
    "n": 411,
-   "top": 85,
+   "top": 60,
    "avg": 75.0
   },
   "growth": {
-   "value": 65.7,
-   "pos": 65,
+   "value": 40.3,
+   "pos": 49,
    "n": 555,
-   "top": 35,
+   "top": 51,
    "avg": 42.4
   }
  },

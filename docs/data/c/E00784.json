@@ -95,9 +95,9 @@
   },
   "female_mgr": {
    "value": 4.2,
-   "pos": 24,
+   "pos": 25,
    "n": 176,
-   "top": 76,
+   "top": 75,
    "avg": 6.2
   },
   "male_leave": {
@@ -109,9 +109,9 @@
   },
   "growth": {
    "value": 7.8,
-   "pos": 30,
+   "pos": 31,
    "n": 199,
-   "top": 70,
+   "top": 69,
    "avg": 18.2
   }
  },
@@ -150,7 +150,7 @@
    ]
   },
   "challenge": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
@@ -158,11 +158,11 @@
      "item": "growth",
      "val": "7.8%",
      "avg": "18.2%",
-     "pos": 30,
+     "pos": 31,
      "n": 199,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": -1
+     "good": 0
     }
    ]
   },

@@ -29,13 +29,21 @@
   ]
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "リアル×テクノロジー",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YJPC",
   "end": "2026-03-31"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
    "value": 7371000.0,
@@ -60,10 +68,10 @@
   },
   "male_leave": {
    "value": 40.0,
-   "pos": 23,
+   "pos": 22,
    "n": 78,
-   "top": 77,
-   "avg": 71.5
+   "top": 78,
+   "avg": 75.0
   },
   "growth": {
    "value": 142.1,
@@ -73,5 +81,23 @@
    "avg": 44.3
   }
  },
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "142.1%",
+     "avg": "44.3%",
+     "pos": 83,
+     "n": 128,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

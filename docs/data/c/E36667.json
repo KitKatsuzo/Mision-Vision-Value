@@ -78,7 +78,7 @@
   "female_mgr": {
    "value": 7.1,
    "pos": 15,
-   "n": 447,
+   "n": 449,
    "top": 85,
    "avg": 18.8
   },
@@ -93,6 +93,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {
@@ -111,10 +115,6 @@
      "good": 1
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

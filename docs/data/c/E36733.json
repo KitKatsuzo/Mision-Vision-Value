@@ -6,82 +6,69 @@
  "sec": "4376",
  "jcn": "5010401163051",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XC6R",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZP2F",
+  "submitted": "2026-12-21"
  },
  "metrics": {
-  "employees": 50.0,
-  "age": 37.2,
-  "tenure": 2.3,
-  "salary": 6590596.0,
-  "roe": -25.1,
-  "equity_ratio": 48.5,
-  "revenue": 14110000000.0,
-  "growth": -24.2
+  "employees": 51.0,
+  "age": 38.8,
+  "tenure": 2.5,
+  "salary": 6600380.0,
+  "female_mgr": 14.3,
+  "roe": 7.9,
+  "equity_ratio": 47.3,
+  "revenue": 16145000000.0,
+  "growth": -13.3
  },
- "flags": {},
+ "flags": {
+  "benefit": [
+   "当社グループは、持株会社である当社と複数の事業会社で構成されており、事業や職種は多岐にわたる一方、その"
+  ]
+ },
  "mvv": {
   "words": [
    {
-    "text": "失敗を恐れず挑戦することで、飛躍的に成長できる組織",
-    "kind": "行動指針",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
+    "text": "毎日の暮らし",
+    "kind": "経営理念",
+    "themes": []
    }
   ],
-  "by": "ai",
+  "by": "rule",
   "v": 2,
-  "doc": "S100XC6R",
-  "end": "2025-09-30"
+  "doc": "S100ZP2F",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 6590596.0,
+   "value": 6600380.0,
    "pos": 52,
-   "n": 596,
+   "n": 597,
    "top": 48,
-   "avg": 6549000.0
+   "avg": 6540000.0
   },
   "tenure": {
-   "value": 2.3,
-   "pos": 3,
+   "value": 2.5,
+   "pos": 4,
    "n": 598,
-   "top": 97,
+   "top": 96,
    "avg": 6.3
   },
+  "female_mgr": {
+   "value": 14.3,
+   "pos": 50,
+   "n": 431,
+   "top": 50,
+   "avg": 14.3
+  },
   "growth": {
-   "value": -24.2,
-   "pos": 6,
+   "value": -13.3,
+   "pos": 9,
    "n": 605,
-   "top": 94,
+   "top": 91,
    "avg": 45.0
   }
  },
- "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-24.2%",
-     "avg": "45%",
-     "pos": 6,
-     "n": 605,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    }
-   ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }
