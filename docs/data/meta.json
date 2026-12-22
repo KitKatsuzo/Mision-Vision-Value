@@ -141,28 +141,12 @@
  "words": 14713,
  "gbiz": false,
  "ai": {
-  "ok": 338,
-  "fail": 11,
+  "ok": 8,
+  "fail": 1,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
   "errors": [
    [
-    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (503, b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message",
-    2
-   ],
-   [
-    "Expecting ',' delimiter: line 76 column 69 (char 1721)",
-    1
-   ],
-   [
-    "Expecting ',' delimiter: line 71 column 56 (char 1495)",
-    1
-   ],
-   [
-    "AIの答えにJSONが無い",
-    1
-   ],
-   [
-    "Expecting property name enclosed in double quotes: line 12 column 7 (char 292)",
+    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
     1
    ]
   ]
