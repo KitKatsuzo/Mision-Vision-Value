@@ -64,6 +64,11 @@ button:disabled{opacity:.45;cursor:default}
 .v-gap{color:var(--shu)}.badge.f.v-gap{background:var(--shu);border-color:var(--shu)}
 .v-mixed{color:var(--warn)}.badge.f.v-mixed{background:var(--warn);border-color:var(--warn)}
 .v-avg,.v-none,.v-hard{color:var(--sub)}
+.badge.kk{color:var(--gov);background:light-dark(#e8f5ee,#173326);border-color:var(--gov)}
+.prof{font-size:14px;color:var(--sub);margin:4px 0 0}
+.certs{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.certs li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}
+.certs .src{font-size:12px;color:var(--sub)}
 /* 2 照合票 */
 .adder{position:relative;margin-bottom:18px}
 .hits{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:5;background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:6px;display:grid;gap:2px;max-height:60vh;overflow:auto}
@@ -129,7 +134,7 @@ footer{border-top:1px solid var(--line);padding:16px 0 90px;font-size:12px;color
 </head>
 <body>
 <header><div class="wrap">
-  <div class="top"><h1><a href="#pick">言行チェッカー</a></h1><p class="tag">会社が掲げた言葉は本当か。有価証券報告書の数字で確かめる</p></div>
+  <div class="top"><h1><a href="#pick">言行チェッカー</a></h1><p class="tag">会社が掲げた言葉は本当か。国の認定と公表データで確かめる</p></div>
   <nav aria-label="手順">
     <a href="#pick" data-v="pick"><b>1</b>理念から選ぶ</a>
     <a href="#co" data-v="co" id="navCo"><b>2</b>照合票</a>
@@ -143,10 +148,11 @@ footer{border-top:1px solid var(--line);padding:16px 0 90px;font-size:12px;color
 
   <section id="v-pick" hidden>
     <h2>1. 社名を伏せた理念から選ぶ</h2>
-    <p class="lead">上場企業が有価証券報告書に書いた理念の言葉です。社名は伏せています。<b>この言葉どおりに動いた出来事が、自分にもある</b>と思うものを選び、その出来事を一行で書いてください。社名は選び終わってから表示します。</p>
+    <p class="lead">健康経営優良法人（大規模法人部門）と上場企業が掲げている理念の言葉です。社名は伏せています。<b>この言葉どおりに動いた出来事が、自分にもある</b>と思うものを選び、その出来事を一行で書いてください。社名は選び終わってから表示します。</p>
     <div class="filters">
       <label>まとまり <select id="fTh"></select></label>
       <label>業種 <select id="fInd"><option value="">すべて</option></select></label>
+      <label><input type="checkbox" id="fHk" checked> 健康経営優良法人だけ</label>
       <button type="button" id="reshuffle">別の言葉を見る</button>
     </div>
     <div id="pickedBox"></div>
@@ -180,17 +186,17 @@ footer{border-top:1px solid var(--line);padding:16px 0 90px;font-size:12px;color
     <ol class="steps">
       <li><b>理念から選ぶ</b><br>社名を伏せた理念の言葉から、自分がその言葉どおりに動いた出来事があるものを選び、一行で書きます。知名度に左右されずに、言葉だけで選べます。</li>
       <li><b>社名を見る</b><br>選んだ言葉を掲げている会社が出ます。</li>
-      <li><b>照合票で確かめる</b><br>その会社が言葉どおりに動いているかを、有価証券報告書の数字や約束の達成で照らし合わせます。</li>
+      <li><b>照合票で確かめる</b><br>その会社が言葉どおりに動いているかを、国の認定（くるみん・えるぼし・健康経営など）、職場の数字、有価証券報告書の約束で照らし合わせます。</li>
       <li><b>面接と志望動機に使う</b><br>ズレがあれば面接で聞く質問、一致していれば志望動機の材料が出ます。</li>
     </ol>
     <div class="card stack">
       <h3>判定の基準</h3>
       <div id="kinds" class="stack"></div>
-      <p class="note">判定はAIではなく、決まった基準でプログラムが出します。数値は同じ業種の上場企業の中で上位40%以内を「良い」、下位30%以内を「悪い」、約束は「達成」を良い、「未達・遅れ」を悪いとしています（目標の記載が報告書から消えたかどうかでは判定しません）。</p>
+      <p class="note">判定はAIではなく、決まった基準でプログラムが出します。数値は同じ業種の掲載企業の中で上位40%以内を「良い」、下位30%以内を「悪い」、約束は「達成」を良い、「未達・遅れ」を悪い、国の認定・表彰（今有効なもの）は「良い」としています（目標の記載が報告書から消えたかどうかでは判定しません）。</p>
     </div>
     <div class="card stack" style="margin-top:12px">
       <h3>使う情報</h3>
-      <p style="margin:0"><b>会社の言葉</b>：有価証券報告書の「経営方針」「サステナビリティ」に書かれた理念。原文のまま載せます。<br><b>確かめる事実</b>：有価証券報告書（虚偽記載に罰則あり）、職場情報（gBizINFO）。<br><b>使わない情報</b>：採用ページの説明、社員インタビュー、口コミ。</p>
+      <p style="margin:0"><b>載せる会社</b>：健康経営優良法人（大規模法人部門、ホワイト500を含む）と、上場企業。認定法人の一覧は健康経営優良法人認定事務局の公表によります。<br><b>会社の言葉</b>：上場企業は有価証券報告書の「経営方針」「サステナビリティ」、上場していない会社は公式サイトの理念のページ。原文のまま載せます。<br><b>確かめる事実</b>：国などの認定・表彰と職場情報（gBizINFO）、有価証券報告書（虚偽記載に罰則あり）。<br><b>使わない情報</b>：採用ページの説明、社員インタビュー、口コミ。</p>
       <p class="note" style="margin:0">理念の言葉と約束の文は、AIが候補を選び、報告書の原文に一字一句あるものだけを載せています。書いた出来事は、この端末の中だけに保存され、どこにも送られません。</p>
     </div>
   </section>
@@ -200,7 +206,7 @@ footer{border-top:1px solid var(--line);padding:16px 0 90px;font-size:12px;color
   <span>選んだ言葉 <b id="pickN">0</b> 件　<span class="note" id="pickNote"></span></span>
   <button class="pri" id="reveal">社名を見る</button>
 </div></div>
-<footer><div class="wrap" id="foot">出典：EDINET（金融庁）、gBizINFO（経済産業省）。理念の言葉と約束の抜き出しにAIを使っています。</div></footer>
+<footer><div class="wrap" id="foot">出典：EDINET（金融庁）、gBizINFO（経済産業省）、健康経営優良法人認定事務局、各社公式サイト。理念の言葉と約束の抜き出しにAIを使っています。</div></footer>
 
 <script>
 {
@@ -222,6 +228,9 @@ const per=e=>{const m=/^(\d{4})-(\d{2})/.exec(e||'');return m?`${m[1]}年${+m[2]
 const fmt=(k,v)=>v==null?'―':k==='salary'?Math.round(v/1e4).toLocaleString()+'万円':(+v).toLocaleString()+ITEMS[k][2];
 const posTxt=p=>p==null?'':p>=50?`上位${Math.max(1,100-p)}%`:`下位${Math.max(1,p)}%`;
 const cut=(s,n)=>s.length>n?s.slice(0,n)+'…':s;
+const kbadge=c=>c.w5?'<span class="badge kk">ホワイト500</span>':c.hk?'<span class="badge kk">健康経営優良法人</span>':'';
+const TODAY=new Date().toISOString().slice(0,10);
+const curCerts=r=>{const old=(+TODAY.slice(0,4)-4)+TODAY.slice(4);const seen=new Set();return (r.certs||[]).filter(a=>a.until?a.until>=TODAY:(a.date||'')>=old).filter(a=>{const k=a.title.replace(/[0-9０-９]{4}|（.*?）|\(.*?\)/g,'');if(seen.has(k))return false;seen.add(k);return true})};
 
 let BASE='data/',META={},LIST=[],BY={},WORDS=null,CACHE={},seed=1;
 let S={picks:{},last:null,cmp:[]};
@@ -237,7 +246,7 @@ const readyN=()=>picked().filter(i=>S.picks[i].t.trim()).length;
 const rnd=s=>()=>((s=Math.imul(s^s>>>15,1|s)+0x6D2B79F5|0,((s^s>>>7)>>>0)%1e6)/1e6);
 function wcard(w,no){const on=w.i in S.picks;const t=on?S.picks[w.i].t:'';
   return `<div class="w${on?' on':''}" data-id="${esc(w.i)}">
-    <button class="tgl" aria-pressed="${on}"><strong>${esc(w.t)}</strong><span>${on?'✓ 出来事がある（もう一度押すと取り消し）':(no?'言葉 '+no+'・':'')+'社名は伏せています'}</span></button>
+    <button class="tgl" aria-pressed="${on}"><strong>${esc(w.t)}</strong><span>${on?'✓ 出来事がある（もう一度押すと取り消し）':(no?'言葉 '+no+'・':'')+'社名は伏せています'}${w.co&&w.co.w5?'・ホワイト500':w.co&&w.co.hk?'・健康経営優良法人':''}</span></button>
     ${on?`<textarea rows="2" maxlength="120" placeholder="どんな出来事？一行で（例：ゼミで誰も手を挙げなかった企画の進行役を引き受けた）" aria-label="出来事">${esc(t)}</textarea>${t.trim()?'':'<div class="need">出来事を一行書いてください</div>'}`:''}</div>`}
 async function renderPick(){
   const ws=await words();
@@ -246,7 +255,8 @@ async function renderPick(){
     $('fTh').innerHTML=`<option value="">すべて（${ws.length.toLocaleString()}件）</option>`+Object.keys(TH).filter(t=>n[t]).map(t=>`<option value="${t}">${TH[t]}（${n[t].toLocaleString()}件）</option>`).join('')+(n.other?`<option value="other">その他（${n.other.toLocaleString()}件）</option>`:'');
   }
   const th=$('fTh').value,ind=$('fInd').value;
-  let xs=ws.filter(w=>w.co&&(!th||(th==='other'?!w.th.length:w.th.includes(th)))&&(!ind||w.co.i===ind)&&!(w.i in S.picks));
+  const hk=$('fHk').checked;
+  let xs=ws.filter(w=>w.co&&(!hk||w.co.hk)&&(!th||(th==='other'?!w.th.length:w.th.includes(th)))&&(!ind||w.co.i===ind)&&!(w.i in S.picks));
   const r=rnd(seed);xs=xs.map(w=>[r(),w]).sort((a,b)=>a[0]-b[0]).slice(0,16).map(x=>x[1]);
   const mine=picked().map(i=>ws.find(w=>w.i===i)).filter(Boolean);
   $('pickedBox').innerHTML=mine.length?`<h3>選んだ言葉</h3><div class="words" style="margin-bottom:22px">${mine.map(w=>wcard(w,'')).join('')}</div><h3>ほかの言葉</h3>`:'';
@@ -263,7 +273,7 @@ for(const box of ['words','pickedBox']){
   $(box).addEventListener('input',e=>{if(e.target.tagName!=='TEXTAREA')return;const w=e.target.closest('.w');S.picks[w.dataset.id].t=e.target.value;save();
     const n=w.querySelector('.need');if(e.target.value.trim()){n&&n.remove()}else if(!n)w.insertAdjacentHTML('beforeend','<div class="need">出来事を一行書いてください</div>');dock()});
 }
-$('fTh').addEventListener('change',renderPick);$('fInd').addEventListener('change',renderPick);
+$('fTh').addEventListener('change',renderPick);$('fInd').addEventListener('change',renderPick);$('fHk').addEventListener('change',renderPick);
 $('reshuffle').addEventListener('click',()=>{seed++;renderPick()});
 $('reveal').addEventListener('click',()=>{location.hash='match'});
 
@@ -273,7 +283,7 @@ async function renderMatch(){
   for(const i of picked()){const w=ws.find(x=>x.i===i);if(w&&S.picks[i].t.trim())(by[w.e]=by[w.e]||[]).push(w)}
   const xs=Object.entries(by).filter(([e])=>BY[e]).sort((a,b)=>b[1].length-a[1].length);
   $('match').innerHTML=xs.length?xs.map(([e,ws])=>{const c=BY[e];const ths=[...new Set(ws.flatMap(w=>w.th))].filter(t=>c.ck&&c.ck[t]);
-    return `<div class="co"><div class="row" style="justify-content:space-between"><a class="nm" href="#co-${e}">${esc(c.n)}</a><span class="meta">${esc(c.i)}・${esc(c.s)}</span></div>
+    return `<div class="co"><div class="row" style="justify-content:space-between"><a class="nm" href="#co-${e}">${esc(c.n)}</a><span class="meta">${kbadge(c)} ${esc(c.i)}${c.s?'・'+esc(c.s):''}</span></div>
       ${ws.map(w=>`<div class="mine"><q>${esc(w.t)}</q><div class="ep">あなたの出来事：${esc(S.picks[w.i].t)}</div></div>`).join('')}
       ${ths.length?`<div class="row" style="gap:6px">${ths.map(t=>`<span class="note">${TH[t]}</span>${badge(c.ck[t])}`).join(' ')}</div>`:''}
       <div><a class="btn pri" href="#co-${e}">照合票を見る</a></div></div>`}).join('')
@@ -285,7 +295,7 @@ const qn=s=>String(s||'').normalize('NFKC').toLowerCase();
 $('q').addEventListener('input',()=>{const q=qn($('q').value.trim());const h=$('hits');
   if(!q){h.hidden=true;return}
   const xs=LIST.filter(c=>qn(c.n+c.k+c.s).includes(q)).slice(0,12);
-  h.innerHTML=xs.length?xs.map(c=>`<button class="hit" data-e="${c.e}"><span>${esc(c.n)}</span><small>${esc(c.i)}</small></button>`).join(''):'<div class="hit">見つかりませんでした</div>';h.hidden=false});
+  h.innerHTML=xs.length?xs.map(c=>`<button class="hit" data-e="${c.e}"><span>${esc(c.n)} ${kbadge(c)}</span><small>${esc(c.i)}</small></button>`).join(''):'<div class="hit">見つかりませんでした</div>';h.hidden=false});
 $('hits').addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(!b)return;$('hits').hidden=true;$('q').value='';location.hash='co-'+b.dataset.e});
 document.addEventListener('click',e=>{if(!e.target.closest('.adder'))$('hits').hidden=true});
 
@@ -304,8 +314,9 @@ function themeCard(r,t,mine,ws){
   const x=r.check[t];const said=ws.filter(w=>w.themes.includes(t)).map(w=>`<q>${esc(w.text)}</q>`).join('');
   let body='';
   if(x.v==='hard')body=`<p class="note" style="margin:0">このテーマは数字で確かめられる公表がありません。面接で出来事を聞いて確かめます（下の「面接で聞くこと」）。</p>`;
-  else if(x.v==='none')body=`<p class="note" style="margin:0">このテーマを確かめる数字や約束が、有価証券報告書にも職場情報にもありません。応募者は職場情報の提供を求められます（下の「面接で聞くこと」）。</p>`;
+  else if(x.v==='none')body=`<p class="note" style="margin:0">このテーマを確かめる数字や${r.listed===false?'国の認定が、公表データ（gBizINFO）に':'約束が、有価証券報告書にも職場情報にも'}ありません。応募者は職場情報の提供を求められます（下の「面接で聞くこと」）。</p>`;
   else body=`<ul class="facts">${x.facts.map(f=>{const mk=f.good>0?'<span class="mk v-match">○</span>':f.good<0?'<span class="mk v-gap">×</span>':'<span class="mk v-avg">－</span>';
+    if(f.kind==='cert')return `<li>${mk}<span>${f.val==='表彰'?'表彰':'国などの認定'}：<b>${esc(f.k)}</b>${f.at?'（'+esc(f.at)+'）':''}<span class="src">${esc(f.src)}</span></span></li>`;
     return f.kind==='promise'?`<li>${mk}<span>約束「${esc(cut(f.k,60))}」は<b>${PV[f.val][0]}</b><span class="src">有価証券報告書 ${per(f.at)}</span></span></li>`
       :`<li>${mk}<span>${esc(f.k)}：<b>${esc(f.val)}</b>（同業の中央値 ${esc(f.avg||'―')}${f.pos!=null?'・'+posTxt(f.pos):''}）<span class="src">${esc(f.src)} ${per(f.at)}</span></span></li>`}).join('')}</ul>`;
   return `<div class="tcard${mine?' me':''}"><div class="thead"><span class="t">${esc(TH[t]||t)}</span>${badge(x.v)}</div>
@@ -326,19 +337,25 @@ async function renderCo(e){
   const asks=[...bad.map(t=>{const f=ck[t].facts.find(f=>f.good<0);const q=f.kind==='promise'?`有価証券報告書で「${cut(f.k,40)}」と掲げていましたが、${PV[f.val][0]}となっています。理由と、今後の取り組みを教えてください。`:`${f.k}が同業の中で${posTxt(f.pos)}ですが、どのように受け止め、何に取り組んでいますか。`;return [t,q,'理念と食い違う事実があります。理由を聞いて確かめます。']}),
     ...hard.map(t=>[t,(HARDQ[t]||['このテーマで、最近の具体的な出来事を教えてください。'])[0],'数字で確かめにくいテーマです。出来事を聞いて確かめます。'+(HARDQ[t]?`安心できる答え：${HARDQ[t][1]}／注意が必要な答え：${HARDQ[t][2]}`:'')]),
     ...none.map(t=>[t,`若者雇用促進法にもとづき、職場情報の提供をお願いします。特に「${(MISS[t]||['研修の有無と内容']).join('」「')}」を教えてください。`,'公表されていません。応募者が求めれば、会社は職場情報を提供する義務があります。'])];
-  el.innerHTML=`<div class="cohead"><h2>${esc(r.name)}</h2><span class="note">${esc(r.industry)}・証券コード ${esc(r.sec)}</span></div>
+  const listed=r.listed!==false;const pf=r.profile||{};const kk=r.kenko||{};const certs=curCerts(r);const mv=r.mvv||{};
+  el.innerHTML=`<div class="cohead"><h2>${esc(r.name)}</h2><span class="note">${esc(r.industry)}${listed?'・証券コード '+esc(r.sec):'・上場していない会社'}</span></div>
+  ${kk.list?`<div class="row" style="gap:6px;margin:4px 0"><span class="badge kk">${esc(kk.list)}${kk.w500?'・ホワイト500':''}</span></div>`:''}
+  ${!listed?`<p class="prof">${[pf.location,pf.employees?'従業員 '+Number(pf.employees).toLocaleString()+'人':'',pf.summary].filter(Boolean).map(esc).join('　')}${pf.url?`　<a href="${esc(pf.url)}" target="_blank" rel="noopener">公式サイト</a>`:''}</p>`:''}
   <p class="lead" style="margin:0">${esc(sumLine)}</p>
   <div class="sum">${[['match','言行一致'],['gap','ズレ'],['none','開示なし'],['hard','面接で確認']].map(([k,n])=>`<div><b class="v-${k}">${k==='gap'?cnt('gap')+cnt('mixed'):cnt(k)}</b><span>${n}</span></div>`).join('')}</div>
   <div class="row"><button id="cmpBtn">${inCmp?'✓ 比較に入っています':'比較に入れる'}</button></div>
 
-  <div class="sec"><h3>この会社が掲げた言葉</h3><span class="note">有価証券報告書 ${per((r.mvv||{}).end)}より原文のまま</span></div>
-  ${ws.length?`<div class="stack">${ws.map((w,i)=>{const p=S.picks[e+'-'+i];return `<div class="mine"><span class="note">${esc(w.kind)}</span><br><q>${esc(w.text)}</q>${p&&p.t.trim()?`<div class="ep">あなたの出来事：${esc(p.t)}</div>`:''}</div>`}).join('')}</div>`:'<p class="note">有価証券報告書の中に、理念として掲げた言葉を見つけられませんでした。</p>'}
+  <div class="sec"><h3>この会社が掲げた言葉</h3><span class="note">${mv.src?`公式サイト（<a href="${esc(mv.src)}" target="_blank" rel="noopener">理念のページ</a>、${esc(r.updated)}に読んだもの）より原文のまま`:`有価証券報告書 ${per(mv.end)}より原文のまま`}</span></div>
+  ${ws.length?`<div class="stack">${ws.map((w,i)=>{const p=S.picks[e+'-'+i];return `<div class="mine"><span class="note">${esc(w.kind)}</span><br><q>${esc(w.text)}</q>${p&&p.t.trim()?`<div class="ep">あなたの出来事：${esc(p.t)}</div>`:''}</div>`}).join('')}</div>`:`<p class="note">${listed?'有価証券報告書の中に、理念として掲げた言葉を見つけられませんでした。':'公式サイトから理念の言葉を読めませんでした'+(mv.err?'（'+esc(mv.err)+'）':'')+'。'}</p>`}
+
+  <div class="sec"><h3>国などの認定・表彰</h3><span class="note">gBizINFO（経済産業省）などの公表。今有効なもの</span></div>
+  ${certs.length?`<ul class="certs">${certs.map(a=>`<li><b>${esc(a.title)}</b>${a.date?'　'+esc(a.date):''}${a.until?'（〜'+esc(a.until)+'）':''}<br><span class="src">${esc(a.by||'')}${a.category==='表彰'?'・表彰':''}</span></li>`).join('')}</ul>`:'<p class="note">見つかりませんでした。</p>'}
 
   <div class="sec"><h3>言行の照合</h3><span class="note">言葉ごとに、それを確かめる事実を並べています</span></div>
   ${ts.length?`<div class="stack">${ts.map(t=>themeCard(r,t,mt.includes(t),ws)).join('')}</div>`:'<p class="note">該当なし</p>'}
 
   <div class="sec"><h3>約束の追跡</h3><span class="note">有価証券報告書に書いた数値目標と、その後の実績</span></div>
-  ${ps.length?`<div class="stack">${ps.map(promiseCard).join('')}</div>`:`<p class="note">${h.built?'数値で約束した目標は見つかりませんでした。':'この会社の約束の追跡は、まだ作成していません（毎日少しずつ増えます）。'}</p>`}
+  ${ps.length?`<div class="stack">${ps.map(promiseCard).join('')}</div>`:`<p class="note">${!listed?'上場していない会社は有価証券報告書が無いため、約束の追跡はありません。':h.built?'数値で約束した目標は見つかりませんでした。':'この会社の約束の追跡は、まだ作成していません（毎日少しずつ増えます）。'}</p>`}
 
   <div class="sec"><h3>面接で聞くこと</h3></div>
   ${asks.length?`<div class="stack">${asks.map(([t,q,why])=>`<div class="tcard"><div class="thead"><span class="t" style="font-size:15px">${esc(TH[t]||t)}</span>${badge(ck[t].v,false)}</div><div class="ask">${esc(q)}</div><div class="note">${esc(why)}</div><div><button class="copy" data-copy="${esc(q)}">コピー</button></div></div>`).join('')}</div>`:'<p class="note">ありません。</p>'}
@@ -349,12 +366,12 @@ async function renderCo(e){
       return `<div class="card stack" style="gap:4px"><div><span class="note">会社の言葉</span><br><b>「${esc(w.text)}」</b></div><div><span class="note">あなたの出来事</span><br>${esc(S.picks[w.i].t)}</div><div><span class="note">確かめた事実</span><br>${esc(txt)}</div></div>`}).join('')}<p class="note">この3つを、自分の言葉でつないで志望動機にします。</p></div>`
     :`<p class="note">この会社の言葉はまだ選んでいません。<a href="#pick">1. 理念から選ぶ</a>で選ぶと、ここに材料が並びます。</p>`}
 
-  <div class="sec"><h3>同業の中での位置</h3><span class="note">${esc(r.industry)}の上場企業と比べた位置（赤線＝中央値）</span></div>
+  <div class="sec"><h3>同業の中での位置</h3><span class="note">${esc(r.industry)}の掲載企業と比べた位置（赤線＝中央値）</span></div>
   <div class="card bars">${Object.keys(ITEMS).filter(k=>(r.bench||{})[k]&&r.bench[k].pos!=null).map(k=>{const b=r.bench[k];const [n,dir]=ITEMS[k];
     return `<div class="bar"><span>${n}：<b>${fmt(k,b.value)}</b>${dir==='down'?'<span class="note">（少ないほど良い）</span>':''}</span><span class="tr" role="img" aria-label="${n}は同業の${posTxt(b.pos)}"><u></u><i style="left:${b.pos}%"></i></span><span class="lab"><span>悪い</span><span>中央値 ${fmt(k,b.avg)}・${posTxt(b.pos)}（${b.n}社中）</span><span>良い</span></span></div>`}).join('')||'<p class="note" style="margin:0">比べられる数字がありません。</p>'}</div>
 
-  <details class="more" id="docBox"><summary>有価証券報告書の形で詳しく見る</summary><div id="docBody"></div></details>
-  <p class="note">最新の有価証券報告書：${per(end)}（${esc((r.latest||{}).submitted)} 提出、書類管理番号 ${esc((r.latest||{}).doc)}）。原本はEDINETで確かめられます。</p>`;
+  <details class="more" id="docBox"><summary>${listed?'有価証券報告書の形で詳しく見る':'表の形で詳しく見る'}</summary><div id="docBody"></div></details>
+  <p class="note">${listed?`最新の有価証券報告書：${per(end)}（${esc((r.latest||{}).submitted)} 提出、書類管理番号 ${esc((r.latest||{}).doc)}）。原本はEDINETで確かめられます。`:`法人番号 ${esc(r.jcn)}。認定と職場情報はgBizINFO、理念の言葉は公式サイトから取っています（${esc(r.updated)}時点）。`}</p>`;
   $('cmpBtn').addEventListener('click',()=>{if(S.cmp.includes(e))S.cmp=S.cmp.filter(x=>x!==e);else{S.cmp=[...S.cmp,e].slice(-3)}save();renderCo(e)});
   el.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='コピーしました'}catch(err){b.textContent='コピーできませんでした'}}));
   $('docBox').addEventListener('toggle',()=>{if($('docBox').open&&!$('docBody').innerHTML)$('docBody').innerHTML=docView(r,ws,ts,ps)},{once:false});
@@ -367,9 +384,9 @@ function docView(r,ws,ts,ps){
   <p style="text-align:center">【会社名】${esc(r.name)}　【業種】${esc(r.industry)}</p>
   <h4>第1【会社の言葉】</h4>
   <div class="tw"><table><thead><tr><th style="width:7em">区分</th><th>原文</th></tr></thead><tbody>${ws.map(w=>`<tr><td>${esc(w.kind)}</td><td>${esc(w.text)}</td></tr>`).join('')||'<tr><td colspan="2">該当事項はありません。</td></tr>'}</tbody></table></div>
-  <p>（注）出典：有価証券報告書 ${per((r.mvv||{}).end)}（書類管理番号 ${esc((r.mvv||{}).doc)}）。</p>
+  <p>（注）出典：${(r.mvv||{}).src?'公式サイト '+esc(r.mvv.src):`有価証券報告書 ${per((r.mvv||{}).end)}（書類管理番号 ${esc((r.mvv||{}).doc)}）`}。</p>
   <h4>第2【言行の照合】</h4>
-  ${ts.map((t,i)=>{const x=ck[t];return `<h5>${i+1}【${esc(TH[t]||t)}】判定：${V[x.v][0]}</h5>${x.facts.length?`<div class="tw"><table><thead><tr><th>項目</th><th>当社</th><th>同業の中央値</th><th>位置</th><th>出典・時点</th></tr></thead><tbody>${x.facts.map(f=>f.kind==='promise'?`<tr><td>約束「${esc(f.k)}」</td><td colspan="3">${PV[f.val][0]}</td><td>${esc(f.src)} ${per(f.at)}</td></tr>`:`<tr><td>${esc(f.k)}</td><td class="n">${esc(f.val)}</td><td class="n">${esc(f.avg||'―')}</td><td class="n">${posTxt(f.pos)}</td><td>${esc(f.src)} ${per(f.at)}</td></tr>`).join('')}</tbody></table></div>`:'<p>確かめる事実はない。</p>'}`}).join('')||'<p>該当事項はありません。</p>'}
+  ${ts.map((t,i)=>{const x=ck[t];return `<h5>${i+1}【${esc(TH[t]||t)}】判定：${V[x.v][0]}</h5>${x.facts.length?`<div class="tw"><table><thead><tr><th>項目</th><th>当社</th><th>同業の中央値</th><th>位置</th><th>出典・時点</th></tr></thead><tbody>${x.facts.map(f=>f.kind==='cert'?`<tr><td>${esc(f.val)}「${esc(f.k)}」</td><td colspan="3">${esc(f.at)}</td><td>${esc(f.src)}</td></tr>`:f.kind==='promise'?`<tr><td>約束「${esc(f.k)}」</td><td colspan="3">${PV[f.val][0]}</td><td>${esc(f.src)} ${per(f.at)}</td></tr>`:`<tr><td>${esc(f.k)}</td><td class="n">${esc(f.val)}</td><td class="n">${esc(f.avg||'―')}</td><td class="n">${posTxt(f.pos)}</td><td>${esc(f.src)} ${per(f.at)}</td></tr>`).join('')}</tbody></table></div>`:'<p>確かめる事実はない。</p>'}`}).join('')||'<p>該当事項はありません。</p>'}
   <h4>第3【約束の追跡】</h4>
   ${ps.map((p,i)=>{const pts=(p.points||[]);return `<h5>${i+1}【${esc(p.text)}】</h5><p>初出：${per(p.first)}　期限：${p.deadline?per(p.deadline):'なし'}　目標：${p.target!=null?num(p.target)+esc(p.unit):'―'}　判定：${PV[p.verdict][0]}</p><div class="tw"><table><thead><tr>${pts.map(x=>`<th>${per(x[0])}</th>`).join('')}</tr></thead><tbody><tr>${pts.map(x=>`<td class="n">${x[1]==null?'―':num(moneyPt(p,x[1]))}</td>`).join('')}</tr></tbody></table></div>`}).join('')||'<p>該当事項はありません。</p>'}
   <h4>第4【業界の中での位置】</h4>
@@ -384,6 +401,8 @@ async function renderCompare(){
   const rs=[];for(const e of S.cmp){try{rs.push([e,await rec(e)])}catch(err){}}
   const ths=[...new Set(rs.flatMap(([,r])=>Object.keys(r.check||{})))];
   el.innerHTML=`<div class="tw"><table class="cmp"><thead><tr><th></th>${rs.map(([e,r])=>`<th><a href="#co-${e}">${esc(r.name)}</a><br><button class="link" data-rm="${e}">外す</button></th>`).join('')}</tr></thead><tbody>
+    <tr><th scope="row">健康経営優良法人</th>${rs.map(([,r])=>`<td>${(r.kenko||{}).list?`<span class="badge kk">${(r.kenko||{}).w500?'ホワイト500':'認定'}</span>`:'<span class="note">―</span>'}</td>`).join('')}</tr>
+    <tr><th scope="row">国などの認定</th>${rs.map(([,r])=>`<td>${curCerts(r).map(a=>esc(a.title)).slice(0,5).join('<br>')||'<span class="note">―</span>'}</td>`).join('')}</tr>
     <tr><th scope="row">掲げた言葉</th>${rs.map(([,r])=>`<td>${((r.mvv||{}).words||[]).slice(0,3).map(w=>'「'+esc(w.text)+'」').join('<br>')||'―'}</td>`).join('')}</tr>
     ${ths.map(t=>`<tr><th scope="row">${esc(TH[t]||t)}</th>${rs.map(([,r])=>`<td>${(r.check||{})[t]?badge(r.check[t].v):'<span class="note">掲げていない</span>'}</td>`).join('')}</tr>`).join('')}
     <tr><th scope="row">約束の達成</th>${rs.map(([,r])=>{const ps=(r.history||{}).promises||[];const k=ps.filter(p=>p.verdict==='kept').length,b=ps.filter(p=>['late','gone'].includes(p.verdict)).length;return `<td>${ps.length?`達成 ${k}／未達 ${b}（全${ps.length}件）`:'<span class="note">未作成</span>'}</td>`}).join('')}</tr>
@@ -405,7 +424,8 @@ function show(){const h=location.hash.slice(1);const v=h.startsWith('co')&&!h.st
   try{LIST=await getJSON('companies.json')}catch(e){LIST=[]}
   LIST.forEach(c=>BY[c.e]=c);
   $('fInd').insertAdjacentHTML('beforeend',(META.industries||[]).map(x=>x[0]).filter(Boolean).map(i=>`<option>${esc(i)}</option>`).join(''));
-  if(META.built)$('foot').insertAdjacentText('beforeend',`　データ更新：${META.built}（上場企業 ${(META.companies||0).toLocaleString()}社・理念の言葉 ${(META.words||0).toLocaleString()}件）`);
+  if(META.built)$('foot').insertAdjacentText('beforeend',`　データ更新：${META.built}（${META.kenko?`健康経営優良法人 ${((META.kenko.listed||0)+(META.kenko.unlisted||0)).toLocaleString()}法人・`:''}掲載 ${(META.companies||0).toLocaleString()}社・理念の言葉 ${(META.words||0).toLocaleString()}件）`);
+  if(!LIST.some(c=>c.hk)){$('fHk').checked=false;$('fHk').closest('label').style.display='none'}
   window.addEventListener('hashchange',show);show();
 })();
 }

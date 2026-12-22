@@ -6,7 +6,9 @@
   EDINET_API_KEY     必須
   GEMINI_API_KEY     理念の言葉と約束の抜き出しに使う（無ければ、理念はルールで抜き出し、約束の追跡は作らない）
   ANTHROPIC_API_KEY  GEMINI_API_KEY の代わりに Claude を使う場合
-  GBIZ_TOKEN         任意（残業時間・有給取得率）
+  GBIZ_TOKEN         健康経営優良法人（上場していない会社）を載せるのに必須。上場企業では残業時間・有給取得率に使う
+  KENKO_LIST_URL     健康経営優良法人（大規模法人部門）の一覧 Excel のアドレス（初期値は2026年版）
+  WHITE_MAX          1回で読む健康経営優良法人の数（初期値 500）。gBizINFO と公式サイトを読むので時間がかかる
   MODEL              使うモデル（初期値 gemini-flash-latest）
   TIME_BUDGET_MIN    1回で動く時間（分、初期値 320）
   MAX_AI_COMPANIES   1回でAIにかける会社の数（初期値 300）
@@ -18,9 +20,10 @@ import collections
 import datetime as dt
 import json
 import os
+import re
 import time
 
-from . import ai, bench, check, edinet, extract, gbiz, mvv, promises
+from . import ai, bench, check, edinet, extract, gbiz, mvv, promises, site, white
 
 
 def log(*a):
@@ -171,6 +174,79 @@ def main(argv=None):
         done_ai += 1
     log('約束の追跡をした会社', done_ai, '／残り', max(0, len(todo) - done_ai))
 
+    # 4.5 健康経営優良法人（大規模法人部門）：上場していない会社も載せる
+    wpath = os.path.join(a.state, 'white.json')
+    wst = jload(wpath, {})
+    wurl = os.environ.get('KENKO_LIST_URL') or white.DEFAULT_URL
+    wmax = int(os.environ.get('WHITE_MAX') or 500)
+    if gtoken:
+        if wst.get('url') != wurl or wst.get('loaded', '') < (today - dt.timedelta(days=7)).isoformat():
+            try:
+                wst.update({'url': wurl, 'list': white.load(wurl), 'loaded': today.isoformat()})
+            except Exception as err:
+                log('健康経営優良法人の一覧を読めません', err)
+        year = (re.search(r'(20\d\d)', wurl) or [None, ''])[1]
+        by_jcn = {r.get('jcn'): e for e, r in recs.items() if r.get('jcn')}
+        done = wst.setdefault('done', {})
+        items = [x for x in wst.get('list') or [] if x.get('jcn')]
+        log('健康経営優良法人', len(wst.get('list') or []), '／法人番号あり', len(items))
+        # 前に読んだ会社のデータを読み込む
+        for x in items:
+            k = 'J' + x['jcn']
+            if x['jcn'] not in by_jcn and k not in recs:
+                r0 = jload(os.path.join(cdir, k + '.json'), None)
+                if r0:
+                    recs[k] = r0
+        reader, wdone, wai = site.Reader(), 0, 0
+        for x in sorted(items, key=lambda x: done.get(x['jcn'], '')):
+            if wdone >= wmax or time.time() > deadline - 10 * 60:
+                break
+            have = ('J' + x['jcn']) in recs or (x['jcn'] in by_jcn and recs[by_jcn[x['jcn']]].get('kenko'))
+            retry_ai = aicfg and not ai.STATS['stopped'] and ((recs.get('J' + x['jcn']) or {}).get('mvv') or {}).get('by') in ('rule', 'fail')
+            if have and not retry_ai and done.get(x['jcn'], '') > (today - dt.timedelta(days=30)).isoformat():
+                continue  # 30日以内に読んだ会社は読み直さない（データが消えていれば読み直す）
+            jcn = x['jcn']
+            hk = {'year': year, 'w500': bool(x.get('white500')), 'list': f'健康経営優良法人{year}（大規模法人部門）'}
+            listed_cert = {'title': hk['list'] + ('・ホワイト500' if hk['w500'] else ''), 'date': f'{year}-03-09' if year else '',
+                           'until': f'{int(year) + 1}-03-31' if year else '', 'by': '日本健康会議・経済産業省', 'category': '認定'}
+            try:
+                certs = gbiz.certifications(gtoken, jcn)
+                if not any('健康経営' in c['title'] and year in c['title'] for c in certs):
+                    certs = [listed_cert] + certs  # gBizINFO にまだ載っていなければ、認定法人一覧の公表を使う
+                if jcn in by_jcn:  # 上場企業：有価証券報告書のデータに、認定を足す
+                    e = by_jcn[jcn]
+                    recs[e].update({'certs': certs, 'kenko': hk})
+                    jsave(os.path.join(cdir, e + '.json'), recs[e])
+                else:
+                    k = 'J' + jcn
+                    path = os.path.join(cdir, k + '.json')
+                    rec = recs.get(k) or {}
+                    b = gbiz.basic(gtoken, jcn)
+                    old = rec.get('mvv') or {}
+                    want = aicfg and not ai.STATS['stopped'] and wai < max_ai
+                    if old.get('v') == mvv.VERSION and (old.get('by') == 'ai' or (old.get('by') in ('rule', 'none') and not want)):
+                        mv = old
+                    else:
+                        mv = site.read_words(b.get('url'), x['name'], aicfg if want else None, reader)
+                        wai += 1 if want and mv.get('by') != 'none' else 0
+                    rec = {**rec, 'edinet': k, 'name': x['name'] or b.get('name', ''), 'kana': b.get('kana', ''),
+                           'industry': x.get('industry') or '', 'sec': '', 'jcn': jcn, 'listed': False,
+                           'profile': {'location': b.get('location') or (x.get('pref', '') + x.get('city', '')), 'employees': b.get('employees', ''),
+                                       'summary': b.get('summary', ''), 'url': b.get('url', '')},
+                           'metrics': gbiz.workplace(gtoken, jcn, gkeys), 'certs': certs, 'kenko': hk, 'mvv': mv,
+                           'updated': today.isoformat()}
+                    recs[k] = rec
+                    jsave(path, rec)
+                done[jcn] = today.isoformat()
+                wdone += 1
+            except Exception as err:  # 1社の失敗で全体を止めない
+                log('健康経営優良法人を読めません', jcn, err)
+        jsave(wpath, wst, compact=True)
+        log('健康経営優良法人を読んだ', wdone, '／公式サイトをAIで読んだ', wai, '／残り',
+            sum(1 for x in items if done.get(x['jcn'], '') <= (today - dt.timedelta(days=30)).isoformat()))
+    else:
+        log('GBIZ_TOKEN が無いので、健康経営優良法人（上場していない会社）は載せません')
+
     # 5. 業界の中での位置と、サイト用の一覧
     pos = bench.compute([{'edinet': e, 'industry': r.get('industry', ''), 'metrics': r.get('metrics', {})} for e, r in recs.items()])
     rows, inds, words = [], {}, []
@@ -203,6 +279,7 @@ def main(argv=None):
             'kept': [sum(1 for p in judged if p['verdict'] == 'kept'), len(judged)] if h else None,
             'rl': 'reloc' in (r.get('flags') or {}),
             'w': [w['text'] for w in ws[:3]], 'ck': {t: x['v'] for t, x in r['check'].items()},
+            'hk': 1 if r.get('kenko') else 0, 'w5': 1 if (r.get('kenko') or {}).get('w500') else 0, 'l': 0 if r.get('listed') is False else 1,
         })
         inds[r.get('industry', '')] = inds.get(r.get('industry', ''), 0) + 1
     jsave(os.path.join(a.out, 'companies.json'), rows, compact=True)
@@ -211,6 +288,9 @@ def main(argv=None):
         'built': today.isoformat(), 'companies': len(rows), 'tracked': sum(1 for r in rows if r['kept'] is not None),
         'industries': sorted(inds.items(), key=lambda x: -x[1]), 'years': years, 'model': aicfg['model'] if aicfg else None, 'words': len(words),
         'gbiz': bool(gtoken), 'ai': ai.summary(),
+        'kenko': {'year': (re.search(r'(20\d\d)', wurl) or [None, ''])[1], 'listed': sum(1 for r in rows if r['hk'] and r['l']),
+                  'unlisted': sum(1 for r in rows if r['hk'] and not r['l']), 'w500': sum(1 for r in rows if r['w5']),
+                  'in_list': len(wst.get('list') or [])},
         'mvv': dict(collections.Counter(((r.get('mvv') or {}).get('by') or 'none') for r in recs.values())),
     })
     jsave(gkeys_path, sorted(gkeys))

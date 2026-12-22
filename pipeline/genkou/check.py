@@ -8,6 +8,9 @@
   none   開示なし    確かめる事実が出ていない
   hard   面接で確認  数字で確かめにくいテーマ
 """
+import datetime as dt
+import re
+
 from . import bench, mvv
 
 EVIDENCE = {
@@ -18,6 +21,17 @@ EVIDENCE = {
     'society': ([], ['地域・社会', '環境']),
 }
 SRC = {'overtime': '職場情報（gBizINFO）', 'paid_leave': '職場情報（gBizINFO）'}
+# 国などの認定・表彰と、それで確かめられるテーマ（gBizINFO の届出・認定情報と表彰情報）
+CERTS = [
+    (re.compile(r'健康経営'), ['care']),
+    (re.compile(r'安全衛生優良'), ['care']),
+    (re.compile(r'くるみん'), ['care', 'diverse']),
+    (re.compile(r'えるぼし'), ['diverse']),
+    (re.compile(r'ユースエール|若者雇用'), ['grow', 'care']),
+    (re.compile(r'もにす|障害者雇用'), ['diverse']),
+    (re.compile(r'地域未来牽引|地域貢献|地域'), ['society']),
+    (re.compile(r'イノベーション|ベンチャー|J-Startup|新事業|DX認定'), ['challenge']),
+]
 GOOD, BAD = 60, 30  # 同業内の位置（0〜100、高いほど良い）
 PROMISE_GOOD, PROMISE_BAD = {'kept'}, {'late'}
 
@@ -45,6 +59,10 @@ def theme(rec, th):
         facts.append({'kind': 'metric', 'k': bench.ITEMS[k][0], 'item': k, 'val': _fmt(k, x['value']),
                       'avg': _fmt(k, x['avg']) if x.get('avg') is not None else None, 'pos': pos, 'n': x.get('n'),
                       'src': SRC.get(k, '有価証券報告書'), 'at': end, 'good': good})
+    for a in current_certs(rec):
+        if th in a['themes']:
+            facts.append({'kind': 'cert', 'k': a['title'], 'val': '認定' if a.get('category') != '表彰' else '表彰',
+                          'src': 'gBizINFO' + (f"（{a['by']}）" if a.get('by') else ''), 'at': a['date'], 'good': 1})
     for i, p in enumerate((rec.get('history') or {}).get('promises') or []):
         if not set(p.get('tags') or []) & set(tags):
             continue
@@ -54,6 +72,22 @@ def theme(rec, th):
     w = sum(1 for f in facts if f['good'] < 0)
     v = 'none' if not facts else 'match' if g and not w else 'gap' if w and not g else 'mixed' if g and w else 'avg'
     return {'v': v, 'facts': facts}
+
+
+def current_certs(rec):
+    """今有効な認定・表彰（期限切れは除く。期限の書かれていないものは4年以内）と、確かめられるテーマ。"""
+    today = rec.get('updated') or dt.date.today().isoformat()
+    old = str(int(today[:4]) - 4) + today[4:]
+    out, seen = [], set()
+    for a in rec.get('certs') or []:
+        if (a.get('until') and a['until'] < today) or (not a.get('until') and a.get('date', '') < old):
+            continue
+        ths = sorted({t for p, ts in CERTS if p.search(a['title']) for t in ts})
+        key = re.sub(r'[0-9０-９]{4}|（.*?）|\(.*?\)', '', a['title'])
+        if ths and key not in seen:
+            seen.add(key)
+            out.append({**a, 'themes': ths})
+    return out
 
 
 def company(rec):

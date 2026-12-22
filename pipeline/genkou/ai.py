@@ -40,10 +40,12 @@ def config():
 
 
 def _json(text):
-    a, b = text.find('{'), text.rfind('}')
-    if a < 0 or b < a:
+    """答えの中の最初のJSONを読む。後ろに2つ目のJSONや説明文が続いていても、最初の1つだけを使う。"""
+    a = text.find('{')
+    if a < 0:
         raise RuntimeError('AIの答えにJSONが無い')
-    return json.loads(text[a:b + 1], strict=False)  # 文字列の中の改行などを許す
+    obj, _ = json.JSONDecoder(strict=False).raw_decode(text[a:])  # 文字列の中の改行などを許す
+    return obj
 
 
 def _pace(cfg):

@@ -97,6 +97,11 @@ NAMES = {n: e for e, n, *_ in BANKS} | {'Ｇ通信株式会社': 'E00007'}
 def ai_reply(prompt):
     AI_CALLS.append(prompt)
     if '理念に関係する部分' in prompt:
+        if '会社：みやこ精工株式会社' in prompt:
+            assert '経営理念' in prompt and 'ものづくりで' in prompt
+            return {'words': [{'text': 'ものづくりで、まちを元気に。', 'kind': '経営理念', 'themes': ['society']},
+                              {'text': '挑戦を楽しむ。', 'kind': '行動指針', 'themes': ['challenge']},
+                              {'text': '世界をリードする。', 'kind': 'ビジョン', 'themes': ['challenge']}]}
         e = next(e for n, e in NAMES.items() if f'会社：{n}' in prompt)
         if e == 'E00001':
             return {'words': [{'text': '地域とともに、未来をつくる。', 'kind': '経営理念', 'themes': ['society']},
@@ -117,6 +122,79 @@ def ai_reply(prompt):
     ], 'values': [{'text': '社員が働きがいを感じる職場をつくる', 'period': '2021-03-31', 'tags': ['働き方・休み']}]}
 
 
+# ── 健康経営優良法人（大規模）の一覧・gBizINFO・公式サイトの偽物 ──
+def make_xlsx(sheets):
+    """標準ライブラリだけで、最小の xlsx を作る（共有文字列を使う）。"""
+    from xml.sax.saxutils import escape
+    strings, idx = [], {}
+    def si(v):
+        if v not in idx:
+            idx[v] = len(strings)
+            strings.append(v)
+        return idx[v]
+    def colname(i):
+        s = ''
+        i += 1
+        while i:
+            i, r = divmod(i - 1, 26)
+            s = chr(65 + r) + s
+        return s
+    sheet_xml = []
+    for name, rows in sheets:
+        body = []
+        for ri, row in enumerate(rows, 1):
+            cells = []
+            for ci, v in enumerate(row):
+                ref = f'{colname(ci)}{ri}'
+                if isinstance(v, (int, float)):
+                    cells.append(f'<c r="{ref}"><v>{v}</v></c>')
+                elif v != '':
+                    cells.append(f'<c r="{ref}" t="s"><v>{si(v)}</v></c>')
+            body.append(f'<row r="{ri}">{"".join(cells)}</row>')
+        sheet_xml.append('<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>' + ''.join(body) + '</sheetData></worksheet>')
+    b = io.BytesIO()
+    with zipfile.ZipFile(b, 'w') as z:
+        z.writestr('xl/workbook.xml', '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>'
+                   + ''.join(f'<sheet name="{escape(n)}" sheetId="{i + 1}" r:id="rId{i + 1}"/>' for i, (n, _) in enumerate(sheets)) + '</sheets></workbook>')
+        z.writestr('xl/_rels/workbook.xml.rels', '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+                   + ''.join(f'<Relationship Id="rId{i + 1}" Type="worksheet" Target="worksheets/sheet{i + 1}.xml"/>' for i in range(len(sheets))) + '</Relationships>')
+        for i, x in enumerate(sheet_xml):
+            z.writestr(f'xl/worksheets/sheet{i + 1}.xml', x)
+        z.writestr('xl/sharedStrings.xml', '<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' + ''.join(f'<si><t>{escape(t)}</t></si>' for t in strings) + '</sst>')
+    return b.getvalue()
+
+
+KENKO_URL = 'https://kenko-keiei.jp/wp-content/uploads/2026/05/nintei2026_daikibo20260512.xlsx'
+HEAD = ['No.', '認定法人名', '左記法人と共に認定された法人名', '法人番号', '都道府県', '市区町村', '業種']
+KENKO = make_xlsx([
+    ('ホワイト500', [['健康経営優良法人2026（大規模法人部門（ホワイト500））認定法人一覧'], HEAD,
+                    [1, 'Ｂ銀行株式会社', '', '0000000000002', '東京都', '千代田区', '銀行業'],
+                    [2, 'みやこ精工株式会社', '', 1234567890123, '京都府', '京都市', '機械']]),
+    ('優良法人（大）', [HEAD,
+                    [1, 'Ａ銀行株式会社', '', '0000000000001', '東京都', '千代田区', '銀行業'],
+                    [2, '医療法人はなまる会', '', '2345678901234', '大阪府', '大阪市', '医療法人、社会福祉法人、健保組合'],
+                    [3, 'あおぞら運輸株式会社', '', '3456789012345', '兵庫県', '神戸市', '陸運業'],
+                    [4, '番号なし株式会社', '', '', '奈良県', '奈良市', 'サービス業']]),
+    ('業種別認定数', [['業種', '認定数'], ['機械', 1]]),
+])
+GBIZ_BASIC = {'1234567890123': {'name': 'みやこ精工株式会社', 'kana': 'ミヤコセイコウ', 'location': '京都府京都市下京区', 'company_url': 'https://miyako.example/',
+                                'employee_number': 820, 'industry': ['製造業'], 'business_summary': '精密部品の製造'},
+              '2345678901234': {'name': '医療法人はなまる会', 'company_url': None, 'employee_number': 1200},
+              '3456789012345': {'name': 'あおぞら運輸株式会社', 'company_url': 'http://aozora.example', 'employee_number': 900}}
+GBIZ_CERT = {'1234567890123': [{'title': 'くるみん', 'date_of_approval': '2024-05-01', 'government_departments': '厚生労働省'},
+                               {'title': 'えるぼし（2段階目）', 'date_of_approval': '2019-01-10', 'expiration_date': '2022-01-09', 'government_departments': '厚生労働省'}],
+             '0000000000002': [{'title': '健康経営優良法人2026（大規模法人部門（ホワイト500））', 'date_of_approval': '2026-03-09', 'expiration_date': '2027-03-31', 'government_departments': '経済産業省'}]}
+GBIZ_COMM = {'1234567890123': [{'title': '地域未来牽引企業', 'date_of_commendation': '2023-12-25', 'government_departments': '経済産業省'}]}
+SITES = {
+    'https://miyako.example/robots.txt': 'User-agent: *\nDisallow: /private/\n',
+    'https://miyako.example/': '<html><head><meta charset="utf-8"><title>みやこ精工</title></head><body><nav><a href="/company/">会社案内</a><a href="/private/x">社内</a><a href="https://other.example/">外部</a></nav><p>精密部品のみやこ精工です。</p></body></html>',
+    'https://miyako.example/company/': '<html><body><ul><li><a href="/company/philosophy/">企業理念</a></li><li><a href="/company/outline/">会社概要</a></li></ul></body></html>',
+    'https://miyako.example/company/philosophy/': '<html><body><h2>経営理念</h2><p>「ものづくりで、まちを元気に。」</p><h3>行動指針</h3><p>挑戦を楽しむ。</p><p>当社は1950年に創業しました。</p></body></html>',
+    'http://aozora.example/robots.txt': 'User-agent: *\nDisallow: /\n',
+}
+SITE_HITS = []
+
+
 def fake_fetch(url, headers=None, data=None, timeout=60):
     J = lambda o: (200, {'Content-Type': 'application/json'}, json.dumps(o).encode())
     if url == edinet.CODELIST:
@@ -135,9 +213,29 @@ def fake_fetch(url, headers=None, data=None, timeout=60):
     m = re.search(r'/documents/S(\d{5})(\d{4})\?type=5', url)
     if m:
         return 200, {'Content-Type': 'application/octet-stream'}, csv_zip('E' + m.group(1), int(m.group(2)))
+    if url == KENKO_URL:
+        return 200, {'Content-Type': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}, KENKO
+    if url in SITES:
+        SITE_HITS.append(url)
+        assert headers.get('User-Agent', '').startswith('GenkouChecker'), '名乗ってから読む'
+        return 200, {'Content-Type': 'text/plain' if url.endswith('robots.txt') else 'text/html; charset=utf-8'}, SITES[url].encode()
+    if url.startswith(('https://miyako.example/', 'http://aozora.example')):
+        assert '/private/' not in url, 'robots.txt で禁止されたページは読まない'
+        SITE_HITS.append(url)
+        return 404, {}, b''
+    m = re.match(r'https://api\.info\.gbiz\.go\.jp/hojin/v2/hojin/(\d{13})(?:/(certification|commendation))?$', url)
+    if m:
+        assert headers['X-hojinInfo-api-token'] == 'GT'
+        jcn, kind = m.group(1), m.group(2)
+        if kind == 'certification':
+            return J({'hojin-infos': [{'certification': GBIZ_CERT.get(jcn, [])}]})
+        if kind == 'commendation':
+            return J({'hojin-infos': [{'commendation': GBIZ_COMM.get(jcn, [])}]})
+        return J({'hojin-infos': [GBIZ_BASIC.get(jcn, {'name': 'x'})]})
     if '/workplace' in url:
         assert headers['X-hojinInfo-api-token'] == 'GT'
         n = int(url.split('/')[-2])
+        n = 3 if n > 10 ** 9 else n
         return J({'hojin-infos': [{'workplace_info': {'base_infos': {'average_age': 40, 'month_average_predetermined_overtime_hours': 10 + n * 2.5, 'female_workers_proportion': 40}, 'compatibility_of_childcare_and_work': {'paid_leave_acquisition_rate': 60 + n}}}]})
     if url == 'https://api.anthropic.com/v1/messages':
         assert headers['x-api-key'] == 'AK'
@@ -189,7 +287,28 @@ def test_all():
 
         run_build(out, state)
         meta = json.load(open(os.path.join(out, 'meta.json'), encoding='utf-8'))
-        assert meta['companies'] == 7 and meta['tracked'] == 7, meta
+        assert meta['companies'] == 10 and meta['tracked'] == 7, meta
+        # 健康経営優良法人（大規模）：上場2社に認定を足し、上場していない3法人を載せる（法人番号の無い行は載せない）
+        assert meta['kenko'] == {'year': '2026', 'listed': 2, 'unlisted': 3, 'w500': 2, 'in_list': 6}, meta['kenko']
+        rows = {r['e']: r for r in json.load(open(os.path.join(out, 'companies.json'), encoding='utf-8'))}
+        assert rows['E00002']['hk'] == 1 and rows['E00002']['w5'] == 1 and rows['E00002']['l'] == 1
+        assert rows['E00001']['hk'] == 1 and rows['E00001']['w5'] == 0 and rows['E00003']['hk'] == 0
+        mi = json.load(open(os.path.join(out, 'c', 'J1234567890123.json'), encoding='utf-8'))
+        assert rows['J1234567890123']['l'] == 0 and rows['J1234567890123']['w5'] == 1 and rows['J1234567890123']['i'] == '機械'
+        # 公式サイトの理念ページを、会社案内から2段たどって読む。原文に無い言葉（世界をリードする）は捨てる
+        assert [w['text'] for w in mi['mvv']['words']] == ['ものづくりで、まちを元気に。', '挑戦を楽しむ。'], mi['mvv']
+        assert mi['mvv']['src'] == 'https://miyako.example/company/philosophy/' and mi['profile']['url'] == 'https://miyako.example/'
+        assert 'https://other.example/' not in SITE_HITS, '外部のサイトは読まない'
+        # 国などの認定を事実として使う：地域未来牽引企業（表彰）で「社会・地域」が言行一致。期限切れのえるぼしは使わない
+        assert mi['check']['society']['v'] == 'match' and mi['check']['society']['facts'][0]['k'] == '地域未来牽引企業', mi['check']
+        assert mi['kenko'] == {'year': '2026', 'w500': True, 'list': '健康経営優良法人2026（大規模法人部門）'}
+        assert any(c['title'].startswith('健康経営優良法人2026') for c in mi['certs']), '一覧の公表を認定として残す'
+        b = json.load(open(os.path.join(out, 'c', 'E00002.json'), encoding='utf-8'))
+        assert b['kenko']['w500'] and [c['title'] for c in b['certs']] == ['健康経営優良法人2026（大規模法人部門（ホワイト500））'], b['certs']
+        ao = json.load(open(os.path.join(out, 'c', 'J3456789012345.json'), encoding='utf-8'))
+        assert ao['mvv']['by'] == 'none' and 'robots' in ao['mvv']['err'], ao['mvv']
+        ha = json.load(open(os.path.join(out, 'c', 'J2345678901234.json'), encoding='utf-8'))
+        assert ha['mvv']['err'] == 'ホームページの登録なし' and ha['profile']['employees'] == '1200'
         rows = {r['e']: r for r in json.load(open(os.path.join(out, 'companies.json'), encoding='utf-8'))}
         assert 'E00008' not in rows, '非上場は入れない'
         a = json.load(open(os.path.join(out, 'c', 'E00001.json'), encoding='utf-8'))
@@ -215,7 +334,7 @@ def test_all():
         # 理念の言葉：原文に無い言葉（世界一の銀行）は捨てる
         assert a['mvv']['by'] == 'ai' and [w['text'] for w in a['mvv']['words']] == ['地域とともに、未来をつくる。', 'お客さまに誠実であり続ける。', '一人ひとりの挑戦を応援する。'], a['mvv']
         words = json.load(open(os.path.join(out, 'words.json'), encoding='utf-8'))
-        assert len(words) == 21 and words[0]['i'] == 'E00001-0' and words[0]['th'] == ['society'], words[:2]
+        assert len(words) == 23 and words[0]['i'] == 'E00001-0' and words[0]['th'] == ['society'], words[:2]
         # 言行の照合：地域の約束は期限前（記載が消えたかでは判定しない）、誠実は面接で確認
         ck = a['check']
         assert ck['society']['v'] == 'avg' and ck['sincere']['v'] == 'hard', ck  # 地域の約束は期限の無い数値なし→期限前
@@ -234,7 +353,7 @@ def test_all():
         net.fetch = fake_fetch
         run_build(out, state, GEMINI_API_KEY='')
         meta = json.load(open(os.path.join(out, 'meta.json'), encoding='utf-8'))
-        assert meta['companies'] == 7 and meta['tracked'] == 0 and meta['model'] is None
+        assert meta['companies'] == 10 and meta['tracked'] == 0 and meta['model'] is None
         # AIが無くても、理念の言葉はルールで抜き出せる
         a = json.load(open(os.path.join(out, 'c', 'E00001.json'), encoding='utf-8'))
         got = [w['text'] for w in a['mvv']['words']]
@@ -285,18 +404,21 @@ def test_all():
         run_build(out2, state2)
         meta = json.load(open(os.path.join(out2, 'meta.json'), encoding='utf-8'))
         assert meta['ai']['stopped'] and '429' in meta['ai']['stopped'] and meta['ai']['fail'] == 1, meta['ai']
-        assert meta['tracked'] == 0 and meta['mvv'].get('rule') == 7, meta['mvv']
+        assert meta['tracked'] == 0 and meta['mvv'].get('rule') == 8, meta['mvv']  # 上場7社＋公式サイトを読んだ1法人
         # 次の回にAIが使えれば、ルールで読んだ会社をAIで読み直す
         GEMINI_MODE[0] = 'ok'
         run_build(out2, state2)
         a = json.load(open(os.path.join(out2, 'c', 'E00001.json'), encoding='utf-8'))
         meta = json.load(open(os.path.join(out2, 'meta.json'), encoding='utf-8'))
-        assert a['mvv']['by'] == 'ai' and meta['mvv'].get('ai') == 7 and meta['tracked'] == 7, meta
+        assert a['mvv']['by'] == 'ai' and meta['mvv'].get('ai') == 8 and meta['tracked'] == 7, meta  # 公式サイトの1法人もAIで読み直す
         # 時間切れは、やり直して成功すれば失敗に数えない
         GEMINI_MODE[0] = 'timeout'
         ai.reset()
         assert ai.ask({'provider': 'gemini', 'key': 'GK', 'model': 'gemini-flash-latest', 'interval': 0}, '理念に関係する部分 会社：Ａ銀行株式会社')['words']
         assert ai.STATS['ok'] == 1 and ai.STATS['fail'] == 0
+        # JSONが2つ続いて返ってきても、最初の1つを読む。文字列の中の改行も許す
+        assert ai._json('{"words": [{"text": "挑戦\n"}]}\n{"words": []}') == {'words': [{'text': '挑戦\n'}]}
+        assert ai._json('```json\n{"a": 1}\n```') == {'a': 1}
         # 答えが空（考える途中で上限に達した）なら、理由を記録する
         GEMINI_MODE[0] = 'empty'
         ai.reset()

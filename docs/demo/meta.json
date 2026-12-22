@@ -1,6 +1,6 @@
 {
  "built": "2025-12-03",
- "companies": 7,
+ "companies": 10,
  "tracked": 7,
  "industries": [
   [
@@ -10,10 +10,39 @@
   [
    "情報・通信業",
    1
+  ],
+  [
+   "機械",
+   1
+  ],
+  [
+   "医療法人、社会福祉法人、健保組合",
+   1
+  ],
+  [
+   "陸運業",
+   1
   ]
  ],
  "years": 5,
  "model": "gemini-flash-latest",
- "words": 21,
- "gbiz": true
+ "words": 23,
+ "gbiz": true,
+ "ai": {
+  "ok": 15,
+  "fail": 0,
+  "stopped": null,
+  "errors": []
+ },
+ "kenko": {
+  "year": "2026",
+  "listed": 2,
+  "unlisted": 3,
+  "w500": 2,
+  "in_list": 6
+ },
+ "mvv": {
+  "ai": 8,
+  "none": 2
+ }
 }
