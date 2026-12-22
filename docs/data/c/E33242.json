@@ -6,21 +6,21 @@
  "sec": "3989",
  "jcn": "2180001061708",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XC4O",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZOSU",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 163.0,
-  "age": 31.0,
-  "tenure": 4.3,
-  "salary": 4954000.0,
-  "female_mgr": 27.8,
-  "male_leave": 100.0,
-  "roe": 31.24,
-  "equity_ratio": 214.53,
-  "revenue": 8579864000.0,
-  "growth": 142.9
+  "employees": 166.0,
+  "age": 31.6,
+  "tenure": 4.6,
+  "salary": 4720000.0,
+  "female_mgr": 23.8,
+  "male_leave": 0.0,
+  "roe": 44.85,
+  "equity_ratio": 252.76,
+  "revenue": 9699664000.0,
+  "growth": 119.0
  },
  "flags": {},
  "mvv": {
@@ -29,56 +29,61 @@
     "text": "新たな仕組みで、安心な暮らしを、",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XC4O",
-  "end": "2025-09-30"
+  "doc": "S100ZOSU",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 4954000.0,
-   "pos": 6,
-   "n": 597,
-   "top": 94,
-   "avg": 6540000.0
+   "value": 4720000.0,
+   "pos": 3,
+   "n": 598,
+   "top": 97,
+   "avg": 6543500.0
   },
   "tenure": {
-   "value": 4.3,
-   "pos": 29,
-   "n": 598,
-   "top": 71,
+   "value": 4.6,
+   "pos": 34,
+   "n": 599,
+   "top": 66,
    "avg": 6.3
   },
   "female_mgr": {
-   "value": 27.8,
-   "pos": 82,
-   "n": 431,
-   "top": 18,
+   "value": 23.8,
+   "pos": 76,
+   "n": 433,
+   "top": 24,
    "avg": 14.3
   },
   "male_leave": {
-   "value": 100.0,
-   "pos": 79,
-   "n": 377,
-   "top": 21,
-   "avg": 85.7
+   "value": 0.0,
+   "pos": 2,
+   "n": 378,
+   "top": 98,
+   "avg": 85.6
   },
   "growth": {
-   "value": 142.9,
-   "pos": 82,
-   "n": 605,
-   "top": 18,
+   "value": 119.0,
+   "pos": 78,
+   "n": 606,
+   "top": 22,
    "avg": 45.0
   }
  },
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

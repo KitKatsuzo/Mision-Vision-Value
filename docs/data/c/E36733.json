@@ -29,12 +29,14 @@
  "mvv": {
   "words": [
    {
-    "text": "毎日の暮らし",
-    "kind": "経営理念",
-    "themes": []
+    "text": "健全な事業成長を通じて社会に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZP2F",
   "end": "2026-09-30"
@@ -44,31 +46,36 @@
   "salary": {
    "value": 6600380.0,
    "pos": 52,
-   "n": 597,
+   "n": 598,
    "top": 48,
-   "avg": 6540000.0
+   "avg": 6543500.0
   },
   "tenure": {
    "value": 2.5,
    "pos": 4,
-   "n": 598,
+   "n": 599,
    "top": 96,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 14.3,
    "pos": 50,
-   "n": 431,
+   "n": 433,
    "top": 50,
    "avg": 14.3
   },
   "growth": {
    "value": -13.3,
    "pos": 9,
-   "n": 605,
+   "n": 606,
    "top": 91,
    "avg": 45.0
   }
  },
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

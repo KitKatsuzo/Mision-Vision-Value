@@ -6,19 +6,21 @@
  "sec": "241A",
  "jcn": "4011001097376",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCWL",
-  "submitted": "2025-12-25"
+  "end": "2026-09-30",
+  "doc": "S100ZPMJ",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 305.0,
-  "age": 29.7,
-  "tenure": 2.0,
-  "salary": 5606000.0,
-  "roe": 73.6,
-  "equity_ratio": 34.7,
-  "revenue": 4513177000.0,
-  "growth": 409.1
+  "employees": 323.0,
+  "age": 29.2,
+  "tenure": 2.6,
+  "salary": 5445000.0,
+  "female_mgr": 21.4,
+  "male_leave": 100.0,
+  "roe": 1.3,
+  "equity_ratio": 41.2,
+  "revenue": 5023488000.0,
+  "growth": 313.8
  },
  "flags": {},
  "mvv": {
@@ -35,8 +37,7 @@
     "text": "ROCK：固定観念に囚われず、自らが正しいことを全力で証明する",
     "kind": "バリュー",
     "themes": [
-     "challenge",
-     "sincere"
+     "challenge"
     ]
    },
    {
@@ -57,30 +58,44 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCWL",
-  "end": "2025-09-30"
+  "doc": "S100ZPMJ",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 5606000.0,
-   "pos": 21,
-   "n": 597,
-   "top": 79,
-   "avg": 6540000.0
+   "value": 5445000.0,
+   "pos": 16,
+   "n": 598,
+   "top": 84,
+   "avg": 6543500.0
   },
   "tenure": {
-   "value": 2.0,
-   "pos": 2,
-   "n": 598,
-   "top": 98,
+   "value": 2.6,
+   "pos": 5,
+   "n": 599,
+   "top": 95,
    "avg": 6.3
   },
+  "female_mgr": {
+   "value": 21.4,
+   "pos": 72,
+   "n": 433,
+   "top": 28,
+   "avg": 14.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 378,
+   "top": 21,
+   "avg": 85.6
+  },
   "growth": {
-   "value": 409.1,
-   "pos": 96,
-   "n": 605,
-   "top": 4,
+   "value": 313.8,
+   "pos": 95,
+   "n": 606,
+   "top": 5,
    "avg": 45.0
   }
  },
@@ -92,22 +107,18 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "409.1%",
+     "val": "313.8%",
      "avg": "45%",
-     "pos": 96,
-     "n": 605,
+     "pos": 95,
+     "n": 606,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     }
    ]
   },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   },
   "team": {

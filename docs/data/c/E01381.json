@@ -6,21 +6,21 @@
  "sec": "5921",
  "jcn": "1010401007286",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBJH",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZOX8",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 273.0,
+  "employees": 278.0,
   "age": 38.7,
-  "tenure": 13.5,
-  "salary": 6728000.0,
-  "female_mgr": 1.6,
-  "male_leave": 66.7,
-  "roe": 5.1,
-  "equity_ratio": 82.8,
-  "revenue": 24219000000.0,
-  "growth": 28.3
+  "tenure": 13.8,
+  "salary": 6954000.0,
+  "female_mgr": 1.3,
+  "male_leave": 75.0,
+  "roe": 4.4,
+  "equity_ratio": 84.1,
+  "revenue": 26213000000.0,
+  "growth": 18.9
  },
  "flags": {},
  "mvv": {
@@ -36,7 +36,7 @@
     "text": "良い品質、低い原価、早い仕事",
     "kind": "バリュー",
     "themes": [
-     "sincere"
+     "speed"
     ]
    },
    {
@@ -63,44 +63,44 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBJH",
-  "end": "2025-09-30"
+  "doc": "S100ZOX8",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-08",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 6728000.0,
-   "pos": 71,
+   "value": 6954000.0,
+   "pos": 77,
    "n": 88,
-   "top": 29,
+   "top": 23,
    "avg": 6301000.0
   },
   "tenure": {
-   "value": 13.5,
+   "value": 13.8,
    "pos": 18,
    "n": 88,
    "top": 82,
    "avg": 16.3
   },
   "female_mgr": {
-   "value": 1.6,
-   "pos": 24,
+   "value": 1.3,
+   "pos": 19,
    "n": 71,
-   "top": 76,
+   "top": 81,
    "avg": 3.6
   },
   "male_leave": {
-   "value": 66.7,
-   "pos": 43,
+   "value": 75.0,
+   "pos": 49,
    "n": 73,
-   "top": 57,
+   "top": 51,
    "avg": 75.0
   },
   "growth": {
-   "value": 28.3,
-   "pos": 72,
+   "value": 18.9,
+   "pos": 59,
    "n": 88,
-   "top": 28,
+   "top": 41,
    "avg": 15.8
   }
  },
@@ -109,7 +109,7 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
+  "speed": {
    "v": "hard",
    "facts": []
   },

@@ -78,15 +78,15 @@
   },
   "growth": {
    "value": 19.8,
-   "pos": 59,
+   "pos": 60,
    "n": 88,
-   "top": 41,
+   "top": 40,
    "avg": 15.8
   }
  },
  "check": {
   "challenge": {
-   "v": "avg",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
@@ -94,11 +94,11 @@
      "item": "growth",
      "val": "19.8%",
      "avg": "15.8%",
-     "pos": 59,
+     "pos": 60,
      "n": 88,
      "src": "有価証券報告書",
      "at": "2026-03-20",
-     "good": 0
+     "good": 1
     }
    ]
   },

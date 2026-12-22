@@ -107,27 +107,27 @@
   },
   "growth": {
    "value": 31.5,
-   "pos": 60,
+   "pos": 59,
    "n": 209,
-   "top": 40,
-   "avg": 27.1
+   "top": 41,
+   "avg": 27.5
   }
  },
  "check": {
   "challenge": {
-   "v": "match",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
      "val": "31.5%",
-     "avg": "27.1%",
-     "pos": 60,
+     "avg": "27.5%",
+     "pos": 59,
      "n": 209,
      "src": "有価証券報告書",
      "at": "2025-10-31",
-     "good": 1
+     "good": 0
     }
    ]
   },

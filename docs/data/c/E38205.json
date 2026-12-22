@@ -6,19 +6,19 @@
  "sec": "5137",
  "jcn": "9010901033015",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XC5Q",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZPPN",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 109.0,
-  "age": 36.0,
-  "tenure": 4.4,
-  "salary": 6969000.0,
-  "roe": 47.6,
-  "equity_ratio": 47.5,
-  "revenue": 2878647000.0,
-  "growth": 247.8
+  "employees": 130.0,
+  "age": 36.1,
+  "tenure": 5.4,
+  "salary": 7195000.0,
+  "roe": 51.8,
+  "equity_ratio": 37.0,
+  "revenue": 4246959000.0,
+  "growth": 238.5
  },
  "flags": {},
  "mvv": {
@@ -27,15 +27,14 @@
     "text": "移動の進化を後押しする",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "challenge"
+     "society"
     ]
    },
    {
     "text": "グローバルで最も利用されるモビリティデータプラットフォームになる",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
@@ -63,37 +62,36 @@
     "text": "周囲の人が Values を体現するのをサポート",
     "kind": "バリュー",
     "themes": [
-     "team",
-     "grow"
+     "team"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XC5Q",
-  "end": "2025-09-30"
+  "doc": "S100ZPPN",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 6969000.0,
-   "pos": 64,
-   "n": 597,
-   "top": 36,
-   "avg": 6540000.0
+   "value": 7195000.0,
+   "pos": 69,
+   "n": 598,
+   "top": 31,
+   "avg": 6543500.0
   },
   "tenure": {
-   "value": 4.4,
-   "pos": 31,
-   "n": 598,
-   "top": 69,
+   "value": 5.4,
+   "pos": 41,
+   "n": 599,
+   "top": 59,
    "avg": 6.3
   },
   "growth": {
-   "value": 247.8,
-   "pos": 93,
-   "n": 605,
-   "top": 7,
+   "value": 238.5,
+   "pos": 92,
+   "n": 606,
+   "top": 8,
    "avg": 45.0
   }
  },
@@ -102,33 +100,12 @@
    "v": "none",
    "facts": []
   },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "247.8%",
-     "avg": "45%",
-     "pos": 93,
-     "n": 605,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
-    }
-   ]
-  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
   "team": {
    "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
    "facts": []
   }
  }

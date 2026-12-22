@@ -6,21 +6,21 @@
  "sec": "6233",
  "jcn": "7140001038325",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBSH",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZPFK",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 283.0,
-  "age": 43.3,
-  "tenure": 18.5,
-  "salary": 5450793.0,
-  "female_mgr": 2.9,
+  "employees": 278.0,
+  "age": 43.8,
+  "tenure": 18.7,
+  "salary": 5727747.0,
+  "female_mgr": 3.9,
   "male_leave": 100.0,
-  "roe": 5.8,
-  "equity_ratio": 31.4,
-  "revenue": 9569361000.0,
-  "growth": 4.4
+  "roe": 4.8,
+  "equity_ratio": 34.5,
+  "revenue": 9909321000.0,
+  "growth": 2.6
  },
  "flags": {},
  "mvv": {
@@ -43,37 +43,36 @@
     "text": "日本の「残すべき文化」を、新しい形で未来につなぐ",
     "kind": "ミッション",
     "themes": [
-     "challenge",
      "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBSH",
-  "end": "2025-09-30"
+  "doc": "S100ZPFK",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 5450793.0,
-   "pos": 11,
+   "value": 5727747.0,
+   "pos": 19,
    "n": 208,
-   "top": 89,
+   "top": 81,
    "avg": 6911000.0
   },
   "tenure": {
-   "value": 18.5,
-   "pos": 80,
+   "value": 18.7,
+   "pos": 83,
    "n": 209,
-   "top": 20,
+   "top": 17,
    "avg": 15.8
   },
   "female_mgr": {
-   "value": 2.9,
-   "pos": 33,
+   "value": 3.9,
+   "pos": 49,
    "n": 172,
-   "top": 67,
+   "top": 51,
    "avg": 4.0
   },
   "male_leave": {
@@ -84,11 +83,11 @@
    "avg": 83.3
   },
   "growth": {
-   "value": 4.4,
-   "pos": 21,
+   "value": 2.6,
+   "pos": 17,
    "n": 209,
-   "top": 79,
-   "avg": 27.1
+   "top": 83,
+   "avg": 27.5
   }
  },
  "check": {
@@ -99,12 +98,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "4.4%",
-     "avg": "27.1%",
-     "pos": 21,
+     "val": "2.6%",
+     "avg": "27.5%",
+     "pos": 17,
      "n": 209,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     }
    ]

@@ -6,27 +6,27 @@
  "sec": "3965",
  "jcn": "3120001077956",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XB9Q",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZPSY",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 352.0,
-  "age": 38.5,
-  "tenure": 6.7,
-  "salary": 7276000.0,
-  "female_mgr": 8.9,
-  "male_leave": 20.8,
-  "roe": 11.6,
-  "equity_ratio": 56.1,
-  "revenue": 9689408000.0,
-  "growth": 46.1
+  "employees": 375.0,
+  "age": 38.6,
+  "tenure": 6.8,
+  "salary": 7193000.0,
+  "female_mgr": 7.0,
+  "male_leave": 16.6,
+  "roe": 15.5,
+  "equity_ratio": 55.0,
+  "revenue": 10643202000.0,
+  "growth": 57.7
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "ＦＴ（Financial Technology）とＩＴ（Information Technology）の統合により、ファ",
+    "text": "ＦＴとＩＴの統合により、ファイナンシャルウェルネスを創造する",
     "kind": "パーパス",
     "themes": [
      "society"
@@ -61,44 +61,44 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XB9Q",
-  "end": "2025-09-30"
+  "doc": "S100ZPSY",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 7276000.0,
-   "pos": 70,
-   "n": 597,
-   "top": 30,
-   "avg": 6540000.0
+   "value": 7193000.0,
+   "pos": 69,
+   "n": 598,
+   "top": 31,
+   "avg": 6543500.0
   },
   "tenure": {
-   "value": 6.7,
-   "pos": 54,
-   "n": 598,
-   "top": 46,
+   "value": 6.8,
+   "pos": 55,
+   "n": 599,
+   "top": 45,
    "avg": 6.3
   },
   "female_mgr": {
-   "value": 8.9,
-   "pos": 25,
-   "n": 431,
-   "top": 75,
+   "value": 7.0,
+   "pos": 17,
+   "n": 433,
+   "top": 83,
    "avg": 14.3
   },
   "male_leave": {
-   "value": 20.8,
+   "value": 16.6,
    "pos": 5,
-   "n": 377,
+   "n": 378,
    "top": 95,
-   "avg": 85.7
+   "avg": 85.6
   },
   "growth": {
-   "value": 46.1,
-   "pos": 52,
-   "n": 605,
-   "top": 48,
+   "value": 57.7,
+   "pos": 57,
+   "n": 606,
+   "top": 43,
    "avg": 45.0
   }
  },
@@ -114,12 +114,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "46.1%",
+     "val": "57.7%",
      "avg": "45%",
-     "pos": 52,
-     "n": 605,
+     "pos": 57,
+     "n": 606,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 0
     }
    ]

@@ -1,0 +1,114 @@
+{
+ "edinet": "E42353",
+ "name": "株式会社ＧＲＯＷＴＨ　ＶＥＲＳＥ",
+ "kana": "カブシキガイシャグロース　ヴァース",
+ "industry": "情報・通信業",
+ "sec": "710A",
+ "jcn": "4010401161023",
+ "latest": {
+  "end": "2026-09-30",
+  "doc": "S100ZP4Q",
+  "submitted": "2026-12-22"
+ },
+ "metrics": {
+  "employees": 103.0,
+  "age": 34.4,
+  "tenure": 1.9,
+  "salary": 7094000.0,
+  "female_mgr": 0.0,
+  "roe": 23.3,
+  "equity_ratio": 732.76,
+  "revenue": 3748914000.0,
+  "growth": 454.6
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "BUILDING AI to maximize Business Growth",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "顧客へ着実に価値をもたらし、ビジネス成長を真に実現し 日本全体を成長させるAIを実装する。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちはAI構築のプロフェッショナルとして顧客に感動(Wow)を与え続けます。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "doc": "S100ZP4Q",
+  "end": "2026-09-30"
+ },
+ "updated": "2026-12-22",
+ "bench": {
+  "salary": {
+   "value": 7094000.0,
+   "pos": 67,
+   "n": 598,
+   "top": 33,
+   "avg": 6543500.0
+  },
+  "tenure": {
+   "value": 1.9,
+   "pos": 1,
+   "n": 599,
+   "top": 99,
+   "avg": 6.3
+  },
+  "female_mgr": {
+   "value": 0.0,
+   "pos": 2,
+   "n": 433,
+   "top": 98,
+   "avg": 14.3
+  },
+  "growth": {
+   "value": 454.6,
+   "pos": 97,
+   "n": 606,
+   "top": 3,
+   "avg": 45.0
+  }
+ },
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "454.6%",
+     "avg": "45%",
+     "pos": 97,
+     "n": 606,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

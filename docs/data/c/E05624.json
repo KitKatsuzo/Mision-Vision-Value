@@ -6,21 +6,21 @@
  "sec": "2120",
  "jcn": "1010401091628",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100X8TY",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZPUB",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 667.0,
-  "age": 37.4,
-  "tenure": 8.4,
-  "salary": 7120000.0,
-  "female_mgr": 24.6,
-  "male_leave": 52.6,
-  "roe": 21.2,
-  "equity_ratio": 203.08,
-  "revenue": 28127000000.0,
-  "growth": -21.6
+  "employees": 719.0,
+  "age": 37.5,
+  "tenure": 8.2,
+  "salary": 8130000.0,
+  "female_mgr": 23.1,
+  "male_leave": 72.7,
+  "roe": 10.5,
+  "equity_ratio": 217.99,
+  "revenue": 29447000000.0,
+  "growth": -17.6
  },
  "flags": {},
  "mvv": {
@@ -44,84 +44,59 @@
     "text": "利他主義",
     "kind": "その他",
     "themes": [
-     "sincere",
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "あらゆる人の安心と喜びを支える、公正なプラットフォームを構築する。",
+    "kind": "ミッション",
+    "themes": [
      "society"
-    ]
-   },
-   {
-    "text": "経営理念の共有",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "企業文化の設計・浸透",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "内発的動機に基づく挑戦",
-    "kind": "行動指針",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "チームの成果の最大化",
-    "kind": "行動指針",
-    "themes": [
-     "team"
-    ]
-   },
-   {
-    "text": "違いを歓迎するチーム",
-    "kind": "行動指針",
-    "themes": [
-     "diverse",
-     "team"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100X8TY",
-  "end": "2025-09-30"
+  "doc": "S100ZPUB",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 7120000.0,
-   "pos": 78,
-   "n": 548,
-   "top": 22,
-   "avg": 5885000.0
+   "value": 8130000.0,
+   "pos": 88,
+   "n": 547,
+   "top": 12,
+   "avg": 5887000.0
   },
   "tenure": {
-   "value": 8.4,
-   "pos": 64,
-   "n": 551,
-   "top": 36,
+   "value": 8.2,
+   "pos": 63,
+   "n": 550,
+   "top": 37,
    "avg": 6.5
   },
   "female_mgr": {
-   "value": 24.6,
-   "pos": 65,
+   "value": 23.1,
+   "pos": 62,
    "n": 449,
-   "top": 35,
-   "avg": 18.8
+   "top": 38,
+   "avg": 18.5
   },
   "male_leave": {
-   "value": 52.6,
-   "pos": 29,
+   "value": 72.7,
+   "pos": 47,
    "n": 411,
-   "top": 71,
+   "top": 53,
    "avg": 75.0
   },
   "growth": {
-   "value": -21.6,
-   "pos": 6,
-   "n": 555,
-   "top": 94,
-   "avg": 42.4
+   "value": -17.6,
+   "pos": 7,
+   "n": 554,
+   "top": 93,
+   "avg": 41.8
   }
  },
  "check": {
@@ -132,12 +107,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "-21.6%",
-     "avg": "42.4%",
-     "pos": 6,
-     "n": 555,
+     "val": "-17.6%",
+     "avg": "41.8%",
+     "pos": 7,
+     "n": 554,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     }
    ]
@@ -149,39 +124,6 @@
   "sincere": {
    "v": "hard",
    "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "diverse": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "24.6%",
-     "avg": "18.8%",
-     "pos": 65,
-     "n": 449,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "52.6%",
-     "avg": "75%",
-     "pos": 29,
-     "n": 411,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    }
-   ]
   }
  }
 }

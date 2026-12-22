@@ -6,20 +6,20 @@
  "sec": "6563",
  "jcn": "4011001072890",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBZI",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZPT9",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 193.0,
-  "age": 36.6,
-  "tenure": 2.63,
-  "salary": 6313000.0,
-  "female_mgr": 11.4,
-  "roe": 6.99,
-  "equity_ratio": 42.08,
-  "revenue": 11144579000.0,
-  "growth": 127.1
+  "employees": 217.0,
+  "age": 36.1,
+  "tenure": 2.96,
+  "salary": 6405000.0,
+  "female_mgr": 14.0,
+  "roe": 11.07,
+  "equity_ratio": 43.21,
+  "revenue": 11630550000.0,
+  "growth": 83.1
  },
  "flags": {},
  "mvv": {
@@ -41,37 +41,7 @@
     ]
    },
    {
-    "text": "私たちはみらいの為に挑戦し、挑戦を通じて自ら成長します。",
-    "kind": "行動指針",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
-   },
-   {
-    "text": "私たちは周りで起きることを自分事として、自ら行動して責任を果たします。",
-    "kind": "行動指針",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "私たちはお互いの強みと個性を活かし、チームの成果に貢献します。",
-    "kind": "行動指針",
-    "themes": [
-     "diverse",
-     "team"
-    ]
-   },
-   {
-    "text": "私たちは自ら変化を起こし、そして変化を歓迎します。",
-    "kind": "行動指針",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "私たちはすべての人と誠実に向き合い、WIN－WINで持続的な関係を築きます。",
+    "text": "持続的な関係",
     "kind": "行動指針",
     "themes": [
      "sincere",
@@ -81,38 +51,38 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBZI",
-  "end": "2025-09-30"
+  "doc": "S100ZPT9",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 6313000.0,
-   "pos": 60,
-   "n": 548,
-   "top": 40,
-   "avg": 5885000.0
+   "value": 6405000.0,
+   "pos": 62,
+   "n": 547,
+   "top": 38,
+   "avg": 5887000.0
   },
   "tenure": {
-   "value": 2.63,
-   "pos": 8,
-   "n": 551,
-   "top": 92,
+   "value": 2.96,
+   "pos": 11,
+   "n": 550,
+   "top": 89,
    "avg": 6.5
   },
   "female_mgr": {
-   "value": 11.4,
-   "pos": 29,
+   "value": 14.0,
+   "pos": 38,
    "n": 449,
-   "top": 71,
-   "avg": 18.8
+   "top": 62,
+   "avg": 18.5
   },
   "growth": {
-   "value": 127.1,
-   "pos": 85,
-   "n": 555,
-   "top": 15,
-   "avg": 42.4
+   "value": 83.1,
+   "pos": 72,
+   "n": 554,
+   "top": 28,
+   "avg": 41.8
   }
  },
  "check": {
@@ -123,12 +93,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "127.1%",
-     "avg": "42.4%",
-     "pos": 85,
-     "n": 555,
+     "val": "83.1%",
+     "avg": "41.8%",
+     "pos": 72,
+     "n": 554,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     }
    ]
@@ -137,32 +107,11 @@
    "v": "none",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "diverse": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "11.4%",
-     "avg": "18.8%",
-     "pos": 29,
-     "n": 449,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    }
-   ]
-  },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   },
-  "sincere": {
+  "team": {
    "v": "hard",
    "facts": []
   }

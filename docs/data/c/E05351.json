@@ -6,19 +6,19 @@
  "sec": "2370",
  "jcn": "1020001039274",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XB0H",
-  "submitted": "2025-12-17"
+  "end": "2026-09-30",
+  "doc": "S100ZPQM",
+  "submitted": "2026-12-22"
  },
  "metrics": {
   "employees": 107.0,
-  "age": 39.5,
-  "tenure": 8.7,
-  "salary": 5649259.0,
-  "roe": -30.4,
-  "equity_ratio": 88.8,
-  "revenue": 810291000.0,
-  "growth": 18.6
+  "age": 39.6,
+  "tenure": 9.4,
+  "salary": 5648065.0,
+  "roe": -41.9,
+  "equity_ratio": 81.0,
+  "revenue": 821733000.0,
+  "growth": 29.7
  },
  "flags": {},
  "mvv": {
@@ -39,41 +39,75 @@
     ]
    },
    {
+    "text": "Well-Being社会（“身体的・精神的・社会的に良好な状態にある社会“）に貢献するHealthcare Innova",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "メディネットの強み・経験を最大限に活かした成長",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "環境の変化に対応し、継続的成長に向けた変革の推進",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "会社基盤の強化",
+    "kind": "その他",
+    "themes": []
+   },
+   {
     "text": "先を見据え、自ら一歩先の考動ができる",
     "kind": "行動指針",
     "themes": [
-     "challenge",
-     "grow"
+     "grow",
+     "speed"
+    ]
+   },
+   {
+    "text": "先を見据え、自ら考え一歩先の考動ができる",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "speed"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XB0H",
-  "end": "2025-09-30"
+  "doc": "S100ZPQM",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 5649259.0,
+   "value": 5648065.0,
    "pos": 43,
-   "n": 548,
+   "n": 547,
    "top": 57,
-   "avg": 5885000.0
+   "avg": 5887000.0
   },
   "tenure": {
-   "value": 8.7,
-   "pos": 66,
-   "n": 551,
-   "top": 34,
+   "value": 9.4,
+   "pos": 71,
+   "n": 550,
+   "top": 29,
    "avg": 6.5
   },
   "growth": {
-   "value": 18.6,
-   "pos": 29,
-   "n": 555,
-   "top": 71,
-   "avg": 42.4
+   "value": 29.7,
+   "pos": 40,
+   "n": 554,
+   "top": 60,
+   "avg": 41.8
   }
  },
  "check": {
@@ -86,24 +120,28 @@
    "facts": []
   },
   "challenge": {
-   "v": "gap",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "18.6%",
-     "avg": "42.4%",
-     "pos": 29,
-     "n": 555,
+     "val": "29.7%",
+     "avg": "41.8%",
+     "pos": 40,
+     "n": 554,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
+     "at": "2026-09-30",
+     "good": 0
     }
    ]
   },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

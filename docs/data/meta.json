@@ -1,15 +1,15 @@
 {
  "built": "2026-12-22",
  "companies": 3775,
- "tracked": 1993,
+ "tracked": 2239,
  "industries": [
   [
    "情報・通信業",
-   607
+   608
   ],
   [
    "サービス業",
-   559
+   558
   ],
   [
    "小売業",
@@ -138,39 +138,46 @@
  ],
  "years": 5,
  "model": "gemini-flash-lite-latest",
- "words": 14706,
+ "words": 14713,
  "gbiz": false,
  "ai": {
-  "ok": 374,
-  "fail": 16,
+  "ok": 338,
+  "fail": 11,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
   "errors": [
    [
-    "Extra data: line 26 column 4 (char 533)",
+    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (503, b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message",
+    2
+   ],
+   [
+    "Expecting ',' delimiter: line 76 column 69 (char 1721)",
     1
    ],
    [
-    "Extra data: line 14 column 4 (char 258)",
+    "Expecting ',' delimiter: line 71 column 56 (char 1495)",
     1
    ],
    [
-    "Extra data: line 30 column 4 (char 604)",
+    "AIの答えにJSONが無い",
     1
    ],
    [
-    "Expecting ',' delimiter: line 82 column 35 (char 1801)",
-    1
-   ],
-   [
-    "Extra data: line 14 column 4 (char 310)",
+    "Expecting property name enclosed in double quotes: line 12 column 7 (char 292)",
     1
    ]
   ]
  },
+ "kenko": {
+  "year": "2026",
+  "listed": 0,
+  "unlisted": 0,
+  "w500": 0,
+  "in_list": 0
+ },
  "mvv": {
-  "ai": 3593,
+  "ai": 3596,
   "none": 114,
-  "fail": 57,
-  "rule": 11
+  "fail": 56,
+  "rule": 9
  }
 }

@@ -6,25 +6,25 @@
  "sec": "6046",
  "jcn": "1010001143952",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBUR",
-  "submitted": "2025-12-19"
+  "end": "2026-09-30",
+  "doc": "S100ZPRJ",
+  "submitted": "2026-12-22"
  },
  "metrics": {
-  "employees": 48.0,
-  "age": 32.8,
-  "tenure": 5.4,
-  "salary": 5175000.0,
-  "roe": -21.8,
-  "equity_ratio": 72.3,
-  "revenue": 906312000.0,
-  "growth": 35.3
+  "employees": 38.0,
+  "age": 34.9,
+  "tenure": 6.5,
+  "salary": 5414000.0,
+  "roe": -3.7,
+  "equity_ratio": 70.2,
+  "revenue": 1003139000.0,
+  "growth": 31.1
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "出会いをつくる。",
+    "text": "ワクワクする出会いの場を提供する。",
     "kind": "ミッション",
     "themes": [
      "society"
@@ -33,31 +33,31 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBUR",
-  "end": "2025-09-30"
+  "doc": "S100ZPRJ",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 5175000.0,
-   "pos": 28,
-   "n": 548,
-   "top": 72,
-   "avg": 5885000.0
+   "value": 5414000.0,
+   "pos": 35,
+   "n": 547,
+   "top": 65,
+   "avg": 5887000.0
   },
   "tenure": {
-   "value": 5.4,
-   "pos": 39,
-   "n": 551,
-   "top": 61,
+   "value": 6.5,
+   "pos": 50,
+   "n": 550,
+   "top": 50,
    "avg": 6.5
   },
   "growth": {
-   "value": 35.3,
-   "pos": 45,
-   "n": 555,
-   "top": 55,
-   "avg": 42.4
+   "value": 31.1,
+   "pos": 41,
+   "n": 554,
+   "top": 59,
+   "avg": 41.8
   }
  },
  "check": {

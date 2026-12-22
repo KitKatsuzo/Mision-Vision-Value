@@ -6,80 +6,178 @@
  "sec": "9249",
  "jcn": "8180001084777",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCE0",
-  "submitted": "2025-12-23"
+  "end": "2026-09-30",
+  "doc": "S100ZPM1",
+  "submitted": "2026-12-22"
  },
  "metrics": {
   "employees": 162.0,
-  "age": 40.5,
-  "tenure": 6.6,
-  "salary": 5676000.0,
-  "female_mgr": 7.9,
-  "male_leave": 75.0,
-  "roe": 5.5,
-  "equity_ratio": 40.1,
-  "revenue": 11261332000.0,
-  "growth": 61.2
+  "age": 40.1,
+  "tenure": 6.2,
+  "salary": 6212000.0,
+  "female_mgr": 10.8,
+  "male_leave": 67.0,
+  "roe": 9.1,
+  "equity_ratio": 38.6,
+  "revenue": 14177515000.0,
+  "growth": 96.3
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "社会の課題を解決し、必要とされ続ける300年企業を創造する",
+    "text": "事業を通じ、物心両面の幸福を追求すると同時に、かけがえのない地球環境の維持にも貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "社会の課題を解決し、必要とされ続ける300年企業を創造",
     "kind": "ビジョン",
     "themes": [
      "society"
+    ]
+   },
+   {
+    "text": "社会インフラサービスのプロフェッショナル企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "出る杭を伸ばす",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "diverse"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCE0",
-  "end": "2025-09-30"
+  "doc": "S100ZPM1",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "bench": {
   "salary": {
-   "value": 5676000.0,
-   "pos": 44,
-   "n": 548,
-   "top": 56,
-   "avg": 5885000.0
+   "value": 6212000.0,
+   "pos": 59,
+   "n": 547,
+   "top": 41,
+   "avg": 5887000.0
   },
   "tenure": {
-   "value": 6.6,
-   "pos": 51,
-   "n": 551,
-   "top": 49,
+   "value": 6.2,
+   "pos": 47,
+   "n": 550,
+   "top": 53,
    "avg": 6.5
   },
   "female_mgr": {
-   "value": 7.9,
-   "pos": 19,
+   "value": 10.8,
+   "pos": 27,
    "n": 449,
-   "top": 81,
-   "avg": 18.8
+   "top": 73,
+   "avg": 18.5
   },
   "male_leave": {
-   "value": 75.0,
-   "pos": 50,
+   "value": 67.0,
+   "pos": 44,
    "n": 411,
-   "top": 50,
+   "top": 56,
    "avg": 75.0
   },
   "growth": {
-   "value": 61.2,
-   "pos": 62,
-   "n": 555,
-   "top": 38,
-   "avg": 42.4
+   "value": 96.3,
+   "pos": 77,
+   "n": 554,
+   "top": 23,
+   "avg": 41.8
   }
  },
  "check": {
   "society": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6.2年",
+     "avg": "6.5年",
+     "pos": 47,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "621万円",
+     "avg": "589万円",
+     "pos": 59,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "96.3%",
+     "avg": "41.8%",
+     "pos": 77,
+     "n": 554,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "10.8%",
+     "avg": "18.5%",
+     "pos": 27,
+     "n": 449,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "67%",
+     "avg": "75%",
+     "pos": 44,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
   }
  }
 }
