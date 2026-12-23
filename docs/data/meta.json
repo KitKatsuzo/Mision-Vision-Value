@@ -141,7 +141,7 @@
  "words": 14713,
  "gbiz": false,
  "ai": {
-  "ok": 8,
+  "ok": 6,
   "fail": 1,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
   "errors": [
