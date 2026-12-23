@@ -6,74 +6,61 @@
  "sec": "9376",
  "jcn": "1010001031554",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCUO",
-  "submitted": "2025-12-24"
+  "end": "2026-09-30",
+  "doc": "S100ZQ2I",
+  "submitted": "2026-12-23"
  },
  "metrics": {
-  "employees": 47.0,
-  "age": 39.3,
-  "tenure": 14.0,
-  "salary": 5389666.0,
-  "female_mgr": 68.4,
-  "roe": 6.3,
-  "equity_ratio": 57.3,
-  "revenue": 4787696000.0,
-  "growth": 2034.0
+  "employees": 52.0,
+  "age": 35.8,
+  "tenure": 13.5,
+  "salary": 5203996.0,
+  "female_mgr": 71.4,
+  "roe": -2.7,
+  "equity_ratio": 49.8,
+  "revenue": 5733235000.0,
+  "growth": 1042.0
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "公正（フェア）さと透明性と説明責任",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
-  "doc": "S100XCUO",
-  "end": "2025-09-30"
+  "doc": "S100ZQ2I",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-23",
  "bench": {
   "salary": {
-   "value": 5389666.0,
-   "pos": 34,
+   "value": 5203996.0,
+   "pos": 29,
    "n": 547,
-   "top": 66,
+   "top": 71,
    "avg": 5887000.0
   },
   "tenure": {
-   "value": 14.0,
-   "pos": 91,
+   "value": 13.5,
+   "pos": 90,
    "n": 550,
-   "top": 9,
-   "avg": 6.5
+   "top": 10,
+   "avg": 6.6
   },
   "female_mgr": {
-   "value": 68.4,
+   "value": 71.4,
    "pos": 97,
-   "n": 449,
+   "n": 450,
    "top": 3,
-   "avg": 18.5
+   "avg": 18.8
   },
   "growth": {
-   "value": 2034.0,
+   "value": 1042.0,
    "pos": 99,
    "n": 554,
    "top": 1,
-   "avg": 41.8
+   "avg": 41.5
   }
  },
- "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- },
+ "check": {},
  "history": {
   "docs_key": "S100N519,S100PVIT,S100SJHQ,S100V0F4,S100XCUO",
   "periods": [

@@ -6,20 +6,21 @@
  "sec": "4196",
  "jcn": "4011001046358",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCJL",
-  "submitted": "2025-12-24"
+  "end": "2026-09-30",
+  "doc": "S100ZQ13",
+  "submitted": "2026-12-23"
  },
  "metrics": {
-  "employees": 121.0,
-  "age": 33.74,
-  "tenure": 4.16,
-  "salary": 5437406.0,
-  "male_leave": 66.7,
-  "roe": 3.33,
-  "equity_ratio": 43.95,
-  "revenue": 2306479000.0,
-  "growth": 26.1
+  "employees": 123.0,
+  "age": 33.92,
+  "tenure": 4.44,
+  "salary": 5350711.0,
+  "female_mgr": 5.3,
+  "male_leave": 100.0,
+  "roe": 36.16,
+  "equity_ratio": 53.4,
+  "revenue": 2712298000.0,
+  "growth": 20.5
  },
  "flags": {},
  "mvv": {
@@ -28,8 +29,7 @@
     "text": "人と企業の架け橋となる価値ある情報サービスを提供し、人々の生活向上と社会発展に貢献する",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
@@ -40,11 +40,24 @@
     ]
    },
    {
+    "text": "私たちは人の心を満たす商品・サービスがあふれる社会を目指している",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "Professional team for client success",
     "kind": "その他",
     "themes": [
-     "sincere",
-     "team"
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは生活者の喜びのために顧客を成功に導くプロフェッショナル集団である",
+    "kind": "その他",
+    "themes": [
+     "sincere"
     ]
    },
    {
@@ -53,42 +66,56 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "生活者起点のマーケティング支援会社",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCJL",
-  "end": "2025-09-30"
+  "doc": "S100ZQ13",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "bench": {
   "salary": {
-   "value": 5437406.0,
-   "pos": 16,
-   "n": 598,
-   "top": 84,
-   "avg": 6543500.0
+   "value": 5350711.0,
+   "pos": 13,
+   "n": 599,
+   "top": 87,
+   "avg": 6535000.0
   },
   "tenure": {
-   "value": 4.16,
-   "pos": 27,
-   "n": 599,
-   "top": 73,
+   "value": 4.44,
+   "pos": 31,
+   "n": 600,
+   "top": 69,
    "avg": 6.3
   },
+  "female_mgr": {
+   "value": 5.3,
+   "pos": 12,
+   "n": 436,
+   "top": 88,
+   "avg": 14.3
+  },
   "male_leave": {
-   "value": 66.7,
-   "pos": 25,
-   "n": 378,
-   "top": 75,
-   "avg": 85.6
+   "value": 100.0,
+   "pos": 79,
+   "n": 379,
+   "top": 21,
+   "avg": 85.4
   },
   "growth": {
-   "value": 26.1,
-   "pos": 33,
-   "n": 606,
-   "top": 67,
-   "avg": 45.0
+   "value": 20.5,
+   "pos": 29,
+   "n": 607,
+   "top": 71,
+   "avg": 45.2
   }
  },
  "check": {
@@ -97,10 +124,6 @@
    "facts": []
   },
   "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "team": {
    "v": "hard",
    "facts": []
   }

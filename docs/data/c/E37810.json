@@ -6,19 +6,19 @@
  "sec": "9225",
  "jcn": "9010401096413",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XC8K",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZQ48",
+  "submitted": "2026-12-23"
  },
  "metrics": {
-  "employees": 66.0,
-  "age": 38.6,
-  "tenure": 3.0,
-  "salary": 7983000.0,
-  "roe": 13.4,
-  "equity_ratio": 74.8,
-  "revenue": 2239359000.0,
-  "growth": 130.8
+  "employees": 83.0,
+  "age": 39.5,
+  "tenure": 3.3,
+  "salary": 8029000.0,
+  "roe": 3.9,
+  "equity_ratio": 77.3,
+  "revenue": 2302627000.0,
+  "growth": 81.2
  },
  "flags": {
   "benefit": [
@@ -31,12 +31,12 @@
     "text": "幸せの懸け橋に～人と企業を成長へ導く存在であり続ける～",
     "kind": "ビジョン",
     "themes": [
-     "grow",
-     "society"
+     "challenge",
+     "grow"
     ]
    },
    {
-    "text": "公認会計士の経験・知見・想いを集約し、最適配分するプラットフォームを創る",
+    "text": "公認会計士の経験・知見・想いを集約し、最適配分を可能にするプラットフォームを創る",
     "kind": "ミッション",
     "themes": [
      "society"
@@ -45,34 +45,51 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XC8K",
-  "end": "2025-09-30"
+  "doc": "S100ZQ48",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "bench": {
   "salary": {
-   "value": 7983000.0,
+   "value": 8029000.0,
    "pos": 87,
    "n": 547,
    "top": 13,
    "avg": 5887000.0
   },
   "tenure": {
-   "value": 3.0,
-   "pos": 12,
+   "value": 3.3,
+   "pos": 15,
    "n": 550,
-   "top": 88,
-   "avg": 6.5
+   "top": 85,
+   "avg": 6.6
   },
   "growth": {
-   "value": 130.8,
-   "pos": 85,
+   "value": 81.2,
+   "pos": 70,
    "n": 554,
-   "top": 15,
-   "avg": 41.8
+   "top": 30,
+   "avg": 41.5
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "81.2%",
+     "avg": "41.5%",
+     "pos": 70,
+     "n": 554,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []

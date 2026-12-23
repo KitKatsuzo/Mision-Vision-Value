@@ -1,107 +1,111 @@
 {
- "built": "2026-12-22",
- "companies": 3775,
- "tracked": 2239,
+ "built": "2026-12-23",
+ "companies": 4047,
+ "tracked": 2498,
  "industries": [
   [
    "情報・通信業",
-   608
+   652
   ],
   [
    "サービス業",
-   558
+   605
   ],
   [
    "小売業",
-   321
+   332
   ],
   [
    "卸売業",
-   298
+   311
   ],
   [
    "電気機器",
-   229
+   247
   ],
   [
    "機械",
-   209
+   211
   ],
   [
    "化学",
-   199
+   202
   ],
   [
    "建設業",
-   149
+   152
   ],
   [
    "不動産業",
-   129
+   143
   ],
   [
    "食料品",
-   125
+   130
   ],
   [
    "その他製品",
    110
   ],
   [
-   "金属製品",
-   88
+   "輸送用機器",
+   103
   ],
   [
    "銀行業",
-   83
+   93
+  ],
+  [
+   "金属製品",
+   89
   ],
   [
    "医薬品",
-   81
-  ],
-  [
-   "輸送用機器",
-   79
+   85
   ],
   [
    "陸運業",
-   61
+   63
+  ],
+  [
+   "精密機器",
+   53
   ],
   [
    "ガラス・土石製品",
    51
   ],
   [
-   "精密機器",
-   51
+   "その他金融業",
+   49
   ],
   [
    "繊維製品",
    47
   ],
   [
-   "その他金融業",
-   42
+   "鉄鋼",
+   37
   ],
   [
-   "鉄鋼",
-   36
+   "非鉄金属",
+   34
+  ],
+  [
+   "証券、商品先物取引業",
+   34
   ],
   [
    "倉庫・運輸関連",
    34
   ],
   [
-   "証券、商品先物取引業",
+   "保険業",
    33
   ],
   [
-   "非鉄金属",
-   32
-  ],
-  [
    "電気・ガス業",
-   26
+   28
   ],
   [
    "パルプ・紙",
@@ -109,11 +113,15 @@
   ],
   [
    "ゴム製品",
+   17
+  ],
+  [
+   "空運業",
    16
   ],
   [
-   "保険業",
-   15
+   "医療法人、社会福祉法人、健康保険組合等保険者",
+   13
   ],
   [
    "水産・農林業",
@@ -132,36 +140,68 @@
    5
   ],
   [
-   "空運業",
+   "その他、国内法に基づく法人",
    5
+  ],
+  [
+   "社団法人、財団法人、商工会議所・商工会ホウジン",
+   3
+  ],
+  [
+   "社団・財団法人、商工会議所・商工会",
+   3
+  ],
+  [
+   "地方公共団体以外の公法人、特殊法人(独立行政法人、公共組合、公団、公社、事業団 等)",
+   1
+  ],
+  [
+   "士業法人",
+   1
   ]
  ],
  "years": 5,
  "model": "gemini-flash-lite-latest",
- "words": 14713,
- "gbiz": false,
+ "words": 14917,
+ "gbiz": true,
  "ai": {
-  "ok": 6,
-  "fail": 1,
+  "ok": 348,
+  "fail": 16,
   "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
   "errors": [
    [
-    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
+    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (503, b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message",
+    6
+   ],
+   [
+    "Expecting ',' delimiter: line 83 column 35 (char 1809)",
+    1
+   ],
+   [
+    "Expecting ',' delimiter: line 64 column 56 (char 1374)",
+    1
+   ],
+   [
+    "AIの答えにJSONが無い",
+    1
+   ],
+   [
+    "Expecting ',' delimiter: line 146 column 25 (char 3315)",
     1
    ]
   ]
  },
  "kenko": {
   "year": "2026",
-  "listed": 0,
-  "unlisted": 0,
-  "w500": 0,
-  "in_list": 0
+  "listed": 230,
+  "unlisted": 270,
+  "w500": 500,
+  "in_list": 3761
  },
  "mvv": {
-  "ai": 3596,
-  "none": 114,
-  "fail": 56,
-  "rule": 9
+  "ai": 3599,
+  "none": 264,
+  "fail": 102,
+  "rule": 82
  }
 }

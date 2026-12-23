@@ -1,0 +1,83 @@
+{
+ "edinet": "J5200001025491",
+ "name": "アルプス薬品工業株式会社",
+ "kana": "アルプスヤクヒンコウギョウ",
+ "industry": "医薬品",
+ "sec": "",
+ "jcn": "5200001025491",
+ "listed": false,
+ "profile": {
+  "location": "岐阜県飛騨市古川町向町２丁目１０番５０号",
+  "employees": "345",
+  "summary": "医薬品原薬等の製造と販売",
+  "url": "http://www.alps-pharm.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026（大規模法人部門）・ホワイト500",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": true,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "医薬品メーカーとしての自覚と誇りを持ち、 最良の技術で、お客様にとって最高の製品を提供し、世界の人々の健康に貢献する。",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に向上を目指し、自律的に行動する。",
+    "kind": "バリュー",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "http://www.alps-pharm.co.jp/company/greeting.php",
+  "pages": [
+   "http://www.alps-pharm.co.jp/",
+   "http://www.alps-pharm.co.jp/company/greeting.php",
+   "http://www.alps-pharm.co.jp/business/commissioned.php"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-23",
+ "bench": {},
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026（大規模法人部門）・ホワイト500",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

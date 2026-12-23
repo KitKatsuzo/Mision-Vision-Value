@@ -1,0 +1,146 @@
+{
+ "edinet": "E42354",
+ "name": "パイフォトニクス株式会社",
+ "kana": "パイフォトニクスカブシキガイシャ",
+ "industry": "電気機器",
+ "sec": "680A",
+ "jcn": "6080401011384",
+ "latest": {
+  "end": "2026-09-30",
+  "doc": "S100ZPY0",
+  "submitted": "2026-12-23"
+ },
+ "metrics": {
+  "employees": 36.0,
+  "age": 38.7,
+  "tenure": 3.9,
+  "salary": 4508000.0,
+  "roe": 22.3,
+  "equity_ratio": 87.5,
+  "revenue": 551175000.0,
+  "growth": 160.7
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "新しい光の使い方を追求し、顧客と共に価値を創造し、地球の未来を拓きます。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "独自の光応用製品の提供を通じて、産業と暮らしに新しい価値と可能性を提供します。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客と共に新たな用途と市場を開拓し、グローバルに展開する企業を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "挑戦思考",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "即時行動",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "価値創造",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "未来開拓",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "やらまいか",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "doc": "S100ZPY0",
+  "end": "2026-09-30"
+ },
+ "updated": "2026-12-23",
+ "bench": {
+  "salary": {
+   "value": 4508000.0,
+   "pos": 1,
+   "n": 227,
+   "top": 99,
+   "avg": 7085000.0
+  },
+  "tenure": {
+   "value": 3.9,
+   "pos": 2,
+   "n": 227,
+   "top": 98,
+   "avg": 16.1
+  },
+  "growth": {
+   "value": 160.7,
+   "pos": 98,
+   "n": 230,
+   "top": 2,
+   "avg": 20.0
+  }
+ },
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "160.7%",
+     "avg": "20%",
+     "pos": 98,
+     "n": 230,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

@@ -6,19 +6,19 @@
  "sec": "4424",
  "jcn": "4011001062405",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCQC",
-  "submitted": "2025-12-24"
+  "end": "2026-09-30",
+  "doc": "S100ZQ51",
+  "submitted": "2026-12-23"
  },
  "metrics": {
-  "employees": 38.0,
-  "age": 37.6,
-  "tenure": 4.1,
-  "salary": 6547000.0,
-  "roe": -36.2,
-  "equity_ratio": 57.7,
-  "revenue": 2843175000.0,
-  "growth": -62.1
+  "employees": 41.0,
+  "age": 38.7,
+  "tenure": 4.9,
+  "salary": 6639000.0,
+  "roe": 6.4,
+  "equity_ratio": 55.9,
+  "revenue": 3379623000.0,
+  "growth": -48.4
  },
  "flags": {},
  "mvv": {
@@ -27,38 +27,37 @@
     "text": "世界にチャレンジするインターネットサービスを創る",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "challenge"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCQC",
-  "end": "2025-09-30"
+  "doc": "S100ZQ51",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-23",
  "bench": {
   "salary": {
-   "value": 6547000.0,
-   "pos": 50,
-   "n": 598,
-   "top": 50,
-   "avg": 6543500.0
+   "value": 6639000.0,
+   "pos": 53,
+   "n": 599,
+   "top": 47,
+   "avg": 6535000.0
   },
   "tenure": {
-   "value": 4.1,
-   "pos": 27,
-   "n": 599,
-   "top": 73,
+   "value": 4.9,
+   "pos": 36,
+   "n": 600,
+   "top": 64,
    "avg": 6.3
   },
   "growth": {
-   "value": -62.1,
-   "pos": 1,
-   "n": 606,
-   "top": 99,
-   "avg": 45.0
+   "value": -48.4,
+   "pos": 2,
+   "n": 607,
+   "top": 98,
+   "avg": 45.2
   }
  },
  "check": {
@@ -69,19 +68,15 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "-62.1%",
-     "avg": "45%",
-     "pos": 1,
-     "n": 606,
+     "val": "-48.4%",
+     "avg": "45.2%",
+     "pos": 2,
+     "n": 607,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

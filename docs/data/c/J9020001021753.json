@@ -1,0 +1,94 @@
+{
+ "edinet": "J9020001021753",
+ "name": "株式会社NTTデータMSE",
+ "kana": "エヌティーティーデータエムエスイー",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "9020001021753",
+ "listed": false,
+ "profile": {
+  "location": "神奈川県横浜市港北区新横浜３丁目１番地９",
+  "employees": "1700",
+  "summary": "（1）IoTサービス事業\n（2）プロダクトサービス事業\n（3）オートモーティブビジネス事業",
+  "url": "https://www.nttd-mse.com"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026（大規模法人部門）・ホワイト500",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "",
+   "category": "２０１０",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": true,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "情報技術で新しい価値を生み出し、 豊かな未来社会の創造に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "未来の暮らしは、新しい発想から生まれます。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "より便利で快適に。",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "より安全で安心に。",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "https://www.nttd-mse.com/company/vision/",
+  "pages": [
+   "https://www.nttd-mse.com",
+   "https://www.nttd-mse.com/company/vision/",
+   "https://www.nttd-mse.com/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-23",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

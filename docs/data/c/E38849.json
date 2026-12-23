@@ -6,22 +6,32 @@
  "sec": "9330",
  "jcn": "3010001133118",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCV7",
-  "submitted": "2025-12-24"
+  "end": "2026-09-30",
+  "doc": "S100ZQ7A",
+  "submitted": "2026-12-23"
  },
  "metrics": {
-  "employees": 141.0,
-  "age": 36.7,
-  "tenure": 3.8,
-  "salary": 5628000.0,
-  "equity_ratio": 68.8,
-  "revenue": 1547053000.0,
-  "growth": 32.5
+  "employees": 128.0,
+  "age": 36.9,
+  "tenure": 4.4,
+  "salary": 5737000.0,
+  "female_mgr": 34.4,
+  "roe": 0.8,
+  "equity_ratio": 74.3,
+  "revenue": 1674569000.0,
+  "growth": 19.7
  },
  "flags": {},
  "mvv": {
   "words": [
+   {
+    "text": "誰もが自分たちのストーリーを誇れる世界に。",
+    "kind": "パーパス",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
    {
     "text": "一社でも多くの企業のブランディングに伴走し、日本のビジネスシーンを熱く楽しくする！",
     "kind": "ミッション",
@@ -31,43 +41,68 @@
     ]
    },
    {
-    "text": "誰もが自分たちのストーリーを誇れる世界に。",
-    "kind": "パーパス",
+    "text": "人こそが経営の中核である",
+    "kind": "その他",
     "themes": [
-     "society"
+     "grow",
+     "care"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCV7",
-  "end": "2025-09-30"
+  "doc": "S100ZQ7A",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "bench": {
   "salary": {
-   "value": 5628000.0,
-   "pos": 42,
+   "value": 5737000.0,
+   "pos": 45,
    "n": 547,
-   "top": 58,
+   "top": 55,
    "avg": 5887000.0
   },
   "tenure": {
-   "value": 3.8,
-   "pos": 20,
+   "value": 4.4,
+   "pos": 29,
    "n": 550,
-   "top": 80,
-   "avg": 6.5
+   "top": 71,
+   "avg": 6.6
+  },
+  "female_mgr": {
+   "value": 34.4,
+   "pos": 81,
+   "n": 450,
+   "top": 19,
+   "avg": 18.8
   },
   "growth": {
-   "value": 32.5,
-   "pos": 42,
+   "value": 19.7,
+   "pos": 31,
    "n": 554,
-   "top": 58,
-   "avg": 41.8
+   "top": 69,
+   "avg": 41.5
   }
  },
  "check": {
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "34.4%",
+     "avg": "18.8%",
+     "pos": 81,
+     "n": 450,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
@@ -75,6 +110,39 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "4.4年",
+     "avg": "6.6年",
+     "pos": 29,
+     "n": 550,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "574万円",
+     "avg": "589万円",
+     "pos": 45,
+     "n": 547,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
   }
  }
 }

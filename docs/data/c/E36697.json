@@ -6,93 +6,51 @@
  "sec": "4937",
  "jcn": "9010901023800",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCAJ",
-  "submitted": "2025-12-23"
+  "end": "2026-09-30",
+  "doc": "S100ZQ84",
+  "submitted": "2026-12-23"
  },
  "metrics": {
-  "employees": 61.0,
-  "age": 38.6,
-  "tenure": 5.0,
-  "salary": 5870000.0,
-  "roe": 2.1,
-  "equity_ratio": 65.1,
-  "revenue": 1960902000.0,
-  "growth": -58.1
+  "employees": 49.0,
+  "age": 38.8,
+  "tenure": 5.7,
+  "salary": 5880000.0,
+  "roe": 30.5,
+  "equity_ratio": 68.8,
+  "revenue": 2990018000.0,
+  "growth": 9.5
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "自国の未来に希望を創る",
-    "kind": "ミッション",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "細胞＝人類（ヒト）の可能性を最大限に引き出し、悩める人に選択肢を提供する",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
-  "doc": "S100XCAJ",
-  "end": "2025-09-30"
+  "doc": "S100ZQ84",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "bench": {
   "salary": {
-   "value": 5870000.0,
+   "value": 5880000.0,
    "pos": 19,
    "n": 199,
    "top": 81,
    "avg": 7155000.0
   },
   "tenure": {
-   "value": 5.0,
-   "pos": 5,
+   "value": 5.7,
+   "pos": 6,
    "n": 199,
-   "top": 95,
+   "top": 94,
    "avg": 16.0
   },
   "growth": {
-   "value": -58.1,
-   "pos": 1,
+   "value": 9.5,
+   "pos": 33,
    "n": 199,
-   "top": 99,
+   "top": 67,
    "avg": 18.2
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-58.1%",
-     "avg": "18.2%",
-     "pos": 1,
-     "n": 199,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
-    }
-   ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

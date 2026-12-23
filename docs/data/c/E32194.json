@@ -6,98 +6,144 @@
  "sec": "6191",
  "jcn": "6010401072978",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCN2",
-  "submitted": "2025-12-23"
+  "end": "2026-09-30",
+  "doc": "S100ZQ6H",
+  "submitted": "2026-12-23"
  },
  "metrics": {
   "employees": 174.0,
-  "age": 36.9,
-  "tenure": 4.0,
-  "salary": 6097000.0,
-  "female_mgr": 23.9,
-  "male_leave": 66.7,
-  "roe": 12.3,
-  "equity_ratio": 671.08,
-  "revenue": 28104000000.0,
-  "growth": 60.4
+  "age": 37.5,
+  "tenure": 6.9,
+  "salary": 6747000.0,
+  "female_mgr": 26.1,
+  "male_leave": 100.0,
+  "roe": 10.0,
+  "equity_ratio": 711.65,
+  "revenue": 37733000000.0,
+  "growth": 177.7
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "和製OTA No.1を目指し、エアトリが国民的サービスになることを目標にまい進",
-    "kind": "ビジョン",
+    "text": "和製OTA No.1を目指し",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "エアトリが国民的サービスになることを目標に",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "ユーザーファーストで「毎日がファン作り」を標ぼう",
-    "kind": "行動指針",
+    "text": "常にユーザーファースト",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "役職員が誇りを持てる「エアトリ」ブランド作りをミッション",
+    "text": "毎日がファン作り",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "役職員が誇りを持てる「エアトリ」ブランド作りをミッションとして",
     "kind": "ミッション",
     "themes": [
      "care"
     ]
    },
    {
-    "text": "終わりなき成長を目指し",
-    "kind": "経営理念",
+    "text": "終わりなき成長を目指す",
+    "kind": "その他",
     "themes": [
+     "challenge",
      "grow"
+    ]
+   },
+   {
+    "text": "旅館・ホテル・地場企業などと地方自治体に最も必要とされる企業になる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "デジタルのチカラで日本中を豊かにすることを目指す",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCN2",
-  "end": "2025-09-30"
+  "doc": "S100ZQ6H",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-23",
  "bench": {
   "salary": {
-   "value": 6097000.0,
-   "pos": 56,
+   "value": 6747000.0,
+   "pos": 71,
    "n": 547,
-   "top": 44,
+   "top": 29,
    "avg": 5887000.0
   },
   "tenure": {
-   "value": 4.0,
-   "pos": 24,
+   "value": 6.9,
+   "pos": 54,
    "n": 550,
-   "top": 76,
-   "avg": 6.5
+   "top": 46,
+   "avg": 6.6
   },
   "female_mgr": {
-   "value": 23.9,
-   "pos": 64,
-   "n": 449,
-   "top": 36,
-   "avg": 18.5
+   "value": 26.1,
+   "pos": 68,
+   "n": 450,
+   "top": 32,
+   "avg": 18.8
   },
   "male_leave": {
-   "value": 66.7,
-   "pos": 40,
+   "value": 100.0,
+   "pos": 83,
    "n": 411,
-   "top": 60,
+   "top": 17,
    "avg": 75.0
   },
   "growth": {
-   "value": 60.4,
-   "pos": 62,
+   "value": 177.7,
+   "pos": 91,
    "n": 554,
-   "top": 38,
-   "avg": 41.8
+   "top": 9,
+   "avg": 41.5
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "177.7%",
+     "avg": "41.5%",
+     "pos": 91,
+     "n": 554,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []
@@ -107,31 +153,31 @@
    "facts": []
   },
   "care": {
-   "v": "gap",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
-     "val": "4年",
-     "avg": "6.5年",
-     "pos": 24,
+     "val": "6.9年",
+     "avg": "6.6年",
+     "pos": 54,
      "n": 550,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": -1
+     "at": "2026-09-30",
+     "good": 0
     },
     {
      "kind": "metric",
      "k": "平均年間給与",
      "item": "salary",
-     "val": "610万円",
+     "val": "675万円",
      "avg": "589万円",
-     "pos": 56,
+     "pos": 71,
      "n": 547,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 0
+     "at": "2026-09-30",
+     "good": 1
     }
    ]
   },

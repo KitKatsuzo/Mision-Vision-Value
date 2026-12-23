@@ -6,23 +6,28 @@
  "sec": "9248",
  "jcn": "7010001221554",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBUH",
-  "submitted": "2025-12-23"
+  "end": "2026-09-30",
+  "doc": "S100ZQ5U",
+  "submitted": "2026-12-23"
  },
  "metrics": {
-  "employees": 129.0,
-  "age": 46.5,
-  "tenure": 14.1,
-  "salary": 7843000.0,
-  "female_mgr": 4.6,
-  "male_leave": 77.8,
-  "roe": 7.64,
-  "equity_ratio": 50.7,
-  "revenue": 45984000000.0,
-  "growth": 22.3
+  "employees": 85.0,
+  "age": 47.2,
+  "tenure": 12.8,
+  "salary": 8202000.0,
+  "female_mgr": 5.3,
+  "male_leave": 92.9,
+  "roe": 4.5,
+  "equity_ratio": 52.8,
+  "revenue": 43901000000.0,
+  "growth": 16.7
  },
- "flags": {},
+ "flags": {
+  "benefit": [
+   "横断的な取り組み 3．グループガバナンスの強化 事業環境の変化に適応するため持株会社の機能を強化するとともに、内部統制の強化及び会計基本原則の遵守を徹底する",
+   "当社グループは、持株会社の経営管理機能を強化し、グループ各社の経営状況及び事業リスクを適切に把握すると"
+  ]
+ },
  "mvv": {
   "words": [
    {
@@ -31,55 +36,101 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "人・夢・技術",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "礎である『個』のチカラの最大化による確かな成長",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBUH",
-  "end": "2025-09-30"
+  "doc": "S100ZQ5U",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "bench": {
   "salary": {
-   "value": 7843000.0,
-   "pos": 86,
+   "value": 8202000.0,
+   "pos": 88,
    "n": 547,
-   "top": 14,
+   "top": 12,
    "avg": 5887000.0
   },
   "tenure": {
-   "value": 14.1,
-   "pos": 91,
+   "value": 12.8,
+   "pos": 87,
    "n": 550,
-   "top": 9,
-   "avg": 6.5
+   "top": 13,
+   "avg": 6.6
   },
   "female_mgr": {
-   "value": 4.6,
-   "pos": 8,
-   "n": 449,
-   "top": 92,
-   "avg": 18.5
+   "value": 5.3,
+   "pos": 10,
+   "n": 450,
+   "top": 90,
+   "avg": 18.8
   },
   "male_leave": {
-   "value": 77.8,
-   "pos": 54,
+   "value": 92.9,
+   "pos": 66,
    "n": 411,
-   "top": 46,
+   "top": 34,
    "avg": 75.0
   },
   "growth": {
-   "value": 22.3,
-   "pos": 33,
+   "value": 16.7,
+   "pos": 27,
    "n": 554,
-   "top": 67,
-   "avg": 41.8
+   "top": 73,
+   "avg": 41.5
   }
  },
  "check": {
   "society": {
    "v": "none",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "5.3%",
+     "avg": "18.8%",
+     "pos": 10,
+     "n": 450,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "92.9%",
+     "avg": "75%",
+     "pos": 66,
+     "n": 411,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

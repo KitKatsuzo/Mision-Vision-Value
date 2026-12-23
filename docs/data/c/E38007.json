@@ -6,21 +6,21 @@
  "sec": "9564",
  "jcn": "5011101080339",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XDAL",
-  "submitted": "2025-12-25"
+  "end": "2026-09-30",
+  "doc": "S100ZQB2",
+  "submitted": "2026-12-23"
  },
  "metrics": {
-  "employees": 229.0,
-  "age": 37.8,
-  "tenure": 5.6,
-  "salary": 5809000.0,
-  "female_mgr": 15.4,
+  "employees": 253.0,
+  "age": 37.3,
+  "tenure": 5.7,
+  "salary": 5822000.0,
+  "female_mgr": 12.5,
   "male_leave": 100.0,
-  "roe": 18.48,
-  "equity_ratio": 66.32,
-  "revenue": 6099848000.0,
-  "growth": 73.2
+  "roe": 20.8,
+  "equity_ratio": 70.18,
+  "revenue": 6950639000.0,
+  "growth": 85.2
  },
  "flags": {},
  "mvv": {
@@ -34,7 +34,7 @@
     ]
    },
    {
-    "text": "「『主体性』×『生産性』で人的資本の最大化に貢献する",
+    "text": "『主体性』×『生産性』で人的資本の最大化に貢献する",
     "kind": "ミッション",
     "themes": [
      "grow",
@@ -52,60 +52,71 @@
     "text": "人の可能性を高め、社会の未来を切り開く",
     "kind": "その他",
     "themes": [
-     "grow",
      "society"
     ]
    },
    {
-    "text": "アントレプレナーファーム（企業家集団）FCE",
+    "text": "NBCファーム",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "まだ見ぬ価値を企て、人と社会を前にすすめる人",
     "kind": "その他",
     "themes": [
      "challenge",
-     "team"
+     "society"
+    ]
+   },
+   {
+    "text": "全社員コンサルタント化",
+    "kind": "その他",
+    "themes": [
+     "grow"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XDAL",
-  "end": "2025-09-30"
+  "doc": "S100ZQB2",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "bench": {
   "salary": {
-   "value": 5809000.0,
+   "value": 5822000.0,
    "pos": 48,
    "n": 547,
    "top": 52,
    "avg": 5887000.0
   },
   "tenure": {
-   "value": 5.6,
-   "pos": 41,
+   "value": 5.7,
+   "pos": 42,
    "n": 550,
-   "top": 59,
-   "avg": 6.5
+   "top": 58,
+   "avg": 6.6
   },
   "female_mgr": {
-   "value": 15.4,
-   "pos": 42,
-   "n": 449,
-   "top": 58,
-   "avg": 18.5
+   "value": 12.5,
+   "pos": 33,
+   "n": 450,
+   "top": 67,
+   "avg": 18.8
   },
   "male_leave": {
    "value": 100.0,
-   "pos": 84,
+   "pos": 83,
    "n": 411,
-   "top": 16,
+   "top": 17,
    "avg": 75.0
   },
   "growth": {
-   "value": 73.2,
-   "pos": 68,
+   "value": 85.2,
+   "pos": 73,
    "n": 554,
-   "top": 32,
-   "avg": 41.8
+   "top": 27,
+   "avg": 41.5
   }
  },
  "check": {
@@ -116,12 +127,12 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "73.2%",
-     "avg": "41.8%",
-     "pos": 68,
+     "val": "85.2%",
+     "avg": "41.5%",
+     "pos": 73,
      "n": 554,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     }
    ]
@@ -132,10 +143,6 @@
   },
   "grow": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   }
  }

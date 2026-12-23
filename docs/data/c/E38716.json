@@ -6,20 +6,21 @@
  "sec": "5843",
  "jcn": "7290001022124",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCA4",
-  "submitted": "2025-12-23"
+  "end": "2026-09-30",
+  "doc": "S100ZPTU",
+  "submitted": "2026-12-23"
  },
  "metrics": {
-  "employees": 118.0,
-  "age": 37.0,
-  "tenure": 4.6,
+  "employees": 115.0,
+  "age": 37.2,
+  "tenure": 5.1,
   "salary": 4817000.0,
-  "female_mgr": 38.4,
-  "roe": 23.6,
-  "equity_ratio": 46.7,
-  "revenue": 3737526000.0,
-  "growth": 72.3
+  "female_mgr": 41.7,
+  "male_leave": 100.0,
+  "roe": 28.0,
+  "equity_ratio": 53.5,
+  "revenue": 4192314000.0,
+  "growth": 60.9
  },
  "flags": {},
  "mvv": {
@@ -36,16 +37,17 @@
     "text": "連帯保証人制度に代わる機関保証の普及を実現する",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCA4",
-  "end": "2025-09-30"
+  "doc": "S100ZPTU",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "bench": {
   "salary": {
    "value": 4817000.0,
@@ -55,24 +57,31 @@
    "avg": 7140964.0
   },
   "tenure": {
-   "value": 4.6,
-   "pos": 20,
+   "value": 5.1,
+   "pos": 22,
    "n": 41,
-   "top": 80,
+   "top": 78,
    "avg": 10.8
   },
   "female_mgr": {
-   "value": 38.4,
+   "value": 41.7,
    "pos": 94,
    "n": 33,
    "top": 6,
    "avg": 18.8
   },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 29,
+   "top": 21,
+   "avg": 96.7
+  },
   "growth": {
-   "value": 72.3,
-   "pos": 73,
+   "value": 60.9,
+   "pos": 71,
    "n": 42,
-   "top": 27,
+   "top": 29,
    "avg": 27.1
   }
  },
@@ -84,12 +93,12 @@
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
-     "val": "4.6年",
+     "val": "5.1年",
      "avg": "10.8年",
-     "pos": 20,
+     "pos": 22,
      "n": 41,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     },
     {
@@ -101,7 +110,7 @@
      "pos": 2,
      "n": 41,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     }
    ]
@@ -109,6 +118,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "60.9%",
+     "avg": "27.1%",
+     "pos": 71,
+     "n": 42,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
   }
  }
 }

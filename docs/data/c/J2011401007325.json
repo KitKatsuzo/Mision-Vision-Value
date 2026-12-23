@@ -1,0 +1,90 @@
+{
+ "edinet": "J2011401007325",
+ "name": "富士フイルムシステムサービス株式会社",
+ "kana": "フジフイルムシステムサービス",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "2011401007325",
+ "listed": false,
+ "profile": {
+  "location": "東京都板橋区坂下１丁目１９番１号",
+  "employees": "1700",
+  "summary": "全国地方自治体、流通・金融・教育業界等を対象として、業務改善のご提案、システム開発、導入、アフターフォローまで行うトータルソリューションサービスを提供",
+  "url": "https://www.fujifilm.com/fbss/company/diversity?lnk=flyout"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026（大規模法人部門）・ホワイト500",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "物品の製造：A\n物品の販売：A\n役務の提供等：A\n物品の買受け：A",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "デジタル庁"
+  },
+  {
+   "title": "えるぼし－認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "",
+   "category": "２０２０",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": true,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "健康増進に貢献し、人々の生活の質のさらなる向上に寄与する",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "https://www.fujifilm.com/fb/company/person/diverse",
+  "pages": [
+   "https://www.fujifilm.com/fbss/company/diversity?lnk=flyout",
+   "https://www.fujifilm.com/fb/company/person/diverse"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-23",
+ "bench": {},
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026（大規模法人部門）・ホワイト500",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

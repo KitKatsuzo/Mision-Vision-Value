@@ -1,0 +1,133 @@
+{
+ "edinet": "E40968",
+ "name": "株式会社オーディオストック",
+ "kana": "カブシキガイシャオーディオストック",
+ "industry": "情報・通信業",
+ "sec": "621A",
+ "jcn": "1260001010384",
+ "latest": {
+  "end": "2026-09-30",
+  "doc": "S100ZOJP",
+  "submitted": "2026-12-23"
+ },
+ "metrics": {
+  "employees": 28.0,
+  "age": 38.3,
+  "tenure": 7.2,
+  "salary": 5207000.0,
+  "roe": 33.5,
+  "equity_ratio": 62.6,
+  "revenue": 1782919000.0,
+  "growth": 325.0
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "Happy Creators,Happy Creation-クリエイターがもっと活躍できる世界に-",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "クリエイターの持続的な創作活動をサポートする",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "be honest, be open",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "self design, self control",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "think logical, think essential",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "move fast, move forward",
+    "kind": "バリュー",
+    "themes": [
+     "speed",
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "doc": "S100ZOJP",
+  "end": "2026-09-30"
+ },
+ "updated": "2026-12-23",
+ "bench": {
+  "salary": {
+   "value": 5207000.0,
+   "pos": 10,
+   "n": 599,
+   "top": 90,
+   "avg": 6535000.0
+  },
+  "tenure": {
+   "value": 7.2,
+   "pos": 59,
+   "n": 600,
+   "top": 41,
+   "avg": 6.3
+  },
+  "growth": {
+   "value": 325.0,
+   "pos": 95,
+   "n": 607,
+   "top": 5,
+   "avg": 45.2
+  }
+ },
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "325%",
+     "avg": "45.2%",
+     "pos": 95,
+     "n": 607,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}
