@@ -30,7 +30,7 @@ CERTS = [
     (re.compile(r'ユースエール|若者雇用'), ['grow', 'care']),
     (re.compile(r'もにす|障害者雇用'), ['diverse']),
     (re.compile(r'地域未来牽引|地域貢献|地域'), ['society']),
-    (re.compile(r'イノベーション|ベンチャー|J-Startup|新事業|DX認定'), ['challenge']),
+    (re.compile(r'イノベーション|ベンチャー|J-Startup|新事業|DX認定|攻めのIT経営'), ['challenge']),
 ]
 GOOD, BAD = 60, 30  # 同業内の位置（0〜100、高いほど良い）
 PROMISE_GOOD, PROMISE_BAD = {'kept'}, {'late'}
@@ -80,7 +80,7 @@ def current_certs(rec):
     old = str(int(today[:4]) - 4) + today[4:]
     out, seen = [], set()
     for a in rec.get('certs') or []:
-        if (a.get('until') and a['until'] < today) or (not a.get('until') and a.get('date', '') < old):
+        if (a.get('until') and a['until'] < today) or (not a.get('until') and not a.get('perm') and a.get('date', '') < old):
             continue
         ths = sorted({t for p, ts in CERTS if p.search(a['title']) for t in ts})
         key = re.sub(r'[0-9０-９]{4}|（.*?）|\(.*?\)', '', a['title'])

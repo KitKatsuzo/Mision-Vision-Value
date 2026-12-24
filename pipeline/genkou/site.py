@@ -8,6 +8,7 @@
 - 取った言葉は、ページの本文に一字一句あるものだけを残す（mvv.verify）
 """
 import html
+import unicodedata
 import re
 import time
 import urllib.parse
@@ -105,6 +106,38 @@ class Reader:
         return _decode(body[:2_000_000], ct), ''
 
 
+# 公式サイトには理念以外の言葉（商品名・メニュー・見出し・案内文）が多いので、有報より厳しく選ぶ
+NOT_WORD = re.compile(r'会社概要|企業情報|紹介|更新しました|トップページ|TOP|株式会社|有限会社|アイデンティティ|憲章|行動指針|行動規範|行動原則|指導原則|'
+                      r'Code|CODE|体系|情報公表|育児休業|健康経営|健康宣言|えるぼし|くるみん|人間ドック|理念$|ビジョン$|ミッション$|バリュー$|パーパス$|'
+                      r'フィロソフィー?$|グループ$|会社です|[<>|/＞*™®©]')
+HEAD_START = re.compile(r'^(の|を|から|には|になり|とは|では)|^(が|は|へ|も|や)(?=[、,一-龥ァ-ヶA-Za-z])|^(私たち|わたしたち)の.{1,4}$')
+CUT_END = re.compile(r'(べき|的な|ような|における|として|による|のもと|は地域)$')
+KANJI_LIST = re.compile(r'[一-龥々]{2,8}([・、][一-龥々]{2,8})+')  # 「進取・誠実」「信念・誠実・努力」
+FOUR = re.compile(r'^[一-龥々]{4,5}$')  # 「進取創造」「加入者本位」などの短い漢字の言葉
+
+
+def _core(company):
+    c = re.sub(r'株式会社|有限会社|合同会社|一般社団法人|一般財団法人|公益社団法人|公益財団法人|社会福祉法人|医療法人社団|医療法人財団|医療法人|'
+               r'生活協同組合連合会|生活協同組合|協同組合|相互会社|信用金庫|\s', '', unicodedata.normalize('NFKC', company or ''))
+    return c if len(c) >= 3 else ''
+
+
+def word_ok(text, company=''):
+    """公式サイトから取った言葉を載せてよいか（理念らしい文か、短い価値観の言葉だけ）。"""
+    s = unicodedata.normalize('NFKC', str(text)).strip(' 　「」『』"“”')
+    s = re.sub(r'\s+', ' ', s)
+    if not s or NOT_WORD.search(s) or HEAD_START.match(s) or CUT_END.search(s.rstrip('。')):
+        return False
+    core = _core(company)
+    if core and core in s.replace(' ', ''):  # 「〇〇は、……」のような会社の説明
+        return False
+    if re.fullmatch(r'[A-Za-z0-9 .,!?&\'’:\-]+', s):  # 英語だけ：3語以上の文なら残す（「Mission」「Core」などの見出しは落とす）
+        return len(s.split()) >= 3
+    if re.search(r'[ぁ-ん]', s):
+        return len(s) >= 5 or not re.fullmatch(r'[ぁ-んー]+', s)  # 「きらきら」のような短いひらがなだけの言葉は落とす
+    return bool(FOUR.match(s) or (KANJI_LIST.search(s) and not re.search(r'[ァ-ヶA-Za-z]', s)))  # ひらがなの無い言葉は、商品名などを落として、漢字の価値観だけ残す
+
+
 def read_words(url, company='', cfg=None, reader=None):
     """→ {'words': [...], 'by': 'ai'|'rule'|'fail'|'none', 'src': 読んだページ, 'pages': [...], 'err': ''}"""
     if not url:
@@ -134,5 +167,8 @@ def read_words(url, company='', cfg=None, reader=None):
     texts = [{'label': '経営方針（公式サイト）' if STRONG.search(u + p[:200]) else '公式サイト', 'text': to_text(p), 'url': u} for u, p in pages]
     texts.sort(key=lambda t: 0 if t['label'].startswith('経営方針') else 1)
     got = mvv.extract([{'label': t['label'], 'text': t['text']} for t in texts], company, cfg)
+    got['words'] = [w for w in got['words'] if word_ok(w['text'], company)]
+    if not got['words'] and got.get('by') in ('ai', 'rule'):
+        got['by'] = 'fail'
     src = next((t['url'] for t in texts if any(mvv.squash(w['text']) in mvv.squash(t['text']) for w in got['words'])), '')
     return {**got, 'src': src, 'pages': [u for u, _ in pages], 'err': '' if got['words'] else '理念の言葉を見つけられない'}

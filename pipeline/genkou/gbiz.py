@@ -2,6 +2,7 @@
 
 職場情報の項目名は公開資料から推測している部分があるため、見つけた項目名を state/gbiz_keys.json に記録する。
 """
+import unicodedata
 import json
 import re
 import time
@@ -119,4 +120,33 @@ def certifications(token, jcn):
         if k not in seen:
             seen.add(k)
             out.append(a)
-    return out[:40]
+    return clean(out)[:40]
+
+
+# 入札の資格・業の免許や登録・届出は「働く場所としての認定」ではないので載せない
+NOT_CERT = re.compile(r'競争参加資格|物品の(製造|販売|買受け)|役務の提供|免許|登録|届出|許可|指定|資格|リスト|機関投資家|経営革新等支援機関|広域的処理|発行者')
+PERMANENT = re.compile(r'くるみん|えるぼし')  # くるみん・えるぼしには有効期限がない（gBizINFOに日付も無いことが多い）
+
+
+def clean(certs):
+    """認定・表彰の名前をそろえ（全角→半角）、働く場所の認定でないものを落とす。
+    日付が空でも、分類の欄に年だけ入っていることがある（くるみん）ので、それを日付にする。"""
+    out, seen = [], set()
+    for a in certs or []:
+        t = unicodedata.normalize('NFKC', str(a.get('title') or '')).strip()
+        if not t or NOT_CERT.search(t):
+            continue
+        a = {**a, 'title': t}
+        cat = unicodedata.normalize('NFKC', str(a.get('category') or '')).strip()
+        if re.fullmatch(r'(19|20)\d\d', cat):
+            a['category'] = ''
+            a['date'] = a.get('date') or cat
+        if 'DX認定' in t and not a.get('until') and re.match(r'\d{4}-\d\d-\d\d', a.get('date', '')):
+            a['until'] = str(int(a['date'][:4]) + 2) + a['date'][4:]  # DX認定の有効期間は2年
+        if PERMANENT.search(t):
+            a['perm'] = True
+        k = (t, a.get('date', ''))
+        if k not in seen:
+            seen.add(k)
+            out.append(a)
+    return sorted(out, key=lambda a: a.get('date', ''), reverse=True)

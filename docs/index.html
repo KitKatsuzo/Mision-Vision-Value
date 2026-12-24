@@ -230,7 +230,7 @@ const posTxt=p=>p==null?'':p>=50?`上位${Math.max(1,100-p)}%`:`下位${Math.max
 const cut=(s,n)=>s.length>n?s.slice(0,n)+'…':s;
 const kbadge=c=>c.w5?'<span class="badge kk">ホワイト500</span>':c.hk?'<span class="badge kk">健康経営優良法人</span>':'';
 const TODAY=new Date().toISOString().slice(0,10);
-const curCerts=r=>{const old=(+TODAY.slice(0,4)-4)+TODAY.slice(4);const seen=new Set();return (r.certs||[]).filter(a=>a.until?a.until>=TODAY:(a.date||'')>=old).filter(a=>{const k=a.title.replace(/[0-9０-９]{4}|（.*?）|\(.*?\)/g,'');if(seen.has(k))return false;seen.add(k);return true})};
+const curCerts=r=>{const old=(+TODAY.slice(0,4)-4)+TODAY.slice(4);const seen=new Set();return (r.certs||[]).filter(a=>a.until?a.until>=TODAY:(a.perm||(a.date||'')>=old)).filter(a=>{const k=a.title.replace(/[0-9０-９]{4}|（.*?）|\(.*?\)/g,'');if(seen.has(k))return false;seen.add(k);return true})};
 
 let BASE='data/',META={},LIST=[],BY={},WORDS=null,CACHE={},seed=1;
 let S={picks:{},last:null,cmp:[]};

@@ -13,7 +13,7 @@ import tempfile
 import zipfile
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'pipeline'))
-from genkou import ai, build, edinet, extract, mvv, net, promises  # noqa: E402
+from genkou import ai, build, check, edinet, extract, gbiz, mvv, net, promises, site  # noqa: E402
 
 YEARS = [2021, 2022, 2023, 2024, 2025]
 BANKS = [('E00001', 'Ａ銀行株式会社', 'エーギンコウ', '8001'), ('E00002', 'Ｂ銀行株式会社', 'ビーギンコウ', '8002'),
@@ -304,7 +304,7 @@ def test_all():
         assert mi['kenko'] == {'year': '2026', 'w500': True, 'list': '健康経営優良法人2026（大規模法人部門）'}
         assert any(c['title'].startswith('健康経営優良法人2026') for c in mi['certs']), '一覧の公表を認定として残す'
         b = json.load(open(os.path.join(out, 'c', 'E00002.json'), encoding='utf-8'))
-        assert b['kenko']['w500'] and [c['title'] for c in b['certs']] == ['健康経営優良法人2026（大規模法人部門（ホワイト500））'], b['certs']
+        assert b['kenko']['w500'] and [c['title'] for c in b['certs']] == ['健康経営優良法人2026(大規模法人部門(ホワイト500))'], b['certs']
         ao = json.load(open(os.path.join(out, 'c', 'J3456789012345.json'), encoding='utf-8'))
         assert ao['mvv']['by'] == 'none' and 'robots' in ao['mvv']['err'], ao['mvv']
         ha = json.load(open(os.path.join(out, 'c', 'J2345678901234.json'), encoding='utf-8'))
@@ -379,6 +379,23 @@ def test_all():
         for t in ['どこにもないモノをつくる', 'もっと、面白く', '和衷協力', '論語と算盤', 'サステナグロースカンパニー（持続的成長企業）',
                   'Introduction LOOP 人と企業の成長が循環する社会へ', 'ユアテックはお客さまの心ゆたかな価値の創造に協力し、社会の発展に貢献します。']:
             assert mvv.is_word(t), t
+        # 国の認定：入札資格・免許・登録は落とす。全角をそろえる。くるみん・えるぼしは期限なし、DX認定は2年
+        cs = gbiz.clean([{'title': '競争参加資格', 'date': '2025-04-01'}, {'title': '物品の製造：\n物品の販売：A', 'date': ''},
+                         {'title': '銀行免許'}, {'title': '登録金融機関登録'},
+                         {'title': '次世代育成支援対策推進法に基づく「くるみん」認定', 'date': '', 'category': '２００８'},
+                         {'title': 'えるぼし－認定', 'date': ''}, {'title': 'ＤＸ認定制度', 'date': '2025-07-01'}, {'title': 'ＤＸ認定制度', 'date': '2021-07-01'}])
+        assert [c['title'] for c in cs] == ['DX認定制度', 'DX認定制度', '次世代育成支援対策推進法に基づく「くるみん」認定', 'えるぼし-認定'], cs
+        cur = check.current_certs({'certs': cs, 'updated': '2026-12-24'})
+        assert sorted((c['title'], tuple(c['themes'])) for c in cur) == [('DX認定制度', ('challenge',)), ('えるぼし-認定', ('diverse',)),
+                                                                         ('次世代育成支援対策推進法に基づく「くるみん」認定', ('care', 'diverse'))], cur
+        # 公式サイトの言葉：商品名・見出し・案内文・会社の説明は落とし、理念の文と価値観の言葉は残す
+        for t in ['新富士胃腸薬プラス', 'デンソーグループ社員行動指針', 'きらきら', 'Mission', 'SMFL Way', '会社概要', 'をご紹介します。',
+                  'から成り立っています。', 'ミリ波レーダー', '<span class="x">', 'JALUXグループ', '私たちの誓い', '果たすべき']:
+            assert not site.word_ok(t, '株式会社サンプル'), t
+        assert not site.word_ok('サンプルは、地域の皆さまとともに歩みます。', '株式会社サンプル'), '会社の説明は落とす'
+        for t in ['私たちは”みんなと暮らすマチ”を幸せにします。', '相互信頼・相互責任', '進取創造', '加入者本位', 'Respect every voice.',
+                  'はたらく人の活きがいを追求し、環境にやさしい“ものづくり”で社会に貢献する', 'おかげさま', '三信条（信念・誠実・努力）']:
+            assert site.word_ok(t, '株式会社サンプル'), t
         # 似た言葉は1つにまとめる（括弧の補足を除いて、含まれるほうを落とす）
         got = [w['text'] for w in mvv.dedupe([{'text': 'サステナグロースカンパニーをもっと。'}, {'text': 'サステナグロースカンパニー（持続的成長企業）'}, {'text': '挑戦'}, {'text': '挑戦'}])]
         assert got == ['サステナグロースカンパニーをもっと。', '挑戦'], got

@@ -252,11 +252,14 @@ def main(argv=None):
     rows, inds, words = [], {}, []
     for e, r in sorted(recs.items()):
         b = pos.get(e, {})
-        old = json.dumps([r.get('bench'), r.get('check'), r.get('mvv'), r.get('history')], sort_keys=True, ensure_ascii=False)
+        old = json.dumps([r.get('bench'), r.get('check'), r.get('mvv'), r.get('history'), r.get('certs')], sort_keys=True, ensure_ascii=False)
         r['bench'] = b
+        if r.get('certs'):  # 入札資格などを落とし、名前をそろえる（読み直さずに、今あるものにも当てる）
+            r['certs'] = gbiz.clean(r['certs'])
         mv = r.get('mvv') or {}
         if mv.get('words'):  # 理念ではない言葉を落とす（読み直さずに、今あるものにも当てる）
-            mv['words'] = mvv.dedupe([w for w in mv['words'] if mvv.is_word(w['text'])])
+            mv['words'] = mvv.dedupe([w for w in mv['words'] if mvv.is_word(w['text'])
+                                      and (r.get('listed') is not False or site.word_ok(w['text'], r.get('name', '')))])
             if not mv['words'] and mv.get('by') in ('ai', 'rule'):
                 mv['by'] = 'fail'  # 次の回にAIで読み直す
         h0 = r.get('history') or {}
@@ -264,7 +267,7 @@ def main(argv=None):
             latest = max([p['end'] for p in h0.get('periods') or []] + [(r.get('latest') or {}).get('end', '')])
             h0['promises'] = [promises.rejudge(p, latest) for p in h0['promises']]
         r['check'] = check.company(r)
-        if old != json.dumps([r.get('bench'), r.get('check'), r.get('mvv'), r.get('history')], sort_keys=True, ensure_ascii=False):
+        if old != json.dumps([r.get('bench'), r.get('check'), r.get('mvv'), r.get('history'), r.get('certs')], sort_keys=True, ensure_ascii=False):
             jsave(os.path.join(cdir, e + '.json'), r)
         ws = (r.get('mvv') or {}).get('words') or []
         for i, w in enumerate(ws):
