@@ -1,0 +1,104 @@
+{
+ "edinet": "J2030001086125",
+ "name": "三菱電機ホーム機器株式会社",
+ "kana": "ミツビシデンキホームキキ",
+ "industry": "電気機器",
+ "sec": "",
+ "jcn": "2030001086125",
+ "listed": false,
+ "profile": {
+  "location": "埼玉県深谷市小前田１７２８番地１",
+  "employees": "800",
+  "summary": "家庭用電化製品の企画・開発設計・製造・販売・管理",
+  "url": "https://www.mhk.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026（大規模法人部門）",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "品質第一",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "倫理・遵法",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "安心・安全・健康",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "飽くなき探求心と驚きの技術で、未来の価値を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "大切にする",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "https://www.mhk.co.jp/company/index.html",
+  "pages": [
+   "https://www.mhk.co.jp/",
+   "https://www.mhk.co.jp/company/index.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-23",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026（大規模法人部門）",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

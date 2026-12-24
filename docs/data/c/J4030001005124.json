@@ -1,0 +1,93 @@
+{
+ "edinet": "J4030001005124",
+ "name": "株式会社タウ",
+ "kana": "タウ",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "4030001005124",
+ "listed": false,
+ "profile": {
+  "location": "埼玉県さいたま市中央区新都心１１番地２",
+  "employees": "411",
+  "summary": "自動車・トラック、自動車ハ?ーツ、オイル等の買取・販売・輸出、オークション、人材サービス",
+  "url": "http://www.tau.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026（大規模法人部門）",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "社会貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員の幸福",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "積極経営",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "優秀な人材の確保",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "http://www.tau.co.jp/purpose/",
+  "pages": [
+   "http://www.tau.co.jp/",
+   "http://www.tau.co.jp/purpose/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-23",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026（大規模法人部門）",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "edinet": "J7011101032123",
+ "name": "株式会社ベリサーブ",
+ "kana": "ベリサーブ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "7011101032123",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区神田三崎町３丁目１番１６号",
+  "employees": "1306",
+  "summary": "1. 製品検証サービスIT関連製品（ハードウェア、ソフトウェア）のシステム検証 ・開発支援検証サービス\n・認定支援サービス\n・検証情報サービス\n・テスト環境サービス\n2. セキュリティ検証サービスネットワークシステムのセキュリティ分野での検証 ・システム負荷検証サービス\n・システム脆弱性検証サービス\n3. その他サービスその他製品開発やシステム構築に伴う各種サービス",
+  "url": "http://www.veriserve.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026（大規模法人部門）",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "物品の製造：\n物品の販売：A\n役務の提供等：A",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "デジタル庁"
+  },
+  {
+   "title": "えるぼし－認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "品質を創造する力",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "／ステートメント",
+    "kind": "パーパス",
+    "themes": []
+   },
+   {
+    "text": "挑戦 ソフトウェア品質の開拓者としての自負を持ち、新しい領域に挑戦する。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "探究 最先端の知識を学び、技術を究め、社会が求める品質の未来を探求し続ける。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "共走 リーダーシップとフォロワーシップを発揮して、顧客と共に走り続ける。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "http://www.veriserve.co.jp/corp/philosophy/",
+  "pages": [
+   "http://www.veriserve.co.jp/",
+   "http://www.veriserve.co.jp/corp/philosophy/",
+   "http://www.veriserve.co.jp/information/privacy-policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-23",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

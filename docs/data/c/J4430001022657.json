@@ -1,0 +1,127 @@
+{
+ "edinet": "J4430001022657",
+ "name": "北海道旅客鉄道株式会社",
+ "kana": "ホッカイドウリョカクテツドウ",
+ "industry": "陸運業",
+ "sec": "",
+ "jcn": "4430001022657",
+ "listed": false,
+ "profile": {
+  "location": "北海道札幌市中央区北十一条西１５丁目１番１号",
+  "employees": "7275",
+  "summary": "１．旅客鉄道事業\n２．旅客鉄道事業に附帯する事業\n３．その他の関連事業",
+  "url": "https://www.jrhokkaido.co.jp/corporate/saiyou/work/women's-cross-talk.html"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026（大規模法人部門）",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "第１８回エコツーリズム大賞",
+   "date": "2023-02-27",
+   "category": "パートナーシップ賞",
+   "target": "ＴＨＥ　ＲＯＹＡＬ　ＥＸＰＲＥＳＳ　～ＨＯＫＫＡＩＤＯ　ＣＲＵＩＳＥ　ＴＲＡＩＮ～",
+   "until": "",
+   "by": "環境省"
+  },
+  {
+   "title": "グリーン物流パートナーシップ優良事業者表彰",
+   "date": "2019-12-13",
+   "category": "国土交通大臣表彰",
+   "target": "日本初の鉄道とタクシーを組み合わせた貨客混載輸送",
+   "until": "",
+   "by": "国土交通省"
+  },
+  {
+   "title": "前払式支払手段（第三者型）発行者登録",
+   "date": "2008-12-25",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "金融庁"
+  },
+  {
+   "title": "物品の製造：\n物品の販売：A\n役務の提供等：A",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "デジタル庁"
+  },
+  {
+   "title": "えるぼし－認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "お客様の命を守る、社員の命を守る",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちの誓い",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "鉄道はチームワーク、お互い声をかけあい進んで協力します",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "https://www.jrhokkaido.co.jp/corporate/saiyou/work/women's-cross-talk.html",
+  "pages": [
+   "https://www.jrhokkaido.co.jp/corporate/saiyou/work/women's-cross-talk.html",
+   "https://www.jrhokkaido.co.jp/corporate/saiyou/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-23",
+ "bench": {},
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026（大規模法人部門）",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

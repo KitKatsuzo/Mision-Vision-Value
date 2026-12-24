@@ -1,0 +1,95 @@
+{
+ "edinet": "J7430001011772",
+ "name": "株式会社ドコモCS北海道",
+ "kana": "ドコモシーエスホッカイドウ",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "7430001011772",
+ "listed": false,
+ "profile": {
+  "location": "北海道札幌市中央区北一条西１４丁目６番地ドコモ北海道ビル",
+  "employees": "1159",
+  "summary": "1.電気通信事業 \n2.電気通信事業に係わる通信機器及びその周辺機器等売買・賃貸、料金回収代行、故障修理等に関する業務、及びそれらに関する各種支援業務\n3.電気通信事業に係わる通信機器及びその周辺機器の取付、試験・整備、流通・回収等に関する業務\n4.電気通信設備の設計、開発、工事、建設、保守・運営及び電波法に基づく点検等に関する業務\n5.情報処理システム、ソフトウェアの開発・保守、及び販売・運用に関する業務\n6.各種情報提供サービスに関する業務\n7.各種イベントの企画、運営、立案及び制作に関する業務\n8.テレマーケティングに関する業務\n9.クレジットカード業・電子マネー等に関する業務\n10.損",
+  "url": "https://www.docomo-cs-hokkaido.co.jp/activities/diversity.html"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026（大規模法人部門）",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし－認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "",
+   "category": "２０１７",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "",
+   "category": "２０２２",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "テクノロジーと人間力で新しいつながりを生み、心躍る価値創造で、世界を豊かに、幸せに。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "https://www.docomo-cs-hokkaido.co.jp/activities/diversity.html",
+  "pages": [
+   "https://www.docomo-cs-hokkaido.co.jp/activities/diversity.html",
+   "https://www.docomo-cs-hokkaido.co.jp/company/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-23",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026（大規模法人部門）",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

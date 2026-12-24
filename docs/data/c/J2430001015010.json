@@ -1,0 +1,112 @@
+{
+ "edinet": "J2430001015010",
+ "name": "北都システム株式会社",
+ "kana": "ホクトシステム",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "2430001015010",
+ "listed": false,
+ "profile": {
+  "location": "北海道札幌市厚別区厚別中央二条３丁目５番１１号",
+  "employees": "200",
+  "summary": "●組込みソフトウェア開発\n●業務システム開発\n●医療システム開発\n●自社製品開発および販売",
+  "url": "http://www.hscnet.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026（大規模法人部門）",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "",
+   "category": "２０２５",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "会社概要",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "ソフトウェア技術を通して、豊かな社会を創造する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "常に最善をつくし、信頼される誠実な企業を目指す。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "会社の発展と社員の喜びが調和する環境を築く。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "健全な精神と自由な発想で理想に向かって前進しよう。",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "https://www.hscnet.co.jp/company/",
+  "pages": [
+   "http://www.hscnet.co.jp/",
+   "https://www.hscnet.co.jp/company/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-23",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026（大規模法人部門）",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}
