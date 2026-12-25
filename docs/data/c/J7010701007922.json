@@ -1,0 +1,176 @@
+{
+ "edinet": "J7010701007922",
+ "name": "ネットワンシステムズ株式会社",
+ "kana": "ネットワンシステムズ",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "7010701007922",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区丸の内２丁目７番２号ＪＰタワー",
+  "employees": "2367",
+  "summary": "ネットワークインテグレーション事業\n　1：ネットワークコンサルティング\n　2：ネットワーク設計・管理\n　3：ネットワーク設備の設置・工事\n　4：ネットワーク機器の販売\n　5：ネットワークコンピューティング・サービス\n　6：運用支援サービス\n　7：教育サービス",
+  "url": "https://www.netone.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "テレワーク推進企業等厚生労働大臣表彰",
+   "date": "2015-11-25",
+   "category": "特別奨励賞",
+   "target": "テレワークの導入に当たり、他の企業の模範となる取組を実施",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
+   "title": "テレワーク推進企業等厚生労働大臣表彰-表彰(特別奨励賞)",
+   "date": "2015",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2013",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人とネットワークの持つ可能性を解き放ち、伝統と革新で豊かな未来を創る",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "我々は、一人一人が卓越した専門性と高い倫理観を持つプロフェッショナルであり、社会とお客様の課題解決に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ネットワンならではの付加価値を創出し、継続した成長を実現する",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "絶え間ない自己研鑽で心と技術を鍛える精鋭集団であり続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "私たちは大切な人に誇れる仕事をします",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "私はお客様と一緒に、価値を創造し展開します",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "私は未来を想い、未来の仕組みをつくります",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.netone.co.jp/company/philosophy/",
+  "pages": [
+   "https://www.netone.co.jp/",
+   "https://www.netone.co.jp/company/philosophy/",
+   "https://www.netone.co.jp/ir/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2013",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

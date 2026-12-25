@@ -6,83 +6,117 @@
  "sec": "9470",
  "jcn": "7010701021114",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBI1",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZQIX",
+  "submitted": "2026-12-24"
  },
  "metrics": {
-  "employees": 85.0,
-  "age": 44.3,
-  "tenure": 11.7,
-  "salary": 9634329.0,
-  "female_mgr": 26.1,
+  "employees": 97.0,
+  "age": 44.2,
+  "tenure": 11.0,
+  "salary": 9486484000000.0,
+  "female_mgr": 24.4,
   "male_leave": 50.0,
-  "roe": 7.0,
-  "equity_ratio": 36.9,
-  "revenue": 199119000000.0,
-  "growth": 32.5
+  "roe": 6.3,
+  "equity_ratio": 39.0,
+  "revenue": 210382000000.0,
+  "growth": 34.8
  },
  "flags": {},
  "mvv": {
   "words": [
    {
-    "text": "明日を創る人を創る",
-    "kind": "パーパス",
+    "text": "世界で活躍できる人材の創出と新しい教育への挑戦",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "教育・医療福祉における地域・経済格差解消への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "生涯成長し続けることによるウェルビーイングの実現",
+    "kind": "その他",
     "themes": [
      "grow",
      "society"
     ]
    },
    {
-    "text": "Gakken Initial Values",
-    "kind": "行動指針",
-    "themes": []
+    "text": "業界全体の人材価値向上",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "持続可能なサプライチェーン構築",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBI1",
-  "end": "2025-09-30"
+  "doc": "S100ZQIX",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-08",
+ "updated": "2026-12-24",
  "bench": {
-  "salary": {
-   "value": 9634329.0,
-   "pos": 93,
-   "n": 599,
-   "top": 7,
-   "avg": 6535000.0
-  },
   "tenure": {
-   "value": 11.7,
-   "pos": 85,
-   "n": 600,
-   "top": 15,
+   "value": 11.0,
+   "pos": 82,
+   "n": 601,
+   "top": 18,
    "avg": 6.3
   },
   "female_mgr": {
-   "value": 26.1,
-   "pos": 81,
-   "n": 436,
-   "top": 19,
+   "value": 24.4,
+   "pos": 77,
+   "n": 437,
+   "top": 23,
    "avg": 14.3
   },
   "male_leave": {
    "value": 50.0,
-   "pos": 15,
-   "n": 379,
-   "top": 85,
-   "avg": 85.4
+   "pos": 14,
+   "n": 380,
+   "top": 86,
+   "avg": 85.7
   },
   "growth": {
-   "value": 32.5,
-   "pos": 38,
-   "n": 607,
-   "top": 62,
-   "avg": 45.2
+   "value": 34.8,
+   "pos": 40,
+   "n": 608,
+   "top": 60,
+   "avg": 45.4
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "34.8%",
+     "avg": "45.4%",
+     "pos": 40,
+     "n": 608,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
+  },
   "grow": {
    "v": "avg",
    "facts": [

@@ -1,0 +1,90 @@
+{
+ "edinet": "J8010001062980",
+ "name": "日鉄テックスエンジ株式会社",
+ "kana": "ニッテツテックスエンジ",
+ "industry": "建設業",
+ "sec": "",
+ "jcn": "8010001062980",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区丸の内２丁目５番２号",
+  "employees": "11433",
+  "summary": "建設・機械・電気設備・システムソリューションを主体とした総合エンジニアリング企業",
+  "url": "https://www.tex.nipponsteel.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "信用と信頼を大切にし、社会に貢献する企業であり続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "常に付加価値の高い技術・製品・サービスを提供し、お客様とともに発展します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "変化を先取りし、高い技術力の追求と技能の向上・強化に努めます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人を育て活かし、自由闊達で活力溢れる企業風土を築きます。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.tex.nipponsteel.com/company/manifest/",
+  "pages": [
+   "https://www.tex.nipponsteel.com/",
+   "https://www.tex.nipponsteel.com/company/manifest/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

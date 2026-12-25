@@ -1,0 +1,83 @@
+{
+ "edinet": "J8010001050333",
+ "name": "CBC株式会社",
+ "kana": "シービーシー",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "8010001050333",
+ "listed": false,
+ "profile": {
+  "location": "東京都中央区月島２丁目１５番１３号",
+  "employees": "388",
+  "summary": "合成樹脂、化成品、医薬、農薬、食品、電子機材・光学機器、太陽電池・燃料電池、生地・衣料品等の輸出入、国内販売及び合成樹脂製品等の化粧品蒸着加工を主たる事業とし、これに付帯する事業を営んでおります。",
+  "url": "https://www.cbc.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "共存共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "企業の永続的成長を通して、社員ならびに家族の繁栄と地域・社会の発展に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.cbc.co.jp/",
+  "pages": [
+   "https://www.cbc.co.jp/",
+   "https://www.cbc.co.jp/messages/japan/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "edinet": "J2010601032661",
+ "name": "株式会社東京建物アメニティサポート",
+ "kana": "トウキョウタテモノアメニティサポート",
+ "industry": "不動産業",
+ "sec": "",
+ "jcn": "2010601032661",
+ "listed": false,
+ "profile": {
+  "location": "東京都中央区日本橋２丁目３番１０号",
+  "employees": "1394",
+  "summary": "マンション管理事業\n損害保険・生命保険代理業\n駐車場・トランクルーム運営事業\n住生活サービス事業\nインテリア事業\nリフォーム事業\nマンション大規模修繕事業",
+  "url": "https://www.ttas.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "より良いくらしを未来へ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、お客様のくらしをより良い未来へと導く生活創造企業です。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、いつもお客様を第一に考え、専門家として豊かなくらしの実現を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.ttas.co.jp/company/company-policy/index.html",
+  "pages": [
+   "https://www.ttas.co.jp/",
+   "https://www.ttas.co.jp/company/index.html",
+   "https://www.ttas.co.jp/company/company-policy/index.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

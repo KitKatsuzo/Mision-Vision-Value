@@ -1,0 +1,93 @@
+{
+ "edinet": "J1010001091664",
+ "name": "三菱地所コミュニティ株式会社",
+ "kana": "ミツビシジショコミュニティ",
+ "industry": "不動産業",
+ "sec": "",
+ "jcn": "1010001091664",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区三番町６番地１",
+  "employees": "5694",
+  "summary": "マンション総合管理事業、ビル総合管理事業、リニューアル工事事業",
+  "url": "http://www.mec-c.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2019",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "安心で快適な生活環境を創造し、豊かな社会づくりに貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまの満足を大切にし続けていきます。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠実に行動し、管理の質の向上をめざします。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちはまちづくりを通じて社会に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.mec-c.com/company/philosophy.html",
+  "pages": [
+   "http://www.mec-c.com/",
+   "https://www.mec-c.com/company/index.html",
+   "https://www.mec-c.com/company/philosophy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

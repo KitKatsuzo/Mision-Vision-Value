@@ -6,21 +6,21 @@
  "sec": "2485",
  "jcn": "6180001045104",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBVP",
-  "submitted": "2025-12-19"
+  "end": "2026-09-30",
+  "doc": "S100ZQK6",
+  "submitted": "2026-12-24"
  },
  "metrics": {
-  "employees": 627.0,
-  "age": 39.9,
-  "tenure": 7.5,
-  "salary": 5745000.0,
-  "female_mgr": 15.1,
+  "employees": 655.0,
+  "age": 39.7,
+  "tenure": 7.8,
+  "salary": 5646000.0,
+  "female_mgr": 15.3,
   "male_leave": 100.0,
-  "roe": 10.6,
-  "equity_ratio": 30.9,
-  "revenue": 21563000000.0,
-  "growth": 76.7
+  "roe": 0.5,
+  "equity_ratio": 31.3,
+  "revenue": 21782000000.0,
+  "growth": 64.0
  },
  "flags": {},
  "mvv": {
@@ -40,7 +40,7 @@
     ]
    },
    {
-    "text": "デスケアを通じて社会貢献する事",
+    "text": "デスケアを通じて社会貢献する事を事業の基本理念",
     "kind": "経営理念",
     "themes": [
      "society"
@@ -50,8 +50,7 @@
     "text": "日本で一番『ありがとう』と言われる葬儀社",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
@@ -62,7 +61,7 @@
     ]
    },
    {
-    "text": "徹底した人財教育によるサービスの向上",
+    "text": "徹底した人材教育によるサービスの向上",
     "kind": "行動指針",
     "themes": [
      "grow"
@@ -75,37 +74,35 @@
    },
    {
     "text": "新生ティアグループ",
-    "kind": "その他",
-    "themes": [
-     "challenge"
-    ]
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBVP",
-  "end": "2025-09-30"
+  "doc": "S100ZQK6",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-24",
  "bench": {
   "salary": {
-   "value": 5745000.0,
-   "pos": 46,
+   "value": 5646000.0,
+   "pos": 43,
    "n": 547,
-   "top": 54,
-   "avg": 5887000.0
+   "top": 57,
+   "avg": 5883000.0
   },
   "tenure": {
-   "value": 7.5,
-   "pos": 58,
+   "value": 7.8,
+   "pos": 60,
    "n": 550,
-   "top": 42,
+   "top": 40,
    "avg": 6.6
   },
   "female_mgr": {
-   "value": 15.1,
+   "value": 15.3,
    "pos": 41,
-   "n": 450,
+   "n": 449,
    "top": 59,
    "avg": 18.8
   },
@@ -117,11 +114,11 @@
    "avg": 75.0
   },
   "growth": {
-   "value": 76.7,
-   "pos": 68,
+   "value": 64.0,
+   "pos": 64,
    "n": 554,
-   "top": 32,
-   "avg": 41.5
+   "top": 36,
+   "avg": 40.5
   }
  },
  "check": {
@@ -144,23 +141,6 @@
      "src": "有価証券報告書",
      "at": "2024-09-30",
      "good": -1
-    }
-   ]
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "76.7%",
-     "avg": "41.5%",
-     "pos": 68,
-     "n": 554,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
     }
    ]
   }

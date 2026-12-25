@@ -6,21 +6,21 @@
  "sec": "259A",
  "jcn": "9180001005179",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XDKZ",
-  "submitted": "2025-12-26"
+  "end": "2026-09-30",
+  "doc": "S100ZQDH",
+  "submitted": "2026-12-24"
  },
  "metrics": {
-  "employees": 512.0,
-  "age": 32.8,
-  "tenure": 9.5,
-  "salary": 4042000.0,
-  "female_mgr": 50.0,
-  "male_leave": 66.6,
-  "roe": 1.99,
-  "equity_ratio": 27.95,
-  "revenue": 7004176000.0,
-  "growth": 34.6
+  "employees": 497.0,
+  "age": 33.3,
+  "tenure": 9.0,
+  "salary": 4135000.0,
+  "female_mgr": 57.7,
+  "male_leave": 66.7,
+  "roe": -2.32,
+  "equity_ratio": 23.26,
+  "revenue": 7891708000.0,
+  "growth": 35.5
  },
  "flags": {},
  "mvv": {
@@ -29,57 +29,51 @@
     "text": "オーダーメイドでお客様に特別な感動と喜びを贈り続ける",
     "kind": "パーパス",
     "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "オーダーメイドの新しい文化を創る",
-    "kind": "ビジョン",
-    "themes": [
+     "sincere",
      "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XDKZ",
-  "end": "2025-09-30"
+  "doc": "S100ZQDH",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-24",
  "bench": {
   "salary": {
-   "value": 4042000.0,
-   "pos": 8,
+   "value": 4135000.0,
+   "pos": 9,
    "n": 312,
-   "top": 92,
+   "top": 91,
    "avg": 5470000.0
   },
   "tenure": {
-   "value": 9.5,
-   "pos": 42,
+   "value": 9.0,
+   "pos": 39,
    "n": 312,
-   "top": 58,
+   "top": 61,
    "avg": 10.9
   },
   "female_mgr": {
-   "value": 50.0,
-   "pos": 96,
+   "value": 57.7,
+   "pos": 98,
    "n": 288,
-   "top": 4,
+   "top": 2,
    "avg": 12.5
   },
   "male_leave": {
-   "value": 66.6,
-   "pos": 42,
+   "value": 66.7,
+   "pos": 43,
    "n": 266,
-   "top": 58,
+   "top": 57,
    "avg": 75.0
   },
   "growth": {
-   "value": 34.6,
-   "pos": 52,
+   "value": 35.5,
+   "pos": 53,
    "n": 313,
-   "top": 48,
+   "top": 47,
    "avg": 33.0
   }
  },

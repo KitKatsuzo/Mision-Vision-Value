@@ -15,7 +15,7 @@
  "metrics": {},
  "certs": [
   {
-   "title": "健康経営優良法人2026（大規模法人部門）",
+   "title": "健康経営優良法人2026(大規模法人部門)",
    "date": "2026-03-09",
    "until": "2027-03-31",
    "by": "日本健康会議・経済産業省",
@@ -23,11 +23,12 @@
   },
   {
    "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
-   "date": "",
-   "category": "２０１１",
+   "date": "2011",
+   "category": "",
    "target": "",
    "until": "",
-   "by": "厚生労働省"
+   "by": "厚生労働省",
+   "perm": true
   }
  ],
  "kenko": {
@@ -36,21 +37,8 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "から成り立っています。",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "私たち西武グループは地域",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "src": "https://www.seiburailway.jp/company/vision/",
   "pages": [
@@ -62,10 +50,5 @@
  },
  "updated": "2026-12-23",
  "bench": {},
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

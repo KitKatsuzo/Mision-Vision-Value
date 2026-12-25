@@ -1,0 +1,95 @@
+{
+ "edinet": "J5010001030412",
+ "name": "三菱電機ビルソリューションズ株式会社",
+ "kana": "ミツビシデンキビルソリューションズ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "5010001030412",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区有楽町１丁目７番１号",
+  "employees": "12692",
+  "summary": "●昇降機設備、ビルマネジメントシステム等ビル設備の開発、製造、販売、据付、保守、修理等\n\n●空調・冷熱機器等の販売、据付、保守、修理等\n\n●各種ビル設備の監視・制御等、設備管理等ビル総合管理・運営及びコンサルティング",
+  "url": "https://www.mebs.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "技術革新へのひたむきな挑戦と、 人と社会に寄り添った価値の提供により、 ビル・都市空間における 人々の豊かな暮らしに貢献",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "より安全・安心で快適な社会の実現へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "つくる、みまもる、進化させる",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "安全・安心・快適の追求",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.mebs.co.jp/corporate/ms_vision/",
+  "pages": [
+   "https://www.mebs.co.jp/",
+   "https://www.mebs.co.jp/corporate/ms_vision/",
+   "https://www.mebs.co.jp/corporate/rinen/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

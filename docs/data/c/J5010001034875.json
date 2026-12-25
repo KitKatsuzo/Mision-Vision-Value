@@ -1,0 +1,156 @@
+{
+ "edinet": "J5010001034875",
+ "name": "三菱地所レジデンス株式会社",
+ "kana": "ミツビシジショレジデンス",
+ "industry": "不動産業",
+ "sec": "",
+ "jcn": "5010001034875",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区大手町１丁目９番２号",
+  "employees": "1162",
+  "summary": "不動産の販売、不動産の仲介、不動産の賃貸借、工事の請負、不動産の所有・管理及び貸借",
+  "url": "https://www.mec-r.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2016",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "暮らしに、いつも新しいよろこびを。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "私たちはまちづくりを通じて社会に貢献します",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "失敗を恐れない。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自らつくり出す。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "開かれていること。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "視野を広く持つこと。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実であること。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.mec-r.com/",
+  "pages": [
+   "https://www.mec-r.com/",
+   "https://www.mec-r.com/company/attitude.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2016",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

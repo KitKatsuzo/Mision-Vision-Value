@@ -6,21 +6,25 @@
  "sec": "9342",
  "jcn": "1120001170275",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBCH",
-  "submitted": "2025-12-18"
+  "end": "2026-09-30",
+  "doc": "S100ZQGS",
+  "submitted": "2026-12-24"
  },
  "metrics": {
-  "employees": 70.0,
+  "employees": 79.0,
   "age": 35.8,
-  "tenure": 3.9,
-  "salary": 4952000.0,
-  "roe": 25.7,
-  "equity_ratio": 68.8,
-  "revenue": 2816558000.0,
-  "growth": 38.8
+  "tenure": 4.0,
+  "salary": 5009000.0,
+  "roe": 6.2,
+  "equity_ratio": 22.2,
+  "revenue": 2789737000.0,
+  "growth": 36.6
  },
- "flags": {},
+ "flags": {
+  "benefit": [
+   "さらに、従業員持株会制度を設けることで、従業員が企業価値向上の担い手として主体的に参画できる仕組みを"
+  ]
+ },
  "mvv": {
   "words": [
    {
@@ -33,31 +37,31 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBCH",
-  "end": "2025-09-30"
+  "doc": "S100ZQGS",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-24",
  "bench": {
   "salary": {
-   "value": 4952000.0,
-   "pos": 22,
+   "value": 5009000.0,
+   "pos": 23,
    "n": 547,
-   "top": 78,
-   "avg": 5887000.0
+   "top": 77,
+   "avg": 5883000.0
   },
   "tenure": {
-   "value": 3.9,
-   "pos": 21,
+   "value": 4.0,
+   "pos": 23,
    "n": 550,
-   "top": 79,
+   "top": 77,
    "avg": 6.6
   },
   "growth": {
-   "value": 38.8,
-   "pos": 48,
+   "value": 36.6,
+   "pos": 47,
    "n": 554,
-   "top": 52,
-   "avg": 41.5
+   "top": 53,
+   "avg": 40.5
   }
  },
  "check": {

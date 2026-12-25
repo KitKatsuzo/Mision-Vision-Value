@@ -1,0 +1,80 @@
+{
+ "edinet": "J4010001055410",
+ "name": "株式会社富士経済グループ本社",
+ "kana": "フジケイザイグループホンシャ",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "4010001055410",
+ "listed": false,
+ "profile": {
+  "location": "東京都中央区日本橋３丁目９番１号",
+  "employees": "34",
+  "summary": "出版・市場調査",
+  "url": "https://www.fuji-keizai.co.jp/group/profile/fkm.html"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "連携事業継続力強化計画認定",
+   "date": "2024-03-14",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "中小企業庁"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "法令遵守",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "専門的な知識と緻密なフィールドリサーチによる質の高い調査情報を提供し、お客さまの事業拡大",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "事実を正しく掴み、ありのままにお伝えします。",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "調査結果に基づき、丁寧で論理的な情報の提供、報告、提案を行います。",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "https://www.fuji-keizai.co.jp/group/philosophy.html",
+  "pages": [
+   "https://www.fuji-keizai.co.jp/group/profile/fkm.html",
+   "https://www.fuji-keizai.co.jp/group/philosophy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

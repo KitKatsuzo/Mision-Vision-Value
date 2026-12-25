@@ -6,20 +6,20 @@
  "sec": "3359",
  "jcn": "6320201000224",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XBJQ",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZQ43",
+  "submitted": "2026-12-24"
  },
  "metrics": {
-  "employees": 35.0,
-  "age": 42.4,
-  "tenure": 10.7,
-  "salary": 5875320.0,
+  "employees": 77.0,
+  "age": 40.6,
+  "tenure": 7.6,
+  "salary": 6120315.0,
   "female_mgr": 40.0,
-  "roe": 10.17,
-  "equity_ratio": 43.11,
-  "revenue": 13675545000.0,
-  "growth": 47.7
+  "roe": 11.62,
+  "equity_ratio": 46.11,
+  "revenue": 15781089000.0,
+  "growth": 78.4
  },
  "flags": {},
  "mvv": {
@@ -28,7 +28,6 @@
     "text": "たくさんのつくりたいをかなえる",
     "kind": "ビジョン",
     "themes": [
-     "society",
      "sincere"
     ]
    },
@@ -42,23 +41,23 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XBJQ",
-  "end": "2025-09-30"
+  "doc": "S100ZQ43",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-12",
+ "updated": "2026-12-24",
  "bench": {
   "salary": {
-   "value": 5875320.0,
-   "pos": 28,
+   "value": 6120315.0,
+   "pos": 32,
    "n": 297,
-   "top": 72,
+   "top": 68,
    "avg": 6803772.0
   },
   "tenure": {
-   "value": 10.7,
-   "pos": 25,
+   "value": 7.6,
+   "pos": 12,
    "n": 296,
-   "top": 75,
+   "top": 88,
    "avg": 13.7
   },
   "female_mgr": {
@@ -69,20 +68,20 @@
    "avg": 7.6
   },
   "growth": {
-   "value": 47.7,
-   "pos": 78,
+   "value": 78.4,
+   "pos": 90,
    "n": 296,
-   "top": 22,
+   "top": 10,
    "avg": 23.0
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  },

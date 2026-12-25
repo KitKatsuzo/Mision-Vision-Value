@@ -6,21 +6,21 @@
  "sec": "264A",
  "jcn": "3011001071002",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCX0",
-  "submitted": "2025-12-24"
+  "end": "2026-09-30",
+  "doc": "S100ZQMU",
+  "submitted": "2026-12-24"
  },
  "metrics": {
-  "employees": 191.0,
-  "age": 36.2,
-  "tenure": 2.8,
-  "salary": 6510000.0,
-  "female_mgr": 25.0,
-  "male_leave": 87.5,
-  "roe": 14.0,
-  "equity_ratio": 53.89,
-  "revenue": 3360107000.0,
-  "growth": 243.5
+  "employees": 195.0,
+  "age": 36.4,
+  "tenure": 3.1,
+  "salary": 6610000.0,
+  "female_mgr": 21.0,
+  "male_leave": 0.0,
+  "roe": 4.65,
+  "equity_ratio": 63.03,
+  "revenue": 3438464000.0,
+  "growth": 160.9
  },
  "flags": {},
  "mvv": {
@@ -45,79 +45,55 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "Laboratory #105",
-    "kind": "その他",
-    "themes": [
-     "challenge"
-    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCX0",
-  "end": "2025-09-30"
+  "doc": "S100ZQMU",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-24",
  "bench": {
   "salary": {
-   "value": 6510000.0,
-   "pos": 65,
+   "value": 6610000.0,
+   "pos": 68,
    "n": 547,
-   "top": 35,
-   "avg": 5887000.0
+   "top": 32,
+   "avg": 5883000.0
   },
   "tenure": {
-   "value": 2.8,
-   "pos": 10,
+   "value": 3.1,
+   "pos": 13,
    "n": 550,
-   "top": 90,
+   "top": 87,
    "avg": 6.6
   },
   "female_mgr": {
-   "value": 25.0,
-   "pos": 66,
-   "n": 450,
-   "top": 34,
+   "value": 21.0,
+   "pos": 57,
+   "n": 449,
+   "top": 43,
    "avg": 18.8
   },
   "male_leave": {
-   "value": 87.5,
-   "pos": 62,
+   "value": 0.0,
+   "pos": 3,
    "n": 411,
-   "top": 38,
+   "top": 97,
    "avg": 75.0
   },
   "growth": {
-   "value": 243.5,
-   "pos": 93,
+   "value": 160.9,
+   "pos": 89,
    "n": 554,
-   "top": 7,
-   "avg": 41.5
+   "top": 11,
+   "avg": 40.5
   }
  },
  "check": {
   "society": {
    "v": "none",
    "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "243.5%",
-     "avg": "41.5%",
-     "pos": 93,
-     "n": 554,
-     "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
-    }
-   ]
   }
  }
 }

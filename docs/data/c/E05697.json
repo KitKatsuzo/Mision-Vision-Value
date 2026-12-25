@@ -73,27 +73,27 @@
    "pos": 28,
    "n": 547,
    "top": 72,
-   "avg": 5887000.0
+   "avg": 5883000.0
   },
   "tenure": {
    "value": 4.3,
-   "pos": 28,
+   "pos": 27,
    "n": 550,
-   "top": 72,
+   "top": 73,
    "avg": 6.6
   },
   "female_mgr": {
    "value": 19.6,
    "pos": 53,
-   "n": 450,
+   "n": 449,
    "top": 47,
    "avg": 18.8
   },
   "male_leave": {
    "value": 93.0,
-   "pos": 67,
+   "pos": 66,
    "n": 411,
-   "top": 33,
+   "top": 34,
    "avg": 75.0
   },
   "growth": {
@@ -101,7 +101,7 @@
    "pos": 65,
    "n": 554,
    "top": 35,
-   "avg": 41.5
+   "avg": 40.5
   }
  },
  "check": {
@@ -318,5 +318,28 @@
   ],
   "model": "gemini-flash-lite-latest",
   "built": "2026-12-23"
+ },
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
  }
 }

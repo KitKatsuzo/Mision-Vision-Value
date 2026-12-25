@@ -189,7 +189,7 @@
    "facts": []
   },
   "challenge": {
-   "v": "avg",
+   "v": "match",
    "facts": [
     {
      "kind": "metric",
@@ -202,11 +202,19 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    },
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-10-01",
+     "good": 1
     }
    ]
   },
   "diverse": {
-   "v": "gap",
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
@@ -231,6 +239,30 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2017",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2009",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
     },
     {
      "kind": "promise",
@@ -824,91 +856,62 @@
  },
  "certs": [
   {
-   "title": "健康経営優良法人2026（大規模法人部門）・ホワイト500",
+   "title": "DX認定制度",
+   "date": "2026-10-01",
+   "category": "",
+   "target": "",
+   "until": "2028-10-01",
+   "by": "経済産業省"
+  },
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
    "date": "2026-03-09",
    "until": "2027-03-31",
    "by": "日本健康会議・経済産業省",
    "category": "認定"
   },
   {
-   "title": "ＤＸ認定制度",
-   "date": "2026-10-01",
-   "category": "",
-   "target": "",
-   "until": "",
-   "by": "経済産業省"
-  },
-  {
-   "title": "ＤＸ認定制度",
+   "title": "DX認定制度",
    "date": "2024-10-01",
    "category": "",
    "target": "",
-   "until": "",
+   "until": "2026-10-01",
    "by": "経済産業省"
   },
   {
-   "title": "ＤＸ認定制度",
+   "title": "DX認定制度",
    "date": "2022-10-01",
    "category": "",
    "target": "",
-   "until": "",
+   "until": "2024-10-01",
    "by": "経済産業省"
   },
   {
-   "title": "登録金融機関登録",
-   "date": "2007-09-30",
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2017",
    "category": "",
    "target": "",
    "until": "",
-   "by": "金融庁"
-  },
-  {
-   "title": "確定拠出年金運営管理機関登録",
-   "date": "2001-11-27",
-   "category": "",
-   "target": "",
-   "until": "",
-   "by": "厚生労働省"
-  },
-  {
-   "title": "認定経営革新等支援機関",
-   "date": "",
-   "category": "",
-   "target": "",
-   "until": "",
-   "by": "経済産業省／金融庁"
-  },
-  {
-   "title": "銀行免許",
-   "date": "",
-   "category": "",
-   "target": "",
-   "until": "",
-   "by": "金融庁"
-  },
-  {
-   "title": "えるぼし－認定",
-   "date": "",
-   "category": "",
-   "target": "",
-   "until": "",
-   "by": "厚生労働省"
+   "by": "厚生労働省",
+   "perm": true
   },
   {
    "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
-   "date": "",
-   "category": "２００９",
+   "date": "2009",
+   "category": "",
    "target": "",
    "until": "",
-   "by": "厚生労働省"
+   "by": "厚生労働省",
+   "perm": true
   },
   {
-   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "title": "えるぼし-認定",
    "date": "",
-   "category": "２０１７",
+   "category": "",
    "target": "",
    "until": "",
-   "by": "厚生労働省"
+   "by": "厚生労働省",
+   "perm": true
   }
  ],
  "kenko": {

@@ -6,25 +6,39 @@
  "sec": "3495",
  "jcn": "2050001000950",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCMA",
-  "submitted": "2025-12-24"
+  "end": "2026-09-30",
+  "doc": "S100ZPWC",
+  "submitted": "2026-12-24"
  },
  "metrics": {
-  "employees": 232.0,
-  "age": 40.0,
-  "tenure": 9.4,
-  "salary": 6226000.0,
-  "female_mgr": 11.4,
-  "male_leave": 57.1,
-  "roe": 17.7,
-  "equity_ratio": 34.7,
-  "revenue": 11532888000.0,
-  "growth": 47.9
+  "employees": 230.0,
+  "age": 40.7,
+  "tenure": 10.0,
+  "salary": 6528000.0,
+  "female_mgr": 12.2,
+  "male_leave": 66.7,
+  "roe": 15.7,
+  "equity_ratio": 42.2,
+  "revenue": 12437728000.0,
+  "growth": 42.7
  },
  "flags": {},
  "mvv": {
   "words": [
+   {
+    "text": "お客様満足度 の向上",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "働く私たちの幸福 の追求",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
    {
     "text": "私たちは、お客様満足度 No.1 企業を目指します。",
     "kind": "経営理念",
@@ -43,52 +57,51 @@
     "text": "私たちは、社会との調和を重んじ地域発展に貢献するとともに、関係する人々に信頼される企業を目指します。",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCMA",
-  "end": "2025-09-30"
+  "doc": "S100ZPWC",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-24",
  "bench": {
   "salary": {
-   "value": 6226000.0,
-   "pos": 33,
-   "n": 128,
-   "top": 67,
-   "avg": 7135000.0
+   "value": 6528000.0,
+   "pos": 38,
+   "n": 129,
+   "top": 62,
+   "avg": 7138000.0
   },
   "tenure": {
-   "value": 9.4,
-   "pos": 77,
-   "n": 129,
-   "top": 23,
-   "avg": 6.4
+   "value": 10.0,
+   "pos": 79,
+   "n": 130,
+   "top": 21,
+   "avg": 6.3
   },
   "female_mgr": {
-   "value": 11.4,
-   "pos": 47,
-   "n": 88,
-   "top": 53,
-   "avg": 11.8
+   "value": 12.2,
+   "pos": 51,
+   "n": 89,
+   "top": 49,
+   "avg": 12.2
   },
   "male_leave": {
-   "value": 57.1,
-   "pos": 37,
-   "n": 77,
-   "top": 63,
+   "value": 66.7,
+   "pos": 42,
+   "n": 78,
+   "top": 58,
    "avg": 75.0
   },
   "growth": {
-   "value": 47.9,
-   "pos": 53,
-   "n": 128,
-   "top": 47,
-   "avg": 44.3
+   "value": 42.7,
+   "pos": 48,
+   "n": 129,
+   "top": 52,
+   "avg": 43.5
   }
  },
  "check": {
@@ -103,24 +116,24 @@
      "kind": "metric",
      "k": "平均勤続年数",
      "item": "tenure",
-     "val": "9.4年",
-     "avg": "6.4年",
-     "pos": 77,
-     "n": 129,
+     "val": "10年",
+     "avg": "6.3年",
+     "pos": 79,
+     "n": 130,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 1
     },
     {
      "kind": "metric",
      "k": "平均年間給与",
      "item": "salary",
-     "val": "623万円",
+     "val": "653万円",
      "avg": "714万円",
-     "pos": 33,
-     "n": 128,
+     "pos": 38,
+     "n": 129,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": 0
     }
    ]

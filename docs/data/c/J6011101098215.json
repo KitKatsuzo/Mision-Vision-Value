@@ -1,0 +1,112 @@
+{
+ "edinet": "J6011101098215",
+ "name": "株式会社VISIONARYJAPAN",
+ "kana": "",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "6011101098215",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区岩本町２丁目１１番９号ＩＴ２５階",
+  "employees": "113",
+  "summary": "システムエンジニアリングサービス、採用支援、求人販売、コンサルティング",
+  "url": "https://visionary-jp.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "AIを、泥臭く。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "変革を共につくり切る。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "本当の課題を、見抜くこと。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "現場の誰もが使えるまで、調整し続けること。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "導入後、成果が出続けるまで伴走し切ること。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員のパフォーマンスとお客様への成果は一体です。",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://visionary-jp.com/",
+  "pages": [
+   "https://visionary-jp.com/",
+   "https://visionary-jp.com/news-detail.html",
+   "https://visionary-jp.com/vision.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

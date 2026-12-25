@@ -1,0 +1,107 @@
+{
+ "edinet": "J4010005018611",
+ "name": "一般社団法人しんきん保証基金",
+ "kana": "シンキンホショウキキン",
+ "industry": "社団法人、財団法人、商工会議所・商工会",
+ "sec": "",
+ "jcn": "4010005018611",
+ "listed": false,
+ "profile": {
+  "location": "東京都中央区京橋２丁目８番７号",
+  "employees": "210",
+  "summary": "信用金庫業界における個人向けローン専門の信用保証",
+  "url": "https://www.shinkin-hosho.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "信用金庫の保証機関として、国民の明るい暮らし楽しい家庭づくりの使命観に徹し、国民生活の安定、向上のために尽くします。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "親切、丁寧、迅速を旨とし、お客さまの安心と満足のために行動します。",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "保証商品の充実と健全経営の徹底を図り、信用金庫の期待と信頼に応えます。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "明るく働きがいのある職場をつくり、プロフェッショナルな人材を育成します。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.shinkin-hosho.jp/about/course",
+  "pages": [
+   "https://www.shinkin-hosho.jp/",
+   "https://www.shinkin-hosho.jp/about/course",
+   "https://www.shinkin-hosho.jp/sustainability/human-rights-policy"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

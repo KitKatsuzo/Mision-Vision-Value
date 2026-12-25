@@ -72,30 +72,30 @@
   "tenure": {
    "value": 3.7,
    "pos": 21,
-   "n": 600,
+   "n": 601,
    "top": 79,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 16.3,
-   "pos": 60,
-   "n": 436,
-   "top": 40,
+   "pos": 59,
+   "n": 437,
+   "top": 41,
    "avg": 14.3
   },
   "male_leave": {
    "value": 78.6,
-   "pos": 42,
-   "n": 379,
-   "top": 58,
-   "avg": 85.4
+   "pos": 41,
+   "n": 380,
+   "top": 59,
+   "avg": 85.7
   },
   "growth": {
    "value": 89.3,
-   "pos": 70,
-   "n": 607,
-   "top": 30,
-   "avg": 45.2
+   "pos": 69,
+   "n": 608,
+   "top": 31,
+   "avg": 45.4
   }
  },
  "check": {
@@ -104,7 +104,7 @@
    "facts": []
   },
   "diverse": {
-   "v": "match",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
@@ -112,20 +112,20 @@
      "item": "female_mgr",
      "val": "16.3%",
      "avg": "14.3%",
-     "pos": 60,
-     "n": 436,
+     "pos": 59,
+     "n": 437,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 1
+     "good": 0
     },
     {
      "kind": "metric",
      "k": "男性の育休取得率",
      "item": "male_leave",
      "val": "78.6%",
-     "avg": "85.4%",
-     "pos": 42,
-     "n": 379,
+     "avg": "85.7%",
+     "pos": 41,
+     "n": 380,
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0

@@ -1,0 +1,118 @@
+{
+ "edinet": "J9010001043988",
+ "name": "株式会社古島",
+ "kana": "コジマ",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "9010001043988",
+ "listed": false,
+ "profile": {
+  "location": "東京都中央区日本橋茅場町２丁目１７番７号",
+  "employees": "290",
+  "summary": "鋼管類卸売業",
+  "url": "http://www.kk-kojima.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "社会に貢献する企業を実現する会社",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健全な経営を維持継続し、 社員の幸せと社会貢献を追求します",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "全ては信頼と共に",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "健全な経営を維持継続して社員の幸せと社会貢献を追求します",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "法令と企業倫理の遵守",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "製品・サービスを通じた 「価値」の提供",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会貢献活動への 取り組み",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.kk-kojima.co.jp/",
+  "pages": [
+   "http://www.kk-kojima.co.jp/",
+   "https://www.kk-kojima.co.jp/corporate_profile"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

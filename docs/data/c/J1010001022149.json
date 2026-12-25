@@ -1,0 +1,144 @@
+{
+ "edinet": "J1010001022149",
+ "name": "三菱UFJファクター株式会社",
+ "kana": "ミツビシユーエフジェーファクター",
+ "industry": "その他金融業",
+ "sec": "",
+ "jcn": "1010001022149",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区神田淡路町２丁目１０１番地",
+  "employees": "585",
+  "summary": "ファクタリング業務\n代金回収代行業務\nでんさい一括ファクタリング業務",
+  "url": "https://www.muf.bk.mufg.jp/company/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2023",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2021",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "世界が進むチカラになる。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安心と確実の先に…お客さまを笑顔で満たす。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "商流＆決済ソリューションのベストパートナー",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "信頼・信用",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "プロフェッショナリズムとチームワーク",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "挑戦とスピード",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "常にお客さま本位で考え、公正・透明な企業活動を誠実に行います。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.muf.bk.mufg.jp/company/vision/",
+  "pages": [
+   "https://www.muf.bk.mufg.jp/company/",
+   "https://www.muf.bk.mufg.jp/company/vision/",
+   "https://www.muf.bk.mufg.jp/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

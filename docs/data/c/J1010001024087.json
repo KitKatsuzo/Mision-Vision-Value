@@ -1,0 +1,147 @@
+{
+ "edinet": "J1010001024087",
+ "name": "東光電気工事株式会社",
+ "kana": "トウコウデンキコウジ",
+ "industry": "建設業",
+ "sec": "",
+ "jcn": "1010001024087",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区西神田１丁目４番５号",
+  "employees": "1387",
+  "summary": "・内線事業：建築電気設備、消防施設設備、情報通信設備の設計施工\n・外線事業：送電線、電車線、発・変電所、通信線、道路照明工事などの設計施工\n・再生可能エネルギー：風力発電設備の企画・提案・設計・施工、太陽光発電設備の企画・提案・設計・施工",
+  "url": "http://www.tokodenko.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "優秀工事等顕彰",
+   "date": "2024-07-30",
+   "category": "",
+   "target": "与那国（４）隊庁舎等新設電気その他工事",
+   "until": "",
+   "by": "防衛省"
+  },
+  {
+   "title": "令和5年度優良工事表彰",
+   "date": "2023-07-18",
+   "category": "優良工事",
+   "target": "特許庁総合庁舎改修（１９）電気設備その他工事",
+   "until": "",
+   "by": "国土交通省"
+  },
+  {
+   "title": "特別優秀工事等顕彰",
+   "date": "2023-06-29",
+   "category": "",
+   "target": "石垣島（２）隊庁舎（Ａ）新設電気その他工事",
+   "until": "",
+   "by": "防衛省"
+  },
+  {
+   "title": "優秀工事顕彰",
+   "date": "2020-07-01",
+   "category": "",
+   "target": "百里（２９）中央監視整備工事",
+   "until": "",
+   "by": "防衛省"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "志を共にする仲間と、 技術への飽くなき挑戦で、人と社会の変化に向き合い、 未来のカタチを追求する。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "創造することの喜びと、チャレンジ精神を持って 仕事に取り組もう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "顧客の満足と信頼を得られる 仕事をしよう",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "幸せを共有するいきいきとした人間集団の形成を目指そう",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.tokodenko.co.jp/about/philosophy/",
+  "pages": [
+   "http://www.tokodenko.co.jp/",
+   "http://www.tokodenko.co.jp/about/philosophy/",
+   "http://www.tokodenko.co.jp/about/dx/vision/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

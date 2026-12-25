@@ -1,0 +1,167 @@
+{
+ "edinet": "J5010001069616",
+ "name": "株式会社日本カストディ銀行",
+ "kana": "ニホンカストディギンコウ",
+ "industry": "銀行業",
+ "sec": "",
+ "jcn": "5010001069616",
+ "listed": false,
+ "profile": {
+  "location": "東京都中央区晴海１丁目８番１２号",
+  "employees": "1659",
+  "summary": "年金信託・単独運用指定金銭信託・特定金銭信託・証券投資信託・管理有価証券信託・運用有価証券信託・退職給付信託等に係る有価証券等の管理業務\n\n余資運用、レンディング、外国為替取引、カストディ、元利金支払事務等、資産管理に係る信託業務および銀行業務\n\nオンライン情報提供サービス等日本版マスタートラストに関する業務",
+  "url": "https://www.custody.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2021",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2009",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "我が国No.1の資産管理専門銀行として、資産運用事業の発展と国民の資産形成の一翼を担い、経済",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "高品質かつ安定的なサービスを提供し、金融インフラとして、社会の信頼にお応えします。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境の変化に対応し、お客さまの多様なニーズに応えるベストパートナーを目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "資産管理のプロとしての誇りを持ち、社員が活き活きと働く企業であり続けます。",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "https://www.custody.jp/corporate/philosophy/index.html",
+  "pages": [
+   "https://www.custody.jp/",
+   "https://www.custody.jp/corporate/philosophy/index.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2021",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2009",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2021",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2009",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

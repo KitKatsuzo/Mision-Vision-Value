@@ -1,0 +1,109 @@
+{
+ "edinet": "J3010001106833",
+ "name": "株式会社日立医薬情報ソリューションズ",
+ "kana": "ヒタチイヤクジョウホウソリューションズ",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "3010001106833",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区神田須田町１丁目２３番地１",
+  "employees": "310",
+  "summary": "1.情報システムの運用・保守に関するアウトソーシングの受託\n2.情報システムに関するコンサルティング及び設計・導入と運用の受託\n3.情報システムの開発業務の受託\n4.コンピューターソフトウエアの製作、販売及び賃貸\n5.コンピューター機器の販売及び賃貸\n6.情報システムに関する各種情報提供サ?ビス\n7.コンピューターに係わる電気工事・電気通信工事の設計、監理及び請負\n8.産業財産権、著作権及びノウハウの実施許諾",
+  "url": "https://www.hitachi-pi.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "信頼性を第一義として行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ユーザ視点に立ったサービスを提供するよう努力します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "個の尊厳とチームワークを大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "絶えず努力と挑戦を続けていくことを行動の基本とします。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "法と正しい企業倫理に基づき行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ICTの力で医薬品産業をつなぎ、ヘルスケアの未来を支える",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.hitachi-pi.co.jp/corporate/philosophy.html",
+  "pages": [
+   "https://www.hitachi-pi.co.jp/",
+   "https://www.hitachi-pi.co.jp/corporate/philosophy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "edinet": "J3010001040339",
+ "name": "兼松エレクトロニクス株式会社",
+ "kana": "カネマツエレクトロニクス",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "3010001040339",
+ "listed": false,
+ "profile": {
+  "location": "東京都中央区京橋２丁目１３番１０号",
+  "employees": "519",
+  "summary": "",
+  "url": "https://www.kel.co.jp/company/sustainability/health.html"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "DX認定制度",
+   "date": "2025-05-01",
+   "category": "",
+   "target": "",
+   "until": "2027-05-01",
+   "by": "経済産業省"
+  },
+  {
+   "title": "DX認定制度",
+   "date": "2023-05-01",
+   "category": "",
+   "target": "",
+   "until": "2025-05-01",
+   "by": "経済産業省"
+  },
+  {
+   "title": "DX認定制度",
+   "date": "2021-05-01",
+   "category": "",
+   "target": "",
+   "until": "2023-05-01",
+   "by": "経済産業省"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "お客様第一主義",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、常にお客様の満足度を意識し、信頼ある行動をします。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "新しい価値の創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様に真に評価されるシステム・サービスを幅広く提供します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "CSRの追求",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "法令を遵守し、公正で透明性の高い企業活動を行います。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "信頼と価値を創造するIT総合サービス会社を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.kel.co.jp/company/philosophy.html",
+  "pages": [
+   "https://www.kel.co.jp/company/sustainability/health.html",
+   "https://www.kel.co.jp/company/philosophy.html",
+   "https://www.kel.co.jp/cookie-policy.html",
+   "https://www.kel.co.jp/gdpr_privacy_policy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2025-05-01",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

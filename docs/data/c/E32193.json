@@ -6,21 +6,21 @@
  "sec": "6198",
  "jcn": "2011101052670",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XD0G",
-  "submitted": "2025-12-25"
+  "end": "2026-09-30",
+  "doc": "S100ZQDR",
+  "submitted": "2026-12-24"
  },
  "metrics": {
-  "employees": 335.0,
-  "age": 30.4,
-  "tenure": 2.2,
-  "salary": 4354000.0,
-  "female_mgr": 25.2,
-  "male_leave": 0.0,
-  "roe": -8.0,
-  "equity_ratio": 41.1,
-  "revenue": 14935902000.0,
-  "growth": 5.3
+  "employees": 272.0,
+  "age": 31.5,
+  "tenure": 2.7,
+  "salary": 4266000.0,
+  "female_mgr": 24.7,
+  "male_leave": 3.5,
+  "roe": -5.4,
+  "equity_ratio": 42.9,
+  "revenue": 13518660000.0,
+  "growth": -17.3
  },
  "flags": {},
  "mvv": {
@@ -47,20 +47,6 @@
     ]
    },
    {
-    "text": "当社独自のソリューション提案",
-    "kind": "その他",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "寄り添う姿勢",
-    "kind": "その他",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "自分らしさ × 変化を楽しむ × 成長と当事者意識 × ビジネスの力で社会貢献",
     "kind": "バリュー",
     "themes": [
@@ -71,45 +57,45 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XD0G",
-  "end": "2025-09-30"
+  "doc": "S100ZQDR",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-24",
  "bench": {
   "salary": {
-   "value": 4354000.0,
-   "pos": 10,
+   "value": 4266000.0,
+   "pos": 8,
    "n": 547,
-   "top": 90,
-   "avg": 5887000.0
+   "top": 92,
+   "avg": 5883000.0
   },
   "tenure": {
-   "value": 2.2,
-   "pos": 4,
+   "value": 2.7,
+   "pos": 8,
    "n": 550,
-   "top": 96,
+   "top": 92,
    "avg": 6.6
   },
   "female_mgr": {
-   "value": 25.2,
-   "pos": 67,
-   "n": 450,
-   "top": 33,
+   "value": 24.7,
+   "pos": 65,
+   "n": 449,
+   "top": 35,
    "avg": 18.8
   },
   "male_leave": {
-   "value": 0.0,
-   "pos": 3,
+   "value": 3.5,
+   "pos": 8,
    "n": 411,
-   "top": 97,
+   "top": 92,
    "avg": 75.0
   },
   "growth": {
-   "value": 5.3,
-   "pos": 17,
+   "value": -17.3,
+   "pos": 7,
    "n": 554,
-   "top": 83,
-   "avg": 41.5
+   "top": 93,
+   "avg": 40.5
   }
  },
  "check": {
@@ -124,19 +110,15 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "5.3%",
-     "avg": "41.5%",
-     "pos": 17,
+     "val": "-17.3%",
+     "avg": "40.5%",
+     "pos": 7,
      "n": 554,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   },
   "grow": {
    "v": "none",

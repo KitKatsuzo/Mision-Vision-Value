@@ -1,0 +1,123 @@
+{
+ "edinet": "J3011101015098",
+ "name": "東京建物不動産販売株式会社",
+ "kana": "トウキョウタテモノフドウサンハンバイ",
+ "industry": "不動産業",
+ "sec": "",
+ "jcn": "3011101015098",
+ "listed": false,
+ "profile": {
+  "location": "東京都中央区八重洲１丁目５番２０号",
+  "employees": "460",
+  "summary": "①仲介事業\n②アセットソリューション事業\n③賃貸事業",
+  "url": "http://www.ttfuhan.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "信頼・創造・未来",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちはお客様の信頼を最高価値として 日々創造を続け 輝かしい未来を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   },
+   {
+    "text": "想いは、お客様の中にある。 答えは、現場から",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の信頼を最も重要な価値とし、時代の変化を見極めた弊社ならではのサービスを創造するとともに未来を見据えた革新を推進し",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会課題の解決",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業としての成長",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "さらなる挑戦を続けてまいります。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.ttfuhan.co.jp/company/philosophy/",
+  "pages": [
+   "http://www.ttfuhan.co.jp/",
+   "http://www.ttfuhan.co.jp/company/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

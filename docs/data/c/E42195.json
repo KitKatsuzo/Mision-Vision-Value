@@ -1,0 +1,136 @@
+{
+ "edinet": "E42195",
+ "name": "トグルホールディングス株式会社",
+ "kana": "トグルホールディングスカイブシキガイシャ",
+ "industry": "不動産業",
+ "sec": "652A",
+ "jcn": "8010401153446",
+ "latest": {
+  "end": "2026-09-30",
+  "doc": "S100ZQ37",
+  "submitted": "2026-12-24"
+ },
+ "metrics": {
+  "employees": 143.0,
+  "age": 34.3,
+  "tenure": 1.4,
+  "salary": 7652000.0,
+  "female_mgr": 15.0,
+  "male_leave": 100.0,
+  "roe": 25.3,
+  "equity_ratio": 43.8,
+  "revenue": 27292040000.0,
+  "growth": 175.3
+ },
+ "flags": {},
+ "mvv": {
+  "words": [
+   {
+    "text": "不動産業界における属人知の超克を礎として、産業社会に革命をもたらす",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "つくる・かえる・かわる",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "全社主義",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "方法 × 体力",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "技術で解決する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "doc": "S100ZQ37",
+  "end": "2026-09-30"
+ },
+ "updated": "2026-12-24",
+ "bench": {
+  "salary": {
+   "value": 7652000.0,
+   "pos": 61,
+   "n": 129,
+   "top": 39,
+   "avg": 7138000.0
+  },
+  "tenure": {
+   "value": 1.4,
+   "pos": 1,
+   "n": 130,
+   "top": 99,
+   "avg": 6.3
+  },
+  "female_mgr": {
+   "value": 15.0,
+   "pos": 70,
+   "n": 89,
+   "top": 30,
+   "avg": 12.2
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 79,
+   "n": 78,
+   "top": 21,
+   "avg": 75.0
+  },
+  "growth": {
+   "value": 175.3,
+   "pos": 88,
+   "n": 129,
+   "top": 12,
+   "avg": 43.5
+  }
+ },
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "175.3%",
+     "avg": "43.5%",
+     "pos": 88,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

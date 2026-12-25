@@ -1,0 +1,147 @@
+{
+ "edinet": "J2010001217516",
+ "name": "UBE三菱セメント株式会社",
+ "kana": "ユービーイーミツビシセメント",
+ "industry": "ガラス・土石製品",
+ "sec": "",
+ "jcn": "2010001217516",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区内幸町２丁目１番１号",
+  "employees": "2036",
+  "summary": "セメント事業および生コンクリート事業等",
+  "url": "https://www.mu-cc.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "再生利用認定",
+   "date": "2022-04-01",
+   "category": "",
+   "target": "廃ゴムタイヤ",
+   "until": "",
+   "by": "環境省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "最高の品質を最高の技術とサービスで提供し、地球の未来を支えつづける。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実さと真摯さ",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "個の融合とグループ力",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "挑戦と変革",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会価値と経済価値の両立",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全と健康の最優先",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "脱炭素への挑戦",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "循環型社会への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.mu-cc.com/corporate/philosophy.html",
+  "pages": [
+   "https://www.mu-cc.com/",
+   "https://www.mu-cc.com/corporate/philosophy.html",
+   "https://www.mu-cc.com/sustainability/ghg-emissions.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-24",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

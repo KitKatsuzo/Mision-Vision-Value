@@ -56,31 +56,31 @@
   },
   "tenure": {
    "value": 6.3,
-   "pos": 49,
-   "n": 600,
-   "top": 51,
+   "pos": 50,
+   "n": 601,
+   "top": 50,
    "avg": 6.3
   },
   "female_mgr": {
    "value": 13.8,
    "pos": 48,
-   "n": 436,
+   "n": 437,
    "top": 52,
    "avg": 14.3
   },
   "male_leave": {
    "value": 69.2,
-   "pos": 29,
-   "n": 379,
-   "top": 71,
-   "avg": 85.4
+   "pos": 28,
+   "n": 380,
+   "top": 72,
+   "avg": 85.7
   },
   "growth": {
    "value": 44.6,
    "pos": 49,
-   "n": 607,
+   "n": 608,
    "top": 51,
-   "avg": 45.2
+   "avg": 45.4
   }
  },
  "check": {
@@ -468,5 +468,37 @@
   ],
   "model": "gemini-flash-lite-latest",
   "built": "2026-12-23"
+ },
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
  }
 }
