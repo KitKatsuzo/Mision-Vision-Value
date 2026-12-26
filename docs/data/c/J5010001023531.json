@@ -1,0 +1,105 @@
+{
+ "edinet": "J5010001023531",
+ "name": "三菱マテリアルテクノ株式会社",
+ "kana": "ミツビシマテリアルテクノ",
+ "industry": "建設業",
+ "sec": "",
+ "jcn": "5010001023531",
+ "listed": false,
+ "profile": {
+  "location": "東京都台東区台東１丁目３０番７号",
+  "employees": "1100",
+  "summary": "プラントエンジニアリング\n産業機械\n環境資源コンサルティング",
+  "url": "https://www.mmtec.co.jp/recruit/benefits/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "技術で思いを形に変える。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の技術を支える技術があります。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様と笑顔を共有します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "まず社員のやりがいを追求すること",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.mmtec.co.jp/recruit/top-message/",
+  "pages": [
+   "https://www.mmtec.co.jp/recruit/benefits/",
+   "https://www.mmtec.co.jp/recruit/top-message/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

@@ -6,19 +6,19 @@
  "sec": "335A",
  "jcn": "4120001144623",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCAD",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZQPX",
+  "submitted": "2026-12-25"
  },
  "metrics": {
-  "employees": 50.0,
-  "age": 38.3,
-  "tenure": 5.5,
-  "salary": 4959940.0,
-  "roe": 13.4,
-  "equity_ratio": 75.2,
-  "revenue": 832291000.0,
-  "growth": 114.1
+  "employees": 53.0,
+  "age": 38.9,
+  "tenure": 5.7,
+  "salary": 5309186.0,
+  "roe": 6.6,
+  "equity_ratio": 81.7,
+  "revenue": 786394000.0,
+  "growth": 27.7
  },
  "flags": {},
  "mvv": {
@@ -42,48 +42,48 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCAD",
-  "end": "2025-09-30"
+  "doc": "S100ZQPX",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-25",
  "bench": {
   "salary": {
-   "value": 4959940.0,
-   "pos": 22,
+   "value": 5309186.0,
+   "pos": 31,
    "n": 547,
-   "top": 78,
+   "top": 69,
    "avg": 5883000.0
   },
   "tenure": {
-   "value": 5.5,
-   "pos": 40,
+   "value": 5.7,
+   "pos": 41,
    "n": 550,
-   "top": 60,
+   "top": 59,
    "avg": 6.6
   },
   "growth": {
-   "value": 114.1,
-   "pos": 82,
+   "value": 27.7,
+   "pos": 39,
    "n": 554,
-   "top": 18,
-   "avg": 40.5
+   "top": 61,
+   "avg": 40.3
   }
  },
  "check": {
   "challenge": {
-   "v": "match",
+   "v": "avg",
    "facts": [
     {
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "114.1%",
-     "avg": "40.5%",
-     "pos": 82,
+     "val": "27.7%",
+     "avg": "40.3%",
+     "pos": 39,
      "n": 554,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
-     "good": 1
+     "at": "2026-09-30",
+     "good": 0
     }
    ]
   },

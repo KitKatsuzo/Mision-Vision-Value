@@ -1,0 +1,83 @@
+{
+ "edinet": "J4010601027461",
+ "name": "ウチダエスコ株式会社",
+ "kana": "ウチダエスコ",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "4010601027461",
+ "listed": false,
+ "profile": {
+  "location": "東京都江東区木場５丁目８番４０号",
+  "employees": "600",
+  "summary": "（1） ネットワーク総合サービス\n小規模LANから地域ネットワーク等のシステム構築およびサポート。\n\n（2） ソリューションサービス\n自治体、学校など業種に特化したWeb構築、ネットワーク構築等の幅広いサービスの提供。\n\n（3） オフィスシステムサービス\n「オフィス空間」と「情報システム」のエンジニアリングサービス。\n\n（4） トータル保守サービス\n多種多様なメーカー製品の保守サービスの提供。",
+  "url": "https://www.esco.co.jp/actionplan/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "お客さまと働く仲間を幸せにし、ともに成長し続ける",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "人と社会に寄り添い、持続可能な ｢働く場｣ ｢学ぶ場｣ づくりに貢献する。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.esco.co.jp/corporate/philosophy/",
+  "pages": [
+   "https://www.esco.co.jp/actionplan/",
+   "https://www.esco.co.jp/corporate/philosophy/",
+   "https://www.esco.co.jp/sustainability/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

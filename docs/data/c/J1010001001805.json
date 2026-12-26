@@ -1,0 +1,138 @@
+{
+ "edinet": "J1010001001805",
+ "name": "鹿島道路株式会社",
+ "kana": "カジマドウロ",
+ "industry": "建設業",
+ "sec": "",
+ "jcn": "1010001001805",
+ "listed": false,
+ "profile": {
+  "location": "東京都文京区後楽１丁目７番２７号",
+  "employees": "2035",
+  "summary": "道路・滑走路等の舗装工事、土木工事・建築工事・建設資材製造販売、開発事業、環境事業、海外事業　他",
+  "url": "https://www.kajimaroad.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "新しい価値創造に挑戦し、人と地球の豊かで快適な環境づくりに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様と社会の要求を把握し、品質と信頼を追求する",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様志向（思考）",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "革新への積極的取り組み",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "実践の容易化",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "人と地球の豊かで快適な環境作りに重要な役割と責任を担っている",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人命尊重の安全衛生理念に基づき",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.kajimaroad.co.jp/company/philosophy/",
+  "pages": [
+   "https://www.kajimaroad.co.jp/",
+   "https://www.kajimaroad.co.jp/company/",
+   "https://www.kajimaroad.co.jp/company/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

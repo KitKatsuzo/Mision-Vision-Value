@@ -1,0 +1,112 @@
+{
+ "edinet": "J8010401057011",
+ "name": "日立グローバルライフソリューションズ株式会社",
+ "kana": "ヒタチグローバルライフソリューションズ",
+ "industry": "電気機器",
+ "sec": "",
+ "jcn": "8010401057011",
+ "listed": false,
+ "profile": {
+  "location": "東京都港区西新橋２丁目１５番１２号",
+  "employees": "6160",
+  "summary": "キッチン・家事製品、照明・住宅設備機器の開発・製造・販売、および冷凍・空調機器の販売・サービス",
+  "url": "https://corp.hitachi-gls.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "WXで心豊かな暮らしを。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "GXで持続可能な未来を。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人々の毎日に寄り添い続けます。",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "心豊かな暮らしと持続可能な未来を築きます。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ひとりひとりに、笑顔のある暮らしを。",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人と社会にやさしい明日を。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "未来をひらくイノベーションで世界中にハピネスをお届けします。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://corp.hitachi-gls.co.jp/purpose",
+  "pages": [
+   "https://corp.hitachi-gls.co.jp/",
+   "https://corp.hitachi-gls.co.jp/purpose"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

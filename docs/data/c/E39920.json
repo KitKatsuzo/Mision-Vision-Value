@@ -6,30 +6,31 @@
  "sec": "242A",
  "jcn": "9010001128178",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XDDC",
-  "submitted": "2025-12-26"
+  "end": "2026-09-30",
+  "doc": "S100ZPZI",
+  "submitted": "2026-12-25"
  },
  "metrics": {
-  "employees": 69.0,
-  "age": 38.1,
-  "tenure": 4.2,
-  "salary": 4611000.0,
-  "female_mgr": 12.5,
-  "male_leave": 0.0,
-  "roe": 19.4,
-  "equity_ratio": 73.6,
-  "revenue": 2631261000.0,
-  "growth": 18.5
+  "employees": 66.0,
+  "age": 37.0,
+  "tenure": 5.0,
+  "salary": 4876000.0,
+  "female_mgr": 15.8,
+  "male_leave": 100.0,
+  "roe": 15.8,
+  "equity_ratio": 75.1,
+  "revenue": 2557058000.0,
+  "growth": 10.7
  },
  "flags": {},
  "mvv": {
   "words": [
    {
     "text": "新しい価値を創造し、世の中に普及させる",
-    "kind": "その他",
+    "kind": "経営理念",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
     ]
    },
    {
@@ -42,45 +43,45 @@
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XDDC",
-  "end": "2025-09-30"
+  "doc": "S100ZPZI",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-25",
  "bench": {
   "salary": {
-   "value": 4611000.0,
-   "pos": 15,
+   "value": 4876000.0,
+   "pos": 19,
    "n": 547,
-   "top": 85,
+   "top": 81,
    "avg": 5883000.0
   },
   "tenure": {
-   "value": 4.2,
-   "pos": 26,
+   "value": 5.0,
+   "pos": 34,
    "n": 550,
-   "top": 74,
+   "top": 66,
    "avg": 6.6
   },
   "female_mgr": {
-   "value": 12.5,
-   "pos": 33,
+   "value": 15.8,
+   "pos": 42,
    "n": 449,
-   "top": 67,
+   "top": 58,
    "avg": 18.8
   },
   "male_leave": {
-   "value": 0.0,
-   "pos": 3,
-   "n": 411,
-   "top": 97,
+   "value": 100.0,
+   "pos": 83,
+   "n": 410,
+   "top": 17,
    "avg": 75.0
   },
   "growth": {
-   "value": 18.5,
-   "pos": 28,
+   "value": 10.7,
+   "pos": 21,
    "n": 554,
-   "top": 72,
-   "avg": 40.5
+   "top": 79,
+   "avg": 40.3
   }
  },
  "check": {
@@ -91,15 +92,19 @@
      "kind": "metric",
      "k": "5年間の売上・営業収益の伸び",
      "item": "growth",
-     "val": "18.5%",
-     "avg": "40.5%",
-     "pos": 28,
+     "val": "10.7%",
+     "avg": "40.3%",
+     "pos": 21,
      "n": 554,
      "src": "有価証券報告書",
-     "at": "2025-09-30",
+     "at": "2026-09-30",
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

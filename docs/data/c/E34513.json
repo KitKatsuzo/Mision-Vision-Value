@@ -6,64 +6,67 @@
  "sec": "4445",
  "jcn": "9010001086161",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XDJI",
-  "submitted": "2025-12-26"
+  "end": "2026-09-30",
+  "doc": "S100ZQRU",
+  "submitted": "2026-12-25"
  },
  "metrics": {
-  "employees": 83.0,
-  "age": 34.0,
-  "tenure": 3.7,
-  "salary": 6168000.0,
-  "roe": 19.3,
-  "equity_ratio": 51.6,
-  "revenue": 3592752000.0,
-  "growth": 10.8
+  "employees": 92.0,
+  "age": 33.3,
+  "tenure": 3.5,
+  "salary": 5685000.0,
+  "female_mgr": 5.6,
+  "male_leave": 100.0,
+  "roe": 13.1,
+  "equity_ratio": 44.3,
+  "revenue": 4190123000.0,
+  "growth": 38.3
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "インターネットサービスを利用して、人々の生活に密着した手放せないサービスを提供し、世の中に必要不可欠な企業になる",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "none",
   "v": 2,
-  "doc": "S100XDJI",
-  "end": "2025-09-30"
+  "doc": "S100ZQRU",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-25",
  "bench": {
   "salary": {
-   "value": 6168000.0,
-   "pos": 37,
-   "n": 599,
-   "top": 63,
-   "avg": 6535000.0
+   "value": 5685000.0,
+   "pos": 23,
+   "n": 600,
+   "top": 77,
+   "avg": 6537500.0
   },
   "tenure": {
-   "value": 3.7,
-   "pos": 21,
-   "n": 601,
-   "top": 79,
+   "value": 3.5,
+   "pos": 18,
+   "n": 602,
+   "top": 82,
    "avg": 6.3
   },
+  "female_mgr": {
+   "value": 5.6,
+   "pos": 13,
+   "n": 439,
+   "top": 87,
+   "avg": 14.3
+  },
+  "male_leave": {
+   "value": 100.0,
+   "pos": 78,
+   "n": 382,
+   "top": 22,
+   "avg": 85.7
+  },
   "growth": {
-   "value": 10.8,
-   "pos": 21,
-   "n": 608,
-   "top": 79,
-   "avg": 45.4
+   "value": 38.3,
+   "pos": 43,
+   "n": 609,
+   "top": 57,
+   "avg": 45.6
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

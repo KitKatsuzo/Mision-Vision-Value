@@ -1,0 +1,140 @@
+{
+ "edinet": "J8010501020034",
+ "name": "日信電子サービス株式会社",
+ "kana": "ニッシンデンシサービス",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "8010501020034",
+ "listed": false,
+ "profile": {
+  "location": "埼玉県さいたま市中央区鈴谷４丁目８番１号",
+  "employees": "658",
+  "summary": "以下の事業及び付帯業務\n・高度医療機器の販売及びメンテナンス\n・駐車場関連機器の販売及びメンテナンス\n・駅務機器及び可動式ホーム柵等のメンテナンス\n・道路交通システムのメンテナンス\n・鉄道保安システムのメンテナンス",
+  "url": "https://www.open-nes.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "私たちは、「安全と信頼」の優れたテクノロジーを通じて、より安心、快適な社会の実現に貢献します。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、創意と情熱により世界トップレベルのテクノロジーを追求し、お客さまに感動を与えるグローバルカンパニーをめざします",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全と信頼を何よりも重視すること。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまの視点に立ち、お客さまの価値向上に努めること。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自らの成長に向けてチャレンジすること。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "私たちは、お客さまの期待を超える安全で高品質な製品と優良なサービスを提供します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、従業員の多様性、人格、個性を尊重し、すべての従業員が働きがいを持てる、良好かつ健全な職場環境を構築します。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "私たちは、企業活動と環境保全が両立する地球にやさしい製品・サービスを追求するとともに、地域・社会の一員として、積極的に社",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.open-nes.co.jp/company/philosophy",
+  "pages": [
+   "https://www.open-nes.co.jp/",
+   "https://www.open-nes.co.jp/company/philosophy",
+   "https://www.open-nes.co.jp/privacy_policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "edinet": "J7010001030410",
+ "name": "三菱電機エンジニアリング株式会社",
+ "kana": "ミツビシデンキエンジニアリング",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "7010001030410",
+ "listed": false,
+ "profile": {
+  "location": "東京都港区芝５丁目３４番２号",
+  "employees": "6566",
+  "summary": "電気・電子製品・システム等の開発設計、製造",
+  "url": "https://www.mee.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "飽くなき探求心と驚きの技術で、未来の価値を創造する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "BE BOLD\n挑戦 ー 現状を問う。素早く試し、失敗も財産に変える。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "CO-CREATE\n共創 ー 異見を歓迎し、知恵を結集して解を導く。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "WITH INTEGRITY\n誠実 ー いかなるときも誠実さを貫く。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.mee.co.jp/kaisyaan/management_policy/corporate.html",
+  "pages": [
+   "https://www.mee.co.jp/",
+   "https://www.mee.co.jp/kaisyaan/management_policy/corporate.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

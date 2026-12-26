@@ -1,0 +1,127 @@
+{
+ "edinet": "J2011001099440",
+ "name": "東急住宅リース株式会社",
+ "kana": "トウキュウジュウタクリース",
+ "industry": "不動産業",
+ "sec": "",
+ "jcn": "2011001099440",
+ "listed": false,
+ "profile": {
+  "location": "東京都港区海岸１丁目２番２０号",
+  "employees": "1463",
+  "summary": "・資産運用（賃貸経営・管理）業\n・建物管理業",
+  "url": "https://www.tokyu-housing-lease.co.jp/corporate/workplace/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2020",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "お客さまのために何ができるか。",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、かけがえのない暮らしの安心を、日々丁寧に紡ぎながら、あたりまえに届けている。",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは誰よりもお客さまを想い、誠実に寄り添い、仲間と力をあわせて、挑戦をつづける。",
+    "kind": "パーパス",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "安心で快適な毎日を、支えるために。",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは次の3つを通して人と住まいをつなぎ、革新・リードし続けます。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人だからこそできるお客さまサービスを磨き、満足度を高めること",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安心と快適の、未来をつくる",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.tokyu-housing-lease.co.jp/corporate/purpose/",
+  "pages": [
+   "https://www.tokyu-housing-lease.co.jp/corporate/workplace/",
+   "https://www.tokyu-housing-lease.co.jp/corporate/purpose/",
+   "https://www.tokyu-housing-lease.co.jp/sitepolicy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

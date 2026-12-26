@@ -1,0 +1,103 @@
+{
+ "edinet": "J8011001067425",
+ "name": "かんぽシステムソリューションズ株式会社",
+ "kana": "カンポシステムソリューションズ",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "8011001067425",
+ "listed": false,
+ "profile": {
+  "location": "東京都品川区北品川５丁目６番１号大崎ブライトタワー",
+  "employees": "846",
+  "summary": "生命保険システムの設計・開発・保守",
+  "url": "https://www.kamposol.jp-life.japanpost.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2015",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "IT技術の力",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "達成にむけて、かんぽSOL社員一人ひとりが意識",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "https://www.kamposol.jp-life.japanpost.jp/corp_info/vision/",
+  "pages": [
+   "https://www.kamposol.jp-life.japanpost.jp/",
+   "https://www.kamposol.jp-life.japanpost.jp/corp_info/basic/",
+   "https://www.kamposol.jp-life.japanpost.jp/corp_info/vision/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

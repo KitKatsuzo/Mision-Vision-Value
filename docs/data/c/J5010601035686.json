@@ -1,0 +1,131 @@
+{
+ "edinet": "J5010601035686",
+ "name": "ダイキンエアテクノ株式会社",
+ "kana": "ダイキンエアテクノ",
+ "industry": "建設業",
+ "sec": "",
+ "jcn": "5010601035686",
+ "listed": false,
+ "profile": {
+  "location": "東京都墨田区両国２丁目１０番８号住友不動産両国ビル",
+  "employees": "1369",
+  "summary": "空調・冷凍・冷蔵・給排水・衛生設備工事の設計・施工管理及びメンテナンス。その他電気・塗装・内装工事の設計～施工管理。ビルマネジメント業務。エネルギー診断・省エネ診断。",
+  "url": "http://www.daikin-at.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2018",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "“心地よさ”を顧客・社会に提供する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "満足の循環",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "お客様の笑顔と感動を私たちの働きがいとし、個人の成長を組織の成長につなげる",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様と 対話 でつながることが私たちの 原点 です。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様と 品質 でつながることが私たちの 責任 です。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様と 信頼 でつながることが私たちの 基本 です。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様と 感動 でつながることが私たちの 喜び です。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様と 心地よさ でつながることが私たちの 誇り です。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.daikin-at.co.jp/company/philosophy/",
+  "pages": [
+   "http://www.daikin-at.co.jp/",
+   "http://www.daikin-at.co.jp/company/philosophy/",
+   "http://www.daikin-at.co.jp/company/cs/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

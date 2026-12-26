@@ -1,0 +1,148 @@
+{
+ "edinet": "J9010601004852",
+ "name": "東京都ビジネスサービス株式会社",
+ "kana": "トウキョウトビジネスサービス",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "9010601004852",
+ "listed": false,
+ "profile": {
+  "location": "東京都江東区青海２丁目４番３２号",
+  "employees": "540",
+  "summary": "情報処理サービス",
+  "url": "https://www.tokyotobs.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "私たちは、DE&Iの実現を通じて、誰もが活躍できるサステナブルな社会を築くため、CSV経営を推進します。",
+    "kind": "ミッション",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "DE&Iの価値が社会全体に広がり、当たり前となる未来へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "DE&Iが「特別なこと」ではなく「あたりまえ」である社会を実現します。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "可能性の拡大",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "challenge"
+    ]
+   },
+   {
+    "text": "パートナーシップの最大化",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
+    "text": "持続的価値の創出",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私がガンバレば、ハッピーになる人がきっといる",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.tokyotobs.co.jp/",
+  "pages": [
+   "https://www.tokyotobs.co.jp/",
+   "https://www.tokyotobs.co.jp/aboutus/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

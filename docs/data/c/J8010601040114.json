@@ -1,0 +1,105 @@
+{
+ "edinet": "J8010601040114",
+ "name": "クリオン株式会社",
+ "kana": "クリオン",
+ "industry": "ガラス・土石製品",
+ "sec": "",
+ "jcn": "8010601040114",
+ "listed": false,
+ "profile": {
+  "location": "東京都江東区越中島１丁目２番２１号",
+  "employees": "315",
+  "summary": "(1)軽量気泡コンクリートの製造、販売\n(2)土壌改良資材および肥料の製造、販売",
+  "url": "https://www.clion.co.jp/female_apm/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "持続可能な地球の未来を拓く先導役をめざし、経済の発展のみならず、環境への配慮、社会への貢献とも調和した事業活動を行います",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な地球の未来を拓く先導者を目指し、経済の発展のみならず、環境への配慮、社会への貢献とも調和した事業活動を行う",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "当社が企業理念を実現し社会に貢献し続けるためには、共に働くすべての社員が、「心身ともに健康である」ことが大前提です。",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "当社の財産である社員とその家族の「健康」の保持・増進に取り組むとともに、働き甲斐をもってその能力を最大限発揮することがで",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.clion.co.jp/philosophy/",
+  "pages": [
+   "https://www.clion.co.jp/female_apm/",
+   "https://www.clion.co.jp/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

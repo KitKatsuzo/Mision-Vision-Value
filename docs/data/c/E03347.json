@@ -6,21 +6,21 @@
  "sec": "2652",
  "jcn": "4011201005139",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XD0Z",
-  "submitted": "2025-12-25"
+  "end": "2026-09-30",
+  "doc": "S100ZQV8",
+  "submitted": "2026-12-25"
  },
  "metrics": {
-  "employees": 420.0,
-  "age": 37.9,
-  "tenure": 11.2,
-  "salary": 5031594.0,
-  "female_mgr": 28.2,
+  "employees": 446.0,
+  "age": 37.4,
+  "tenure": 10.7,
+  "salary": 5047439.0,
+  "female_mgr": 32.0,
   "male_leave": 0.0,
-  "roe": 9.89,
-  "equity_ratio": 62.53,
-  "revenue": 15183051000.0,
-  "growth": 57.7
+  "roe": 10.97,
+  "equity_ratio": 62.8,
+  "revenue": 17100218000.0,
+  "growth": 61.5
  },
  "flags": {},
  "mvv": {
@@ -32,34 +32,42 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "お客様と従業員がともに成長できる環境整備",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XD0Z",
-  "end": "2025-09-30"
+  "doc": "S100ZQV8",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-12",
+ "updated": "2026-12-25",
  "bench": {
   "salary": {
-   "value": 5031594.0,
+   "value": 5047439.0,
    "pos": 33,
    "n": 312,
    "top": 67,
    "avg": 5470000.0
   },
   "tenure": {
-   "value": 11.2,
-   "pos": 53,
+   "value": 10.7,
+   "pos": 48,
    "n": 312,
-   "top": 47,
+   "top": 52,
    "avg": 10.9
   },
   "female_mgr": {
-   "value": 28.2,
-   "pos": 85,
+   "value": 32.0,
+   "pos": 87,
    "n": 288,
-   "top": 15,
+   "top": 13,
    "avg": 12.5
   },
   "male_leave": {
@@ -70,10 +78,10 @@
    "avg": 75.0
   },
   "growth": {
-   "value": 57.7,
-   "pos": 67,
+   "value": 61.5,
+   "pos": 69,
    "n": 313,
-   "top": 33,
+   "top": 31,
    "avg": 33.0
   }
  },
@@ -84,6 +92,10 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  },

@@ -1,0 +1,109 @@
+{
+ "edinet": "J2011101037696",
+ "name": "八千代エンジニヤリング株式会社",
+ "kana": "ヤチヨエンジニヤリング",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "2011101037696",
+ "listed": false,
+ "profile": {
+  "location": "東京都台東区浅草橋５丁目２０番８号",
+  "employees": "1387",
+  "summary": "1. 土木、建築、機械、電気設備等に関する計画、調査、設計、評価、施工、工事・事業監理および技術協力\n2. 環境、地質・土質に関する調査、計測、分析、評価、保全計画および技術協力\n3. 公共ならびに民間施設等に関する企画、建設、維持管理および運営\n4. 通信機器、電子機器、コンピューターおよびそれらの関連・周辺機器、ソフトウェアならびにシステムの開発、設計、販売、賃貸および保守\n5. 工業所有権の取得、実施許諾及び販売\n6. 発電およびエネルギー供給事業\n7. 測量業\n8. 計量証明事業\n9. 労働者派遣事業\n10. 前各号に附帯する一切の事業",
+  "url": "http://www.yachiyo-eng.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2016",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人間性の尊重と全員参加の経営",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "真摯に業務に向かい、顧客の信頼に誠実に応える。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.yachiyo-eng.co.jp/aboutus/vision/",
+  "pages": [
+   "http://www.yachiyo-eng.co.jp/",
+   "http://www.yachiyo-eng.co.jp/aboutus/vision/",
+   "http://www.yachiyo-eng.co.jp/aboutus/csr-bcp/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2016",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

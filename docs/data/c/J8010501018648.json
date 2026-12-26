@@ -1,0 +1,94 @@
+{
+ "edinet": "J8010501018648",
+ "name": "東電設計株式会社",
+ "kana": "トウデンセッケイ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "8010501018648",
+ "listed": false,
+ "profile": {
+  "location": "東京都江東区東雲１丁目７番１２号",
+  "employees": "887",
+  "summary": "電力設備を含む社会インフラにおける研究、計画、調査、解析、設計、監理を行う電力総合コンサルタント",
+  "url": "https://www.tepsco.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2019",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "お客さまとともに明日を切り拓いて行く",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "“Engineering for The NEXT” 技術を結集し、自ら、明日をひらく",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人が中心の自立したプロフェッショナル集団として、社会の期待に応えるため行動する",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.tepsco.co.jp/",
+  "pages": [
+   "https://www.tepsco.co.jp/",
+   "https://www.tepsco.co.jp/company/concept/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

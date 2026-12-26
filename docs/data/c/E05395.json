@@ -6,20 +6,20 @@
  "sec": "3726",
  "jcn": "7290001032701",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCAO",
-  "submitted": "2025-12-22"
+  "end": "2026-09-30",
+  "doc": "S100ZQNX",
+  "submitted": "2026-12-25"
  },
  "metrics": {
-  "employees": 88.0,
-  "age": 45.1,
-  "tenure": 7.8,
-  "salary": 3568000.0,
+  "employees": 86.0,
+  "age": 46.0,
+  "tenure": 8.0,
+  "salary": 3738000.0,
   "female_mgr": 63.6,
-  "roe": -17.3,
-  "equity_ratio": 55.1,
-  "revenue": 2441039000.0,
-  "growth": -1.1
+  "roe": -141.3,
+  "equity_ratio": 42.1,
+  "revenue": 2232282000.0,
+  "growth": -4.0
  },
  "flags": {},
  "mvv": {
@@ -40,42 +40,32 @@
     ]
    },
    {
-    "text": "環境・人と調和して発展していく会社",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "HAZUMUをDailyに",
     "kind": "その他",
-    "themes": []
-   },
-   {
-    "text": "はずむライフスタイルのある毎日を",
-    "kind": "その他",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCAO",
-  "end": "2025-09-30"
+  "doc": "S100ZQNX",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-25",
  "bench": {
   "salary": {
-   "value": 3568000.0,
-   "pos": 1,
+   "value": 3738000.0,
+   "pos": 2,
    "n": 312,
-   "top": 99,
+   "top": 98,
    "avg": 5470000.0
   },
   "tenure": {
-   "value": 7.8,
-   "pos": 31,
+   "value": 8.0,
+   "pos": 33,
    "n": 312,
-   "top": 69,
+   "top": 67,
    "avg": 10.9
   },
   "female_mgr": {
@@ -86,10 +76,10 @@
    "avg": 12.5
   },
   "growth": {
-   "value": -1.1,
-   "pos": 18,
+   "value": -4.0,
+   "pos": 17,
    "n": 313,
-   "top": 82,
+   "top": 83,
    "avg": 33.0
   }
  },

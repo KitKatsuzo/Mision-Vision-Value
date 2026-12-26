@@ -1,0 +1,125 @@
+{
+ "edinet": "J4010601013032",
+ "name": "アルケア株式会社",
+ "kana": "アルケア",
+ "industry": "その他製品",
+ "sec": "",
+ "jcn": "4010601013032",
+ "listed": false,
+ "profile": {
+  "location": "東京都墨田区京島１丁目２１番１０号",
+  "employees": "600",
+  "summary": "医療機器・医療用消耗材料の研究開発、製造、販売、輸出入",
+  "url": "http://www.alcare.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2017",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "鬼手仏心",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "健康で豊かな医療福祉社会を実現する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "健康を希むすべての人にベストケアをお届けする",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "高齢社会において欠かせないパートナーになる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自らの人財価値を高め、互いを尊敬し合い、成果を出し続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "つなぐ手あて、ひらくケア。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.alcare.co.jp/company/philosophy/",
+  "pages": [
+   "http://www.alcare.co.jp",
+   "http://www.alcare.co.jp/company/philosophy/",
+   "http://www.alcare.co.jp/sitepolicy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2017",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

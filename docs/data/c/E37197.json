@@ -6,21 +6,20 @@
  "sec": "9259",
  "jcn": "3040001004316",
  "latest": {
-  "end": "2025-09-30",
-  "doc": "S100XCXG",
-  "submitted": "2025-12-26"
+  "end": "2026-09-30",
+  "doc": "S100ZPPS",
+  "submitted": "2026-12-25"
  },
  "metrics": {
-  "employees": 18.0,
-  "age": 40.8,
-  "tenure": 10.3,
-  "salary": 4787000.0,
+  "employees": 21.0,
+  "age": 40.5,
+  "tenure": 6.0,
+  "salary": 5407000.0,
   "female_mgr": 16.7,
-  "male_leave": 0.0,
-  "roe": 13.3,
-  "equity_ratio": 53.4,
-  "revenue": 7982449000.0,
-  "growth": 44.4
+  "roe": 9.8,
+  "equity_ratio": 52.1,
+  "revenue": 8099477000.0,
+  "growth": 25.8
  },
  "flags": {},
  "mvv": {
@@ -29,30 +28,29 @@
     "text": "安心と笑顔が広がる世界をつくる",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    }
   ],
   "by": "ai",
   "v": 2,
-  "doc": "S100XCXG",
-  "end": "2025-09-30"
+  "doc": "S100ZPPS",
+  "end": "2026-09-30"
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-25",
  "bench": {
   "salary": {
-   "value": 4787000.0,
-   "pos": 17,
+   "value": 5407000.0,
+   "pos": 35,
    "n": 547,
-   "top": 83,
+   "top": 65,
    "avg": 5883000.0
   },
   "tenure": {
-   "value": 10.3,
-   "pos": 77,
+   "value": 6.0,
+   "pos": 45,
    "n": 550,
-   "top": 23,
+   "top": 55,
    "avg": 6.6
   },
   "female_mgr": {
@@ -62,28 +60,17 @@
    "top": 55,
    "avg": 18.8
   },
-  "male_leave": {
-   "value": 0.0,
-   "pos": 3,
-   "n": 411,
-   "top": 97,
-   "avg": 75.0
-  },
   "growth": {
-   "value": 44.4,
-   "pos": 53,
+   "value": 25.8,
+   "pos": 36,
    "n": 554,
-   "top": 47,
-   "avg": 40.5
+   "top": 64,
+   "avg": 40.3
   }
  },
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  }

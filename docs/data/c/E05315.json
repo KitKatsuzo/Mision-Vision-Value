@@ -21,37 +21,105 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "人材の多様性の永続的な確保",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "多様な視点や様々な価値観を取り入れる",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "今後の当社グループの成長に必要かつ重要な要素",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な人材が継続して勤務できるような環境作りの整備",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6YJ",
   "end": "2026-02-28"
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "bench": {
   "salary": {
    "value": 5557000.0,
    "pos": 20,
-   "n": 599,
+   "n": 600,
    "top": 80,
-   "avg": 6535000.0
+   "avg": 6537500.0
   },
   "tenure": {
    "value": 1.7,
    "pos": 1,
-   "n": 601,
+   "n": 602,
    "top": 99,
    "avg": 6.3
   },
   "growth": {
    "value": 4.0,
    "pos": 16,
-   "n": 608,
+   "n": 609,
    "top": 84,
-   "avg": 45.4
+   "avg": 45.6
   }
  },
- "check": {},
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "1.7年",
+     "avg": "6.3年",
+     "pos": 1,
+     "n": 602,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "556万円",
+     "avg": "654万円",
+     "pos": 20,
+     "n": 600,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  }
+ },
  "history": {
   "docs_key": "S100O3Q6,S100QUX3,S100TIHQ,S100VSRO,S100Y6YJ",
   "periods": [

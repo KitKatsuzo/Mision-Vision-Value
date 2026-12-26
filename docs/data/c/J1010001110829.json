@@ -1,0 +1,154 @@
+{
+ "edinet": "J1010001110829",
+ "name": "リコージャパン株式会社",
+ "kana": "リコージャパン",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "1010001110829",
+ "listed": false,
+ "profile": {
+  "location": "東京都大田区中馬込１丁目３番６号",
+  "employees": "16196",
+  "summary": "ドキュメントソリューションをベースとした、リコーのデジタル複写機、プリンター、ネットワーク関連商品、消耗品の販売、及び機器保守、アフターフォロー等をトータルで提案と提供。",
+  "url": "https://jp.ricoh.com/companies/ricoh-japan/our-workstyle"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "DX認定制度",
+   "date": "2025-08-01",
+   "category": "",
+   "target": "",
+   "until": "2027-08-01",
+   "by": "経済産業省"
+  },
+  {
+   "title": "DX認定制度",
+   "date": "2023-08-01",
+   "category": "",
+   "target": "",
+   "until": "2025-08-01",
+   "by": "経済産業省"
+  },
+  {
+   "title": "DX認定制度",
+   "date": "2021-08-01",
+   "category": "",
+   "target": "",
+   "until": "2023-08-01",
+   "by": "経済産業省"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2019",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2012",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人を愛し 国を愛し 勤めを愛す",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "“はたらく”に歓びを",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の立場で考え、 行動する",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "何事も前向きに、 情熱を持って取り組む",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "現場・現物・現実",
+    "kind": "バリュー",
+    "themes": []
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://jp.ricoh.com/companies/ricoh-japan/our-workstyle",
+  "pages": [
+   "https://jp.ricoh.com/companies/ricoh-japan/our-workstyle",
+   "https://jp.ricoh.com/about/ricoh-way",
+   "https://jp.ricoh.com/sustainability/environment/management/policy"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2025-08-01",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

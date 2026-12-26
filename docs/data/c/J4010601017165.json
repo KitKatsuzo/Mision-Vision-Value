@@ -1,0 +1,68 @@
+{
+ "edinet": "J4010601017165",
+ "name": "株式会社吉田製作所",
+ "kana": "ヨシダセイサクショ",
+ "industry": "精密機器",
+ "sec": "",
+ "jcn": "4010601017165",
+ "listed": false,
+ "profile": {
+  "location": "東京都墨田区江東橋１丁目３番６号",
+  "employees": "354",
+  "summary": "歯科医療機器の製造",
+  "url": "http://www.yoshida-net.co.jp/index.php"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "誠実と和の精神",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人々の健康と笑顔（Health & Happiness）を創造し続けます",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.yoshida-net.co.jp/jp/company/philosophy.html",
+  "pages": [
+   "http://www.yoshida-net.co.jp/index.php",
+   "http://www.yoshida-net.co.jp/jp/company/philosophy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

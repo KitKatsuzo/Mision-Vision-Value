@@ -1,0 +1,152 @@
+{
+ "edinet": "J9011001036346",
+ "name": "テルウェル東日本株式会社",
+ "kana": "テルウェルヒガシニッポン",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "9011001036346",
+ "listed": false,
+ "profile": {
+  "location": "東京都江東区深川２丁目７番６号",
+  "employees": "5000",
+  "summary": "1. 建物等の清掃・警備・受付・案内等総合警備に関する業務\n2. 事務用什器・オフィス用品等の販売\n3. 介護保険等に基づく居宅介護支援・訪問介護事業等\n4. 不動産の分譲・売買・賃貸借等及び土地・建物の維持管理等業務\n5. 貨物運送取扱業務\n6. 情報通信システム等に関する工事・保守・維持管理等業務\n7. 各種通信機器に関する販売・工事・保守・維持管理等業務\n8. 各種電気通信設備等に関する工事・保守・維持管理等業務\n9. 電報受付及び配達業務\n10.公衆電話ボックス清掃・設置・料金収集及び電柱広告関連業務\n11.ＮＴＴグループ会社等の福利厚生施設に関する業務\n12.前各号に付帯関連する一切",
+  "url": "http://www.telwel-east.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "私たちの財産は「 人 」です",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "私たちの推進力は「 情熱 」です",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "目標はお客様からの「 信頼 」です",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、常に「 挑戦 」し、「 変革 」し続けます",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "すべては、私たちの喜びであるお客様の「 満足 」のために",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "We do challenge & change!",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、変革のための挑戦者である",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "覇気のある前向きな発言",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.telwel-east.co.jp/company/philosophy/",
+  "pages": [
+   "http://www.telwel-east.co.jp/",
+   "http://www.telwel-east.co.jp/company/philosophy/",
+   "http://www.telwel-east.co.jp/sitepolicy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

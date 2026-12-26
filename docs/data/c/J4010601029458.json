@@ -1,0 +1,96 @@
+{
+ "edinet": "J4010601029458",
+ "name": "株式会社NTTデータ・インフォメーションテクノロジー",
+ "kana": "エヌティティデータインフォメーションテクノロジー",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "4010601029458",
+ "listed": false,
+ "profile": {
+  "location": "東京都江東区豊洲３丁目３番９号",
+  "employees": "436",
+  "summary": "情報処理システムの開発、保守の受託\n情報処理システムに係るソフトウェア又はハードウェアの販売、賃貸並びに開発及び保守の受託　他",
+  "url": "https://www.nttdata-it.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2016",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "We Change, therefore we are.",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様と共にビジネス価値を創造するデジタル技術集団",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "NTTデータ インフォメーションテクノロジーのミッションは、",
+    "kind": "ミッション",
+    "themes": []
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.nttdata-it.com/",
+  "pages": [
+   "https://www.nttdata-it.com/",
+   "https://www.nttdata-it.com/company"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

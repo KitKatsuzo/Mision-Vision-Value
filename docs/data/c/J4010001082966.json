@@ -1,0 +1,112 @@
+{
+ "edinet": "J4010001082966",
+ "name": "三菱地所ハウスネット株式会社",
+ "kana": "ミツビシジショハウスネット",
+ "industry": "不動産業",
+ "sec": "",
+ "jcn": "4010001082966",
+ "listed": false,
+ "profile": {
+  "location": "東京都新宿区北新宿２丁目２１番１号",
+  "employees": "669",
+  "summary": "売買仲介・賃貸仲介・賃貸管理・法人営業・販売代理・\n不動産活用コンサルティング",
+  "url": "http://www.mec-h.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2017",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "住まいの取引を 身近に、気軽に。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "思い描いた暮らしが 実現できる社会へ。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちはお客様に 誰よりも誠実な姿勢で対応し 心から信頼される存在となることで 不動産の取引を 身近なものとします。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界一の誠実さと 提案力で 選ばれ続ける パートナーになる。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちはお客様の想いに寄り添い ともに理想を描くことで、 最適な提案を実現。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "心から納得できる 不動産取引によって 世代を超えて選ばれ続ける パートナーになります。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.mec-h.co.jp/corporate/mvv/",
+  "pages": [
+   "http://www.mec-h.co.jp/",
+   "http://www.mec-h.co.jp/corporate/mvv/",
+   "http://www.mec-h.co.jp/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-25",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}
