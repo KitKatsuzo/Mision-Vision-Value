@@ -1,0 +1,77 @@
+{
+ "edinet": "J2020001007965",
+ "name": "マクセルフロンティア株式会社",
+ "kana": "マクセルフロンティア",
+ "industry": "電気機器",
+ "sec": "",
+ "jcn": "2020001007965",
+ "listed": false,
+ "profile": {
+  "location": "神奈川県横浜市保土ケ谷区神戸町１３４番地",
+  "employees": "655",
+  "summary": "・自動車部品・光学部品等のプラスチック金型の設計/製作\n・プラスチック成形品の製造\n・半導体製造装置用電装ユニット・制御ボードの受託開発・製造\n・産業機器向け制御ボードの受託開発・製造\n・ボード組込み用ソフトウェアの開発\n・自社製品：画像認識システム　ＶＰシリーズ\n・自社製品：TCP/ＩＰプロトコルスタック：HICommunication Engine\n・自社製品：ITRONライクリアルタイムコンパクトＯＳ：Smalight",
+  "url": "https://www.frontier.maxell.co.jp/index.html"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "恵み豊かな地球を次世代へ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全と健康を守ることはすべてに優先する",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.frontier.maxell.co.jp/company.html",
+  "pages": [
+   "https://www.frontier.maxell.co.jp/index.html",
+   "https://www.frontier.maxell.co.jp/company.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

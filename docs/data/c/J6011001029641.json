@@ -1,0 +1,86 @@
+{
+ "edinet": "J6011001029641",
+ "name": "鉄道情報システム株式会社",
+ "kana": "テツドウジョウホウシステム",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "6011001029641",
+ "listed": false,
+ "profile": {
+  "location": "東京都渋谷区代々木２丁目２番２号",
+  "employees": "717",
+  "summary": "情報通信業",
+  "url": "https://www.jrs.co.jp/challenge/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2023",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2011",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "豊かで快適な社会",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の満足を得るために信頼性の高い最良のサービスを提供します",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.jrs.co.jp/challenge/",
+  "pages": [
+   "https://www.jrs.co.jp/challenge/",
+   "https://www.jrs.co.jp/privacy_policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

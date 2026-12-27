@@ -1,0 +1,132 @@
+{
+ "edinet": "J8013301033098",
+ "name": "株式会社OKAN",
+ "kana": "オカン",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "8013301033098",
+ "listed": false,
+ "profile": {
+  "location": "東京都豊島区西池袋２丁目４１番８号ＩＯＢビル６階",
+  "employees": "102",
+  "summary": "働く人のライフスタイルを豊かにするリテンションマネジメント事業",
+  "url": "https://okan.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "働く人のライフスタイルを豊かにする",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "働く人を支援するサービスが溢れ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "真摯であれ、誠実であれ",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "正しくやりきる",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "真っ直ぐに議論する",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "ボールを自ら獲り、拾う",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "働く人に、おせっかいを。",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://okan.co.jp/mission",
+  "pages": [
+   "https://okan.co.jp/",
+   "https://okan.co.jp/mission",
+   "https://okan.co.jp/privacy-policy"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

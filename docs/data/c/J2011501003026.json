@@ -1,0 +1,134 @@
+{
+ "edinet": "J2011501003026",
+ "name": "天馬株式会社",
+ "kana": "テンマ",
+ "industry": "化学",
+ "sec": "",
+ "jcn": "2011501003026",
+ "listed": false,
+ "profile": {
+  "location": "東京都北区赤羽１丁目６３番６号",
+  "employees": "915",
+  "summary": "プラスチック製品の製造および販売",
+  "url": "http://www.tenmacorp.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人々の本質的な豊かさを 支える",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実に行動する",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人を大切にする",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "挑戦を誇りにする",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "限りある資源を大切にする",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.tenmacorp.co.jp/about/corporate-philosophy/",
+  "pages": [
+   "http://www.tenmacorp.co.jp/",
+   "https://www.tenmacorp.co.jp/about/corporate-philosophy/",
+   "https://www.tenmacorp.co.jp/sitepolicy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

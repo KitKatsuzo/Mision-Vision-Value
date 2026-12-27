@@ -1,0 +1,90 @@
+{
+ "edinet": "J2110001022674",
+ "name": "株式会社スズキ自販新潟",
+ "kana": "スズキジハンニイガタ",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "2110001022674",
+ "listed": false,
+ "profile": {
+  "location": "新潟県長岡市要町１丁目４番３９号",
+  "employees": "240",
+  "summary": "自動車販売・整備",
+  "url": "https://www.suzuki.co.jp/dealer/sj-niigata/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "環境に優しく、お客様に快適なカーライフを",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "小さなクルマ、大きな未来。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誰もが笑顔でいきいきと活躍できる職場を整備し、お客様へ安全・安心を届けることで地域社会へ貢献し続ける会社を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.suzuki.co.jp/dealer/sj-niigata/corporate/",
+  "pages": [
+   "https://www.suzuki.co.jp/dealer/sj-niigata/",
+   "https://www.suzuki.co.jp/dealer/sj-niigata/corporate/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

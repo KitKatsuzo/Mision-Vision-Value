@@ -1,0 +1,182 @@
+{
+ "edinet": "J8010001008843",
+ "name": "JFEエンジニアリング株式会社",
+ "kana": "ジェイエフイーエンジニアリング",
+ "industry": "建設業",
+ "sec": "",
+ "jcn": "8010001008843",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区内幸町２丁目２番３号",
+  "employees": "3847",
+  "summary": "天然ガス供給のプラント・パイプライン等のエネルギー関連分野、廃棄物焼却設備・水処理設備等の環境関連分野、橋梁・沿岸構造物等の鋼構造分野、クレーン・原動機・バラスト水処理等の産業機械分野、幅広い分野においてEPC（設計／調達／建設）、製造及びオペレーション・メンテナンス事業を展開。",
+  "url": "https://www.jfe-eng.co.jp/information/diversity/diversity.html"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "新エネ大賞",
+   "date": "2022-01-26",
+   "category": "資源エネルギー庁長官賞商品・サービス部門",
+   "target": "廃棄物処理施設の焼却炉自動運転システム",
+   "until": "",
+   "by": "資源エネルギー庁"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2007",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "くらしの礎を『創る』『担う』『つなぐ』 Just For the Earth",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様性を生かし 新たな価値創造につなげます。",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "challenge"
+    ]
+   },
+   {
+    "text": "社員の能力を最大限に発揮できる 職場環境を整えます。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "一人一人を尊重する 企業風土を醸成します。",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.jfe-eng.co.jp/information/diversity/diversity.html",
+  "pages": [
+   "https://www.jfe-eng.co.jp/information/diversity/diversity.html",
+   "https://www.jfe-eng.co.jp/information/diversity/diversity/policy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2007",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2007",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

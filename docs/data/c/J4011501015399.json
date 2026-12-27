@@ -1,0 +1,137 @@
+{
+ "edinet": "J4011501015399",
+ "name": "TOPPANクロレ株式会社",
+ "kana": "トッパンクロレ",
+ "industry": "その他製品",
+ "sec": "",
+ "jcn": "4011501015399",
+ "listed": false,
+ "profile": {
+  "location": "東京都北区東十条３丁目１０番３６号",
+  "employees": "1078",
+  "summary": "情報デザイン事業\n ■出版印刷分野\n ■マーケティング分野",
+  "url": "https://www.toppan-colorer.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "文化の向上と社会の発展に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さま満足度の向上に努めます",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "公正な企業活動に努めます",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業の永続的な発展に努めます",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "人権を尊重する",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "人財の多様性を尊重し、心身ともに健康で働きがいを感じられる職場環境づくりに努める",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "変化を捉え、新たな可能性に挑戦する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "品質の向上に努め、お客さまの満足に資する作品を提供する",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.toppan-colorer.co.jp/company/idea",
+  "pages": [
+   "https://www.toppan-colorer.co.jp/",
+   "https://www.toppan-colorer.co.jp/company/idea",
+   "https://www.toppan-colorer.co.jp/company/guidelines",
+   "https://www.toppan-colorer.co.jp/company/guidelines/s-guidelines"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

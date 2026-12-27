@@ -1,0 +1,154 @@
+{
+ "edinet": "J8020001016738",
+ "name": "J&T環境株式会社",
+ "kana": "ジェイアンドティーカンキョウ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "8020001016738",
+ "listed": false,
+ "profile": {
+  "location": "神奈川県横浜市鶴見区弁天町３番地１",
+  "employees": "986",
+  "summary": "廃棄物の総合資源化リサイクル事業\n*中間処理（液体、固形）\n*プラスチック資源化事業他",
+  "url": "https://www.jt-kankyo.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2023",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "廃棄物の無害化処理に係る認定",
+   "date": "2013-12-24",
+   "category": "",
+   "target": "廃ＰＣＢＰＣＢ汚染物ＰＣＢ処理物",
+   "until": "",
+   "by": "環境省"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "困難な目標に挑戦し、より高度なリサイクル技術を獲得することで循環型社会へ貢献したい",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "安全第一を旨に、コンプライアンスを遵守した透明性の高い企業活動を展開し、 お客さまおよび地域の皆さまとの信頼関係の構築を",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "国と社会が目指すサーキュラーエコノミー・ネットゼロ実現のため、廃棄物の水平リサイクルと高度利用に取り組み、持続可能な社会",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "全国各地に事業拠点を整備し、地域の皆さまと共に、地産地消型の効率的な廃棄物のリサイクルと高度利用を推進し、地域社会に貢献",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ダイバーシティの推進に努め、社員一人ひとりの育成とキャリア開発に真摯に取り組み、人財力を高めてまいります。",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "静動脈連携のバリューチェーンを構築することにより、脱炭素社会の実現、ひいてはより良い地球環境の創造に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.jt-kankyo.co.jp/company/action_agenda.html",
+  "pages": [
+   "https://www.jt-kankyo.co.jp/",
+   "https://www.jt-kankyo.co.jp/company/action_agenda.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2023",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

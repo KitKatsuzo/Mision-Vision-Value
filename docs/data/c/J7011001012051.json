@@ -1,0 +1,150 @@
+{
+ "edinet": "J7011001012051",
+ "name": "スバルファイナンス株式会社",
+ "kana": "スバルファイナンス",
+ "industry": "その他金融業",
+ "sec": "",
+ "jcn": "7011001012051",
+ "listed": false,
+ "profile": {
+  "location": "東京都渋谷区恵比寿１丁目１９番１５号",
+  "employees": "196",
+  "summary": "割賦金融事業、リース業、貸金業、損害保険代理業および生命保険の募集に関する業務",
+  "url": "https://www.subaru-finance.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "メンバーのやりがいと成長そして幸せを大切にし、会社の発展、成長との好循環を創出する。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "ありたい姿を描き、その実現のため考え抜く。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "失敗を恐れず果敢にチャレンジする。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様とすべてのステークホルダーを常に考慮して判断する。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "他者をリスペクトし、積極的にコミュニケーションをとる。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "私達は、社会規範を尊重し、コンプライアンスに徹し公明かつ公正な企業活動を遂行します。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.subaru-finance.co.jp/company/vision/",
+  "pages": [
+   "https://www.subaru-finance.co.jp/",
+   "https://www.subaru-finance.co.jp/company/vision/",
+   "https://www.subaru-finance.co.jp/company/vision/index.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

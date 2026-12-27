@@ -1,0 +1,139 @@
+{
+ "edinet": "J6021001037073",
+ "name": "日産車体コンピュータサービス株式会社",
+ "kana": "ニッサンシャタイコンピュータサービス",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "6021001037073",
+ "listed": false,
+ "profile": {
+  "location": "神奈川県平塚市明石町２番２０号",
+  "employees": "291",
+  "summary": "システム開発、保守、運用",
+  "url": "https://www.ncs-net.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "IT専門企業として確固とした基盤に立って、先端のIT技術・サービスを通じて日産グループをはじめ社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様、従業員ともに永続的に発展をする。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境変化に対し、最適で迅速な対応を図っていく",
+    "kind": "経営理念",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "お客様満足度及び従業員満足度を継続して向上させていく。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様満足を第一に永続的な品質プロセスの維持、改善を通して価値ある情報システムを提供する。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ITで社会に活力を生みだす",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちはIT技術によるクルマづくりを通して、豊かな社会の創造に貢献していきます。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.ncs-net.co.jp/principles.html",
+  "pages": [
+   "https://www.ncs-net.co.jp/",
+   "https://www.ncs-net.co.jp/principles.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

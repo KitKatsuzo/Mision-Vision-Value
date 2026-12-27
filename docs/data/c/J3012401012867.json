@@ -1,0 +1,142 @@
+{
+ "edinet": "J3012401012867",
+ "name": "日本無線株式会社",
+ "kana": "ニホンムセン",
+ "industry": "電気機器",
+ "sec": "",
+ "jcn": "3012401012867",
+ "listed": false,
+ "profile": {
+  "location": "東京都三鷹市牟礼６丁目２１番１１号",
+  "employees": "2428",
+  "summary": "情報通信機械器具製造業",
+  "url": "http://www.jrc.co.jp/jp/index.html"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2007",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "英知と創造力により優れた価値を提供し、人と社会と世界の未来づくりに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "創意工夫により、独自技術の開発をめざす",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "たがいを尊重し、信頼を築き、共に栄える",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "diverse"
+    ]
+   },
+   {
+    "text": "公正かつ公平な事業活動により、企業の社会的責任を果たす",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会の求めを的確にとらえ、機会を逃さず挑戦し、成し遂げる",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "質の高いコミュニケーション",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.jrc.co.jp/company/philosophy",
+  "pages": [
+   "http://www.jrc.co.jp/jp/index.html",
+   "https://www.jrc.co.jp/company/philosophy",
+   "https://www.jrc.co.jp/product/helecopter_video_transmission_system"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2007",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

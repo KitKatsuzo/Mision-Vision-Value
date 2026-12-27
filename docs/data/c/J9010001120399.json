@@ -1,0 +1,132 @@
+{
+ "edinet": "J9010001120399",
+ "name": "協和発酵バイオ株式会社",
+ "kana": "キョウワハッコウバイオ",
+ "industry": "化学",
+ "sec": "",
+ "jcn": "9010001120399",
+ "listed": false,
+ "profile": {
+  "location": "東京都千代田区大手町１丁目６番１号",
+  "employees": "481",
+  "summary": "医薬品原料・健康食品原料・化粧品原料の製造・販売",
+  "url": "http://www.kyowahakko-bio.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "ライフサイエンスとテクノロジーの進歩を追求し、新しい価値の創造により、世界の人々の健康と豊かさに貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人々の健康とサスティナブルな社会の実現に貢献している。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "熱意・誠意・多様性",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自由な発想で、進んで新しい価値をお客様・社会に提案することへの我々の熱い意志。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "会社やブランドに誇りを持ち、目標をやりきる熱い気持ち",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "謙虚な気持ちで確かな価値を提供し、ステークホルダーに貢献するという誠実さ",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "個々の価値観や視点の違いを認め合い、尊重する気持ち。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.kyowahakko-bio.co.jp/company/vision/",
+  "pages": [
+   "http://www.kyowahakko-bio.co.jp/",
+   "http://www.kyowahakko-bio.co.jp/company/vision/",
+   "http://www.kyowahakko-bio.co.jp/sitepolicy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

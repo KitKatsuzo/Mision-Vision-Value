@@ -1,0 +1,116 @@
+{
+ "edinet": "J9012701003206",
+ "name": "SOMPOビジネスサービス株式会社",
+ "kana": "ソンポビジネスサービス",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "9012701003206",
+ "listed": false,
+ "profile": {
+  "location": "東京都西東京市新町６丁目３番５号",
+  "employees": "1746",
+  "summary": "事務サービス業\n＜１＞コンピュータおよび関連機器による情報処理業務の受託\n＜２＞データ入力およびデータ発注納品管理業務の受託\n＜３＞保険契約関連書類等の作成、整理、保管、受発信業務の受託\n＜４＞金銭の収納、その他金銭に係わる事務の受託\n＜５＞物品の購入・管理等事務の受託\n＜６＞給与計算事務業務および仕訳、決算書等会計・経理事務の受託\n＜７＞施設管理業務の受託\n＜８＞上記各項目に関連する各種調査、教育業務の受託\n＜９＞上記各項目に付随する業務",
+  "url": "https://sjnkbs.co.jp/diversity/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "高品質な事務サービスを通じて、お客さまと安心をつなぎます",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "高品質な事務サービスを提供することで、つながるすべての人たちの「今日」をささえ、「明日」の創造に貢献します",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "SOMPOのビジネスパートナーとして、役割・使命を果たし、お客さまからえらばれ続ける存在となります",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ささえ、とどけ、つながる",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自分らしく輝き、最大のパフォーマンスを発揮できる",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://sjnkbs.co.jp/about/message/",
+  "pages": [
+   "https://sjnkbs.co.jp/diversity/",
+   "https://sjnkbs.co.jp/about/dei/",
+   "https://sjnkbs.co.jp/about/message/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

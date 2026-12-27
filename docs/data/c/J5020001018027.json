@@ -1,0 +1,138 @@
+{
+ "edinet": "J5020001018027",
+ "name": "千代田エクスワンエンジニアリング株式会社",
+ "kana": "チヨダエクスワンエンジニアリング",
+ "industry": "建設業",
+ "sec": "",
+ "jcn": "5020001018027",
+ "listed": false,
+ "profile": {
+  "location": "神奈川県横浜市神奈川区守屋町３丁目１３番地",
+  "employees": "798",
+  "summary": "総合エンジニアリング事業（ 企画・設計・調達・施?・試運転・メンテナンス）\nおよび保険事業（損害保険・?命保険代理店業務）",
+  "url": "https://cxo.chiyodacorp.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "エンジニアリングの力で 笑顔あふれる未来へ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは 、しなやかなエンジニアリングの力によって、社会とお客さまの｢なんとかしたい｣を｢なんとかする｣ことで、笑顔あふ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "情熱と誇りを胸に \"現場\"で 培われた技術で あらゆるトランスフォーメーションに ワンチームで挑んでいく",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "社会の\"かなえたい\"を 共創 エンジニアリング する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "信頼される企業− 世界トップクラスの技術と知⾒の提供により、お客さまをはじめすべてのステークホルダーから信頼され続ける企",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会への貢献− 国内・海外のエンジニアリング事業の遂⾏を通じ、⼈材育成、技術移転、環境保護などの地域社会への貢献とグロー",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "⼈の尊重− すべての⼈々の⼈権を尊重します。同時に従業員の多様性、個性、⼈格を尊重し、従業員とその家族が誇りを持てるよう",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://cxo.chiyodacorp.com/company/philosophy/",
+  "pages": [
+   "https://cxo.chiyodacorp.com/",
+   "https://cxo.chiyodacorp.com/company/philosophy/",
+   "https://cxo.chiyodacorp.com/company/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "edinet": "J9011001022577",
+ "name": "ミツイワ株式会社",
+ "kana": "ミツイワ",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "9011001022577",
+ "listed": false,
+ "profile": {
+  "location": "東京都渋谷区渋谷３丁目１２番１８号",
+  "employees": "840",
+  "summary": "・情報機器/ネットワーク機器/通信機器の販売\n・システムインテグレーションおよびネットワークインテグレーションの提供\n・情報機器/ネットワーク機器/通信機器のハードウェアおよびソフトウェアサポートの提供\n・システム運用サポートサービスの提供\n・情報機器の設置および設備のコンサルティング/設計/施工\n・電子デバイス製品および各種電子機器の販売\n・ロボット/自動化、IoTに関する機器の販売およびシステム開発\n・エネルギーマネジメントシステムの販売/コンサルティング/導入サポートの提供",
+  "url": "https://www.mitsuiwa.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "サービスを通してお客様に感動を与え、仕事を通して社員が自己成長を図れる会社",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "社員が誇りと自信を持って、喜びを感じ、",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "お客様を愛し、お客様の発展に寄与し、",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会、人類、地球に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "All for Our Customers",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "すべては、お客様の満足のために",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様のお役に立つ",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.mitsuiwa.co.jp/corporate/csr/philosophy/index.html",
+  "pages": [
+   "https://www.mitsuiwa.co.jp/",
+   "https://www.mitsuiwa.co.jp/corporate/csr/philosophy/index.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

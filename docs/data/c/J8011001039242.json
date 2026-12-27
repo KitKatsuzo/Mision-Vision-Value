@@ -1,0 +1,165 @@
+{
+ "edinet": "J8011001039242",
+ "name": "株式会社フジタ",
+ "kana": "フジタ",
+ "industry": "建設業",
+ "sec": "",
+ "jcn": "8011001039242",
+ "listed": false,
+ "profile": {
+  "location": "東京都渋谷区千駄ヶ谷４丁目２５番２号",
+  "employees": "3411",
+  "summary": "1.建設工事の請負、企画、設計、監理およびコンサルティング業務 \n2.宇宙開発、海洋開発、地域開発、都市開発、資源開発および環境整備等に関する調査、企画、設計、監理およびコンサルティング業務　他",
+  "url": "http://www.fujita.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2026",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "優秀工事顕彰",
+   "date": "2024-07-02",
+   "category": "",
+   "target": "佐世保（３）崎辺火薬庫新設土木工事",
+   "until": "",
+   "by": "防衛省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "生きる歓びを、未来の景色に。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "“高”環境づくり",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "事業を通じて人を育てること",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "企業の前進は先づ従業員の生活環境の確立に直結すること",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "先の先を読み、自ら変化を起こす。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "成功も失敗も、夢への糧にする。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "異なりを歓迎し、輝きあう。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.fujita.co.jp/company/vision/",
+  "pages": [
+   "http://www.fujita.co.jp/",
+   "http://www.fujita.co.jp/company/vision/",
+   "http://www.fujita.co.jp/company/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2026",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2026",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "edinet": "J5020001035757",
+ "name": "古河電工パワーシステムズ株式会社",
+ "kana": "フルカワデンコウパワーシステムズ",
+ "industry": "非鉄金属",
+ "sec": "",
+ "jcn": "5020001035757",
+ "listed": false,
+ "profile": {
+  "location": "神奈川県横浜市青葉区あざみ野南２丁目１１番１６号",
+  "employees": "518",
+  "summary": "送変電機材、架空配電機材、地中配電機材、鉄道用等高機能品、\n計測機器、溶接機器用機材、電力工事用工具類の設計・製造・販売",
+  "url": "https://www.feps.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2021",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "公正と誠実を基本に、従業員の自由で創造的な力を活かした企業",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "diverse"
+    ]
+   },
+   {
+    "text": "安全と健康を企業活動のすべてに優先させ、従業員と関係者を災害や疾病から守ります。",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "企業の社会的責任を自覚し、コンプライアンスの実践を徹底します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "対話によりお互いの立場を理解し、従業員全員が感謝と信頼をもって行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "地球環境の保全のため、気候変動に配慮した企業活動を行います。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様にパートナーとして信頼頂けるよう、お客様の期待する品質を実現します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "固定観点にとらわれず「本質追求」を常に意識し、「革新」に挑戦し続けます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.feps.co.jp/company/philosophy/",
+  "pages": [
+   "https://www.feps.co.jp/",
+   "https://www.feps.co.jp/company/philosophy/",
+   "https://www.feps.co.jp/products/transmission/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2021",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2021",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

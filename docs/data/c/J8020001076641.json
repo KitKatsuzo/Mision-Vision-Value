@@ -1,0 +1,159 @@
+{
+ "edinet": "J8020001076641",
+ "name": "ジャパン マリンユナイテッド株式会社",
+ "kana": "ジャパンマリンユナイテッド",
+ "industry": "輸送用機器",
+ "sec": "",
+ "jcn": "8020001076641",
+ "listed": false,
+ "profile": {
+  "location": "神奈川県横浜市西区みなとみらい４丁目４番２号",
+  "employees": "4815",
+  "summary": "船舶・艦艇・海洋浮体構造物等の設計、製造、販売等",
+  "url": "http://www.jmuc.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2016",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "船舶海洋分野の 「技術」と「ものづくり」で、 社会の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ともに造る、 すべての人の幸せを大事にします",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "お客様のたいせつな１隻に 誠実に向き合います",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会の変化に挑み、 船で世界を魅了します",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "好奇心を持って、みんなで新しさを楽しもう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "本質をとらえ、スピーディに行動しよう",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "技術を学び、磨き、発揮しよう",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "BUILD NEW VALUE",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.jmuc.co.jp/company/philosophy/",
+  "pages": [
+   "http://www.jmuc.co.jp/",
+   "http://www.jmuc.co.jp/company/philosophy/",
+   "http://www.jmuc.co.jp/privacy-policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2016",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

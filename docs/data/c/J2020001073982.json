@@ -1,0 +1,106 @@
+{
+ "edinet": "J2020001073982",
+ "name": "東亜石油株式会社",
+ "kana": "トウアセキユ",
+ "industry": "石油・石炭製品",
+ "sec": "",
+ "jcn": "2020001073982",
+ "listed": false,
+ "profile": {
+  "location": "神奈川県川崎市川崎区水江町３番１号",
+  "employees": "458",
+  "summary": "主たる事業：石油精製\n　　その他：電気事業（電力卸供給）",
+  "url": "http://www.toaoil.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "安全と環境をまもり、社会と共に成長します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "革新と創造に挑戦し、社員と共に成長します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "長年培ってきたプラント運転技術と設備管理技術を基盤として、変化に柔軟に対応し、社会が求める最適なエネルギーを提供する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "規模は小さくても大規模製油所に負けないオペレーション効率を維持し、石油精製業を基本としながらも、電力やその他のエネルギー",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実な行動",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "変化への柔軟な対応",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.toaoil.co.jp/company/philosophy.html",
+  "pages": [
+   "http://www.toaoil.co.jp/",
+   "http://www.toaoil.co.jp/company/philosophy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

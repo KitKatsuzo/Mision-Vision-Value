@@ -1,0 +1,82 @@
+{
+ "edinet": "J3100005008323",
+ "name": "諏訪信用金庫",
+ "kana": "スワ",
+ "industry": "その他、国内法に基づく法人",
+ "sec": "",
+ "jcn": "3100005008323",
+ "listed": false,
+ "profile": {
+  "location": "長野県岡谷市郷田２丁目１番８号",
+  "employees": "301",
+  "summary": "金融機関",
+  "url": "https://www.suwashinkin.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2021",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "そうだ、しんきんに聞いてみよう！",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "しんきんきゃっする500",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "諏訪信用金庫は、みなさまと共に、豊かな地域社会の実現を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "rule",
+  "v": 2,
+  "src": "https://www.suwashinkin.co.jp/about/vision.php",
+  "pages": [
+   "https://www.suwashinkin.co.jp/",
+   "https://www.suwashinkin.co.jp/about/corporate_identity.php",
+   "https://www.suwashinkin.co.jp/about/vision.php"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

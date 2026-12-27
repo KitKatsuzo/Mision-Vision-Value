@@ -1,0 +1,79 @@
+{
+ "edinet": "J3012401011662",
+ "name": "ニラックス株式会社",
+ "kana": "ニラックス",
+ "industry": "小売業",
+ "sec": "",
+ "jcn": "3012401011662",
+ "listed": false,
+ "profile": {
+  "location": "東京都武蔵野市西久保１丁目２５番８号",
+  "employees": "2365",
+  "summary": "レストランの経営",
+  "url": "https://nilax.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "お客様の声を聞き、問題点を見つけ、必ず改善させる",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "外食の枠を超えた柔軟な発想とチャレンジ精神を胸に、トライアル＆エラーを恐れず、常に未来を見据えながら新たな価値を創造し続",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "国内だけでなく、地球上の人々が日常的に豊かになるよう貢献することを目指しています。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://nilax.jp/",
+  "pages": [
+   "https://nilax.jp/",
+   "https://nilax.jp/policy"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

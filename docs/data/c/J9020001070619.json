@@ -1,0 +1,121 @@
+{
+ "edinet": "J9020001070619",
+ "name": "株式会社エクサ",
+ "kana": "エクサ",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "9020001070619",
+ "listed": false,
+ "profile": {
+  "location": "神奈川県横浜市西区みなとみらい４丁目４番５号横浜アイマークプレイス",
+  "employees": "1250",
+  "summary": "・業務改善、構想策定等のシステム全般に関するコンサルティング\n・情報システムに関する企画・設計・開発・構築・運用・保守\n・ソフトウェア及びハードウェアの開発、販売及びサービス提供\n・情報システムに関するアウトソーシング及びクラウドサービスの提供",
+  "url": "https://www.exa-corp.co.jp/company/csr.html#csr05"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2009",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "お客様に信頼いただき、最高の価値をご提供する",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員ひとりひとりが働きがいを感じながら、充実したライフキャリアを開発する",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "社員が誇りを持てる会社",
+    "kind": "ビジョン",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "ハラスメントをしない、させない、見逃さない！",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.exa-corp.co.jp/company/csr.html#csr05",
+  "pages": [
+   "https://www.exa-corp.co.jp/company/csr.html#csr05",
+   "https://www.exa-corp.co.jp/company/philosophy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2009",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

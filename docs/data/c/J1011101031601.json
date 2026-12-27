@@ -1,0 +1,129 @@
+{
+ "edinet": "J1011101031601",
+ "name": "兼松コミュニケーションズ株式会社",
+ "kana": "カネマツコミュニケーションズ",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "1011101031601",
+ "listed": false,
+ "profile": {
+  "location": "東京都渋谷区代々木３丁目２２番７号",
+  "employees": "2394",
+  "summary": "1.移動体通信機器及び関連機器の販売\n2.国内外向けソリューションサービス",
+  "url": "http://www.kcs.ne.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "私たちは、コミュニケーションを通して、安心で豊かな社会実現に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、常に開拓者精神と創意工夫で、未来を切り開く先駆者を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、企業の継続的な発展により、お客様や従業員など様々なステークホルダーの期待に応えます。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "チャレンジ精神を持って業務にあたり、未来に挑戦し続けます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "常にお客様の声に耳を傾け、お客様の期待に応えます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "現場を大事にし、従業員の笑顔を大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "社会のルールを守り、地球環境に配慮し、地域社会に貢献します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "あらゆるサービスがつながる今、モバイルソリューションの新たな可能性を追求する。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.kcs.ne.jp/company/philosophy/",
+  "pages": [
+   "http://www.kcs.ne.jp",
+   "http://www.kcs.ne.jp/company/philosophy/",
+   "http://www.kcs.ne.jp/en/cookie_policy/",
+   "http://www.kcs.ne.jp/en/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

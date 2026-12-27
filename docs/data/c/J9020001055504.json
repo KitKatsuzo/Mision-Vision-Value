@@ -1,0 +1,111 @@
+{
+ "edinet": "J9020001055504",
+ "name": "神奈川トヨタ自動車株式会社",
+ "kana": "カナガワトヨタジドウシャ",
+ "industry": "小売業",
+ "sec": "",
+ "jcn": "9020001055504",
+ "listed": false,
+ "profile": {
+  "location": "神奈川県横浜市神奈川区栄町７番地１",
+  "employees": "3800",
+  "summary": "",
+  "url": "https://kanagawatoyota.co.jp/companyinfo/health/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "障害者雇用優良事業所の大臣表彰-表彰",
+   "date": "2011",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "ひとりひとりのモビリティライフを想い笑顔あふれる毎日を創る",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "すべてのお客様と社会に、誠実であり続ける",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "地域とのつながりを深め、発展に貢献する",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "仲間を思いやり、助け合い、「ありがとう」を伝え合う",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://kanagawatoyota.co.jp/companyinfo/philosophy/",
+  "pages": [
+   "https://kanagawatoyota.co.jp/companyinfo/health/",
+   "https://kanagawatoyota.co.jp/companyinfo/philosophy/",
+   "https://kanagawatoyota.co.jp/companyinfo/document_policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

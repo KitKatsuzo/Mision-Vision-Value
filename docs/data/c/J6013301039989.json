@@ -1,0 +1,92 @@
+{
+ "edinet": "J6013301039989",
+ "name": "株式会社BOD",
+ "kana": "ビーオーディー",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "6013301039989",
+ "listed": false,
+ "profile": {
+  "location": "東京都豊島区南池袋２丁目４９番７号",
+  "employees": "340",
+  "summary": "サービス業",
+  "url": "https://www.bod-grp.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "従業員と家族、株主、お客様に愛され、喜ばれる会社",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "人×テクノロジーで社会の原動力となる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.bod-grp.com/security-policy/",
+  "pages": [
+   "https://www.bod-grp.com/",
+   "https://www.bod-grp.com/privacypolicy/",
+   "https://www.bod-grp.com/security-policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-26",
+ "bench": {},
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}
