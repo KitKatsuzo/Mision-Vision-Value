@@ -1,0 +1,122 @@
+{
+ "edinet": "J8190005006693",
+ "name": "生活協同組合コープみえ",
+ "kana": "コープミエ",
+ "industry": "その他、国内法に基づく法人",
+ "sec": "",
+ "jcn": "8190005006693",
+ "listed": false,
+ "profile": {
+  "location": "三重県津市羽所町３７９番地",
+  "employees": "433",
+  "summary": "・組合員への食品・雑貨等の商品供給、共済、夕食宅配、福祉等のサービス事業。環境を守る運動や平和・ユニセフ・食育などの活動を組合員と一緒に行なっている。組合員数は212,700人（2026年3月20日時点）を超える。",
+  "url": "https://www.coop-mie.jp/about/workplace/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "消費者支援功労者表彰",
+   "date": "2020-04-28",
+   "category": "ベスト消費者サポーター章",
+   "target": "・ウェブサイト内の「コープくらしの相談窓口」を紹介しているページで、消費者庁や国民生活センター等が発信している注意喚起情報などを紹介。・高齢者が多く利用している",
+   "until": "",
+   "by": "消費者庁"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2018",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "つながりあう安心、笑顔が輝く くらし",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "平和な社会を未来へ引き継いでいきます",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安心してくらし続けられる地域社会づくりをすすめます",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "よりよい「食と健康」のあるくらしをめざします",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "すべての人への配慮や思いやりを大切にします",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.coop-mie.jp/about/vision/",
+  "pages": [
+   "https://www.coop-mie.jp/about/workplace/",
+   "https://www.coop-mie.jp/about/vision/",
+   "https://www.coop-mie.jp/2030rinenvision/",
+   "https://www.coop-mie.jp/about/csr/privacy_policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2018",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "edinet": "J2080401000309",
+ "name": "株式会社アミック",
+ "kana": "アミック",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "2080401000309",
+ "listed": false,
+ "profile": {
+  "location": "静岡県浜松市中央区板屋町１１１番地の２浜松アクトタワー２０階",
+  "employees": "133",
+  "summary": "国内・海外における製造業の業務管理システムに関する\n1.パッケージ商品企画／開発\n2.導入・運用に伴うコンサルティング・支援・教育\n3.個別顧客向けソフトウェア開発\n4.システムインテグレーションサービス\n5.関連コンピュータ、LAN・WAN機器販売\n6.システム保守、技術サポート",
+  "url": "http://www.ammic.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2021",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2018",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "お客様の課題解決を積極的に行います。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "最善のサービスのために常に学習し、商品を含めて改善に努めます。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "対応スピードと品質を向上させます。",
+    "kind": "経営理念",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.ammic.co.jp/company/Philosophy.html",
+  "pages": [
+   "http://www.ammic.co.jp/",
+   "http://www.ammic.co.jp/company/Philosophy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

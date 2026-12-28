@@ -1,0 +1,107 @@
+{
+ "edinet": "J7180001030988",
+ "name": "大成株式会社",
+ "kana": "タイセイ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "7180001030988",
+ "listed": false,
+ "profile": {
+  "location": "愛知県名古屋市中区栄３丁目３１番１２号",
+  "employees": "5628",
+  "summary": "総合ビルメンテナンス",
+  "url": "https://www.taisei-bm.co.jp/sustainability/health_management/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "社会に“喜びと感動”を提供することが 私たちのミッションです。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "サービスをデザインすることで、 社会に”喜びと感動”を提供します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "時代を見据えて変化を続ける開拓者",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "固定観念にとらわれない自由な発想と、長年培ってきたノウハウ、 そして最新のテクノロジーを駆使し、お客様のあらゆる課題を解",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "「人を大切にする企業」",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.taisei-bm.co.jp/vision",
+  "pages": [
+   "https://www.taisei-bm.co.jp/sustainability/health_management/",
+   "https://www.taisei-bm.co.jp/vision"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

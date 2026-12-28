@@ -1,0 +1,156 @@
+{
+ "edinet": "J9180001033056",
+ "name": "株式会社電通名鉄コミュニケーションズ",
+ "kana": "デンツウメイテツコミュニケーションズ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "9180001033056",
+ "listed": false,
+ "profile": {
+  "location": "愛知県名古屋市中村区名駅４丁目８番１８号名古屋三井ビルディング北館１０階",
+  "employees": "189",
+  "summary": "1.各種メディアの取扱\n2.広告およびセールスプロモーションに関する企画、立案ならびに制作\n3.博覧会、展覧会、セミナー、シンポジウム、スポーツ催事\n4.インタラクティブメディア事業の企画ならびに実施\n5.地域開発、都市開発および文化・体育・商業施設の企画施工",
+  "url": "http://www.dm-c.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "Well being for all",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "私たちと関わる、すべての人たちのウェルビーイングに貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、何よりも人を大切にします。",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "全社員が心身ともに健康で、個性を発揮し、多様性の中で成長し続ける。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "一人ひとりのウェルビーイングは、社会をより良く変えていく仕事の原動力です。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "｢クリエイティビティ ｣と ｢やりきる力 ｣で、顧客企業と地域の未来をつくる。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "成長に伴走するパートナーとして、名古屋・中部エリアをより豊かな未来へと導きます。",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "New Standards, New Possibilities.",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.dm-c.co.jp/aboutus/philosophy.html",
+  "pages": [
+   "http://www.dm-c.co.jp",
+   "https://www.dm-c.co.jp/aboutus/philosophy.html",
+   "http://www.dm-c.co.jp/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

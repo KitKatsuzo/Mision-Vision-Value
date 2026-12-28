@@ -1,0 +1,146 @@
+{
+ "edinet": "J8130001001588",
+ "name": "日新電機株式会社",
+ "kana": "ニッシンデンキ",
+ "industry": "電気機器",
+ "sec": "",
+ "jcn": "8130001001588",
+ "listed": false,
+ "profile": {
+  "location": "京都府京都市右京区梅津高畝町４７番地",
+  "employees": "2799",
+  "summary": "",
+  "url": "https://nissin.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2020",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2012",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人と技術の未来をひらく",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会と産業の基盤を支える企業活動を通じて、環境と調和し活力ある社会の実現に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実・信頼・永いお付き合い",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様からの信頼",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "株主からの信頼",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会からの信頼",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "パートナーからの信頼",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員相互の信頼",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://nissin.jp/company/principle.html",
+  "pages": [
+   "https://nissin.jp/",
+   "https://nissin.jp/company/principle.html",
+   "https://nissin.jp/technical/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

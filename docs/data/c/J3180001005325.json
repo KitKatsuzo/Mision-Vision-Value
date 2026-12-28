@@ -1,0 +1,143 @@
+{
+ "edinet": "J3180001005325",
+ "name": "株式会社フューチャーイン",
+ "kana": "フューチャーイン",
+ "industry": "小売業",
+ "sec": "",
+ "jcn": "3180001005325",
+ "listed": false,
+ "profile": {
+  "location": "愛知県名古屋市中村区平池町４丁目６０番地１２",
+  "employees": "763",
+  "summary": "①IPネットワークシステムの構築\n②Web関連システムの構築、ソフトウェアの設計、開発\n③コンピュータシステムの開発、運用指導\n④コンピュータ及びパッケージソフトの販売\n⑤コンピュータの導入指導、教育、セミナー等の実施\n⑥システムメンテナンス\n⑦水道料金徴収関連業務の請負",
+  "url": "http://www.futureinn.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "DX認定制度",
+   "date": "2026-06-01",
+   "category": "",
+   "target": "",
+   "until": "2028-06-01",
+   "by": "経済産業省"
+  },
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "DX認定制度",
+   "date": "2024-06-01",
+   "category": "",
+   "target": "",
+   "until": "2026-06-01",
+   "by": "経済産業省"
+  },
+  {
+   "title": "DX認定制度",
+   "date": "2022-06-01",
+   "category": "",
+   "target": "",
+   "until": "2024-06-01",
+   "by": "経済産業省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "新しい価値の創造にチャレンジ",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまの役に立つ",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "従業員に働き甲斐を",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "価値観を共有し自立",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.futureinn.co.jp",
+  "pages": [
+   "http://www.futureinn.co.jp",
+   "http://www.futureinn.co.jp/corporate/index.html",
+   "http://www.futureinn.co.jp/corporate/1000083.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-06-01",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

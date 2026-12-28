@@ -1,0 +1,141 @@
+{
+ "edinet": "J5180001050220",
+ "name": "株式会社シーエナジー",
+ "kana": "シーエナジー",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "5180001050220",
+ "listed": false,
+ "profile": {
+  "location": "愛知県名古屋市東区東桜１丁目１３番３号",
+  "employees": "136",
+  "summary": "オンサイトエネルギーサービス、ＬＮＧ販売（液化天然ガス）、再生可能エネルギー事業",
+  "url": "https://www.cenergy.co.jp/recruit/data/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "新エネ大賞",
+   "date": "2022-01-26",
+   "category": "資源エネルギー庁長官賞分散型新エネルギー先進モデル部門（連名受賞）",
+   "target": "脱炭素に向けた官民一体の地域分散型エネルギーマネージメント事業",
+   "until": "",
+   "by": "資源エネルギー庁"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "私たちは、時代が求めるエネルギーを創り出し社会の発展と地球環境に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、中部電力グループの一員として、社会から必要とされる総合エネルギーサービス企業を目指し",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "法令や社内ルールを遵守し、社会の信頼に応えます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまに喜ばれるサービスを提供し、お客さまの期待に応えます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "取引先をパートナーとして尊重し、ともに発展できる関係を構築します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "組織人として報告・連絡・相談を基本とし、情報共有を徹底します。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "自分のため、家族のため、ともに働く仲間のために、安全と健康を最優先します。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "流汗悟道",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.cenergy.co.jp/corporate/philosophy/",
+  "pages": [
+   "https://www.cenergy.co.jp/recruit/data/",
+   "https://www.cenergy.co.jp/corporate/",
+   "https://www.cenergy.co.jp/corporate/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

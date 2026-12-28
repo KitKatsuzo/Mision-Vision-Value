@@ -1,0 +1,161 @@
+{
+ "edinet": "J9200001023566",
+ "name": "美濃工業株式会社",
+ "kana": "ミノコウギョウ",
+ "industry": "輸送用機器",
+ "sec": "",
+ "jcn": "9200001023566",
+ "listed": false,
+ "profile": {
+  "location": "岐阜県中津川市中津川１０１０番地の１",
+  "employees": "928",
+  "summary": "アルミダイキャスト製品の製造",
+  "url": "http://www.mino-in.co.jp/"
+ },
+ "metrics": {
+  "overtime": 24.5
+ },
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "障害者雇用優良事業所の大臣表彰-表彰",
+   "date": "2014",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2009",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "自己満足ではなく、次工程やお客様に喜んでいただける仕事をしよう",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "今がベスト（ゴール）ではなく、知恵と工夫で今日よりも明日をベターに（より良く）しよう",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "共に笑顔で働くために、人と人のつながりを尊重しよう",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "care"
+    ]
+   },
+   {
+    "text": "Mobility関連事業に使用できる素形材をベースとした開発・製造に携わり、エンドユーザーの快適性向上に貢献する。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営の原点は人づくりと捉え、社員一人ひとりを大切に育成します。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.mino-in.co.jp/archives/company/philosophy",
+  "pages": [
+   "http://www.mino-in.co.jp/",
+   "https://www.mino-in.co.jp/archives/company/philosophy",
+   "https://www.mino-in.co.jp/security-policy"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {
+  "overtime": {
+   "value": 24.5,
+   "n": 1
+  }
+ },
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "月平均の残業時間",
+     "item": "overtime",
+     "val": "24.5時間",
+     "avg": null,
+     "pos": null,
+     "n": 1,
+     "src": "職場情報（gBizINFO）",
+     "at": "",
+     "good": 0
+    },
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2009",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

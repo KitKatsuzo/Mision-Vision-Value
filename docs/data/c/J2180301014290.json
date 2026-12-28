@@ -1,0 +1,100 @@
+{
+ "edinet": "J2180301014290",
+ "name": "株式会社東陽",
+ "kana": "トウヨウ",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "2180301014290",
+ "listed": false,
+ "profile": {
+  "location": "愛知県刈谷市中山町５丁目１０番地",
+  "employees": "866",
+  "summary": "機械・工具の販売",
+  "url": "http://www.toyo-tos.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "我が社は日本のものづくりが世界中でスムーズに活動できるようにお役に立つ為に存在します。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "王道を歩み、絶えずイノベーションに挑戦し続けることで、お客様の信頼を得る。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業活動を通じて、社会に貢献し、「世界のチャンピオン企業」を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "集中主義",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "安全主義",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界の「ものづくり」をつなぐ。ささえる。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.toyo-tos.co.jp/corporate/philosophy.html",
+  "pages": [
+   "http://www.toyo-tos.co.jp/",
+   "http://www.toyo-tos.co.jp/corporate/philosophy.html",
+   "http://www.toyo-tos.co.jp/corporate/vision.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "edinet": "J8080001002864",
+ "name": "静岡鉄道株式会社",
+ "kana": "シズオカテツドウ",
+ "industry": "陸運業",
+ "sec": "",
+ "jcn": "8080001002864",
+ "listed": false,
+ "profile": {
+  "location": "静岡県静岡市葵区鷹匠１丁目１番１号",
+  "employees": "563",
+  "summary": "■鉄道・索道事業　\n■不動産事業 \n■附帯事業（広告・ゴルフ場・リゾートホテル・ビジネスホテル・介護・ICカード・物品販売）",
+  "url": "https://www.shizutetsu.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2010",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "お客様からより一層信頼され地域社会の発展に貢献できる企業になるために",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、すべての商品・サービスにおいて安全を第一とし、お客様が安心してご利用いただける商品・サービスを提供いたします。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、お客様に満足していただける質の高い商品・サービスを提供していきます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、常にお客様の視点に立ったきめ細やかなサービスを提供して",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.shizutetsu.co.jp/company/about/philosophy",
+  "pages": [
+   "https://www.shizutetsu.co.jp/",
+   "https://www.shizutetsu.co.jp/company/about/philosophy",
+   "https://www.shizutetsu.co.jp/privacypolicy"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

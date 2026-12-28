@@ -1,0 +1,166 @@
+{
+ "edinet": "J8180001134862",
+ "name": "株式会社豊通シスコム",
+ "kana": "トヨツウシスコム",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "8180001134862",
+ "listed": false,
+ "profile": {
+  "location": "愛知県名古屋市中村区名駅４丁目１１番２７号",
+  "employees": "383",
+  "summary": "豊田通商グループ(単体/連結子会社)を中心とした企業向けのシステム構築・運用・コンサルティングをはじめとした各種サービスの提供",
+  "url": "https://www.tsyscom.co.jp/company/diversity_management/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2026",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2016",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "テクノロジーで変革を支え、未来社会の持続的発展に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "The Right ONE for you",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "The Right ONE for us",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "The Right ONE for future",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様や仲間を理解し、常に真摯であり続ける誠実な心",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "新しい知識や技術を積極的に取り入れ、変化を楽しむ前向きな心",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "強い意志と熱意を胸に、最後まで諦めない心",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "現場を知り、対話を重ねることで最適なサービスを提供する",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.tsyscom.co.jp/company/vision/",
+  "pages": [
+   "https://www.tsyscom.co.jp/company/diversity_management/",
+   "https://www.tsyscom.co.jp/company/vision/",
+   "https://www.tsyscom.co.jp/information-security-policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2026",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2016",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

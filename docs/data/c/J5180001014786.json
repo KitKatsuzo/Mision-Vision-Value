@@ -1,0 +1,130 @@
+{
+ "edinet": "J5180001014786",
+ "name": "大同マシナリー株式会社",
+ "kana": "ダイドウマシナリー",
+ "industry": "機械",
+ "sec": "",
+ "jcn": "5180001014786",
+ "listed": false,
+ "profile": {
+  "location": "愛知県名古屋市南区滝春町９番地",
+  "employees": "329",
+  "summary": "産業用機械の開発・設計・製造。\n設備機械のメンテナンス。機械加工。\n事務所・福利厚生施設の建設計画・施工管理。",
+  "url": "http://www.dm-daido.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "社員の幸福を第一義とし、成長を実現する企業文化を養い、熱意と探求心を持って新たな価値を創造しつづける",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "一人ひとりの心を豊かにし、働き甲斐のある職場を目指す",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "絶え間ない技術向上に励み、挑戦を恐れず新しい可能性を追求する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "誠実さと責任感を持ち、信頼される存在であり続ける",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ワクワクがふくらむ会社",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "一人ひとりが輝ける会社",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "心おどる創造フィールド",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様のご期待に応える",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.dm-daido.co.jp",
+  "pages": [
+   "http://www.dm-daido.co.jp",
+   "http://www.dm-daido.co.jp/privacy_policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

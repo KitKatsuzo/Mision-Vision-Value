@@ -22,13 +22,30 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "多様な人材が意欲をもって活躍する、活力のある組織の構築",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "働きやすい環境とコミュニケーションを重視した社内整備",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YGR8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "bench": {
   "salary": {
    "value": 6665000.0,
@@ -52,7 +69,49 @@
    "avg": 43.5
   }
  },
- "check": {},
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "6.2年",
+     "avg": "6.3年",
+     "pos": 47,
+     "n": 130,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "666万円",
+     "avg": "714万円",
+     "pos": 41,
+     "n": 129,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ },
  "history": {
   "docs_key": "S100OC1M,S100R2SD,S100TOOV,S100W08J,S100YGR8",
   "periods": [

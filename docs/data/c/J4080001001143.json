@@ -1,0 +1,125 @@
+{
+ "edinet": "J4080001001143",
+ "name": "木内建設株式会社",
+ "kana": "キウチケンセツ",
+ "industry": "建設業",
+ "sec": "",
+ "jcn": "4080001001143",
+ "listed": false,
+ "profile": {
+  "location": "静岡県静岡市駿河区国吉田１丁目７番３７号",
+  "employees": "479",
+  "summary": "総合建設業",
+  "url": "http://www1.kiuchi.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "時代を超えた技術で未来を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Connect to the Future",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "時代の変化に柔軟に、快適で豊かな生活環境を創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "快適で豊かな街づくりと環境づくりを通して地域社会の発展に貢献することを目指しています。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "一、快適で豊かな生活環境の創造を核とした事業の展開",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "二、活発な企業活動と人づくりの実現による社会への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "三、たゆまぬ従業員の生活向上を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www1.kiuchi.jp",
+  "pages": [
+   "http://www1.kiuchi.jp",
+   "http://www1.kiuchi.jp/company/policy/",
+   "http://www1.kiuchi.jp/sitepolicy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

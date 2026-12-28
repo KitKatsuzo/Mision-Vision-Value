@@ -1,0 +1,143 @@
+{
+ "edinet": "J7180001066933",
+ "name": "株式会社東郷製作所",
+ "kana": "トウゴウセイサクショ",
+ "industry": "輸送用機器",
+ "sec": "",
+ "jcn": "7180001066933",
+ "listed": false,
+ "profile": {
+  "location": "愛知県愛知郡東郷町大字春木字蛭池１番地",
+  "employees": "919",
+  "summary": "自動車部品の開発・設計・製造・販売",
+  "url": "https://www.togoh.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2014",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "『昨日よりもよい品』で社会に奉仕する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "よい商品を国の内外へ永続かつ大量に供給して、恒久的に社会に貢献すること",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "全従業員が一体となって、品質管理活動を徹底的に推進し、適正な利潤を確保する",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "世界をリードする商品をつくるために、あらゆる部門の固有技術を高める",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "広く有能な人材を求め、育成し、企業の恒久的な繁栄を礎とする",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "安全な職場、心身ともに健やかな人づくりを目指します",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "人にやさしく地域社会に貢献する企業",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.togoh.co.jp/philosophy/",
+  "pages": [
+   "https://www.togoh.co.jp/",
+   "https://www.togoh.co.jp/philosophy/",
+   "https://www.togoh.co.jp/privacy-policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2014",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

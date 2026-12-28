@@ -1,0 +1,106 @@
+{
+ "edinet": "J6180005002828",
+ "name": "社会福祉法人名古屋ライトハウス",
+ "kana": "ナゴヤライトハウス",
+ "industry": "医療法人、社会福祉法人、健康保険組合等保険者",
+ "sec": "",
+ "jcn": "6180005002828",
+ "listed": false,
+ "profile": {
+  "location": "愛知県名古屋市昭和区川名本町１丁目２番地",
+  "employees": "490",
+  "summary": "障害福祉サービス、介護保険サービス",
+  "url": "https://nagoya-lighthouse.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "ひとりの幸せのために",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "diverse"
+    ]
+   },
+   {
+    "text": "地域福祉の推進のため、地域の一員として福祉環境の充実に貢献していきます。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "自分を愛し他人を愛し、自ら行動する",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "challenge"
+    ]
+   },
+   {
+    "text": "常に自己啓発に努め、自ら考え、主体的に行動する。",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "犠牲的精神ではなく、自分も相手も上手くいくように努力する。",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://nagoya-lighthouse.jp/",
+  "pages": [
+   "https://nagoya-lighthouse.jp/",
+   "https://nagoya-lighthouse.jp/corporate/idea.html",
+   "https://nagoya-lighthouse.jp/information/C_harass.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

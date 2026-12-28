@@ -1,0 +1,62 @@
+{
+ "edinet": "J9180301013336",
+ "name": "万能工業株式会社",
+ "kana": "マンノウコウギョウ",
+ "industry": "輸送用機器",
+ "sec": "",
+ "jcn": "9180301013336",
+ "listed": false,
+ "profile": {
+  "location": "愛知県安城市今本町４丁目１４番２４号",
+  "employees": "381",
+  "summary": "輸送用機器製造業",
+  "url": "http://www.mannoh.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人・社会・地球環境との調和を図り、ものづくりを通じて、お客様や豊かな社会づくりに貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.mannoh.co.jp/company_info.html",
+  "pages": [
+   "http://www.mannoh.co.jp/",
+   "http://www.mannoh.co.jp/company_info.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

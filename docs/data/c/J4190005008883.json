@@ -1,0 +1,102 @@
+{
+ "edinet": "J4190005008883",
+ "name": "北伊勢上野信用金庫",
+ "kana": "キタイセウエノ",
+ "industry": "その他、国内法に基づく法人",
+ "sec": "",
+ "jcn": "4190005008883",
+ "listed": false,
+ "profile": {
+  "location": "三重県四日市市安島２丁目２番３号",
+  "employees": "307",
+  "summary": "信用金庫業",
+  "url": "https://www.kitaiseueno-shinkin.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2024",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "地域金融のプロフェッショナルとしてお客さまの夢の実現に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "自己啓発に励み、手づくりで良質な金融・情報サービスを提供します",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "健全で活力ある前向きな経営を心がけ、地域社会の皆さまとともに繁栄いたします",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "皆さまと一緒にこの街を元気にしたい。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.kitaiseueno-shinkin.jp/about/message/",
+  "pages": [
+   "https://www.kitaiseueno-shinkin.jp/",
+   "https://www.kitaiseueno-shinkin.jp/about/message/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

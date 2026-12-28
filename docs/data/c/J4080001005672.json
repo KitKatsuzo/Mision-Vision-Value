@@ -1,0 +1,133 @@
+{
+ "edinet": "J4080001005672",
+ "name": "理研軽金属工業株式会社",
+ "kana": "リケンケイキンゾクコウギョウ",
+ "industry": "金属製品",
+ "sec": "",
+ "jcn": "4080001005672",
+ "listed": false,
+ "profile": {
+  "location": "静岡県静岡市駿河区曲金３丁目２番１号",
+  "employees": "350",
+  "summary": "アルミ製ビル建材の製造・販売、その他アルミ製品の製造・販売",
+  "url": "https://www.rikenkeikinzoku.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "新しい商品を通じて社会に貢献し働く喜びを感じる会社にする",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "環境や社会への貢献を目指し、持続可能な社会の実現に取り組みます。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員の成長を促す風土・仕組みを構築し",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "安全・健康・環境を優先した、職場と製品づくりを目指します。",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "多様性を尊重し、すべての人を大切にします。",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "お客様にご満足いただける商品・サービスを提供し",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "多様な価値を創出することで持続的な企業価値の向上を目指します。",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "広く誠実で公正な事業活動を行うことを目指します。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.rikenkeikinzoku.co.jp/company/greeting/index.html",
+  "pages": [
+   "https://www.rikenkeikinzoku.co.jp",
+   "https://www.rikenkeikinzoku.co.jp/company/greeting/index.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

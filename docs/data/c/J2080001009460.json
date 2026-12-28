@@ -1,0 +1,126 @@
+{
+ "edinet": "J2080001009460",
+ "name": "鈴与株式会社",
+ "kana": "スズヨ",
+ "industry": "倉庫・運輸関連業",
+ "sec": "",
+ "jcn": "2080001009460",
+ "listed": false,
+ "profile": {
+  "location": "静岡県静岡市清水区入船町１１番１号",
+  "employees": "1187",
+  "summary": "港湾運送事業、海上運送事業、内航海運事業、自動車運送事業、自動車運送取扱業、自動車回送事業、通関業、保税上屋業、海運貨物取扱業、航空運送代理店業、船舶代理業、物件の賃貸業（リース）、防除業、埠頭業、倉庫業、情報処理事業、不動産の媒介代理業、廃棄機密文書の回収および機密消滅業務、製造業（医療機器・動物用医療機器・化粧品・医薬部外品・体外診断用医薬品）　他",
+  "url": "http://www.suzuyo.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2019",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2015",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "社会インフラたる物流を支え続ける",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまの課題を解決して物流を最適化する",
+    "kind": "パーパス",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さま、その先にある社会に貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "物流でビジネスと社会に革新を",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "共に挑む、共に創る",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "地球環境との共生",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.suzuyo.co.jp/company/purpose/",
+  "pages": [
+   "http://www.suzuyo.co.jp/",
+   "http://www.suzuyo.co.jp/company/purpose/",
+   "http://www.suzuyo.co.jp/company/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

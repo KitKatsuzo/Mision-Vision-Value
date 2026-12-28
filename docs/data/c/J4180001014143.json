@@ -1,0 +1,121 @@
+{
+ "edinet": "J4180001014143",
+ "name": "株式会社中電オートリース",
+ "kana": "チュウデンオートリース",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "4180001014143",
+ "listed": false,
+ "profile": {
+  "location": "愛知県名古屋市南区塩屋町４丁目５番地",
+  "employees": "194",
+  "summary": "総合リース業 \n自動車、防災用機器、舟艇等輸送用機器、輸送関連機器及び建築土木用機器の整備・修理及び改造 \n自動車（中古車を含む。）及びその関連機器・関連用品の売買\n防災用機器、舟艇等輸送用機器、輸送関連機器、工作用機器、省エネルギー機器、食品製造・加工機器、介護・福祉用機器、家庭用・業務用電気機器、計測機器、建築土木用機器等機器類（中古品を含む。）及びそれらの関連用品の売買 \nガソリン・軽油及び灯油の売買 \n損害保険代理業 \n駐車場の経営\n動産、自動車のレンタル及びその仲介",
+  "url": "http://www.chuden-al.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "事業活動を通じて良き企業市民をめざします。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまや社会からの信用・信頼を第一に、付加価値の高いサービスの提供と新しい価値の創造につとめます。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "従業員とその家族の幸せのために、誇りと働きがいのある会社づくりにつとめます。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "法令・社会規範の遵守、それは信頼と発展の基盤",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "社員が心身ともに健康で、活き活きと働ける職場を目指して",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "安心と快適の両輪でさぁ、次の時代へ。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.chuden-al.co.jp/company/message/",
+  "pages": [
+   "http://www.chuden-al.co.jp/",
+   "https://www.chuden-al.co.jp/company/message/",
+   "https://www.chuden-al.co.jp/company/message"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "edinet": "J9180001024039",
+ "name": "ナカシャクリエイテブ株式会社",
+ "kana": "ナカシャクリエイテブ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "9180001024039",
+ "listed": false,
+ "profile": {
+  "location": "愛知県名古屋市天白区野並２丁目２１３番地",
+  "employees": "498",
+  "summary": "エネルギー＆ネットワーク事業、交通インフラ事業、ソーシャルイノベーション事業、テクニカルソリューション事業の4つの事業領域に対してGIS/調査・設計、システム開発/IT、画像処理などの独自のコア技術を通じて社会課題の解決に取り組み、事業を多角的に展開",
+  "url": "https://www.nakasha.co.jp/company/csr/plan.html"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2022",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "創造力・改善力・人間力で常に成長し、ライフラインの維持と文化の育成に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の立場で本質的課題に向き合い、解決へ導く。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "革新と挑戦を続け成長する。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な個を尊重し、新たな価値を創造する。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.nakasha.co.jp/company/philosophy/",
+  "pages": [
+   "https://www.nakasha.co.jp/company/csr/plan.html",
+   "https://www.nakasha.co.jp/company/philosophy/",
+   "https://www.nakasha.co.jp/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2022",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

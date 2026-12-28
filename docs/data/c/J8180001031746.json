@@ -1,0 +1,137 @@
+{
+ "edinet": "J8180001031746",
+ "name": "豊通物流株式会社",
+ "kana": "トヨツウブツリュウ",
+ "industry": "倉庫・運輸関連業",
+ "sec": "",
+ "jcn": "8180001031746",
+ "listed": false,
+ "profile": {
+  "location": "愛知県名古屋市中村区名駅４丁目９番８号",
+  "employees": "612",
+  "summary": "倉庫業、貨物取扱業、通関業、港湾運送業、NVOCC（国際貨物複合一貫輸送業）　など",
+  "url": "http://www.tlsnet.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人間尊重",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "共存共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員の幸せと成長を追求し",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "持続可能な未来の実現に向けて挑戦し続け",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "社会に貢献できる存在でありたい",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お互いを尊重し、認め合い助け合える文化",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "全社一丸となって社会やお客様の課題に向き合い、必要とされ続ける存在でありたい",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.tlsnet.co.jp/about/philosophy/",
+  "pages": [
+   "http://www.tlsnet.co.jp/",
+   "http://www.tlsnet.co.jp/about/philosophy/",
+   "http://www.tlsnet.co.jp/sitepolicy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

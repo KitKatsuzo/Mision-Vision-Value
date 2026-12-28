@@ -1,0 +1,83 @@
+{
+ "edinet": "J8200001003973",
+ "name": "株式会社日本タクシー",
+ "kana": "ニホンタクシー",
+ "industry": "陸運業",
+ "sec": "",
+ "jcn": "8200001003973",
+ "listed": false,
+ "profile": {
+  "location": "岐阜県岐阜市鶴田町３丁目７番地の１",
+  "employees": "430",
+  "summary": "一般タクシー、介護タクシー、子育てタクシー、観光バス、送迎バス、岐阜市コニュニティバスの運行",
+  "url": "https://nihontaxi.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "私たちの使命は「安全に、目的地までお送りすること」。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全・安心な移動で、笑顔あふれる未来を支えます。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちが最も大切にしているのは、お客様の「安全」と「安心」です。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全第一で日本全国へ走ります。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://nihontaxi.co.jp/",
+  "pages": [
+   "https://nihontaxi.co.jp/",
+   "https://nihontaxi.co.jp/company/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-27",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}
