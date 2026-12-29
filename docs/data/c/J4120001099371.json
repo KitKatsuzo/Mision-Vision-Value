@@ -1,0 +1,99 @@
+{
+ "edinet": "J4120001099371",
+ "name": "スタイレム瀧定大阪株式会社",
+ "kana": "スタイレム",
+ "industry": "繊維製品",
+ "sec": "",
+ "jcn": "4120001099371",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市浪速区湊町１丁目２番３号マルイト難波ビル１１階",
+  "employees": "535",
+  "summary": "繊維製品卸及び輸出入",
+  "url": "https://www.stylem.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人々にワクワクを 産業にソリューションを 環境と社会にサステナビリティを",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界中を、それぞれの「らしさ」で彩る。",
+    "kind": "パーパス",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "紡ぎ続ける革新力で、 明日のスタイルを創りだす。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "あきらめないクリエイティブパートナー",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "当たり前を脱ぐ。 挑戦を着る。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.stylem.co.jp/pages/about-purpose",
+  "pages": [
+   "https://www.stylem.co.jp/",
+   "https://www.stylem.co.jp/pages/about-purpose",
+   "https://www.stylem.co.jp/pages/about-vision"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

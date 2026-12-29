@@ -1,0 +1,149 @@
+{
+ "edinet": "J6240001011297",
+ "name": "株式会社ミウラ",
+ "kana": "ミウラ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "6240001011297",
+ "listed": false,
+ "profile": {
+  "location": "広島県広島市中区舟入本町１５番２号",
+  "employees": "438",
+  "summary": "情報サービス業",
+  "url": "https://kkmiura.com/company/actionplan/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "事業継続力強化計画認定",
+   "date": "2024-11-20",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "中小企業庁"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "信用をモットーに、人と技術を大切にし、 「サービスの質」で社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "care"
+    ]
+   },
+   {
+    "text": "「お客様第一主義」に徹した「専門特化集団」",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "他社に真似できない「サービスの質」でオンリーワンになる",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "風通しの良いガラス張りでフェアな全員参加の経営",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "能力開発・人材育成への積極的投資",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "私がやる！私はプロである！",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様と共に学ぼう！共に働こう！共に笑おう！",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "成果はチャレンジから",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://kkmiura.com/company/ideal/",
+  "pages": [
+   "https://kkmiura.com/company/actionplan/",
+   "https://kkmiura.com/company/ideal/",
+   "https://kkmiura.com/company/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

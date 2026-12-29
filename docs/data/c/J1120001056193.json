@@ -1,0 +1,137 @@
+{
+ "edinet": "J1120001056193",
+ "name": "スミセイ情報システム株式会社",
+ "kana": "スミセイジョウホウシステム",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "1120001056193",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市淀川区宮原４丁目１番１４号",
+  "employees": "1567",
+  "summary": "システムコンサルティング\nシステム開発、運用管理\nＳＩ事業\nＥＲＰ事業\nネットワーク設計、運用\nアウトソーシング\nセキュリティサービス",
+  "url": "https://www.slcs.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2018",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2009",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "三者繁栄",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   },
+   {
+    "text": "情報サービス事業を通じて新たな価値を創造し、社会の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Solution Leading Company",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "With your NEXT",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.slcs.co.jp/company/vision.html",
+  "pages": [
+   "https://www.slcs.co.jp/",
+   "https://www.slcs.co.jp/company/vision.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2018",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2009",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

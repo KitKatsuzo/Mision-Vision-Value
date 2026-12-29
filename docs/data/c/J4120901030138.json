@@ -1,0 +1,92 @@
+{
+ "edinet": "J4120901030138",
+ "name": "株式会社ジェイエア",
+ "kana": "ジェイエア",
+ "industry": "空運業",
+ "sec": "",
+ "jcn": "4120901030138",
+ "listed": false,
+ "profile": {
+  "location": "大阪府豊中市螢池西町３丁目５５５番地",
+  "employees": "858",
+  "summary": "航空運輸業",
+  "url": "http://www.jair.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "J-AIRは、一人ひとりが考え、行動し、 最善の答えをみんなで創り出します。",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "challenge"
+    ]
+   },
+   {
+    "text": "J-AIRは、常にお客さまへの感謝を胸に、 心に残る接客と、より高品質な運航を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "J-AIRは、日本を広く細やかにつなぐ翼として、 地域の活性化と、航空産業の発展に尽くします。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Jet to You.",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.jair.co.jp/about/",
+  "pages": [
+   "http://www.jair.co.jp/",
+   "http://www.jair.co.jp/about/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

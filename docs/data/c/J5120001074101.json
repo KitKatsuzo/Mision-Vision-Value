@@ -1,0 +1,137 @@
+{
+ "edinet": "J5120001074101",
+ "name": "野村貿易株式会社",
+ "kana": "ノムラボウエキ",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "5120001074101",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市中央区安土町１丁目７番３号",
+  "employees": "231",
+  "summary": "",
+  "url": "https://www.nomuratrading.co.jp/csr/plan"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2013",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "自己を形成し、真心を持って、信義を貫く",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "共存共栄 異なる立場に敬意を払い、互恵の精神をもって、人々の永続的な繁栄を目指す",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "驀直進前 周到な準備で決断し、開拓者精神をもって、信じる道を邁進する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "自由闊達 組織や職位などの様々な壁を越えた自由闊達で建設的な議論を尊重します。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "遠きをはかる 目先の利益のみに執着することなく、中長期の視点・大局観を養います。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "挑戦する 常に一歩前進することを心がけ、未開拓の分野へも勇気をもって挑戦し続けます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "やり抜く 自ら設定した目標をしっかりと見据え、困難なことにも立ち向かい、失敗しても諦めずに最後までやり抜きます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.nomuratrading.co.jp/about/philosophy",
+  "pages": [
+   "https://www.nomuratrading.co.jp/csr/plan",
+   "https://www.nomuratrading.co.jp/about/philosophy"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2013",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

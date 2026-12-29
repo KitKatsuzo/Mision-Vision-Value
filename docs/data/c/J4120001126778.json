@@ -1,0 +1,127 @@
+{
+ "edinet": "J4120001126778",
+ "name": "株式会社阪急阪神ビジネストラベル",
+ "kana": "ハンキュウハンシンビジネストラベル",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "4120001126778",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市北区梅田２丁目５番２５号",
+  "employees": "263",
+  "summary": "旅行業",
+  "url": "https://www.hhbt.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人と人の交流を通じて、新たな価値を創造し 豊かな平和社会の発展に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様とともに歩みます",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の要望に誠実に対応するとともに、新たな価値を提供して、満足を共有します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   },
+   {
+    "text": "知的賑わいと活力のある企業を目指します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社員にゆとりと豊かさをもたらします",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "法令を順守し お客様の立場にたって事業活動を遂行します",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界とつながる 。未来を創る旅へ 。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.hhbt.co.jp/company/philosophy/",
+  "pages": [
+   "https://www.hhbt.co.jp/",
+   "https://www.hhbt.co.jp/company/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

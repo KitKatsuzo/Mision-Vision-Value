@@ -1,0 +1,143 @@
+{
+ "edinet": "J9120001059478",
+ "name": "髙松建設株式会社",
+ "kana": "タカマツケンセツ",
+ "industry": "建設業",
+ "sec": "",
+ "jcn": "9120001059478",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市淀川区新北野１丁目２番３号",
+  "employees": "1916",
+  "summary": "賃貸マンション事業を中心にビル・工場から高齢者施設まで、あらゆる建設工事の設計施工",
+  "url": "http://www.takamatsu-const.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "我が社にかかわる全ての人々に、「リレーションシップ」を感じてもらえるようなユニークなグッドカンパニーを目標とする。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "経営目標達成の為、よりビッグでよりハイプロフィットなカンパニーを目指す。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "我が社は、もてる技術を駆使し、知識と知恵の全てを提供して、お客様の事業を成功に導き、お客様に幸せをもたらし、もって社業の",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会に有用で安全な建物や安心のサービスを責任をもって提供し、お客様をはじめとした関係する全ての方の満足と信頼を得ることを",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "大きく永続的な真の社益を常に考え、グループが社会に認められるグッドカンパニーであり続けるよう行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "コンプライアンスの重要性を認識し、社会が求める高い規範意識をもって公正で誠実に業務をおこないます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "独立した個人として自らの品性を磨き、不正は、勇気をもって正します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ともに働くメンバーの多様性、人格、個性を尊重し、協力して働きやすい職場を作り、一丸となって業務をおこないます。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.takamatsu-const.co.jp/profile/philosophy/",
+  "pages": [
+   "http://www.takamatsu-const.co.jp",
+   "https://www.takamatsu-const.co.jp/profile/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "edinet": "J4120001077476",
+ "name": "大和リース株式会社",
+ "kana": "ダイワリース",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "4120001077476",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市中央区北浜４丁目１番１号",
+  "employees": "2583",
+  "summary": "■プレハブ建築、仮設組立ハウスの施工・販売、建物のリース、PPP・PFI\n■土地活用、商業施設の開発\n■屋上・壁面・室内・外構・駐車場の緑化、省エネ関連機器リース\n■各種機械器具、車輌等のリース、カーシェアリング、駐車場の企画、設計、施工、福祉ロボット　他",
+  "url": "http://www.daiwalease.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "環境人づくり企業大賞2018",
+   "date": "2019-05-27",
+   "category": "大企業",
+   "target": "",
+   "until": "",
+   "by": "環境省"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2009",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "事業を通じて人を育てること",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "事業を通じて人を育て、企業を通じて社会を育てる",
+    "kind": "パーパス",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "生きる歓びを、未来の景色に。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "リースを通じて社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様に信頼と満足の頂ける商品・サービスを提供する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人が集まり誰もが活躍できる企業へ",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "先の先を読み、自ら変化を起こす。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "異なりを歓迎し、輝きあう。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.daiwalease.co.jp/corporate/philosophy.html",
+  "pages": [
+   "http://www.daiwalease.co.jp",
+   "http://www.daiwalease.co.jp/corporate/philosophy.html",
+   "http://www.daiwalease.co.jp/corporate/sustainability/csr_philosophy.html",
+   "http://www.daiwalease.co.jp/corporate/sustainability/env_program.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2009",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2009",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

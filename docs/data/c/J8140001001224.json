@@ -1,0 +1,121 @@
+{
+ "edinet": "J8140001001224",
+ "name": "株式会社マルヤナギ小倉屋",
+ "kana": "マルヤナギオグラヤ",
+ "industry": "食料品",
+ "sec": "",
+ "jcn": "8140001001224",
+ "listed": false,
+ "profile": {
+  "location": "兵庫県神戸市東灘区御影塚町４丁目９番２１号",
+  "employees": "450",
+  "summary": "食品（佃煮、煮豆、蒸し豆、惣菜等）の製造販売",
+  "url": "http://www.maruyanagi.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "無期転換制度(A:無期労働契約への転換、B:限定正社員(多様な正社員)への転換、C:正社員(無限定正社員)への転換)",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "働きがいのある会社を作り、広く社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様第一の実践",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "とびっきりの商品づくり、豊かな日本の食文化への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "全従業員の成長と、より高いやりがいの実現",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "心ある経営",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "心を高める",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "笑顔と明るさ",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.maruyanagi.co.jp/company/rinen/",
+  "pages": [
+   "http://www.maruyanagi.co.jp",
+   "http://www.maruyanagi.co.jp/company/",
+   "https://www.maruyanagi.co.jp/company/rinen/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

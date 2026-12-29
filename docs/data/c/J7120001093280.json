@@ -1,0 +1,96 @@
+{
+ "edinet": "J7120001093280",
+ "name": "日本ソフトウエア株式会社",
+ "kana": "ニホンソフトウエア",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "7120001093280",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市福島区福島７丁目２０番１号",
+  "employees": "123",
+  "summary": "・電力・電鉄システム開発\n・駅務・交通システム開発\n・組込・制御ソフトウェア開発\n・クラウドソリューションシステム開発",
+  "url": "https://www.nsware.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "IT情報システムで未来を築く",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまに顔を向けた“絶えざる進化・変化”",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "無いものを1から作り上げます",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "ソフトウエアの未来を拓く",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "社会インフラに安全と安心を、私達はソフトウェアエンジニアリングでお応えします。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.nsware.co.jp/company/philosophy.html",
+  "pages": [
+   "https://www.nsware.co.jp/",
+   "https://www.nsware.co.jp/company/philosophy.html",
+   "https://www.nsware.co.jp/individual/value.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

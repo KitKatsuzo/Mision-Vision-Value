@@ -1,0 +1,130 @@
+{
+ "edinet": "J4240001007628",
+ "name": "株式会社ドコモCS中国",
+ "kana": "ドコモシーエスチュウゴク",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "4240001007628",
+ "listed": false,
+ "profile": {
+  "location": "広島県広島市中区大手町４丁目１番８号",
+  "employees": "797",
+  "summary": "1.電気通信事業\n2.電気通信事業に係わる通信機器及びその周辺機器等売買・賃貸、料金回収代行、故障修理等に関する業務、及びそれらに関する各種支援業務\n3.電気通信事業に係わる通信機器及びその周辺機器等の取付、試験・整備、流通・回収等に関する業務\n4.電気通信設備の設計、開発、工事、建設、保守・運営及び電波法に基づく点検等に関する業務\n5.情報処理システム、ソフトウェアの開発・保守及び販売・運用に関する業務\n6.各種情報提供サービスに関する業務\n7.各種イベントの企画、運営、立案及び制作に関する業務\n8.テレマーケティングに関する業務\n9.クレジットカード業・電子マネー等に関する業務\n10.損害",
+  "url": "https://www.docomo-cs-chugoku.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "新しいコミュニケーション文化の世界の創造",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまに心から満足していただくために、個人の能力を最大限に発揮します。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは新しいコミュニケーション文化の世界を創造します。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちはお客さまに満足していただきます。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは個人の能力を生かします。",
+    "kind": "ミッション",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "つなぎつづける 私たちは、つないでいく。 人と街を、人と暮らしを、人と人を。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "明日のあたりまえとなる“新しい社会価値”の創造に挑戦します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.docomo-cs-chugoku.co.jp/philosophy.html",
+  "pages": [
+   "https://www.docomo-cs-chugoku.co.jp/",
+   "https://www.docomo-cs-chugoku.co.jp/philosophy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

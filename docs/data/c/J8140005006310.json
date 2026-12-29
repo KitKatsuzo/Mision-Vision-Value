@@ -1,0 +1,100 @@
+{
+ "edinet": "J8140005006310",
+ "name": "社会福祉法人博由社",
+ "kana": "ハクユウシャ",
+ "industry": "医療法人、社会福祉法人、健康保険組合等保険者",
+ "sec": "",
+ "jcn": "8140005006310",
+ "listed": false,
+ "profile": {
+  "location": "兵庫県明石市大久保町大窪字高岡２５７３番１６",
+  "employees": "324",
+  "summary": "(障害福祉サービス)\n障害者支援施設・生活介護事業・短期入所事業・相談支援事業・居宅介護支援事業\n(介護保険サービス)\n特別養護老人ホーム・短期入所事業・デイサービスセンター・訪問介護事業・居宅介護支援事業・地域包括支援センター・LSA事業",
+  "url": "https://hakuyusha.or.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "自分の良心に忠実であること",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人への深い思いやりを持つこと",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "個人の尊厳を大切し「安心」で「安全」な環境の構築",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "人が育つ福祉の職場をつくっていきます",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://hakuyusha.or.jp/messages/",
+  "pages": [
+   "https://hakuyusha.or.jp/",
+   "https://hakuyusha.or.jp/messages/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

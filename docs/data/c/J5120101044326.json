@@ -1,0 +1,123 @@
+{
+ "edinet": "J5120101044326",
+ "name": "日本振興株式会社",
+ "kana": "ニホンシンコウ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "5120101044326",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市中央区難波５丁目１番６０号",
+  "employees": "1061",
+  "summary": "建設コンサルタント",
+  "url": "https://www.nihon-shinko.com"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2022",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "失敗を恐れずに、困難に立ち向かい、チャレンジする強い心を持ち続ける。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "誠実さ・幅広い技術力・豊富な経験により、信頼され、選ばれる企業であり続ける。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客ニーズを的確に捉え、新たな価値を創造し続ける。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "事業監理のリーディングカンパニーとして、実績を誇りに持ち、社員一丸となり挑戦し続ける。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "技術へのあくなき探究心を持ち、市民社会へ貢献し続ける。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "今日から未来への懸け橋に、日本をふるいおこせ！",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実さと確かな技術でより良い社会を創造します。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.nihon-shinko.com/about/mission.html",
+  "pages": [
+   "https://www.nihon-shinko.com",
+   "https://www.nihon-shinko.com/about/mission.html",
+   "https://www.nihon-shinko.com/business/supervision.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

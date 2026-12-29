@@ -1,0 +1,98 @@
+{
+ "edinet": "J1240001018108",
+ "name": "株式会社熊平製作所",
+ "kana": "クマヒラセイサクショ",
+ "industry": "金属製品",
+ "sec": "",
+ "jcn": "1240001018108",
+ "listed": false,
+ "profile": {
+  "location": "広島県広島市南区宇品東２丁目１番４２号",
+  "employees": "483",
+  "summary": "セキュリティシステム機器の開発・製造（入退室管理システム、デジタル録画監視システム、鍵管理システム、セキュリティゲート、液体検査装置、金属探知器、全自動貸金庫システム、金庫室設備、放射線遮蔽設備、文化財保存設備、防盗・耐火金庫他）",
+  "url": "https://www.kumahira.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "英知と創意で社会に貢献できる明るく夢のある企業にしよう",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "市場のセキュリティニーズを先取りし、 顧客に最高水準の解決策を提供する。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "円滑なコミュニケーションを図り、 新しい目標に向かって前向きに取り組む。",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "challenge"
+    ]
+   },
+   {
+    "text": "常に世の中の流れを敏感に読み取り、 新しい価値を創造する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人々の財産や情報を守る",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.kumahira.co.jp/company/philosophy.html",
+  "pages": [
+   "https://www.kumahira.co.jp/",
+   "https://www.kumahira.co.jp/company/philosophy.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

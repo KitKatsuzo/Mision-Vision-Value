@@ -1,0 +1,68 @@
+{
+ "edinet": "J8170005001325",
+ "name": "社会福祉法人紀三福祉会",
+ "kana": "キサンフクシカイ",
+ "industry": "医療法人、社会福祉法人、健康保険組合等保険者",
+ "sec": "",
+ "jcn": "8170005001325",
+ "listed": false,
+ "profile": {
+  "location": "和歌山県和歌山市紀三井寺５６０番地の２",
+  "employees": "151",
+  "summary": "介護保険事業（介護老人福祉施設、通所介護、訪問看護、訪問介護、居宅支援事業、認知症対応型生活介護）",
+  "url": "http://www.kisan.or.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "地域のためになりたい",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "楽しんでもらいたい",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.kisan.or.jp/about/index.html",
+  "pages": [
+   "http://www.kisan.or.jp",
+   "http://www.kisan.or.jp/about/index.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

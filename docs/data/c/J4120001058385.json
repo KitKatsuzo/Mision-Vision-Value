@@ -1,0 +1,112 @@
+{
+ "edinet": "J4120001058385",
+ "name": "ぼんち株式会社",
+ "kana": "ボンチ",
+ "industry": "食料品",
+ "sec": "",
+ "jcn": "4120001058385",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市淀川区三津屋中２丁目１５番４１号",
+  "employees": "400",
+  "summary": "米菓製造、販売",
+  "url": "http://www.bonchicorp.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "一粒主義",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "一、よい商品を創ることへのたゆまざる追求を行う",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "一、お客様を第一とし常にサービス向上に努める",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "一、浮利を求めず目標に向かってねばり強い積極的な行動をする",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "一、互いに切磋琢磨し明朗率直で相互理解に基づく和を図る",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "一、常に社会的貢献を考え行動する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の為に、商品を創る喜び・売る喜びを感じ、お取引先様とともに私たちも幸せになる",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.bonchicorp.co.jp/about/",
+  "pages": [
+   "http://www.bonchicorp.co.jp",
+   "http://www.bonchicorp.co.jp/about/",
+   "http://www.bonchicorp.co.jp/about/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

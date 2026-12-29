@@ -1,0 +1,133 @@
+{
+ "edinet": "J2120001078303",
+ "name": "株式会社ケーエスケー",
+ "kana": "ケーエスケー",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "2120001078303",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市中央区本町橋１番２０号",
+  "employees": "1291",
+  "summary": "医薬品卸売業",
+  "url": "http://www.web-ksk.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "すべての社員が経営に参画し、企業として社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "地域に密着し、地域社会に必要とされる企業となるよう行動する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "常に改革を怠らず、着実な成長と繁栄を目指す。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "日々研鑽し、自らを高め、幸福を追求する。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "すべての人の期待に応え、感謝されるよう最善を尽くす。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、医療・医薬品はもとより、健康に関連する商品の流通に携わる企業として、全ての人々が健康で幸せに生活できる社会の実",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域に寄り添う、健康スペシャリスト企業へ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.web-ksk.co.jp/company/philosophy/",
+  "pages": [
+   "http://www.web-ksk.co.jp",
+   "https://www.web-ksk.co.jp/company/philosophy/",
+   "https://www.web-ksk.co.jp/privacy-policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

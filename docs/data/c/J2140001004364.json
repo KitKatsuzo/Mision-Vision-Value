@@ -1,0 +1,144 @@
+{
+ "edinet": "J2140001004364",
+ "name": "兵庫ダイハツ販売株式会社",
+ "kana": "ヒョウゴダイハツハンバイ",
+ "industry": "小売業",
+ "sec": "",
+ "jcn": "2140001004364",
+ "listed": false,
+ "profile": {
+  "location": "兵庫県神戸市灘区大石東町２丁目１番１０号",
+  "employees": "630",
+  "summary": "新車車両販売\n中古車車両販売\n車両買取\n車両整備・修理・保証対応\n純正部品販売\n各種保険代理店業務",
+  "url": "https://www.hyogo-daihatsu.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "公正・誠実・信頼",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "車社会の中で真に存在価値のある企業を目指します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会から信頼される企業を目指しモラルの向上と法令の遵守",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "心をこめた対応でお客様の満足度向上",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "目標意識の徹底と業務の改革で収益向上",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "明るくいきいきとした活力ある職場作り",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.hyogo-daihatsu.com/company/ideology.html",
+  "pages": [
+   "https://www.hyogo-daihatsu.com/",
+   "https://www.hyogo-daihatsu.com/company/ideology.html"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

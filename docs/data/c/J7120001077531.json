@@ -1,0 +1,166 @@
+{
+ "edinet": "J7120001077531",
+ "name": "原田産業株式会社",
+ "kana": "ハラダサンギョウ",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "7120001077531",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市中央区南船場２丁目１０番１４号",
+  "employees": "216",
+  "summary": "半導体、液晶、情報通信、医療、介護、造船、建築、環境、食品、コンシューマープロダクト等の業界向け機器・資材の輸出入及び国内販売",
+  "url": "http://www.haradacorp.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "時代の変化に対応して、 新しい情報からビジネスを創造して、 会社の興隆をはかり、社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "共感資産の蓄積を図り、将来にわたって そこに働く社員の幸せを、希求する。",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "すべては、挑戦から。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Make the best move.",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "挑戦に満ちた日常に 誰もが生きるよろこびと誇りを 感じられる世界へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "挑戦を通じて、新しい文化を創造します。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "独自の視点で発想し、最高の一手を提案します。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "共に挑戦し、共に成長するパートナーであり続けます。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.haradacorp.co.jp/philosophy/",
+  "pages": [
+   "http://www.haradacorp.co.jp/",
+   "http://www.haradacorp.co.jp/philosophy/",
+   "http://www.haradacorp.co.jp/sustainability/humanrights.php"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

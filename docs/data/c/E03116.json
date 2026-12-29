@@ -101,9 +101,9 @@
   },
   "tenure": {
    "value": 7.8,
-   "pos": 31,
+   "pos": 30,
    "n": 312,
-   "top": 69,
+   "top": 70,
    "avg": 10.9
   },
   "female_mgr": {
@@ -122,10 +122,10 @@
   },
   "growth": {
    "value": 25.6,
-   "pos": 43,
+   "pos": 44,
    "n": 313,
-   "top": 57,
-   "avg": 33.0
+   "top": 56,
+   "avg": 32.5
   }
  },
  "check": {
@@ -184,7 +184,7 @@
    ]
   },
   "care": {
-   "v": "match",
+   "v": "mixed",
    "facts": [
     {
      "kind": "metric",
@@ -192,11 +192,11 @@
      "item": "tenure",
      "val": "7.8年",
      "avg": "10.9年",
-     "pos": 31,
+     "pos": 30,
      "n": 312,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 0
+     "good": -1
     },
     {
      "kind": "metric",

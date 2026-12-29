@@ -1,0 +1,143 @@
+{
+ "edinet": "J8120001196529",
+ "name": "ダイドードリンコ株式会社",
+ "kana": "ダイドードリンコ",
+ "industry": "食料品",
+ "sec": "",
+ "jcn": "8120001196529",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市北区中之島２丁目２番７号",
+  "employees": "730",
+  "summary": "清涼飲料水の製造と販売",
+  "url": "http://www.dydo.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "テレワーク推進企業等厚生労働大臣表彰(輝くテレワーク賞)",
+   "date": "2021-11-30",
+   "category": "特別奨励賞",
+   "target": "テレワークの活用により、ワーク・ライフ・バランスの実現を図る取組が、優秀と認定",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
+   "title": "テレワーク推進企業等厚生労働大臣表彰-表彰(特別奨励賞)",
+   "date": "2021",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人と、社会と、共に喜び、共に栄える。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "DyDoグループは、お客様のこころとからだに、そんな喜びを実現しようと思う。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "チャレンジ精神に充ち溢れ、変革（イノベーション）の担い手と成り得る多様な人材の採用",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "ビジョンを描きチャレンジするために必要な知識・スキルの向上を図り、変革（イノベーション）を起こすことができる人材の育成",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "持続的なチャレンジを可能とする組織風土・人事制度の構築",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.dydo.co.jp/corporate/philosophy/",
+  "pages": [
+   "http://www.dydo.co.jp/",
+   "http://www.dydo.co.jp/corporate/philosophy/",
+   "http://www.dydo.co.jp/corporate/employees/principle/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "edinet": "J1120001056920",
+ "name": "株式会社つばめ急便",
+ "kana": "ツバメキュウビン",
+ "industry": "陸運業",
+ "sec": "",
+ "jcn": "1120001056920",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市北区中津６丁目８番３６号",
+  "employees": "389",
+  "summary": "一般貨物自動車運送事業\n貨物自動車利用運送事業\n倉庫業",
+  "url": "http://www.tsubamekyuubin.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "えにしで結ばれた人は皆豊かでなければならない。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私はますます豊かになる。",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "私は人々を豊かにする。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私は自分が幸福になり人々を幸福にする。",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "考え方を変えて運命を変えよう。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "組織が変われば 行動が変わる。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "物流を通じて社会に貢献し、顧客と社員と会社の幸福繁栄",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.tsubamekyuubin.co.jp/corporate/philosophy/",
+  "pages": [
+   "http://www.tsubamekyuubin.co.jp/",
+   "https://www.tsubamekyuubin.co.jp/corporate/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

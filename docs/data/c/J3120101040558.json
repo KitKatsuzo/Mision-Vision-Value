@@ -1,0 +1,135 @@
+{
+ "edinet": "J3120101040558",
+ "name": "株式会社Kスカイ",
+ "kana": "ケイスカイ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "3120101040558",
+ "listed": false,
+ "profile": {
+  "location": "大阪府泉南郡田尻町泉州空港中１番地",
+  "employees": "680",
+  "summary": "①日本航空及び受託航空会社の旅客サービス業務\n②日本航空及び受託航空会社の航務業務\n③日本航空の航空保安業務\n④関西空港のラウンジ運営業務\n⑤接遇マナー研修\n⑦派遣事業",
+  "url": "http://www.ksky.co.jp/index.html"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "常に前進することを志向し、無限に広がる空ースカイーへ飛翔していく気持ちを社員皆が持って、心ひとつに、自分たち自身の力で「",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "社員が仕事と生活にやりがい・希望を感じ、努力が報われ誇りが持てる会社を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "安全・品質・業績に徹底的にこだわり、すべてのお客さま・お得意さまに心から喜んでいただき選ばれ続ける会社を目指し、社会の発",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "本音で意見を交わしあいお互いを高めあえる風通しのよい社風を、正しい考え方とひたむきな想い、そして感謝の気持ちをもった社員",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "Forward! 進め。光り輝く未来へと。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客さまに快適と安心、そして笑顔をお届けすることです。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.ksky.co.jp/mission/",
+  "pages": [
+   "http://www.ksky.co.jp/index.html",
+   "https://www.ksky.co.jp/mission/",
+   "http://www.ksky.co.jp/mission/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

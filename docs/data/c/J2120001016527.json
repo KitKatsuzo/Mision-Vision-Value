@@ -1,0 +1,131 @@
+{
+ "edinet": "J2120001016527",
+ "name": "国分西日本株式会社",
+ "kana": "コクブニシニホン",
+ "industry": "卸売業",
+ "sec": "",
+ "jcn": "2120001016527",
+ "listed": false,
+ "profile": {
+  "location": "大阪府大阪市北区天満橋１丁目８番３０号ＯＡＰタワー１４階",
+  "employees": "543",
+  "summary": "酒類・食品・関連消費財にわたる卸売業及び流通加工、配送業務、貿易業、不動産賃貸借業、他",
+  "url": "https://www.kokubu.co.jp/nishinihon/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "継続する心・革新する力",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは食を通じて世界の人々の幸せと笑顔を創造します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域を紡ぐ、未来を描く",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、『信用』を第一に、行動いたします。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、高い品質の商品・サービスの提供を通じて、社会に貢献いたします。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、常に礼儀をわきまえ、人と人との和を大切に、公平で公正な行動をいたします。",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、全ての人の基本的人権を尊重し、差別や個人の尊厳を傷つける行為をいたしません。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.kokubu.co.jp/nishinihon/company/philosophy/",
+  "pages": [
+   "https://www.kokubu.co.jp/nishinihon/",
+   "https://www.kokubu.co.jp/nishinihon/company/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

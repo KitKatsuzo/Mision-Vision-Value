@@ -1,0 +1,160 @@
+{
+ "edinet": "J8140005001815",
+ "name": "医療法人明倫会",
+ "kana": "メイリンカイ",
+ "industry": "医療法人、社会福祉法人、健康保険組合等保険者",
+ "sec": "",
+ "jcn": "8140005001815",
+ "listed": false,
+ "profile": {
+  "location": "兵庫県神戸市東灘区本山中町４丁目１番８号",
+  "employees": "544",
+  "summary": "医療法人明倫会\n宮地病院・本山リハビリテーション病院・老人保健施設あずさ・訪問看護センター・ヘルパーステイションもとやま・本山東部あんしんすこやかセンター・居宅介護支援事業所、事業所内保育事業",
+  "url": "https://meirinhealthcare.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2020",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "わたしたちは、信頼される医療・福祉サービスを提供します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "わたしたちは、地域のどなたとも手を取り合います。",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "わたしたちは、ひとり一人の幸せを尊重します。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "わたしたちは、地域と共に成長し続けます。",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "わたしたちは、環境に配慮した事業活動を進めます。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "創造性豊かな人間性と専門性を駆使した看護・介護を提供する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "WE ARE ONE -共に未来を拓く-",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://meirinhealthcare.com/profile/nurse-section/kangobu-philosophy",
+  "pages": [
+   "https://meirinhealthcare.com/",
+   "https://meirinhealthcare.com/profile",
+   "https://meirinhealthcare.com/profile/nurse-section/kangobu-philosophy",
+   "https://meirinhealthcare.com/profile/ideology"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2020",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

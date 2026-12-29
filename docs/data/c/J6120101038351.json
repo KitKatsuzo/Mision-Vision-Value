@@ -1,0 +1,141 @@
+{
+ "edinet": "J6120101038351",
+ "name": "日本医学株式会社",
+ "kana": "ニホンイガク",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "6120101038351",
+ "listed": false,
+ "profile": {
+  "location": "大阪府貝塚市麻生中９０７番地の１",
+  "employees": "157",
+  "summary": "臨床検査事業 / 健診関連事業",
+  "url": "https://www.jml-group.co.jp/group/igaku/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "ジェイエムエルグループ はお客様の健康を創出し、 身体的、精神的、経済的に健康な状態を保持増進できる サービスを提供しま",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ジェイエムエルグループ はお客様の要望を喚起し、 それを担い、迅速に正確に確実にその目的を達成できる サービスを提供しま",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "ジェイエムエルグループ はお客様と共に夢を語り、 明るくて楽しくて希望に満ちた未来の実現を約束できる サービスを提供しま",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは社会のリーダーとして自覚し、 互いに切磋琢磨して行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "相手の意見や話を良く咀嚼し、真意を汲む。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "相手に良く分かるように説明し、理解を得る。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "相手の立場になって良く考え、援助する。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "双方の納得がいくまで、討論、議論を戦わす。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.jml-group.co.jp/about/philosophy/",
+  "pages": [
+   "https://www.jml-group.co.jp/group/igaku/",
+   "https://www.jml-group.co.jp/about/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-29",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}
