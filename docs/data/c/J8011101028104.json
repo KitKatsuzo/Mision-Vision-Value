@@ -73,17 +73,21 @@
  "mvv": {
   "words": [
    {
-    "text": "ビジョン（なりたい姿）",
-    "kind": "ミッション",
-    "themes": []
+    "text": "地域循環型社会の共創",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "バリュー（価値観と行動基準）",
-    "kind": "ミッション",
-    "themes": []
+    "text": "地域の課題解決と価値創造、レジリエンス向上",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.ntt-east.co.jp/aboutus/purpose.html",
   "pages": [
@@ -93,7 +97,12 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

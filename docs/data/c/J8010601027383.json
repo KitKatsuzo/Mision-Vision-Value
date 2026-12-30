@@ -48,17 +48,38 @@
  "mvv": {
   "words": [
    {
-    "text": "期待を超える金融サービス",
+    "text": "期待を超える金融サービスで、モビリティ社会の未来とお客様の笑顔を創造します。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "人づくり",
-    "kind": "経営理念",
-    "themes": []
+    "text": "常に問題意識を持ち、「前例」や「常識」を疑っていますか？",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "失敗を恐れず、学ぶことで、次につながる挑戦ができていますか？",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "仲間とワクワクする未来を語り合っていますか？",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.toyota-finance.co.jp/about/philosophy.html",
   "pages": [
@@ -67,7 +88,32 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -1,0 +1,140 @@
+{
+ "edinet": "J6300005003417",
+ "name": "社会医療法人祐愛会",
+ "kana": "ユウアイカイ",
+ "industry": "医療法人、社会福祉法人、健康保険組合等保険者",
+ "sec": "",
+ "jcn": "6300005003417",
+ "listed": false,
+ "profile": {
+  "location": "佐賀県鹿島市大字高津原４３０６番地",
+  "employees": "760",
+  "summary": "病院、介護老人保健施設、グループホーム、小規模多機能、訪問看護ステーション、居宅介護支援事業所、特定施設、認知症対応型デイサービス",
+  "url": "http://www.yuai-hc.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2022",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人に信頼されるよう努める",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "日本一の気配り病院",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "できない理由は、できる理由",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "やれでヤルよりヤルでやれ",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "職場の改善は現場の発想で",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "明るい職場づくりを心がける",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "チーム医療の基本",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.yuai-hc.jp/about/",
+  "pages": [
+   "http://www.yuai-hc.jp",
+   "http://www.yuai-hc.jp/about/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

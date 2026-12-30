@@ -60,12 +60,12 @@
     "text": "テクノロジーと人間力で新しいつながりを生み、心躍る価値創造で、世界を豊かに、幸せに。",
     "kind": "ビジョン",
     "themes": [
-     "challenge",
-     "care"
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.docomo-cs-hokkaido.co.jp/activities/diversity.html",
   "pages": [
@@ -74,41 +74,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2022",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2017",
-     "good": 1
-    }
-   ]
+  "challenge": {
+   "v": "none",
+   "facts": []
   }
  }
 }

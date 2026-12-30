@@ -28,16 +28,60 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "すべては、お客さまのために",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "専門集団としてお客さまのくらしの品質を創造します。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "安全、安心、そしてその先へ",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "専門集団として、お客さまの視点で品質を追求し続けます",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.riql.jp/",
   "pages": [
    "https://www.riql.jp/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -46,36 +46,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "現場から 社会を動かし 未来へつなぐ",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "実現に向けコア",
-    "kind": "パーパス",
-    "themes": []
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "https://connect.panasonic.com/jp-ja/about/sustainability",
-  "pages": [
-   "https://connect.panasonic.com/jp-ja/about/sustainability",
-   "https://connect.panasonic.com/jp-ja/about/sustainability/multistakeholder-policy",
-   "https://connect.panasonic.com/jp-ja/privacy-policy"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "HTTP 503",
+  "v": 2
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

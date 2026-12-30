@@ -44,19 +44,87 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "私たちは、患者さんや利用者さんにとって最高の満足度を追求します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、最高のサービス品質を追求します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、人権と倫理を尊重したサービスを提供します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、地域社会の一員として事業活動の公正性確保と遵法を徹底します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、常に技術の向上と革新に努めます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、日々研鑽に励み、人格と知識の向上に努力します。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.keijinkai.com/aboutus/mission/",
   "pages": [
    "https://www.keijinkai.com/iryou/",
-   "https://www.keijinkai.com/iryou/about/philosophy/",
    "https://www.keijinkai.com/securitypolicy",
    "https://www.keijinkai.com/aboutus/mission/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-11-01",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

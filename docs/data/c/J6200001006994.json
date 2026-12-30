@@ -46,17 +46,144 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "熱、誠、人の和",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様第一",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会への貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人間尊重",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様とともに",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "従業員とともに",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "地域社会とともに",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球環境とともに",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.gifubody.co.jp/company/principles.html",
   "pages": [
    "http://www.gifubody.co.jp/",
    "http://www.gifubody.co.jp/company/principles.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

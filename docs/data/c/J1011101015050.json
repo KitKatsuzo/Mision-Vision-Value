@@ -73,19 +73,36 @@
  "mvv": {
   "words": [
    {
-    "text": "地球上の笑顔の回数を増やしていく。",
-    "kind": "パーパス",
-    "themes": []
+    "text": "生産性向上・業務品質向上に貢献することが、我々の使命である",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "Bridge for Innovation（お客様を成功に導く架け橋になる）",
-    "kind": "経営理念",
+    "text": "地球上の笑顔の回数を増やしていく。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Bridge for Innovation",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様を成功に導く架け橋になる",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.fujifilm.com/fb/ja/about/corporate-fbj/message",
   "pages": [
@@ -94,9 +111,17 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

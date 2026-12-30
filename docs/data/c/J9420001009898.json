@@ -58,25 +58,42 @@
   "words": [
    {
     "text": "Our Purpose 私たちの存在意義",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "患者さん第一 Patient Focus",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちはすべての患者さまの笑顔のために",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "お客さま第一主義",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "環境の重視",
-    "kind": "ミッション",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.aomori.olympus.co.jp/company/philosophy/",
   "pages": [
@@ -85,15 +102,15 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

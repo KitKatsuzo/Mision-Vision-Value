@@ -39,16 +39,67 @@
  "mvv": {
   "words": [
    {
-    "text": "相互信頼・相互責任",
-    "kind": "バリュー",
+    "text": "英知と創意を結集して魅力ある製品をつくり人々の幸福に貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様に信頼される企業をつくる",
+    "kind": "経営理念",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "個性を尊重し、活力ある職場をつくる",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "自然を大切にし、社会と共生する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "時代を先取り未来を創る",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "変化を恐れず挑戦する",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自己を磨き、仲間の成長に繋げる",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "つなぐ技術、つながる未来",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.denso-electronics.com/action.php",
+  "src": "https://www.denso-electronics.com/philosophy.php",
   "pages": [
    "https://www.denso-electronics.com/index.php",
    "https://www.denso-electronics.com/philosophy.php",
@@ -56,11 +107,40 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2026",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

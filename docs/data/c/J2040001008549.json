@@ -44,9 +44,42 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "仲間と協力しつながりを築こう",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "旅のもつ楽しさを大切にしよう",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "想いをもとに 自発的に行動しよう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "新たな価値創造に向け学びつづけよう",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "笑顔でお客さまと接しよう",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.aeoncompass.co.jp/purpose/",
   "pages": [
@@ -55,11 +88,27 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

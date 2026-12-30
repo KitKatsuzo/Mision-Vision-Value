@@ -46,18 +46,62 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "良い感度と高い感度をもって、情報を捉え、活かすことを使命として、お客様の感動と事業の発展を、人としての成長を、社会への責",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様の「満足」だけでなく、期待を超える「感動」を提供し、事業を発展させ続けます",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "ひとりの人間として、家族からもお客様からも社会からも尊敬される姿を目指し続けます",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "grow"
+    ]
+   },
+   {
+    "text": "業界を代表する企業として、持続的に成長し続ける社会への責任や要請に応え続けます",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.livable.co.jp/corp/philosophy/",
   "pages": [
    "https://www.livable.co.jp/corp/",
    "https://www.livable.co.jp/corp/philosophy/",
    "https://www.livable.co.jp/corp/csr/human-rights-policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

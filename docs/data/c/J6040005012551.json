@@ -47,6 +47,29 @@
  "mvv": {
   "words": [
    {
+    "text": "地域の最良のパートナーとして、常に地域と共に歩む。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "柔軟で創造性の高い組織力を発揮し、地域金融機関としての使命を全うする。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "秀れた人材を育成し、豊かで活力あふれる未来を創造する。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
     "text": "地域のニーズに応え、最良のサービスを迅速に提供する。",
     "kind": "ビジョン",
     "themes": [
@@ -58,8 +81,7 @@
     "text": "地域社会の豊かな発展を実現するトータルアドバイザーとして信頼度No.1を目指す。",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
@@ -73,13 +95,21 @@
     "text": "私たちは積極かつ迅速に行動します。",
     "kind": "行動指針",
     "themes": [
+     "challenge",
      "speed"
+    ]
+   },
+   {
+    "text": "私たちはより高い目標に向かって行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.choshi-shinkin.co.jp/kigyo/rinen/index.html",
+  "src": "https://www.choshi-shinkin.co.jp/kigyo/rinen/rinen.html",
   "pages": [
    "https://www.choshi-shinkin.co.jp",
    "https://www.choshi-shinkin.co.jp/kigyo/rinen/index.html",
@@ -88,18 +118,35 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
    "facts": []
   },
-  "speed": {
+  "sincere": {
    "v": "hard",
    "facts": []
   },
-  "sincere": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2025-08-01",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
    "v": "hard",
    "facts": []
   }

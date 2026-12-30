@@ -37,17 +37,51 @@
     ]
    },
    {
-    "text": "平成の帳目",
-    "kind": "行動指針",
-    "themes": []
+    "text": "私たちは食を通じて世界の人々の幸せと笑顔を創造します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "会社の決まり",
+    "text": "平成の帳目",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、『信用』を第一に、行動いたします。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、高い品質の商品・サービスの提供を通じて、社会に貢献いたします。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、常に礼儀をわきまえ、人と人との和を大切に、公平で公正な行動をいたします。",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "sincere"
+    ]
+   },
+   {
+    "text": "わたしたちは地域パートナーと共に、持続可能でワクワクする未来の食卓を創造し、東北から世界へ食の新しい魅力を発信するリーダ",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.kokubu.co.jp/touhoku/company/philosophy/",
   "pages": [
@@ -56,11 +90,23 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "challenge": {
    "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

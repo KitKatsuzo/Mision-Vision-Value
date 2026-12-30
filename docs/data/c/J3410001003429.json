@@ -45,9 +45,46 @@
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "持続可能な社会の実現",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実で公正な事業活動",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人権の尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "多様性を尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "果敢な挑戦",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.kokusaidenki.co.jp/kde/goyo/company/basicpolicy.html",
   "pages": [
@@ -56,7 +93,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "challenge": {
@@ -65,6 +102,48 @@
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2020",
+     "good": 1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2020",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

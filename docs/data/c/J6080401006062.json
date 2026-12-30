@@ -44,18 +44,83 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "人と地球を想いバッテリーの力で未来を切り拓く",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "バッテリーの可能性を解き放ち笑顔に充ちた暮らしへ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "多様性：個の持ち味がキラリと光る多様性",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "互いに尊重：チームプレーを支える互いの尊重精神",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "ベンチャー：誰かのためを無限動力とするベンチャー魂",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.toyota-battery.com/jp/company/philosophy",
   "pages": [
    "https://www.toyota-battery.com/jp/sustainability/diversity-inclusion/",
    "https://www.toyota-battery.com/jp/company/philosophy",
    "https://www.toyota-battery.com/jp/sustainability/policy"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-08-01",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

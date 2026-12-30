@@ -30,16 +30,63 @@
  "mvv": {
   "words": [
    {
+    "text": "地球環境と社会のサステナビリティをリードします",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "新しい価値を創出するソリューションを提供します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様・従業員・関係者の皆さまに より高い満足を提供します",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   },
+   {
+    "text": "多様性を持ち 平等かつ健康的な職場を実現します",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "サステナブルで強靭な社会の実現に寄与します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "地域の環境を技術で支える",
     "kind": "パーパス",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "小型焼却炉分野の強化によるごみ処理事業の拡大をミッションとし",
+    "kind": "ミッション",
+    "themes": []
+   },
+   {
+    "text": "技術で支える、ひたむきに歩む",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "http://www.jfe-et.co.jp/company/purpose/",
+  "src": "http://www.jfe-et.co.jp/company/philosophy/",
   "pages": [
    "http://www.jfe-et.co.jp/",
    "http://www.jfe-et.co.jp/company/philosophy/",
@@ -47,10 +94,35 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
    "v": "none",
    "facts": []
   }

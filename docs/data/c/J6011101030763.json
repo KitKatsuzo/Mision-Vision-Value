@@ -55,18 +55,154 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "不動産サービスの提供を通じて広く信頼され、高い評価をいただくことで選ばれ続けるナンバーワンブランドを目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、公私を問わず高いモラルを保ち、広く信頼される存在であり続けます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、質の高い不動産サービスの提供、地域に根ざした企業活動を通じて、持続可能な社会の創造に貢献します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、常に進取の気風とチャレンジ精神を持ち、仕事を通じて自らを成長させます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "私たちは、お客様が何を望み、どう感じるかを最優先に迅速で誠実な応対をし、お客様の課題解決に貢献します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "私たちは、お取引先様と適正な取引を通じ、最も信頼されるパートナーとして健全な関係を作ります。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "私たちは、多様性を尊重し、心身の健康と幸福を感じながら、活き活きと働ける環境を何よりも大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.nomura-solutions.co.jp/company/philosophy.html",
   "pages": [
    "https://www.nomura-solutions.co.jp/company/diversity2.html#section2",
    "https://www.nomura-solutions.co.jp/company/philosophy.html",
    "https://www.nomura-solutions.co.jp/privacy_policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2023",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2023",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

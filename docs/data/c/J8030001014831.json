@@ -46,19 +46,103 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "At Marelli we fuel inclusion and innovation, so everyone can",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "my Marelli, our Marelli",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "Spark Your Curiosity",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "Be Authentically You",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "Building a Better Tomorrow today",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "In diversity we trust",
+    "kind": "パーパス",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.marelli.com/content/marelli/en/careers/culture-and-values.html",
   "pages": [
    "https://www.marelli.com/en.html",
    "https://www.marelli.com/content/marelli/en/careers/culture-and-values.html",
    "https://www.marelli.com/content/marelli/en/policy/privacy-policy.html",
    "https://www.marelli.com/privacy-policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

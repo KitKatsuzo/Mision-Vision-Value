@@ -48,19 +48,64 @@
  "mvv": {
   "words": [
    {
-    "text": "あんしん、あったか、あかるく元気！",
+    "text": "安心と信頼を基礎に世界をつなぐ心の翼で夢にあふれる未来に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ワクワクで満たされる世界を私たちは、空からはじまる多様なつながりを創り、社員・お客様・社会の可能性を広げていきます。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "安全は経営の基盤であり社会への責務である",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは 「あんしん、あったか、あかるく元気！」に、次のように行動します。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全こそ経営の基盤、守り続けます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "常にお客様の視点に立って、最高の価値を生み出します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "誠実かつ公正に、より良い社会に貢献します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "私たちがつくる ゆるぎない安全と確かな品質で HANEDAから世界に 安心と信頼を届けます",
     "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.anaas.ana-g.com/about/philosophy/",
   "pages": [
@@ -70,9 +115,34 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2018",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2016",
+     "good": 1
+    }
+   ]
+  },
   "sincere": {
    "v": "hard",
    "facts": []

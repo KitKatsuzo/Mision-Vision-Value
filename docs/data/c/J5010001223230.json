@@ -31,36 +31,64 @@
   "words": [
    {
     "text": "ロジスティクスが 変える、支える、繋いでいく。",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "キャッシュマネジメントの新しいカタチ。",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "日本のキャッシュ流通改革を目指します。",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "究極に無駄を省き、合理的で低コスト、さらに低社会負荷の仕組みを作り上げます。",
-    "kind": "ビジョン",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "私たちはお客様と共に、時代に則した新たな価値を提案します。",
+    "text": "キャッシュマネジメントの新しいカタチ。",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "お客様のキャッシュマネジメントに関わる課題を『ロジスティクス』の観点から解決し、人々の日々の暮らしとお客様のビジネスを支",
     "kind": "ミッション",
     "themes": [
-     "sincere",
-     "team"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "日本のキャッシュ流通改革を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "進化 ～ 世の中の一歩先へ ～",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "（使命）私たちはお客様と共に、時代に則した新たな価値を提案します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "（挑戦）私たちはロジスティクスを核とし、新たな領域にチャレンジします。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "（誇り）私たちはキャッシュロジスティクス事業を通じて、持続可能な社会を支え続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.nxcl.co.jp/corporate/philosophy_mission/",
   "pages": [
@@ -70,7 +98,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "society": {
@@ -81,7 +109,11 @@
    "v": "hard",
    "facts": []
   },
-  "team": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
    "v": "hard",
    "facts": []
   }

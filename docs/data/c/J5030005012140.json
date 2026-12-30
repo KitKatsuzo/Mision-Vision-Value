@@ -30,14 +30,67 @@
  "mvv": {
   "words": [
    {
-    "text": "堅実公正な経営に徹し、地域社会の繁栄に貢献する",
+    "text": "堅実公正な経営に徹し、 地域社会の繁栄に貢献する。",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "お客さま・地域社会の可能性に向き合い、ともに未来へ進みます。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまのベストアドバイザー",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域のベストパートナー",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "変化・成長する組織",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "お客さま・地域社会の信頼に応えるよう誠実に行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "情熱と勇気をもって新しいことにチャレンジします。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客さま・地域社会のために感謝の気持ちをもって行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.shinkin.co.jp/ksb/about/thought",
   "pages": [
@@ -47,10 +100,22 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

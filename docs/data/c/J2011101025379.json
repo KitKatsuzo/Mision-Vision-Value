@@ -46,18 +46,108 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客さまの視点ですべての価値判断を行い、保険を基盤としてさらに幅広い事業活動を通じ、お客さまの安心・安全・健康に資する最",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "一人ひとりがグループの代表であるとの自覚のもと、お客さまの声に真摯に耳を傾け、行動することに努めます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "自ら考え、学び、常に高い目標に向かってチャレンジします。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "誠実さと高い倫理観をもって行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "真のサービス産業として、「お客さま評価日本一」を原動力に、世界で伍していくグループを目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員とその家族の心と体の健康を大切にします。",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "安心・安全・健康のソリューション・サービスプロバイダー",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.sompo-rc.co.jp/corporate/philosophy",
   "pages": [
    "https://www.sompo-rc.co.jp/corporate/diversity",
    "https://www.sompo-rc.co.jp/corporate/philosophy",
    "https://www.sompo-rc.co.jp/sitepolicy"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2023",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

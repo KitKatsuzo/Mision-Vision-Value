@@ -56,13 +56,42 @@
    },
    {
     "text": "お客さまに信頼され選ばれ続ける会社",
-    "kind": "経営理念",
+    "kind": "ビジョン",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "お客さまに寄り添い、高い品質と技術力（スキル）で感動を追求する",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "先進的かつ専門性の高い市場価値を創造し、社会の発展に貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "未来の世代を想い、持続可能で希望に満ちた豊かな社会づくりに貢献する",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "挑戦意欲や多様性を尊重し、働きがいのある職場を実現する",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.i-note.jp/mytecno/newgrad/about/index.html",
   "pages": [
@@ -71,12 +100,41 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2022",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2010",
+     "good": 1
+    }
+   ]
   }
  }
 }

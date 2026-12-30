@@ -1,0 +1,125 @@
+{
+ "edinet": "J1320001002193",
+ "name": "西日本電線株式会社",
+ "kana": "ニシニッポンデンセン",
+ "industry": "非鉄金属",
+ "sec": "",
+ "jcn": "1320001002193",
+ "listed": false,
+ "profile": {
+  "location": "大分県大分市大字駄原２８９９番地",
+  "employees": "304",
+  "summary": "電線・ケーブルの製造販売",
+  "url": "https://www.nnd.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2025",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2014",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "西電グループは“つなぐ”テクノロジー™を通して顧客の価値創造と安全で豊かな社会づくりに貢献します",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全・安心・快適な暮らしを支える先進的かつ有用な商品とサービスを提供し、顧客に最も信頼されるパートナーになる",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "自ら変革を求め、挑戦を続ける人財集団になる",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "顧客満足",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会的責任と貢献",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "つなぐ、 その先にある未来へ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.nnd.co.jp/principles",
+  "pages": [
+   "https://www.nnd.co.jp/",
+   "https://www.nnd.co.jp/principles"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

@@ -41,20 +41,19 @@
    {
     "text": "真心感謝",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "Core\nCompetence（有能な核）",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "感謝の心",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.eco-plus.jp/company.html",
   "pages": [
@@ -63,7 +62,12 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

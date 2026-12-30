@@ -20,6 +20,15 @@
    "until": "2027-03-31",
    "by": "日本健康会議・経済産業省",
    "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2026",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
   }
  ],
  "kenko": {
@@ -36,9 +45,16 @@
      "care",
      "society"
     ]
+   },
+   {
+    "text": "～成長の質を高め、次のステージへ進む3年間～",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.totec.jp/company/policy/",
   "pages": [
@@ -48,7 +64,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "care": {
@@ -61,10 +77,22 @@
      "src": "gBizINFO（日本健康会議・経済産業省）",
      "at": "2026-03-09",
      "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2026",
+     "good": 1
     }
    ]
   },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

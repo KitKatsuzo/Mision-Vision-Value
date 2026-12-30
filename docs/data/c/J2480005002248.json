@@ -1,0 +1,116 @@
+{
+ "edinet": "J2480005002248",
+ "name": "社会福祉法人健祥会",
+ "kana": "ケンショウカイ",
+ "industry": "医療法人、社会福祉法人、健康保険組合等保険者",
+ "sec": "",
+ "jcn": "2480005002248",
+ "listed": false,
+ "profile": {
+  "location": "徳島県徳島市国府町東高輪字天満３５６番地１",
+  "employees": "2016",
+  "summary": "社会福祉事業",
+  "url": "https://www.kenshokai.group/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2019",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "私は利用者ニーズに応えます",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私は上司・部下・同僚に応えます",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "私は地域社会に応えます",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私は園児・保護者の想いに応えます",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私は学生の未来に応えます",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.kenshokai.group/about/",
+  "pages": [
+   "https://www.kenshokai.group/",
+   "https://www.kenshokai.group/about/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

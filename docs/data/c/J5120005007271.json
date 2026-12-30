@@ -80,15 +80,38 @@
  "mvv": {
   "words": [
    {
-    "text": "お客さま視点から見た会社の姿",
+    "text": "一人でも多くの方の「よりよく生きる」に貢献する。",
     "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "あらゆるステークホルダーの「ウェルビーイング(よりよく生きる)」をとことん追求し、貢献していきます。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "健康増進への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "保険を通じた安心の提供",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "理想の会社を創ろう",
-    "kind": "ビジョン",
+    "text": "12のコミットメント",
+    "kind": "行動指針",
     "themes": []
    },
    {
@@ -99,17 +122,22 @@
     ]
    },
    {
-    "text": "先進の価値",
+    "text": "伝統と革新",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "ブランドステートメントは、 ブランドメッセージに込めた住友生命の想いや",
-    "kind": "経営理念",
-    "themes": []
+    "text": "あなたの未来を強くする",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.sumitomolife.co.jp/about/group/vision.html",
   "pages": [
@@ -120,11 +148,19 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
    "facts": []
   }
  }

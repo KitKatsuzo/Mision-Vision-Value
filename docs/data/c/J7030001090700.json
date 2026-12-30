@@ -30,12 +30,40 @@
  "mvv": {
   "words": [
    {
-    "text": "急ごう、さもないと会社も地球も滅びてしまう",
-    "kind": "経営理念",
+    "text": "環境保証ができなければモノを作る資格がない",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "品質がよくなければ売る資格がない",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "コスト、納期が達成できなければ競争する資格がない",
+    "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "急ごう、さもないと会社も地球も滅びてしまう",
+    "kind": "その他",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "安全なくして経営なし",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.canon-elec.co.jp/csr/#top",
   "pages": [
@@ -45,7 +73,20 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

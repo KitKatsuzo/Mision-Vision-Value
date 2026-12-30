@@ -28,17 +28,30 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "基本と正道",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.hokkaido-hitachi-systems.co.jp/sustainability/",
   "pages": [
    "https://www.hokkaido-hitachi-systems.co.jp/",
    "https://www.hokkaido-hitachi-systems.co.jp/sustainability/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

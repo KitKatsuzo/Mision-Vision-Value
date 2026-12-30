@@ -65,28 +65,58 @@
    {
     "text": "三自の精神",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
-    "text": "成長したい",
-    "kind": "バリュー",
+    "text": "進取の気性",
+    "kind": "行動指針",
     "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自分で考え、主体的に行動できる人",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "新しいことに前向きに挑戦し、成長し続けられる人",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
      "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://imgsys.canon/ja/recruit/about.html",
+  "src": "https://imgsys.canon/ja/recruit",
   "pages": [
    "https://imgsys.canon/ja/recruit",
    "https://imgsys.canon/ja/recruit/about.html"
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-04-01",
+     "good": 1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
    "facts": []

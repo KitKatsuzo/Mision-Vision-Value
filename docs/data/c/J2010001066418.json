@@ -46,15 +46,53 @@
     ]
    },
    {
+    "text": "変化を前向きに受けとめ、多くの人と関わりながら高みを目指す志を持った人材",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "お客様と社会の『いざ』という時、お役に立ちたい。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "あらゆる『いざ』を支える、強くやさしい存在でありたい。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "お客様や地域社会の新たな一歩をお支えする",
     "kind": "パーパス",
     "themes": [
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "親身・誠実",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "感動を与える",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.tmn-outsourcing.co.jp/",
   "pages": [
@@ -63,11 +101,19 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   },
   "society": {

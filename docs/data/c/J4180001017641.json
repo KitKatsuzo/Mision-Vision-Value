@@ -62,19 +62,119 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "期待を超えるITソリューション、魅力あるサービスの提供によってトヨタおよび関連会社のビジネス変革に貢献する。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "先端技術への飽くなきチャレンジと圧倒的な生産性を実現し続け、お客様に最先端・高効率なシステムを提供する。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "すべてのステークホルダーに笑顔と満足をお届けし、SD",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "やりがいを持ち、安全・健康で安心して働くことができる環境を整えるとともに、多様な人材が集まり、活躍できる仕組み・機会を提",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "最先端のIT技術と圧倒的生産性で、もっといい未来づくりに貢献",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "持続的な企業価値の向上を目指します。",
+    "kind": "その他",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.toyotasystems.com/company/vision/ts-vision/",
   "pages": [
    "https://www.toyotasystems.com/",
    "https://www.toyotasystems.com/company/vision/",
    "https://www.toyotasystems.com/company/vision/ts-vision/",
    "https://www.toyotasystems.com/sustainability/vision/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2025-02-01",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2007",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

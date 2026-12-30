@@ -61,35 +61,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "安心で豊かな社会環境づくりに貢献し、未来を創造する",
-    "kind": "ミッション",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "http://www.iwatachizaki.jp/kigyo/mission_vision.html",
-  "pages": [
-   "http://www.iwatachizaki.jp",
-   "http://www.iwatachizaki.jp/kigyo/mission_vision.html"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "<urlopen error timed out>",
+  "v": 2
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {
-  "challenge": {
-   "v": "none",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

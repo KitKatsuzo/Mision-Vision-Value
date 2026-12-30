@@ -37,17 +37,102 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "私たちは、生命科学の追究を基盤として世界の人々の健康で楽しい生活づくりに貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人々の健康と美につながる価値を提供し ありがとうの笑顔あふれる 地域社会づくりに貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域のお客さまに支持される会社を目指し 皆で考え知恵を出そう そして行動しよう！",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "一、私たちは お客さまとの出会いに感謝し思いやる心を大切に 深い絆を築きます",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "一、私たちは 常に学ぶ姿勢と高い志を持ちシロタイズムの普及に努めます",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "一、私たちは 仲間を思いやり協力し合いともに幸せになれるよう努力します",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "care"
+    ]
+   },
+   {
+    "text": "人も地球も健康に",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.chibakenyakult.co.jp/company/",
   "pages": [
    "https://www.chibakenyakult.co.jp/zisedai/#01",
    "https://www.chibakenyakult.co.jp/company/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

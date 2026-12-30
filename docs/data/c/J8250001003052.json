@@ -1,0 +1,90 @@
+{
+ "edinet": "J8250001003052",
+ "name": "株式会社宇部情報システム",
+ "kana": "ウベジョウホウシステム",
+ "industry": "情報・通信業",
+ "sec": "",
+ "jcn": "8250001003052",
+ "listed": false,
+ "profile": {
+  "location": "山口県宇部市相生町８番１号",
+  "employees": "500",
+  "summary": "●システム・インテグレーションサービス\n●ソフトウェア開発\n●ソフトプロダクト開発・販売\n●情報処理サービス\n●ネットワークサービス\n●ITアウトソーシングサービス \n●ハードウェア販売",
+  "url": "https://www.uis-inf.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "私たちはたゆまず情報技術を蓄え創造し、企業としての永続的成長を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "私たちはお客さまにとって価値あるサービスを提供し、情報社会の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは良き企業市民として、地域社会の活性化に努めます。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "共存同栄",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.uis-inf.co.jp/about/concept/",
+  "pages": [
+   "https://www.uis-inf.co.jp/",
+   "https://www.uis-inf.co.jp/about/concept/",
+   "https://www.uis-inf.co.jp/about/concept",
+   "https://www.uis-inf.co.jp/privacy-policy"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

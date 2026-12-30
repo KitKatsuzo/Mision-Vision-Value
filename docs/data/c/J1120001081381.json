@@ -71,47 +71,51 @@
  "mvv": {
   "words": [
    {
-    "text": "安全・安心",
-    "kind": "ビジョン",
+    "text": "私たちは、お客さま、地域社会の「環境価値」を創造し続けます。",
+    "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "人手不足",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "環境価値",
-    "kind": "行動指針",
+    "text": "私たちは環境価値を創造することで、喜び、輝き、心の豊かさといったディライトを提供いたします。",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
     "text": "私は常に多くの人々から支えられていることに感謝し、謙虚な気持ちを持ち続けます。",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "私はいかなるときも、正直で誠実な行動を貫きます。",
-    "kind": "行動指針",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "私はお客さまの期待を上回るサービスを提供するために、常に自分を磨きます。",
-    "kind": "行動指針",
+    "kind": "その他",
     "themes": [
+     "grow",
      "sincere"
     ]
+   },
+   {
+    "text": "私はコンプライアンスキーパーであり続けます。",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.aeondelight.co.jp/corporate/vision.html",
+  "src": "https://www.aeondelight.co.jp/corporate/philosophy.html",
   "pages": [
    "https://www.aeondelight.co.jp/csr/social/d_and_i/",
    "https://www.aeondelight.co.jp/corporate/vision.html",
@@ -119,14 +123,18 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   }

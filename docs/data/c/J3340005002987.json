@@ -1,0 +1,126 @@
+{
+ "edinet": "J3340005002987",
+ "name": "社会福祉法人敬天会",
+ "kana": "ケイテンカイ",
+ "industry": "医療法人、社会福祉法人、健康保険組合等保険者",
+ "sec": "",
+ "jcn": "3340005002987",
+ "listed": false,
+ "profile": {
+  "location": "鹿児島県姶良市加治木町木田１３９５番地１６",
+  "employees": "157",
+  "summary": "障害児、障害者、高齢者福祉施設の運営\n〇障害者支援施設さちかぜ\n〇kakeru\n〇満天ハイツ（ＧＨ）\n〇晴町（GH)\n〇共生型地域自立支援センターたたえ\n〇クリエイティブサポートくじら\n〇生活支援センターさちかぜ\n〇コミュニティケア　ぺんぎん",
+  "url": "http://www.sachikaze.jp"
+ },
+ "metrics": {
+  "overtime": 2.5
+ },
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2023",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "障害者雇用優良中小事業主認定(もにす認定)",
+   "date": "2021-12-24",
+   "category": "",
+   "target": "事業主",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2018",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "ユースエール認定",
+   "date": "2017",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
+   "title": "えるぼし-認定",
+   "date": "",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "私たちは経営理念に基づきスタッフ一丸となって、明るく元気に感謝の気持ちをもって行動します。",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域の皆様のお役に立てる施設経営を目指し、これからも親切丁寧なケアサポートを心がけます。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.sachikaze.jp",
+  "pages": [
+   "http://www.sachikaze.jp"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {
+  "overtime": {
+   "value": 2.5,
+   "pos": 50,
+   "n": 7,
+   "top": 50,
+   "avg": 2.5
+  }
+ },
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

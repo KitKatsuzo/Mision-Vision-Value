@@ -15,6 +15,14 @@
  "metrics": {},
  "certs": [
   {
+   "title": "DX認定制度",
+   "date": "2026-12-01",
+   "category": "",
+   "target": "",
+   "until": "2028-12-01",
+   "by": "経済産業省"
+  },
+  {
    "title": "健康経営優良法人2026(大規模法人部門)",
    "date": "2026-03-09",
    "until": "2027-03-31",
@@ -36,17 +44,55 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "私たちは情報サービス産業の使命を自覚し常に研鑽に励み、持てる技術力で人々の社会生活の利便性向上や企業活動の強化などに貢献",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "専門家集団としての誇りを保ちお客様に最高の商品と高度なサービスを提供し、社員の生活向上に努めます",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.yamagata-ycc.co.jp/company/",
   "pages": [
    "https://www.yamagata-ycc.co.jp/",
    "https://www.yamagata-ycc.co.jp/company/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

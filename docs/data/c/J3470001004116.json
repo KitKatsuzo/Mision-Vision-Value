@@ -1,0 +1,112 @@
+{
+ "edinet": "J3470001004116",
+ "name": "株式会社ヤマウチ",
+ "kana": "ヤマウチ",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "3470001004116",
+ "listed": false,
+ "profile": {
+  "location": "香川県高松市田村町３９７番地",
+  "employees": "2153",
+  "summary": "セルフスタンド事業\n自動車整備事業\nフィットネスクラブ事業\n外食事業\n官民連携事業",
+  "url": "http://y-grp.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "MOVE TO HAPPY ～快適なライフステージの創造～",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客第一の奉仕の精神",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "会社と従業員が一体化し、真に生きがいのある\"わたしの会社\"を作る",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "地域社会に奉仕の精神",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "いかなる場合でも現状に甘んじ満足することなく、 常に危機感を以って前向きに対処する精神を信条とする",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://y-grp.com/company/philosophy/",
+  "pages": [
+   "http://y-grp.com/",
+   "https://y-grp.com/company/philosophy/",
+   "http://y-grp.com/company/philosophy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

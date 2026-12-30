@@ -120,7 +120,22 @@
  "mvv": {
   "words": [
    {
-    "text": "確かな安心を、いつまでも",
+    "text": "ひとに健康を、まちに元気を。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "最も身近なリーディング生保へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまに「確かな安心を、いつまでも」お届けすること。",
     "kind": "ミッション",
     "themes": [
      "sincere"
@@ -128,25 +143,61 @@
    },
    {
     "text": "人に一番やさしい生命保険会社",
-    "kind": "ミッション",
-    "themes": []
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "http://www.meijiyasuda.co.jp/profile/",
+  "src": "http://www.meijiyasuda.co.jp/",
   "pages": [
    "http://www.meijiyasuda.co.jp/",
    "http://www.meijiyasuda.co.jp/profile/"
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2007",
+     "good": 1
+    }
+   ]
   }
  }
 }

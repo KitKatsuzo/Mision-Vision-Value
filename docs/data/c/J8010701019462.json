@@ -80,14 +80,12 @@
  "mvv": {
   "words": [
    {
-    "text": "柔軟な働き方",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
     "text": "時代の先を見つめ、変化を先駆ける。",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
    },
    {
     "text": "確かな技術と先進のソリューションで、 地球社会の未来をみんなと切り拓いていく。",
@@ -95,9 +93,45 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "グローバル化・デジタル化がもたらす新しい景色を、すべての人へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "変革を生み出す協創を加速。新しい価値を誰もが享受できる社会を実現します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "オープンに力を合わせる",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "ワクワクを広げる",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "誠実に行動する",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.hitachi-solutions.co.jp/company/vision/",
   "pages": [
@@ -107,11 +141,32 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-04-01",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

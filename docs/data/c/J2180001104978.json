@@ -57,14 +57,41 @@
  "mvv": {
   "words": [
    {
-    "text": "ヒラメキと技術力で、健やかでしあわせな文化を育む。",
+    "text": "未来の食のあたりまえを創造する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "ヒラメキと技術力で、健やかでしあわせな文化を育む。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "あたりまえを疑おう",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "やってみるを繰り返そう",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    },
    {
     "text": "志でつながろう",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "team"
+    ]
    },
    {
     "text": "おいしい以上の価値で社会との多様な接点を持つ、No.1レモンカンパニーへ",
@@ -73,19 +100,9 @@
      "diverse",
      "society"
     ]
-   },
-   {
-    "text": "あたりまえを疑おう",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "やってみるを繰り返そう",
-    "kind": "バリュー",
-    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.pokkasapporo-fb.jp/",
   "pages": [
@@ -95,9 +112,25 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "diverse": {
    "v": "match",
    "facts": [
@@ -126,10 +159,6 @@
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

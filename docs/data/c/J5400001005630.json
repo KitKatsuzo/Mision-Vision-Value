@@ -28,17 +28,50 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Otsuka-people creating new products for better health worldw",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界の人々の健康に貢献する革新的な製品を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "栄養を研究し、優れた製品と情報を提供する事で、世界の人々の健康長寿に貢献します。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.enotsuka.co.jp/company/policy.php",
   "pages": [
    "https://www.enotsuka.co.jp/",
    "https://www.enotsuka.co.jp/company/policy.php"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

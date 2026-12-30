@@ -32,7 +32,10 @@
    {
     "text": "人々の生活を豊かに。",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "イノベーションをドライブし続ける。",
@@ -42,7 +45,7 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.nissan-automotive-technology.com/company/vision-mission.html",
   "pages": [
@@ -51,9 +54,17 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "none",
    "facts": []

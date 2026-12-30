@@ -1,0 +1,82 @@
+{
+ "edinet": "J9290005013340",
+ "name": "一般財団法人医療情報健康財団",
+ "kana": "イリョウジョウホウケンコウザイダン",
+ "industry": "社団法人、財団法人、商工会議所・商工会",
+ "sec": "",
+ "jcn": "9290005013340",
+ "listed": false,
+ "profile": {
+  "location": "福岡県福岡市博多区店屋町４－１５",
+  "employees": "198",
+  "summary": "健診事業\n一般診療\n作業環境測定事業",
+  "url": "http://www.kenko-zaidan.or.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "誰もが健康であり、幸せになること",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様性のある働き方を尊重した、健やかな職場・家庭環境の構築",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.kenko-zaidan.or.jp/about/",
+  "pages": [
+   "http://www.kenko-zaidan.or.jp",
+   "https://www.kenko-zaidan.or.jp/about/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

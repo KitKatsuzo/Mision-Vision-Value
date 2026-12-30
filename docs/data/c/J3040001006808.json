@@ -39,14 +39,45 @@
  "mvv": {
   "words": [
    {
-    "text": "保険商品を販売するものとしての高い倫理観に基づき、誠実に行動いたします。",
-    "kind": "経営理念",
+    "text": "どうぶつを「種を超えた家族」と位置づけ",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "より安心で、より豊かな社会を築くことに努めます。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実に行動いたします。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さま本位",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "節度ある行動",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "説明義務の履行",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.aeonpet.com/solicitationpolicy/",
   "pages": [
@@ -55,11 +86,15 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

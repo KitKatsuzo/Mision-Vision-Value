@@ -28,19 +28,32 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "技術、品質を通して社会・環境に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.hitachi-nico.jp/",
   "pages": [
    "http://www.hitachi-nico.jp/",
    "http://www.hitachi-nico.jp/en/index.html",
    "http://www.hitachi-nico.jp/index.html",
    "http://www.hitachi-nico.jp/technical/about_transmission/index.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

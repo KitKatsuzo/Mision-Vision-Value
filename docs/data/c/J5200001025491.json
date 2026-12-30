@@ -30,22 +30,66 @@
  "mvv": {
   "words": [
    {
-    "text": "医薬品メーカーとしての自覚と誇りを持ち、 最良の技術で、お客様にとって最高の製品を提供し、世界の人々の健康に貢献する。",
+    "text": "医薬品メーカーとしての自覚と誇りを持ち、最良の技術で、お客様にとって最高の製品を提供し、世界の人々の健康に貢献する",
     "kind": "ミッション",
     "themes": [
-     "care",
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "世界に誇れるALPS独自の価値を守り、磨き、創造する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
     ]
    },
    {
     "text": "常に向上を目指し、自律的に行動する。",
     "kind": "バリュー",
     "themes": [
-     "speed"
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会の視点・お客様の視点を大切にする。",
+    "kind": "バリュー",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "失敗や変化を恐れず、チャレンジする。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "議論とチームワークを大切にする。",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "従業員の成長を促し、幸福度を高める。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "会社の成長を通じて、地域社会に貢献する。",
+    "kind": "バリュー",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.alps-pharm.co.jp/company/greeting.php",
   "pages": [
@@ -55,9 +99,29 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -70,14 +134,6 @@
      "good": 1
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
   }
  }
 }

@@ -30,40 +30,56 @@
  "mvv": {
   "words": [
    {
-    "text": "品質第一",
+    "text": "くらしに価値を",
     "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "倫理・遵法",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "安心・安全・健康",
-    "kind": "経営理念",
+    "text": "心を彩る、新たなくらしを創り続ける",
+    "kind": "ミッション",
     "themes": [
-     "care",
-     "sincere"
-    ]
-   },
-   {
-    "text": "飽くなき探求心と驚きの技術で、未来の価値を創造する",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
      "society"
     ]
    },
    {
-    "text": "大切にする",
-    "kind": "バリュー",
+    "text": "一人ひとりが価値創造に挑戦する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "日常の気づきを大切にしよう",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "挑戦を楽しもう 挑戦から学ぼう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "まずは言ってみよう やってみよう",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "自分を誇れる仕事をしよう",
+    "kind": "行動指針",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.mhk.co.jp/company/index.html",
   "pages": [
@@ -72,32 +88,27 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    }
-   ]
   },
   "challenge": {
    "v": "none",
    "facts": []
   },
-  "society": {
+  "grow": {
    "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

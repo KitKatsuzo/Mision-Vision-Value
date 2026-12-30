@@ -42,31 +42,33 @@
     "text": "情報技術で新しい価値を生み出し、 豊かな未来社会の創造に貢献する。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "society"
+     "society",
+     "challenge"
     ]
    },
    {
-    "text": "未来の暮らしは、新しい発想から生まれます。",
-    "kind": "パーパス",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "より便利で快適に。",
-    "kind": "パーパス",
+    "text": "Let’s get excited.",
+    "kind": "その他",
     "themes": []
    },
    {
-    "text": "より安全で安心に。",
-    "kind": "パーパス",
+    "text": "お客様とその先の社会を想い、最善を尽くす",
+    "kind": "行動指針",
     "themes": [
-     "sincere"
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "壁に挑み、成長しつづける",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.nttd-mse.com/company/vision/",
   "pages": [
@@ -76,19 +78,23 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
+  "challenge": {
    "v": "none",
    "facts": []
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

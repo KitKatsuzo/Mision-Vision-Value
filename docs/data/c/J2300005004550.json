@@ -1,0 +1,133 @@
+{
+ "edinet": "J2300005004550",
+ "name": "医療法人社団如水会",
+ "kana": "ジョスイカイ",
+ "industry": "医療法人、社会福祉法人、健康保険組合等保険者",
+ "sec": "",
+ "jcn": "2300005004550",
+ "listed": false,
+ "profile": {
+  "location": "佐賀県鳥栖市轟木町１５２３番地の６",
+  "employees": "664",
+  "summary": "病院、介護、保育",
+  "url": "http://www.josuikai.or.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "すべての人に「健康」という幸せを 提供しつづけます",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "佐賀東部地区の圧倒的No.1の救急・急性期病院を目指します",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "地域の医療機関や福祉施設との連携を強化し、地域医療の充実に貢献します",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "職員の幸福を追求し、一人ひとりがここで働いてよかったと心から思える病院でありつづけます",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "24時間365日断らない救急・急性期医療を掲げ、受診されたすべての患者さまに対して質の高い医療を提供します",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "現状に満足することなく、常に最新の知識と技術を習得し、最高の医療を届けるプロ集団として、患者さまの期待を超える価値を提供",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "職員同士が尊重し合い連帯感を高め、かつ目標意識を共有することで患者さまが安心と信頼を感じる接遇を目指します",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "http://www.josuikai.or.jp/about/",
+  "pages": [
+   "http://www.josuikai.or.jp/",
+   "http://www.josuikai.or.jp/about/inquiry.php",
+   "http://www.josuikai.or.jp/about/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

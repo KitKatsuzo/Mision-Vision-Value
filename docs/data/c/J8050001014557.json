@@ -37,17 +37,63 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "大切な環境を守るため、資源循環の輪を広げます。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "三自の精神",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "［自発］何事にも自ら進んで積極的に行う。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "［自治］自分自身を管理する。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "［自覚］自分が置かれている立場・役割・状況をよく認識する。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "資源循環型社会への貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://ecology.canon/company/policy/",
   "pages": [
    "https://ecology.canon/",
    "https://ecology.canon/company/policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

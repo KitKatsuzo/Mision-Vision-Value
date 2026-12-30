@@ -67,20 +67,48 @@
    {
     "text": "善の巡環",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "更なるCORPORATE\nVALUEを求めて",
+    "text": "更なるCORPORATE VALUEを求めて",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "品質にこだわり続ける",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "一点の曇りなき信用",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "公正かつ誠実な行動",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "公正な事業慣行",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.ykk.co.jp/philosophy/",
   "pages": [
@@ -91,7 +119,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

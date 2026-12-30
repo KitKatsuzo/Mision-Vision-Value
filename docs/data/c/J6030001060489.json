@@ -73,17 +73,32 @@
  "mvv": {
   "words": [
    {
-    "text": "世界最高のスピード",
-    "kind": "行動指針",
+    "text": "世界の繁栄と人類の幸福に貢献し",
+    "kind": "経営理念",
     "themes": [
-     "speed"
+     "society"
     ]
    },
    {
-    "text": "世界最高の品質",
+    "text": "企業の成長と発展を果たす",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "連携・技術による創造",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界最高のスピード、世界最高の品質",
     "kind": "行動指針",
     "themes": [
-     "sincere"
+     "speed",
+     "challenge"
     ]
    },
    {
@@ -92,9 +107,23 @@
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "自ら考え、自ら提案し、自ら行動する活力",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自発・自治・自覚",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://compo.canon/ja/corporate/principle.html",
   "pages": [
@@ -103,15 +132,15 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "speed": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
   },
   "challenge": {
@@ -126,6 +155,10 @@
      "good": 1
     }
    ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

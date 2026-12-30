@@ -30,6 +30,13 @@
  "mvv": {
   "words": [
    {
+    "text": "地球規模で、不要な人から必要な人へ",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "社会貢献",
     "kind": "経営理念",
     "themes": [
@@ -46,7 +53,9 @@
    {
     "text": "積極経営",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "優秀な人材の確保",
@@ -54,9 +63,16 @@
     "themes": [
      "grow"
     ]
+   },
+   {
+    "text": "モノや人が大切にされ続ける循環型社会",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.tau.co.jp/purpose/",
   "pages": [
@@ -65,7 +81,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "society": {
@@ -84,6 +100,10 @@
      "good": 1
     }
    ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
   },
   "grow": {
    "v": "none",

@@ -45,11 +45,49 @@
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "和、誠、開拓者精神を堅持します。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地球環境にやさしい製品、優れた技術・ソリューションを創造し、幸福で安心・安全な社会を実現します。",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な人財を尊重し、誇りを持って働き、「熱」「理」「情」にあふれ、風通しのよい明るい企業風土を構築します。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "法と倫理を遵守し、社会から尊敬される清廉な企業をめざします。",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様性を尊重し、一人ひとりの持つ個性と能力を活かして成果につなげます。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.kokusaidenki.co.jp/index.html",
+  "src": "https://www.kokusaidenki.co.jp/kde/corporate/standard.html",
   "pages": [
    "https://www.kokusaidenki.co.jp/index.html",
    "https://www.kokusaidenki.co.jp/kde/corporate/standard.html",
@@ -58,7 +96,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "challenge": {
@@ -68,6 +106,27 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2012",
+     "good": 1
+    }
+   ]
   }
  }
 }

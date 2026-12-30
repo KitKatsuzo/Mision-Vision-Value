@@ -37,8 +37,37 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "紡がれた知恵の力と 確かな技術で、人と社会と地球の エレガントな関係を 創る。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人間尊重",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "情報技術で、新しい「しくみ」や「価値」を創造し、より豊かで調和のとれた社会の実現に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様 な人が 柔軟 な働き方で価値を創造する会社",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "src": "https://www.nttdata-luweave.com/about-luweave/mission/",
   "pages": [
@@ -47,7 +76,25 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2016",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

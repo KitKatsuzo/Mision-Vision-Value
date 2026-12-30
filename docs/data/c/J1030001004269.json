@@ -39,17 +39,15 @@
  "mvv": {
   "words": [
    {
-    "text": "住まいと暮らしのことならなんでもそろう総合センター",
+    "text": "暮らしの豊かさを世界の人々に提供する。",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "暮らしの豊かさを世界の人々に提供する",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.shimachu.co.jp/corporate/message.html",
   "pages": [
@@ -58,7 +56,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

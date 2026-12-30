@@ -42,16 +42,19 @@
     "text": "想いと技術をつなぎ、想像を超える未来を切り拓く",
     "kind": "パーパス",
     "themes": [
+     "challenge",
      "society"
     ]
    },
    {
     "text": "自発・自治・自覚",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://corporate.canon.jp/profile/vision",
   "pages": [
@@ -62,9 +65,13 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []

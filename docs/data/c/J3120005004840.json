@@ -28,17 +28,35 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "患者中心のバリューシステム(価値連鎖)の構築",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "医療接遇五原則:⑴身だしなみ、⑵挨拶、⑶表情、⑷態度、⑸言葉遣い",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "http://www.holonicsystem.com",
+  "src": "http://www.holonicsystem.com/vision.html",
   "pages": [
    "http://www.holonicsystem.com",
    "http://www.holonicsystem.com/vision.html"
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -53,8 +53,50 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "一客専心",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "進取果敢",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "共創協働",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "課題設定",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "高い目標",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "現地現物",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "やり抜く",
+    "kind": "行動指針",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "src": "http://www.qtnet.co.jp/company/philosophy/",
   "pages": [
@@ -64,7 +106,29 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2025-03-01",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

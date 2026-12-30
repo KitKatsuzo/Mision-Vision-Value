@@ -73,19 +73,51 @@
  "mvv": {
   "words": [
    {
-    "text": "お客さまと時代に適応し続ける企業",
-    "kind": "ビジョン",
+    "text": "お客さまのご利益を最優先に、お客さまの立場に立って考え行動する",
+    "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "よろこびを分かちあえる食卓づくり",
-    "kind": "ミッション",
-    "themes": []
+    "text": "地域の発展と繁栄をねがって地域に深く根ざした企業でありたい",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "『お客さまと時代に適応し続ける企業』になりたい",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   },
+   {
+    "text": "最良の企業になるのではなく、地域の一店一店を最良にしたい",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "価値創造と自己変革に挑戦し続けます",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人格・個性を尊重した人材の育成に努めます",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.kasumi.co.jp/prof/policy/",
   "pages": [
@@ -95,12 +127,53 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2018",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2007",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
   }
  }
 }

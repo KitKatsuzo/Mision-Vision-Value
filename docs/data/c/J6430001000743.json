@@ -43,11 +43,11 @@
     "kind": "経営理念",
     "themes": [
      "care",
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.ase.co.jp/corporate-philosophy/",
   "pages": [
@@ -56,7 +56,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "care": {
@@ -80,8 +80,8 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

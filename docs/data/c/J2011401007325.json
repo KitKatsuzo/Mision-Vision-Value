@@ -51,11 +51,12 @@
     "text": "健康増進に貢献し、人々の生活の質のさらなる向上に寄与する",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.fujifilm.com/fb/company/person/diverse",
   "pages": [
@@ -64,29 +65,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2020",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

@@ -42,7 +42,6 @@
     "text": "ソフトウェア技術を通して、豊かな社会を創造する。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
@@ -57,17 +56,32 @@
     "text": "会社の発展と社員の喜びが調和する環境を築く。",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "care"
     ]
    },
    {
     "text": "健全な精神と自由な発想で理想に向かって前進しよう。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "明るく、個性的かつ使命感をもって成果を追求しよう。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "新しい事に挑戦する勇気と、達成できるという強い信念を持とう。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.hscnet.co.jp/company/",
   "pages": [
@@ -76,13 +90,9 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "challenge": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
@@ -102,6 +112,23 @@
      "at": "2026-03-09",
      "good": 1
     },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
     {
      "kind": "cert",
      "k": "次世代育成支援対策推進法に基づく「くるみん」認定",

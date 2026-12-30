@@ -39,39 +39,44 @@
  "mvv": {
   "words": [
    {
-    "text": "品質を創造する力",
+    "text": "品質を創造する力でイノベーションを加速し、未来に続く幸せを実現する。",
     "kind": "パーパス",
     "themes": [
      "challenge",
-     "sincere"
-    ]
-   },
-   {
-    "text": "挑戦 ソフトウェア品質の開拓者としての自負を持ち、新しい領域に挑戦する。",
-    "kind": "バリュー",
-    "themes": [
-     "challenge",
-     "sincere"
-    ]
-   },
-   {
-    "text": "探究 最先端の知識を学び、技術を究め、社会が求める品質の未来を探求し続ける。",
-    "kind": "バリュー",
-    "themes": [
-     "grow",
      "society"
     ]
    },
    {
-    "text": "共走 リーダーシップとフォロワーシップを発揮して、顧客と共に走り続ける。",
+    "text": "挑戦：ソフトウェア品質の開拓者としての自負を持ち、新しい領域に挑戦する。",
     "kind": "バリュー",
     "themes": [
-     "sincere",
-     "team"
+     "challenge"
+    ]
+   },
+   {
+    "text": "誠実：顧客が抱える課題と誠実に向き合い、どんな困難にも粘り強く行動する。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "探究：最先端の知識を学び、技術を究め、社会が求める品質の未来を探求し続ける。",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "共走：リーダーシップとフォロワーシップを発揮して、顧客と共に走り続ける。",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.veriserve.co.jp/corp/philosophy/",
   "pages": [
@@ -81,23 +86,19 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "challenge": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "team": {

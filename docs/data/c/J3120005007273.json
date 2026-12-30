@@ -104,6 +104,14 @@
  "mvv": {
   "words": [
    {
+    "text": "まっすぐ、お客様へ。もっと、地域、社会のために。",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "三信条（信念・誠実・努力）",
     "kind": "行動指針",
     "themes": [
@@ -113,39 +121,47 @@
    {
     "text": "共存共栄",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "相互扶助",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "国内における安心の更なる多面化",
+    "text": "国民生活の安定と向上に寄与する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "徹底した顧客志向",
     "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "海外事業の拡大",
+    "text": "社会の発展への貢献",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "国民生活の安定と向上に寄与する",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "信念・誠実・努力",
+    "text": "誠実さと長期的な視座",
     "kind": "バリュー",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.nissay.co.jp/sustainability/topmessage/",
   "pages": [
@@ -155,9 +171,13 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

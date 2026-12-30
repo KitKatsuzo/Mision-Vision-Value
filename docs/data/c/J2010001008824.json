@@ -54,18 +54,107 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客様の信頼をあらゆる事業活動の原点におき、",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "豊かで快適な社会生活と経済の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様に最大のご満足を頂ける商品・サービスをお届けし、お客様の暮らしと事業の発展に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "収益性・成長性・健全性において世界トップクラスの事業をグローバルに展開し、東京海上グループの中核企業として株主の負託に応",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "代理店と心のかよったパートナーとして互いに協力し、研鑽し、相互の発展を図ります。",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "grow"
+    ]
+   },
+   {
+    "text": "社員一人ひとりが創造性を発揮できる自由闊達な企業風土を築きます。",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.tokiomarine-nichido.co.jp/company/about/rinen.html",
   "pages": [
    "http://www.tokiomarine-nichido.co.jp/",
    "http://www.tokiomarine-nichido.co.jp/company/about/",
    "http://www.tokiomarine-nichido.co.jp/company/about/rinen.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2018",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2007",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

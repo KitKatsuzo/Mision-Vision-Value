@@ -15,6 +15,14 @@
  "metrics": {},
  "certs": [
   {
+   "title": "DX認定制度",
+   "date": "2026-12-01",
+   "category": "",
+   "target": "",
+   "until": "2028-12-01",
+   "by": "経済産業省"
+  },
+  {
    "title": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
    "date": "2026-03-09",
    "until": "2027-03-31",
@@ -53,17 +61,50 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Creation of New Value.",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまのビジネスに、新たな価値を創造する",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、お客さまと社会に新たな価値を創造し、社会の発展に貢献していきます。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.hitachi-bs.co.jp/",
   "pages": [
    "https://www.hitachi-bs.co.jp/",
    "https://www.hitachi-bs.co.jp/corporate/profile/index.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

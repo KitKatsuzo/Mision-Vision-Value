@@ -30,22 +30,84 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "人と企業に寄り添い、1社1社、1名1名を大切にする。",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "働く人と企業の未来に貢献していきます。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "働きたい人の可能性を広げる。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.nci6.com/",
   "pages": [
    "http://www.nci6.com/",
    "http://www.nci6.com/company/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {
   "overtime": {
    "value": 20.0,
    "n": 4
   }
  },
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "月平均の残業時間",
+     "item": "overtime",
+     "val": "20時間",
+     "avg": null,
+     "pos": null,
+     "n": 4,
+     "src": "職場情報（gBizINFO）",
+     "at": "",
+     "good": 0
+    },
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

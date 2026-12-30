@@ -22,6 +22,15 @@
    "category": "認定"
   },
   {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2026",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
    "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
    "date": "2009",
    "category": "",
@@ -48,6 +57,13 @@
  "mvv": {
   "words": [
    {
+    "text": "世界が進むチカラになる。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "信頼・信用",
     "kind": "バリュー",
     "themes": [
@@ -55,12 +71,39 @@
     ]
    },
    {
-    "text": "世界が進むチカラになる。",
-    "kind": "パーパス",
+    "text": "プロフェッショナリズムとチームワーク",
+    "kind": "バリュー",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "挑戦とスピード",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "豊かさとその先へ",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "快適で心地よい日常を",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "日常の中に感動を",
+    "kind": "ビジョン",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://cr.mufg.jp/corporate/company/vision/index.html",
   "pages": [
@@ -69,10 +112,26 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
    "v": "hard",
    "facts": []
   }

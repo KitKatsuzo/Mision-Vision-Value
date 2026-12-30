@@ -22,6 +22,14 @@
    "category": "認定"
   },
   {
+   "title": "グッドキャリア企業アワード-表彰(大賞(厚生労働大臣表彰))",
+   "date": "2026",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
    "title": "えるぼし-認定",
    "date": "",
    "category": "",
@@ -39,12 +47,64 @@
  "mvv": {
   "words": [
    {
-    "text": "移ごこち",
-    "kind": "経営理念",
-    "themes": []
+    "text": "一人ひとりの より良いくらしの実現のため、持続可能なモビリティ社会を 創造する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "あらゆる移動を、ここちよく。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界一の「移ごこちデザイン」カンパニーへ。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠意：社会や顧客、 ユーザーへの誠意を 持ち、誠実に行動する。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "チームワーク：互いの違いを活かし、 個の力を 高めあい、 チームワークを発揮する。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "適応力：ひとの気持ちや 世の潮流に適応し、ユーザー起点で創造する。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "挑戦：前例にとらわれず 大胆な未来を 構想し、 日々挑戦し続ける。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "生産性：仕事の質を高め、圧倒的 なスピードで世界一の 生産性を実現する。",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://automotive.panasonic.com/corporate/philosophy",
   "pages": [
@@ -54,7 +114,41 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

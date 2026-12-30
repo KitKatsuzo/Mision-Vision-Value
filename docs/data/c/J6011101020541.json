@@ -57,26 +57,37 @@
  "mvv": {
   "words": [
    {
-    "text": "共生・共存",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "多様な価値観の連繋",
+    "text": "お客様と喜びを分かち合える企業グループであり続けます。",
     "kind": "経営理念",
     "themes": [
-     "diverse"
+     "sincere",
+     "society"
     ]
    },
    {
-    "text": "持続可能な社会の実現",
-    "kind": "バリュー",
+    "text": "高品質なプロパティマネジメントを通じて、魅力ある賃貸住宅のあり方を創造し、より快適な都市の住まいを実現する。",
+    "kind": "ミッション",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "いちばんに、住む人のこと。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "時代を代表する賃貸物件の運営、業界に先駆けた新サービスの提供に挑戦します",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://mfhl.mitsui-chintai.co.jp/company/philosophy/?link=header",
   "pages": [
@@ -86,40 +97,23 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2025",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2023",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "えるぼし-認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "",
-     "good": 1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
    "facts": []
   }
  }

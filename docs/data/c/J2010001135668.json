@@ -48,12 +48,22 @@
  "mvv": {
   "words": [
    {
-    "text": "最先端のサイエンスを駆使して、世界中の人々の生命を救い、生活を改善する",
+    "text": "最先端のサイエンスを駆使して、世界中の人々の生命を救い、生活を改善すること",
     "kind": "パーパス",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "すべては、患者さんのために。",
+    "kind": "その他",
+    "themes": [
+     "sincere",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.msd.co.jp/index.xhtml",
   "pages": [
@@ -62,7 +72,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

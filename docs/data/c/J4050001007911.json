@@ -30,17 +30,37 @@
  "mvv": {
   "words": [
    {
-    "text": "自発・自治・自覚",
-    "kind": "行動指針",
-    "themes": []
+    "text": "金型づくりを日々進化させ、お客さまから頼られる金型No.1企業を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "文化、習慣、言語、民族などの違いを問わず、すべての人類が末永く共に生き、共に働き、幸せに暮らしていける社会をめざします。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "実力主義や健康第一主義などの人間尊重の姿勢",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "diverse"
+    ]
    },
    {
     "text": "三自の精神",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://mold.canon/ja/corporate/principle.html",
   "pages": [
@@ -49,7 +69,37 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

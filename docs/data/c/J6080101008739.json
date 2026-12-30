@@ -62,19 +62,56 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "技術と情熱でモビリティの可能性を拡げる",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "社会から信頼される企業として、クリーン、安全、快適 そしてワクワクする商品・サービスを通し、モビリティに新しい価値を提供",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "変化を、楽しめ。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.jatco.co.jp/company/philosophy.html",
   "pages": [
    "http://www.jatco.co.jp/",
    "https://www.jatco.co.jp/company/philosophy.html",
    "https://www.jatco.co.jp/products/cvtat/index.html",
    "https://www.jatco.co.jp/innovation/introduction/glossary.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

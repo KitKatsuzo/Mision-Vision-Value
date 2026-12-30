@@ -88,14 +88,19 @@
  "mvv": {
   "words": [
    {
-    "text": "暮らしの未来",
+    "text": "お客さま第一をすべての基本に、“暮らしの未来”をデザインする",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "sincere"
     ]
+   },
+   {
+    "text": "アジア50億人の心を動かす企業へ",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.aeonmall.com/company/vision/",
   "pages": [
@@ -105,11 +110,11 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

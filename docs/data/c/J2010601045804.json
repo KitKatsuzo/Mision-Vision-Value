@@ -39,12 +39,27 @@
  "mvv": {
   "words": [
    {
-    "text": "情報技術",
+    "text": "情報技術・製品・サービスの開発と提供を通じ、真に豊かな社会の実現に貢献する。",
     "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人の持つ無限の可能性と人間性を尊重し、お客さまに一番近い存在として、満足と感動をもたらす新たな価値を創造する。",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "豊富な経験を有する人財と独自サービスを融合し、エネルギー業界のシステム構築・監視・運用をはじめとしたICTサービスにおけ",
+    "kind": "ビジョン",
     "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.hitachi-systems-ps.co.jp/aboutus/rinen/index.html",
   "pages": [
@@ -54,7 +69,29 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

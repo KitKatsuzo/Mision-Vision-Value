@@ -30,6 +30,13 @@
  "mvv": {
   "words": [
    {
+    "text": "常にお客様の立場にたった製品づくり",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "Imagine＆Create～わたしたちは、新しい価値の創造で豊かな暮らしを実現します",
     "kind": "経営理念",
     "themes": [
@@ -38,18 +45,22 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "http://www.kohshin-grp.co.jp/",
+  "src": "https://www.kohshin-grp.co.jp/company/message/index.html",
   "pages": [
    "http://www.kohshin-grp.co.jp/",
    "https://www.kohshin-grp.co.jp/company/message/index.html"
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "none",
    "facts": []

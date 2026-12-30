@@ -55,11 +55,18 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様の命を守る、社員の命を守る",
+    "text": "お客様・社員の命を守る",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   },
+   {
+    "text": "足元からしっかり支え続けること",
     "kind": "ミッション",
     "themes": [
-     "care",
-     "sincere"
+     "society"
     ]
    },
    {
@@ -68,9 +75,24 @@
     "themes": [
      "team"
     ]
+   },
+   {
+    "text": "暮らす人も、訪れる人も、みんながもっと笑顔になるために。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "一緒に北海道を動かそう。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.jrhokkaido.co.jp/corporate/saiyou/work/women's-cross-talk.html",
   "pages": [
@@ -79,9 +101,13 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -95,12 +121,16 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
    "facts": []
   }
  }

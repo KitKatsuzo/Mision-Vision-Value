@@ -39,14 +39,46 @@
  "mvv": {
   "words": [
    {
-    "text": "価値創造",
-    "kind": "バリュー",
+    "text": "患者視点での医療変革",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "We must always ask ourselves",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "常に問うべきこと",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "Are we innovative?",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "我々は革新的か？",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "医療界に革新を。新しい創造を。",
+    "kind": "ミッション",
     "themes": [
      "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.mediva.co.jp/company/philosophy/",
   "pages": [
@@ -56,9 +88,17 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "none",
    "facts": []

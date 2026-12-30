@@ -8,7 +8,7 @@
  "listed": false,
  "profile": {
   "location": "茨城県水戸市谷津町１番地３５",
-  "employees": "233",
+  "employees": "200",
   "summary": "乳酸菌飲料および乳製品乳酸菌飲料・発酵乳・健康機能性食品・ジュース清涼飲料・麺類・化粧品の販売",
   "url": "https://mito-yakult.co.jp"
  },
@@ -30,12 +30,22 @@
  "mvv": {
   "words": [
    {
-    "text": "ヤクルト独自の乳酸菌の力で病気に負けない笑顔あふれる生活",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "健康で美しく。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "笑顔あふれる幸せな健康社会をお客様と共に創造しています。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://mito-yakult.co.jp/company/",
   "pages": [
@@ -44,7 +54,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

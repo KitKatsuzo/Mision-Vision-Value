@@ -1,0 +1,161 @@
+{
+ "edinet": "J2320005001827",
+ "name": "社会福祉法人庄内厚生館",
+ "kana": "ショウナイコウセイカン",
+ "industry": "医療法人、社会福祉法人、健康保険組合等保険者",
+ "sec": "",
+ "jcn": "2320005001827",
+ "listed": false,
+ "profile": {
+  "location": "大分県由布市庄内町東長宝６０１番地",
+  "employees": "195",
+  "summary": "(保育所)あなみ保育園、(児童養護施設)山家学園、(福祉型障害児入所施設)木埋学園、(障害者支援施設)緑の家、久保更生園、（多機能型事業所）希望の家、（相談支援事業・障害児相談支援事業）障害者相談支援センターこうせいかん、(グループホーム)みどり荘、第2みどり荘、第3みどり荘、あじさい、第2あじさい、こすもす、さくら、(通所介護)デイサービスセンター長宝、（住宅型有料老人ホーム）ゆふ、（生活支援宿泊所）生活ホーム",
+  "url": "https://www.kouseikan.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2022",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2020",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "人と人とのつながり",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
+    "text": "共に歩こう 共に笑おう 共に育とう",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "利用者本位の使命",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、笑顔で寄り添い、一人ひとりを大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "diverse"
+    ]
+   },
+   {
+    "text": "組織人としての使命",
+    "kind": "経営理念",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "私たちは、連携を重視し、チームケアに努めます。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "私たちは、専門職として向上心を持ち、自己研鑽に努めます。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "私たちは、地域との関わりを大切に、地域福祉に貢献します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.kouseikan.jp/about/vision/",
+  "pages": [
+   "https://www.kouseikan.jp/",
+   "https://www.kouseikan.jp/about/vision/",
+   "https://www.kouseikan.jp/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2022",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2020",
+     "good": 1
+    }
+   ]
+  }
+ }
+}

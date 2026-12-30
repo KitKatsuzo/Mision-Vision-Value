@@ -28,18 +28,81 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "職業倫理",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "受診者の尊重と安心の提供",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "守秘義務と個人情報の厳格な管理",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "高品質な健診と総合的な産業保健",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "医療・保健の公共性と法令遵守",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "専門性・技術・知識の向上",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "組織内連携",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.roudouhoken.or.jp/privacy-policy/",
   "pages": [
    "https://www.roudouhoken.or.jp",
    "https://www.roudouhoken.or.jp/csr-policy/",
    "https://www.roudouhoken.or.jp/privacy-policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

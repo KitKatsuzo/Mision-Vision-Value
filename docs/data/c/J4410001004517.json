@@ -49,8 +49,9 @@
   "words": [
    {
     "text": "はたらく人の活きがいを追求し、環境にやさしい“ものづくり”で社会に貢献する",
-    "kind": "行動指針",
+    "kind": "経営理念",
     "themes": [
+     "care",
      "society"
     ]
    },
@@ -61,9 +62,23 @@
      "challenge",
      "grow"
     ]
+   },
+   {
+    "text": "ものづくりは人づくり",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "環境にやさしい、安全でやさしい、無害な製錬所",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://dowa-akitazinc.co.jp/",
   "pages": [
@@ -72,7 +87,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {
   "overtime": {
    "value": 16.3,
@@ -80,6 +95,31 @@
   }
  },
  "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "月平均の残業時間",
+     "item": "overtime",
+     "val": "16.3時間",
+     "avg": null,
+     "pos": null,
+     "n": 1,
+     "src": "職場情報（gBizINFO）",
+     "at": "",
+     "good": 0
+    },
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
   "society": {
    "v": "none",
    "facts": []

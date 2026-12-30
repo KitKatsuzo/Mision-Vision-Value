@@ -42,12 +42,34 @@
     "text": "幸せづくりのパートナー 〜人に社会に環境に、もっと豊かな輝きを〜",
     "kind": "経営理念",
     "themes": [
-     "care",
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Challenge & Change",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "環境の変化をいち早く捉え、新たな領域を切り拓いて、自らを進化させていく。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "航空分野で培われた「安全」「安心」を礎として、高品質で独自性のある事業・ 商品・サービスを創造する。",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.jalux.com/profile/vision.html",
   "pages": [
@@ -57,23 +79,18 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    }
-   ]
-  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
    "v": "none",
    "facts": []
   }

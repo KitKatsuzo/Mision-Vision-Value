@@ -30,34 +30,46 @@
  "mvv": {
   "words": [
    {
-    "text": "全体最適と個別最適のバランス",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
     "text": "People Assisting People",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "パーパス",
+    "themes": [
+     "sincere",
+     "diverse"
+    ]
    },
    {
     "text": "人と人との関わりを大事にする",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "sincere",
+     "diverse"
+    ]
    },
    {
-    "text": "哲学と信念",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "あなたの話が聞きたい！",
+    "text": "1 お客様の声に、耳を傾けよう。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "2 お客様の役に立つ努力をしよう。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "6 当たり前のことを、当たり前にしよう。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.ashisuto.co.jp/corporate/vision/users-voice/",
+  "src": "https://www.ashisuto.co.jp/corporate/company/concept.html",
   "pages": [
    "http://www.ashisuto.co.jp/",
    "https://www.ashisuto.co.jp/corporate/vision/users-voice/",
@@ -65,7 +77,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

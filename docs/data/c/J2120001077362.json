@@ -70,10 +70,57 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "常に時代の変化と要請を先取りし、健康で豊かな食生活創りを通じて消費者と社会に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "当社は堅実を旨とし、驕ることなく、常に誠実をもって取引先に接し、信義を重んじ、和の精神に則り、社業の発展にたゆまざる努力",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全で価値ある商品・サービスの提供を通じ社会に貢献する",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "法令等を遵守する",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "公正で健全な商活動を旨とする",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "目先の利益に拘泥せず、常に長期的視野にたった経営を実践する",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "明るく働きやすい職場環境を実現する",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "http://www.itochu-shokuhin.com/sustainability/policy/",
+  "src": "http://www.itochu-shokuhin.com/company/vision/",
   "pages": [
    "http://www.itochu-shokuhin.com/",
    "http://www.itochu-shokuhin.com/company/vision/",
@@ -81,7 +128,37 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

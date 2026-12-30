@@ -51,17 +51,18 @@
     "text": "技術を通じて社会へ貢献し、自らの人生を有意義たらしめる",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "speed"
+     "society"
     ]
    },
    {
     "text": "Engineering Smiles 技術で人を笑顔に。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.yec.co.jp/corporate/vision/",
   "pages": [
@@ -72,15 +73,11 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
    "facts": []
   }
  }

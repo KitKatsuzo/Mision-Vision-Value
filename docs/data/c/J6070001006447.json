@@ -8,7 +8,7 @@
  "listed": false,
  "profile": {
   "location": "群馬県高崎市宮原町１番地２１",
-  "employees": "810",
+  "employees": "825",
   "summary": "自動車の卸売及び小売\n自動車部品の卸売及び小売\n自動車整備\n機械工具、産業機械の卸売及び小売\nタイヤ、石油類の卸売及び小売\n保険代理業",
   "url": "https://www.kanto-isuzu.co.jp/"
  },
@@ -28,17 +28,35 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "運ぶを支える、それが私たちの使命です。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.kanto-isuzu.co.jp/",
   "pages": [
    "https://www.kanto-isuzu.co.jp/",
    "https://www.kanto-isuzu.co.jp/integrated_policy"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

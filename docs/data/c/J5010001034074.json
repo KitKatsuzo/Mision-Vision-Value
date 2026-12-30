@@ -48,37 +48,37 @@
  "mvv": {
   "words": [
    {
-    "text": "何としてもお客様をお守りする",
-    "kind": "ミッション",
+    "text": "お客様の信頼をあらゆる事業活動の原点におき、生命保険事業を通じて「あんしん」を提供し、豊かで快適な社会生活と経済の発展に",
+    "kind": "経営理念",
     "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "保険人（ほけんびと）",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "お客様本位",
-    "kind": "ビジョン",
+    "text": "何としてもお客様をお守りする",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "http://www.tmn-anshin.co.jp/",
+  "src": "http://www.tmn-anshin.co.jp/company/cs/policy/",
   "pages": [
    "http://www.tmn-anshin.co.jp/",
    "http://www.tmn-anshin.co.jp/company/cs/policy/"
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

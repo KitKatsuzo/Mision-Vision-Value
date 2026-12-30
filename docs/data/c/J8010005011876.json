@@ -70,19 +70,71 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "社会における信頼を構築し、重要な課題を解決する",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Act with integrity",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Make a difference",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "日本の未来に、あらたな信頼を",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.pwc.com/jp/ja/about-us/member/assurance/mission.html",
   "pages": [
    "https://www.pwc.com/jp/ja/about-us/member/assurance.html",
    "https://www.pwc.com/jp/ja/about-us/member/assurance/mission.html",
    "https://www.pwc.com/jp/ja/about-us/member/assurance/vision2030.html",
    "https://www.pwc.com/jp/ja/about-us/member/assurance/vision2025.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2025-08-01",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

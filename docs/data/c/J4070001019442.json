@@ -28,17 +28,64 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "一口哲学",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "Philosophy In A Nutshell",
+    "kind": "経営理念",
+    "themes": []
+   },
+   {
+    "text": "次の人を育てる",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "三方良し",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "売り手良し・買い手良し・世間様良し",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.keibi-sems.co.jp/company/philosophy/",
   "pages": [
    "http://www.keibi-sems.co.jp/",
    "https://www.keibi-sems.co.jp/company/philosophy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

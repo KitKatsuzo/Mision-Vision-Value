@@ -30,17 +30,37 @@
  "mvv": {
   "words": [
    {
-    "text": "想いをつなぐ。",
+    "text": "ひとびとの健康に奉仕し、健全な社会の育成に貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "明日へ挑む。",
-    "kind": "経営理念",
-    "themes": []
+    "text": "私たちの会社は、 社会の公器である",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、正しい企業活動を通して人々の生命・健康・生活に奉仕することを喜びとする",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "想いをつなぐ。明日へ挑む。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.vitalnet.jp/company/philosophy/",
   "pages": [
@@ -49,7 +69,20 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

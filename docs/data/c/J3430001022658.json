@@ -57,6 +57,20 @@
  "mvv": {
   "words": [
    {
+    "text": "地域共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "公正堅実",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "進取創造",
     "kind": "経営理念",
     "themes": [
@@ -64,19 +78,15 @@
     ]
    },
    {
-    "text": "公正堅実",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "地域を超えて、輝く未来を創る。",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.hokkaidobank.co.jp/company/top_message.html",
   "pages": [
@@ -85,14 +95,18 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
    "v": "none",
    "facts": []
   }

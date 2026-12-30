@@ -1,0 +1,122 @@
+{
+ "edinet": "J7240001022987",
+ "name": "株式会社日本クライメイトシステムズ",
+ "kana": "ニッポンクライメイトシステムズ",
+ "industry": "機械",
+ "sec": "",
+ "jcn": "7240001022987",
+ "listed": false,
+ "profile": {
+  "location": "広島県東広島市吉川工業団地３番１１号",
+  "employees": "480",
+  "summary": "自動車用及び産業機器用の空調、温調及び冷却機器に関する開発・製造及び販売",
+  "url": "http://www.jcsaircon.co.jp"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  },
+  {
+   "title": "次世代育成支援対策推進法に基づく「くるみん」認定",
+   "date": "2023",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "熱テクノロジーで未来へ挑む",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "圧倒的に存在感のあるオンリーワン企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "快適な車内空間での豊かなカーライフを演出する為、新しい価値の創造を通じて人と社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客の満足を最終目標とし、競争力の強い商品の開発・製造の為、 品質の向上、コストダウンに、限りなく挑戦する。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "challenge"
+    ]
+   },
+   {
+    "text": "相互の人間性、個性を尊重しながら、巾広い視野のもとに英智を結集し、 力強いチームワークを発揮する。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.jcsaircon.co.jp/company/",
+  "pages": [
+   "http://www.jcsaircon.co.jp",
+   "https://www.jcsaircon.co.jp/company/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2023",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
+}

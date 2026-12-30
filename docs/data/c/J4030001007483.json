@@ -49,13 +49,16 @@
   "words": [
    {
     "text": "とどけ、元気。つづけ、元気。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "http://www.fujiyakuhin.co.jp",
+  "src": "http://www.fujiyakuhin.co.jp/socialmediapolicy/",
   "pages": [
    "http://www.fujiyakuhin.co.jp",
    "http://www.fujiyakuhin.co.jp/policy/",
@@ -63,7 +66,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

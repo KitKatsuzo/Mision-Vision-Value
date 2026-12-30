@@ -48,71 +48,73 @@
  "mvv": {
   "words": [
    {
+    "text": "Otsuka-people creating new products for better health worldw",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界の人々の健康に貢献する革新的な製品を創造する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "自らの手で独創的な製品を創る",
     "kind": "経営理念",
     "themes": [
-     "speed"
+     "challenge"
     ]
    },
    {
     "text": "健康に役立つ",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society"
     ]
    },
    {
     "text": "世界の人々に貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "実証と創造性",
-    "kind": "経営理念",
+    "text": "流汗悟道",
+    "kind": "その他",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.otsuka.co.jp/philosophy/",
+  "src": "https://www.otsuka.co.jp/sustainability/environment/vision/",
   "pages": [
    "https://www.otsuka.co.jp/",
-   "https://www.otsuka.co.jp/philosophy/",
-   "https://www.otsuka.co.jp/sustainability/environmental-vision/"
+   "https://www.otsuka.co.jp/sustainability/environment/vision/",
+   "https://www.otsuka.co.jp/who-we-are/",
+   "https://www.otsuka.co.jp/company/philosophy/"
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "speed": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2008",
-     "good": 1
-    }
-   ]
-  },
   "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

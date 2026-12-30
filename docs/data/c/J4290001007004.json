@@ -22,6 +22,15 @@
    "category": "認定"
   },
   {
+   "title": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+   "date": "2026",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省",
+   "perm": true
+  },
+  {
    "title": "DX認定制度",
    "date": "2025-02-01",
    "category": "",
@@ -65,11 +74,20 @@
   "words": [
    {
     "text": "ずっと先まで、明るくしたい。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "エネルギーから未来を拓く 〜九州とともに、そして世界へ〜",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.kyuden.co.jp/company/vision.html",
   "pages": [
@@ -79,7 +97,12 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

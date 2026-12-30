@@ -55,8 +55,49 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "金融サービスを通じて、地域社会の繁栄に貢献します",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "愛知県No.1の地域金融グループを目指します",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "堅実経営に徹し、ゆるぎない経営基盤を確立します",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "地域社会から信頼される金融グループを目指します",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "すべてのお客さまのお役に立てる金融サービスを提供します",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "持続的に成長し、企業価値を向上させることで、魅力ある企業であり続けます",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "src": "https://www.aichi-fg.co.jp/company/philosophy/",
   "pages": [
@@ -66,7 +107,20 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -48,12 +48,69 @@
  "mvv": {
   "words": [
    {
-    "text": "あんしん、あったか、あかるく元気！",
+    "text": "NARITAプライドで世界のトップへ挑戦",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "最高のチームワーク、元気な笑顔、おもてなしの心でお客様に歓びと感動を届けます",
+    "kind": "その他",
+    "themes": [
+     "team",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安心と信頼を基礎に、世界をつなぐ心の翼で、夢にあふれる未来に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ワクワクで満たされる世界を 私たちは、空からはじまる多様なつながりを創り、社員・お客様・社会の可能性を広げていきます。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "society"
+    ]
+   },
+   {
+    "text": "安全こそ経営の基盤、守り続けます。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "常にお客様の視点に立って、最高の価値を生み出します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "多様性を活かし、真摯に議論し一致して行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "お客様の立場で、自ら考え、情熱を持って行動できる人財",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.nrtas.ana-g.com/about/vision",
   "pages": [
@@ -64,7 +121,49 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2024",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

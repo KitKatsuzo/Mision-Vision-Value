@@ -30,14 +30,56 @@
  "mvv": {
   "words": [
    {
-    "text": "地域住民、地域医療機関と密着した医療",
+    "text": "愛し愛される",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域住民、地域医療機関と密着した医療・介護・保健の提供",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "医療・介護に携わる者としての自覚と技術向上のための教育",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "安心、安全な24時間救急体制の充実",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "最新の医療機器と医療技術の導入による高度な医療の提供",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "すべての職員が健康でいきいきと活躍できる職場づくりの推進",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "diverse"
+    ]
+   },
+   {
+    "text": "地域に良質な医療・介護・保健を提供し続けるための健全経営の堅持",
     "kind": "行動指針",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.tmg.or.jp/group/idea/",
   "pages": [
@@ -47,10 +89,35 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
    "v": "none",
    "facts": []
   }

@@ -38,14 +38,15 @@
  "mvv": {
   "words": [
    {
-    "text": "品質意識",
+    "text": "良い物を造り続ける努力が未来を拓く",
     "kind": "経営理念",
     "themes": [
+     "challenge",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.densotrim.co.jp/overview/philosophy",
   "pages": [
@@ -54,9 +55,13 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

@@ -71,18 +71,80 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客様第一主義に徹し、最適の金融サービスを提供します",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業倫理を遵守し、豊かな地域社会の実現に積極的に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、社会における当行の使命と役割を十分認識し、基本常識に沿って、高い倫理感を持って行動します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私達は、お客様や地域の皆様とともに、 お客様の資産や事業、地域の産業や自然・文化を 育て、守り、引き継ぐことで、 地域の",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に新鮮な目で仕事を見つめ、自らの創意工夫で主体的に仕事にチャレンジする雰囲気を職場全体に広げ、コミュニケーションが行き",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "うるおいある 未来のために。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.higobank.co.jp/aboutus/philosophy.html",
   "pages": [
    "http://www.higobank.co.jp/",
    "http://www.higobank.co.jp/aboutus/philosophy.html",
    "http://www.higobank.co.jp/policy/forexpolicy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

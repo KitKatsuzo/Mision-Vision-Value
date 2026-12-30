@@ -39,28 +39,109 @@
  "mvv": {
   "words": [
    {
-    "text": "東北から世界へ魅力ある\nコンパクトカーをもっと早くお客様へ",
+    "text": "ものづくりは人づくり",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "一人ひとりの多様性を大切にし",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "東北復興を私たちの使命に",
     "kind": "ミッション",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "東北から世界へ魅力あるコンパクトカーをもっと早くお客様へ",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
      "sincere"
+    ]
+   },
+   {
+    "text": "内外の法およびその精神を遵守し、オープンでフェアな企業活動を通じて、国際社会から信頼される企業市民をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "クリーンで安全な商品の提供を使命とし、あらゆる企業活動を通じて、住みよい地域と豊かな社会づくりに取り組む",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "労使相互信頼・責任を基本に、個人の創造力とチームワークの強みを最大限に高める企業風土をつくる",
+    "kind": "経営理念",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "グローバルで革新的な経営により、社会との調和ある成長をめざす",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.toyota-ej.co.jp/company/principle/",
   "pages": [
    "http://www.toyota-ej.co.jp/index_top.html",
    "http://www.toyota-ej.co.jp/company/principle/",
-   "http://www.toyota-ej.co.jp/customer-harassment-policy/"
+   "http://www.toyota-ej.co.jp/privacy-policy/"
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2013",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
    "facts": []
   }
  }

@@ -48,14 +48,47 @@
  "mvv": {
   "words": [
    {
-    "text": "地域とのつながり",
+    "text": "私たちは、地域らしさを活かした、魅力あるまちづくりを通してお客さまがいつ訪れても地域とのつながりを感じ、心はずむ空間を創",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "そして、お客さまの毎日に新たな発見のある瞬間を生み出し、彩りを添え、これからもずっと、「ここで暮らしたい」と思える地域づ",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまを原点に平和を追求し、人間を尊重し、 地域社会に貢献する。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまを原点に絶えず革新し 続けてゆきます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "一人ひとりの笑顔が咲く 未来のくらしを創造する。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.aeontown.co.jp/philosophy/",
   "pages": [
@@ -65,10 +98,18 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
    "v": "none",
    "facts": []
   }

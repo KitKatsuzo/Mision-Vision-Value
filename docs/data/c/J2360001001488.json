@@ -1,0 +1,125 @@
+{
+ "edinet": "J2360001001488",
+ "name": "株式会社トヨタレンタリース沖縄",
+ "kana": "トヨタレンタリースオキナワ",
+ "industry": "不動産業",
+ "sec": "",
+ "jcn": "2360001001488",
+ "listed": false,
+ "profile": {
+  "location": "沖縄県那覇市赤嶺２丁目１３番地の１",
+  "employees": "290",
+  "summary": "レンタカー事業\nカーリース事業\nカーシェアリング事業\n保険代理店業",
+  "url": "https://www.oki-toyota-rent.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "事業継続力強化計画認定",
+   "date": "2026-09-07",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "中小企業庁"
+  },
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "真心をもって奉仕する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社業を通じて豊かな地域社会の建設に寄与する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "沖縄にとってかけがえのない会社へ",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員一人ひとりが誇りを持って働ける職場づくり",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "社員の成長が会社の力となり",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "柔軟な発想と挑戦する姿勢",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.oki-toyota-rent.jp/corporateprofile.php",
+  "pages": [
+   "https://www.oki-toyota-rent.jp/",
+   "https://www.oki-toyota-rent.jp/corporateprofile.php"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

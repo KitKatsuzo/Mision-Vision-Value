@@ -22,6 +22,14 @@
    "category": "認定"
   },
   {
+   "title": "グッドキャリア企業アワード-表彰(大賞(厚生労働大臣表彰))",
+   "date": "2026",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "厚生労働省"
+  },
+  {
    "title": "えるぼし-認定",
    "date": "",
    "category": "",
@@ -37,17 +45,43 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "人々がいきいきと働く社会を実現する",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
+    "text": "すべての企業をウェルビーイングカンパニーにアップグレードすること",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://phoneappli.net/corp/company/policy/well-being/",
   "pages": [
    "https://phoneappli.net/corp/company/policy/well-being/",
    "https://phoneappli.net/corp/company/policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

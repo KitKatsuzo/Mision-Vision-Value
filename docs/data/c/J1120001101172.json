@@ -105,22 +105,38 @@
  "mvv": {
   "words": [
    {
-    "text": "健全な企業文化",
-    "kind": "行動指針",
-    "themes": []
+    "text": "想う心とつながる力で 中小企業とともに 未来を創る",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "加入者本位",
-    "kind": "経営理念",
-    "themes": []
+    "text": "中小企業の“安心”と“成長”に伴走する企業",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "society"
+    ]
    },
    {
-    "text": "堅実経営",
-    "kind": "経営理念",
-    "themes": []
+    "text": "チャレンジ精神と多様性を大切にし、一人ひとりが強みや個性を活かし活躍できる職場をつくります。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "加入者本位・堅実経営",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.daido-life.co.jp/company/about/vision.html",
   "pages": [
@@ -130,7 +146,53 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2007",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

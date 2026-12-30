@@ -28,17 +28,68 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "医療・介護・保健・生活・福祉の一体化",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "刀圭会ビレッジを創るために、私たちは…",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "命と生活を守ることができる",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "医食住が統合されたサービスの拠点を創り",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "次代の医療と介護と福祉を実践できる",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "恒久的な法人を目指します。",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "人間性豊かなうらやまれる社風を創り出す",
+    "kind": "ミッション",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://toukeikai.or.jp/toukeikai-group/philosophy/",
   "pages": [
    "https://toukeikai.or.jp/",
    "https://toukeikai.or.jp/toukeikai-group/philosophy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -30,25 +30,60 @@
  "mvv": {
   "words": [
    {
-    "text": "Mission：新しい発想でお客様の価値創造に貢献します。",
-    "kind": "ビジョン",
+    "text": "新しい発想でお客様の価値創造に貢献します。",
+    "kind": "ミッション",
     "themes": [
-     "challenge",
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "The Nitto Way",
-    "kind": "行動指針",
-    "themes": []
+    "text": "安全をすべてに優先します。",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
    },
    {
-    "text": "Innovation for Customers",
-    "kind": "経営理念",
-    "themes": []
+    "text": "社会や自然との調和に努め、持続可能な未来を切り拓きます。",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誠実さと謙虚さを大切に、すべての人々の多様性と権利を尊重します。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "sincere"
+    ]
+   },
+   {
+    "text": "失敗を恐れず、チャレンジし続けます。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "スピーディーに動き、チームワークでやり遂げます。",
+    "kind": "バリュー",
+    "themes": [
+     "speed",
+     "team"
+    ]
+   },
+   {
+    "text": "一人ひとりの成長がチームの成長につながると信じ、自己変革に努めます。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.nitto.co.jp/nittobs/company/philosophy.html",
   "pages": [
@@ -57,15 +92,48 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

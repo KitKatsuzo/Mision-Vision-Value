@@ -30,21 +30,22 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様満足",
+    "text": "お客様に愛され社員が恋する会社",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "sincere",
+     "care"
     ]
    },
    {
-    "text": "社員満足",
+    "text": "地域のお役に立つ会社",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://yamagata-toyopet.jp/corporate/outline",
   "pages": [
@@ -54,7 +55,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "sincere": {
@@ -73,6 +74,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

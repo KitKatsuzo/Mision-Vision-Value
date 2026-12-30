@@ -48,16 +48,53 @@
  "mvv": {
   "words": [
    {
+    "text": "私たちは研究開発型企業として、常に技術の向上を図り、独創的な製品を開発し、高品質の製品を適正に供給することにより、人々の",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "何ごとにも誠実であり、皆様から信頼されなければならない。",
     "kind": "行動指針",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "現状に満足せず、常に改善し、新たな分野・より高度な技術へチャレンジしなければならない。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "言動、過程、結果のすべてが品質であり、総合的な品質向上を図らなければならない。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "失敗を恐れず、隠してはならず、それを認め、教育し、改善させ、同じ失敗を繰り返してはならない。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自ら考え、創造し、提案し、皆と協力し、より良い会社にしていかなければならない。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "http://www.takata-seiyaku.co.jp/profile/philosophy/agenda.html",
+  "src": "http://www.takata-seiyaku.co.jp/profile/philosophy/index.html",
   "pages": [
    "http://www.takata-seiyaku.co.jp/",
    "http://www.takata-seiyaku.co.jp/profile/philosophy/index.html",
@@ -65,10 +102,22 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

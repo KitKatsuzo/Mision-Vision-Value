@@ -40,18 +40,12 @@
     "text": "人が資産の会社、一人ひとりが主役。",
     "kind": "経営理念",
     "themes": [
+     "grow",
      "diverse"
-    ]
-   },
-   {
-    "text": "人材こそが最大かつ唯一の財産である",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.ihi.co.jp/ihibs/company/philosophy/index.html",
   "pages": [
@@ -60,18 +54,18 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
    "facts": []
   },
-  "diverse": {
+  "grow": {
    "v": "none",
    "facts": []
   },
-  "grow": {
+  "diverse": {
    "v": "none",
    "facts": []
   }

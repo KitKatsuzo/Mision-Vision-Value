@@ -108,11 +108,27 @@
     "text": "私たちは”みんなと暮らすマチ”を幸せにします。",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "従業員の多様性を推進し、一人ひとりを公平に扱い、違いを受け入れて",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "誰でも自分のアイデアを声に出し、チャレンジできる企業を目指しています。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "diverse"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.lawson.co.jp/company/corporate/",
   "pages": [
@@ -122,20 +138,20 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "care": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
    "v": "match",
    "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)・ホワイト500",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    },
     {
      "kind": "cert",
      "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
@@ -150,6 +166,27 @@
      "val": "認定",
      "src": "gBizINFO（厚生労働省）",
      "at": "2009",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2025-08-01",
      "good": 1
     }
    ]

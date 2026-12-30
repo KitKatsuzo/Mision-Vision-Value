@@ -30,22 +30,29 @@
  "mvv": {
   "words": [
    {
+    "text": "夢の守り人",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "Your Integral Partner",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "team",
+     "sincere"
+    ]
    },
    {
     "text": "なくてはならない存在",
     "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "夢・感動・喜び・やすらぎの提供",
-    "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.mbm.olc.co.jp/sustainability/social/work-style/",
   "pages": [
@@ -54,7 +61,20 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -1,0 +1,137 @@
+{
+ "edinet": "J4290001037686",
+ "name": "株式会社トヨタプロダクションエンジニアリング",
+ "kana": "トヨタプロダクションエンジニアリング",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "4290001037686",
+ "listed": false,
+ "profile": {
+  "location": "福岡県宗像市アスティ１丁目６番地",
+  "employees": "700",
+  "summary": "・自動車に関するデジタルデータを基軸にした生産準備、設備開発設計、品質データ管理\n・コンピュータソフト／ハードの開発／販売／リース／レンタル／保守\n・半導体及び電子ユニットの生産準備",
+  "url": "https://www.tpec.co.jp/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "私たちは、確かな技術力でステークホルダーの皆様の笑顔をつくります",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "国内外の法およびその精神を遵守し、オ－プンでフェアな企業行動を通して、信頼される『良き企業市民』を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "『人が財産』をモットーに、社員一人ひとりの自己実現の場を提供すると共に、“安全”かつ、“明るく・楽しく・元気の良い”企業",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "Top Performance （最高のサービス）",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "People Oriented （人を大切に）",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "Excellent Partner （よきパートナーとともに）",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "Challenge Onward （挑戦・そして成長）",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "新たな価値を創造し、ワクワクする日常・心ときめく未来を共創",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.tpec.co.jp/company/policy/",
+  "pages": [
+   "https://www.tpec.co.jp/",
+   "https://www.tpec.co.jp/company/policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

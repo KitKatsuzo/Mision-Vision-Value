@@ -39,21 +39,39 @@
  "mvv": {
   "words": [
    {
+    "text": "お客様の暮らしに生涯寄り添う",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "長く愛される住宅をつくる",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様に対して「そこに住まう意味」を提供すること",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "会社の存続発展と従業員の幸福",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "care",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.polus.co.jp/recruit/graduate/first/value.html",
+  "src": "https://www.polus.co.jp/recruit/graduate/first/purpose.html",
   "pages": [
    "https://www.polus.co.jp/recruit/graduate/style/welfare.html",
    "https://www.polus.co.jp/recruit/graduate/first/purpose.html",
@@ -61,9 +79,17 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [

@@ -46,43 +46,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "価値あるものを創造することにより、よりよい環境の実現と社会への貢献を目指す。",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
-    "text": "つながる社会",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "http://www.wiseman.co.jp/",
-  "pages": [
-   "http://www.wiseman.co.jp/",
-   "https://www.wiseman.co.jp/corp/",
-   "https://www.wiseman.co.jp/corp/charter/"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "HTTP 503",
+  "v": 2
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {
-  "challenge": {
-   "v": "none",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

@@ -8,12 +8,12 @@
  "listed": false,
  "profile": {
   "location": "千葉県千葉市美浜区幕張西２丁目３番１号",
-  "employees": "145",
-  "summary": "輸入車販売\n輸入車整備",
-  "url": "https://volvo-tohoauto.com/"
+  "employees": "171",
+  "summary": "■ボルボ正規ディーラー（千葉県内7拠点・東京都内1拠点）■ボルボ認定中古車販売　■アフターセールス事業　■損害保険代理店",
+  "url": "https://www.volvo-tohoauto.com/"
  },
  "metrics": {
-  "overtime": 11.2
+  "overtime": 9.2
  },
  "certs": [
   {
@@ -57,21 +57,24 @@
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://volvo-tohoauto.com/concept/",
+  "src": "https://www.volvo-tohoauto.com/concept/",
   "pages": [
-   "https://volvo-tohoauto.com/",
-   "https://volvo-tohoauto.com/concept/",
-   "https://volvo-tohoauto.com/privacy_policy/"
+   "https://www.volvo-tohoauto.com/",
+   "https://www.volvo-tohoauto.com/concept/",
+   "https://www.volvo-tohoauto.com/privacy_policy/"
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {
   "overtime": {
-   "value": 11.2,
-   "n": 4
+   "value": 9.2,
+   "pos": 75,
+   "n": 5,
+   "top": 25,
+   "avg": 10.5
   }
  },
  "check": {
@@ -82,13 +85,13 @@
      "kind": "metric",
      "k": "月平均の残業時間",
      "item": "overtime",
-     "val": "11.2時間",
-     "avg": null,
-     "pos": null,
-     "n": 4,
+     "val": "9.2時間",
+     "avg": "10.5時間",
+     "pos": 75,
+     "n": 5,
      "src": "職場情報（gBizINFO）",
      "at": "",
-     "good": 0
+     "good": 1
     },
     {
      "kind": "cert",

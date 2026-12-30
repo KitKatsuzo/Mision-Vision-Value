@@ -30,35 +30,31 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様満足至上",
+    "text": "お客様満足至上と従業員の幸福を追求することにより会社の繁栄を図ります",
     "kind": "経営理念",
     "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "従業員の幸福",
-    "kind": "経営理念",
-    "themes": [
+     "sincere",
      "care"
     ]
    },
    {
-    "text": "会社の繁栄",
+    "text": "事業活動を通して社会に貢献します",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.rent-a-lease.com/recruit/welfare/#numeric-jp",
+  "src": "https://www.rent-a-lease.com/recruit/company/",
   "pages": [
    "https://www.rent-a-lease.com/recruit/welfare/#numeric-jp",
    "https://www.rent-a-lease.com/recruit/company/"
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "sincere": {
@@ -77,6 +73,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

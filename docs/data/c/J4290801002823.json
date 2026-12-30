@@ -1,0 +1,107 @@
+{
+ "edinet": "J4290801002823",
+ "name": "日鉄環境エネルギーサービス株式会社",
+ "kana": "ニッテツカンキョウエネルギーサービス",
+ "industry": "サービス業",
+ "sec": "",
+ "jcn": "4290801002823",
+ "listed": false,
+ "profile": {
+  "location": "福岡県北九州市戸畑区大字中原４６番地５９",
+  "employees": "1772",
+  "summary": "環境施設およびエネルギー施設の操業・維持管理の事業",
+  "url": "https://www.nses.nipponsteel.com/"
+ },
+ "metrics": {},
+ "certs": [
+  {
+   "title": "健康経営優良法人2026(大規模法人部門)",
+   "date": "2026-03-09",
+   "until": "2027-03-31",
+   "by": "日本健康会議・経済産業省",
+   "category": "認定"
+  }
+ ],
+ "kenko": {
+  "year": "2026",
+  "w500": false,
+  "list": "健康経営優良法人2026（大規模法人部門）"
+ },
+ "mvv": {
+  "words": [
+   {
+    "text": "地球のために、 未来のために",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、ごみ処理施設の 操業維持管理事業を中核として、 高度な技術力と卓越した専門性で、 お客様との信頼を築き、“地球",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "心と体の健康を保ち、安全に対する強い意識を持ち、チームの力を重んじます。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "team"
+    ]
+   },
+   {
+    "text": "ルールを守り、信頼を重んじ、技術の向上に努め、自らを磨き、次世代の人材を育成します。",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
+  "v": 2,
+  "src": "https://www.nses.nipponsteel.com/company/philosophy/",
+  "pages": [
+   "https://www.nses.nipponsteel.com/",
+   "https://www.nses.nipponsteel.com/company/philosophy/",
+   "https://www.nses.nipponsteel.com/privacy-policy/"
+  ],
+  "err": ""
+ },
+ "updated": "2026-12-30",
+ "bench": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
+}

@@ -33,11 +33,12 @@
     "text": "お客様の笑顔をつくる会社",
     "kind": "ビジョン",
     "themes": [
-     "sincere"
+     "sincere",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.chibasubaru.com/corporate/philosophy.html",
   "pages": [
@@ -46,11 +47,15 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

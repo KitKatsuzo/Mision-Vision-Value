@@ -15,6 +15,14 @@
  "metrics": {},
  "certs": [
   {
+   "title": "事業継続力強化計画認定",
+   "date": "2026-11-19",
+   "category": "",
+   "target": "",
+   "until": "",
+   "by": "中小企業庁"
+  },
+  {
    "title": "健康経営優良法人2026(大規模法人部門)",
    "date": "2026-03-09",
    "until": "2027-03-31",
@@ -52,19 +60,107 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "Access to prosperity",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Ownership 自分で考え、自分で動く",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Be Professional プロフェッショナルであれ",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "1mm Growth 向上心と改善意欲",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "Plan C 斬新でユニークな創意工夫",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "For Friends 困ったときはお互い様",
+    "kind": "バリュー",
+    "themes": [
+     "care",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.cstnet.co.jp/company/philosophy.html",
   "pages": [
    "https://www.cstnet.co.jp",
    "https://www.cstnet.co.jp/company/philosophy.html",
    "https://www.cstnet.co.jp/archi/products/ov/index.html",
    "https://www.cstnet.co.jp/archi/support/ov/index.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2025-08-01",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

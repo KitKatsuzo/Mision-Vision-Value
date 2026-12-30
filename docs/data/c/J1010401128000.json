@@ -72,17 +72,58 @@
  "mvv": {
   "words": [
    {
-    "text": "長く住みたい",
-    "kind": "バリュー",
-    "themes": []
+    "text": "私たちは、 一人 ひとりの お客さま と 新しい暮らし を 共に創り 人 と 地域 に 笑顔 と 絆 を広げていきます",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "また住みたい",
+    "text": "住まいさがし の ベストサポーター",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまのドキドキをワクワクに",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "Face to Face & Heart to Heart",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまの様々なニーズや期待に、人と心でこたえます",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域のコミュニティを大切に",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまと地域の架け橋となり、縁を大切にしていきます",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.kentaku-leasing.co.jp/company/page-3492/",
   "pages": [
@@ -92,7 +133,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }
