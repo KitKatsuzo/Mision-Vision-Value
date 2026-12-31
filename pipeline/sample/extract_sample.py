@@ -90,6 +90,9 @@ def parse_value(raw):
         return None
 
 
+DEBUG = {"headers": [], "sample_rows": []}
+
+
 def extract(data):
     """CSV ZIP から候補行を拾う。戻り値: (candidates, csv_files, total_rows)"""
     candidates = {m: [] for m in KEYWORDS}
@@ -105,7 +108,11 @@ def extract(data):
         if not lines:
             continue
         header = lines[0].split("\t")
-        idx = {h.strip(): i for i, h in enumerate(header)}
+        if len(DEBUG["headers"]) < 3:
+            DEBUG["headers"].append([h.strip() for h in header])
+            for line in lines[1:6]:
+                DEBUG["sample_rows"].append(line.split("\t")[:4])
+        idx = {h.strip().lstrip("\ufeff"): i for i, h in enumerate(header)}
 
         def col(row, *names):
             for n in names:
@@ -207,6 +214,7 @@ def main():
             "top_element_ids": element_ids.most_common(15),
             "by_industry": by_industry,
         }
+    summary["debug"] = DEBUG
     with open(os.path.join(OUT_DIR, "summary.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, ensure_ascii=False, indent=1)
     print(json.dumps(summary, ensure_ascii=False, indent=1))
