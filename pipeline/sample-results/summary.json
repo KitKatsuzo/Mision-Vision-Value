@@ -5,27 +5,72 @@
  "fetch_failure_reasons": {},
  "metrics": {
   "research_development": {
-   "present_companies": 0,
-   "present_of_sample": "0/100",
-   "present_of_downloaded": "0/100",
-   "candidate_rows_no_value_only": 0,
-   "no_candidate_companies": 100,
-   "top_element_ids": [],
+   "present_companies": 54,
+   "present_of_sample": "54/100",
+   "present_of_downloaded": "54/100",
+   "candidate_rows_no_value_only": 46,
+   "no_candidate_companies": 0,
+   "top_element_ids": [
+    [
+     "jppfs_cor:ResearchAndDevelopmentExpensesSGA",
+     114
+    ],
+    [
+     "jpcrp_cor:ResearchAndDevelopmentExpensesResearchAndDevelopmentActivities",
+     94
+    ],
+    [
+     "jpcrp_cor:ResearchAndDevelopmentExpensesIncludedInGeneralAndAdministrativeExpensesAndManufacturingCostForCurrentPeriod",
+     50
+    ],
+    [
+     "jpigp_cor:ResearchAndDevelopmentExpenditureRecognizedAsExpenseDuringPeriodIFRS",
+     6
+    ],
+    [
+     "jpigp_cor:InProcessResearchAndDevelopmentAcquisitionCostIFRS",
+     2
+    ],
+    [
+     "jpigp_cor:InProcessResearchAndDevelopmentAccumulatedAmortizationAndImpairmentLossesIFRS",
+     2
+    ],
+    [
+     "jpigp_cor:InProcessResearchAndDevelopmentIFRS",
+     2
+    ],
+    [
+     "jpcrp030000-asr_E36190-000:SalariesAndAllowancesResearchAndDevelopmentExpenses",
+     2
+    ],
+    [
+     "jpcrp030000-asr_E35542-000:ResearchAndDevelopmentExpensesGeneralAndAdministrativeExpenses",
+     2
+    ],
+    [
+     "jpcrp030000-asr_E35542-000:ResearchAndDevelopmentExpensesManufacturingCostForCurrentPeriod",
+     2
+    ],
+    [
+     "jpcrp030000-asr_E01988-000:ResearchAndDevelopmentExpensesManufacturingCostForCurrentPeriod",
+     2
+    ]
+   ],
    "by_industry": {
     "その他製品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "その他金融業": {
-     "present": 0,
+     "present": 1,
      "total": 2
     },
     "ガラス・土石製品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "ゴム製品": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "サービス業": {
@@ -33,7 +78,7 @@
      "total": 11
     },
     "パルプ・紙": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "不動産業": {
@@ -41,7 +86,7 @@
      "total": 3
     },
     "保険業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "倉庫・運輸関連": {
@@ -49,15 +94,15 @@
      "total": 2
     },
     "化学": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "医薬品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "卸売業": {
-     "present": 0,
+     "present": 2,
      "total": 6
     },
     "小売業": {
@@ -65,19 +110,19 @@
      "total": 7
     },
     "建設業": {
-     "present": 0,
+     "present": 3,
      "total": 4
     },
     "情報・通信業": {
-     "present": 0,
+     "present": 6,
      "total": 12
     },
     "機械": {
-     "present": 0,
+     "present": 4,
      "total": 5
     },
     "水産・農林業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "海運業": {
@@ -85,7 +130,7 @@
      "total": 1
     },
     "石油・石炭製品": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "空運業": {
@@ -93,11 +138,11 @@
      "total": 1
     },
     "精密機器": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "繊維製品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "証券、商品先物取引業": {
@@ -105,19 +150,19 @@
      "total": 2
     },
     "輸送用機器": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "金属製品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "鉄鋼": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "鉱業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "銀行業": {
@@ -133,271 +178,313 @@
      "total": 1
     },
     "電気機器": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "非鉄金属": {
-     "present": 0,
+     "present": 1,
      "total": 2
     },
     "食料品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     }
    }
   },
   "capital_expenditure": {
-   "present_companies": 0,
-   "present_of_sample": "0/100",
-   "present_of_downloaded": "0/100",
-   "candidate_rows_no_value_only": 0,
-   "no_candidate_companies": 100,
-   "top_element_ids": [],
+   "present_companies": 99,
+   "present_of_sample": "99/100",
+   "present_of_downloaded": "99/100",
+   "candidate_rows_no_value_only": 1,
+   "no_candidate_companies": 0,
+   "top_element_ids": [
+    [
+     "jpcrp_cor:CapitalExpendituresOverviewOfCapitalExpendituresEtc",
+     217
+    ],
+    [
+     "jppfs_cor:PurchaseOfPropertyPlantAndEquipmentInvCF",
+     170
+    ],
+    [
+     "jpigp_cor:PurchaseOfPropertyPlantAndEquipmentInvCFIFRS",
+     10
+    ],
+    [
+     "jppfs_cor:PurchaseOfPropertyPlantAndEquipmentAndIntangibleAssetsInvCF",
+     6
+    ]
+   ],
    "by_industry": {
     "その他製品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "その他金融業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "ガラス・土石製品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "ゴム製品": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "サービス業": {
-     "present": 0,
+     "present": 11,
      "total": 11
     },
     "パルプ・紙": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "不動産業": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "保険業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "倉庫・運輸関連": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "化学": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "医薬品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "卸売業": {
-     "present": 0,
+     "present": 6,
      "total": 6
     },
     "小売業": {
-     "present": 0,
+     "present": 7,
      "total": 7
     },
     "建設業": {
-     "present": 0,
+     "present": 4,
      "total": 4
     },
     "情報・通信業": {
-     "present": 0,
+     "present": 11,
      "total": 12
     },
     "機械": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "水産・農林業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "海運業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "石油・石炭製品": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "空運業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "精密機器": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "繊維製品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "証券、商品先物取引業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "輸送用機器": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "金属製品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "鉄鋼": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "鉱業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "銀行業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "陸運業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "電気・ガス業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "電気機器": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "非鉄金属": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "食料品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     }
    }
   },
   "gender_wage_gap": {
-   "present_companies": 0,
-   "present_of_sample": "0/100",
-   "present_of_downloaded": "0/100",
-   "candidate_rows_no_value_only": 0,
-   "no_candidate_companies": 100,
-   "top_element_ids": [],
+   "present_companies": 82,
+   "present_of_sample": "82/100",
+   "present_of_downloaded": "82/100",
+   "candidate_rows_no_value_only": 3,
+   "no_candidate_companies": 15,
+   "top_element_ids": [
+    [
+     "jpcrp_cor:AllEmployeesDifferencesInWagesBetweenMaleAndFemaleEmployeesMetricsOfConsolidatedSubsidiaries",
+     84
+    ],
+    [
+     "jpcrp_cor:RegularEmployeesDifferencesInWagesBetweenMaleAndFemaleEmployeesMetricsOfConsolidatedSubsidiaries",
+     82
+    ],
+    [
+     "jpcrp_cor:AllEmployeesDifferencesInWagesBetweenMaleAndFemaleEmployeesMetricsOfReportingCompany",
+     76
+    ],
+    [
+     "jpcrp_cor:RegularEmployeesDifferencesInWagesBetweenMaleAndFemaleEmployeesMetricsOfReportingCompany",
+     74
+    ],
+    [
+     "jpcrp_cor:NonRegularEmployeesDifferencesInWagesBetweenMaleAndFemaleEmployeesMetricsOfConsolidatedSubsidiaries",
+     73
+    ],
+    [
+     "jpcrp_cor:NonRegularEmployeesDifferencesInWagesBetweenMaleAndFemaleEmployeesMetricsOfReportingCompany",
+     70
+    ]
+   ],
    "by_industry": {
     "その他製品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "その他金融業": {
-     "present": 0,
+     "present": 1,
      "total": 2
     },
     "ガラス・土石製品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "ゴム製品": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "サービス業": {
-     "present": 0,
+     "present": 9,
      "total": 11
     },
     "パルプ・紙": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "不動産業": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "保険業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "倉庫・運輸関連": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "化学": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "医薬品": {
-     "present": 0,
+     "present": 1,
      "total": 2
     },
     "卸売業": {
-     "present": 0,
+     "present": 4,
      "total": 6
     },
     "小売業": {
-     "present": 0,
+     "present": 7,
      "total": 7
     },
     "建設業": {
-     "present": 0,
+     "present": 4,
      "total": 4
     },
     "情報・通信業": {
-     "present": 0,
+     "present": 9,
      "total": 12
     },
     "機械": {
-     "present": 0,
+     "present": 3,
      "total": 5
     },
     "水産・農林業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "海運業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "石油・石炭製品": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "空運業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "精密機器": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "繊維製品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "証券、商品先物取引業": {
-     "present": 0,
+     "present": 1,
      "total": 2
     },
     "輸送用機器": {
-     "present": 0,
+     "present": 1,
      "total": 2
     },
     "金属製品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "鉄鋼": {
-     "present": 0,
+     "present": 1,
      "total": 2
     },
     "鉱業": {
@@ -405,11 +492,11 @@
      "total": 1
     },
     "銀行業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "陸運業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "電気・ガス業": {
@@ -417,299 +504,393 @@
      "total": 1
     },
     "電気機器": {
-     "present": 0,
+     "present": 4,
      "total": 5
     },
     "非鉄金属": {
-     "present": 0,
+     "present": 1,
      "total": 2
     },
     "食料品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     }
    }
   },
   "net_sales": {
-   "present_companies": 0,
-   "present_of_sample": "0/100",
-   "present_of_downloaded": "0/100",
+   "present_companies": 100,
+   "present_of_sample": "100/100",
+   "present_of_downloaded": "100/100",
    "candidate_rows_no_value_only": 0,
-   "no_candidate_companies": 100,
-   "top_element_ids": [],
+   "no_candidate_companies": 0,
+   "top_element_ids": [
+    [
+     "jpcrp_cor:NetSalesSummaryOfBusinessResults",
+     763
+    ],
+    [
+     "jppfs_cor:NetSales",
+     640
+    ],
+    [
+     "jpcrp_cor:RevenuesFromExternalCustomers",
+     636
+    ],
+    [
+     "jpcrp_cor:TransactionsWithOtherSegments",
+     276
+    ],
+    [
+     "jpcrp_cor:OperatingRevenue1SummaryOfBusinessResults",
+     105
+    ],
+    [
+     "jppfs_cor:OperatingRevenue1",
+     58
+    ],
+    [
+     "jpigp_cor:RevenueIFRS",
+     37
+    ],
+    [
+     "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults",
+     17
+    ],
+    [
+     "jpcrp_cor:OrdinaryIncomeSummaryOfBusinessResults",
+     15
+    ],
+    [
+     "jpigp_cor:IntersegmentRevenueIFRS",
+     14
+    ],
+    [
+     "jppfs_cor:RevenueFromContractsWithCustomers",
+     14
+    ],
+    [
+     "jpcrp030000-asr_E00183-000:NetSalesOfCompletedConstructionContractsSummaryOfBusinessResults",
+     10
+    ],
+    [
+     "jppfs_cor:NetSalesOfCompletedConstructionContractsCNS",
+     6
+    ],
+    [
+     "jppfs_cor:FinancialRevenueORSEC",
+     6
+    ],
+    [
+     "jppfs_cor:NetSalesOfMerchandiseAndFinishedGoodsRevOA",
+     4
+    ]
+   ],
    "by_industry": {
     "その他製品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "その他金融業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "ガラス・土石製品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "ゴム製品": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "サービス業": {
-     "present": 0,
+     "present": 11,
      "total": 11
     },
     "パルプ・紙": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "不動産業": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "保険業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "倉庫・運輸関連": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "化学": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "医薬品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "卸売業": {
-     "present": 0,
+     "present": 6,
      "total": 6
     },
     "小売業": {
-     "present": 0,
+     "present": 7,
      "total": 7
     },
     "建設業": {
-     "present": 0,
+     "present": 4,
      "total": 4
     },
     "情報・通信業": {
-     "present": 0,
+     "present": 12,
      "total": 12
     },
     "機械": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "水産・農林業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "海運業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "石油・石炭製品": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "空運業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "精密機器": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "繊維製品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "証券、商品先物取引業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "輸送用機器": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "金属製品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "鉄鋼": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "鉱業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "銀行業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "陸運業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "電気・ガス業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "電気機器": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "非鉄金属": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "食料品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     }
    }
   },
   "operating_income": {
-   "present_companies": 0,
-   "present_of_sample": "0/100",
-   "present_of_downloaded": "0/100",
+   "present_companies": 99,
+   "present_of_sample": "99/100",
+   "present_of_downloaded": "99/100",
    "candidate_rows_no_value_only": 0,
-   "no_candidate_companies": 100,
-   "top_element_ids": [],
+   "no_candidate_companies": 1,
+   "top_element_ids": [
+    [
+     "jppfs_cor:OperatingIncome",
+     1139
+    ],
+    [
+     "jppfs_cor:NonOperatingIncome",
+     354
+    ],
+    [
+     "jpigp_cor:OperatingProfitLossIFRS",
+     34
+    ],
+    [
+     "jpigp_cor:OtherOperatingIncomeIFRS",
+     4
+    ],
+    [
+     "jppfs_cor:OperatingIncomeRailroadOERWY",
+     2
+    ],
+    [
+     "jppfs_cor:OperatingIncomeAutomobileRWY",
+     2
+    ],
+    [
+     "jppfs_cor:OperatingIncomeRealEstateRWY",
+     2
+    ],
+    [
+     "jpcrp030000-asr_E02030-000:NonOperatingIncomeAndExtraordinaryGainOpeCF",
+     2
+    ]
+   ],
    "by_industry": {
     "その他製品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "その他金融業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "ガラス・土石製品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "ゴム製品": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "サービス業": {
-     "present": 0,
+     "present": 11,
      "total": 11
     },
     "パルプ・紙": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "不動産業": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "保険業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "倉庫・運輸関連": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "化学": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "医薬品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "卸売業": {
-     "present": 0,
+     "present": 6,
      "total": 6
     },
     "小売業": {
-     "present": 0,
+     "present": 7,
      "total": 7
     },
     "建設業": {
-     "present": 0,
+     "present": 4,
      "total": 4
     },
     "情報・通信業": {
-     "present": 0,
+     "present": 12,
      "total": 12
     },
     "機械": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "水産・農林業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "海運業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "石油・石炭製品": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "空運業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "精密機器": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "繊維製品": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "証券、商品先物取引業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "輸送用機器": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "金属製品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     },
     "鉄鋼": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "鉱業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "銀行業": {
-     "present": 0,
+     "present": 1,
      "total": 2
     },
     "陸運業": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "電気・ガス業": {
-     "present": 0,
+     "present": 1,
      "total": 1
     },
     "電気機器": {
-     "present": 0,
+     "present": 5,
      "total": 5
     },
     "非鉄金属": {
-     "present": 0,
+     "present": 2,
      "total": 2
     },
     "食料品": {
-     "present": 0,
+     "present": 3,
      "total": 3
     }
    }
