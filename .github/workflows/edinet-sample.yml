@@ -1,0 +1,35 @@
+name: edinet-sample
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'pipeline/sample/**'
+
+permissions:
+  contents: write
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Extract EDINET sample
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+        run: python pipeline/sample/extract_sample.py
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: edinet-sample-results
+          path: pipeline/sample-results/
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pipeline/sample-results/
+          git diff --cached --quiet || git commit -m "EDINET 100社サンプル結果 [skip ci]"
+          git push
