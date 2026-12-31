@@ -112,13 +112,14 @@ def extract(data):
             DEBUG["headers"].append([h.strip() for h in header])
             for line in lines[1:6]:
                 DEBUG["sample_rows"].append(line.split("\t")[:4])
-        idx = {h.strip().lstrip("\ufeff"): i for i, h in enumerate(header)}
+        idx = {h.strip().strip('"').lstrip("\ufeff"): i
+               for i, h in enumerate(header)}
 
         def col(row, *names):
             for n in names:
                 i = idx.get(n)
                 if i is not None and i < len(row):
-                    return row[i].strip()
+                    return row[i].strip().strip('"')
             return ""
 
         for line in lines[1:]:
