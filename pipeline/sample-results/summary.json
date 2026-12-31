@@ -1,0 +1,718 @@
+{
+ "sample_size": 100,
+ "downloaded": 100,
+ "fetch_failed": 0,
+ "fetch_failure_reasons": {},
+ "metrics": {
+  "research_development": {
+   "present_companies": 0,
+   "present_of_sample": "0/100",
+   "present_of_downloaded": "0/100",
+   "candidate_rows_no_value_only": 0,
+   "no_candidate_companies": 100,
+   "top_element_ids": [],
+   "by_industry": {
+    "その他製品": {
+     "present": 0,
+     "total": 3
+    },
+    "その他金融業": {
+     "present": 0,
+     "total": 2
+    },
+    "ガラス・土石製品": {
+     "present": 0,
+     "total": 2
+    },
+    "ゴム製品": {
+     "present": 0,
+     "total": 1
+    },
+    "サービス業": {
+     "present": 0,
+     "total": 11
+    },
+    "パルプ・紙": {
+     "present": 0,
+     "total": 1
+    },
+    "不動産業": {
+     "present": 0,
+     "total": 3
+    },
+    "保険業": {
+     "present": 0,
+     "total": 1
+    },
+    "倉庫・運輸関連": {
+     "present": 0,
+     "total": 2
+    },
+    "化学": {
+     "present": 0,
+     "total": 5
+    },
+    "医薬品": {
+     "present": 0,
+     "total": 2
+    },
+    "卸売業": {
+     "present": 0,
+     "total": 6
+    },
+    "小売業": {
+     "present": 0,
+     "total": 7
+    },
+    "建設業": {
+     "present": 0,
+     "total": 4
+    },
+    "情報・通信業": {
+     "present": 0,
+     "total": 12
+    },
+    "機械": {
+     "present": 0,
+     "total": 5
+    },
+    "水産・農林業": {
+     "present": 0,
+     "total": 1
+    },
+    "海運業": {
+     "present": 0,
+     "total": 1
+    },
+    "石油・石炭製品": {
+     "present": 0,
+     "total": 1
+    },
+    "空運業": {
+     "present": 0,
+     "total": 1
+    },
+    "精密機器": {
+     "present": 0,
+     "total": 2
+    },
+    "繊維製品": {
+     "present": 0,
+     "total": 2
+    },
+    "証券、商品先物取引業": {
+     "present": 0,
+     "total": 2
+    },
+    "輸送用機器": {
+     "present": 0,
+     "total": 2
+    },
+    "金属製品": {
+     "present": 0,
+     "total": 3
+    },
+    "鉄鋼": {
+     "present": 0,
+     "total": 2
+    },
+    "鉱業": {
+     "present": 0,
+     "total": 1
+    },
+    "銀行業": {
+     "present": 0,
+     "total": 2
+    },
+    "陸運業": {
+     "present": 0,
+     "total": 2
+    },
+    "電気・ガス業": {
+     "present": 0,
+     "total": 1
+    },
+    "電気機器": {
+     "present": 0,
+     "total": 5
+    },
+    "非鉄金属": {
+     "present": 0,
+     "total": 2
+    },
+    "食料品": {
+     "present": 0,
+     "total": 3
+    }
+   }
+  },
+  "capital_expenditure": {
+   "present_companies": 0,
+   "present_of_sample": "0/100",
+   "present_of_downloaded": "0/100",
+   "candidate_rows_no_value_only": 0,
+   "no_candidate_companies": 100,
+   "top_element_ids": [],
+   "by_industry": {
+    "その他製品": {
+     "present": 0,
+     "total": 3
+    },
+    "その他金融業": {
+     "present": 0,
+     "total": 2
+    },
+    "ガラス・土石製品": {
+     "present": 0,
+     "total": 2
+    },
+    "ゴム製品": {
+     "present": 0,
+     "total": 1
+    },
+    "サービス業": {
+     "present": 0,
+     "total": 11
+    },
+    "パルプ・紙": {
+     "present": 0,
+     "total": 1
+    },
+    "不動産業": {
+     "present": 0,
+     "total": 3
+    },
+    "保険業": {
+     "present": 0,
+     "total": 1
+    },
+    "倉庫・運輸関連": {
+     "present": 0,
+     "total": 2
+    },
+    "化学": {
+     "present": 0,
+     "total": 5
+    },
+    "医薬品": {
+     "present": 0,
+     "total": 2
+    },
+    "卸売業": {
+     "present": 0,
+     "total": 6
+    },
+    "小売業": {
+     "present": 0,
+     "total": 7
+    },
+    "建設業": {
+     "present": 0,
+     "total": 4
+    },
+    "情報・通信業": {
+     "present": 0,
+     "total": 12
+    },
+    "機械": {
+     "present": 0,
+     "total": 5
+    },
+    "水産・農林業": {
+     "present": 0,
+     "total": 1
+    },
+    "海運業": {
+     "present": 0,
+     "total": 1
+    },
+    "石油・石炭製品": {
+     "present": 0,
+     "total": 1
+    },
+    "空運業": {
+     "present": 0,
+     "total": 1
+    },
+    "精密機器": {
+     "present": 0,
+     "total": 2
+    },
+    "繊維製品": {
+     "present": 0,
+     "total": 2
+    },
+    "証券、商品先物取引業": {
+     "present": 0,
+     "total": 2
+    },
+    "輸送用機器": {
+     "present": 0,
+     "total": 2
+    },
+    "金属製品": {
+     "present": 0,
+     "total": 3
+    },
+    "鉄鋼": {
+     "present": 0,
+     "total": 2
+    },
+    "鉱業": {
+     "present": 0,
+     "total": 1
+    },
+    "銀行業": {
+     "present": 0,
+     "total": 2
+    },
+    "陸運業": {
+     "present": 0,
+     "total": 2
+    },
+    "電気・ガス業": {
+     "present": 0,
+     "total": 1
+    },
+    "電気機器": {
+     "present": 0,
+     "total": 5
+    },
+    "非鉄金属": {
+     "present": 0,
+     "total": 2
+    },
+    "食料品": {
+     "present": 0,
+     "total": 3
+    }
+   }
+  },
+  "gender_wage_gap": {
+   "present_companies": 0,
+   "present_of_sample": "0/100",
+   "present_of_downloaded": "0/100",
+   "candidate_rows_no_value_only": 0,
+   "no_candidate_companies": 100,
+   "top_element_ids": [],
+   "by_industry": {
+    "その他製品": {
+     "present": 0,
+     "total": 3
+    },
+    "その他金融業": {
+     "present": 0,
+     "total": 2
+    },
+    "ガラス・土石製品": {
+     "present": 0,
+     "total": 2
+    },
+    "ゴム製品": {
+     "present": 0,
+     "total": 1
+    },
+    "サービス業": {
+     "present": 0,
+     "total": 11
+    },
+    "パルプ・紙": {
+     "present": 0,
+     "total": 1
+    },
+    "不動産業": {
+     "present": 0,
+     "total": 3
+    },
+    "保険業": {
+     "present": 0,
+     "total": 1
+    },
+    "倉庫・運輸関連": {
+     "present": 0,
+     "total": 2
+    },
+    "化学": {
+     "present": 0,
+     "total": 5
+    },
+    "医薬品": {
+     "present": 0,
+     "total": 2
+    },
+    "卸売業": {
+     "present": 0,
+     "total": 6
+    },
+    "小売業": {
+     "present": 0,
+     "total": 7
+    },
+    "建設業": {
+     "present": 0,
+     "total": 4
+    },
+    "情報・通信業": {
+     "present": 0,
+     "total": 12
+    },
+    "機械": {
+     "present": 0,
+     "total": 5
+    },
+    "水産・農林業": {
+     "present": 0,
+     "total": 1
+    },
+    "海運業": {
+     "present": 0,
+     "total": 1
+    },
+    "石油・石炭製品": {
+     "present": 0,
+     "total": 1
+    },
+    "空運業": {
+     "present": 0,
+     "total": 1
+    },
+    "精密機器": {
+     "present": 0,
+     "total": 2
+    },
+    "繊維製品": {
+     "present": 0,
+     "total": 2
+    },
+    "証券、商品先物取引業": {
+     "present": 0,
+     "total": 2
+    },
+    "輸送用機器": {
+     "present": 0,
+     "total": 2
+    },
+    "金属製品": {
+     "present": 0,
+     "total": 3
+    },
+    "鉄鋼": {
+     "present": 0,
+     "total": 2
+    },
+    "鉱業": {
+     "present": 0,
+     "total": 1
+    },
+    "銀行業": {
+     "present": 0,
+     "total": 2
+    },
+    "陸運業": {
+     "present": 0,
+     "total": 2
+    },
+    "電気・ガス業": {
+     "present": 0,
+     "total": 1
+    },
+    "電気機器": {
+     "present": 0,
+     "total": 5
+    },
+    "非鉄金属": {
+     "present": 0,
+     "total": 2
+    },
+    "食料品": {
+     "present": 0,
+     "total": 3
+    }
+   }
+  },
+  "net_sales": {
+   "present_companies": 0,
+   "present_of_sample": "0/100",
+   "present_of_downloaded": "0/100",
+   "candidate_rows_no_value_only": 0,
+   "no_candidate_companies": 100,
+   "top_element_ids": [],
+   "by_industry": {
+    "その他製品": {
+     "present": 0,
+     "total": 3
+    },
+    "その他金融業": {
+     "present": 0,
+     "total": 2
+    },
+    "ガラス・土石製品": {
+     "present": 0,
+     "total": 2
+    },
+    "ゴム製品": {
+     "present": 0,
+     "total": 1
+    },
+    "サービス業": {
+     "present": 0,
+     "total": 11
+    },
+    "パルプ・紙": {
+     "present": 0,
+     "total": 1
+    },
+    "不動産業": {
+     "present": 0,
+     "total": 3
+    },
+    "保険業": {
+     "present": 0,
+     "total": 1
+    },
+    "倉庫・運輸関連": {
+     "present": 0,
+     "total": 2
+    },
+    "化学": {
+     "present": 0,
+     "total": 5
+    },
+    "医薬品": {
+     "present": 0,
+     "total": 2
+    },
+    "卸売業": {
+     "present": 0,
+     "total": 6
+    },
+    "小売業": {
+     "present": 0,
+     "total": 7
+    },
+    "建設業": {
+     "present": 0,
+     "total": 4
+    },
+    "情報・通信業": {
+     "present": 0,
+     "total": 12
+    },
+    "機械": {
+     "present": 0,
+     "total": 5
+    },
+    "水産・農林業": {
+     "present": 0,
+     "total": 1
+    },
+    "海運業": {
+     "present": 0,
+     "total": 1
+    },
+    "石油・石炭製品": {
+     "present": 0,
+     "total": 1
+    },
+    "空運業": {
+     "present": 0,
+     "total": 1
+    },
+    "精密機器": {
+     "present": 0,
+     "total": 2
+    },
+    "繊維製品": {
+     "present": 0,
+     "total": 2
+    },
+    "証券、商品先物取引業": {
+     "present": 0,
+     "total": 2
+    },
+    "輸送用機器": {
+     "present": 0,
+     "total": 2
+    },
+    "金属製品": {
+     "present": 0,
+     "total": 3
+    },
+    "鉄鋼": {
+     "present": 0,
+     "total": 2
+    },
+    "鉱業": {
+     "present": 0,
+     "total": 1
+    },
+    "銀行業": {
+     "present": 0,
+     "total": 2
+    },
+    "陸運業": {
+     "present": 0,
+     "total": 2
+    },
+    "電気・ガス業": {
+     "present": 0,
+     "total": 1
+    },
+    "電気機器": {
+     "present": 0,
+     "total": 5
+    },
+    "非鉄金属": {
+     "present": 0,
+     "total": 2
+    },
+    "食料品": {
+     "present": 0,
+     "total": 3
+    }
+   }
+  },
+  "operating_income": {
+   "present_companies": 0,
+   "present_of_sample": "0/100",
+   "present_of_downloaded": "0/100",
+   "candidate_rows_no_value_only": 0,
+   "no_candidate_companies": 100,
+   "top_element_ids": [],
+   "by_industry": {
+    "その他製品": {
+     "present": 0,
+     "total": 3
+    },
+    "その他金融業": {
+     "present": 0,
+     "total": 2
+    },
+    "ガラス・土石製品": {
+     "present": 0,
+     "total": 2
+    },
+    "ゴム製品": {
+     "present": 0,
+     "total": 1
+    },
+    "サービス業": {
+     "present": 0,
+     "total": 11
+    },
+    "パルプ・紙": {
+     "present": 0,
+     "total": 1
+    },
+    "不動産業": {
+     "present": 0,
+     "total": 3
+    },
+    "保険業": {
+     "present": 0,
+     "total": 1
+    },
+    "倉庫・運輸関連": {
+     "present": 0,
+     "total": 2
+    },
+    "化学": {
+     "present": 0,
+     "total": 5
+    },
+    "医薬品": {
+     "present": 0,
+     "total": 2
+    },
+    "卸売業": {
+     "present": 0,
+     "total": 6
+    },
+    "小売業": {
+     "present": 0,
+     "total": 7
+    },
+    "建設業": {
+     "present": 0,
+     "total": 4
+    },
+    "情報・通信業": {
+     "present": 0,
+     "total": 12
+    },
+    "機械": {
+     "present": 0,
+     "total": 5
+    },
+    "水産・農林業": {
+     "present": 0,
+     "total": 1
+    },
+    "海運業": {
+     "present": 0,
+     "total": 1
+    },
+    "石油・石炭製品": {
+     "present": 0,
+     "total": 1
+    },
+    "空運業": {
+     "present": 0,
+     "total": 1
+    },
+    "精密機器": {
+     "present": 0,
+     "total": 2
+    },
+    "繊維製品": {
+     "present": 0,
+     "total": 2
+    },
+    "証券、商品先物取引業": {
+     "present": 0,
+     "total": 2
+    },
+    "輸送用機器": {
+     "present": 0,
+     "total": 2
+    },
+    "金属製品": {
+     "present": 0,
+     "total": 3
+    },
+    "鉄鋼": {
+     "present": 0,
+     "total": 2
+    },
+    "鉱業": {
+     "present": 0,
+     "total": 1
+    },
+    "銀行業": {
+     "present": 0,
+     "total": 2
+    },
+    "陸運業": {
+     "present": 0,
+     "total": 2
+    },
+    "電気・ガス業": {
+     "present": 0,
+     "total": 1
+    },
+    "電気機器": {
+     "present": 0,
+     "total": 5
+    },
+    "非鉄金属": {
+     "present": 0,
+     "total": 2
+    },
+    "食料品": {
+     "present": 0,
+     "total": 3
+    }
+   }
+  }
+ }
+}
