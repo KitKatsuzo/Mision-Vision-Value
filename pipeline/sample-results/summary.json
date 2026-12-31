@@ -714,5 +714,134 @@
     }
    }
   }
+ },
+ "debug": {
+  "headers": [
+   [
+    "\"要素ID\"",
+    "\"項目名\"",
+    "\"コンテキストID\"",
+    "\"相対年度\"",
+    "\"連結・個別\"",
+    "\"期間・時点\"",
+    "\"ユニットID\"",
+    "\"単位\"",
+    "\"値\""
+   ],
+   [
+    "\"要素ID\"",
+    "\"項目名\"",
+    "\"コンテキストID\"",
+    "\"相対年度\"",
+    "\"連結・個別\"",
+    "\"期間・時点\"",
+    "\"ユニットID\"",
+    "\"単位\"",
+    "\"値\""
+   ],
+   [
+    "\"要素ID\"",
+    "\"項目名\"",
+    "\"コンテキストID\"",
+    "\"相対年度\"",
+    "\"連結・個別\"",
+    "\"期間・時点\"",
+    "\"ユニットID\"",
+    "\"単位\"",
+    "\"値\""
+   ]
+  ],
+  "sample_rows": [
+   [
+    "\"jpcrp_cor:IndependentAuditorsReportNonConsolidatedTextBlock\"",
+    "\"独立監査人の報告書、個別 [テキストブロック]\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ],
+   [
+    "\"jpcrp_cor:AuditFirm1NonConsolidated\"",
+    "\"監査法人１、個別\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ],
+   [
+    "\"jpcrp_cor:CPA1AuditFirm1NonConsolidated\"",
+    "\"公認会計士１、監査法人１、個別\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ],
+   [
+    "\"jpcrp_cor:CPA2AuditFirm1NonConsolidated\"",
+    "\"公認会計士２、監査法人１、個別\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ],
+   [
+    "\"jpcrp_cor:AuditOpinionNonConsolidatedTextBlock\"",
+    "\"監査意見、個別 [テキストブロック]\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ],
+   [
+    "\"jpdei_cor:NumberOfSubmissionDEI\"",
+    "\"提出回数、DEI\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ],
+   [
+    "\"jpcrp_cor:NetSalesSummaryOfBusinessResults\"",
+    "\"売上高、経営指標等\"",
+    "\"Prior4YearDuration_NonConsolidatedMember\"",
+    "\"四期前\""
+   ],
+   [
+    "\"jpcrp_cor:NetSalesSummaryOfBusinessResults\"",
+    "\"売上高、経営指標等\"",
+    "\"Prior3YearDuration_NonConsolidatedMember\"",
+    "\"三期前\""
+   ],
+   [
+    "\"jpcrp_cor:NetSalesSummaryOfBusinessResults\"",
+    "\"売上高、経営指標等\"",
+    "\"Prior2YearDuration_NonConsolidatedMember\"",
+    "\"前々期\""
+   ],
+   [
+    "\"jpcrp_cor:NetSalesSummaryOfBusinessResults\"",
+    "\"売上高、経営指標等\"",
+    "\"Prior1YearDuration_NonConsolidatedMember\"",
+    "\"前期\""
+   ],
+   [
+    "\"jpcrp_cor:IndependentAuditorsReportConsolidatedTextBlock\"",
+    "\"独立監査人の報告書、連結 [テキストブロック]\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ],
+   [
+    "\"jpcrp_cor:AuditFirm1Consolidated\"",
+    "\"監査法人１、連結\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ],
+   [
+    "\"jpcrp_cor:CPA1AuditFirm1Consolidated\"",
+    "\"公認会計士１、監査法人１、連結\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ],
+   [
+    "\"jpcrp_cor:CPA2AuditFirm1Consolidated\"",
+    "\"公認会計士２、監査法人１、連結\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ],
+   [
+    "\"jpcrp_cor:KeyAuditMattersConsolidatedTextBlock\"",
+    "\"監査上の主要な検討事項、連結 [テキストブロック]\"",
+    "\"FilingDateInstant\"",
+    "\"提出日時点\""
+   ]
+  ]
  }
 }
