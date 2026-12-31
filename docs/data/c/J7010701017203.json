@@ -30,45 +30,63 @@
  "mvv": {
   "words": [
    {
-    "text": "クルマとの未来",
-    "kind": "ミッション",
+    "text": "自動車とともに",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "人の未来",
+    "text": "多様な価値観と挑戦が交わり、誰もが自分らしく前へ進める未来へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "私たちは、人と企業の“らしさ”が走り出す瞬間をつくり続ける。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "私たちは、クルマを軸に、人と企業の”次の一歩”を支える。",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "challenge"
     ]
+   },
+   {
+    "text": "希望のハンドルを、すべての手に。",
+    "kind": "ミッション",
+    "themes": []
    },
    {
     "text": "クルマの乗り方、変える。時代、変える、ジョイカル。",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "らしさとは、その人や企業の内にある真なる想い･",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "つくるのは、二つの未来。",
-    "kind": "ミッション",
+    "kind": "その他",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
-    "text": "掲げたのは、”らしさ”が走り出す社会へ。",
-    "kind": "バリュー",
+    "text": "全ての社員の健康を最優先に考え、働く環境の維持・向上に注力します。",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "care"
+    ]
+   },
+   {
+    "text": "社員、家族、パートナーの心身の健康と笑顔を大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://joycal.co.jp/vision/",
   "pages": [
@@ -77,12 +95,33 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
   }
  }
 }

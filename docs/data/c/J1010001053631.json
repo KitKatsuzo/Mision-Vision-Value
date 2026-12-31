@@ -38,12 +38,21 @@
  "mvv": {
   "words": [
    {
-    "text": "よく眠り、よく生きる",
+    "text": "よい睡眠を追求し、革新し続けることが使命",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "よく眠り、よく生きる",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.nishikawa1566.com/company/philosophy/",
   "pages": [
@@ -53,7 +62,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

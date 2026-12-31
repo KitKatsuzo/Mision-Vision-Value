@@ -28,18 +28,45 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "社員、お客様、そしてビジネスパートナー様と共に未来を繋ぎ、 共に喜び合える、そんな社会を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.ios-net.co.jp",
   "pages": [
    "https://www.ios-net.co.jp",
    "https://www.ios-net.co.jp/credo",
    "https://www.ios-net.co.jp/credo/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

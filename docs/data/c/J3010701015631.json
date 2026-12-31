@@ -37,17 +37,86 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "エネルギーの安定供給",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安全の確保と地球環境の保全",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ステークホルダーとの共存共栄",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "活力に満ちた働きがいのある職場",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "安全操業および環境保全",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会貢献",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.foc.co.jp/ja/corporate/philosophy.html",
   "pages": [
    "https://www.foc.co.jp/",
    "https://www.foc.co.jp/ja/corporate/philosophy.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

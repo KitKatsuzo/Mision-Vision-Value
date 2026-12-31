@@ -71,14 +71,43 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様満足",
+    "text": "己の利を計らんと欲せば 己の利を後とし、 これを犠牲として まず相手の利を計れ。",
     "kind": "経営理念",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "お客様満足を追求します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会に「なくてはならない企業」を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "未来のConstructionをつくる プラットフォーム・カンパニー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "多様な個性が集い、共創の精神でつながる",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.tobishima.co.jp/company/philosophy.html",
   "pages": [
@@ -88,10 +117,44 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-09-01",
+     "good": 1
+    }
+   ]
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
    "v": "hard",
    "facts": []
   }

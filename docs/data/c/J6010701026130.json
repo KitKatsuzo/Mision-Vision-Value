@@ -28,18 +28,42 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "くらしのそばに私たちの器を",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "誇り・成長・感謝",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.tokan.co.jp/",
   "pages": [
    "https://www.tokan.co.jp/",
    "https://www.tokan.co.jp/sitepolicy/",
    "https://www.tokan.co.jp/privacypolicy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -28,18 +28,31 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "地域・社会の発展を支える",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.ohmitetudo.co.jp/",
   "pages": [
    "http://www.ohmitetudo.co.jp/",
    "http://www.ohmitetudo.co.jp/policy/",
    "http://www.ohmitetudo.co.jp/privacypolicy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-27",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -39,12 +39,64 @@
  "mvv": {
   "words": [
    {
-    "text": "NTT DATAグループがより一層発展し続けるためには、経営者",
+    "text": "Accelerate client success and positively impact society thro",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "情報技術で、新しい「しくみ」や「価値」を創造し、より豊かで調和のとれた社会の実現に貢献する。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Respect every voice.",
     "kind": "バリュー",
-    "themes": []
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "すべての声に新しい価値を生み出す力がある。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "Think big. Be bold.",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自ら「こうありたい」という未来を描き、困難を恐れず挑戦する。",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "Be the place where people grow.",
+    "kind": "その他",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "情報技術で新しい「しくみ」や「価値」を創造し、より豊かで調和のとれた社会の実現に貢献します。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.nttdata-kansai.co.jp/company/business.aspx",
   "pages": [
@@ -53,7 +105,37 @@
   ],
   "err": ""
  },
- "updated": "2026-12-27",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2011",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

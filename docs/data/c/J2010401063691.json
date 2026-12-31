@@ -70,30 +70,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "お客さま本位",
-    "kind": "バリュー",
-    "themes": [
-     "sincere"
-    ]
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "https://www.tdf-life.co.jp/company/",
-  "pages": [
-   "https://www.tdf-life.co.jp/",
-   "https://www.tdf-life.co.jp/company/"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "The read operation timed out",
+  "v": 2
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

@@ -61,9 +61,45 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "モビリティ社会づくりへの貢献",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域・社会との調和",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "豊かで持続可能な循環型社会への移行",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な人材が幸せに働ける職場づくり",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "安全と健康はすべての基本",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.aisin-fukui.co.jp/sustainability/satisfied.php",
   "pages": [
@@ -73,7 +109,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "grow": {
@@ -104,6 +140,31 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
   }
  }
 }

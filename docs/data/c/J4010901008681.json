@@ -54,18 +54,89 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "コミュニティーの枠を超えて、 もっとソーシャルに。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会課題を解決する “ソーシャルカンパニー” です。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "あたりまえの毎日の先にある、 豊かな未来をつくります。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "未来価値の追求により、 良質な社会的ストックの形成に 貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、安心安全で快適な “あたりまえの毎日” を、 より豊かにする未来社会を実現します。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会を支え、 業界の変革をリードする会社へ",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "事業の根幹をなす人材の価値を最大化し、 社会に欠かせないソーシャル・プロフェッショナルを 育成します。",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.tokyu-com.co.jp/aboutus/philosophy/",
   "pages": [
    "https://www.tokyu-com.co.jp/",
    "https://www.tokyu-com.co.jp/aboutus/philosophy/",
    "https://www.tokyu-com.co.jp/utility/sitepolicy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

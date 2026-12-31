@@ -46,18 +46,142 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "ASPINAは、世界中の人々の希望と快適をカタチにし、持続可能な社会の実現に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ASPINAは、最も大切な「ASPINAメンバー」が生きがいを感じ、自ら考え行動できる「場」であり続けます",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "未知の未来に踏み出し、進化を続けます",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界の人々の力をつなぎ、熱意と共に未来を動かします",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "team"
+    ]
+   },
+   {
+    "text": "一人ひとりが自らを表現し、主体的に活動します",
+    "kind": "その他",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "多様な価値観と全社視点のもと、チームで力を発揮しましょう",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "誠実な行動と公正な判断で、信頼を高めましょう",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://jp.aspina-group.com/ja/about-us/philosophy/",
   "pages": [
    "https://jp.aspina-group.com/ja/",
    "https://jp.aspina-group.com/ja/about-us/philosophy/",
    "https://jp.aspina-group.com/ja/site-policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2008",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2008",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

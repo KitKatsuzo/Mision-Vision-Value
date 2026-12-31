@@ -28,31 +28,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "人・社会を明るく元気にし続ける",
-    "kind": "ミッション",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "https://www.brigh-e.co.jp/company/mission",
-  "pages": [
-   "https://www.brigh-e.co.jp/",
-   "https://www.brigh-e.co.jp/company/mission",
-   "https://www.brigh-e.co.jp/policy"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "<urlopen error timed out>",
+  "v": 2
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

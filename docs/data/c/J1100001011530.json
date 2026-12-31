@@ -57,6 +57,13 @@
  "mvv": {
   "words": [
    {
+    "text": "私たちの経営ミッションはお客様の価値を創造することです。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "世界の日精 プラスチックをとおして人間社会を豊かにする",
     "kind": "経営理念",
     "themes": [
@@ -65,13 +72,27 @@
    },
    {
     "text": "環境経営",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "持続可能性",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "真のグローバル化",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.nisseijushi.co.jp/company/vision/",
   "pages": [
@@ -81,10 +102,18 @@
   ],
   "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
    "v": "none",
    "facts": []
   }

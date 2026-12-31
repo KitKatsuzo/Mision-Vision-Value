@@ -81,21 +81,43 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちは、 世界の変化とともにある。",
+    "text": "Challenging Tomorrow’s Changes",
     "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "変わっていく。挑んでいく。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、 世界の変化とともにある。",
+    "kind": "ミッション",
     "themes": [
      "team"
     ]
    },
    {
     "text": "技を磨き、 どんな困難にも挑戦していく。",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "地球と社会とすべての人々の 良い未来に、 テクノロジーで貢献するために。",
+    "kind": "パーパス",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.ctc-g.co.jp/company/philosophy/",
   "pages": [
@@ -104,14 +126,22 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []
   },
-  "challenge": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

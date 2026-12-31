@@ -28,17 +28,50 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "お客さまの豊かな食生活の実現を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "法令を遵守し、社会的責任と公共的使命を果たします。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地域社会の発展を願い、お客さまとのコミュニケーションを大切にする地域に密着した企業を目指しています。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.marukyo-web.co.jp/officer/",
   "pages": [
    "http://www.marukyo-web.co.jp",
    "https://www.marukyo-web.co.jp/officer/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

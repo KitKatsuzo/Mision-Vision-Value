@@ -63,12 +63,66 @@
  "mvv": {
   "words": [
    {
-    "text": "倫理遵法",
+    "text": "飽くなき探求心と驚きの技術で、未来の価値を創造する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "BE BOLD 挑戦 ― 現状を問う。素早く試し、失敗も財産に変える。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge",
+     "speed"
+    ]
+   },
+   {
+    "text": "CO-CREATE 共創 ― 異見を歓迎し、知恵を結集して解を導く。",
+    "kind": "行動指針",
+    "themes": [
+     "team",
+     "diverse"
+    ]
+   },
+   {
+    "text": "WITH INTEGRITY 誠実 ― いかなるときも誠実さを貫く。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "まごころと、すぐれた技術力のもとに、環境に配慮した事業を通じて、持続可能な、いきいきとした、ゆとりある社会の実現に貢献す",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "倫理遵法・安全第一 全ての企業活動において法令・規範を遵守し、誠意を持って行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "顧客満足 一流の技術、工事、サービス、最適なソリューション、DX推進、そしてお客様目線の品質を通じて、CS（顧客満足）の",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "技術向上 システム構築、施工、修理・保守に関する技術の向上と人材教育に努め、総合力を発揮します。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.melsc.co.jp/company/philosophy/",
   "pages": [
@@ -78,7 +132,54 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-06-01",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2023",
+     "good": 1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -30,17 +30,60 @@
  "mvv": {
   "words": [
    {
-    "text": "新しい価値観を具現化し、夢のある豊かな未来を形にすることで社会に貢献する",
-    "kind": "経営理念",
+    "text": "明日を創造する企業",
+    "kind": "ビジョン",
     "themes": [
      "challenge",
      "society"
     ]
+   },
+   {
+    "text": "前例や常識を疑い、 ひたむきにあくなき挑戦を続け、 小さな一歩を踏み出し、 まだない、をつくる。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "社会を動かす力に。 社会を変える力に。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "システム開発と新しいサービスで 社会の課題を解決する ITソリューションカンパニーへ。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "新しい価値観を具現化し、夢のある豊かな未来を形にすることで社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "顧客からのニーズにふさわしいサービスを誠意をもって提供し、顧客満足度の向上に努めます。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "企業が持続的に成長する上で、組織を構成する人材の教育は不可欠である。職務レベルに応じた人材教育を実施し、組織力の向上を目",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "http://www.asno-sys.co.jp/privacypolicy/",
+  "src": "http://www.asno-sys.co.jp/",
   "pages": [
    "http://www.asno-sys.co.jp/",
    "http://www.asno-sys.co.jp/privacypolicy/",
@@ -48,7 +91,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "challenge": {
@@ -56,6 +99,14 @@
    "facts": []
   },
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }

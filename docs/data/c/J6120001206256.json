@@ -36,18 +36,104 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "私たちは、最高の安全・安心を追求し、誠実さとチャレンジ精神をもって、大阪から元気を創りつづけます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、誇りと責任をもって、お客さまと地域の信頼に応えます。",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、自ら考え、実行し、結果にこだわります。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、ニーズに先回りし、いち早く応えます。",
+    "kind": "行動指針",
+    "themes": [
+     "speed",
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、日々、新しい発想をもって進化します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、互いを信頼・尊重し、共に成長します。",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "私たちは、笑顔と楽しさを大切に、これらの行動を続けることで、お客さまに選ばれる存在になります。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "『偽らない』、『隠さない』、『他人のせいにしない』、『他人事としない』、『見て見ぬふりをしない』",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.osakametro.co.jp/company/",
   "pages": [
    "https://www.osakametro.co.jp/",
    "https://www.osakametro.co.jp/company/",
    "https://www.osakametro.co.jp/company/corporate_philosophy/kigyourinen.php"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-27",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -30,25 +30,49 @@
  "mvv": {
   "words": [
    {
-    "text": "Mission：新しい発想でお客様の価値創造に貢献します。",
-    "kind": "ビジョン",
+    "text": "新しい発想でお客様の価値創造に貢献します。",
+    "kind": "ミッション",
     "themes": [
-     "challenge",
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "The Nitto Way",
+    "text": "安全をすべてに優先します。",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "社会や自然との調和に努め、持続可能な未来を切り拓きます",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "オープン・フェア・ベストで行動します。",
     "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "Innovation for Customers",
-    "kind": "経営理念",
-    "themes": []
+    "text": "一人ひとりの成長がチームの成長につながると信じ、自己変革に努めます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "一人称で考え、主体的に行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.nittoshinko.co.jp/about-us/concepts.php",
   "pages": [
@@ -58,15 +82,36 @@
   ],
   "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

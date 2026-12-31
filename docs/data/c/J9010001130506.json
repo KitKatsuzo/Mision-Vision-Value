@@ -37,19 +37,32 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "私たちのパーパス（存在意義）",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.ey.com/ja_jp/diversity-inclusiveness/diversity-inclusiveness-japan",
   "pages": [
    "https://www.ey.com/ja_jp/diversity-inclusiveness/diversity-inclusiveness-japan",
    "https://www.ey.com/en_gl/value-realized-annual-report",
    "https://www.ey.com/en_gl/services/long-term-value/metrics",
    "https://www.ey.com/en_gl/services/long-term-value"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

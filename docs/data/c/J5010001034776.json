@@ -46,8 +46,23 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "ひとりでも多くのお客さまに真の生命保険をお届けします。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまとそのご家族に\"経済的な保障\"と\"心の平和\"をお届けするという使命",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "src": "http://www.gib-life.co.jp/st/about/philosophy/",
   "pages": [
@@ -57,7 +72,12 @@
   ],
   "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

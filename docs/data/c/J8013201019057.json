@@ -56,16 +56,13 @@
  },
  "mvv": {
   "words": [],
-  "by": "fail",
-  "v": 2,
+  "by": "none",
   "src": "",
-  "pages": [
-   "https://www.nttdsofia.co.jp/",
-   "https://www.nttdsofia.co.jp/message/"
-  ],
-  "err": "理念の言葉を見つけられない"
+  "pages": [],
+  "err": "<urlopen error [Errno 104] Connection reset by peer>",
+  "v": 2
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {}
 }

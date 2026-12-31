@@ -95,18 +95,118 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "変化を見通し、確かな未来をカタチ創る。",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "テクノロジーと本質を見抜く力で、お客さまと共に成長していく。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "grow"
+    ]
+   },
+   {
+    "text": "多様な人財が新しい領域に絶えず挑戦し、新たな価値を創出する。",
+    "kind": "バリュー",
+    "themes": [
+     "diverse",
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客さまからの期待を原動力に、チーム一丸となって困難に立ち向かい、スピード感を持って最後までやり抜く。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "お互いを認め合い、何事も誠実に取り組むことで、誰からも頼られる存在になる。",
+    "kind": "バリュー",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.jsol.co.jp/company/mp.html",
   "pages": [
    "https://www.jsol.co.jp/company/sustainability/manage/wp/index.html",
    "https://www.jsol.co.jp/company/mp.html",
    "https://www.jsol.co.jp/sitepolicy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-02-01",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2023",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2008",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

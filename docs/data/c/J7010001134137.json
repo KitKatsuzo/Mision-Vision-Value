@@ -42,11 +42,20 @@
     "text": "信じられる社会",
     "kind": "パーパス",
     "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "磨き続ける技術で世界の変革に挑み、安心できる未来を創る。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.lac.co.jp/corporate/info/lac_vision_room.html",
   "pages": [
@@ -57,10 +66,18 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
    "v": "none",
    "facts": []
   }

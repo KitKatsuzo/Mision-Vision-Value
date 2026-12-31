@@ -30,14 +30,21 @@
  "mvv": {
   "words": [
    {
-    "text": "未来志向のまちづくりを目指す",
+    "text": "人起点の空間価値を創造すること",
     "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "未来志向のまちづくりを目指す",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://panasonic-ce.com/",
   "pages": [
@@ -46,7 +53,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {

@@ -46,18 +46,42 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "サイエンス、テクノロジー、人財を結集し、力を合わせて病に先手を打つ",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "患者さんのための高い志を持ち、結果に責任を持ち、正しいことをする",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://jp.gsk.com/ja-jp/company/purpose-strategy-and-culture/",
   "pages": [
    "https://jp.gsk.com/ja-jp/responsibility/inclusion/",
    "https://jp.gsk.com/ja-jp/company/purpose-strategy-and-culture/",
    "https://jp.gsk.com/ja-jp/company/policies-codes-and-standards/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

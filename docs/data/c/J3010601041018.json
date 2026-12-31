@@ -39,16 +39,64 @@
  "mvv": {
   "words": [
    {
-    "text": "すべてのお客様に”ベストパートナー”と呼んでいただける存在となる。",
+    "text": "絶えず創造を行い",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "お客様に満足を与える商品を提供し",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員の幸せと会社の存続と発展を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "すべてのお客様に“ベストパートナー”と呼んでいただける存在となることです",
     "kind": "ビジョン",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "全社一丸となり継続的に事業を発展させ",
+    "kind": "ビジョン",
+    "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "企業価値の最大化を目指します",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "お客様とともに成長し",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
+    "text": "社会に貢献します",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.hirokei.co.jp/message/",
+  "src": "http://www.hirokei.co.jp/",
   "pages": [
    "http://www.hirokei.co.jp/",
    "https://www.hirokei.co.jp/message/",
@@ -56,11 +104,48 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2010",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

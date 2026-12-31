@@ -37,31 +37,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "人が輝く都市やくらしの実現のため、優れた専門技術力を発揮し、美しく安全で快適なまちづくり",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "https://www.urlk.co.jp/company/philosophy.html",
-  "pages": [
-   "https://www.urlk.co.jp/company/next_generation_plan.html",
-   "https://www.urlk.co.jp/company/philosophy.html",
-   "https://www.urlk.co.jp/company/vision2030.html"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "HTTP 503",
+  "v": 2
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

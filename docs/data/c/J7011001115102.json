@@ -41,10 +41,57 @@
    {
     "text": "Best Partner for innovation, Best Creator for the future.",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまの業務と課題を深く理解し、アナリティクスとテクノロジーによるイノベーションで共に課題を解決するベストパートナーで",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "イノベーションへの挑戦",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "当社は変化を先取りし、価値創造を目指してAIとともに新しいことに挑戦し続けます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "すべての役員および従業員が、AIを手段としてお客さまと社会の課題解決に挑むことを期待します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
+    "text": "当社は、人間の尊厳と個人の自律を尊重します。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "AIは人間の能力を拡張する手段であり、人間を軽視し、または抑圧する目的で用いてはなりません。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.ariseanalytics.com/ai-policy",
   "pages": [
@@ -54,7 +101,33 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -48,29 +48,57 @@
  "mvv": {
   "words": [
    {
-    "text": "元気と暮らし",
+    "text": "すべてのかたがたの「元気と暮らし」に寄り添い、 しあわせな社会を創造します。",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
-    "text": "あなたの大切",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "できない理由",
-    "kind": "行動指針",
-    "themes": []
-   },
-   {
-    "text": "安全は、 すべてに優先する 私たちの原点です。",
+    "text": "安全を 大切にする",
     "kind": "バリュー",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "サービスを 大切にする",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域を 大切にする",
+    "kind": "バリュー",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "働くひとを 大切にする",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "私たちは、相手の立場で考え、声に耳を傾けます",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、専門性を磨き、学び続けます",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.care-partner.com/corporate/philosophy",
   "pages": [
@@ -80,11 +108,40 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2020",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

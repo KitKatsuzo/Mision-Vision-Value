@@ -28,46 +28,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "自分で、チームで働く幸せを創出する",
-    "kind": "ビジョン",
-    "themes": [
-     "care",
-     "team"
-    ]
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "http://www.mfbm.co.jp/workstyle/vision/index.html",
-  "pages": [
-   "http://www.mfbm.co.jp/",
-   "http://www.mfbm.co.jp/workstyle/vision/index.html",
-   "http://www.mfbm.co.jp/brand/index.html",
-   "http://www.mfbm.co.jp/brand/value1/"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "HTTP 503",
+  "v": 2
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    }
-   ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

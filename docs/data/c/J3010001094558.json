@@ -57,16 +57,53 @@
  "mvv": {
   "words": [
    {
-    "text": "人の成長を会社の成長へ",
+    "text": "新たな社会的価値を持った製品、サービスを生み出す高い志を持った企業グループであり続けます。",
     "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "信用、信頼を大切にし、お客様と共に発展します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人を育て人を活かし、人を大切にする企業グループを創ります。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "人の成長を会社の成長へ",
+    "kind": "行動指針",
     "themes": [
      "grow"
     ]
+   },
+   {
+    "text": "常に信用され、頼られる存在へ",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "情熱を持ち高いステージへ！",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.nst.nipponsteel.com/corporate/conduct.html",
+  "src": "https://www.nst.nipponsteel.com/corporate/philosophy.html",
   "pages": [
    "https://www.nst.nipponsteel.com/sustainability/social/diversity.html",
    "https://www.nst.nipponsteel.com/corporate/philosophy.html",
@@ -74,12 +111,53 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2021",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2018",
+     "good": 1
+    }
+   ]
   }
  }
 }

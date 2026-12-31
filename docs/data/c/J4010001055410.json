@@ -36,45 +36,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "法令遵守",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "専門的な知識と緻密なフィールドリサーチによる質の高い調査情報を提供し、お客さまの事業拡大",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "事実を正しく掴み、ありのままにお伝えします。",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "調査結果に基づき、丁寧で論理的な情報の提供、報告、提案を行います。",
-    "kind": "行動指針",
-    "themes": []
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "https://www.fuji-keizai.co.jp/group/philosophy.html",
-  "pages": [
-   "https://www.fuji-keizai.co.jp/group/profile/fkm.html",
-   "https://www.fuji-keizai.co.jp/group/philosophy.html"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "HTTP 503",
+  "v": 2
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

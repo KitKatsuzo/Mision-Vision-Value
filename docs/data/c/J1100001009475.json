@@ -30,32 +30,62 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちは快適な社会環境を創造し情報技術を核とした商品",
+    "text": "私たちは快適な社会環境を創造し情報技術を核とした商品・サービス並びに技術を常に向上させ",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "私たちと関係する人たちをパートナーと考え共に繁栄することを目的とします",
+    "kind": "経営理念",
+    "themes": [
+     "team",
+     "society"
+    ]
+   },
+   {
+    "text": "任せる力",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "三方よし",
+    "kind": "行動指針",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://anx.inc/about",
+  "src": "https://anx.inc",
   "pages": [
    "https://anx.inc",
    "https://anx.inc/about"
   ],
   "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

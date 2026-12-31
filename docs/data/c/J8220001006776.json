@@ -55,58 +55,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "誠実で透明な経営",
-    "kind": "バリュー",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "健全な経営活動の実践",
-    "kind": "バリュー",
-    "themes": []
-   },
-   {
-    "text": "社会との調和",
-    "kind": "バリュー",
-    "themes": [
-     "society",
-     "team"
-    ]
-   },
-   {
-    "text": "環境保全への貢献",
-    "kind": "バリュー",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "https://www.marubun-tsusyo.co.jp/about/policy/",
-  "pages": [
-   "http://www.marubun-tsusyo.co.jp",
-   "https://www.marubun-tsusyo.co.jp/about/policy/"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "<urlopen error timed out>",
+  "v": 2
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  }
- }
+ "check": {}
 }

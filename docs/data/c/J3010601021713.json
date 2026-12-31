@@ -65,21 +65,53 @@
  "mvv": {
   "words": [
    {
-    "text": "笑顔あふれる社会を描く、築く、繋ぐ",
+    "text": "笑顔 あふれる社会を 描く、築く、繋ぐ",
     "kind": "ミッション",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "私たち一人ひとりが今",
-    "kind": "バリュー",
+    "text": "絆 （キズナ） をチカラに 新時代の デジタルソリューションを 実現する",
+    "kind": "ビジョン",
     "themes": [
-     "diverse"
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "私たちは、主体的に行動し、 高い目標にチャレンジし続けます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、お互いを尊重し、思いやることで、 信頼関係を築きます。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "care"
+    ]
+   },
+   {
+    "text": "私たちは、一人ひとり個性を磨き、 それをチームの力に変えていきます。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "私たちは、先駆けた技術やアイデアで、 新しい社会の波を創ります。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.hitachi-sis.co.jp/company/vision",
   "pages": [
@@ -89,11 +121,19 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   },
   "diverse": {
@@ -124,6 +164,39 @@
      "good": 1
     }
    ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2020",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2008",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

@@ -64,14 +64,57 @@
  "mvv": {
   "words": [
    {
-    "text": "社会との約束",
-    "kind": "行動指針",
+    "text": "地球を舞台に、人々の交流を創造し、平和で心豊かな社会の実現に貢献する。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球を舞台に「新」交流時代を切り拓く。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "感動のそばに、いつも。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは常に誠実に、一人ひとりの心に寄り添い続けて、信頼を創りあげていきます",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地球を舞台に 豊かな交流を",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "人と世界を 感動でつつむ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続的な社会を 未来につなぐ",
+    "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.jtbcorp.jp/jp/corporate/philosophy/",
   "pages": [
@@ -82,11 +125,19 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

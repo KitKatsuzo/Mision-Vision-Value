@@ -54,9 +54,21 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "グローバル・ニッチ・リーダーを目指す。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "キラリと光る良い会社になる。",
+    "kind": "経営理念",
+    "themes": []
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.diamond-eng.co.jp/pages/38/",
   "pages": [
@@ -66,7 +78,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {
   "overtime": {
    "value": 15.9,
@@ -75,6 +87,10 @@
  },
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
    "v": "none",
    "facts": []
   }

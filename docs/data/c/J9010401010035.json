@@ -41,35 +41,61 @@
    {
     "text": "我が社は、土と水と緑の技術で、世界人類に貢献する会社である",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
-    "text": "永遠の会社",
+    "text": "土と水と緑に関する優れた技術を追求し住みよい国土の建設と国民の福祉に貢献する「永遠の会社」を目指す",
     "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "人は変わっても会社は常に永遠でなければならない",
-    "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "常に発注者の期待とニーズに応え会社の業績向上に資するためにより良い成果品を提供する",
-    "kind": "行動指針",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
-    "text": "ISOの維持",
+    "text": "品質マネージメントシステムを継続的に改善する。",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "成果品の品質および収益性の向上に努める。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "日常の業務を通じた教育で社員の資質向上に努める。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "積極的に新技術の開発に努める。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "技術で守る",
     "kind": "ミッション",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.jce.co.jp/company/corporate-philosophy",
   "pages": [
@@ -79,7 +105,24 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -55,18 +55,71 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "私たちは、高い倫理観を持ち、強固なチームワークと、弛まぬ挑戦、革新、創造への取り組みで、 信頼されるITアウトソーシング",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "活力ある会社作り",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "team"
+    ]
+   },
+   {
+    "text": "明日も安心なシステムを",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "protect your trust",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.ctcs.co.jp/corporate/philosophy/",
   "pages": [
    "http://www.ctcs.co.jp/",
    "http://www.ctcs.co.jp/corporate/philosophy/",
    "http://www.ctcs.co.jp/guide/security_policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

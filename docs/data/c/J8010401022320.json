@@ -30,14 +30,54 @@
  "mvv": {
   "words": [
    {
-    "text": "攻めの改善",
+    "text": "お客様に貢献する信頼のITパートナー、ビジネスブレインズ",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "当社はＩＴ技術を活用した最適なソリューションの提供を通じて、お客様のITパートナー、ビジネスブレインズとして事業の発展に",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "当社は、お客様、株主と共に社員のために、持続的であること",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "当社は、社員やその家族が誇りと思える企業を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "当社は、グローバルに社会や環境に貢献していく",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちが、倫理的かつ法的に適切に、他者や社会に敬意をもって行動することを定めたもの。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "http://www.nttd-bb.com/",
+  "src": "http://www.nttd-bb.com/about/vision.html",
   "pages": [
    "http://www.nttd-bb.com/",
    "http://www.nttd-bb.com/about/vision.html",
@@ -45,7 +85,29 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

@@ -30,12 +30,60 @@
  "mvv": {
   "words": [
    {
-    "text": "モノ作りのパートナー",
+    "text": "良いつながりを広げ新たな価値を提供する",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "多様で高品質な商品とサービスをグローバルに提供する",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "常に自己革新に努め、成長の持続と社会的信用の向上を追求する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "企業統治を重視し、環境と安全に配慮しながら、企業価値の最大化に努める",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様の立場を考え、「モノ作りのパートナー」として信頼される",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "活発な意見交換を行い、情熱とスピードとチームワークで挑戦する",
     "kind": "行動指針",
-    "themes": []
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   },
+   {
+    "text": "グループの発展と社員の幸福を追求する",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "grow"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.elematec.com/company/vision.html",
   "pages": [
@@ -45,7 +93,45 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

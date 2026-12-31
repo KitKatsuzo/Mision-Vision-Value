@@ -30,26 +30,57 @@
  "mvv": {
   "words": [
    {
-    "text": "Advanced Technology & Management Japan",
-    "kind": "経営理念",
-    "themes": []
+    "text": "ハイテクとハイタッチで、やさしい未来の社会へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ハイタッチなオペレーションで、 もっと優しい社会に。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会にハイタッチ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "安心の生活インフラカンパニーへ",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "“人の力”によりデジタル社会を あたりまえにする",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "誠実、公正、公平",
-    "kind": "ミッション",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "もっと優しい社会",
-    "kind": "ミッション",
+    "text": "多様性を尊重した労働環境を提供します。",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "diverse",
+     "care"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.scft.co.jp/about/corporate-vision/",
   "pages": [
@@ -59,16 +90,33 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "society": {
+  "diverse": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
   }
  }
 }

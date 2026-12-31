@@ -57,24 +57,24 @@
  "mvv": {
   "words": [
    {
-    "text": "我が国No.1の資産管理専門銀行として、資産運用事業の発展と国民の資産形成の一翼を担い、経済",
+    "text": "我が国No.1の資産管理専門銀行として、資産運用事業の発展と国民の資産形成の一翼を担い、経済・社会の健全な発展に貢献しま",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "高品質かつ安定的なサービスを提供し、金融インフラとして、社会の信頼にお応えします。",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
     "text": "環境の変化に対応し、お客さまの多様なニーズに応えるベストパートナーを目指します。",
     "kind": "ビジョン",
     "themes": [
-     "diverse",
-     "society"
+     "sincere"
     ]
    },
    {
@@ -83,9 +83,37 @@
     "themes": [
      "care"
     ]
+   },
+   {
+    "text": "私たちは、社会的責任を認識し、責任感と誠意を持って行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客さまを第一と考え、ご満足いただける高品質なサービスを提供します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "法令・ルール、社会的規範を遵守し、公正・誠実に行動します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "環境の変化に対応し、唯一無二の信頼を得る銀行へ。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.custody.jp/corporate/philosophy/index.html",
   "pages": [
@@ -94,7 +122,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
@@ -104,35 +132,6 @@
   "sincere": {
    "v": "hard",
    "facts": []
-  },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2021",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2009",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "えるぼし-認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "",
-     "good": 1
-    }
-   ]
   },
   "care": {
    "v": "match",
@@ -162,6 +161,10 @@
      "good": 1
     }
    ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
   }
  }
 }

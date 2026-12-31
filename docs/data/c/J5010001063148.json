@@ -28,36 +28,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "愛を生むは愛のみ",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "育つ力を育てる",
-    "kind": "経営理念",
-    "themes": [
-     "grow"
-    ]
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "http://www.pigeonhearts.co.jp/hoiku/childcare-philosophy/",
-  "pages": [
-   "http://www.pigeonhearts.co.jp/",
-   "http://www.pigeonhearts.co.jp/company/philosophy.html",
-   "http://www.pigeonhearts.co.jp/hoiku/childcare-philosophy/"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "<urlopen error timed out>",
+  "v": 2
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

@@ -28,18 +28,94 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "すべての社員が自分に合った働き方をデザインできる",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "多様な価値観や目標を持つ社員が自分らしく働ける組織を目指し、成果を最大化します。",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "社員が自ら考えて自由に行動できる環境を大切にしています。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "自律的に動ける社員",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "悪いことをせず、正しい方法で利益を上げ、永く事業を続ける",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様や社員、社会にとって信頼できる企業であり続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "周囲の支えや縁があります。",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "必要な時には協力し合う風土を大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://recruit-bcon.jp/aboutus/keyword/",
   "pages": [
    "https://recruit-bcon.jp/workstyle/welfare",
    "https://recruit-bcon.jp/aboutus/keyword/",
    "https://recruit-bcon.jp/atfirst/harassment-policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

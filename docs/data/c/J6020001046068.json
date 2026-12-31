@@ -39,15 +39,29 @@
  "mvv": {
   "words": [
    {
-    "text": "とともに、安心して働ける 企業を目指します。",
-    "kind": "バリュー",
+    "text": "品質の高い介護サービスを提供し、心豊かに笑顔で暮らせる社会の実現に貢献します。",
+    "kind": "経営理念",
     "themes": [
-     "sincere",
-     "team"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様にご満足いただける良質なサービスの提供に努め、お客様の心豊かな生活を支援します。",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "良き企業市民として社会的責任を果たし、広く地域・社会に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.tnbls.co.jp/company/philosophy.html",
   "pages": [
@@ -57,14 +71,14 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
-  "sincere": {
-   "v": "hard",
+  "society": {
+   "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

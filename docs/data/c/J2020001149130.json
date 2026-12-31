@@ -65,12 +65,14 @@
  "mvv": {
   "words": [
    {
-    "text": "Connecting People, Connecting",
-    "kind": "バリュー",
-    "themes": []
+    "text": "Connecting People, Connecting Value",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.conexio.co.jp",
   "pages": [
@@ -80,7 +82,12 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -28,17 +28,83 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "創造する心",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "何ごとにも創造的に取り組み、挑戦する活力を持とう。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "柔らかな視座",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "常にお客さまの身になって考え、誠実に行動しよう。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "新時代への感度",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "情報感度を高め、新時代に対応するセンスを身につけよう。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "確かな品質",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   },
+   {
+    "text": "高品質の商品とサービスを確実に、迅速に提供しよう。",
+    "kind": "行動指針",
+    "themes": [
+     "speed"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.eiwa-shinkin.co.jp/bank/greeting.html",
   "pages": [
    "https://www.eiwa-shinkin.co.jp",
    "https://www.eiwa-shinkin.co.jp/bank/greeting.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-27",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

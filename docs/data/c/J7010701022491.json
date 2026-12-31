@@ -73,26 +73,15 @@
  "mvv": {
   "words": [
    {
-    "text": "青少年の体験活動推進企業表彰（文科省）",
-    "kind": "ミッション",
-    "themes": []
-   },
-   {
-    "text": "未来に、かたちを。",
+    "text": "未来に、かたちを。社会に、力を。",
     "kind": "パーパス",
     "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "社会に、力を。",
-    "kind": "パーパス",
-    "themes": [
-     "society"
+     "society",
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.eng.nipponsteel.com/company/philosophy/",
   "pages": [
@@ -102,12 +91,25 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2025-08-01",
+     "good": 1
+    }
+   ]
   }
  }
 }

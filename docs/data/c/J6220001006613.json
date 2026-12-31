@@ -28,18 +28,88 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "生活環境が幅広く、自動車に多岐に渡る期待が寄せられる北陸で、安心安全と運転をする楽しさを通し心豊かな地域づくりに貢献する",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "マツダのプロとして、誇りを持つ",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "マツダブランドを理解し、共感している",
+    "kind": "バリュー",
+    "themes": []
+   },
+   {
+    "text": "誠実に接し、信頼を築く",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "目的を見据え続け、着実に進める",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "北極星をともにする仲間同士のシナジーで、新しい価値を提供している。",
+    "kind": "ビジョン",
+    "themes": [
+     "team",
+     "challenge"
+    ]
+   },
+   {
+    "text": "地域を愛する人が増え活性化している。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.hokuriku-mazda.jp/corp/philosophy/",
   "pages": [
    "http://www.hokuriku-mazda.jp/",
    "http://www.hokuriku-mazda.jp/corp/philosophy/",
    "http://www.hokuriku-mazda.jp/policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

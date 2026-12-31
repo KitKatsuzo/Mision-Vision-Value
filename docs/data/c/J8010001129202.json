@@ -30,16 +30,67 @@
  "mvv": {
   "words": [
    {
+    "text": "私たちは、いつも新たなチャレンジを続けていきます。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "患者様のニーズに応え、 信頼される企業をめざして。",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "信頼され 求められる薬局でありたい",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "患者さまのニーズに応え、 質の高い医療サービスを提供し、 地域社会から信頼される企業づくりを目指す",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "企業の社会的責任を自覚の上、薬局経営を通じて社会に貢献する。",
     "kind": "行動指針",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "顧客、株主、社員、地域社会など、 当社の事業に関わる方々に対し常に公正で公平かつ誠実な態度をもって臨む。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "遵法精神に則り、社会の一員として当然の社会ルールに従って行動する。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "企業活動における説明責任の重要性を認識し、企業活動の透明性を保つとともに、 情報開示に努める。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "http://www.kraft-net.co.jp/company/thought/",
+  "src": "http://www.kraft-net.co.jp/company/",
   "pages": [
    "http://www.kraft-net.co.jp/",
    "http://www.kraft-net.co.jp/company/",
@@ -47,11 +98,36 @@
   ],
   "err": ""
  },
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -73,17 +73,28 @@
  "mvv": {
   "words": [
    {
-    "text": "日立精神",
-    "kind": "ミッション",
+    "text": "私たちは「日立精神」の下に、優れた技術と先進のソリューションの提供を通じて、お客さまと共に成長し、安心・快適な社会の実現",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "Humanity Creates the Future",
+    "kind": "ビジョン",
     "themes": []
    },
    {
-    "text": "開拓者精神",
+    "text": "お客さまとともに、誰もが「安心」「安全」で「幸福」を実感できる明るい未来づくりに貢献します。",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.hitachi-solutions-create.co.jp/company/management/policy.html",
   "pages": [
@@ -93,7 +104,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

@@ -55,14 +55,44 @@
     ]
    },
    {
-    "text": "調和と進化",
+    "text": "当たり前の努力",
     "kind": "経営理念",
     "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人を見つめ、誰かのために働く。",
+    "kind": "パーパス",
+    "themes": [
+     "care",
+     "society"
+    ]
+   },
+   {
+    "text": "調和と進化・発展",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
      "team"
+    ]
+   },
+   {
+    "text": "親を大切にし、家族を大切にし、仲間を大切にし、部下（後輩）を大切にする。",
+    "kind": "行動指針",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "思いやりの気持ち・倫理・常にど真剣",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.isfnet.co.jp/aboutus.html",
   "pages": [
@@ -72,10 +102,47 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2018",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2007",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
    "v": "none",
    "facts": []
   },

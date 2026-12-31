@@ -39,20 +39,67 @@
  "mvv": {
   "words": [
    {
-    "text": "IT技術の力",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "達成にむけて、かんぽSOL社員一人ひとりが意識",
+    "text": "受け身の姿勢から、提案する姿勢へマインドチェンジする",
     "kind": "ビジョン",
     "themes": [
-     "care",
-     "diverse"
+     "challenge"
+    ]
+   },
+   {
+    "text": "広範で厚みのある保険ビジネス・スキル向上へ挑戦する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "前向きに挑戦する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   },
+   {
+    "text": "期待を超える",
+    "kind": "バリュー",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "徹底的に考え抜きやり遂げる",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人との繋がりを大切にする",
+    "kind": "バリュー",
+    "themes": [
+     "team",
+     "sincere"
+    ]
+   },
+   {
+    "text": "常に学ぶ姿勢を忘れない",
+    "kind": "バリュー",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "IT技術の力と和の力を結集し、常にイノベーションを起こすことにより、お客さまと共に成長し、豊かで安心な社会の実現に貢献し",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "grow"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.kamposol.jp-life.japanpost.jp/corp_info/vision/",
   "pages": [
@@ -62,42 +109,28 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2015",
-     "good": 1
-    }
-   ]
+  "challenge": {
+   "v": "none",
+   "facts": []
   },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2015",
-     "good": 1
-    }
-   ]
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

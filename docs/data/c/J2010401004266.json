@@ -48,14 +48,63 @@
  "mvv": {
   "words": [
    {
+    "text": "優れた品質のサービスを効率よく提供することにより、お客様の満足、従業員の幸福、会社の成長を実現します。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   },
+   {
     "text": "お客様のニーズに合ったサービスを提供します。",
     "kind": "行動指針",
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "お客様、従業員、関係するすべての働く人たちの安全・安心を約束します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "care"
+    ]
+   },
+   {
+    "text": "常により良いサービスを追求します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "サービスのプロとして自信と誇りを持って働きます。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "常に変化と革新に挑戦します。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "人間としての成長と能力開発に努めます。",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "事業を通じて社会に貢献します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.aimservices.co.jp/company/philosophy/",
   "pages": [
@@ -65,11 +114,44 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2009",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

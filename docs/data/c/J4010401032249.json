@@ -81,12 +81,22 @@
  "mvv": {
   "words": [
    {
-    "text": "Managing Value for Smart World",
-    "kind": "バリュー",
-    "themes": []
+    "text": "豊かなコミュニケーション社会の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "Smart Worldの実現に向けてお客さまとともに、弛まず挑戦し続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.nttcom.co.jp/corporate/value/",
   "pages": [
@@ -96,7 +106,25 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-06-01",
+     "good": 1
+    }
+   ]
+  }
+ }
 }

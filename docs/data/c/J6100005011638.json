@@ -31,14 +31,13 @@
   "words": [
    {
     "text": "子育てしやすい未来をつくる",
-    "kind": "ミッション",
+    "kind": "ビジョン",
     "themes": [
-     "grow",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://mirai-net.net/",
   "pages": [
@@ -47,13 +46,9 @@
   ],
   "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []

@@ -39,14 +39,38 @@
  "mvv": {
   "words": [
    {
-    "text": "お客さま",
+    "text": "信頼×成長×貢献 ＝モビリティの未来創造",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "society"
+    ]
+   },
+   {
+    "text": "すべてのお客さまの移動を支えることが使命です",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "“モビリティの未来”を創り続けます",
     "kind": "ビジョン",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまに寄り添う 「人」を起点に モビリティの楽しさを創造し、 選ばれ続ける会社へ",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://t-mobility-s.co.jp/company/vision/",
   "pages": [
@@ -55,9 +79,17 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "sincere": {
    "v": "hard",
    "facts": []

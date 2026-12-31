@@ -54,14 +54,29 @@
  "mvv": {
   "words": [
    {
-    "text": "挑戦、開発、投資し続ける。",
-    "kind": "バリュー",
+    "text": "社会を築く、デザインを実装するブランド",
+    "kind": "パーパス",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "柔軟な発想と意欲的な行動で未来の社会をデザイン。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "テクノロジーのイノベーションで新しい価値を生み出す。",
+    "kind": "ビジョン",
     "themes": [
      "challenge"
     ]
    },
    {
-    "text": "挑戦、開発、投資のサイクルを回し続ける。",
+    "text": "挑戦、開発、投資し続ける。",
     "kind": "バリュー",
     "themes": [
      "challenge"
@@ -71,12 +86,19 @@
     "text": "技術力×共感力で社会を創造する。",
     "kind": "バリュー",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "新たな価値や社会変革に挑み続けるINNOVATORである。",
+    "kind": "行動指針",
+    "themes": [
      "challenge",
      "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://nix-japan.co.jp/company/mission",
   "pages": [
@@ -85,9 +107,13 @@
   ],
   "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -100,10 +126,6 @@
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  }
 }

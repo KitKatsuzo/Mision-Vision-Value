@@ -37,18 +37,92 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "デジタルを活用し、社会の明るい「ミライ」に貢献します。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客さまのビジネスの「ミライ」を共に創ります。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere",
+     "team"
+    ]
+   },
+   {
+    "text": "従業員が自身の「ミライ」を実現できる企業を目指します。",
+    "kind": "ミッション",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "共に歩み、共に創り、めざす「ミライ」に 挑み続ける",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "team"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.nri-net.com/company/philosophy/",
   "pages": [
    "http://www.nri-net.com/",
    "http://www.nri-net.com/company/philosophy/",
    "http://www.nri-net.com/site-policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-27",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2012",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

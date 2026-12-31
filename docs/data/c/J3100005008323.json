@@ -39,25 +39,59 @@
  "mvv": {
   "words": [
    {
-    "text": "そうだ、しんきんに聞いてみよう！",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "しんきんきゃっする500",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
     "text": "諏訪信用金庫は、みなさまと共に、豊かな地域社会の実現を目指します。",
     "kind": "経営理念",
     "themes": [
      "society",
-     "team"
+     "sincere"
+    ]
+   },
+   {
+    "text": "あなたの一番身近な相談相手",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "「そうだ、しんきんに聞いてみよう！」",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "未来へ向かってプラス1",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "質の高い金融サービスの提供",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "働きがいのある明るい職場づくり",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "care"
+    ]
+   },
+   {
+    "text": "ファーストコールしたくなる 身近で元気な信用金庫",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.suwashinkin.co.jp/about/vision.php",
   "pages": [
@@ -67,16 +101,45 @@
   ],
   "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
    "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2021",
+     "good": 1
+    }
+   ]
   }
  }
 }

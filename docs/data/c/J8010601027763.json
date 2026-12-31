@@ -42,11 +42,12 @@
     "text": "確かな安心を、いつまでも",
     "kind": "経営理念",
     "themes": [
-     "sincere"
+     "sincere",
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.meijiyasuda-office.co.jp/environment-policy/",
   "pages": [
@@ -55,11 +56,15 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

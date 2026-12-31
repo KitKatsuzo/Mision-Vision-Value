@@ -30,9 +30,12 @@
  "mvv": {
   "words": [
    {
-    "text": "街づくりに貢献する",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "東急線沿線地域の「安全」を保障し、心から「安心」して暮らすことが出来る街作りに貢献し、生活価値向上を目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    },
    {
     "text": "沿線地域におけるセキュリティ会社の最高峰を目指し、常に愛され続ける企業となります。",
@@ -40,9 +43,37 @@
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "質の高いサービスにこだわり、常に進歩・進化し続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "沿線地域の全ての人々の「安全」・「安心」を重視し、常に発想の原点とします。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "変化を受け入れ、常に新しいモノ・コトを創造する。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "地域密着型セキュリティで、私たちは常に愛され続ける企業となります。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.tokyu-security.co.jp/about/philosophy/",
   "pages": [
@@ -51,10 +82,18 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
    "v": "none",
    "facts": []
   }

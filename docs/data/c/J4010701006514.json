@@ -39,29 +39,63 @@
  "mvv": {
   "words": [
    {
-    "text": "【世界の衛生",
+    "text": "世界の衛生・環境・健康の向上に貢献する",
     "kind": "経営理念",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "開拓の場は永遠にある。",
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "我々が授かった力の限りをもって之を開発し、世の為に働こう。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "勝れた企画と磨かれた技術をもって常に一歩先を歩こう。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "愛情とたゆまざる努力をもってよい品を送り出そう。",
-    "kind": "経営理念",
-    "themes": []
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    },
    {
     "text": "仲良く力を合わせて喜びも苦しみも共に分かとう。",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "team"
     ]
+   },
+   {
+    "text": "世界の衛生・環境・健康に貢献すること。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "会社の企業理念に共感し、前向きにチャレンジできる",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.saraya.com/recruit/aboutus/philosophy.html",
   "pages": [
@@ -70,9 +104,21 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []

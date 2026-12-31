@@ -57,11 +57,6 @@
  "mvv": {
   "words": [
    {
-    "text": "傾聴と対話",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
     "text": "次世代起点でありたい未来をつくる。",
     "kind": "パーパス",
     "themes": [
@@ -69,21 +64,17 @@
     ]
    },
    {
-    "text": "賞を通じた",
-    "kind": "パーパス",
-    "themes": []
-   },
-   {
-    "text": "であぶり出す企業の社会的",
-    "kind": "パーパス",
+    "text": "傾聴と対話",
+    "kind": "行動指針",
     "themes": [
-     "society"
+     "team",
+     "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "http://www.jri.co.jp/purpose/",
+  "src": "http://www.jri.co.jp/purpose/detail/1/",
   "pages": [
    "http://www.jri.co.jp/",
    "http://www.jri.co.jp/purpose/about/",
@@ -92,11 +83,19 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

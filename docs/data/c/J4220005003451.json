@@ -37,41 +37,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "あなたの健康が私たちの願いです。",
-    "kind": "経営理念",
-    "themes": [
-     "care"
-    ]
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "http://www.yawatamedical.com/guide/ideal",
-  "pages": [
-   "http://www.yawatamedical.com/",
-   "http://www.yawatamedical.com/guide/basicpolicy",
-   "http://www.yawatamedical.com/guide/ideal",
-   "http://www.yawatamedical.com/guide/policy"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "<urlopen error timed out>",
+  "v": 2
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    }
-   ]
-  }
- }
+ "check": {}
 }

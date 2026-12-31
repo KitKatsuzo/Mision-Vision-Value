@@ -8,7 +8,7 @@
  "listed": false,
  "profile": {
   "location": "東京都中央区日本橋１丁目４番１号日本橋一丁目三井ビルディング１２階",
-  "employees": "237",
+  "employees": "243",
   "summary": "",
   "url": "https://www.ypmc.co.jp/"
  },
@@ -39,19 +39,50 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちは、あなたの懐刀。",
+    "text": "わくわくする景色を一緒に見よう",
     "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、「クライアントへの誠実」を旨とし、クライアントの事業を成功に導く革新的サービスを提供します。",
+    "kind": "ミッション",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、社会との連携により建設生産システムを健全化し、社会基盤の品質向上という成果を通して社会に貢献します。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "私たちは、プロフェッショナルとしての自覚をもって、多彩な才能が交流し相乗して力が発揮される活躍の場を提供します。",
+    "kind": "ミッション",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "ハイコンセプト・ハイタッチ 「全体」を視る、「デザイン思考」で勝負する、「物語」を紡ぐ。",
+    "kind": "行動指針",
     "themes": []
    },
    {
-    "text": "あなたのアドバンテージ。",
-    "kind": "ビジョン",
-    "themes": []
+    "text": "互いをリスペクトし、高め合うワンチーム。大変だけど、おもしろい。",
+    "kind": "その他",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.ypmc.co.jp/about/policy/",
+  "src": "https://www.ypmc.co.jp/",
   "pages": [
    "https://www.ypmc.co.jp/",
    "https://www.ypmc.co.jp/about/policy/",
@@ -59,7 +90,41 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

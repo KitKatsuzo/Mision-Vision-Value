@@ -47,14 +47,23 @@
  "mvv": {
   "words": [
    {
-    "text": "Empower all Life",
+    "text": "Empower all Life～一人一人が光り輝く社会に貢献～",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "持続可能な社会の実現や、関わるすべての人の幸福に貢献し、心豊かな世の中をつくっていくこと",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
-  "src": "https://www.comany.co.jp/about/philosophy/",
+  "src": "https://www.comany.co.jp/about/vision/",
   "pages": [
    "https://www.comany.co.jp/",
    "https://www.comany.co.jp/about/philosophy/",
@@ -62,7 +71,12 @@
   ],
   "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

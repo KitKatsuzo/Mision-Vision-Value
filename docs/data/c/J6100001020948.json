@@ -37,70 +37,14 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [
-   {
-    "text": "進取の精神と技術をもって、人々の幸せ、社会の発展、地球環境に貢献し、\n選ばれる会社を目指します。",
-    "kind": "経営理念",
-    "themes": [
-     "care",
-     "society"
-    ]
-   },
-   {
-    "text": "すべて日本一になりましょう",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "業界でトップになる",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "創業10年を迎えた際に、全社員が結束して更に高みを目指すものとして制定されました。",
-    "kind": "経営理念",
-    "themes": [
-     "care"
-    ]
-   }
-  ],
-  "by": "rule",
-  "v": 2,
-  "src": "https://www.rubycon.co.jp/company/management-philosophy",
-  "pages": [
-   "https://www.rubycon.co.jp",
-   "https://www.rubycon.co.jp/company/management-philosophy",
-   "https://www.rubycon.co.jp/supply-chain/minerals-policy"
-  ],
-  "err": ""
+  "words": [],
+  "by": "none",
+  "src": "",
+  "pages": [],
+  "err": "<urlopen error timed out>",
+  "v": 2
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2008",
-     "good": 1
-    }
-   ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  }
- }
+ "check": {}
 }

@@ -39,27 +39,22 @@
  "mvv": {
   "words": [
    {
-    "text": "だれもが成長する喜びを知り、人生を自分らしく豊かにできる社会をつくる。",
+    "text": "成長に、寄り添う。",
+    "kind": "パーパス",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "だれもが成長する喜びを知り、人生を自分らしく 豊かにできる社会をつくる。",
     "kind": "パーパス",
     "themes": [
      "grow",
      "society"
     ]
-   },
-   {
-    "text": "自分らしさ",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "学びのデザイン事業",
-    "kind": "ビジョン",
-    "themes": [
-     "grow"
-    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.jmam.co.jp/company/2030vision.html",
   "pages": [
@@ -69,7 +64,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "grow": {

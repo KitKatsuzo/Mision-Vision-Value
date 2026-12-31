@@ -48,12 +48,52 @@
  "mvv": {
   "words": [
    {
-    "text": "触媒技術で化学反応を自在にあやつる",
+    "text": "内外の法及びその精神を遵守し、オープンでフェアな企業活動を実践する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "人と環境のより良い調和を目指した先進的技術・製品の提供を通じて、 顧客の満足と豊かな社会造りに寄与する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "労使相互信頼を基盤とし、社員がその能力を最大限に発揮できる企業風土を醸成し、 日々新たな可能性に挑戦する",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "diverse"
+    ]
+   },
+   {
+    "text": "地域の発展に貢献するとともに、地域の人々から愛され、信頼される企業を指向する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "技術・製品を通じて循環型社会の成長・発展に貢献する",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "変革へのチャレンジ",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.cataler.co.jp/company/philosophy/",
   "pages": [
@@ -62,7 +102,45 @@
   ],
   "err": ""
  },
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2023",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

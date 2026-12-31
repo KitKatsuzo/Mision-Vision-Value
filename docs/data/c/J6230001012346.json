@@ -28,18 +28,38 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "アルミの夢を クルマの未来へ。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "富⼭から、世界へ。モノづくりで豊かな社会を創造する。",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.aisin.com/jp/group/aisin-ak/jp/",
   "pages": [
    "https://www.aisin.com/jp/group/aisin-ak/jp/",
    "https://www.aisin.com/jp/profile/policy/",
    "https://www.aisin.com/jp/group/aisin-ak/jp/policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

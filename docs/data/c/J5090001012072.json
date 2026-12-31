@@ -42,12 +42,23 @@
     "text": "私たちは 穀物の感動的価値を創造し、 人々の 健康 と豊かな 食生活 を実現します。",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "care"
+     "society"
+    ]
+   },
+   {
+    "text": "The Kokumotsu Company",
+    "kind": "その他",
+    "themes": []
+   },
+   {
+    "text": "Staple Foods Frontier",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.hakubaku.co.jp/about/profile/philosophy/",
   "pages": [
@@ -57,33 +68,16 @@
   ],
   "err": ""
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2011",
-     "good": 1
-    }
-   ]
+  "challenge": {
+   "v": "none",
+   "facts": []
   }
  }
 }

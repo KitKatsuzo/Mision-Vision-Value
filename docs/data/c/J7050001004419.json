@@ -28,18 +28,85 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "すべては、輝く笑顔のために。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "思いやりと感謝の気持ちを大切にします。",
+    "kind": "行動指針",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様の立場に立って、早く正確に活動します。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere",
+     "speed"
+    ]
+   },
+   {
+    "text": "プロとしての自覚と役割を認識し活動します。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "集中と徹底を大切にし一歩踏み込んだ仕事をします。",
+    "kind": "行動指針",
+    "themes": []
+   },
+   {
+    "text": "原理原則を大切にし、変革への挑戦をし続けます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.kitakanto-mazda.co.jp/jobs/about/vision/",
   "pages": [
    "http://www.kitakanto-mazda.co.jp/index.html",
    "http://www.kitakanto-mazda.co.jp/jobs/about/vision/",
    "http://www.kitakanto-mazda.co.jp/policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
+  },
+  "speed": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

@@ -28,18 +28,56 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "シミックは、画期的なソリューションを通してヘルスケアに新たな価値を創造し、必要とされる医療やケアシステムを1日でも早く届",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "世界中の誰もがより健康でその人らしい生活を送るため、ヘルスケアの革新に貢献します",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "常識に安住せず変革する",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "新たな視点で可能性を切り拓く",
+    "kind": "バリュー",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.cmicgroup.com/corporate/creed/",
   "pages": [
    "https://www.cmicgroup.com/",
    "https://www.cmicgroup.com/corporate/creed/",
    "https://www.cmicgroup.com/help/sitepolicy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

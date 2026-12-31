@@ -39,15 +39,59 @@
  "mvv": {
   "words": [
    {
-    "text": "わたしたちは、地球環境にやさしい製品やサービスを提供し、すべての人びとにとって安心",
+    "text": "挑戦と変革。地球と人びとの未来を創る。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Connect Everything ー スマートでクリーンな未来を切り拓く",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "地球環境にやさしい製品やサービスを提供し、すべての人びとにとって安心・安全な社会を誠実に実現します。",
     "kind": "バリュー",
     "themes": [
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "従業員が誇りを持っていきいきと働き、果敢に挑戦できる企業文化を大切にします。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "人権の尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "多様性を尊重",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "果敢な挑戦",
+    "kind": "行動指針",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.nisshinbo-microdevices.co.jp/ja/about/vision/",
   "pages": [
@@ -57,9 +101,13 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
@@ -67,6 +115,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
   }
  }
 }

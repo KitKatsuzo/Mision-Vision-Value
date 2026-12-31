@@ -50,11 +50,53 @@
     "text": "世界で一番社会を変える会社を創る",
     "kind": "ビジョン",
     "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "IT×医療で世界No.1",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "世界を代表するメガベンチャー",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "1000年後にも存続するエクセレントカンパニー",
+    "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "新しい価値観を創造し、社会に貢献する",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
      "society"
+    ]
+   },
+   {
+    "text": "優秀な人財を引き寄せ、世界を代表する一流の人財に育成する",
+    "kind": "ビジョン",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "一人一人が挑戦し続ける経営者",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://dym.asia/vision/",
   "pages": [
@@ -64,10 +106,18 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "bench": {},
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   }
