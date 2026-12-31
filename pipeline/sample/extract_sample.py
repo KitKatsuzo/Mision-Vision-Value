@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""EDINET API v2 でサンプル100社のCSV ZIP (type=5) を取得し、
-研究開発費・設備投資・男女賃金差異・売上・営業利益の候補要素を抽出する。
+"""EDINET API v2 で全社のCSV ZIP (type=5) を取得し、「払った犠牲」の指標を抽出する。
+
+指標（要素IDを特定して拾う。2026-12-31の100社サンプル実測で確定）:
+- rd: 研究開発費（jpcrp_cor:ResearchAndDevelopmentExpensesResearchAndDevelopmentActivities、当期）
+  サンプル充足 54/100（製造業系39/41、サービス・小売・銀行はほぼ0）
+- capex: 有形固定資産の取得（CF、連結優先・当期） サンプル充足 約94/100
+- wage_gap: 男女賃金差異・全労働者・提出会社（単体、女性/男性比） サンプル充足 76/100
+- sales: 売上高／営業収益／経常収益（経営指標等、連結優先・当期）比率の分母
 
 - キーは環境変数 EDINET_API_KEY からのみ読む。URLやキーをログに出さない。
-- 取得失敗と「候補なし（開示なしの可能性）」を分けて記録する。
-- 要素IDは断定せず、キーワード一致の候補を全部拾う（会社・指標ごとに上限あり）。
-出力: pipeline/sample-results/results.json, summary.json
+- companies-all.csv があれば全社、なければ sample-100.csv。
+出力: pipeline/sample-results/metrics-all.json, summary-all.json
 """
 import csv
 import io
@@ -16,7 +21,7 @@ import time
 import urllib.error
 import urllib.request
 import zipfile
-from collections import Counter, defaultdict
+from collections import Counter
 
 KEY = os.environ.get("EDINET_API_KEY")
 if not KEY:
@@ -26,33 +31,23 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(os.path.dirname(HERE), "sample-results")
 os.makedirs(OUT_DIR, exist_ok=True)
 
-# 指標 -> (要素IDキーワード, 項目名キーワード)
-KEYWORDS = {
-    "research_development": (
-        ["ResearchAndDevelopment"],
-        ["研究開発費"],
-    ),
-    "capital_expenditure": (
-        ["CapitalExpenditure", "PurchaseOfPropertyPlantAndEquipment",
-         "PaymentsForPurchaseOfPropertyPlantAndEquipment"],
-        ["設備投資", "有形固定資産の取得"],
-    ),
-    "gender_wage_gap": (
-        ["WageDifference", "GenderPayGap", "DifferenceInWages",
-         "WagesDifference", "GenderWage"],
-        ["賃金の差異", "男女の賃金"],
-    ),
-    "net_sales": (
-        ["NetSales", "RevenueFromContractsWithCustomers", "OperatingRevenues",
-         "OrdinaryIncomeBNK", "RevenueIFRS"],
-        ["売上高", "営業収益", "経常収益"],
-    ),
-    "operating_income": (
-        ["OperatingIncome", "OperatingProfit"],
-        ["営業利益"],
-    ),
+RD_IDS = {
+    "jpcrp_cor:ResearchAndDevelopmentExpensesResearchAndDevelopmentActivities",
+    "jpigp_cor:ResearchAndDevelopmentExpenditureRecognizedAsExpenseDuringPeriodIFRS",
 }
-MAX_CANDIDATES = 40
+CAPEX_IDS = {
+    "jppfs_cor:PurchaseOfPropertyPlantAndEquipmentInvCF",
+    "jpigp_cor:PurchaseOfPropertyPlantAndEquipmentInvCFIFRS",
+    "jppfs_cor:PurchaseOfPropertyPlantAndEquipmentAndIntangibleAssetsInvCF",
+}
+WAGE_ID = ("jpcrp_cor:AllEmployeesDifferencesInWagesBetweenMaleAnd"
+           "FemaleEmployeesMetricsOfReportingCompany")
+SALES_IDS = [
+    "jpcrp_cor:NetSalesSummaryOfBusinessResults",
+    "jpcrp_cor:OperatingRevenue1SummaryOfBusinessResults",
+    "jpcrp_cor:OrdinaryIncomeSummaryOfBusinessResults",
+    "jpcrp_cor:OperatingRevenuesSummaryOfBusinessResults",
+]
 
 
 def scrub(text):
@@ -81,7 +76,7 @@ def fetch(doc_id):
 def parse_value(raw):
     if raw is None:
         return None
-    s = str(raw).strip().replace(",", "").replace("，", "")
+    s = str(raw).strip().strip('"').replace(",", "").replace("，", "")
     if s in ("", "-", "－", "―", "—"):
         return None
     try:
@@ -90,133 +85,132 @@ def parse_value(raw):
         return None
 
 
-DEBUG = {"headers": [], "sample_rows": []}
-
-
 def extract(data):
-    """CSV ZIP から候補行を拾う。戻り値: (candidates, csv_files, total_rows)"""
-    candidates = {m: [] for m in KEYWORDS}
+    """戻り値: dict(rd, capex, wage_gap, sales, sales_kind) 値なしはNone"""
+    found = {"rd": [], "capex": [], "wage_gap": [], "sales": []}
     zf = zipfile.ZipFile(io.BytesIO(data))
-    csv_files = 0
-    total_rows = 0
     for name in zf.namelist():
         if not name.lower().endswith(".csv"):
             continue
-        csv_files += 1
         text = zf.read(name).decode("utf-16", errors="ignore")
         lines = text.splitlines()
         if not lines:
             continue
-        header = lines[0].split("\t")
-        if len(DEBUG["headers"]) < 3:
-            DEBUG["headers"].append([h.strip() for h in header])
-            for line in lines[1:6]:
-                DEBUG["sample_rows"].append(line.split("\t")[:4])
-        idx = {h.strip().strip('"').lstrip("\ufeff"): i
-               for i, h in enumerate(header)}
+        header = [h.strip().strip('"').lstrip("\ufeff")
+                  for h in lines[0].split("\t")]
+        idx = {h: i for i, h in enumerate(header)}
 
-        def col(row, *names):
-            for n in names:
-                i = idx.get(n)
-                if i is not None and i < len(row):
-                    return row[i].strip().strip('"')
-            return ""
+        def col(row, n):
+            i = idx.get(n)
+            return row[i].strip().strip('"') if i is not None and i < len(row) else ""
 
         for line in lines[1:]:
             if not line.strip():
                 continue
-            total_rows += 1
             row = line.split("\t")
-            element_id = col(row, "要素ID")
-            item_name = col(row, "項目名")
-            for metric, (id_kws, name_kws) in KEYWORDS.items():
-                if len(candidates[metric]) >= MAX_CANDIDATES:
-                    continue
-                if any(k in element_id for k in id_kws) or \
-                        any(k in item_name for k in name_kws):
-                    value_raw = col(row, "値")
-                    candidates[metric].append({
-                        "element_id": element_id,
-                        "item_name": item_name,
-                        "context_id": col(row, "コンテキストID"),
-                        "relative_year": col(row, "相対年度"),
-                        "consolidated": col(row, "連結・個別"),
-                        "period_type": col(row, "期間・時点"),
-                        "unit": col(row, "単位"),
-                        "value_raw": value_raw,
-                        "value": parse_value(value_raw),
-                        "file": os.path.basename(name),
-                    })
-    return candidates, csv_files, total_rows
+            eid = col(row, "要素ID")
+            if eid in RD_IDS:
+                bucket = "rd"
+            elif eid in CAPEX_IDS:
+                bucket = "capex"
+            elif eid == WAGE_ID:
+                bucket = "wage_gap"
+            elif eid in SALES_IDS:
+                bucket = "sales"
+            else:
+                continue
+            value = parse_value(col(row, "値"))
+            if value is None:
+                continue
+            found[bucket].append({
+                "eid": eid,
+                "rel": col(row, "相対年度"),
+                "cons": col(row, "連結・個別"),
+                "ctx": col(row, "コンテキストID"),
+                "value": value,
+            })
+
+    def pick(bucket, prefer):
+        rows = found[bucket]
+        for pred in prefer:
+            for r in rows:
+                if pred(r):
+                    return r
+        return None
+
+    cur = lambda r: r["rel"] == "当期"  # noqa: E731
+    rd = pick("rd", [cur])
+    capex = pick("capex", [
+        lambda r: cur(r) and r["cons"] == "連結",
+        lambda r: cur(r) and r["cons"] == "その他",
+        cur,
+    ])
+    wage = pick("wage_gap", [lambda r: True])
+    sales = None
+    for sid in SALES_IDS:
+        sales = pick("sales", [
+            lambda r, s=sid: r["eid"] == s and cur(r)
+            and "NonConsolidated" not in r["ctx"],
+            lambda r, s=sid: r["eid"] == s and cur(r),
+        ])
+        if sales:
+            break
+    return {
+        "rd": rd["value"] if rd else None,
+        "capex": abs(capex["value"]) if capex else None,
+        "wage_gap": wage["value"] if wage else None,
+        "sales": sales["value"] if sales else None,
+        "sales_kind": sales["eid"].split(":")[-1] if sales else None,
+    }
 
 
 def main():
-    with open(os.path.join(HERE, "sample-100.csv"), encoding="utf-8") as f:
+    all_csv = os.path.join(HERE, "companies-all.csv")
+    src = all_csv if os.path.exists(all_csv) else os.path.join(HERE, "sample-100.csv")
+    with open(src, encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
+    print("source", os.path.basename(src), "companies", len(rows), flush=True)
     results = []
     for i, r in enumerate(rows, 1):
-        entry = {**r, "status": None, "candidates": {}, "present": {}}
+        entry = {"e": r["edinet_code"], "n": r["name"], "i": r["industry"],
+                 "doc": r["doc_id"]}
         try:
             data = fetch(r["doc_id"])
-            # APIエラー時はZIPでなくJSON/HTMLが返ることがある
             if data[:2] != b"PK":
                 entry["status"] = "fetch_failed:not_a_zip"
-                entry["error_head"] = scrub(data[:200].decode("utf-8", "ignore"))
             else:
-                candidates, csv_files, total_rows = extract(data)
-                entry["status"] = "downloaded"
-                entry["csv_files"] = csv_files
-                entry["total_rows"] = total_rows
-                entry["candidates"] = candidates
-                entry["present"] = {
-                    m: any(c["value"] is not None for c in cs)
-                    for m, cs in candidates.items()
-                }
+                entry.update(extract(data))
+                entry["status"] = "ok"
         except Exception as e:  # noqa: BLE001
             entry["status"] = f"fetch_failed:{scrub(e)}"
         results.append(entry)
-        print(i, r["name"], entry["status"],
-              {k: v for k, v in entry.get("present", {}).items() if v},
-              flush=True)
+        if i % 100 == 0 or i == len(rows):
+            ok = sum(1 for e in results if e["status"] == "ok")
+            print(i, "/", len(rows), "ok", ok, flush=True)
+            with open(os.path.join(OUT_DIR, "metrics-all.json"), "w",
+                      encoding="utf-8") as f:
+                json.dump(results, f, ensure_ascii=False)
         time.sleep(1.1)
 
-    with open(os.path.join(OUT_DIR, "results.json"), "w", encoding="utf-8") as f:
-        json.dump(results, f, ensure_ascii=False, indent=1)
-
-    downloaded = [e for e in results if e["status"] == "downloaded"]
+    ok = [e for e in results if e["status"] == "ok"]
     summary = {
-        "sample_size": len(results),
-        "downloaded": len(downloaded),
-        "fetch_failed": len(results) - len(downloaded),
-        "fetch_failure_reasons": dict(Counter(
-            e["status"] for e in results if e["status"] != "downloaded")),
-        "metrics": {},
+        "companies": len(results),
+        "ok": len(ok),
+        "fetch_failed": len(results) - len(ok),
+        "failure_reasons": dict(Counter(
+            e["status"] for e in results if e["status"] != "ok")),
+        "present": {m: sum(1 for e in ok if e.get(m) is not None)
+                    for m in ("rd", "capex", "wage_gap", "sales")},
+        "rd_and_sales": sum(1 for e in ok
+                            if e.get("rd") is not None and e.get("sales")),
+        "capex_and_sales": sum(1 for e in ok
+                               if e.get("capex") is not None and e.get("sales")),
     }
-    for metric in KEYWORDS:
-        present = [e for e in downloaded if e["present"].get(metric)]
-        element_ids = Counter(
-            c["element_id"] for e in downloaded
-            for c in e["candidates"].get(metric, []) if c["value"] is not None)
-        by_industry = {}
-        industries = sorted({e["industry"] for e in results})
-        for ind in industries:
-            total = sum(1 for e in results if e["industry"] == ind)
-            got = sum(1 for e in present if e["industry"] == ind)
-            by_industry[ind] = {"present": got, "total": total}
-        summary["metrics"][metric] = {
-            "present_companies": len(present),
-            "present_of_sample": f"{len(present)}/{len(results)}",
-            "present_of_downloaded": f"{len(present)}/{len(downloaded)}",
-            "candidate_rows_no_value_only": sum(
-                1 for e in downloaded
-                if e["candidates"].get(metric) and not e["present"].get(metric)),
-            "no_candidate_companies": sum(
-                1 for e in downloaded if not e["candidates"].get(metric)),
-            "top_element_ids": element_ids.most_common(15),
-            "by_industry": by_industry,
-        }
-    summary["debug"] = DEBUG
-    with open(os.path.join(OUT_DIR, "summary.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT_DIR, "metrics-all.json"), "w",
+              encoding="utf-8") as f:
+        json.dump(results, f, ensure_ascii=False)
+    with open(os.path.join(OUT_DIR, "summary-all.json"), "w",
+              encoding="utf-8") as f:
         json.dump(summary, f, ensure_ascii=False, indent=1)
     print(json.dumps(summary, ensure_ascii=False, indent=1))
 
