@@ -84,6 +84,9 @@ KATAKANA_ONLY = re.compile(r'^[ァ-ヶー・\s　]+$')
 KANJI_ONLY = re.compile(r'^[一-龥々〆ヵヶ]+$')
 
 
+PLAN_LIKE = re.compile(r'(強化|向上|推進|拡大|創出|浸透|促進|確立|構築|改善|最大化|効率化|高度化)$')
+
+
 def is_word(t):
     """理念の言葉として載せてよいか。見出しそのもの・計画や方針の名前・切れ端・ただの用語を落とす。"""
     s = str(t).strip(' 　「」『』"“”')
@@ -92,6 +95,12 @@ def is_word(t):
     if re.match(r'(に|の|を|は|が|で|へ|や|と)[一-龥ァ-ヶ]', s) or re.search(r'効率化|領域$', s):  # 文の途中から始まる切れ端・事業の説明
         return False
     if s.count('（') + s.count('(') != s.count('）') + s.count(')') or s.count('「') != s.count('」'):  # 括弧が閉じていない
+        return False
+    if PLAN_LIKE.search(s.rstrip('。')) and '。' not in s and len(s) <= 30:  # 「マーケティング強化」「人財力と組織力の向上」などの施策名
+        return False
+    if re.search(r'達成に向け|[（(]以下|以下、|基盤づくり', s):
+        return False
+    if len(s) == 60 and not re.search(r'[。」）！!.?？』]$', s):  # 以前の抜き出しで60字で切れた言葉
         return False
     if KATAKANA_ONLY.match(s) or (KANJI_ONLY.match(s) and len(s) > 6):  # 「ロボティクス」「積極的人財投資」などの用語
         return False
@@ -182,9 +191,9 @@ def verify(words, full):
     """原文に一字一句ある言葉だけを残す。"""
     f, out, seen = squash(full), [], set()
     for w in words:
-        t = str(w.get('text', '')).strip()[:60]
+        t = str(w.get('text', '')).strip()
         q = squash(t)
-        if len(q) < 4 or q not in f or q in seen or PRONOUN.search(t) or re.search(r'とおり|以下の|おります|について', t) or not is_word(t):
+        if len(t) > 120 or len(q) < 4 or q not in f or q in seen or PRONOUN.search(t) or re.search(r'とおり|以下の|おります|について', t) or not is_word(t):
             continue
         seen.add(q)
         kind = w.get('kind') if w.get('kind') in KINDS else 'その他'

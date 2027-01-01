@@ -396,6 +396,18 @@ def test_all():
         for t in ['私たちは”みんなと暮らすマチ”を幸せにします。', '相互信頼・相互責任', '進取創造', '加入者本位', 'Respect every voice.',
                   'はたらく人の活きがいを追求し、環境にやさしい“ものづくり”で社会に貢献する', 'おかげさま', '三信条（信念・誠実・努力）']:
             assert site.word_ok(t, '株式会社サンプル'), t
+        # 施策の名前・60字で切れた言葉は理念として載せない
+        for t in ['マーケティング強化', '経営理念浸透・人材強化', '人財力と組織力の向上', 'ビジョン達成に向け、成長サイクルのスピードを上げる',
+                  '経営理念やミッション・ビジョン・バリュー（以下、MVV）', 'あ' * 59 + 'い']:
+            assert not mvv.is_word(t), t
+        assert mvv.is_word('人間尊重の精神とお客さま第一義に基づき、創造と革新の経営を通じて、楽しく豊かなパーソナルライフの実現と生活文化の向上に貢献します。')
+        # 会社のロゴ：ロゴの画像を選び、バナー・写真・下の方のロゴは選ばない。無ければ apple-touch-icon。http は https で指す
+        h = ('<link rel="apple-touch-icon" href="/apple.png"><header><a class="site-logo" href="/"><img src="/img/hd_logo.svg" alt="サンプル株式会社"></a>'
+             '<img src="/img/banner_recruit.jpg" alt="採用"><img src="/img/mv_01.jpg"></header><footer><img src="/img/ft_logo.png" alt="ロゴ"></footer>')
+        assert site.find_logo(h, 'https://sample.co.jp/', '株式会社サンプル') == 'https://sample.co.jp/img/hd_logo.svg'
+        assert site.find_logo('<link rel="apple-touch-icon" href="/a.png"><img src="/x.jpg">', 'https://s.jp/') == 'https://s.jp/a.png'
+        assert site.find_logo('<h1><img src="/images/title.png" alt="サンプル工業株式会社"></h1>', 'http://s.jp/top/', 'サンプル工業株式会社') == 'https://s.jp/images/title.png'
+        assert site.find_logo('<img src="/photo_a.jpg" alt="サンプル工業の工場">', 'https://s.jp/', 'サンプル工業株式会社') == ''
         # 似た言葉は1つにまとめる（括弧の補足を除いて、含まれるほうを落とす）
         got = [w['text'] for w in mvv.dedupe([{'text': 'サステナグロースカンパニーをもっと。'}, {'text': 'サステナグロースカンパニー（持続的成長企業）'}, {'text': '挑戦'}, {'text': '挑戦'}])]
         assert got == ['サステナグロースカンパニーをもっと。', '挑戦'], got

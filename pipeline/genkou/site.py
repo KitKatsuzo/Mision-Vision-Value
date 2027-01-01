@@ -138,6 +138,84 @@ def word_ok(text, company=''):
     return bool(FOUR.match(s) or (KANJI_LIST.search(s) and not re.search(r'[ァ-ヶA-Za-z]', s)))  # ひらがなの無い言葉は、商品名などを落として、漢字の価値観だけ残す
 
 
+IMG = re.compile(r'(?is)<img\b([^>]*)>')
+ATTR = re.compile(r'(?is)([\w:-]+)\s*=\s*("[^"]*"|\'[^\']*\'|[^\s>]+)')
+NOT_LOGO = re.compile(r'banner|bnr|slide|mv_|kv_|hero|photo|thumb|sns|twitter|facebook|instagram|youtube|pmark|privacy|'
+                      r'arrow|menu|btn|button|recruit|badge|cert|ninsho|kenko|eruboshi|kurumin|bg_|background|spacer|blank', re.I)
+LOGO_BOX = re.compile(r'(?i)(class|id)=["\'][^"\']*logo')
+TOUCH = re.compile(r'(?is)<link\b[^>]*rel=["\'][^"\']*apple-touch-icon[^"\']*["\'][^>]*>')
+
+
+def _attrs(tag):
+    return {k.lower(): html.unescape(v.strip('\'"')) for k, v in ATTR.findall(tag)}
+
+
+def find_logo(h, base, company=''):
+    """トップページから会社のロゴ画像のURLを探す（画像は保存せず、公式サイトの画像を指すだけ）。
+    1) class・id・ファイル名・代替テキストに logo／ロゴ／社名がある画像（ページの上のほうを優先）
+    2) 無ければ apple-touch-icon（正方形のロゴが多い）"""
+    if not h:
+        return ''
+    core = _core(company)
+    cands = []
+    head_end = max(len(h) // 3, 20000)
+    for m in IMG.finditer(h[:400000]):
+        a = _attrs(m.group(1))
+        src = a.get('src') or a.get('data-src') or a.get('data-lazy-src') or ''
+        if not src or src.startswith('data:'):
+            continue
+        blob = ' '.join([a.get('class', ''), a.get('id', ''), src.rsplit('/', 1)[-1], a.get('alt', '')])
+        around = h[max(0, m.start() - 200):m.start()]
+        s = 0
+        if re.search(r'logo|ロゴ', blob, re.I):
+            s += 6
+        if LOGO_BOX.search(around):
+            s += 4  # ロゴの枠（<a class="logo"> など）の中
+        if core and core in unicodedata.normalize('NFKC', a.get('alt', '')).replace(' ', ''):
+            s += 4  # 代替テキストが社名
+        if re.search(r'(?i)<h1\b', around[-120:]):
+            s += 2
+        if m.start() < head_end:
+            s += 2
+        if re.search(r'\.svg(\?|$)', src, re.I):
+            s += 1
+        if re.search(r'footer|foot|ft_', blob + around, re.I):
+            s -= 3
+        if NOT_LOGO.search(blob):
+            s -= 6
+        if s >= 6:
+            cands.append((s, -m.start(), src))
+    url = ''
+    if cands:
+        url = max(cands)[2]
+    else:
+        m = TOUCH.search(h)
+        if m:
+            url = _attrs(m.group(0)).get('href', '')
+    if not url:
+        return ''
+    if url.startswith('//'):
+        url = 'https:' + url
+    url = urllib.parse.urljoin(base, url)
+    if url.startswith('http://'):
+        url = 'https://' + url[7:]  # http の画像は https のサイトに出せないので https で指す（無ければ画面側で印に戻す）
+    return url if url.startswith('https://') else ''
+
+
+def read_logo(url, company='', reader=None):
+    """→ {'logo': 画像URL or '', 'err': ''}"""
+    if not url:
+        return {'logo': '', 'err': 'ホームページの登録なし'}
+    if not re.match(r'https?://', url):
+        url = 'https://' + url
+    rd = reader or Reader()
+    h, err = rd.get(url)
+    if h is None:
+        return {'logo': '', 'err': err}
+    lg = find_logo(h, url, company)
+    return {'logo': lg, 'err': '' if lg else 'ロゴを見つけられない'}
+
+
 def read_words(url, company='', cfg=None, reader=None):
     """→ {'words': [...], 'by': 'ai'|'rule'|'fail'|'none', 'src': 読んだページ, 'pages': [...], 'err': ''}"""
     if not url:
