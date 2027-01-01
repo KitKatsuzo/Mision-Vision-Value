@@ -252,22 +252,26 @@ def main(argv=None):
     lst = jload(lpath, {})
     lmax = int(os.environ.get('LOGO_MAX') or 1500)
     lreader, ldone, old_day = site.Reader(), 0, (today - dt.timedelta(days=90)).isoformat()
-    for e in sorted((e for e, r in recs.items() if r.get('jcn')), key=lambda e: (lst.get(recs[e]['jcn']) or {}).get('at', '')):
+    # 言行チェッカー（Vision-checker）側で集めた、上場していない会社の公式サイト（法人番号 → URL・社名）も見る
+    extra = jload(os.path.join(a.state, 'logo_extra.json'), {})
+    targets = {r['jcn']: {'name': r.get('name', ''), 'url': (r.get('profile') or {}).get('url', '')} for r in recs.values() if r.get('jcn')}
+    for k, x in extra.items():
+        targets.setdefault(k, {'name': x.get('name', ''), 'url': x.get('url', '')})
+    for j in sorted(targets, key=lambda j: (lst.get(j) or {}).get('at', '')):
         if ldone >= lmax or time.time() > deadline - 5 * 60:
             break
-        r = recs[e]
-        j, st = r['jcn'], lst.get(r['jcn']) or {}
+        r, st = targets[j], lst.get(j) or {}
         if st.get('at', '') > old_day:
             continue  # 90日以内に見た会社は見直さない
         try:
-            url = (r.get('profile') or {}).get('url') or st.get('url') or ''
-            if not url and gtoken:
+            url = r.get('url') or st.get('url') or ''
+            if not url and gtoken and j.isdigit():
                 url = gbiz.basic(gtoken, j).get('url', '')
             got = site.read_logo(url, r.get('name', ''), lreader)
             lst[j] = {'url': url, 'logo': got['logo'], 'err': got['err'], 'at': today.isoformat()}
             ldone += 1
         except Exception as err:  # 1社の失敗で全体を止めない
-            log('ロゴを読めません', e, err)
+            log('ロゴを読めません', j, err)
     jsave(lpath, lst, compact=True)
     log('ロゴを見た', ldone, '／見つかった', sum(1 for x in lst.values() if x.get('logo')), '／記録', len(lst))
 
@@ -314,15 +318,17 @@ def main(argv=None):
     jsave(os.path.join(a.out, 'companies.json'), rows, compact=True)
     jsave(os.path.join(a.out, 'words.json'), words, compact=True)
     logos = {}
-    for e, r in recs.items():  # 画面用：会社コード（E…／J…）と法人番号の両方から引けるようにする
-        lg = (lst.get(r.get('jcn') or '') or {}).get('logo')
-        if lg:
-            logos[e] = logos[r['jcn']] = lg
+    for j, x in lst.items():  # 画面用：法人番号と会社コード（E…／J…）の両方から引けるようにする
+        if x.get('logo'):
+            logos[j] = x['logo']
+    for e, r in recs.items():
+        if logos.get(r.get('jcn') or ''):
+            logos[e] = logos[r['jcn']]
     jsave(os.path.join(a.out, 'logos.json'), logos, compact=True)
     jsave(os.path.join(a.out, 'meta.json'), {
         'built': today.isoformat(), 'companies': len(rows), 'tracked': sum(1 for r in rows if r['kept'] is not None),
         'industries': sorted(inds.items(), key=lambda x: -x[1]), 'years': years, 'model': aicfg['model'] if aicfg else None, 'words': len(words),
-        'gbiz': bool(gtoken), 'ai': ai.summary(), 'logos': sum(1 for k in logos if not k[:1].isdigit()),
+        'gbiz': bool(gtoken), 'ai': ai.summary(), 'logos': sum(1 for x in lst.values() if x.get('logo')),
         'kenko': {'year': (re.search(r'(20\d\d)', wurl) or [None, ''])[1], 'listed': sum(1 for r in rows if r['hk'] and r['l']),
                   'unlisted': sum(1 for r in rows if r['hk'] and not r['l']), 'w500': sum(1 for r in rows if r['w5']),
                   'in_list': len(wst.get('list') or [])},
