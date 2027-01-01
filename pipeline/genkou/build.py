@@ -23,7 +23,7 @@ import os
 import re
 import time
 
-from . import ai, bench, check, edinet, extract, gbiz, mvv, promises, site, white
+from . import wikidata, ai, bench, check, edinet, extract, gbiz, mvv, promises, site, white
 
 
 def log(*a):
@@ -260,6 +260,25 @@ def main(argv=None):
     targets = {r['jcn']: {'name': r.get('name', ''), 'url': (r.get('profile') or {}).get('url', '')} for r in recs.values() if r.get('jcn')}
     for k, x in extra.items():
         targets.setdefault(k, {'name': x.get('name', ''), 'url': x.get('url', '')})
+    # gBizINFO に公式サイトの登録がない会社は、ウィキデータ（法人番号 → 公式サイト）で補う。30日に1回だけ問い合わせる
+    wpath2 = os.path.join(a.state, 'wikidata_sites.json')
+    wd = jload(wpath2, {'at': '', 'sites': {}, 'asked': []})
+    need = [j for j in targets if j.isdigit() and not targets[j]['url'] and (lst.get(j) or {}).get('err') in (None, 'ホームページの登録なし')]
+    ask = [j for j in need if wd['at'] < (today - dt.timedelta(days=30)).isoformat() or j not in set(wd.get('asked') or [])]
+    if ask and time.time() < deadline - 30 * 60:
+        try:
+            wd['sites'].update(wikidata.sites(ask))
+            wd['asked'] = sorted(set(wd.get('asked') or []) | set(ask))
+            wd['at'] = today.isoformat()
+            jsave(wpath2, wd, compact=True)
+        except Exception as err:
+            log('ウィキデータを読めません', err)
+    for j, u in (wd.get('sites') or {}).items():
+        if j in targets and not targets[j]['url']:
+            targets[j]['url'] = u
+            if (lst.get(j) or {}).get('err') == 'ホームページの登録なし':
+                lst[j]['at'] = ''  # URLが見つかったので、次に読み直す
+    log('ウィキデータで公式サイトを補った', sum(1 for j in need if (wd.get('sites') or {}).get(j)), '／登録のない会社', len(need))
     for j in sorted(targets, key=lambda j: (lst.get(j) or {}).get('at', '')):
         if ldone >= lmax or time.time() > deadline - 5 * 60:
             break

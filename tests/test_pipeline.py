@@ -10,10 +10,11 @@ import re
 import shutil
 import sys
 import tempfile
+import urllib.parse
 import zipfile
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'pipeline'))
-from genkou import ai, build, check, edinet, extract, gbiz, mvv, net, promises, site  # noqa: E402
+from genkou import ai, build, check, edinet, extract, gbiz, mvv, net, promises, site, wikidata  # noqa: E402
 
 YEARS = [2021, 2022, 2023, 2024, 2025]
 BANKS = [('E00001', 'Ａ銀行株式会社', 'エーギンコウ', '8001'), ('E00002', 'Ｂ銀行株式会社', 'ビーギンコウ', '8002'),
@@ -419,6 +420,17 @@ def test_all():
              '<a href="https://www.x.co.jp/"><img src="/img/hd_ci.png" alt="ホクト株式会社"></a><img src="/img/logo_white.svg"></header>')
         assert site.find_logo(h, 'https://www.x.co.jp/', 'ホクト株式会社') == 'https://www.x.co.jp/img/hd_ci.png'
         assert site.bad_logo('https://a.jp/img/logo_white.svg?v=1') and not site.bad_logo('https://a.jp/img/logo.svg')
+        # ウィキデータ：法人番号 → 公式サイト（gBizINFO に登録がない会社の補い）
+        orig_get, asked = wikidata.net.get, []
+        def fake_get(url, headers=None, **k):
+            asked.append(url)
+            return {}, json.dumps({'results': {'bindings': [{'jcn': {'value': '1234567890123'}, 'site': {'value': 'https://miyako.example/'}}]}}).encode()
+        wikidata.net.get, wikidata.WAIT = fake_get, 0
+        try:
+            assert wikidata.sites(['1234567890123', 'x', '1234567890123']) == {'1234567890123': 'https://miyako.example/'}
+            assert len(asked) == 1 and 'P3225' in urllib.parse.unquote(asked[0])
+        finally:
+            wikidata.net.get = orig_get
         # 似た言葉は1つにまとめる（括弧の補足を除いて、含まれるほうを落とす）
         got = [w['text'] for w in mvv.dedupe([{'text': 'サステナグロースカンパニーをもっと。'}, {'text': 'サステナグロースカンパニー（持続的成長企業）'}, {'text': '挑戦'}, {'text': '挑戦'}])]
         assert got == ['サステナグロースカンパニーをもっと。', '挑戦'], got
