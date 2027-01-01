@@ -41,4 +41,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data pipeline/state
           git diff --cached --quiet || git commit -m "データ更新 $(date -u +%Y-%m-%d)"
-          git push
+          # 実行中に仕組みの更新が入っていても保存できるように、取り込んでから送る
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 10; done
