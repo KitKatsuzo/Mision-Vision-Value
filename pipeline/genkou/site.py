@@ -141,13 +141,22 @@ def word_ok(text, company=''):
 IMG = re.compile(r'(?is)<img\b([^>]*)>')
 ATTR = re.compile(r'(?is)([\w:-]+)\s*=\s*("[^"]*"|\'[^\']*\'|[^\s>]+)')
 NOT_LOGO = re.compile(r'banner|bnr|slide|mv_|kv_|hero|photo|thumb|sns|twitter|facebook|instagram|youtube|pmark|privacy|'
-                      r'arrow|menu|btn|button|recruit|badge|cert|ninsho|kenko|eruboshi|kurumin|bg_|background|spacer|blank', re.I)
+                      r'arrow|menu|btn|button|recruit|badge|cert|ninsho|kenko|eruboshi|kurumin|bg_|background|spacer|blank|'
+                      # 季節・キャンペーンの画像（例：202101_oshogatsu_Line.png）と、白い背景では見えない白抜きのロゴ
+                      r'shogatsu|newyear|new_year|xmas|christmas|campaign|season|anniv|summer|winter|'
+                      r'white|wht|nega|reverse|_w\.|-w\.|club|^\d{6,8}[_-]', re.I)
+HOME_LINK = re.compile(r'(?is)<a\b[^>]*href=["\'](/|\./|index\.html?|https?://[^/"\']+/?)["\'][^>]*>(?:(?!</a>).){0,400}$')
 LOGO_BOX = re.compile(r'(?i)(class|id)=["\'][^"\']*logo')
 TOUCH = re.compile(r'(?is)<link\b[^>]*rel=["\'][^"\']*apple-touch-icon[^"\']*["\'][^>]*>')
 
 
 def _attrs(tag):
     return {k.lower(): html.unescape(v.strip('\'"')) for k, v in ATTR.findall(tag)}
+
+
+def bad_logo(url):
+    """以前の回で選んだロゴが、今の見分け方では外すもの（季節の画像・白抜きなど）か。"""
+    return bool(url) and bool(NOT_LOGO.search(url.split('?')[0].rsplit('/', 1)[-1]))
 
 
 def find_logo(h, base, company=''):
@@ -171,6 +180,8 @@ def find_logo(h, base, company=''):
             s += 6
         if LOGO_BOX.search(around):
             s += 4  # ロゴの枠（<a class="logo"> など）の中
+        if HOME_LINK.search(around) and m.start() < head_end:
+            s += 3  # ページの上のほうで、トップページへ戻るリンクの中の画像（たいていロゴ）
         if core and core in unicodedata.normalize('NFKC', a.get('alt', '')).replace(' ', ''):
             s += 4  # 代替テキストが社名
         if re.search(r'(?i)<h1\b', around[-120:]):
@@ -181,8 +192,8 @@ def find_logo(h, base, company=''):
             s += 1
         if re.search(r'footer|foot|ft_', blob + around, re.I):
             s -= 3
-        if NOT_LOGO.search(blob):
-            s -= 6
+        if NOT_LOGO.search(blob) or NOT_LOGO.search(src.rsplit('/', 1)[-1]):
+            s -= 8
         if s >= 6:
             cands.append((s, -m.start(), src))
     url = ''

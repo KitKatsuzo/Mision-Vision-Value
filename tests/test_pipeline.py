@@ -414,6 +414,11 @@ def test_all():
         assert site.find_logo('<link rel="apple-touch-icon" href="/a.png"><img src="/x.jpg">', 'https://s.jp/') == 'https://s.jp/a.png'
         assert site.find_logo('<h1><img src="/images/title.png" alt="サンプル工業株式会社"></h1>', 'http://s.jp/top/', 'サンプル工業株式会社') == 'https://s.jp/images/title.png'
         assert site.find_logo('<img src="/photo_a.jpg" alt="サンプル工業の工場">', 'https://s.jp/', 'サンプル工業株式会社') == ''
+        # 季節の画像・白抜きのロゴは選ばず、トップへ戻るリンクの中の画像を選ぶ
+        h = ('<header><a href="/"><img src="/img/202101_oshogatsu_Line.png" alt="ホクト"></a>'
+             '<a href="https://www.x.co.jp/"><img src="/img/hd_ci.png" alt="ホクト株式会社"></a><img src="/img/logo_white.svg"></header>')
+        assert site.find_logo(h, 'https://www.x.co.jp/', 'ホクト株式会社') == 'https://www.x.co.jp/img/hd_ci.png'
+        assert site.bad_logo('https://a.jp/img/logo_white.svg?v=1') and not site.bad_logo('https://a.jp/img/logo.svg')
         # 似た言葉は1つにまとめる（括弧の補足を除いて、含まれるほうを落とす）
         got = [w['text'] for w in mvv.dedupe([{'text': 'サステナグロースカンパニーをもっと。'}, {'text': 'サステナグロースカンパニー（持続的成長企業）'}, {'text': '挑戦'}, {'text': '挑戦'}])]
         assert got == ['サステナグロースカンパニーをもっと。', '挑戦'], got

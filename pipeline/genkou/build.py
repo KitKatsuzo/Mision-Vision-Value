@@ -252,6 +252,9 @@ def main(argv=None):
     lst = jload(lpath, {})
     lmax = int(os.environ.get('LOGO_MAX') or 1500)
     lreader, ldone, old_day = site.Reader(), 0, (today - dt.timedelta(days=90)).isoformat()
+    for x in lst.values():  # 見分け方を直したので、今の基準で外れるロゴ（季節の画像・白抜きなど）は次に読み直す
+        if site.bad_logo(x.get('logo')):
+            x['logo'], x['at'] = '', ''
     # 言行チェッカー（Vision-checker）側で集めた、上場していない会社の公式サイト（法人番号 → URL・社名）も見る
     extra = jload(os.path.join(a.state, 'logo_extra.json'), {})
     targets = {r['jcn']: {'name': r.get('name', ''), 'url': (r.get('profile') or {}).get('url', '')} for r in recs.values() if r.get('jcn')}
