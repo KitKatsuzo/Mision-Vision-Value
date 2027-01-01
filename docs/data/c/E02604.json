@@ -24,17 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "わが社は、常に新しい事務機器・事務システムを提供し、事務の合理化と能率向上に資し、企業の繁栄と社会の福祉に貢献できること",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100ZP6G",
   "end": "2026-09-30"
@@ -77,16 +68,7 @@
    "avg": 23.0
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- },
+ "check": {},
  "history": {
   "docs_key": "S100PVUL,S100SJMM,S100V0MD,S100XCRL,S100ZP6G",
   "periods": [

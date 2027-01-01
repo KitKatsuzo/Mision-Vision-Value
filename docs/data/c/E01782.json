@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "電子部品の製造とサービスを通じて世界のお客様に満足して頂ける仕事をいつも提供し続けることにより、豊かな社会の実現に貢献す",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "さぁ、NOBLEと実現しよう Together, we make good sense.",
     "kind": "その他",
     "themes": []
@@ -81,7 +73,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YDZX",
   "end": "2026-03-31"
@@ -125,6 +117,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "14.2%",
+     "avg": "20%",
+     "pos": 42,
+     "n": 230,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "avg",
    "facts": [
@@ -147,31 +160,6 @@
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "14.2%",
-     "avg": "20%",
-     "pos": 42,
-     "n": 230,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
   }
  },
  "history": {

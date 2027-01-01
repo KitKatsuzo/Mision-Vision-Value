@@ -28,17 +28,49 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "社会やお客様との良好な関係を築く",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "ブランドイメージや価値の向上に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社会や様々なステークホルダーの皆様とコミュニケーションを図り、良好な関係性を築くことを目指します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "http://www.yazaki-group.com/company/sns_policy/",
   "pages": [
    "http://www.yazaki-group.com/",
    "http://www.yazaki-group.com/company/sns_policy/"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
  "updated": "2027-01-01",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

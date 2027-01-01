@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "A Company for Imagination & Innovation ― 常に変化と成長を続け顧客と社会に革新を",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
-   },
-   {
     "text": "ITを駆使して顧客企業の価値を創造すること",
     "kind": "ミッション",
     "themes": [
@@ -49,7 +41,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100ZJR8",
   "end": "2026-08-31"
@@ -93,46 +85,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "41.8%",
-     "avg": "45.6%",
-     "pos": 47,
-     "n": 609,
-     "src": "有価証券報告書",
-     "at": "2026-08-31",
-     "good": 0
-    },
-    {
-     "kind": "promise",
-     "k": "海外出身人財比率（注11）を将来的に40％以上にすることを目指しております。",
-     "p": 0,
-     "val": "nodata",
-     "src": "有価証券報告書",
-     "at": "2024-08-31",
-     "good": 0
-    }
-   ]
-  },
-  "grow": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "promise",
-     "k": "海外出身人財比率（注11）を将来的に40％以上にすることを目指しております。",
-     "p": 0,
-     "val": "nodata",
-     "src": "有価証券報告書",
-     "at": "2024-08-31",
-     "good": 0
-    }
-   ]
-  },
   "sincere": {
    "v": "hard",
    "facts": []

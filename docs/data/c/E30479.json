@@ -26,25 +26,10 @@
  "mvv": {
   "words": [
    {
-    "text": "常に豊かな知性と感性を磨き、市場に適応した価値ある製品を創出し、豊かな社会の実現と地球環境の保全に貢献するとともに、私た",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "Powerfully Small!",
     "kind": "その他",
     "themes": [
      "challenge"
-    ]
-   },
-   {
-    "text": "CMOS電源ICと半導体パワーデバイスで、持続的成長と共に省エネ社会を推進し、全てのステークホルダーが誇れる半導体企業へ",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
     ]
    },
    {
@@ -55,7 +40,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YFAJ",
   "end": "2026-03-31"
@@ -99,14 +84,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "gap",
    "facts": [

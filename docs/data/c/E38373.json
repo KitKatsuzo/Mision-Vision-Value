@@ -26,25 +26,10 @@
  "mvv": {
   "words": [
    {
-    "text": "高度な信頼性を求められる国内外の社会基盤（パブリック＆フィナンシャル）サービスの領域において、専門性の高いIT技能集団に",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "公共分野におけるシステム開発事業での安定的成長",
     "kind": "ビジョン",
     "themes": [
      "grow"
-    ]
-   },
-   {
-    "text": "金融分野における市場動向に合わせた提案型営業の推進",
-    "kind": "ビジョン",
-    "themes": [
-     "speed"
     ]
    },
    {
@@ -62,13 +47,6 @@
     ]
    },
    {
-    "text": "多様な人材の活躍推進",
-    "kind": "その他",
-    "themes": [
-     "diverse"
-    ]
-   },
-   {
     "text": "IT人材の育成",
     "kind": "その他",
     "themes": [
@@ -83,7 +61,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100XTGF",
   "end": "2025-12-31"
@@ -127,20 +105,8 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "grow": {
    "v": "none",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
    "facts": []
   },
   "challenge": {
@@ -197,34 +163,9 @@
     }
    ]
   },
-  "diverse": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "3.1%",
-     "avg": "14.3%",
-     "pos": 5,
-     "n": 439,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "50%",
-     "avg": "85.7%",
-     "pos": 14,
-     "n": 382,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   }
  },
  "certs": [

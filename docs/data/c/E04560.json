@@ -24,17 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "会社・商品・自己を変革し続けていくことで、大きな市場環境の変化に対応し、厳しい環境下においても、独創的な発想のもと挑戦を",
-    "kind": "その他",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100XS71",
   "end": "2025-12-31"
@@ -77,29 +68,7 @@
    "avg": 40.3
   }
  },
- "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "188.4%",
-     "avg": "40.3%",
-     "pos": 92,
-     "n": 554,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    }
-   ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  }
- },
+ "check": {},
  "history": {
   "docs_key": "S100NRSN,S100QGQZ,S100T41H,S100VG23,S100XS71",
   "periods": [

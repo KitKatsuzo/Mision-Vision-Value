@@ -22,17 +22,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "社会課題解決のための革新技術の創生、新産業創出の推進、未来開拓に挑戦する人材の育成をスパイラルを描くように同時展開するこ",
-    "kind": "ビジョン",
-    "themes": [
-     "society",
-     "challenge"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YIAC",
   "end": "2026-03-31"
@@ -61,29 +52,7 @@
    "avg": 32.2
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "78.9%",
-     "avg": "32.2%",
-     "pos": 90,
-     "n": 50,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  }
- },
+ "check": {},
  "history": {
   "docs_key": "S100OMMW,S100RANA,S100TQLO,S100W3SR,S100YIAC",
   "periods": [

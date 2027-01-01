@@ -48,22 +48,6 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちはヒューマン・キャピタル（HC＝人的資本）分野を中心に、幅広いソリューションやテクノロジー等の価値提供により、お客",
-    "kind": "ミッション",
-    "themes": [
-     "society",
-     "grow"
-    ]
-   },
-   {
-    "text": "事業活動を通じたSDGsの実現に向け、「HC分野を中心に、多様なケイパビリティを持つ “プロフェッショナルな企業”」をめ",
-    "kind": "ビジョン",
-    "themes": [
-     "society",
-     "diverse"
-    ]
-   },
-   {
     "text": "社員一人ひとりの“自己成長実感と事業成長とが 共鳴し合う企業”をめざします",
     "kind": "ビジョン",
     "themes": [
@@ -72,7 +56,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "https://www.nttexc.co.jp/corporate/mv/",
   "pages": [
@@ -85,34 +69,9 @@
  "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "grow": {
    "v": "none",
    "facts": []
-  },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2026",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "えるぼし-認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "",
-     "good": 1
-    }
-   ]
   },
   "care": {
    "v": "match",

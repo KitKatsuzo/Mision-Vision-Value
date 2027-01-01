@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "TBSグループは、時代を超えて世界の人々に愛されるコンテンツとサービスを創り出し、多様な価値観が尊重され、希望にあふれる",
-    "kind": "経営理念",
-    "themes": [
-     "diverse",
-     "society"
-    ]
-   },
-   {
     "text": "最高の“時”で、明日の世界をつくる。",
     "kind": "ビジョン",
     "themes": [
@@ -69,7 +61,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YI1U",
   "end": "2026-03-31"
@@ -113,6 +105,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "diverse": {
    "v": "match",
    "facts": [
@@ -141,14 +141,6 @@
      "good": 1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   },
   "team": {
    "v": "hard",

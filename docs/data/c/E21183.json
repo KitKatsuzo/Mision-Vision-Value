@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "Otsuka-people creating new products for better health worldw",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "challenge"
-    ]
-   },
-   {
     "text": "企業理念のもと、事業を通じた社会課題の解決に取り組み、自らの持続的な成長と健康でサステナブルな社会の実現を目指す",
     "kind": "パーパス",
     "themes": [
@@ -80,7 +72,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100XUA7",
   "end": "2025-12-31"
@@ -128,23 +120,6 @@
    "v": "none",
    "facts": []
   },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "64.8%",
-     "avg": "25%",
-     "pos": 76,
-     "n": 63,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    }
-   ]
-  },
   "grow": {
    "v": "none",
    "facts": []
@@ -189,6 +164,23 @@
   "team": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "64.8%",
+     "avg": "25%",
+     "pos": 76,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
   }
  },
  "certs": [

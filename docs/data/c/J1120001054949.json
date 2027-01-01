@@ -30,14 +30,6 @@
  "mvv": {
   "words": [
    {
-    "text": "われわれは個々の人間に与えられている可能性を発見しその能力を最大限に伸ばすことにより健全にして有能な人材の育成をはかり地",
-    "kind": "経営理念",
-    "themes": [
-     "grow",
-     "society"
-    ]
-   },
-   {
     "text": "人材の育成による社会貢献",
     "kind": "経営理念",
     "themes": [
@@ -72,7 +64,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "https://www.kumon.ne.jp/job/feature/top-message_philosophy.html",
   "pages": [
@@ -86,10 +78,6 @@
  "updated": "2026-12-29",
  "bench": {},
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
@@ -100,6 +88,10 @@
   },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

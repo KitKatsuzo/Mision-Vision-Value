@@ -33,13 +33,6 @@
     ]
    },
    {
-    "text": "・Customers：お客様第一主義わたくしたち豊和銀行は、常にお客さまに寄り添い、ありがとうと言っていただける銀行を目",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "・Challenge&Change：挑戦と変革わたくしたち豊和銀行は、たゆまぬ挑戦と変革により、未来を切り開きます。",
     "kind": "経営理念",
     "themes": [
@@ -75,7 +68,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YF85",
   "end": "2026-03-31"
@@ -123,10 +116,6 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -143,6 +132,10 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  },
  "history": {

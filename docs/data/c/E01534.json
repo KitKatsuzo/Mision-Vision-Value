@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "われわれは、「ぜったい 成しとげる」という強い意志を持ち、お客様の期待の一歩先を行く自働化機械とサービスを提供し続けます",
-    "kind": "行動指針",
-    "themes": [
-     "challenge",
-     "sincere"
-    ]
-   },
-   {
     "text": "企業は生活協同体である",
     "kind": "経営理念",
     "themes": [
@@ -47,11 +39,6 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "持続的な企業価値向上",
-    "kind": "ビジョン",
-    "themes": []
    },
    {
     "text": "「価値創造企業」",
@@ -83,7 +70,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YHZL",
   "end": "2026-03-31"
@@ -127,27 +114,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "9.9%",
-     "avg": "27.5%",
-     "pos": 29,
-     "n": 209,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "care": {
    "v": "match",
    "facts": [
@@ -185,8 +151,29 @@
    "v": "none",
    "facts": []
   },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.9%",
+     "avg": "27.5%",
+     "pos": 29,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  },

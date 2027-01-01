@@ -35,14 +35,6 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "多様性のある働き方を尊重した、健やかな職場・家庭環境の構築",
-    "kind": "経営理念",
-    "themes": [
-     "diverse",
-     "care"
-    ]
    }
   ],
   "by": "ai",
@@ -60,23 +52,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "diverse": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
-    }
-   ]
   }
  }
 }

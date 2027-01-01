@@ -30,29 +30,6 @@
  "mvv": {
   "words": [
    {
-    "text": "ジェイエムエルグループ はお客様の健康を創出し、 身体的、精神的、経済的に健康な状態を保持増進できる サービスを提供しま",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
-    "text": "ジェイエムエルグループ はお客様の要望を喚起し、 それを担い、迅速に正確に確実にその目的を達成できる サービスを提供しま",
-    "kind": "経営理念",
-    "themes": [
-     "sincere",
-     "speed"
-    ]
-   },
-   {
-    "text": "ジェイエムエルグループ はお客様と共に夢を語り、 明るくて楽しくて希望に満ちた未来の実現を約束できる サービスを提供しま",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "私たちは社会のリーダーとして自覚し、 互いに切磋琢磨して行動します。",
     "kind": "行動指針",
     "themes": [
@@ -88,7 +65,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "https://www.jml-group.co.jp/about/philosophy/",
   "pages": [
@@ -100,19 +77,11 @@
  "updated": "2026-12-29",
  "bench": {},
  "check": {
-  "society": {
+  "grow": {
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },

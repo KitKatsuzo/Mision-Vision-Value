@@ -23,17 +23,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "私達は、チェーンレストラン事業を通じ、顧客・株主・従業員・取引先・社会の精神的・物質的幸福を調和させ、その安定的増進を実",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100Z1WR",
   "end": "2026-06-30"
@@ -69,26 +60,7 @@
    "avg": 32.5
   }
  },
- "check": {
-  "society": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "promise",
-     "k": "当社は、気候変動対応に関する指標として食材廃棄ロスに関する目標値を設定しております。",
-     "p": 0,
-     "val": "pending",
-     "src": "有価証券報告書",
-     "at": "2024-06-30",
-     "good": 0
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- },
+ "check": {},
  "history": {
   "docs_key": "S100P5UW,S100RTVD,S100UDMF,S100WOVG,S100Z1WR",
   "periods": [

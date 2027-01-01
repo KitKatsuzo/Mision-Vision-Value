@@ -30,14 +30,6 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちは、常に技術と独創性を磨き、クオリティを高め、モノづくりを通してお客様に感動と満足を提供し豊かな社会の実現に貢献し",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "私たちは、人を敬い、人を育て、価値創造をもって社員の成長と働きがいのある企業を目指します。",
     "kind": "経営理念",
     "themes": [
@@ -52,16 +44,9 @@
      "challenge",
      "society"
     ]
-   },
-   {
-    "text": "私たちは、安心・安全で高品質なモノづくりを基本とし、常にお客様の信用・信頼に応え続ける技術とサービスをお届けしていきます",
-    "kind": "その他",
-    "themes": [
-     "sincere"
-    ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "http://www.shonan-ht.co.jp/company",
   "pages": [
@@ -73,14 +58,6 @@
  "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "grow": {
    "v": "none",
    "facts": []
@@ -99,6 +76,10 @@
    ]
   },
   "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

@@ -30,14 +30,6 @@
  "mvv": {
   "words": [
    {
-    "text": "わたしたちは、常に未来を見つめ高度な技術と豊かな創造力チャレンジする心を基本に信頼される誇り、成長する喜びを大切にし 社",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
-   },
-   {
     "text": "技術と信頼の ヒューマン・ネットワーク",
     "kind": "その他",
     "themes": [
@@ -88,7 +80,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "http://www.toll.co.jp/",
   "pages": [
@@ -101,14 +93,6 @@
  "updated": "2026-12-31",
  "bench": {},
  "check": {
-  "challenge": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
@@ -132,6 +116,10 @@
   },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
    "facts": []
   }
  }

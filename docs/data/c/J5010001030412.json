@@ -30,14 +30,6 @@
  "mvv": {
   "words": [
    {
-    "text": "技術革新へのひたむきな挑戦と、 人と社会に寄り添った価値の提供により、 ビル・都市空間における 人々の豊かな暮らしに貢献",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
     "text": "より安全・安心で快適な社会の実現へ。",
     "kind": "ビジョン",
     "themes": [
@@ -66,7 +58,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "https://www.mebs.co.jp/corporate/ms_vision/",
   "pages": [
@@ -79,11 +71,11 @@
  "updated": "2026-12-24",
  "bench": {},
  "check": {
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
+  "challenge": {
    "v": "none",
    "facts": []
   },

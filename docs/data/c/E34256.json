@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様満足度 の向上",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "働く私たちの幸福 の追求",
     "kind": "経営理念",
     "themes": [
@@ -105,10 +98,6 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "care": {
    "v": "mixed",
    "facts": [
@@ -164,6 +153,10 @@
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "society": {
    "v": "avg",

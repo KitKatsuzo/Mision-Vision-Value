@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "新たな基盤構築",
-    "kind": "その他",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
     "text": "着実な成長",
     "kind": "その他",
     "themes": [
@@ -84,31 +77,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "153.1%",
-     "avg": "28.3%",
-     "pos": 100,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "DX認定制度",
-     "val": "認定",
-     "src": "gBizINFO（経済産業省）",
-     "at": "2026-09-01",
-     "good": 1
-    }
-   ]
-  },
   "grow": {
    "v": "none",
    "facts": []

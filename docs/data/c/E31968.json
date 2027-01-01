@@ -25,13 +25,6 @@
  "mvv": {
   "words": [
    {
-    "text": "生活文化の質的な向上",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "美・健康・ゆとりの側面から時代の空気をお客様のライフスタイルにお届けすることをコアミッション",
     "kind": "ミッション",
     "themes": [
@@ -100,12 +93,12 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   },
   "care": {

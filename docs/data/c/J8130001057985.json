@@ -39,14 +39,6 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちは、愛情を込めて学生の生活とキャリア形成をサポートし、生涯に亘って輝き続ける⼈材を社会に送り出すことで、誇りある未",
-    "kind": "経営理念",
-    "themes": [
-     "grow",
-     "society"
-    ]
-   },
-   {
     "text": "学生、学校、オーナー及び企業を有機的に結び付ける総合プラットフォーム企業を⽬指します。",
     "kind": "ビジョン",
     "themes": [
@@ -75,7 +67,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "https://tokyu-nasic.jp/about/policy/principles/",
   "pages": [
@@ -89,16 +81,16 @@
  "updated": "2026-12-27",
  "bench": {},
  "check": {
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  }

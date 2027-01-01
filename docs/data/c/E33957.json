@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "Empower Data, Innovate the Business, Shape the Future.情報に価値を",
-    "kind": "ビジョン",
-    "themes": [
-     "society",
-     "challenge"
-    ]
-   },
-   {
     "text": "Build the Trust（相手の期待を超える結果を出し、信頼される。）",
     "kind": "バリュー",
     "themes": [
@@ -42,7 +34,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100Y628",
   "end": "2026-02-28"
@@ -86,8 +78,8 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {
@@ -123,10 +115,6 @@
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  },
  "certs": [

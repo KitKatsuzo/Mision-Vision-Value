@@ -48,14 +48,6 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様の信頼をあらゆる事業活動の原点におき、生命保険事業を通じて「あんしん」を提供し、豊かで快適な社会生活と経済の発展に",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "何としてもお客様をお守りする",
     "kind": "その他",
     "themes": [
@@ -63,7 +55,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "http://www.tmn-anshin.co.jp/company/cs/policy/",
   "pages": [
@@ -75,10 +67,6 @@
  "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []

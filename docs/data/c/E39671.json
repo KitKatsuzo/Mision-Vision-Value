@@ -24,8 +24,17 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "経営理念及び行動指針を実践する社員の育成",
+    "kind": "行動指針",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YYTC",
   "end": "2026-05-31"
@@ -68,7 +77,16 @@
    "avg": 27.1
   }
  },
- "check": {},
+ "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ },
  "history": {
   "docs_key": "S100UAOV,S100WLM8,S100YYTC",
   "periods": [

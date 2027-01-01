@@ -33,14 +33,6 @@
     ]
    },
    {
-    "text": "産業社会が最も求める「技術開発」を根幹に、クォーター・リードに徹した「新製品・新商品」の創成に向けて、果敢なる挑戦のもと",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
     "text": "変革で世界の頂へ",
     "kind": "ビジョン",
     "themes": [
@@ -68,16 +60,9 @@
      "diverse",
      "care"
     ]
-   },
-   {
-    "text": "TOWA イズムで次世代をリードする人財を創出",
-    "kind": "その他",
-    "themes": [
-     "grow"
-    ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YERT",
   "end": "2026-03-31"
@@ -138,6 +123,10 @@
     }
    ]
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "avg",
    "facts": [
@@ -160,10 +149,6 @@
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   },
   "diverse": {
    "v": "match",
@@ -238,10 +223,6 @@
      "good": 1
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  },
  "history": {

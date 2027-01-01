@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様の「毎日の生活」を、より豊かに、楽しく、健康で、快適にする、「より良い商品」を、「安心の価格（価値価格の安さ）」と",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "ゼロ廃棄社会への挑戦者",
     "kind": "その他",
     "themes": [
@@ -57,7 +49,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YN3H",
   "end": "2026-03-31"
@@ -101,14 +93,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -125,6 +109,10 @@
      "good": 0
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "grow": {
    "v": "none",

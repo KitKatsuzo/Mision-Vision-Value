@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "紙の可能性を追求し、多様な機能材との新結合を図ると同時に、環境との調和を目指した商品・サービスの提供を通じて、人類・社会",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "超品質の実現",
     "kind": "その他",
     "themes": [
@@ -62,7 +55,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YL59",
   "end": "2026-03-31"
@@ -106,10 +99,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -126,6 +115,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

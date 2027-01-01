@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "社会との共存を図り、より豊かで快適な生活環境を創るために必要な物づくりの一翼を担うことに誇りを持って、たゆむことなく挑み",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "challenge"
-    ]
-   },
-   {
     "text": "お取引先様の立場に立ったサービスを提供します。",
     "kind": "経営理念",
     "themes": [
@@ -53,16 +45,9 @@
     "themes": [
      "care"
     ]
-   },
-   {
-    "text": "第２の創生（創立100周年）に向けた基盤づくりのための挑戦と変革",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YIW1",
   "end": "2026-03-31"
@@ -106,6 +91,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "avg",
    "facts": [
@@ -119,27 +108,6 @@
      "good": 0
     }
    ]
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "139%",
-     "avg": "36.6%",
-     "pos": 94,
-     "n": 32,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   },
   "care": {
    "v": "match",

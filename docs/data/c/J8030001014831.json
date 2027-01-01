@@ -48,14 +48,6 @@
  "mvv": {
   "words": [
    {
-    "text": "At Marelli we fuel inclusion and innovation, so everyone can",
-    "kind": "パーパス",
-    "themes": [
-     "challenge",
-     "diverse"
-    ]
-   },
-   {
     "text": "my Marelli, our Marelli",
     "kind": "その他",
     "themes": [
@@ -93,7 +85,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "https://www.marelli.com/content/marelli/en/careers/culture-and-values.html",
   "pages": [
@@ -107,7 +99,15 @@
  "updated": "2026-12-30",
  "bench": {},
  "check": {
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "grow": {
    "v": "none",
    "facts": []
   },
@@ -131,14 +131,6 @@
      "good": 1
     }
    ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   },
   "society": {
    "v": "none",

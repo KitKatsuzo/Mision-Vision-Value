@@ -37,14 +37,6 @@
     ]
    },
    {
-    "text": "Breathing life into culture, with technology and heart.／人を想う",
-    "kind": "パーパス",
-    "themes": [
-     "society",
-     "diverse"
-    ]
-   },
-   {
     "text": "Integrity（誠意を持って行動し、信頼関係を築く）",
     "kind": "バリュー",
     "themes": [
@@ -74,7 +66,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YIAY",
   "end": "2026-03-31"
@@ -121,43 +113,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "17.7%",
-     "avg": "9.6%",
-     "pos": 81,
-     "n": 92,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "100%",
-     "avg": "81.3%",
-     "pos": 81,
-     "n": 83,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "えるぼし-認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "",
-     "good": 1
-    }
-   ]
   },
   "sincere": {
    "v": "hard",

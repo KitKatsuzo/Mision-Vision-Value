@@ -33,14 +33,6 @@
     ]
    },
    {
-    "text": "ライフ全店舗がお客様から最も信頼される地域一番店になる。お客様からも社会からも従業員からも信頼される日本一のスーパーマー",
-    "kind": "ビジョン",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "カイゼンの輪をつなぐ",
     "kind": "行動指針",
     "themes": [
@@ -78,7 +70,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100Y63D",
   "end": "2026-02-28"
@@ -126,20 +118,6 @@
    "v": "hard",
    "facts": []
   },
-  "society": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "promise",
-     "k": "2030年までにScope1・Scope2 CO2排出量を50％削減する（2013年度比）。",
-     "p": 1,
-     "val": "nodata",
-     "src": "有価証券報告書",
-     "at": "2025-02-28",
-     "good": 0
-    }
-   ]
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -169,6 +147,20 @@
   "team": {
    "v": "hard",
    "facts": []
+  },
+  "society": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "promise",
+     "k": "2030年までにScope1・Scope2 CO2排出量を50％削減する（2013年度比）。",
+     "p": 1,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2025-02-28",
+     "good": 0
+    }
+   ]
   },
   "diverse": {
    "v": "mixed",

@@ -178,31 +178,32 @@
  ],
  "years": 5,
  "model": "gemini-flash-lite-latest",
- "words": 18375,
+ "words": 17402,
  "gbiz": true,
  "ai": {
-  "ok": 171,
+  "ok": 156,
   "fail": 4,
   "stopped": null,
   "errors": [
    [
-    "Expecting ',' delimiter: line 1 column 1310 (char 1309)",
+    "Expecting ',' delimiter: line 1 column 1389 (char 1388)",
     1
    ],
    [
-    "Expecting ',' delimiter: line 156 column 25 (char 3508)",
+    "Expecting ',' delimiter: line 129 column 26 (char 3378)",
     1
    ],
    [
-    "Expecting ',' delimiter: line 143 column 25 (char 2926)",
+    "Expecting ',' delimiter: line 143 column 25 (char 2914)",
     1
    ],
    [
-    "Expecting ',' delimiter: line 1 column 40 (char 39)",
+    "Expecting ',' delimiter: line 5 column 21 (char 60)",
     1
    ]
   ]
  },
+ "logos": 822,
  "kenko": {
   "year": "2026",
   "listed": 1101,
@@ -211,9 +212,9 @@
   "in_list": 3761
  },
  "mvv": {
-  "ai": 4402,
-  "none": 1881,
-  "fail": 138,
-  "rule": 19
+  "ai": 3879,
+  "none": 1882,
+  "fail": 661,
+  "rule": 18
  }
 }

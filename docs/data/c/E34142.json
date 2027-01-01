@@ -33,14 +33,6 @@
     ]
    },
    {
-    "text": "人とTechnologyを融合したManagement における社会のPlatformとなり、組織の変革・ 価値創造、お",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
-   },
-   {
     "text": "Managementの力で、社会のHappinessに貢献する",
     "kind": "ミッション",
     "themes": [
@@ -48,7 +40,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100XT2O",
   "end": "2025-12-31"
@@ -95,37 +87,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "213.4%",
-     "avg": "40.3%",
-     "pos": 92,
-     "n": 554,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 1
-    }
-   ]
-  },
-  "grow": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "promise",
-     "k": "売上高230億円、営業利益50億円、営業利益率20％、社員数1,000名超を目指してまいります。",
-     "p": 0,
-     "val": "kept",
-     "src": "有価証券報告書",
-     "at": "2021-10-31",
-     "good": 1
-    }
-   ]
   }
  },
  "history": {

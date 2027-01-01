@@ -22,17 +22,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "当社は、優れたIT技術により、お客様の問題解決に真摯に取り組み、お客様、そして社会に必要とされる会社として貢献いたします",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100ZOIE",
   "end": "2026-09-30"
@@ -61,16 +52,7 @@
    "avg": 45.6
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- },
+ "check": {},
  "history": {
   "docs_key": "S100PU5B,S100SHSD,S100UYI0,S100XBIV,S100ZOIE",
   "periods": [

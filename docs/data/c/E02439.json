@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "経営理念（PHILOSOPHY） Quality × Qualiaのものづくりを通じて、顧客、社会、子孫、地球環境へ貢献",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "care"
-    ]
-   },
-   {
     "text": "ミッション（MISSION） 安心と信頼、そして喜びと感動を大切なお客様に贈ります。",
     "kind": "ミッション",
     "themes": [
@@ -41,7 +33,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100Y03W",
   "end": "2026-01-31"
@@ -85,48 +77,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "6年",
-     "avg": "14.2年",
-     "pos": 8,
-     "n": 110,
-     "src": "有価証券報告書",
-     "at": "2026-01-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "444万円",
-     "avg": "573万円",
-     "pos": 7,
-     "n": 109,
-     "src": "有価証券報告書",
-     "at": "2026-01-31",
-     "good": -1
-    },
-    {
-     "kind": "promise",
-     "k": "男性労働者の育児休業取得率100.0％",
-     "p": 1,
-     "val": "kept",
-     "src": "有価証券報告書",
-     "at": "2025-01-31",
-     "good": 1
-    }
-   ]
-  },
   "sincere": {
    "v": "hard",
    "facts": []

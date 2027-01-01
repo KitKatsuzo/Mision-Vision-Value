@@ -39,14 +39,6 @@
  "mvv": {
   "words": [
    {
-    "text": "ドクターの生涯価値の向上",
-    "kind": "経営理念",
-    "themes": [
-     "grow",
-     "sincere"
-    ]
-   },
-   {
     "text": "医療機関の価値創造への貢献",
     "kind": "経営理念",
     "themes": [
@@ -75,16 +67,12 @@
  "updated": "2026-12-25",
  "bench": {},
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
   "sincere": {
    "v": "hard",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
    "facts": []
   }
  }

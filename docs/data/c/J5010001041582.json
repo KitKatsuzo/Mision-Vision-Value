@@ -33,11 +33,25 @@
     "text": "食のプロフェッショナルと共創する",
     "kind": "経営理念",
     "themes": [
-     "team"
+     "society"
+    ]
+   },
+   {
+    "text": "心に響く",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "日常の幸せに貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.housegaban.com/corporate/philosophy/",
   "pages": [
@@ -50,7 +64,11 @@
  "updated": "2027-01-01",
  "bench": {},
  "check": {
-  "team": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
    "v": "hard",
    "facts": []
   }

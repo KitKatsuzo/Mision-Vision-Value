@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "常に使う人の身になって考えた誰にでも“もっと使いやすく、もっと心地いい”水まわり商品を通して、環境にやさしい、快適な水ま",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "協力と発展",
     "kind": "経営理念",
     "themes": [
@@ -69,7 +61,7 @@
     "themes": []
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YH48",
   "end": "2026-03-31"
@@ -113,14 +105,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "team": {
    "v": "hard",
    "facts": []
@@ -204,6 +188,10 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  },
  "history": {

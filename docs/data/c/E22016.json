@@ -36,27 +36,6 @@
     ]
    },
    {
-    "text": "次世代の人材基盤の構築",
-    "kind": "その他",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "健康経営の推進とエンゲージメント向上",
-    "kind": "その他",
-    "themes": [
-     "care"
-    ]
-   },
-   {
-    "text": "ダイバーシティ＆インクルージョンの確立",
-    "kind": "その他",
-    "themes": [
-     "diverse"
-    ]
-   },
-   {
     "text": "成果と貢献への公正な評価・報奨",
     "kind": "その他",
     "themes": [
@@ -115,43 +94,6 @@
     }
    ]
   },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "19.3年",
-     "avg": "16.3年",
-     "pos": 83,
-     "n": 88,
-     "src": "有価証券報告書",
-     "at": "2026-04-30",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "473万円",
-     "avg": "630万円",
-     "pos": 2,
-     "n": 88,
-     "src": "有価証券報告書",
-     "at": "2026-04-30",
-     "good": -1
-    }
-   ]
-  },
-  "diverse": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -168,6 +110,10 @@
      "good": 1
     }
    ]
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
   }
  },
  "history": {

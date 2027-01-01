@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "創造性に富んだ信頼される製品の提供を通じて科学技術と産業の発展に寄与し企業の成長と発展を期し、親しまれる経営で社会に貢献",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "Reliable Company",
     "kind": "ビジョン",
     "themes": [
@@ -48,7 +41,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100Y9NY",
   "end": "2026-03-31"
@@ -92,20 +85,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "promise",
-     "k": "CO₂排出量（Scope1,2）に関する削減目標を2030年までに2018年度比50％削減とし、SBTi（Science Based Targets initiative）による認定を取得しております。",
-     "p": 1,
-     "val": "nodata",
-     "src": "有価証券報告書",
-     "at": "2024-03-31",
-     "good": 0
-    }
-   ]
-  },
   "sincere": {
    "v": "hard",
    "facts": []

@@ -37,14 +37,6 @@
     ]
    },
    {
-    "text": "私たちは、ごみ処理施設の 操業維持管理事業を中核として、 高度な技術力と卓越した専門性で、 お客様との信頼を築き、“地球",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "心と体の健康を保ち、安全に対する強い意識を持ち、チームの力を重んじます。",
     "kind": "行動指針",
     "themes": [
@@ -61,7 +53,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "https://www.nses.nipponsteel.com/company/philosophy/",
   "pages": [
@@ -76,10 +68,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   },
   "care": {
@@ -101,6 +89,10 @@
   },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

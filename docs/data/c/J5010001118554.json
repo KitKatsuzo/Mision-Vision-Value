@@ -57,14 +57,6 @@
  "mvv": {
   "words": [
    {
-    "text": "私たちは、高い倫理観を持ち、強固なチームワークと、弛まぬ挑戦、革新、創造への取り組みで、 信頼されるITアウトソーシング",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
     "text": "活力ある会社作り",
     "kind": "行動指針",
     "themes": [
@@ -88,7 +80,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "http://www.ctcs.co.jp/corporate/philosophy/",
   "pages": [
@@ -101,20 +93,16 @@
  "updated": "2026-12-31",
  "bench": {},
  "check": {
-  "challenge": {
-   "v": "none",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "grow": {
    "v": "none",
    "facts": []
   },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   },
   "sincere": {

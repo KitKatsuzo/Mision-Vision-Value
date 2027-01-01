@@ -51,27 +51,11 @@
     ]
    },
    {
-    "text": "MCP（Musashino mirai-Creation Plan）～多彩な価値を結集し、地域No.１のソリューションで",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge",
-     "society"
-    ]
-   },
-   {
     "text": "地域・お客さまの期待を超える存在へ",
     "kind": "ビジョン",
     "themes": [
      "society",
      "sincere"
-    ]
-   },
-   {
-    "text": "組織・従業員の力を最大化",
-    "kind": "ビジョン",
-    "themes": [
-     "grow",
-     "team"
     ]
    },
    {
@@ -91,7 +75,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YDFO",
   "end": "2026-03-31"
@@ -153,37 +137,8 @@
    "v": "hard",
    "facts": []
   },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "48.5%",
-     "avg": "53.7%",
-     "pos": 40,
-     "n": 83,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "cert",
-     "k": "DX認定制度",
-     "val": "認定",
-     "src": "gBizINFO（経済産業省）",
-     "at": "2025-10-01",
-     "good": 1
-    }
-   ]
-  },
   "grow": {
    "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
    "facts": []
   },
   "diverse": {

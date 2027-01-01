@@ -47,14 +47,6 @@
  "mvv": {
   "words": [
    {
-    "text": "人々が人生を健康ですこやかに生きられることを願い、道理を究め、予防医療技術の向上に努めるとともに、人為を積み重ね、真心を",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "多様化する疾病や健康ニーズにトータルに対応する体制をつくり、予防医学の総合的サービス機関を目指します。",
     "kind": "その他",
     "themes": [
@@ -90,7 +82,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "http://www.hokurikuyobou.or.jp/information/intro.html",
   "pages": [
@@ -106,12 +98,12 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "grow": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "社会発展の基盤づくりの精神",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "ソリューションの創造",
     "kind": "ミッション",
     "themes": [
@@ -109,10 +102,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -129,6 +118,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

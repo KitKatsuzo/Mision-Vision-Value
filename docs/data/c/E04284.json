@@ -36,13 +36,6 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "価値創造の基盤維持・強化",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
    }
   ],
   "by": "ai",
@@ -92,31 +85,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "challenge": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-0.5%",
-     "avg": "8.3%",
-     "pos": 21,
-     "n": 34,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "cert",
-     "k": "DX認定制度",
-     "val": "認定",
-     "src": "gBizINFO（経済産業省）",
-     "at": "2026-04-01",
-     "good": 1
-    }
-   ]
   }
  },
  "history": {

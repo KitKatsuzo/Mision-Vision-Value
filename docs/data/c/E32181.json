@@ -28,17 +28,8 @@
   ]
  },
  "mvv": {
-  "words": [
-   {
-    "text": "輸入車のある生活を提案し、より多くの皆様と豊かさ・楽しさ・喜びを分かち合い、関わるすべての人々を温かい笑顔に変えていく挑",
-    "kind": "経営理念",
-    "themes": [
-     "challenge",
-     "sincere"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100Z40H",
   "end": "2026-06-30"
@@ -81,29 +72,7 @@
    "avg": 32.5
   }
  },
- "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "144%",
-     "avg": "32.5%",
-     "pos": 91,
-     "n": 313,
-     "src": "有価証券報告書",
-     "at": "2026-06-30",
-     "good": 1
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- },
+ "check": {},
  "history": {
   "docs_key": "S100P7P6,S100RWUW,S100UFAQ,S100WQBH,S100Z40H",
   "periods": [

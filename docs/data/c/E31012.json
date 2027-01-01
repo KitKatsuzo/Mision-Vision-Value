@@ -25,14 +25,6 @@
  "mvv": {
   "words": [
    {
-    "text": "エンドユーザーの「安全安心でおいしく、安価で簡単調理な商品を」というニーズに対して満足して頂ける商品の提供が、当社の使命",
-    "kind": "ミッション",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "安全・安心を経営理念とし",
     "kind": "経営理念",
     "themes": [
@@ -76,7 +68,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YBPW",
   "end": "2026-03-31"
@@ -113,12 +105,12 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   },
   "diverse": {

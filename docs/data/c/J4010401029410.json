@@ -39,12 +39,14 @@
  "mvv": {
   "words": [
    {
-    "text": "断つ・保つ",
-    "kind": "経営理念",
-    "themes": []
+    "text": "断つ・保つで明るい未来へ",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.metakote.co.jp/publics/index/64/",
   "pages": [
@@ -55,5 +57,10 @@
  },
  "updated": "2027-01-01",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

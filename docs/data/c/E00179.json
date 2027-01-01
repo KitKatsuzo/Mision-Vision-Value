@@ -40,23 +40,6 @@
     ]
    },
    {
-    "text": "営業力強化",
-    "kind": "その他",
-    "themes": []
-   },
-   {
-    "text": "技術力強化",
-    "kind": "その他",
-    "themes": []
-   },
-   {
-    "text": "人財力強化",
-    "kind": "その他",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
     "text": "企業行動指針",
     "kind": "行動指針",
     "themes": []
@@ -132,10 +115,6 @@
     }
    ]
   },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -152,6 +131,10 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  },
  "history": {

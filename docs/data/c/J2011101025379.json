@@ -48,14 +48,6 @@
  "mvv": {
   "words": [
    {
-    "text": "お客さまの視点ですべての価値判断を行い、保険を基盤としてさらに幅広い事業活動を通じ、お客さまの安心・安全・健康に資する最",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "一人ひとりがグループの代表であるとの自覚のもと、お客さまの声に真摯に耳を傾け、行動することに努めます。",
     "kind": "行動指針",
     "themes": [
@@ -99,7 +91,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "https://www.sompo-rc.co.jp/corporate/philosophy",
   "pages": [
@@ -112,10 +104,6 @@
  "updated": "2026-12-30",
  "bench": {},
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
@@ -148,6 +136,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

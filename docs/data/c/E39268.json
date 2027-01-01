@@ -19,17 +19,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "どんな疾患の患者さまも治療法がないと諦めたり、最適な治療が受けられないと嘆いたりすることのない、そんな希望に満ちたあたた",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100XSIT",
   "end": "2025-12-31"
@@ -51,16 +42,7 @@
    "avg": 9.6
   }
  },
- "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  }
- },
+ "check": {},
  "history": {
   "docs_key": "S100T209,S100VHYN,S100XSIT",
   "periods": [

@@ -23,16 +23,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "たゆまぬ研鑚と先端を目指した技術力でドライビングプレジャーを創造し、多様化するお客様のニーズに応え、より豊かな社会に貢献",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100YIDI",
   "end": "2026-03-31"
@@ -68,22 +60,7 @@
    "avg": 36.6
   }
  },
- "check": {
-  "society": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "promise",
-     "k": "お客様満足度100％を目指してまいります。",
-     "p": 1,
-     "val": "nodata",
-     "src": "有価証券報告書",
-     "at": "2022-03-31",
-     "good": 0
-    }
-   ]
-  }
- },
+ "check": {},
  "history": {
   "docs_key": "S100OBRY,S100R7U3,S100TQU3,S100W5AR,S100YIDI",
   "periods": [

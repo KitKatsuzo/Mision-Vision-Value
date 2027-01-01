@@ -26,13 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "信頼される企業の地位確立",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "なによりも健やかな暮らしのために",
     "kind": "経営理念",
     "themes": [
@@ -92,12 +85,12 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  },

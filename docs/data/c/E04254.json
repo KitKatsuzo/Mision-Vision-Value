@@ -44,13 +44,6 @@
     "themes": []
    },
    {
-    "text": "顧客ニーズに的確に応える輸送体制の確立",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "株主、顧客、従業員等すべてのステークホルダーの信頼に応える",
     "kind": "経営理念",
     "themes": [
@@ -100,10 +93,6 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "care": {
    "v": "gap",
    "facts": [
@@ -132,6 +121,10 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  },
  "history": {

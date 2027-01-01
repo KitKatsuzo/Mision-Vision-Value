@@ -24,17 +24,8 @@
  },
  "flags": {},
  "mvv": {
-  "words": [
-   {
-    "text": "世の中の役に立ち、世の中に必要とされ、世の中に喜んでいただける事業を通じ、お客様と共に会社も個人も成長し続け、社会に貢献",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "grow"
-    ]
-   }
-  ],
-  "by": "ai",
+  "words": [],
+  "by": "fail",
   "v": 2,
   "doc": "S100XSO1",
   "end": "2025-12-31"
@@ -77,26 +68,7 @@
    "avg": 40.3
   }
  },
- "check": {
-  "society": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "promise",
-     "k": "2025年までにScope１・２のカーボンニュートラルを達成し、さらに2040年にはScope３のネットゼロを目指す目標を掲げ環境問題に取り組んでおります。",
-     "p": 1,
-     "val": "pending",
-     "src": "有価証券報告書",
-     "at": "2024-12-31",
-     "good": 0
-    }
-   ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  }
- },
+ "check": {},
  "history": {
   "docs_key": "S100NSWK,S100QI8I,S100T5VE,S100VHPS,S100XSO1",
   "periods": [

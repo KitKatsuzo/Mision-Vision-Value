@@ -63,29 +63,6 @@
     ]
    },
    {
-    "text": "可能性の拡大",
-    "kind": "バリュー",
-    "themes": [
-     "diverse",
-     "challenge"
-    ]
-   },
-   {
-    "text": "パートナーシップの最大化",
-    "kind": "バリュー",
-    "themes": [
-     "team",
-     "society"
-    ]
-   },
-   {
-    "text": "持続的価値の創出",
-    "kind": "バリュー",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "私がガンバレば、ハッピーになる人がきっといる",
     "kind": "行動指針",
     "themes": [
@@ -123,14 +100,6 @@
    "v": "none",
    "facts": []
   },
-  "challenge": {
-   "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "care": {
    "v": "match",
    "facts": [
@@ -143,6 +112,10 @@
      "good": 1
     }
    ]
+  },
+  "challenge": {
+   "v": "none",
+   "facts": []
   }
  }
 }

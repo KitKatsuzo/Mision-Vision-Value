@@ -26,30 +26,14 @@
  "mvv": {
   "words": [
    {
-    "text": "Together with our global partners, we bring innovation to ev",
-    "kind": "ミッション",
-    "themes": [
-     "society",
-     "team"
-    ]
-   },
-   {
     "text": "人権の尊重 私たちは一人ひとりの人権を尊重し、差別等の人権侵害行為を許しません。",
     "kind": "その他",
     "themes": [
      "diverse"
     ]
-   },
-   {
-    "text": "社員の労働環境整備私たちは社員の幸せを目指し、個性を尊重し、公平な処遇を実現するとともに、健康で働きやすい環境をつくりま",
-    "kind": "その他",
-    "themes": [
-     "care",
-     "diverse"
-    ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YHHK",
   "end": "2026-03-31"
@@ -93,14 +77,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "diverse": {
    "v": "gap",
    "facts": [
@@ -127,43 +103,6 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
-    }
-   ]
-  },
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "9.6年",
-     "avg": "16.1年",
-     "pos": 11,
-     "n": 227,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "959万円",
-     "avg": "708万円",
-     "pos": 91,
-     "n": 227,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "健康経営優良法人2026(大規模法人部門)",
-     "val": "認定",
-     "src": "gBizINFO（日本健康会議・経済産業省）",
-     "at": "2026-03-09",
-     "good": 1
     }
    ]
   }

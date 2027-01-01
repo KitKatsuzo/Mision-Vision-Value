@@ -24,13 +24,6 @@
  "mvv": {
   "words": [
    {
-    "text": "新たなイメージング・テクノロジーを創造する集団として、革新的な技術を最適な「かたち」で実用化させ、技術の発展と豊かな文化",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "Rise above what we see, to realize what we feel",
     "kind": "ビジョン",
     "themes": [
@@ -52,7 +45,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100XHZH",
   "end": "2025-10-31"
@@ -82,10 +75,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -102,6 +91,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  },
  "history": {

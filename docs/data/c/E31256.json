@@ -26,14 +26,6 @@
  "mvv": {
   "words": [
    {
-    "text": "エンターテインメントを通じて培った世界最高水準の技術力、クリエイティビティと人材サービスでカスタマーの課題を解決し、社会",
-    "kind": "経営理念",
-    "themes": [
-     "society",
-     "sincere"
-    ]
-   },
-   {
     "text": "EnterNext",
     "kind": "その他",
     "themes": [
@@ -48,7 +40,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100XNL3",
   "end": "2025-11-30"
@@ -92,14 +84,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -116,6 +100,10 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  },
  "history": {

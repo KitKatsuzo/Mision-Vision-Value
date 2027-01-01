@@ -30,13 +30,6 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "IP価値の最大化",
-    "kind": "経営理念",
-    "themes": [
-     "challenge"
-    ]
    }
   ],
   "by": "ai",
@@ -79,23 +72,6 @@
   "society": {
    "v": "none",
    "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "110.9%",
-     "avg": "45.6%",
-     "pos": 76,
-     "n": 609,
-     "src": "有価証券報告書",
-     "at": "2026-07-31",
-     "good": 1
-    }
-   ]
   }
  },
  "history": {

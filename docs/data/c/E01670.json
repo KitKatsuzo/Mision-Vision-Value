@@ -40,34 +40,6 @@
     ]
    },
    {
-    "text": "改革と企業基盤の強化",
-    "kind": "その他",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "成長基盤の強化",
-    "kind": "その他",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "利益基盤の強化",
-    "kind": "その他",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "経営基盤の強化",
-    "kind": "その他",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
     "text": "存在理由ある企業たらん",
     "kind": "経営理念",
     "themes": [
@@ -148,31 +120,6 @@
      "good": 0
     }
    ]
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "58%",
-     "avg": "27.5%",
-     "pos": 83,
-     "n": 209,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   },
   "diverse": {
    "v": "gap",

@@ -30,13 +30,6 @@
  "mvv": {
   "words": [
    {
-    "text": "生活環境が幅広く、自動車に多岐に渡る期待が寄せられる北陸で、安心安全と運転をする楽しさを通し心豊かな地域づくりに貢献する",
-    "kind": "ミッション",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "マツダのプロとして、誇りを持つ",
     "kind": "バリュー",
     "themes": [
@@ -78,7 +71,7 @@
     ]
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "src": "http://www.hokuriku-mazda.jp/corp/philosophy/",
   "pages": [
@@ -91,10 +84,6 @@
  "updated": "2026-12-31",
  "bench": {},
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "grow": {
    "v": "none",
    "facts": []
@@ -109,6 +98,10 @@
   },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  }

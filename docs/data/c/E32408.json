@@ -25,24 +25,9 @@
  "mvv": {
   "words": [
    {
-    "text": "Unique beyond comparison 時代の先を見据え、社会課題の解決に資するITソリューションを創造する、",
-    "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "Go Global Ubicomグループのビジネススキームを、米国及びアジア各国を中心にグローバルに展開していきます。",
     "kind": "経営理念",
     "themes": []
-   },
-   {
-    "text": "Win-Win お客様、協業先、そして全てのステークホルダーの皆様との相互発展を通じて、Ubicomグループの「仲間」を",
-    "kind": "経営理念",
-    "themes": [
-     "sincere",
-     "team"
-    ]
    },
    {
     "text": "常に他社に先駆けてマーケットを創造",
@@ -53,19 +38,12 @@
     ]
    },
    {
-    "text": "ニッチNo.１のポジションを構築",
-    "kind": "その他",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
     "text": "グローバル展開",
     "kind": "その他",
     "themes": []
    }
   ],
-  "by": "ai",
+  "by": "fail",
   "v": 2,
   "doc": "S100YHAT",
   "end": "2026-03-31"
@@ -102,18 +80,6 @@
   }
  },
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "challenge": {
    "v": "avg",
    "facts": [
