@@ -33,7 +33,6 @@
     "text": "お客様の豊かなカーライフ",
     "kind": "経営理念",
     "themes": [
-     "society",
      "sincere"
     ]
    },
@@ -43,9 +42,16 @@
     "themes": [
      "care"
     ]
+   },
+   {
+    "text": "地域との結びつきを大切にしていきます",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "http://www.c-shinsaitama.co.jp/corporate/philosophy",
   "pages": [
@@ -55,13 +61,9 @@
   ],
   "err": ""
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "bench": {},
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
@@ -78,6 +80,10 @@
      "good": 1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
   }
  }
 }

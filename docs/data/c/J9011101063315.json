@@ -46,17 +46,37 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "私たちは、 プロフェッショナル集団として、お客さまのニーズにお応えいたします。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "私たちは、 常にサービスの質的向上を心がけ、お客さまの信頼にお応えいたします。",
+    "kind": "行動指針",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.jeps.ne.jp/company/outline.html",
   "pages": [
    "https://www.jeps.ne.jp/",
    "https://www.jeps.ne.jp/company/outline.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "bench": {},
- "check": {}
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ }
 }

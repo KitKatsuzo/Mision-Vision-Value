@@ -22,13 +22,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "企業理念と社訓に共鳴・共感し",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Y0DB",
   "end": "2026-01-31"
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "bench": {
   "salary": {
    "value": 5416000.0,
@@ -52,7 +60,12 @@
    "avg": 45.6
   }
  },
- "check": {},
+ "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  }
+ },
  "history": {
   "docs_key": "S100NXKL,S100QMZO,S100TB92,S100VO4M,S100Y0DB",
   "periods": [

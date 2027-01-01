@@ -55,18 +55,139 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "互いの違いを認め、尊重し、協働することで、一人ひとりの能力を最大限に引き出し、それを組織の力へとつなげる",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "team"
+    ]
+   },
+   {
+    "text": "社員一人ひとりがいきいきと働き、成果を出し続けられる会社を目指します。",
+    "kind": "ビジョン",
+    "themes": [
+     "care",
+     "grow"
+    ]
+   },
+   {
+    "text": "多様性を力に変えていく",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "あらゆる多様性を尊重します。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "社員一人ひとりが能力を最大限に発揮し、自分らしいキャリアを築ける「働きがい」のある職場づくり",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   },
+   {
+    "text": "安心して働き続けられる環境づくりに取り組んでいます。",
+    "kind": "その他",
+    "themes": [
+     "care"
+    ]
+   },
+   {
+    "text": "働く意欲を持つすべての人が、いきいきと活躍し続けられる風土を育む",
+    "kind": "行動指針",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://www.nttd-fr.com/company/dei.html",
   "pages": [
    "https://www.nttd-fr.com/company/dei.html",
    "https://www.nttd-fr.com/company/philosophy.html",
    "https://www.nttd-fr.com/company/purpose.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "bench": {},
- "check": {}
+ "check": {
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2017",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2010",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2017",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2010",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

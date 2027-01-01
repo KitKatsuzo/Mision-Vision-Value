@@ -24,13 +24,28 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "持続可能な社会の実現に寄与してまいります",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "ビジョン24",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100Z3JA",
   "end": "2026-06-30"
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "bench": {
   "salary": {
    "value": 5757584.0,
@@ -68,7 +83,39 @@
    "avg": 15.8
   }
  },
- "check": {},
+ "check": {
+  "society": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "promise",
+     "k": "ＳＣＯＰＥ１・２のＣＯ２排出量削減1,050ｔ",
+     "p": 1,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2024-06-30",
+     "good": 0
+    }
+   ]
+  },
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1%",
+     "avg": "15.8%",
+     "pos": 16,
+     "n": 88,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": -1
+    }
+   ]
+  }
+ },
  "history": {
   "docs_key": "S100P8ZV,S100RWZY,S100UF1M,S100WQN3,S100Z3JA",
   "periods": [

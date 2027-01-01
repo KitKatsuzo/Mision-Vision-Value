@@ -28,19 +28,44 @@
   "list": "健康経営優良法人2026（大規模法人部門）"
  },
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "すべての人類が末永く共に生き、共に働き、幸せに暮らしていける社会をめざします。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "diverse"
+    ]
+   },
+   {
+    "text": "世界の繁栄と人類の幸福のために貢献していくこと",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
-  "src": "",
+  "src": "https://miyazaki.canon/corp/index.html",
   "pages": [
    "https://miyazaki.canon/",
    "https://miyazaki.canon/corp/index.html",
    "https://miyazaki.canon/privacy/index.html",
    "https://miyazaki.canon/privacy/sitepolicy.html"
   ],
-  "err": "理念の言葉を見つけられない"
+  "err": ""
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "bench": {},
- "check": {}
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

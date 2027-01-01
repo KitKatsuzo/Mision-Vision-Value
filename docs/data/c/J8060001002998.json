@@ -39,12 +39,14 @@
  "mvv": {
   "words": [
    {
-    "text": "モノづくりへの情熱",
-    "kind": "バリュー",
-    "themes": []
+    "text": "今回のミッションは、オーバーホールしたエンジンとトランスミッションの搭載、そしていよいよエンジン始動です。",
+    "kind": "ミッション",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.tochigitoyota.com/",
   "pages": [
@@ -53,7 +55,12 @@
   ],
   "err": ""
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "bench": {},
- "check": {}
+ "check": {
+  "challenge": {
+   "v": "none",
+   "facts": []
+  }
+ }
 }

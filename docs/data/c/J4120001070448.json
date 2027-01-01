@@ -73,26 +73,15 @@
  "mvv": {
   "words": [
    {
-    "text": "21世紀は生活者（消費者）の時代です。",
-    "kind": "経営理念",
-    "themes": []
-   },
-   {
-    "text": "生活者のニーズはどんどん多様化し、ハイレベルなものになっています。",
-    "kind": "経営理念",
+    "text": "生活者と企業との間に起こる様々な矛盾や問題点を、情報システムという技術で解決していくのが、私達の使命だと考えています。",
+    "kind": "ミッション",
     "themes": [
-     "diverse"
-    ]
-   },
-   {
-    "text": "よりよい商品やサービスをタイムリーに、 安心して、しかも低価格で手に入れたい。",
-    "kind": "経営理念",
-    "themes": [
+     "society",
      "sincere"
     ]
    }
   ],
-  "by": "rule",
+  "by": "ai",
   "v": 2,
   "src": "https://www.vinx.co.jp/corporate_info/rinen.html",
   "pages": [
@@ -101,37 +90,12 @@
   ],
   "err": ""
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "bench": {},
  "check": {
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2025",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2020",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "えるぼし-認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "",
-     "good": 1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
   "sincere": {
    "v": "hard",

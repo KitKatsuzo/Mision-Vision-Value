@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "companies": 6440,
  "tracked": 3709,
  "industries": [
@@ -178,27 +178,27 @@
  ],
  "years": 5,
  "model": "gemini-flash-lite-latest",
- "words": 18346,
+ "words": 18375,
  "gbiz": true,
  "ai": {
-  "ok": 293,
+  "ok": 171,
   "fail": 4,
   "stopped": null,
   "errors": [
    [
-    "Expecting ',' delimiter: line 1 column 1285 (char 1284)",
+    "Expecting ',' delimiter: line 1 column 1310 (char 1309)",
     1
    ],
    [
-    "Expecting ',' delimiter: line 139 column 26 (char 3320)",
+    "Expecting ',' delimiter: line 156 column 25 (char 3508)",
     1
    ],
    [
-    "Expecting ',' delimiter: line 1 column 1721 (char 1720)",
+    "Expecting ',' delimiter: line 143 column 25 (char 2926)",
     1
    ],
    [
-    "Expecting ',' delimiter: line 5 column 21 (char 60)",
+    "Expecting ',' delimiter: line 1 column 40 (char 39)",
     1
    ]
   ]
@@ -211,9 +211,9 @@
   "in_list": 3761
  },
  "mvv": {
-  "ai": 4388,
+  "ai": 4402,
   "none": 1881,
-  "fail": 150,
-  "rule": 21
+  "fail": 138,
+  "rule": 19
  }
 }
