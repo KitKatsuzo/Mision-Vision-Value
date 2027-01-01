@@ -285,7 +285,13 @@ def test_all():
         assert len(x['history']['revenue']) == 5 and x['texts'][0]['label'].startswith('経営方針')
         assert 'reloc' in extract.flags(x['texts'])
 
+        os.makedirs(state, exist_ok=True)
+        json.dump({'1234567890123': 'みやこ精工株式会社'}, open(os.path.join(state, 'nl_targets.json'), 'w'))
         run_build(out, state)
+        # 言行チェッカーの非上場の照合票用：国の公開データ（事業内容・従業員・認定・公式サイトの言葉）を法人番号ごとに出す
+        nlf = json.load(open(os.path.join(out, 'nl', '1234567890123.json'), encoding='utf-8'))
+        assert nlf['n'] == 'みやこ精工株式会社' and nlf['url'] == 'https://miyako.example/' and any('くるみん' in c['title'] for c in nlf['certs']), nlf
+        assert nlf['w'] and nlf['upd'], nlf
         meta = json.load(open(os.path.join(out, 'meta.json'), encoding='utf-8'))
         assert meta['companies'] == 10 and meta['tracked'] == 7, meta
         # 健康経営優良法人（大規模）：上場2社に認定を足し、上場していない3法人を載せる（法人番号の無い行は載せない）

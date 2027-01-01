@@ -275,6 +275,43 @@ def main(argv=None):
     jsave(lpath, lst, compact=True)
     log('ロゴを見た', ldone, '／見つかった', sum(1 for x in lst.values() if x.get('logo')), '／記録', len(lst))
 
+    # 4.7 言行チェッカー（Vision-checker）の上場していない会社の照合票用に、国の公開データ（gBizINFO）をまとめる
+    #     法人番号ごとに docs/data/nl/<法人番号>.json を作り、画面が開いたときに読みに来る
+    ndir = os.path.join(a.out, 'nl')
+    os.makedirs(ndir, exist_ok=True)
+    npath = os.path.join(a.state, 'nl.json')
+    nst = jload(npath, {})
+    ntargets = jload(os.path.join(a.state, 'nl_targets.json'), {})
+    nmax, ndone, nold = int(os.environ.get('NL_MAX') or 1200), 0, (today - dt.timedelta(days=60)).isoformat()
+    by_jcn_all = {r.get('jcn'): r for r in recs.values() if r.get('jcn')}
+    for j in sorted(ntargets, key=lambda j: nst.get(j, '')):
+        if ndone >= nmax or time.time() > deadline - 5 * 60:
+            break
+        if nst.get(j, '') > nold and os.path.exists(os.path.join(ndir, j + '.json')):
+            continue
+        try:
+            r = by_jcn_all.get(j)
+            if r:  # 健康経営の認定法人などで、もう読んである会社
+                pf = r.get('profile') or {}
+                out = {'n': r.get('name', ''), 'sum': pf.get('summary', ''), 'emp': pf.get('employees', ''), 'loc': pf.get('location', ''),
+                       'url': pf.get('url', ''), 'certs': gbiz.clean(r.get('certs') or []),
+                       'w': [[w['kind'], w['text']] for w in (r.get('mvv') or {}).get('words') or []], 'wsrc': (r.get('mvv') or {}).get('src', '')}
+            elif gtoken:
+                b = gbiz.basic(gtoken, j)
+                out = {'n': b.get('name') or ntargets[j], 'sum': b.get('summary', ''), 'emp': b.get('employees', ''), 'loc': b.get('location', ''),
+                       'url': b.get('url', ''), 'certs': gbiz.certifications(gtoken, j), 'w': [], 'wsrc': ''}
+            else:
+                break
+            out['certs'] = [{k: c.get(k) for k in ('title', 'date', 'until', 'by', 'perm', 'category') if c.get(k)} for c in out['certs']][:20]
+            out['upd'] = today.isoformat()
+            jsave(os.path.join(ndir, j + '.json'), out, compact=True)
+            nst[j] = today.isoformat()
+            ndone += 1
+        except Exception as err:  # 1社の失敗で全体を止めない
+            log('非上場の公開データを読めません', j, err)
+    jsave(npath, nst, compact=True)
+    log('非上場の公開データ', ndone, '／記録', len(nst), '／対象', len(ntargets))
+
     # 5. 業界の中での位置と、サイト用の一覧
     pos = bench.compute([{'edinet': e, 'industry': r.get('industry', ''), 'metrics': r.get('metrics', {})} for e, r in recs.items()])
     rows, inds, words = [], {}, []
