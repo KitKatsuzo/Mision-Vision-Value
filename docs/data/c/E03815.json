@@ -30,10 +30,25 @@
  "mvv": {
   "words": [
    {
+    "text": "新しい時代におけるお金との付き合い方をデザインする",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "個人の自己実現を可能にし、その生涯バランスシートを最良化する",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
     "text": "自主性をもって事業を創造する",
     "kind": "行動指針",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    },
    {
@@ -43,14 +58,36 @@
      "diverse",
      "society"
     ]
+   },
+   {
+    "text": "多様な背景や考え方を尊重します。",
+    "kind": "行動指針",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "より良い社会の実現を目指します。",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "多様な人材の多様な働き方を受容し、役職員一人ひとりの主体的な取組みが公正に評価され、組織全体の活性化につながる環境を整備します。",
+    "kind": "その他",
+    "themes": [
+     "diverse",
+     "grow"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YM8I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-13",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 9426622.0,
@@ -105,6 +142,10 @@
      "good": -1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   },
   "diverse": {
    "v": "gap",

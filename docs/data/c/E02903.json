@@ -26,38 +26,20 @@
  "mvv": {
   "words": [
    {
-    "text": "創：気づきから創造へ",
-    "kind": "ビジョン",
+    "text": "私たちは、国内外の事業パートナーに『最適な商品、最高のサービス』を提供し、製造業の技術革新を通して産業全体の発展に寄与します。",
+    "kind": "経営理念",
     "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "繋：事業パートナーを繋ぐ",
-    "kind": "ビジョン",
-    "themes": [
-     "team"
-    ]
-   },
-   {
-    "text": "結：結果を出す",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "広：ビジネスを広げる",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y4MW",
   "end": "2026-02-28"
  },
- "updated": "2026-12-12",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 5819000.0,
@@ -96,24 +78,11 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "-0.2%",
-     "avg": "23%",
-     "pos": 13,
-     "n": 296,
-     "src": "有価証券報告書",
-     "at": "2026-02-28",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
   },
-  "team": {
+  "sincere": {
    "v": "hard",
    "facts": []
   }

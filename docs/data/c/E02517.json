@@ -33,19 +33,24 @@
     ]
    },
    {
-    "text": "稲畑産業コンプライアンス宣言",
+    "text": "脱炭素社会・循環型社会への貢献",
     "kind": "その他",
     "themes": [
-     "sincere"
+     "society"
     ]
+   },
+   {
+    "text": "稲畑産業コンプライアンス宣言",
+    "kind": "その他",
+    "themes": []
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YB2W",
   "end": "2026-03-31"
  },
- "updated": "2026-12-11",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 10058000.0,
@@ -86,10 +91,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  },

@@ -26,6 +26,28 @@
  "mvv": {
   "words": [
    {
+    "text": "社会に対するSERVICE（奉仕）とTRUST（信頼）を信条とし",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "お客様に最も信頼される製品やサービスを提供することにより、社会に貢献することを経営理念としています。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "世界中の人々のこころ安らぐ健やかな、笑顔ある生活の実現",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "くらしと社会を豊かにするウェルネス・カンパニーへ",
     "kind": "ビジョン",
     "themes": [
@@ -33,12 +55,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD9M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 8102383.0,
@@ -77,6 +99,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []

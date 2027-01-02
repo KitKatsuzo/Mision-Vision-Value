@@ -37,20 +37,26 @@
     "text": "社会に信頼される会社であること",
     "kind": "経営理念",
     "themes": [
-     "sincere",
+     "sincere"
+    ]
+   },
+   {
+    "text": "アナログとデジタルのシナジーにより世界中の人・モノ・時をつなぐ製品・サービスを創造し、サステナブルな社会に貢献するソリューションを提供する",
+    "kind": "ビジョン",
+    "themes": [
      "society"
     ]
    },
    {
-    "text": "よりよい人生を",
+    "text": "Well-being（よりよい人生を）",
     "kind": "その他",
     "themes": [
      "grow",
-     "diverse"
+     "care"
     ]
    },
    {
-    "text": "すべての人に",
+    "text": "Inclusion（すべての人に）",
     "kind": "その他",
     "themes": [
      "diverse",
@@ -58,26 +64,26 @@
     ]
    },
    {
-    "text": "確かな信頼で",
+    "text": "Trust（確かな信頼で）",
     "kind": "その他",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "地球との調和",
+    "text": "Harmony（地球との調和）",
     "kind": "その他",
     "themes": [
      "society"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHM2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-10",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 9446162.0,
@@ -171,6 +177,59 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.8年",
+     "avg": "13.1年",
+     "pos": 71,
+     "n": 50,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "945万円",
+     "avg": "690万円",
+     "pos": 88,
+     "n": 49,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2025",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    }
+   ]
   },
   "diverse": {
    "v": "match",

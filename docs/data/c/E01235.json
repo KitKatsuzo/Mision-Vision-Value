@@ -26,20 +26,26 @@
  "mvv": {
   "words": [
    {
+    "text": "持てる資源を最大限に活かし製造実力の向上で、ゆるぎないコスト競争力の確立、新たな商品価値の創造 資源循環の担い手としての企業価値の一層の向上を目指す",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "Proactive×Challenge",
     "kind": "行動指針",
     "themes": [
-     "challenge",
-     "speed"
+     "challenge"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCUF",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7780705.0,
@@ -78,6 +84,29 @@
   }
  },
  "check": {
+  "society": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "promise",
+     "k": "2050年度での「カーボンニュートラル」を目指すこととしております。",
+     "p": 1,
+     "val": "pending",
+     "src": "有価証券報告書",
+     "at": "2024-03-31",
+     "good": 0
+    },
+    {
+     "kind": "promise",
+     "k": "2030年度での温室効果ガスを2013年度対比で46％削減",
+     "p": 2,
+     "val": "kept",
+     "src": "有価証券報告書",
+     "at": "2024-03-31",
+     "good": 1
+    }
+   ]
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -94,10 +123,6 @@
      "good": -1
     }
    ]
-  },
-  "speed": {
-   "v": "hard",
-   "facts": []
   }
  },
  "history": {

@@ -29,8 +29,7 @@
     "text": "オハラグループは、常に個性的な新しい価値を創造して、強い企業を構築し、オハラグループ全員の幸福と社会の繁栄に貢献します",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
@@ -52,14 +51,21 @@
      "challenge",
      "grow"
     ]
+   },
+   {
+    "text": "健やかな地球を守る",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHTP",
   "end": "2025-10-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 5958761.0,
@@ -100,10 +106,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   },
   "challenge": {

@@ -24,13 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "独自の技術・製品開発力を磨き、環境・社会課題の解決を志向した事業領域の創出と事業構造の変革による新たな成長軌道を築き、社会の発展とともに成長し続ける企業集団",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YFCG",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7829000.0,
@@ -68,7 +77,29 @@
    "avg": 18.2
   }
  },
- "check": {},
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "24.1%",
+     "avg": "18.2%",
+     "pos": 68,
+     "n": 199,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ },
  "history": {
   "docs_key": "S100OG7U,S100R2UW,S100TVEI,S100W5AQ,S100YFCG",
   "periods": [

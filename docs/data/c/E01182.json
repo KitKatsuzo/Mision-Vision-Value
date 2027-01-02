@@ -36,22 +36,27 @@
    {
     "text": "京セラフィロソフィ",
     "kind": "その他",
-    "themes": [
-     "sincere"
-    ]
+    "themes": []
    },
    {
     "text": "アメーバ経営",
     "kind": "その他",
     "themes": []
+   },
+   {
+    "text": "社会との共生。世界との共生。自然との共生。共に生きる(LIVING TOGETHER)ことをすべての企業活動の基本に置き、豊かな調和をめざす。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF47",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7397108.0,
@@ -156,10 +161,6 @@
      "good": 0
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   }
  },
  "history": {

@@ -42,7 +42,6 @@
     "text": "安全・安心・快適・便利な高速道路サービスをお客さまにお届けすること",
     "kind": "経営理念",
     "themes": [
-     "society",
      "sincere"
     ]
    },
@@ -61,15 +60,23 @@
     ]
    },
    {
-    "text": "地域社会の発展と暮らしの向上を支え、日本経済全体の活性化に貢献します。",
+    "text": "高速道路の効果を最大限発揮させることにより、地域社会の発展と暮らしの向上を支え、日本経済全体の活性化に貢献します。",
     "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
+    "text": "地域・国・世代を超えた豊かな社会の実現に向けて、「つなぐ」価値を創造し、あらゆるステークホルダーに貢献する企業として成長します。",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "grow"
+    ]
+   },
+   {
     "text": "お客さまを第一に考え、安全・安心・快適・便利を向上させます。",
-    "kind": "その他",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
@@ -81,9 +88,16 @@
      "challenge",
      "grow"
     ]
+   },
+   {
+    "text": "持続可能な社会の実現に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "https://www.e-nexco-tollka.co.jp",
   "pages": [
@@ -93,22 +107,22 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },
   "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
    "v": "none",
    "facts": []
   }

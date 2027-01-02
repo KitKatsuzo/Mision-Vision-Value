@@ -31,14 +31,22 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "市場や社会の変化および未来を見据え、価値創造や課題解決に向けた変革・挑戦を導くパートナーとして、お客様と共に歩み続け、新たな可能性という夢を届けます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMNZ",
   "end": "2025-11-30"
  },
- "updated": "2026-12-11",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6720000.0,
@@ -94,6 +102,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26.6%",
+     "avg": "23%",
+     "pos": 55,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2025-11-30",
+     "good": 0
+    }
+   ]
   }
  },
  "history": {

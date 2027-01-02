@@ -51,7 +51,8 @@
     "text": "人と向き合い、街をつくる。",
     "kind": "ミッション",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -59,6 +60,14 @@
     "kind": "ビジョン",
     "themes": [
      "society"
+    ]
+   },
+   {
+    "text": "多様な知見・アイディアをオープンに取り入れ、時代の変化とお客さまのニーズにいち早く対応し、常に変革と創造にチャレンジすることで、事業展開力を強化し続けます",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "diverse"
     ]
    },
    {
@@ -92,7 +101,7 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "http://www.nskre.co.jp/company/logo/",
   "pages": [
@@ -102,10 +111,18 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
    "v": "none",
    "facts": []
   },
@@ -134,16 +151,8 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "team": {
    "v": "hard",
-   "facts": []
-  },
-  "challenge": {
-   "v": "none",
    "facts": []
   }
  }

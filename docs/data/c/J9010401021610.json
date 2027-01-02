@@ -30,6 +30,28 @@
  "mvv": {
   "words": [
    {
+    "text": "創造性豊かな人材を育成し",
+    "kind": "経営理念",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "持続可能な未来の実現に貢献します",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "お客様と共に成長を続けます",
+    "kind": "ビジョン",
+    "themes": [
+     "grow",
+     "sincere"
+    ]
+   },
+   {
     "text": "豊かな社会の創造に貢献する",
     "kind": "パーパス",
     "themes": [
@@ -37,7 +59,7 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "https://www.nissei.co.jp/company-philosophy",
   "pages": [
@@ -48,11 +70,19 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

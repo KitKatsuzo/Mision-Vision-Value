@@ -33,6 +33,14 @@
     "text": "日新火災は、お客さま本位の安心と補償をお届けし、最も身近で信頼されるリテール損害保険会社を目指します。",
     "kind": "経営理念",
     "themes": [
+     "sincere",
+     "society"
+    ]
+   },
+   {
+    "text": "安心を実感していただける的確で誠実な対応を常に心がけ、お客さまにとってわかりやすい商品とご満足いただけるサービスを提供します。",
+    "kind": "経営理念",
+    "themes": [
      "sincere"
     ]
    },
@@ -51,15 +59,15 @@
     ]
    },
    {
-    "text": "従業員一人ひとりがお客さま本位を実践し、いきいきと働くこ",
+    "text": "従業員一人ひとりがお客さま本位を実践し、いきいきと働く",
     "kind": "経営理念",
     "themes": [
-     "grow",
+     "care",
      "sincere"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "http://www.nisshinfire.co.jp/company/concept.html",
   "pages": [
@@ -68,20 +76,33 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
   "sincere": {
    "v": "hard",
    "facts": []
   },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []
   },
-  "grow": {
-   "v": "none",
-   "facts": []
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    }
+   ]
   }
  }
 }

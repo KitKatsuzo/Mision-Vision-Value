@@ -1,7 +1,7 @@
 {
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "companies": 6440,
- "tracked": 3709,
+ "tracked": 3710,
  "industries": [
   [
    "サービス業",
@@ -178,32 +178,36 @@
  ],
  "years": 5,
  "model": "gemini-flash-lite-latest",
- "words": 17402,
+ "words": 17709,
  "gbiz": true,
  "ai": {
-  "ok": 156,
-  "fail": 4,
-  "stopped": null,
+  "ok": 318,
+  "fail": 5,
+  "stopped": "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
   "errors": [
    [
-    "Expecting ',' delimiter: line 1 column 1389 (char 1388)",
+    "Expecting ',' delimiter: line 1 column 24 (char 23)",
     1
    ],
    [
-    "Expecting ',' delimiter: line 129 column 26 (char 3378)",
+    "Expecting ',' delimiter: line 1 column 1316 (char 1315)",
     1
    ],
    [
-    "Expecting ',' delimiter: line 143 column 25 (char 2914)",
+    "Expecting ',' delimiter: line 148 column 26 (char 3469)",
     1
    ],
    [
     "Expecting ',' delimiter: line 5 column 21 (char 60)",
     1
+   ],
+   [
+    "POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent -> (429, b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message",
+    1
    ]
   ]
  },
- "logos": 822,
+ "logos": 1590,
  "kenko": {
   "year": "2026",
   "listed": 1101,
@@ -212,9 +216,9 @@
   "in_list": 3761
  },
  "mvv": {
-  "ai": 3879,
+  "ai": 4168,
   "none": 1882,
-  "fail": 661,
-  "rule": 18
+  "fail": 370,
+  "rule": 20
  }
 }

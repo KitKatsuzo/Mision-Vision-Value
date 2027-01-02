@@ -26,6 +26,14 @@
  "mvv": {
   "words": [
    {
+    "text": "お客様視点のものづくりと心温かいサービスで、本業連携多角化を推進し、社会課題の解決",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "限りある資源を活かし、世界を笑顔と感動で満たす！ 未来価値創造に挑み続ける企業グループへ",
     "kind": "ビジョン",
     "themes": [
@@ -35,9 +43,10 @@
    },
    {
     "text": "私たちは、社是（Credo）である利他の心を大切に、 事業活動を通して持続可能な社会の実現に貢献していきます。",
-    "kind": "パーパス",
+    "kind": "ビジョン",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -46,14 +55,29 @@
     "themes": [
      "sincere"
     ]
+   },
+   {
+    "text": "人生の結果・仕事の結果＝考え方×熱意×能力",
+    "kind": "行動指針",
+    "themes": [
+     "grow"
+    ]
+   },
+   {
+    "text": "利他の心とフロンティア精神を併せもった人物像",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGKR",
   "end": "2026-03-31"
  },
- "updated": "2026-12-13",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7683000.0,
@@ -92,6 +116,24 @@
   }
  },
  "check": {
+  "society": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "promise",
+     "k": "Scope1にあたる「燃料の使用(CO2)」、Scope2にあたる「他人から供給された電気の使用(CO2)」、そしてScope3にあたる「その他間接排出量(CO2)」を算定対象としています。",
+     "p": 2,
+     "val": "pending",
+     "src": "有価証券報告書",
+     "at": "2024-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -109,22 +151,8 @@
     }
    ]
   },
-  "society": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "promise",
-     "k": "Scope1にあたる「燃料の使用(CO2)」、Scope2にあたる「他人から供給された電気の使用(CO2)」、そしてScope3にあたる「その他間接排出量(CO2)」を算定対象としています。",
-     "p": 2,
-     "val": "pending",
-     "src": "有価証券報告書",
-     "at": "2024-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "sincere": {
-   "v": "hard",
+  "grow": {
+   "v": "none",
    "facts": []
   }
  },

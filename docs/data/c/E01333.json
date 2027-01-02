@@ -59,7 +59,7 @@
     "kind": "経営理念",
     "themes": [
      "grow",
-     "diverse"
+     "care"
     ]
    },
    {
@@ -71,19 +71,28 @@
     ]
    },
    {
-    "text": "萬事入精",
-    "kind": "経営理念",
+    "text": "トップテクノロジーを追求し、つなぐ・ささえる技術をイノベーションで進化させ、グループの総合力により、より良い社会の実現に貢献していく",
+    "kind": "パーパス",
     "themes": [
-     "sincere"
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "Glorious Excellent Company",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "grow"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL2M",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 8960000.0,
@@ -159,31 +168,39 @@
    "v": "none",
    "facts": []
   },
-  "diverse": {
+  "care": {
    "v": "match",
    "facts": [
     {
      "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "4.4%",
-     "avg": "4.8%",
-     "pos": 41,
-     "n": 28,
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18年",
+     "avg": "16.8年",
+     "pos": 70,
+     "n": 31,
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": 0
+     "good": 1
     },
     {
      "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "97%",
-     "avg": "82.9%",
-     "pos": 75,
-     "n": 25,
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "896万円",
+     "avg": "733万円",
+     "pos": 90,
+     "n": 31,
      "src": "有価証券報告書",
      "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
      "good": 1
     },
     {
@@ -200,14 +217,6 @@
      "val": "認定",
      "src": "gBizINFO（厚生労働省）",
      "at": "2007",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "えるぼし-認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "",
      "good": 1
     }
    ]

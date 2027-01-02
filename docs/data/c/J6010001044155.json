@@ -70,6 +70,14 @@
  "mvv": {
   "words": [
    {
+    "text": "私たちは、空気と水に関わる「環境創造企業」として、設備の設計・施工・サービスを通じて、お客様に高度な技術を提供することにより、社会に貢献する。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "環境創造企業として設備のライフサイクルに対応した技術とサービスを提供する。",
     "kind": "ビジョン",
     "themes": [
@@ -86,7 +94,7 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "https://skk.jp/corporate/policy/",
   "pages": [
@@ -95,19 +103,19 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
-  "challenge": {
-   "v": "none",
-   "facts": []
-  },
   "society": {
    "v": "none",
    "facts": []
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
    "facts": []
   }
  }

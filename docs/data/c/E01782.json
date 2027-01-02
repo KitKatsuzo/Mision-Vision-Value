@@ -26,6 +26,14 @@
  "mvv": {
   "words": [
    {
+    "text": "電子部品の製造とサービスを通じて世界のお客様に満足して頂ける仕事をいつも提供し続けることにより、豊かな社会の実現に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "さぁ、NOBLEと実現しよう Together, we make good sense.",
     "kind": "その他",
     "themes": []
@@ -34,27 +42,15 @@
     "text": "抵抗器のNOBLEから新生NOBLEへの深化と進化",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    },
    {
-    "text": "Change",
+    "text": "Change（チェンジ：革新）、Challenge（チャレンジ：挑戦）、Communicate（コミュニケート：連携）",
     "kind": "行動指針",
     "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "Challenge",
-    "kind": "行動指針",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "Communicate",
-    "kind": "行動指針",
-    "themes": [
+     "challenge",
      "team"
     ]
    },
@@ -67,18 +63,27 @@
    },
    {
     "text": "Human Oriented Technology",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
-     "society"
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "周りの仲間が喜ぶことに働きがいを感じる社員を大切にする",
+    "kind": "その他",
+    "themes": [
+     "care",
+     "team"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDZX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-10",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6188000.0,
@@ -117,27 +122,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "14.2%",
-     "avg": "20%",
-     "pos": 42,
-     "n": 230,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    }
-   ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "avg",
    "facts": [
@@ -158,6 +142,64 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "14.2%",
+     "avg": "20%",
+     "pos": 42,
+     "n": 230,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "17.9年",
+     "avg": "16.1年",
+     "pos": 73,
+     "n": 227,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "619万円",
+     "avg": "708万円",
+     "pos": 23,
+     "n": 227,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
     }
    ]
   }

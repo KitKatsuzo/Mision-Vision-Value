@@ -57,14 +57,14 @@
  "mvv": {
   "words": [
    {
-    "text": "お客様の信頼をあらゆる事業活動の原点におき、”いざ”というときのお客様に寄り添い、「安心」をお届けします。",
+    "text": "お客様の信頼をあらゆる事業活動の原点におき、",
     "kind": "経営理念",
     "themes": [
      "sincere"
     ]
    },
    {
-    "text": "高い専門性を備えたホスピタリティあふれるサービスを提供し、お客様のご不安を解消します。",
+    "text": "”いざ”というときのお客様に寄り添い、「安心」をお届けします。",
     "kind": "経営理念",
     "themes": [
      "sincere"
@@ -74,31 +74,31 @@
     "text": "一人ひとりが互いに尊重しあい、高めあうことで、共に成長できる企業風土を築きます。",
     "kind": "経営理念",
     "themes": [
-     "grow",
-     "diverse"
+     "diverse",
+     "grow"
     ]
    },
    {
     "text": "1本の電話を大切にします",
-    "kind": "ミッション",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "1番に安心を提供します",
-    "kind": "ミッション",
+    "kind": "行動指針",
     "themes": [
      "sincere"
     ]
    },
    {
     "text": "マルごと情報を伝えます",
-    "kind": "ミッション",
+    "kind": "行動指針",
     "themes": []
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "https://www.anshin110ban.co.jp/company/idea/index.html",
   "pages": [
@@ -107,15 +107,11 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
   "sincere": {
    "v": "hard",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
    "facts": []
   },
   "diverse": {
@@ -146,6 +142,10 @@
      "good": 1
     }
    ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  }
 }

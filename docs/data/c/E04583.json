@@ -40,8 +40,15 @@
     ]
    },
    {
+    "text": "朗らかに、清く正しく美しく",
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "Moments for Life その時間が、人生の力になる。",
-    "kind": "パーパス",
+    "kind": "ビジョン",
     "themes": [
      "society"
     ]
@@ -50,7 +57,8 @@
     "text": "心を揺り動かし、人生の力となる時間を届け、人々の幸福に貢献する",
     "kind": "パーパス",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -62,12 +70,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y5O3",
   "end": "2026-02-28"
  },
- "updated": "2026-12-14",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 9522132.0,

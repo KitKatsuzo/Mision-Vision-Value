@@ -26,10 +26,18 @@
  "mvv": {
   "words": [
    {
+    "text": "人と技術の創造的融合を繰り返し、技術革新とグローバル展開を通して、革新的な素材開発によるソリューションを提供することにより、社会的課題を解決し、世界を健康にする",
+    "kind": "パーパス",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
     "text": "カガクでネガイをカナエル会社－カネカ",
     "kind": "パーパス",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
@@ -48,21 +56,22 @@
    },
    {
     "text": "Think Global, Act Local",
-    "kind": "その他",
-    "themes": []
+    "kind": "行動指針",
+    "themes": [
+     "society"
+    ]
    },
    {
     "text": "Diversity",
-    "kind": "その他",
+    "kind": "ビジョン",
     "themes": [
      "diverse"
     ]
    },
    {
-    "text": "命を育む社会を支える",
+    "text": "Wellness First",
     "kind": "経営理念",
     "themes": [
-     "society",
      "care"
     ]
    },
@@ -75,12 +84,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIFD",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 8242752.0,

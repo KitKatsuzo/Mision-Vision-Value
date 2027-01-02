@@ -26,19 +26,24 @@
  "mvv": {
   "words": [
    {
+    "text": "豊かな社会の実現に貢献すること",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "持続可能な未来の実現に貢献する価値創造企業",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "challenge"
+     "society"
     ]
    },
    {
     "text": "つなぐ、未来を届ける、グリーン物流",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "challenge"
+     "society"
     ]
    },
    {
@@ -48,30 +53,14 @@
      "society",
      "diverse"
     ]
-   },
-   {
-    "text": "未来への価値創出に挑戦し、豊かな社会の実現に貢献する企業であり続けるために成長します",
-    "kind": "その他",
-    "themes": [
-     "challenge",
-     "grow"
-    ]
-   },
-   {
-    "text": "公正な評価とフィードバックを通じて社員の貢献や成長を称え、社員一人ひとりが働きがいを実感できる職場風土を目指します",
-    "kind": "その他",
-    "themes": [
-     "care",
-     "grow"
-    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YAYL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-13",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 12483061.0,
@@ -124,23 +113,6 @@
     }
    ]
   },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "4%",
-     "avg": "28.3%",
-     "pos": 8,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
   "diverse": {
    "v": "gap",
    "facts": [
@@ -167,39 +139,6 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
-    }
-   ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "care": {
-   "v": "mixed",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "10.3年",
-     "avg": "15.5年",
-     "pos": 8,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "1,248万円",
-     "avg": "652万円",
-     "pos": 100,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
     }
    ]
   }

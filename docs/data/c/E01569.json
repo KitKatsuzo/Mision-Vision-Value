@@ -26,11 +26,11 @@
  "mvv": {
   "words": [
    {
-    "text": "社会の\"かなえたい\"を共創（エンジニアリング）する",
-    "kind": "パーパス",
+    "text": "社会の\"\"かなえたい\"\"を共創（エンジニアリング）する",
+    "kind": "ミッション",
     "themes": [
      "society",
-     "sincere"
+     "team"
     ]
    },
    {
@@ -57,31 +57,22 @@
    {
     "text": "人の尊重",
     "kind": "バリュー",
-    "themes": [
-     "diverse"
-    ]
-   },
-   {
-    "text": "公明正大な企業運営",
-    "kind": "バリュー",
-    "themes": [
-     "sincere"
-    ]
+    "themes": []
    },
    {
     "text": "すべては健康から始まる",
-    "kind": "行動指針",
+    "kind": "経営理念",
     "themes": [
      "care"
     ]
    }
   ],
-  "by": "fail",
+  "by": "rule",
   "v": 2,
   "doc": "S100YEDH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 10793000.0,
@@ -124,46 +115,13 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
+  "team": {
    "v": "hard",
    "facts": []
   },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "4.9%",
-     "avg": "3.3%",
-     "pos": 72,
-     "n": 130,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "73.4%",
-     "avg": "75%",
-     "pos": 48,
-     "n": 128,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2017",
-     "good": 1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "care": {
    "v": "match",

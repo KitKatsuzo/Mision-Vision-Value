@@ -31,29 +31,8 @@
  "mvv": {
   "words": [
    {
-    "text": "日新（ひにあらた）",
-    "kind": "経営理念",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
     "text": "モノを動かし、心を動かす。",
     "kind": "経営理念",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "モノを動かす技術で 物流や生産現場などの社会インフラを支えます",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "食や環境などの新たな領域で社会課題解決へ貢献します",
-    "kind": "その他",
     "themes": [
      "society"
     ]
@@ -66,12 +45,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100XT4W",
   "end": "2025-12-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 9179854.0,
@@ -110,23 +89,6 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "avg",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "29%",
-     "avg": "27.5%",
-     "pos": 53,
-     "n": 209,
-     "src": "有価証券報告書",
-     "at": "2025-12-31",
-     "good": 0
-    }
-   ]
-  },
   "society": {
    "v": "none",
    "facts": []

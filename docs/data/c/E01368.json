@@ -22,13 +22,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "新しい時代に向けたつなぐ技術で環境問題へのソリューションを提供し、サステナブル社会の実現に貢献することにより、全てのステークホルダーからの評価を高め持続的な企業価値向上を目指す。",
+    "kind": "ビジョン",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YCUS",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 5379000.0,
@@ -52,7 +60,12 @@
    "avg": 15.8
   }
  },
- "check": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ },
  "history": {
   "docs_key": "S100OIF6,S100R8XJ,S100TNJP,S100W386,S100YCUS",
   "periods": [

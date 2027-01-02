@@ -26,32 +26,19 @@
  "mvv": {
   "words": [
    {
+    "text": "われわれは、「ぜったい 成しとげる」という強い意志を持ち、お客様の期待の一歩先を行く自働化機械とサービスを提供し続けます。",
+    "kind": "行動指針",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
     "text": "企業は生活協同体である",
     "kind": "経営理念",
     "themes": [
      "care",
      "team"
-    ]
-   },
-   {
-    "text": "持続可能な社会の実現",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "「価値創造企業」",
-    "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "動くの「動」ではなく、働くの「働」となる人材",
-    "kind": "行動指針",
-    "themes": [
-     "grow"
     ]
    },
    {
@@ -63,19 +50,34 @@
     ]
    },
    {
+    "text": "価値創造企業",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "動くの「動」ではなく、働くの「働」となる人材",
+    "kind": "その他",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
     "text": "安全・安心・高品質な製品とサービスの提供を通じて、お客様の企業価値向上に貢献する",
-    "kind": "経営理念",
+    "kind": "その他",
     "themes": [
      "sincere"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHZL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7104411.0,
@@ -114,6 +116,27 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "9.9%",
+     "avg": "27.5%",
+     "pos": 29,
+     "n": 209,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -147,33 +170,8 @@
    "v": "hard",
    "facts": []
   },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "9.9%",
-     "avg": "27.5%",
-     "pos": 29,
-     "n": 209,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
-  },
   "grow": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  },

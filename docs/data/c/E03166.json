@@ -26,6 +26,20 @@
  "mvv": {
   "words": [
    {
+    "text": "お客様の「毎日の生活」を、より豊かに、楽しく、健康で、快適にする",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "地域の持続性がマキヤの持続性",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "ゼロ廃棄社会への挑戦者",
     "kind": "その他",
     "themes": [
@@ -49,12 +63,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YN3H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-12",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 5449803.0,
@@ -93,6 +107,14 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "avg",
    "facts": [
@@ -109,10 +131,6 @@
      "good": 0
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   },
   "grow": {
    "v": "none",

@@ -27,19 +27,26 @@
   "words": [
    {
     "text": "人と社会のつながりを，幸せのエネルギーに",
-    "kind": "その他",
+    "kind": "パーパス",
     "themes": [
-     "society",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "わたしたち中部電力グループは，人と人，人と社会をつなぎ，お客さま・地域そして地球でくらすみなさまとともに，エネルギーに満ちた明るく幸せな未来の創造に挑戦し続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YDH0",
   "end": "2026-03-31"
  },
- "updated": "2026-12-14",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 9452983.0,
@@ -82,9 +89,30 @@
    "v": "none",
    "facts": []
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "31.1%",
+     "avg": "28.6%",
+     "pos": 56,
+     "n": 26,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-04-01",
+     "good": 1
+    }
+   ]
   }
  },
  "history": {

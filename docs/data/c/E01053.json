@@ -37,15 +37,14 @@
     "text": "技術を、磨く。",
     "kind": "その他",
     "themes": [
-     "challenge"
+     "challenge",
+     "grow"
     ]
    },
    {
     "text": "製品を、広げる。",
     "kind": "その他",
-    "themes": [
-     "speed"
-    ]
+    "themes": []
    },
    {
     "text": "市場を、創る。",
@@ -61,14 +60,22 @@
      "grow",
      "care"
     ]
+   },
+   {
+    "text": "ＬＩＮＫ ＴＨＥ ＬＥＡＰ ～ビジネスパートナーとつながる、社会とつながる、社員とつながる、そして未来とつながり飛躍する～",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "team"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100XHSU",
   "end": "2025-10-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6226702.0,
@@ -147,10 +154,6 @@
     }
    ]
   },
-  "speed": {
-   "v": "hard",
-   "facts": []
-  },
   "grow": {
    "v": "avg",
    "facts": [
@@ -193,6 +196,10 @@
      "good": 0
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  },
  "history": {

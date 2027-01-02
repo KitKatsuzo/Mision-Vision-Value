@@ -30,6 +30,14 @@
  "mvv": {
   "words": [
    {
+    "text": "技術革新へのひたむきな挑戦と、人と社会に寄り添った価値の提供により、ビル・都市空間における人々の豊かな暮らしに貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "より安全・安心で快適な社会の実現へ。",
     "kind": "ビジョン",
     "themes": [
@@ -37,28 +45,26 @@
     ]
    },
    {
-    "text": "持続可能な社会を目指します。",
+    "text": "循環型デジタル・エンジニアリング企業としての私たちのVision（ありたい姿）",
     "kind": "ビジョン",
+    "themes": []
+   },
+   {
+    "text": "安全・安心・快適の追求",
+    "kind": "その他",
     "themes": [
-     "society"
+     "sincere"
     ]
    },
    {
     "text": "つくる、みまもる、進化させる",
-    "kind": "行動指針",
+    "kind": "その他",
     "themes": [
      "challenge"
     ]
-   },
-   {
-    "text": "安全・安心・快適の追求",
-    "kind": "ビジョン",
-    "themes": [
-     "sincere"
-    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "https://www.mebs.co.jp/corporate/ms_vision/",
   "pages": [
@@ -68,14 +74,14 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
-  "society": {
+  "challenge": {
    "v": "none",
    "facts": []
   },
-  "challenge": {
+  "society": {
    "v": "none",
    "facts": []
   },

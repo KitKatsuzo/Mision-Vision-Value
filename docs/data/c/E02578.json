@@ -27,42 +27,57 @@
   "words": [
    {
     "text": "協力一致、堅実運営、積極活動",
-    "kind": "経営理念",
+    "kind": "行動指針",
     "themes": [
-     "challenge",
-     "sincere"
+     "sincere",
+     "challenge"
     ]
    },
    {
     "text": "人をつなぎ、技術をつなぎ、世界を豊かに",
     "kind": "ミッション",
     "themes": [
-     "society",
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "時代の一歩先を行くモノづくりパートナーを目指し",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "次世代型エンジニアリング商社",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "やりがいに溢れ、個人が尊重され、成長を実感できる会社を目指します。",
+    "kind": "バリュー",
+    "themes": [
+     "grow",
+     "diverse"
     ]
    },
    {
     "text": "環境の変化に対応できる、しなやかさと強さを兼ね備えた人材の育成と組織形成",
-    "kind": "行動指針",
+    "kind": "その他",
     "themes": [
-     "challenge",
-     "grow"
-    ]
-   },
-   {
-    "text": "高度専門性",
-    "kind": "行動指針",
-    "themes": [
-     "grow"
+     "grow",
+     "challenge"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGOV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-11",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 9720000.0,
@@ -101,6 +116,10 @@
   }
  },
  "check": {
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -117,10 +136,6 @@
      "good": 1
     }
    ]
-  },
-  "sincere": {
-   "v": "hard",
-   "facts": []
   },
   "society": {
    "v": "avg",
@@ -139,6 +154,35 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "diverse": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "2.7%",
+     "avg": "7.6%",
+     "pos": 21,
+     "n": 237,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "93.5%",
+     "avg": "75%",
+     "pos": 66,
+     "n": 221,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   }
  },
  "history": {

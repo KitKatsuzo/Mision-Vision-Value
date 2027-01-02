@@ -39,36 +39,26 @@
  "mvv": {
   "words": [
    {
-    "text": "持続可能な地球の未来を拓く先導者を目指し、経済の発展のみならず、環境への配慮、社会への貢献とも調和した事業活動を行う",
+    "text": "心身ともに健康である",
     "kind": "経営理念",
     "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "当社が企業理念を実現し社会に貢献し続けるためには、共に働くすべての社員が、「心身ともに健康である」ことが大前提です。",
-    "kind": "その他",
-    "themes": [
-     "care"
+     "care",
+     "team"
     ]
    }
   ],
-  "by": "fail",
+  "by": "rule",
   "v": 2,
-  "src": "https://www.clion.co.jp/philosophy/",
+  "src": "https://www.clion.co.jp/female_apm/",
   "pages": [
    "https://www.clion.co.jp/female_apm/",
    "https://www.clion.co.jp/philosophy/"
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "care": {
    "v": "match",
    "facts": [
@@ -81,6 +71,10 @@
      "good": 1
     }
    ]
+  },
+  "team": {
+   "v": "hard",
+   "facts": []
   }
  }
 }

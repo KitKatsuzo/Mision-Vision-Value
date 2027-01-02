@@ -24,13 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "わが社は、常に新しい事務機器・事務システムを提供し、事務の合理化と能率向上に資し、企業の繁栄と社会の福祉に貢献できることを念願とする。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100ZP6G",
   "end": "2026-09-30"
  },
- "updated": "2026-12-22",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6034412.0,
@@ -68,7 +77,29 @@
    "avg": 23.0
   }
  },
- "check": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "18.1%",
+     "avg": "23%",
+     "pos": 37,
+     "n": 296,
+     "src": "有価証券報告書",
+     "at": "2026-09-30",
+     "good": 0
+    }
+   ]
+  }
+ },
  "history": {
   "docs_key": "S100PVUL,S100SJMM,S100V0MD,S100XCRL,S100ZP6G",
   "periods": [

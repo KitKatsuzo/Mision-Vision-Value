@@ -29,8 +29,8 @@
     "text": "個性を伸ばし 技術とサービスで みんなの夢を実現する",
     "kind": "経営理念",
     "themes": [
-     "grow",
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -48,10 +48,18 @@
     ]
    },
    {
+    "text": "ロジンをはじめとする環境に配慮した素材を活かし、「つなぐ」技術の深化と新たな付加価値の創造に挑戦し続けることで、地球環境と社会の持続可能な未来に貢献する",
+    "kind": "パーパス",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "V-ACTION for sustainability",
     "kind": "その他",
     "themes": [
-     "challenge"
+     "society"
     ]
    },
    {
@@ -63,12 +71,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF3H",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7235000.0,
@@ -107,12 +115,12 @@
   }
  },
  "check": {
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   },
-  "society": {
-   "v": "none",
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "challenge": {

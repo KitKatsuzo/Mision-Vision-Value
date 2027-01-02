@@ -30,6 +30,21 @@
  "mvv": {
   "words": [
    {
+    "text": "お客様第一主義のもと、お客様一人ひとりのニーズに合致した最良の保険サービスを提供することにより信頼を獲得し、お客様にとって価値ある企業であり続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
+    "text": "社員の自律・自立を促すとともに、社員がチャレンジ精神をもってその能力を発揮できる働きがいのある職場づくりに努めることで、個人と会社の持続的な成長をはかります。",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
     "text": "法令等の遵守",
     "kind": "経営理念",
     "themes": [
@@ -47,8 +62,7 @@
     "text": "私たちは、『「生きる」を届ける。』ことを通じて、お客様とアフラックを直接結び合わせ、両者を支えていきます。",
     "kind": "ビジョン",
     "themes": [
-     "sincere",
-     "society"
+     "sincere"
     ]
    },
    {
@@ -59,7 +73,7 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "https://www.afis.co.jp/company/philosophy.html",
   "pages": [
@@ -69,18 +83,22 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
-  "society": {
-   "v": "none",
-   "facts": []
-  },
   "sincere": {
    "v": "hard",
    "facts": []
   },
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
+   "v": "none",
+   "facts": []
+  },
+  "society": {
    "v": "none",
    "facts": []
   }

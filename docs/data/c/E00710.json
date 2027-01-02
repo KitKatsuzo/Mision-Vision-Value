@@ -37,34 +37,42 @@
     ]
    },
    {
+    "text": "私たちは、事業を通してお客さまの情報化社会におけるコミュニケーションを支援し、資本市場にとって「なくてはならない企業」であり続けます。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "Tech Driven Value for Growth",
-    "kind": "その他",
+    "kind": "ビジョン",
     "themes": [
      "challenge",
      "grow"
     ]
    },
    {
-    "text": "専門知識の蓄積、研鑽と発信",
-    "kind": "その他",
+    "text": "あらゆる企業の情報開示及び資本市場の健全な発展に寄与し、言語の壁を超越して社会と資本市場の信頼基盤を造り続けます。",
+    "kind": "パーパス",
     "themes": [
-     "grow"
+     "society"
     ]
    },
    {
-    "text": "従業員の幸せ",
-    "kind": "その他",
+    "text": "ディスクロージャー＆IR領域でOnly oneのTech Driven型ディスクロージャー＆IR企業群を目指し、代替の効かない唯一無二のパートナーとしての地位を確立します。",
+    "kind": "ビジョン",
     "themes": [
-     "care"
+     "challenge"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YYNO",
   "end": "2026-05-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 8957000.0,
@@ -107,6 +115,10 @@
    "v": "none",
    "facts": []
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -127,35 +139,6 @@
   "grow": {
    "v": "none",
    "facts": []
-  },
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "14.9年",
-     "avg": "14.2年",
-     "pos": 56,
-     "n": 110,
-     "src": "有価証券報告書",
-     "at": "2026-05-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "896万円",
-     "avg": "573万円",
-     "pos": 95,
-     "n": 109,
-     "src": "有価証券報告書",
-     "at": "2026-05-31",
-     "good": 1
-    }
-   ]
   }
  },
  "history": {

@@ -24,13 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "企業の価値を高めるとともに社会の持続可能な発展や豊かさに貢献することを使命",
+    "kind": "ミッション",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YNIS",
   "end": "2026-03-31"
  },
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6700000.0,
@@ -68,7 +76,12 @@
    "avg": 40.3
   }
  },
- "check": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ },
  "history": {
   "docs_key": "S100OJ2N,S100R9MV,S100TYBD,S100W9WY,S100YNIS",
   "periods": [

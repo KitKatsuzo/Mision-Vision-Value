@@ -51,8 +51,8 @@
     "text": "最初から出来る人はいない、だから努力すれば私にも出来る",
     "kind": "経営理念",
     "themes": [
-     "challenge",
-     "grow"
+     "grow",
+     "challenge"
     ]
    },
    {
@@ -66,11 +66,28 @@
     "text": "日々の努力を怠らず、スキルアップのため一段一段確実に成長し、さらなるステージへ飛躍する。",
     "kind": "その他",
     "themes": [
-     "grow"
+     "grow",
+     "challenge"
+    ]
+   },
+   {
+    "text": "私たちは、電力というエネルギー分野で、安全と安心を基盤に、お客さまと社会にご満足いただける商品やサービスの提供を事業の最重要課題として取り組んでいます。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "持続可能なエネルギー社会を実現するために、環境保全に高い意識をもち、進取の精神で、お客さまと社会から信頼される企業をめざします。",
+    "kind": "ミッション",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "https://www.n-techno.co.jp/company/philosophy.html",
   "pages": [
@@ -80,15 +97,23 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
+  "grow": {
+   "v": "none",
+   "facts": []
+  },
   "challenge": {
    "v": "none",
    "facts": []
   },
-  "grow": {
+  "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   }
  }

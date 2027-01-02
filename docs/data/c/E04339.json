@@ -32,14 +32,21 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "ＦＫＫグループは、富山県を基盤とした事業展開を図りつつ、常に視野を世界に広げ、グローバルな問題意識でビジネスに挑戦します。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100Z59R",
   "end": "2026-06-30"
  },
- "updated": "2026-12-14",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 5999920.0,
@@ -85,6 +92,23 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "17.9%",
+     "avg": "8.3%",
+     "pos": 85,
+     "n": 34,
+     "src": "有価証券報告書",
+     "at": "2026-06-30",
+     "good": 1
+    }
+   ]
   }
  },
  "history": {

@@ -30,14 +30,7 @@
  "mvv": {
   "words": [
    {
-    "text": "患者さんと医療関係者のニーズに即した、有用な医薬品の創製・提供につとめる。",
-    "kind": "経営理念",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "医薬品企業としての社会的責任を自覚し、高い倫理観をもって企業活動を行い、社会から信頼される企業をめざす。",
+    "text": "患者さんのよろこび",
     "kind": "経営理念",
     "themes": [
      "society",
@@ -45,7 +38,14 @@
     ]
    },
    {
-    "text": "社員がその仕事に歓びと誇りをもち、活力あふれる存在感のある企業をめざす。",
+    "text": "社会のよろこび",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "社員のよろこび",
     "kind": "経営理念",
     "themes": [
      "care",
@@ -57,37 +57,44 @@
     "kind": "ビジョン",
     "themes": [
      "society",
-     "speed"
+     "challenge"
     ]
    },
    {
     "text": "皮膚科、整形外科領域を中心にグローバルに展開する創薬企業",
     "kind": "ビジョン",
     "themes": [
-     "society"
+     "challenge"
     ]
    },
    {
-    "text": "患者さんのよろこび",
-    "kind": "経営理念",
+    "text": "研究開発Transformation",
+    "kind": "その他",
     "themes": [
-     "sincere"
+     "challenge"
     ]
    },
    {
-    "text": "社員のよろこび",
-    "kind": "経営理念",
+    "text": "海外展開Transformation",
+    "kind": "その他",
     "themes": [
-     "care"
+     "challenge"
+    ]
+   },
+   {
+    "text": "経営基盤Transformation",
+    "kind": "その他",
+    "themes": [
+     "challenge"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK2Q",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 8748060.0,
@@ -126,10 +133,6 @@
   }
  },
  "check": {
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "society": {
    "v": "avg",
    "facts": [
@@ -143,6 +146,10 @@
      "good": 0
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "care": {
    "v": "match",
@@ -185,9 +192,30 @@
    "v": "none",
    "facts": []
   },
-  "speed": {
-   "v": "hard",
-   "facts": []
+  "challenge": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "1.1%",
+     "avg": "25%",
+     "pos": 27,
+     "n": 63,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    },
+    {
+     "kind": "cert",
+     "k": "DX認定制度",
+     "val": "認定",
+     "src": "gBizINFO（経済産業省）",
+     "at": "2026-03-01",
+     "good": 1
+    }
+   ]
   }
  },
  "history": {

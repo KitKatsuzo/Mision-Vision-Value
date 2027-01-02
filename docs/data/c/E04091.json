@@ -37,46 +37,23 @@
     "text": "安全、接客、成長、企業倫理、環境",
     "kind": "行動指針",
     "themes": [
-     "grow",
-     "sincere"
-    ]
-   },
-   {
-    "text": "安全・安心",
-    "kind": "その他",
-    "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "チャレンジする人材の育成",
-    "kind": "その他",
-    "themes": [
-     "challenge",
      "grow"
     ]
    },
    {
-    "text": "お客様第一主義",
-    "kind": "その他",
+    "text": "京成グループの事業エリアのみなさまとの共創、及び、日本の玄関口、成田空港の機能強化への寄与を通じ、サステナブルな社会の実現に貢献する",
+    "kind": "ビジョン",
     "themes": [
-     "sincere"
-    ]
-   },
-   {
-    "text": "ＢＭＫ（ベストマナー向上）推進運動",
-    "kind": "その他",
-    "themes": [
-     "sincere"
+     "society"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YL5Y",
   "end": "2026-03-31"
  },
- "updated": "2026-12-13",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7987187.0,
@@ -145,23 +122,6 @@
   "grow": {
    "v": "none",
    "facts": []
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "55.2%",
-     "avg": "28.3%",
-     "pos": 85,
-     "n": 61,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
   }
  },
  "history": {

@@ -52,15 +52,14 @@
     "kind": "経営理念",
     "themes": [
      "diverse",
-     "grow"
+     "care"
     ]
    },
    {
     "text": "良き企業市民として公正な経営を貫き、広く社会の発展に貢献します。",
     "kind": "経営理念",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
@@ -78,14 +77,21 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "本当に信頼されるお客様起点の会社",
+    "kind": "ビジョン",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLS8",
   "end": "2026-03-31"
  },
- "updated": "2026-12-13",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 14871103.0,
@@ -190,6 +196,35 @@
      "src": "有価証券報告書",
      "at": "2026-03-31",
      "good": -1
+    }
+   ]
+  },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "14.8年",
+     "avg": "6.4年",
+     "pos": 85,
+     "n": 14,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "1,487万円",
+     "avg": "836万円",
+     "pos": 100,
+     "n": 14,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
     }
    ]
   },

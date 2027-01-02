@@ -46,6 +46,13 @@
     ]
    },
    {
+    "text": "私たちは、企業の社会的責任を自覚し公正かつ透明な企業活動を実践するとともに、良き企業市民として社会貢献活動に積極的に取り組みます。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "私たちは、常にお客様の立場に立って、お客様にとって最良の商品と最高品質のサービスを提供します。",
     "kind": "経営理念",
     "themes": [
@@ -57,7 +64,7 @@
     "kind": "経営理念",
     "themes": [
      "diverse",
-     "care"
+     "grow"
     ]
    },
    {
@@ -73,9 +80,16 @@
     "themes": [
      "challenge"
     ]
+   },
+   {
+    "text": "私たちは、チームワークを重視し、個の力を結集することにより、企業の総合力を最大化します。",
+    "kind": "行動指針",
+    "themes": [
+     "team"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "https://www.kyoritsu-ins.co.jp/company/philosophy/",
   "pages": [
@@ -85,7 +99,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
   "society": {
@@ -119,6 +133,10 @@
   },
   "challenge": {
    "v": "none",
+   "facts": []
+  },
+  "team": {
+   "v": "hard",
    "facts": []
   }
  }

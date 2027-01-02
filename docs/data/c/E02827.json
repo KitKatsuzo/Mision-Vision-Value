@@ -30,13 +30,6 @@
  "mvv": {
   "words": [
    {
-    "text": "モビリティビジネスのグローバル商社",
-    "kind": "ビジョン",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "サステナブルな低炭素社会への貢献",
     "kind": "その他",
     "themes": [
@@ -48,16 +41,16 @@
     "kind": "その他",
     "themes": [
      "diverse",
-     "grow"
+     "society"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCR6",
   "end": "2026-03-31"
  },
- "updated": "2026-12-11",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7192000.0,
@@ -147,10 +140,6 @@
      "good": 0
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   }
  },
  "history": {

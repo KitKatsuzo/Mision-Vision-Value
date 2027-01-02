@@ -57,8 +57,14 @@
     "text": "人間性の尊重",
     "kind": "経営理念",
     "themes": [
-     "care",
      "diverse"
+    ]
+   },
+   {
+    "text": "環境を大切にする無駄のない物づくり",
+    "kind": "経営理念",
+    "themes": [
+     "society"
     ]
    },
    {
@@ -70,12 +76,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YKEP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-10",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6407907.0,
@@ -157,35 +163,6 @@
   "team": {
    "v": "hard",
    "facts": []
-  },
-  "care": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "12.2年",
-     "avg": "16.1年",
-     "pos": 17,
-     "n": 227,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "641万円",
-     "avg": "708万円",
-     "pos": 28,
-     "n": 227,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": -1
-    }
-   ]
   },
   "diverse": {
    "v": "gap",

@@ -23,8 +23,15 @@
  "mvv": {
   "words": [
    {
+    "text": "わたしたちは、長年培ってきた「はかる」技術を社会に提供することを通じて、科学技術の発展、産業の高度化、人々の健康な生活に寄与し、豊かで持続的な社会づくりにグローバルに貢献する企業グループを目指します。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "地域・ステークホルダーとの連携強化により未来を豊かにするサステナビリティ企業への挑戦",
-    "kind": "行動指針",
+    "kind": "その他",
     "themes": [
      "challenge",
      "society"
@@ -34,25 +41,25 @@
     "text": "変化に柔軟に対応できる人材",
     "kind": "行動指針",
     "themes": [
-     "challenge",
-     "grow"
+     "grow",
+     "challenge"
     ]
    },
    {
     "text": "自ら考え行動できる人材",
     "kind": "行動指針",
     "themes": [
-     "challenge",
-     "grow"
+     "grow",
+     "challenge"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHHI",
   "end": "2026-03-31"
  },
- "updated": "2026-12-11",
+ "updated": "2027-01-02",
  "bench": {
   "female_mgr": {
    "value": 0.6,

@@ -26,6 +26,21 @@
  "mvv": {
   "words": [
    {
+    "text": "創意あふれる技術を結集して、健康的で快適な人間生活に寄与する商品をつくり出し、当社に関係するすべての人々により大きな満足を与えることをめざす",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
+    "text": "安全は、全てに優先する",
+    "kind": "経営理念",
+    "themes": [
+     "care"
+    ]
+   },
+   {
     "text": "身近な暮らしを科学する",
     "kind": "その他",
     "themes": []
@@ -36,21 +51,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "安全は、全てに優先する",
-    "kind": "経営理念",
-    "themes": [
-     "care"
-    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YHXH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6510000.0,
@@ -91,6 +99,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "care": {

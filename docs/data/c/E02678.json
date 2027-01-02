@@ -26,6 +26,14 @@
  "mvv": {
   "words": [
    {
+    "text": "電機、機械、電子、情報を扱う技術商社として、優れた商品を最新の技術とともに産業界のお客様にお届けすることを通じて、社会の発展に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "人基軸経営",
     "kind": "その他",
     "themes": [
@@ -34,12 +42,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YG86",
   "end": "2026-03-31"
  },
- "updated": "2026-12-11",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7477000.0,
@@ -78,6 +86,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "grow": {
    "v": "none",
    "facts": []

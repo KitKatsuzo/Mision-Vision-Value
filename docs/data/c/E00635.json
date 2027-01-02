@@ -33,10 +33,19 @@
     ]
    },
    {
+    "text": "独自の発想と経営で革新にチャレンジし、お客様の求める真の価値を創造することで、ステークホルダーおよび社会と調和のある安定成長の実現",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "持続可能な社会の実現のための企業倫理の遵守",
     "kind": "行動指針",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -54,12 +63,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YIWV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 4789489.0,
@@ -101,6 +110,23 @@
   "society": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "32.8%",
+     "avg": "17.2%",
+     "pos": 72,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
   },
   "sincere": {
    "v": "hard",

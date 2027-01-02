@@ -38,6 +38,14 @@
     ]
    },
    {
+    "text": "私たちは、創意と情熱により世界トップレベルのテクノロジーを追求し、お客さまに感動を与えるグローバルカンパニーをめざします。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "sincere"
+    ]
+   },
+   {
     "text": "安全と信頼を何よりも重視すること。",
     "kind": "バリュー",
     "themes": [
@@ -60,22 +68,29 @@
     ]
    },
    {
-    "text": "私たちは、お客さまの期待を超える安全で高品質な製品と優良なサービスを提供します。",
-    "kind": "行動指針",
+    "text": "環境保全に努め、地域、社会の発展に貢献すること。",
+    "kind": "バリュー",
     "themes": [
-     "sincere"
+     "society"
+    ]
+   },
+   {
+    "text": "夢を描き、互いに語りあうこと。",
+    "kind": "バリュー",
+    "themes": [
+     "team"
     ]
    },
    {
     "text": "私たちは、従業員の多様性、人格、個性を尊重し、すべての従業員が働きがいを持てる、良好かつ健全な職場環境を構築します。",
     "kind": "行動指針",
     "themes": [
-     "care",
-     "diverse"
+     "diverse",
+     "care"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "https://www.open-nes.co.jp/company/philosophy",
   "pages": [
@@ -85,7 +100,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
   "society": {
@@ -104,6 +119,14 @@
    "v": "none",
    "facts": []
   },
+  "team": {
+   "v": "hard",
+   "facts": []
+  },
+  "diverse": {
+   "v": "none",
+   "facts": []
+  },
   "care": {
    "v": "match",
    "facts": [
@@ -116,10 +139,6 @@
      "good": 1
     }
    ]
-  },
-  "diverse": {
-   "v": "none",
-   "facts": []
   }
  }
 }

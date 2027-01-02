@@ -37,40 +37,47 @@
     ]
    },
    {
+    "text": "職業倫理と高度の専門性を身につけるよう努めるとともに、真にお客様にとって必要とされる商品、サービスを提供し、お客様の最善の利益を追求する",
+    "kind": "経営理念",
+    "themes": [
+     "sincere"
+    ]
+   },
+   {
     "text": "自身の強みを磨き上げる",
-    "kind": "その他",
+    "kind": "行動指針",
     "themes": [
      "grow"
     ]
    },
    {
     "text": "個の力を組織の力に",
-    "kind": "その他",
+    "kind": "行動指針",
     "themes": [
      "team"
     ]
    },
    {
-    "text": "Diversity〈多様な人材の獲得〉",
+    "text": "Diversity",
     "kind": "その他",
     "themes": [
      "diverse"
     ]
    },
    {
-    "text": "Inclusion〈個を活かした活躍〉",
+    "text": "Inclusion",
     "kind": "その他",
     "themes": [
      "diverse"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YCM2",
   "end": "2026-03-31"
  },
- "updated": "2026-12-13",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6395000.0,
@@ -111,6 +118,10 @@
  "check": {
   "society": {
    "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
    "facts": []
   },
   "grow": {

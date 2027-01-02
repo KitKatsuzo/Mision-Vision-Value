@@ -28,16 +28,25 @@
     "text": "既成概念にとらわれないファイナンシャルサービスを提供する企業体を目指す",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "challenge",
+     "society"
+    ]
+   },
+   {
+    "text": "お客様のため、株主様のため、私たち自身のため、いかなるときも迅速に、誠実にチャレンジし続け、皆様とともに世界の未来を創造します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100XSDT",
   "end": "2025-12-31"
  },
- "updated": "2026-12-13",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 9916660.0,
@@ -85,6 +94,14 @@
      "good": -1
     }
    ]
+  },
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  },
  "history": {

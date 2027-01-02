@@ -36,9 +36,29 @@
      "society",
      "sincere"
     ]
+   },
+   {
+    "text": "進取の精神と自由闊達な企業風土を育み、 世界を⾒据え、誇りをもって⾏動する。",
+    "kind": "経営理念",
+    "themes": [
+     "challenge"
+    ]
+   },
+   {
+    "text": "より善き社会の実現に貢献するイノベーションデザイナー",
+    "kind": "ビジョン",
+    "themes": [
+     "society",
+     "challenge"
+    ]
+   },
+   {
+    "text": "Be the right one with electronics",
+    "kind": "ビジョン",
+    "themes": []
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "https://www.nexty-ele.com/company/philosophy/",
   "pages": [
@@ -48,7 +68,7 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
   "society": {
@@ -57,6 +77,10 @@
   },
   "sincere": {
    "v": "hard",
+   "facts": []
+  },
+  "challenge": {
+   "v": "none",
    "facts": []
   }
  }

@@ -31,23 +31,32 @@
  "mvv": {
   "words": [
    {
-    "text": "人間尊重を基本とし、その尊厳と価値を認め、明るく活力ある企業をめざします",
+    "text": "住友の事業精神",
     "kind": "経営理念",
     "themes": [
-     "care"
+     "sincere"
     ]
    },
    {
-    "text": "技術力を高め、ものづくり企業としての社会的な使命と責任を果たします",
-    "kind": "ビジョン",
+    "text": "地球および社会との共存を図り",
+    "kind": "経営理念",
     "themes": [
      "society"
     ]
    },
    {
+    "text": "人間尊重を基本とし",
+    "kind": "経営理念",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
     "text": "世界の非鉄リーダー",
     "kind": "ビジョン",
-    "themes": []
+    "themes": [
+     "challenge"
+    ]
    },
    {
     "text": "多様な人材が集い、成長し活躍できる企業",
@@ -58,12 +67,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ6N",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 8054000.0,
@@ -102,34 +111,9 @@
   }
  },
  "check": {
-  "care": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "平均勤続年数",
-     "item": "tenure",
-     "val": "16.8年",
-     "avg": "16.8年",
-     "pos": 53,
-     "n": 31,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 0
-    },
-    {
-     "kind": "metric",
-     "k": "平均年間給与",
-     "item": "salary",
-     "val": "805万円",
-     "avg": "733万円",
-     "pos": 73,
-     "n": 31,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
+  "sincere": {
+   "v": "hard",
+   "facts": []
   },
   "society": {
    "v": "avg",
@@ -144,10 +128,6 @@
      "good": 0
     }
    ]
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
   },
   "diverse": {
    "v": "mixed",
@@ -177,6 +157,27 @@
      "good": 1
     }
    ]
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "38.3%",
+     "avg": "36.6%",
+     "pos": 55,
+     "n": 32,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
   }
  },
  "history": {

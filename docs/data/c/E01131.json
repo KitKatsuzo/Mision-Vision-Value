@@ -28,23 +28,30 @@
     "kind": "経営理念",
     "themes": [
      "challenge",
-     "grow"
+     "society"
     ]
    },
    {
     "text": "22世紀へ、躍進するNIKKAN ～創業1885年、『4世紀をつなぐ企業』を目指して",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
+     "society"
+    ]
+   },
+   {
+    "text": "企業理念・社是に基づき、環境・社会面の要請・ニーズと経済的リターンを両立させ、長期的な視点に立った取組を通じて企業価値を高めていく",
+    "kind": "その他",
+    "themes": [
+     "society"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YINX",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6811155.0,
@@ -86,7 +93,7 @@
     }
    ]
   },
-  "grow": {
+  "society": {
    "v": "none",
    "facts": []
   }

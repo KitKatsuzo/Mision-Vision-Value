@@ -29,8 +29,7 @@
     "text": "社会の信用を",
     "kind": "その他",
     "themes": [
-     "society",
-     "sincere"
+     "society"
     ]
    },
    {
@@ -42,8 +41,7 @@
     "text": "相互の幸福を",
     "kind": "その他",
     "themes": [
-     "care",
-     "team"
+     "care"
     ]
    },
    {
@@ -52,21 +50,14 @@
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "One Kasai",
-    "kind": "その他",
-    "themes": [
-     "team"
-    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YNJP",
   "end": "2026-03-31"
  },
- "updated": "2026-12-10",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6616000.0,
@@ -119,10 +110,6 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
-   "facts": []
-  },
   "care": {
    "v": "mixed",
    "facts": [
@@ -160,10 +147,6 @@
      "good": 1
     }
    ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
   }
  },
  "history": {

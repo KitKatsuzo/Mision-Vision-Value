@@ -35,9 +35,7 @@
    {
     "text": "技術は究極を目指し",
     "kind": "経営理念",
-    "themes": [
-     "challenge"
-    ]
+    "themes": []
    },
    {
     "text": "競争と協調を尊び",
@@ -57,24 +55,21 @@
     "text": "高付加価値アルミニウムを通じて変化する社会の発展に貢献する活力のある会社",
     "kind": "ビジョン",
     "themes": [
-     "society",
-     "challenge"
+     "society"
     ]
    },
    {
     "text": "部品加工のリーディングカンパニー",
     "kind": "ビジョン",
-    "themes": [
-     "challenge"
-    ]
+    "themes": []
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100ZJGF",
   "end": "2026-08-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 5800000.0,
@@ -124,23 +119,6 @@
      "src": "有価証券報告書",
      "at": "2024-08-31",
      "good": 0
-    }
-   ]
-  },
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "138%",
-     "avg": "27.5%",
-     "pos": 100,
-     "n": 209,
-     "src": "有価証券報告書",
-     "at": "2026-08-31",
-     "good": 1
     }
    ]
   },

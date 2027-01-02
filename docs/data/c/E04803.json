@@ -26,10 +26,11 @@
  "mvv": {
   "words": [
    {
-    "text": "豊かで安全・安心な社会の創生に貢献する",
+    "text": "創造と和と挑戦をもって お客さまからの信頼をもとに未来をひらき、世界中のお客さまと感動と喜びを分かち合い、豊かで安全・安心な社会の創生に貢献する",
     "kind": "経営理念",
     "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -43,17 +44,16 @@
     "text": "現場の声を組織の価値へ。本気の対話がアイネスを変える",
     "kind": "行動指針",
     "themes": [
-     "challenge",
-     "team"
+     "challenge"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YF4O",
   "end": "2026-03-31"
  },
- "updated": "2026-12-14",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7063658.0,
@@ -96,6 +96,10 @@
    "v": "none",
    "facts": []
   },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -112,10 +116,6 @@
      "good": -1
     }
    ]
-  },
-  "team": {
-   "v": "hard",
-   "facts": []
   }
  },
  "history": {

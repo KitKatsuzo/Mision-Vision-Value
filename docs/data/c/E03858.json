@@ -36,13 +36,7 @@
     "text": "場づくりの連続で、非連続な成長を遂げる“Bazukuri Company”へ",
     "kind": "ビジョン",
     "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "“Bazukuri Company”としての活動により、環境・社会課題の解決に取り組み、各ステークホルダーとの双方向のコ",
-    "kind": "経営理念",
-    "themes": [
+     "challenge",
      "society"
     ]
    },
@@ -53,14 +47,22 @@
      "grow",
      "diverse"
     ]
+   },
+   {
+    "text": "“Bazukuri Company”としての活動により、環境・社会課題の解決に取り組み、各ステークホルダーとの双方向のコミュニケーションを通じて満足度を高めることで、サステナブルな社会の実現に貢献します。",
+    "kind": "その他",
+    "themes": [
+     "society",
+     "sincere"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ5I",
   "end": "2026-03-31"
  },
- "updated": "2026-12-13",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 12253000.0,
@@ -152,6 +154,10 @@
      "good": -1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  },
  "history": {

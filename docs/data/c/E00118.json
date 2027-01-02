@@ -32,14 +32,29 @@
      "challenge",
      "team"
     ]
+   },
+   {
+    "text": "サステナブル経営",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "挑戦と変革を繰り返し、持続的な企業価値の向上に努めるとともに、人と地球にやさしいまちづくりを通じてサステナブルな社会の実現を目指します",
+    "kind": "経営理念",
+    "themes": [
+     "challenge",
+     "society"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y9NL",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7512000.0,
@@ -97,6 +112,10 @@
   },
   "team": {
    "v": "hard",
+   "facts": []
+  },
+  "society": {
+   "v": "none",
    "facts": []
   }
  },

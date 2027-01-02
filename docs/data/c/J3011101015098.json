@@ -42,16 +42,14 @@
     "text": "信頼・創造・未来",
     "kind": "経営理念",
     "themes": [
-     "sincere",
-     "challenge"
+     "sincere"
     ]
    },
    {
     "text": "私たちはお客様の信頼を最高価値として 日々創造を続け 輝かしい未来を目指します。",
     "kind": "経営理念",
     "themes": [
-     "sincere",
-     "challenge"
+     "sincere"
     ]
    },
    {
@@ -60,30 +58,9 @@
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "社会課題の解決",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "企業としての成長",
-    "kind": "その他",
-    "themes": [
-     "grow"
-    ]
-   },
-   {
-    "text": "さらなる挑戦を続けてまいります。",
-    "kind": "その他",
-    "themes": [
-     "challenge"
-    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "http://www.ttfuhan.co.jp/company/philosophy/",
   "pages": [
@@ -92,23 +69,11 @@
   ],
   "err": ""
  },
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
   "sincere": {
    "v": "hard",
-   "facts": []
-  },
-  "challenge": {
-   "v": "none",
-   "facts": []
-  },
-  "society": {
-   "v": "none",
-   "facts": []
-  },
-  "grow": {
-   "v": "none",
    "facts": []
   }
  }

@@ -26,19 +26,28 @@
  "mvv": {
   "words": [
    {
+    "text": "未来を創る",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "society"
+    ]
+   },
+   {
     "text": "常に安全を最優先します",
     "kind": "行動指針",
     "themes": [
-     "care"
+     "care",
+     "sincere"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YGHH",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6746293.0,
@@ -77,6 +86,46 @@
   }
  },
  "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "26.6%",
+     "avg": "18.2%",
+     "pos": 71,
+     "n": 199,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 1
+    }
+   ]
+  },
+  "society": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "promise",
+     "k": "Scope1+22030年度までに32%削減（2013年度比）",
+     "p": 1,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2024-03-31",
+     "good": 0
+    },
+    {
+     "kind": "promise",
+     "k": "省エネ対応エネルギー使用を原単位 前年比1%削減",
+     "p": 2,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2024-03-31",
+     "good": 0
+    }
+   ]
+  },
   "care": {
    "v": "mixed",
    "facts": [
@@ -129,6 +178,10 @@
      "good": 1
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  },
  "history": {

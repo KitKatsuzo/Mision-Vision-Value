@@ -33,6 +33,13 @@
     ]
    },
    {
+    "text": "Commitment to Life",
+    "kind": "バリュー",
+    "themes": [
+     "care"
+    ]
+   },
+   {
     "text": "Innovation（イノベーション）",
     "kind": "バリュー",
     "themes": [
@@ -54,19 +61,27 @@
     ]
    },
    {
-    "text": "Patient Centricity（患者さん中心）",
+    "text": "協和キリンは、イノベーションへの情熱と多様な個性が輝くチームの力で、日本発のグローバル・スペシャリティファーマとして病気と向き合う人々に笑顔をもたらすLife-changingな価値の継続的な創出を実現します。",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge",
+     "diverse"
+    ]
+   },
+   {
+    "text": "KABEGOE Principles",
     "kind": "行動指針",
     "themes": [
-     "sincere"
+     "team"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100XPTY",
   "end": "2025-12-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 9866204.0,
@@ -109,6 +124,59 @@
    "v": "none",
    "facts": []
   },
+  "care": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "15.5年",
+     "avg": "9.6年",
+     "pos": 79,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "987万円",
+     "avg": "829万円",
+     "pos": 75,
+     "n": 81,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "健康経営優良法人2026(大規模法人部門)",
+     "val": "認定",
+     "src": "gBizINFO（日本健康会議・経済産業省）",
+     "at": "2026-03-09",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2019",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    }
+   ]
+  },
   "challenge": {
    "v": "match",
    "facts": [
@@ -141,6 +209,59 @@
   "team": {
    "v": "hard",
    "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "女性管理職比率",
+     "item": "female_mgr",
+     "val": "17.1%",
+     "avg": "16.8%",
+     "pos": 54,
+     "n": 46,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "男性の育休取得率",
+     "item": "male_leave",
+     "val": "129.4%",
+     "avg": "87.5%",
+     "pos": 99,
+     "n": 39,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2019",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2015",
+     "good": 1
+    },
+    {
+     "kind": "cert",
+     "k": "えるぼし-認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "",
+     "good": 1
+    }
+   ]
   }
  },
  "history": {

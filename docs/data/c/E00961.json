@@ -29,6 +29,13 @@
     "text": "ヘルスケアを通じて人々の健康を守ります。",
     "kind": "経営理念",
     "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "EIKENグループは、人々の健康を守るため、検査のパイオニアとしてお客様に信頼される製品・サービスを提供し、企業価値の向上を図ります。",
+    "kind": "ビジョン",
+    "themes": [
      "society",
      "sincere"
     ]
@@ -39,43 +46,14 @@
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "がんの予防・治療への貢献",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "感染症撲滅・感染制御への貢献",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "ヘルスケアに役立つ製品・サービスの提供",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "人を活かした活力ある企業",
-    "kind": "その他",
-    "themes": [
-     "grow",
-     "diverse"
-    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YD7R",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7856285.0,
@@ -131,63 +109,6 @@
   "sincere": {
    "v": "hard",
    "facts": []
-  },
-  "grow": {
-   "v": "none",
-   "facts": []
-  },
-  "diverse": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "女性管理職比率",
-     "item": "female_mgr",
-     "val": "18.7%",
-     "avg": "16.8%",
-     "pos": 64,
-     "n": 46,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "metric",
-     "k": "男性の育休取得率",
-     "item": "male_leave",
-     "val": "100%",
-     "avg": "87.5%",
-     "pos": 79,
-     "n": 39,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「プラチナくるみん」特例認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2021",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "2016",
-     "good": 1
-    },
-    {
-     "kind": "cert",
-     "k": "えるぼし-認定",
-     "val": "認定",
-     "src": "gBizINFO（厚生労働省）",
-     "at": "",
-     "good": 1
-    }
-   ]
   }
  },
  "history": {

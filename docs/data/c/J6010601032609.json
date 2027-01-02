@@ -39,21 +39,35 @@
  "mvv": {
   "words": [
    {
-    "text": "当たり前の日常を明日につなぐ",
+    "text": "「当たり前の日常を明日につなぐ」",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
    },
    {
-    "text": "真新しい日本を作るのではなく、いまの良いところも大事にしながら未来をつくる",
+    "text": "「真新しい日本を作るのではなく、いまの良いところも大事にしながら未来をつくる」",
     "kind": "ビジョン",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "「人生を彩る」",
+    "kind": "ビジョン",
+    "themes": [
+     "diverse"
+    ]
+   },
+   {
+    "text": "「可能性を止めない」",
+    "kind": "ビジョン",
+    "themes": [
+     "challenge"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "src": "http://www.nttdatacs.co.jp/",
   "pages": [
@@ -63,10 +77,27 @@
   ],
   "err": ""
  },
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "bench": {},
  "check": {
   "society": {
+   "v": "none",
+   "facts": []
+  },
+  "diverse": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "cert",
+     "k": "次世代育成支援対策推進法に基づく「くるみん」認定",
+     "val": "認定",
+     "src": "gBizINFO（厚生労働省）",
+     "at": "2021",
+     "good": 1
+    }
+   ]
+  },
+  "challenge": {
    "v": "none",
    "facts": []
   }

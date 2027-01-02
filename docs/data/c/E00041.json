@@ -24,13 +24,21 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "私たちは、エネルギーの安定供給を通じた社会貢献を使命とするとともに、持続可能な開発目標の実現に向けた社会的課題の解決に取り組みます。",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YERU",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 10606937.0,
@@ -62,7 +70,31 @@
    "avg": 38.3
   }
  },
- "check": {},
+ "check": {
+  "society": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "promise",
+     "k": "当社操業のCO2排出原単位を2030年度までに、2019年度比で40％削減します。",
+     "p": 0,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2022-03-31",
+     "good": 0
+    },
+    {
+     "kind": "promise",
+     "k": "2035年度 CO2累計貯留量 800万t以上",
+     "p": 2,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
+  }
+ },
  "history": {
   "docs_key": "S100OGB7,S100R3GX,S100TTDA,S100W2QE,S100YERU",
   "periods": [

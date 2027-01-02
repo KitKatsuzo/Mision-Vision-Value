@@ -26,47 +26,57 @@
  "mvv": {
   "words": [
    {
+    "text": "住空間を構成する内装部材及び周辺分野における顧客ニーズに対し、優れた技術と最高のサービスを提供することにより、社会に貢献する",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "自己革新",
-    "kind": "その他",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "創意工夫",
-    "kind": "その他",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "積極果敢",
-    "kind": "その他",
+    "kind": "行動指針",
     "themes": [
      "challenge"
     ]
    },
    {
     "text": "会社を愛し、商品を愛し、仕事に誇りを持つ",
-    "kind": "その他",
+    "kind": "行動指針",
     "themes": [
-     "sincere"
+     "care",
+     "grow"
     ]
    },
    {
     "text": "品質は顧客の信頼を生み、信頼は会社を育てる",
     "kind": "その他",
     "themes": [
-     "sincere"
+     "sincere",
+     "grow"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YLHV",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 4795000.0,
@@ -105,6 +115,24 @@
   }
  },
  "check": {
+  "society": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "promise",
+     "k": "2050年のカーボンニュートラルおよび持続可能な循環型社会の実現に向けて企業の責任を果たしてまいります。",
+     "p": 0,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2024-03-31",
+     "good": 0
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "challenge": {
    "v": "gap",
    "facts": [
@@ -122,8 +150,37 @@
     }
    ]
   },
-  "sincere": {
-   "v": "hard",
+  "care": {
+   "v": "gap",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "12.3年",
+     "avg": "14.2年",
+     "pos": 34,
+     "n": 110,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "480万円",
+     "avg": "573万円",
+     "pos": 15,
+     "n": 109,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": -1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
    "facts": []
   }
  },

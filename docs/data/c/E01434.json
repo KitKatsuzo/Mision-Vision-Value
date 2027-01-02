@@ -26,6 +26,14 @@
  "mvv": {
   "words": [
    {
+    "text": "常に使う人の身になって考えた誰にでも“もっと使いやすく、もっと心地いい”水まわり商品を通して、環境にやさしい、快適な水まわりを提案し、人々の生活を豊かにする。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "協力と発展",
     "kind": "経営理念",
     "themes": [
@@ -34,25 +42,17 @@
    },
    {
     "text": "事業は人なり",
-    "kind": "その他",
+    "kind": "経営理念",
     "themes": [
      "grow"
     ]
    },
    {
     "text": "人間尊重",
-    "kind": "その他",
+    "kind": "経営理念",
     "themes": [
      "diverse",
      "care"
-    ]
-   },
-   {
-    "text": "持続的な企業価値の向上と社会へ貢献できる人財の育成",
-    "kind": "その他",
-    "themes": [
-     "grow",
-     "society"
     ]
    },
    {
@@ -61,12 +61,12 @@
     "themes": []
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YH48",
   "end": "2026-03-31"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 5368000.0,
@@ -105,6 +105,14 @@
   }
  },
  "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "team": {
    "v": "hard",
    "facts": []
@@ -188,10 +196,6 @@
      "good": -1
     }
    ]
-  },
-  "society": {
-   "v": "none",
-   "facts": []
   }
  },
  "history": {

@@ -29,40 +29,31 @@
     "text": "和して同ぜず",
     "kind": "経営理念",
     "themes": [
+     "team"
+    ]
+   },
+   {
+    "text": "私たちは安全第一を旨とし、お客様の満足が得られるものを誠実の心と先端の技術力でつくりあげ、未来に夢と希望を託せる働きがいのある企業を目指すとともに、社業の発展を通じて広く社会に貢献します。",
+    "kind": "経営理念",
+    "themes": [
+     "society",
      "sincere"
     ]
    },
    {
-    "text": "挑戦、未来へ ４つのＣ",
-    "kind": "行動指針",
-    "themes": [
-     "challenge"
-    ]
-   },
-   {
-    "text": "信 頼（Confidence）",
+    "text": "安全と技術の名工",
     "kind": "ビジョン",
     "themes": [
      "sincere"
     ]
-   },
-   {
-    "text": "競 争 力（Competitiveness）",
-    "kind": "ビジョン",
-    "themes": []
-   },
-   {
-    "text": "実 行 力（Capability）",
-    "kind": "ビジョン",
-    "themes": []
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YK2R",
   "end": "2026-03-31"
  },
- "updated": "2026-12-06",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 8995000.0,
@@ -101,26 +92,45 @@
   }
  },
  "check": {
-  "sincere": {
+  "team": {
    "v": "hard",
    "facts": []
   },
-  "challenge": {
-   "v": "gap",
+  "society": {
+   "v": "avg",
    "facts": [
     {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "16.9%",
-     "avg": "27.1%",
-     "pos": 30,
-     "n": 143,
+     "kind": "promise",
+     "k": "２．障害者の法定雇用率を上回る雇用2.3％以上",
+     "p": 4,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2024-03-31",
+     "good": 0
+    },
+    {
+     "kind": "promise",
+     "k": "２．障害者の雇用率2.7％以上",
+     "p": 7,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2025-03-31",
+     "good": 0
+    },
+    {
+     "kind": "promise",
+     "k": "２．障がい者の雇用率2.7％以上",
+     "p": 9,
+     "val": "nodata",
      "src": "有価証券報告書",
      "at": "2026-03-31",
-     "good": -1
+     "good": 0
     }
    ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  },
  "history": {

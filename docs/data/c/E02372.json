@@ -27,14 +27,8 @@
     "text": "人と環境にやさしい空間創造",
     "kind": "経営理念",
     "themes": [
-     "society"
-    ]
-   },
-   {
-    "text": "持続可能な社会の実現に貢献する企業であり続ける",
-    "kind": "その他",
-    "themes": [
-     "society"
+     "society",
+     "sincere"
     ]
    },
    {
@@ -45,14 +39,22 @@
     ]
    },
    {
+    "text": "地球環境維持へ更なる取り組み",
+    "kind": "その他",
+    "themes": [
+     "society"
+    ]
+   },
+   {
     "text": "エンゲージメント向上に繋がる労働環境の実現",
     "kind": "その他",
     "themes": [
+     "grow",
      "care"
     ]
    },
    {
-    "text": "企業の公器としての社会的責任",
+    "text": "持続可能な社会の実現に貢献する企業であり続ける",
     "kind": "その他",
     "themes": [
      "society"
@@ -66,12 +68,12 @@
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100XN3N",
   "end": "2025-11-30"
  },
- "updated": "2026-12-11",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 4881000.0,
@@ -103,6 +105,20 @@
   "sincere": {
    "v": "hard",
    "facts": []
+  },
+  "grow": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "promise",
+     "k": "女性活躍推進女性管理職数3人以上0人",
+     "p": 0,
+     "val": "nodata",
+     "src": "有価証券報告書",
+     "at": "2024-11-30",
+     "good": 0
+    }
+   ]
   },
   "care": {
    "v": "mixed",

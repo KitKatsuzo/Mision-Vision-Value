@@ -31,19 +31,27 @@
  "mvv": {
   "words": [
    {
+    "text": "私たちは事業活動を通じて 人と自然を大切にし あらゆる人々に愛され 社会の発展に貢献します 先端技術をもって開発を推進し 世界の人々に喜ばれる価値を創造します",
+    "kind": "経営理念",
+    "themes": [
+     "society",
+     "sincere"
+    ]
+   },
+   {
     "text": "ずっと、必要とされ続ける",
     "kind": "ミッション",
     "themes": [
-     "challenge"
+     "society"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y0E4",
   "end": "2026-01-31"
  },
- "updated": "2026-12-11",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 5399000.0,
@@ -82,22 +90,13 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "gap",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "7.8%",
-     "avg": "18.2%",
-     "pos": 30,
-     "n": 199,
-     "src": "有価証券報告書",
-     "at": "2026-01-31",
-     "good": -1
-    }
-   ]
+  "society": {
+   "v": "none",
+   "facts": []
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
   }
  },
  "history": {

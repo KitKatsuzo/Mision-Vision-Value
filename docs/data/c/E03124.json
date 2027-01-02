@@ -34,26 +34,35 @@
    },
    {
     "text": "働くひとのために働こう",
-    "kind": "行動指針",
+    "kind": "その他",
     "themes": [
      "care",
      "sincere"
     ]
    },
    {
+    "text": "人を最大の経営資本と定め、育成・評価・処遇を通じて個々の成長やチャレンジ意欲を促し、高い競争力を実現するとともに従業員の豊かな人生を創成する",
+    "kind": "経営理念",
+    "themes": [
+     "grow",
+     "challenge"
+    ]
+   },
+   {
     "text": "自ら考え判断し、成",
     "kind": "行動指針",
     "themes": [
-     "grow"
+     "grow",
+     "challenge"
     ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YJ44",
   "end": "2026-03-31"
  },
- "updated": "2026-12-12",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 5091000.0,
@@ -175,6 +184,23 @@
   "grow": {
    "v": "none",
    "facts": []
+  },
+  "challenge": {
+   "v": "avg",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "13.9%",
+     "avg": "32.5%",
+     "pos": 34,
+     "n": 313,
+     "src": "有価証券報告書",
+     "at": "2026-03-31",
+     "good": 0
+    }
+   ]
   }
  },
  "history": {

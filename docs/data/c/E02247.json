@@ -29,32 +29,23 @@
     "text": "技術革新と新製品開発を通じ、自動車部品産業のオンリーワン企業として国際社会に貢献する",
     "kind": "経営理念",
     "themes": [
-     "challenge",
      "society"
     ]
    },
    {
     "text": "地球の成功が、私たちの未来",
-    "kind": "その他",
+    "kind": "パーパス",
     "themes": [
      "society"
     ]
-   },
-   {
-    "text": "本業を通じて世界中のお客様や消費者のニーズを満たすとともに、自らが地球環境に対して責任あるモノ作りを推進します。",
-    "kind": "ミッション",
-    "themes": [
-     "society",
-     "sincere"
-    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100YE26",
   "end": "2026-03-31"
  },
- "updated": "2026-12-10",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6033000.0,
@@ -93,29 +84,8 @@
   }
  },
  "check": {
-  "challenge": {
-   "v": "match",
-   "facts": [
-    {
-     "kind": "metric",
-     "k": "5年間の売上・営業収益の伸び",
-     "item": "growth",
-     "val": "47.4%",
-     "avg": "36.6%",
-     "pos": 74,
-     "n": 78,
-     "src": "有価証券報告書",
-     "at": "2026-03-31",
-     "good": 1
-    }
-   ]
-  },
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  },

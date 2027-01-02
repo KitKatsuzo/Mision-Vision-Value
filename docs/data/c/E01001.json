@@ -33,26 +33,17 @@
     ]
    },
    {
-    "text": "持続可能な社会の実現",
-    "kind": "その他",
-    "themes": [
-     "society"
-    ]
-   },
-   {
     "text": "北興化学工業グループ行動規範",
     "kind": "行動指針",
-    "themes": [
-     "sincere"
-    ]
+    "themes": []
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100XMF0",
   "end": "2025-11-30"
  },
- "updated": "2026-12-08",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6937985.0,
@@ -93,10 +84,6 @@
  "check": {
   "society": {
    "v": "none",
-   "facts": []
-  },
-  "sincere": {
-   "v": "hard",
    "facts": []
   }
  },

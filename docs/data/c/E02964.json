@@ -22,13 +22,26 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "世界的視野に立ち、社会の発展に必要な質の高い技術、商品知識、ノウハウを提供することにより、社会の構成員の一翼を担うと共に、社会的責任を履行する",
+    "kind": "経営理念",
+    "themes": [
+     "society"
+    ]
+   },
+   {
+    "text": "堅実経営",
+    "kind": "その他",
+    "themes": []
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100YEGQ",
   "end": "2026-03-31"
  },
- "updated": "2026-12-12",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 7313000.0,
@@ -52,7 +65,12 @@
    "avg": 23.0
   }
  },
- "check": {},
+ "check": {
+  "society": {
+   "v": "none",
+   "facts": []
+  }
+ },
  "history": {
   "docs_key": "S100OCEJ,S100R4GR,S100TQXN,S100VZEU,S100YEGQ",
   "periods": [

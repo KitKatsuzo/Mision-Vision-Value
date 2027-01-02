@@ -24,13 +24,22 @@
  },
  "flags": {},
  "mvv": {
-  "words": [],
-  "by": "fail",
+  "words": [
+   {
+    "text": "会社・商品・自己を変革し続けていくことで、大きな市場環境の変化に対応し、厳しい環境下においても、独創的な発想のもと挑戦を続け、事業の価値向上に寄与する人材",
+    "kind": "その他",
+    "themes": [
+     "challenge",
+     "grow"
+    ]
+   }
+  ],
+  "by": "ai",
   "v": 2,
   "doc": "S100XS71",
   "end": "2025-12-31"
  },
- "updated": "2026-12-14",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 6042000.0,
@@ -68,7 +77,29 @@
    "avg": 40.3
   }
  },
- "check": {},
+ "check": {
+  "challenge": {
+   "v": "match",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "5年間の売上・営業収益の伸び",
+     "item": "growth",
+     "val": "188.4%",
+     "avg": "40.3%",
+     "pos": 92,
+     "n": 554,
+     "src": "有価証券報告書",
+     "at": "2025-12-31",
+     "good": 1
+    }
+   ]
+  },
+  "grow": {
+   "v": "none",
+   "facts": []
+  }
+ },
  "history": {
   "docs_key": "S100NRSN,S100QGQZ,S100T41H,S100VG23,S100XS71",
   "periods": [

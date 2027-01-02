@@ -25,19 +25,34 @@
  "mvv": {
   "words": [
    {
+    "text": "社員とその家族の幸福の向上に努力すると共にお客様、株主、取引先との連携を一層強化すること",
+    "kind": "経営理念",
+    "themes": [
+     "care",
+     "sincere"
+    ]
+   },
+   {
     "text": "豊かな食事文化を創造、提供する",
     "kind": "ミッション",
     "themes": [
      "society"
     ]
+   },
+   {
+    "text": "お客様との４つのお約束",
+    "kind": "その他",
+    "themes": [
+     "sincere"
+    ]
    }
   ],
-  "by": "fail",
+  "by": "ai",
   "v": 2,
   "doc": "S100Y6NU",
   "end": "2026-02-28"
  },
- "updated": "2026-12-14",
+ "updated": "2027-01-02",
  "bench": {
   "salary": {
    "value": 4163000.0,
@@ -69,6 +84,39 @@
   }
  },
  "check": {
+  "care": {
+   "v": "mixed",
+   "facts": [
+    {
+     "kind": "metric",
+     "k": "平均勤続年数",
+     "item": "tenure",
+     "val": "18.5年",
+     "avg": "10.9年",
+     "pos": 89,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": 1
+    },
+    {
+     "kind": "metric",
+     "k": "平均年間給与",
+     "item": "salary",
+     "val": "416万円",
+     "avg": "547万円",
+     "pos": 11,
+     "n": 312,
+     "src": "有価証券報告書",
+     "at": "2026-02-28",
+     "good": -1
+    }
+   ]
+  },
+  "sincere": {
+   "v": "hard",
+   "facts": []
+  },
   "society": {
    "v": "none",
    "facts": []
